@@ -105,7 +105,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [ExpoKit](../sites/expokit.md) — Copy-paste UI components, blocks, app templates and charts for Expo and React Native, added with a CLI.
 - [Fancy Components](../sites/fancy-components.md) — Playful MIT React effects: text swaps, variable-font play, Matter.js gravity, with llms.txt and shadcn registry.
 - [Figma](../sites/figma.md) — The default design canvas, with Dev Mode, Code Connect and a remote MCP server that reads designs and writes back to the canvas.
-- [Float UI](../sites/float-ui.md) — About 200 free Tailwind sections in HTML, React, Vue and Svelte; custom no-redistribution licence despite the open-source label.
+- [Float UI](../sites/float-ui.md) — Free Tailwind sections in HTML, React, Vue and Svelte, with five 404 pages; custom no-redistribution licence despite the open-source label.
 - [Flowbase](../sites/flowbase.md) — Subscription library of 3,500+ Webflow, Figma and Framer sections, wireframes, icons and illustrations; use tied to the plan.
 - [Flowbite](../sites/flowbite.md) — Large MIT Tailwind library with data-attribute JS, React/Svelte/Vue ports, Figma kit, open-source MCP and paid Pro blocks.
 - [Fluent 2](../sites/fluent-2.md) — Microsoft design system: cross-platform guidance, Figma kits and code guidance with foundations and component docs in one place.

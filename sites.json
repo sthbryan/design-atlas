@@ -7634,20 +7634,21 @@
       "slug": "float-ui",
       "path": "sites/float-ui.md",
       "title": "Float UI",
-      "description": "About 200 free Tailwind sections in HTML, React, Vue and Svelte; custom no-redistribution licence despite the open-source label.",
+      "description": "Free Tailwind sections in HTML, React, Vue and Svelte, with five 404 pages; custom no-redistribution licence despite the open-source label.",
       "url": "https://floatui.com",
       "type": "component-library",
       "formats": "component library (copy-paste) · website templates",
       "topics": [
         "components",
-        "landing-pages"
+        "landing-pages",
+        "error-pages"
       ],
       "verdict": "niche",
       "agent": [],
       "pricing": "free",
       "licence": "free, funded by sponsors (sponsor slots from $29 a month). The site calls itself free and open source, but the repo `MarsX-dev/floatui` (about 3.6k stars) has no OSI licence. Its LICENSE.md is a custom end-product licence: commercial and client work is allowed, but you may not redistribute the components, build a website builder with them, or sell themes, templates or starter kits made from them",
       "licence_class": "source-available",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-11-28",
       "status": "active",
       "related": [
         "tailgrids",
@@ -13817,14 +13818,15 @@
       "formats": "copy-paste Tailwind CSS component collection with a few free and paid templates",
       "topics": [
         "components",
-        "landing-pages"
+        "landing-pages",
+        "error-pages"
       ],
       "verdict": "useful",
       "agent": [],
-      "pricing": "free",
-      "licence": "components free under MIT (repo `merakiui/merakiui`, about 2.7k GitHub stars at review, copyright Khatab Wedaa); the templates page mixes free MIT templates with paid ones from $16 to $69, several of them Cruip products reached through an affiliate link",
+      "pricing": "freemium",
+      "licence": "components free under MIT (repo `merakiuilabs/merakiui`, about 2.7k GitHub stars at review, copyright Khatab Wedaa); the templates page mixes free MIT templates with paid ones from $16 to $69, several of them Cruip products reached through an affiliate link",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-11-28",
       "status": "active",
       "related": [
         "hyperui",
