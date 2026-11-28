@@ -118,7 +118,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [DesEngs](../sites/desengs.md) — Dated feed of about 106 design-engineering links (tools, libraries, essays, jobs) plus site, minimal-site and designer galleries; MIT source.
 - [Design Academy Eindhoven Graduation Show 2025](../sites/design-academy-eindhoven-graduation-show-2025.md) — DAE's 2025 graduate exhibition page links its visual show presentation to a filterable archive of individual BA and MA projects.
 - [Design Engineer Tools](../sites/designengineer-tools.md) — One-page list of about 128 apps and sites a web design engineer uses, from galleries and component kits to 3D, capture and motion tools.
-- [Design Spells](../sites/design-spells.md) — 355 hand-picked recordings of micro-interactions and easter eggs; llms.txt plus a Markdown homepage via Accept header.
+- [Design Spells](../sites/design-spells.md) — 337 hand-picked recordings of micro-interactions and easter eggs; llms.txt plus a Markdown homepage via Accept header.
 - [Design Systems Repo](../sites/design-systems-repo.md) — An alphabetized catalog of public design systems, style guides and pattern libraries with direct links to their source sites.
 - [DesignBookmark](../sites/design-bookmark.md) — Directory of about 2,500 design, dev and AI tools in 59 categories, with a page per tool, clear sponsor labels and an llms.txt with counts.
 - [Designeer](../sites/designeer.md) — Curated directory of tools, components, galleries and assets for design engineers; a directory of directories.

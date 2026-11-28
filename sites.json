@@ -5678,7 +5678,7 @@
       "slug": "design-spells",
       "path": "sites/design-spells.md",
       "title": "Design Spells",
-      "description": "355 hand-picked recordings of micro-interactions and easter eggs; llms.txt plus a Markdown homepage via Accept header.",
+      "description": "337 hand-picked recordings of micro-interactions and easter eggs; llms.txt plus a Markdown homepage via Accept header.",
       "url": "https://designspells.com",
       "type": "gallery",
       "formats": "inspiration gallery",
@@ -5693,7 +5693,7 @@
       "pricing": "free",
       "licence": "free, no account needed; funded by sponsors. Recordings show other companies' products, so they are references, not assets you can reuse",
       "licence_class": "not-stated",
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-09-25",
       "status": "active",
       "related": [
         "60fps",
@@ -14461,19 +14461,17 @@
       "slug": "motion-canvas",
       "path": "sites/motion-canvas.md",
       "title": "Motion Canvas",
-      "description": "TypeScript animation library with a web editor for vector animations synced to voice-over.",
+      "description": "MIT TypeScript animation library with a web editor for vector animations synced to voice-over.",
       "url": "https://motioncanvas.io",
       "type": "tool",
-      "formats": "animation library · web editor · Vite plugin · scaffolding CLI",
+      "formats": "animation library · web editor · Vite plugin · project scaffolder",
       "topics": [
         "motion"
       ],
       "verdict": "useful",
-      "agent": [
-        "cli"
-      ],
+      "agent": [],
       "pricing": "free",
-      "licence": "Free and open source under MIT at review, per the docs and repository licence. No paid tier was found.",
+      "licence": "MIT, per the repository licence at review. Free and open source according to the docs, with no paid tier found.",
       "licence_class": "open-source-permissive",
       "reviewed": "2026-11-28",
       "status": "active",
