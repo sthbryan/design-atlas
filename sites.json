@@ -5678,7 +5678,7 @@
       "slug": "design-spells",
       "path": "sites/design-spells.md",
       "title": "Design Spells",
-      "description": "337 hand-picked recordings of micro-interactions and easter eggs; llms.txt plus a Markdown homepage via Accept header.",
+      "description": "355 hand-picked recordings of micro-interactions and easter eggs; llms.txt plus a Markdown homepage via Accept header.",
       "url": "https://designspells.com",
       "type": "gallery",
       "formats": "inspiration gallery",
@@ -5693,7 +5693,7 @@
       "pricing": "free",
       "licence": "free, no account needed; funded by sponsors. Recordings show other companies' products, so they are references, not assets you can reuse",
       "licence_class": "not-stated",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-11-28",
       "status": "active",
       "related": [
         "60fps",
@@ -7880,6 +7880,33 @@
       ]
     },
     {
+      "slug": "fontawesome",
+      "path": "sites/fontawesome.md",
+      "title": "Font Awesome",
+      "description": "Icon library and toolkit with 60k+ icons in many styles, free downloads plus paid Pro access.",
+      "url": "https://fontawesome.com",
+      "type": "icon-library",
+      "formats": "icon library · SVG and icon fonts · CDN kits · npm · Figma",
+      "topics": [
+        "icons"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "cli",
+        "skill"
+      ],
+      "pricing": "freemium",
+      "licence": "Free plan at review: SVG and JS icons under CC BY 4.0, icon fonts under SIL OFL 1.1, code under MIT, with attribution embedded in the files. Pro and Pro+ are paid contractual licences that forbid redistributing standalone copies.",
+      "licence_class": "mixed",
+      "reviewed": "2026-11-28",
+      "status": "active",
+      "related": [
+        "iconoir",
+        "lucide"
+      ]
+    },
+    {
       "slug": "fontfridge",
       "path": "sites/fontfridge.md",
       "title": "FontFridge",
@@ -8405,6 +8432,29 @@
         "unscii",
         "galmuri",
         "oldschool-pc-fonts"
+      ]
+    },
+    {
+      "slug": "fwa",
+      "path": "sites/fwa.md",
+      "title": "FWA",
+      "description": "Digital design awards showcase and archive of standout websites, apps and interactive projects since 2000.",
+      "url": "https://thefwa.com",
+      "type": "gallery",
+      "formats": "awards archive · winners · jury judging · editorial",
+      "topics": [
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Browsing is free; submitting a project costs a fee at review. Terms forbid unauthorised copying and commercial use of site content, so treat featured work as look-only.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-11-28",
+      "status": "active",
+      "related": [
+        "awwwards",
+        "httpster"
       ]
     },
     {
@@ -9937,6 +9987,35 @@
         "browse-cool",
         "minimal-gallery",
         "design-spells"
+      ]
+    },
+    {
+      "slug": "hoverstate",
+      "path": "sites/hoverstate.md",
+      "title": "Hoverstate",
+      "description": "Curated gallery of real website and landing page designs, filterable by category, industry, style and technology.",
+      "url": "https://www.hoverstate.design",
+      "type": "gallery",
+      "formats": "website gallery · landing pages · OG images · fonts · tools · OpenAPI",
+      "topics": [
+        "inspiration",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "api",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Browsing is free without an account; saving bookmarks and submitting a site need one. Terms keep all rights with the underlying design owners, so treat featured work as look-only.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-11-28",
+      "status": "active",
+      "related": [
+        "godly",
+        "recent-design",
+        "siteinspire"
       ]
     },
     {
@@ -11535,6 +11614,30 @@
         "dataviz-project",
         "ui-playbook",
         "design-mobile-apps"
+      ]
+    },
+    {
+      "slug": "kenney",
+      "path": "sites/kenney.md",
+      "title": "Kenney",
+      "description": "Free CC0 game assets: thousands of 2D, 3D, UI, audio and texture packs, including interface sounds.",
+      "url": "https://kenney.nl",
+      "type": "asset-library",
+      "formats": "asset packs · 2D and 3D · UI · audio · textures · fonts",
+      "topics": [
+        "sound",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Assets on the asset pages are CC0, free for commercial use without attribution, with optional donations. The All-in-1 bundle collects them for a paid price at review.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-11-28",
+      "status": "active",
+      "related": [
+        "freesound",
+        "tonejs"
       ]
     },
     {
@@ -14355,6 +14458,31 @@
       ]
     },
     {
+      "slug": "motion-canvas",
+      "path": "sites/motion-canvas.md",
+      "title": "Motion Canvas",
+      "description": "TypeScript animation library with a web editor for vector animations synced to voice-over.",
+      "url": "https://motioncanvas.io",
+      "type": "tool",
+      "formats": "animation library · web editor · Vite plugin · scaffolding CLI",
+      "topics": [
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "Free and open source under MIT at review, per the docs and repository licence. No paid tier was found.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-11-28",
+      "status": "active",
+      "related": [
+        "gsap",
+        "spline"
+      ]
+    },
+    {
       "slug": "motion-dev",
       "path": "sites/motion-dev.md",
       "title": "Motion",
@@ -14997,6 +15125,35 @@
         "fluid-functionalism",
         "smooth-ui",
         "shadcn-ui"
+      ]
+    },
+    {
+      "slug": "nicelydone",
+      "path": "sites/nicelydone.md",
+      "title": "Nicelydone",
+      "description": "Library of real SaaS screens, flows and components from 500+ apps, searchable by the words on screen.",
+      "url": "https://nicelydone.club",
+      "type": "gallery",
+      "formats": "screen library · user flows · UI components · MCP server · Figma export",
+      "topics": [
+        "inspiration",
+        "ux-patterns",
+        "agents-and-prompts"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "mcp",
+        "llms-txt",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Free previews at review (six screens, 12 viewable apps) plus paid Solo and Team plans. Exports are for personal and internal research; resale or republishing as an asset library is prohibited, and third-party rights stay with their owners.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-11-28",
+      "status": "active",
+      "related": [
+        "mobbin",
+        "refero"
       ]
     },
     {
@@ -18064,6 +18221,33 @@
         "motion-primitives",
         "animejs",
         "shadcn-ui"
+      ]
+    },
+    {
+      "slug": "remotion",
+      "path": "sites/remotion.md",
+      "title": "Remotion",
+      "description": "React framework for making videos and motion graphics as code, with Studio preview and rendering.",
+      "url": "https://www.remotion.dev",
+      "type": "js-library",
+      "formats": "React video framework · Studio editor · templates · CLI rendering",
+      "topics": [
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "cli",
+        "skill"
+      ],
+      "pricing": "freemium",
+      "licence": "Free License for individuals and teams up to 3 people at review, with all features and commercial use; larger companies need a Company License per seat or per render. Source is public but governed by the proprietary Remotion License, not OSI open source.",
+      "licence_class": "source-available",
+      "reviewed": "2026-11-28",
+      "status": "active",
+      "related": [
+        "gsap",
+        "motion-dev"
       ]
     },
     {
