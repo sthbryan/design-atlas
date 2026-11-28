@@ -29,7 +29,7 @@ When you need a detailed, consistent component reference for a SaaS interface, o
 ## Most useful
 
 - **[React Buttons](https://www.untitledui.com/react/components/buttons)**: the component page places a left category tree beside a wide, lightly bordered preview. Its sample row compares destructive red, neutral outline and violet primary actions. The preview includes five sizes and primary, secondary, tertiary, link and destructive variants, as well as icon, loading and disabled states.
-- **[404 sections](https://www.untitledui.com/react/components/404-sections)**: 14 published error section templates at review, each with a preview and code, built on React Aria and Tailwind CSS. The individual pages label the free and open-source ones, and the paid PRO kit sits alongside them.
+- **[404 sections](https://www.untitledui.com/react/components/404-sections)**: 14 published 404 sections at review, the full list on its category page, each with a preview and code, built on React Aria and Tailwind CSS. The individual pages label the free and open-source ones, and the paid PRO kit sits alongside them.
 - The React landing page keeps its typography and navigation unusually spare: a large black sans headline, pale dotted field and small violet call to action make the kit itself the focus.
 
 ## Using it with agents
