@@ -8448,7 +8448,7 @@
       "verdict": "useful",
       "agent": [],
       "pricing": "free",
-      "licence": "Browsing is free; submitting a project costs a fee at review. Terms forbid unauthorised copying and commercial use of site content, so treat featured work as look-only.",
+      "licence": "Browsing is free. Submitting a project costs £99 at review, non-refundable, and buys a jury place rather than an award. Projects stay their creators' copyright, licensed to FWA for display on its site and social accounts and in its archive.",
       "licence_class": "proprietary-free",
       "reviewed": "2026-11-28",
       "status": "active",
@@ -10004,8 +10004,7 @@
       "verdict": "useful",
       "agent": [
         "llms-txt",
-        "api",
-        "skill"
+        "api"
       ],
       "pricing": "free",
       "licence": "Browsing is free without an account; saving bookmarks and submitting a site need one. Terms keep all rights with the underlying design owners, so treat featured work as look-only.",
@@ -11625,8 +11624,8 @@
       "type": "asset-library",
       "formats": "asset packs · 2D and 3D · UI · audio · textures · fonts",
       "topics": [
-        "sound",
-        "assets"
+        "assets",
+        "sound"
       ],
       "verdict": "useful",
       "agent": [],
@@ -15141,8 +15140,7 @@
       "verdict": "very-useful",
       "agent": [
         "mcp",
-        "llms-txt",
-        "api"
+        "llms-txt"
       ],
       "pricing": "freemium",
       "licence": "Free previews at review (six screens, 12 viewable apps) plus paid Solo and Team plans. Exports are for personal and internal research; resale or republishing as an asset library is prohibited, and third-party rights stay with their owners.",

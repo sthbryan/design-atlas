@@ -4,7 +4,7 @@ description: "Free CC0 game assets: thousands of 2D, 3D, UI, audio and texture p
 url: https://kenney.nl
 type: asset-library
 formats: asset packs · 2D and 3D · UI · audio · textures · fonts
-topics: [sound, assets]
+topics: [assets, sound]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [freesound, tonejs]
 ---
-[← Atlas](../site/home.md) · Topics: [sound](../topics/sound.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [assets](../topics/assets.md), [sound](../topics/sound.md)
 
 # Kenney
 
@@ -35,11 +35,12 @@ When a project needs ready made interface sounds, UI assets or game art without 
 
 ## Using it with agents
 
-No llms.txt, MCP server, API, CLI or skill was found at review. Download packs directly from the asset pages.
+No agent channel at review: its llms.txt returns 404, and no MCP server, API, CLI or skill was found. Download packs directly from the asset pages.
 
 ## Watch out for
 
 - CC0 covers the assets, not the site itself: its terms protect site materials and logo
+- The site answers 403 to some scripted requests, so a check from a plain HTTP client can look blocked when the page is fine
 - Donation prompts are optional, downloads stay free
 - The paid bundle collects free content, it does not add licence rights
 

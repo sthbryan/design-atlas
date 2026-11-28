@@ -6,7 +6,7 @@ type: gallery
 formats: website gallery · landing pages · OG images · fonts · tools · OpenAPI
 topics: [inspiration, landing-pages]
 verdict: useful
-agent: [llms-txt, api, skill]
+agent: [llms-txt, api]
 pricing: free
 licence: Browsing is free without an account; saving bookmarks and submitting a site need one. Terms keep all rights with the underlying design owners, so treat featured work as look-only.
 licence_class: proprietary-free
@@ -35,7 +35,7 @@ When you want to see how production sites handle layout, type pairings or colour
 
 ## Using it with agents
 
-Offers an llms.txt machine-readable index, a public OpenAPI spec with gallery search endpoints, and a Claude Code skills directory. No MCP server or standalone CLI was found at review.
+Publishes an llms.txt index and an OpenAPI 3.1 spec for three utility endpoints (gallery search, newsletter subscribe, username check), with the full catalogue discoverable through the sitemap. Its skills section is a directory of other people's Claude Code skills, not one of its own. No MCP server or CLI was found at review.
 
 ## Watch out for
 

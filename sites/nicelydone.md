@@ -6,7 +6,7 @@ type: gallery
 formats: screen library · user flows · UI components · MCP server · Figma export
 topics: [inspiration, ux-patterns, agents-and-prompts]
 verdict: very-useful
-agent: [mcp, llms-txt, api]
+agent: [mcp, llms-txt]
 pricing: freemium
 licence: Free previews at review (six screens, 12 viewable apps) plus paid Solo and Team plans. Exports are for personal and internal research; resale or republishing as an asset library is prohibited, and third-party rights stay with their owners.
 licence_class: proprietary-paid
@@ -35,7 +35,7 @@ When a specific product screen is the question: onboarding, settings, billing, e
 
 ## Using it with agents
 
-Provides an MCP server, an llms.txt and an OpenAPI spec for MCP and OAuth. Full MCP access needs a paid plan at review, and the setup uses OAuth rather than a separate API key.
+Provides an MCP server and an llms.txt. Its OpenAPI document describes the MCP transport and OAuth flow rather than a general REST API, and the setup uses OAuth instead of an API key. Full MCP access needs a paid plan at review.
 
 ## Watch out for
 

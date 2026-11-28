@@ -20,7 +20,7 @@ related: [iconoir, lucide]
 
 ## What it is
 
-A searchable icon library and toolkit for interface and brand icons, with packs and styles, web and desktop formats, CDN kits, npm and Figma support depending on plan. The homepage states 60k+ icons at review, with a free subset and paid Pro access.
+A searchable icon library and toolkit for interface and brand icons, with packs and styles, web and desktop formats, CDN kits, npm and Figma support depending on plan. The homepage states 60k+ icons and 30+ styles at review, with 2,163 of them in the free set.
 
 ## When to open it
 
@@ -35,7 +35,7 @@ When a product needs a single consistent icon set with many styles and weights, 
 
 ## Using it with agents
 
-Offers an llms.txt, an official `fa` CLI that needs an account login, and free installable agent skills via the skills CLI. No MCP server was found at review, and Pro icon API access is tied to eligible paid plans.
+Offers an llms.txt, an official `fa` CLI documented for searching your own Kits and custom icons, and free agent skills installed with `npx skills add FortAwesome/fontawesome-agent-tools`. No MCP server was found at review.
 
 ## Watch out for
 

@@ -8,7 +8,7 @@ topics: [inspiration]
 verdict: useful
 agent: []
 pricing: free
-licence: Browsing is free; submitting a project costs a fee at review. Terms forbid unauthorised copying and commercial use of site content, so treat featured work as look-only.
+licence: "Browsing is free. Submitting a project costs £99 at review, non-refundable, and buys a jury place rather than an award. Projects stay their creators' copyright, licensed to FWA for display on its site and social accounts and in its archive."
 licence_class: proprietary-free
 reviewed: 2026-11-28
 status: active
@@ -35,13 +35,13 @@ When you want the ambitious end of web design: experimental, motion heavy, award
 
 ## Using it with agents
 
-No llms.txt, MCP server, API, CLI or skill was found at review. Browse the site directly.
+No agent channel at review: its llms.txt returns 404, and no MCP server, API, CLI or skill was found. Browse the site directly.
 
 ## Watch out for
 
-- Browsing is free but submitting a project is paid at review, with no guaranteed award
-- Terms restrict copying, commercial reuse and building a database from the pages
-- The legacy archive is read only, with accounts and submissions closed
+- The £99 submission fee is non-refundable and does not buy an award
+- The terms keep a licence to show a submitted project in the archive after it leaves the front page
+- The legacy archive closed on 3 November 2026 and is read only, with outbound links removed, so its winner pages do not lead to the live sites
 
 ## Reusable ideas
 

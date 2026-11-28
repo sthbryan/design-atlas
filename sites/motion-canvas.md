@@ -20,7 +20,7 @@ related: [gsap, spline]
 
 ## What it is
 
-A TypeScript animation library with a web editor for real time preview, aimed at informative vector animations synced with voice-overs. The docs say it is not a replacement for traditional video editing software. The repository was on MIT at review, with about 20,499 stars and a last push in July 2026.
+A TypeScript animation library with a web editor for real time preview, aimed at informative vector animations synced with voice-overs. The docs say it is not a replacement for traditional video editing software. The repository was on MIT at review, with about 20.5k stars and a last push in July 2026.
 
 ## When to open it
 
