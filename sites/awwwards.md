@@ -4,7 +4,7 @@ description: Paid-entry web design awards with jury-scored winners, interaction 
 url: https://www.awwwards.com
 type: gallery
 formats: web design awards and gallery · interaction clip library · llms.txt · read-only awards API
-topics: [inspiration, motion, landing-pages]
+topics: [inspiration, motion, landing-pages, error-pages]
 verdict: useful
 agent: [llms-txt, api]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [landing-love, scrolltide, minimal-gallery, siteinspire, best-website-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md), [error-pages](../topics/error-pages.md)
 
 # Awwwards
 
@@ -30,7 +30,8 @@ Open it when you want to see where expressive, motion-heavy web design is headin
 
 - **Winners archive**: SOTD, SOTM and SOTY lists give a jury-filtered shortlist, not an open feed
 - **Filters**: 27 categories, about 60 tags (Microinteractions, Horizontal Layout, Unusual Navigation, 404 pages) and a technology list covering GSAP, Three.js, Lottie, Barba.js, Locomotive Scroll and most CMSs
-- **Elements**: video clips of one interaction each (transitions, scroll effects, menus, loaders, 404 pages), handy when you only need the pattern
+- **Elements**: video clips of one interaction each (transitions, scroll effects, menus, loaders), handy when you only need the pattern
+- **404 pages**: a [curated collection](https://www.awwwards.com/awwwards/collections/404-error-page/) of 475 error pages at review, plus a winners-only [404 selection](https://www.awwwards.com/websites/404-pages/), which is the closest this gallery gets to a dedicated error page shelf
 - **Credits**: every entry names the studio and collaborators, which leads to their other work in the Directory
 - **Scores**: Site of the Day winners show their jury score out of 10, a rough signal of what the jury rewards
 

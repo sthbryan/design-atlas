@@ -4,17 +4,17 @@ description: Free MIT Tailwind snippets (about 228) with left-to-right and right
 url: https://merakiui.com
 type: component-library
 formats: copy-paste Tailwind CSS component collection with a few free and paid templates
-topics: [components, landing-pages]
+topics: [components, landing-pages, error-pages]
 verdict: useful
 agent: []
-pricing: free
-licence: components free under MIT (repo `merakiui/merakiui`, about 2.7k GitHub stars at review, copyright Khatab Wedaa); the templates page mixes free MIT templates with paid ones from $16 to $69, several of them Cruip products reached through an affiliate link
+pricing: freemium
+licence: components free under MIT (repo `merakiuilabs/merakiui`, about 2.7k GitHub stars at review, copyright Khatab Wedaa); the templates page mixes free MIT templates with paid ones from $16 to $69, several of them Cruip products reached through an affiliate link
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-11-28
 status: active
 related: [hyperui, flowbite, preline, uiverse, headless-ui]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [error-pages](../topics/error-pages.md)
 
 # Meraki UI
 
@@ -29,6 +29,7 @@ Open it when you are building an Arabic, Hebrew, Persian or Urdu interface and w
 ## Most useful
 
 - **LTR/RTL switch** on every component preview, so you can compare both directions before copying
+- **404 pages**: [seven components](https://merakiui.com/components/marketing/404-pages) at review (simple, links, centered, centered with links, image, image with links, illustration), each with its own dark mode and RTL switch
 - **Email templates**: seven responsive HTML email layouts, which few Tailwind collections offer
 - **Application basics**: sign-in and registration forms, skeleton loaders, sidebars and cookie banners
 - **Marketing sections**: heroes, pricing tables, footers and contact blocks with dark variants

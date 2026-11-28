@@ -4,7 +4,7 @@ description: One-page sites and section examples; filter by style and page type,
 url: https://onepagelove.com
 type: gallery
 formats: one-page website gallery · section archive · template directory · public MCP server · llms.txt
-topics: [inspiration, landing-pages, agents-and-prompts]
+topics: [inspiration, landing-pages, agents-and-prompts, footers]
 verdict: very-useful
 agent: [mcp, llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [minimal-gallery, landing-love, sections-wtf, supahero, a1-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md), [footers](../topics/footers.md)
 
 # One Page Love
 
@@ -29,7 +29,8 @@ Open it when you are building a launch page, waitlist, event page, personal page
 ## Most useful
 
 - **Style and genre archive**: [Brutalism](https://onepagelove.com/style/brutalism) is a direct route to tagged examples; combine style with a page type such as portfolio, digital product or landing page to narrow the visual reference set
-- **Sections archive**: [page-section examples](https://onepagelove.com/sections) are grouped by block type and link back to the full page review. Use this when the design question is about one part, such as a hero, pricing table, FAQ or footer
+- **Sections archive**: [page-section examples](https://onepagelove.com/sections) are grouped by block type and link back to the full page review. Use this when the design question is about one part, such as a hero or pricing table
+- **Footers**: [252 footer designs](https://onepagelove.com/section/footer) at review, each shipped in a live one-page site rather than drawn as a concept, so every entry has a working page behind it
 - **Tech and platform tags**: filter for tools such as Tailwind CSS, GSAP, Next.js and Three.js, or builders such as WordPress, Webflow, Framer and Carrd
 - **Typefaces archive** showing which fonts turn up across the gallery
 - **Templates** split into free and premium, by builder and by category

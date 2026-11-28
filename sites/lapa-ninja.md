@@ -4,7 +4,7 @@ description: Landing page gallery running since 2015, with about 7,500 curated s
 url: https://www.lapa.ninja
 type: gallery
 formats: inspiration gallery (screenshots, video, OG images) · freebies · book and course lists · agent skills list
-topics: [landing-pages, inspiration, assets]
+topics: [landing-pages, inspiration, assets, footers]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [land-book, landingfolio, landing-love, landdding, emil-kowalski-skills]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [assets](../topics/assets.md), [footers](../topics/footers.md)
 
 # Lapa Ninja
 
@@ -30,7 +30,7 @@ When you want a big, long-running archive you can filter by year, colour or plat
 
 - **90+ categories** with counts, from SaaS (691) and AI (208) to bento grid, isometric and retro style at review
 - **Filters by year (2015 to 2026), colour and platform** (Webflow, Framer, WordPress, Shopify, Astro)
-- **Motion, OG image, typeface and sections views** alongside the main feed
+- **Motion, OG image, typeface and sections views** alongside the main feed, including a [footer view](https://www.lapa.ninja/elements/footer) with 1,136 examples at review
 - **Freebies**: about 646 downloads at review, including Figma and Framer landing pages, UI kits, wireframe kits and illustrations
 - **Agent skills page**: 13 third-party design skills (Emil Kowalski, Vercel, Anthropic, shadcn and others) with links to their repositories
 
