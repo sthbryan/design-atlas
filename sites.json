@@ -2448,7 +2448,8 @@
       "topics": [
         "inspiration",
         "motion",
-        "landing-pages"
+        "landing-pages",
+        "error-pages"
       ],
       "verdict": "useful",
       "agent": [
@@ -2923,22 +2924,24 @@
       "slug": "best-saas-web-designs",
       "path": "sites/best-saas-web-designs.md",
       "title": "Best SaaS Web Designs",
-      "description": "Free, no-login catalogue of about 390 SaaS sites, each with desktop, mobile and OG captures, per-section crops, detected stack and a colour palette.",
+      "description": "Free, no-login catalogue of 553 SaaS sites with per-section crops, detected stack and palette, plus a free read-only MCP server.",
       "url": "https://bestsaaswebdesigns.com",
       "type": "gallery",
-      "formats": "inspiration gallery (screenshots, section crops) · llms.txt · Markdown twin",
+      "formats": "inspiration gallery (screenshots, section crops) · footer gallery · MCP server · llms.txt · Markdown twin",
       "topics": [
         "landing-pages",
-        "inspiration"
+        "inspiration",
+        "footers"
       ],
       "verdict": "useful",
       "agent": [
-        "llms-txt"
+        "llms-txt",
+        "mcp"
       ],
       "pricing": "free",
-      "licence": "Free with no login, with a sponsor slot in the grid. The terms say screenshots and brands belong to their owners, the site owns its own layout, code and text, and scraping or reselling its content is not allowed",
+      "licence": "Free with no login, with a sponsor slot in the grid. The terms say screenshots and brands belong to their owners, the site owns its own layout, code and text, and scraping it or redistributing its content as your own product is not allowed",
       "licence_class": "proprietary-free",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-11-28",
       "status": "active",
       "related": [
         "saaspo",
@@ -12240,7 +12243,8 @@
       "topics": [
         "landing-pages",
         "inspiration",
-        "assets"
+        "assets",
+        "footers"
       ],
       "verdict": "useful",
       "agent": [],
@@ -15800,7 +15804,8 @@
       "topics": [
         "inspiration",
         "landing-pages",
-        "agents-and-prompts"
+        "agents-and-prompts",
+        "footers"
       ],
       "verdict": "very-useful",
       "agent": [
