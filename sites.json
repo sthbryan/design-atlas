@@ -7720,7 +7720,8 @@
       "topics": [
         "components",
         "landing-pages",
-        "agents-and-prompts"
+        "agents-and-prompts",
+        "error-pages"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -23353,7 +23354,8 @@
       "topics": [
         "components",
         "landing-pages",
-        "inspiration"
+        "inspiration",
+        "error-pages"
       ],
       "verdict": "very-useful",
       "agent": [

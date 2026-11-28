@@ -4,7 +4,7 @@ description: Large Figma and React design system with a clean component browser 
 url: https://www.untitledui.com/react
 type: component-library
 formats: Figma UI kit · React component library · MCP server · CLI
-topics: [components, landing-pages, inspiration]
+topics: [components, landing-pages, inspiration, error-pages]
 verdict: very-useful
 agent: [mcp, cli]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [shadcn-ui, radix, base-ui, figma]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [error-pages](../topics/error-pages.md)
 
 # Untitled UI
 
@@ -29,6 +29,7 @@ When you need a detailed, consistent component reference for a SaaS interface, o
 ## Most useful
 
 - **[React Buttons](https://www.untitledui.com/react/components/buttons)**: the component page places a left category tree beside a wide, lightly bordered preview. Its sample row compares destructive red, neutral outline and violet primary actions. The preview includes five sizes and primary, secondary, tertiary, link and destructive variants, as well as icon, loading and disabled states.
+- **[404 sections](https://www.untitledui.com/react/components/404-sections)**: 14 published error section templates at review, each with a preview and code, built on React Aria and Tailwind CSS. The individual pages label the free and open-source ones, and the paid PRO kit sits alongside them.
 - The React landing page keeps its typography and navigation unusually spare: a large black sans headline, pale dotted field and small violet call to action make the kit itself the focus.
 
 ## Using it with agents
