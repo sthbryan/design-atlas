@@ -4,7 +4,7 @@ description: Short recordings of individual website sections, filterable by 22 b
 url: https://sections.wtf
 type: gallery
 formats: inspiration gallery
-topics: [inspiration, landing-pages, cta, footers]
+topics: [inspiration, cta, footers, error-pages]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [supahero, cta-gallery, footer-design, navbar-gallery, 404s, curated-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [cta](../topics/cta.md), [footers](../topics/footers.md)
+[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [cta](../topics/cta.md), [footers](../topics/footers.md), [error-pages](../topics/error-pages.md)
 
 # Sections.wtf
 
@@ -34,6 +34,7 @@ Sections.wtf is a gallery of individual website sections rather than whole sites
 - Open a shot such as [Catalog - Hero](https://sections.wtf/shots/catalog-hero) or [Craft - Hero](https://sections.wtf/shots/craft-hero). The detail page links to the original domain, other captures from that site, and more shots of the same type.
 - Use those neighbors to compare different implementations of one block, then use the source link to open the current site and take a fresh screenshot at desktop or mobile width.
 - A Shuffle button for random browsing and a Submit link for suggestions.
+- The 404 type is worth opening on its own: 17 published error pages at review, from Figma, Flighty, Peerlist and Brightscout among others, each recorded from the live page rather than drawn as a concept
 
 ## Using it with agents
 

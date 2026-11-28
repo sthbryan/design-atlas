@@ -13,6 +13,7 @@ order: 6
 
 - [404s](../sites/404s.md) — a curated gallery of 404 pages, filterable by style, interaction and industry.
 - [404 Gallery](../sites/404-gallery.md) — ninety 404s captioned by industry, for when the error has to be about the product rather than about a style.
+- [Sections.wtf](../sites/sections-wtf.md) — 17 recorded 404s from live sites at review, filed under its own 404 block type, for when you want the shipped page rather than a polished shot.
 - [Checklist Design](../sites/checklist-design.md) — the shortest way to check that a 404 has a logo, a title, a reason and a way back.
 
 ## All sources
@@ -26,6 +27,7 @@ order: 6
 - [Empty States](../sites/empty-states.md) — About sixty shipped empty states, captioned by app and platform, on one static page with no filters or links.
 - [Flowbite](../sites/flowbite.md) — Large MIT Tailwind library with data-attribute JS, React/Svelte/Vue ports, Figma kit, open-source MCP and paid Pro blocks.
 - [HTTP Cats](../sites/http-cats.md) — An image per HTTP status code plus JSON with MDN's description; MIT code, photographs with no separate licence.
+- [Sections.wtf](../sites/sections-wtf.md) — Short recordings of individual website sections, filterable by 22 block types with source-site and same-site links.
 - [Untitled UI](../sites/untitled-ui.md) — Large Figma and React design system with a clean component browser and a clearly marked free subset alongside paid kits.
 <!-- atlas:sources:end -->
 

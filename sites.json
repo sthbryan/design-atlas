@@ -19071,9 +19071,9 @@
       "formats": "inspiration gallery",
       "topics": [
         "inspiration",
-        "landing-pages",
         "cta",
-        "footers"
+        "footers",
+        "error-pages"
       ],
       "verdict": "very-useful",
       "agent": [],

@@ -11,7 +11,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 
 ## Start here
 
-- [Sections.wtf](../sites/sections-wtf.md) — about 280 single landing-page sections recorded as video and filtered across 22 section types, for comparing one block at a time.
+- [Landingfolio](../sites/landingfolio.md) — pages filed by type (landing, pricing, about) with a section view beside them and an MCP that returns screenshots and source links, so a whole page and its parts come from one place.
 - [Curated](../sites/curated-design.md) — about 2,240 live sites filed by industry and by style, plus a 2,267-entry section library (mostly Pro).
 - [Details](../sites/details.md) — about 3,155 hand-tagged captures of heroes, loaders, page transitions and scroll effects, with a paid code Vault and MCP.
 - [Hallmark](../sites/hallmark.md) — an MIT agent skill that picks the page's structure before its styling, then runs 57 slop-test gates.
@@ -166,7 +166,6 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Screan](../sites/screan.md) — Free MIT browser studio that exports store screenshots for every size and language as one ZIP.
 - [Screen Movie](../sites/screen-movie.md) — A macOS recording and motion editor whose site shows cinematic ways to frame, zoom and animate product demos.
 - [Scrolltide](../sites/scrolltide.md) — Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.
-- [Sections.wtf](../sites/sections-wtf.md) — Short recordings of individual website sections, filterable by 22 block types with source-site and same-site links.
 - [SEESAW](../sites/seesaw.md) — About 860 hand-picked live sites, each tagged with its typefaces, plus a 630-font index.
 - [Sent](../sites/sent.md) — Developer-tool landing page for one SMS, WhatsApp and RCS API, with a cost estimator and a per-country rate sheet instead of plan cards.
 - [Sera UI](../sites/sera-ui.md) — About 90 MIT animated React and Tailwind components via shadcn registry URLs; now owned by Pimjo, repo quiet since February 2026.
