@@ -32,7 +32,7 @@ When you are working on one section and want many real versions side by side, or
 - **Mobile and OG views** for every entry, next to the desktop capture
 - **13 stack hubs** (Next.js, React, Tailwind CSS, Framer, Webflow, Vue, Nuxt, Astro, Svelte, Gatsby, Remix, WordPress, CSS-in-JS) and four style hubs (dark, light, colourful, minimal)
 - **Palette extraction** on each site page, handy for picking up a colour direction quickly
-- **Glossary** of 109 design terms, each with definition, anatomy, variants and crops from the catalogue
+- **Glossary** of 109 design terms at review, each with definition, anatomy, variants and crops from the catalogue
 - **Saved sites** stored in your browser, so no account is needed
 
 ## Using it with agents

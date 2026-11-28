@@ -11,8 +11,8 @@ Footer structure, density and content — the part of the page that quietly carr
 
 ## Start here
 
-- [Footer Design](../sites/footer-design.md) — "the only footer gallery on earth," filtered by style with an Editor's Choice flag.
-- [Best SaaS Web Designs](../sites/best-saas-web-designs.md) — 553 SaaS footers at review, each paired with the palette, fonts and stack it shipped with, so you compare implementations instead of guessing from a screenshot.
+- [Footer Design](../sites/footer-design.md) — the style-first pick: footers curated by look (typographic, illustrative, grid, animated, dark, large type) with an Editor's Choice flag, for when the visual direction is decided and you want to see it carried by the footer alone, one example at a time.
+- [Best SaaS Web Designs](../sites/best-saas-web-designs.md) — the comparison pick: 553 SaaS footers at review, each with the palette, fonts and stack it shipped with, for when you need several real implementations side by side and the metadata behind them.
 - [Checklist Design](../sites/checklist-design.md) — a 13-item footer checklist that catches the legal links, payment marks and trust badges galleries skip.
 
 ## All sources
