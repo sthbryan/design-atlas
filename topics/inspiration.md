@@ -152,6 +152,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Footer Design](../sites/footer-design.md) — Gallery dedicated to footers, filtered by style, with an Editor's Choice flag.
 - [Frameset](../sites/frameset.md) — Search film and advertising frames by text or image, then open individual references to study composition, colour and camera treatment.
 - [Framio](../sites/framio.md) — Full-page desktop and mobile captures of curated websites, with extracted palettes and filters for industry, style, colour and typeface.
+- [FWA](../sites/fwa.md) — Digital design awards showcase and archive of standout websites, apps and interactive projects since 2000.
 - [Gallereee](../sites/gallereee.md) — A portfolio gallery filterable by visual style, with individual records that link to the published sites.
 - [Genially](../sites/genially.md) — Interactive content tool whose template gallery is a taxonomy lesson, organised by output type, audience and named game format.
 - [Gil Huybrecht](../sites/gil-huybrecht.md) — Art director portfolio using a black canvas, dense project thumbnails and a compact service and recognition index.
@@ -174,6 +175,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Hidden Bar](../sites/hiddenbar.md) — Free MIT-licensed Mac app that hides menu bar icons behind an arrow, with ⌘-drag sorting and a second always-hidden zone.
 - [Higgsfield](../sites/higgsfield.md) — A dark, media-led creative-suite landing page with chartreuse controls, cinematic previews and a compact product navigation.
 - [Hover States](../sites/hover-states.md) — An archive of about 1,775 experimental sites since 2012, each with a short note on its interaction and credits.
+- [Hoverstate](../sites/hoverstate.md) — Curated gallery of real website and landing page designs, filterable by category, industry, style and technology.
 - [Httpster](../sites/httpster.md) — A large gallery of website captures with separate filters for visual styles and site types, linking each reference to its live source.
 - [Huemint](../sites/huemint.md) — Palette generator that previews generated colors in brand, website, gradient and illustration templates.
 - [IBM Design Language color](../sites/ibm-design-language-color.md) — IBM's color reference shows palette families, accepted gradients, UI themes, accessibility rules and examples in use.
@@ -250,6 +252,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Navbar Gallery](../sites/navbar-gallery.md) — Real examples of every major navbar pattern (sticky, mega menu, sidebar, tabs and more), plus a blog on when to use each.
 - [Neuform](../sites/neuform.md) — Remixable AI-generated landing pages with per-template design breakdowns and 71 copyable prompt skills.
 - [NextWell Lab](../sites/nextwell-lab.md) — A portfolio lab of browser experiments with deep-linked 3D, interaction, game, clock and Pomodoro scenes.
+- [Nicelydone](../sites/nicelydone.md) — Library of real SaaS screens, flows and components from 500+ apps, searchable by the words on screen.
 - [Nike Why Do It?](../sites/nike-why-do-it.md) — A 2025 Nike campaign page documents its film, athlete photography and cinematic newsroom presentation as a dated brand example.
 - [Nikhil Rajpurohit](../sites/nikhil-rajpurohit.md) — A quiet editorial portfolio with a narrow text column, understated theme switch, compact project links and expandable experience.
 - [Nous Portal](../sites/nous-portal.md) — A dark AI service portal with a fixed resource rail, editorial typography, model catalog and clear subscription comparisons.
