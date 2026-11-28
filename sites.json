@@ -2448,7 +2448,8 @@
       "topics": [
         "inspiration",
         "motion",
-        "landing-pages"
+        "landing-pages",
+        "error-pages"
       ],
       "verdict": "useful",
       "agent": [
@@ -2923,22 +2924,24 @@
       "slug": "best-saas-web-designs",
       "path": "sites/best-saas-web-designs.md",
       "title": "Best SaaS Web Designs",
-      "description": "Free, no-login catalogue of about 390 SaaS sites, each with desktop, mobile and OG captures, per-section crops, detected stack and a colour palette.",
+      "description": "Free, no-login catalogue of 553 SaaS sites with per-section crops, detected stack and palette, plus a free read-only MCP server.",
       "url": "https://bestsaaswebdesigns.com",
       "type": "gallery",
-      "formats": "inspiration gallery (screenshots, section crops) · llms.txt · Markdown twin",
+      "formats": "inspiration gallery (screenshots, section crops) · footer gallery · MCP server · llms.txt · Markdown twin",
       "topics": [
         "landing-pages",
-        "inspiration"
+        "inspiration",
+        "footers"
       ],
       "verdict": "useful",
       "agent": [
-        "llms-txt"
+        "llms-txt",
+        "mcp"
       ],
       "pricing": "free",
-      "licence": "Free with no login, with a sponsor slot in the grid. The terms say screenshots and brands belong to their owners, the site owns its own layout, code and text, and scraping or reselling its content is not allowed",
+      "licence": "Free with no login, with a sponsor slot in the grid. The terms say screenshots and brands belong to their owners, the site owns its own layout, code and text, and scraping it or redistributing its content as your own product is not allowed",
       "licence_class": "proprietary-free",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-11-28",
       "status": "active",
       "related": [
         "saaspo",
@@ -7631,20 +7634,21 @@
       "slug": "float-ui",
       "path": "sites/float-ui.md",
       "title": "Float UI",
-      "description": "About 200 free Tailwind sections in HTML, React, Vue and Svelte; custom no-redistribution licence despite the open-source label.",
+      "description": "Free Tailwind sections in HTML, React, Vue and Svelte, with five 404 pages; custom no-redistribution licence despite the open-source label.",
       "url": "https://floatui.com",
       "type": "component-library",
       "formats": "component library (copy-paste) · website templates",
       "topics": [
         "components",
-        "landing-pages"
+        "landing-pages",
+        "error-pages"
       ],
       "verdict": "niche",
       "agent": [],
       "pricing": "free",
       "licence": "free, funded by sponsors (sponsor slots from $29 a month). The site calls itself free and open source, but the repo `MarsX-dev/floatui` (about 3.6k stars) has no OSI licence. Its LICENSE.md is a custom end-product licence: commercial and client work is allowed, but you may not redistribute the components, build a website builder with them, or sell themes, templates or starter kits made from them",
       "licence_class": "source-available",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-11-28",
       "status": "active",
       "related": [
         "tailgrids",
@@ -7717,7 +7721,8 @@
       "topics": [
         "components",
         "landing-pages",
-        "agents-and-prompts"
+        "agents-and-prompts",
+        "error-pages"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -12240,7 +12245,8 @@
       "topics": [
         "landing-pages",
         "inspiration",
-        "assets"
+        "assets",
+        "footers"
       ],
       "verdict": "useful",
       "agent": [],
@@ -13812,14 +13818,15 @@
       "formats": "copy-paste Tailwind CSS component collection with a few free and paid templates",
       "topics": [
         "components",
-        "landing-pages"
+        "landing-pages",
+        "error-pages"
       ],
       "verdict": "useful",
       "agent": [],
-      "pricing": "free",
-      "licence": "components free under MIT (repo `merakiui/merakiui`, about 2.7k GitHub stars at review, copyright Khatab Wedaa); the templates page mixes free MIT templates with paid ones from $16 to $69, several of them Cruip products reached through an affiliate link",
+      "pricing": "freemium",
+      "licence": "components free under MIT (repo `merakiuilabs/merakiui`, about 2.7k GitHub stars at review, copyright Khatab Wedaa); the templates page mixes free MIT templates with paid ones from $16 to $69, several of them Cruip products reached through an affiliate link",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-11-28",
       "status": "active",
       "related": [
         "hyperui",
@@ -15800,7 +15807,8 @@
       "topics": [
         "inspiration",
         "landing-pages",
-        "agents-and-prompts"
+        "agents-and-prompts",
+        "footers"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -19065,9 +19073,9 @@
       "formats": "inspiration gallery",
       "topics": [
         "inspiration",
-        "landing-pages",
         "cta",
-        "footers"
+        "footers",
+        "error-pages"
       ],
       "verdict": "very-useful",
       "agent": [],
@@ -23348,7 +23356,8 @@
       "topics": [
         "components",
         "landing-pages",
-        "inspiration"
+        "inspiration",
+        "error-pages"
       ],
       "verdict": "very-useful",
       "agent": [

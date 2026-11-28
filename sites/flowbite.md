@@ -4,7 +4,7 @@ description: Large MIT Tailwind library with data-attribute JS, React/Svelte/Vue
 url: https://flowbite.com
 type: component-library
 formats: Tailwind CSS component library with a JS plugin, framework ports, Figma kit and paid Pro blocks
-topics: [components, landing-pages, agents-and-prompts]
+topics: [components, landing-pages, agents-and-prompts, error-pages]
 verdict: very-useful
 agent: [mcp, llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [typeui, preline, daisyui, meraki-ui, headless-ui]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md), [error-pages](../topics/error-pages.md)
 
 # Flowbite
 
@@ -30,7 +30,7 @@ Open it when a Tailwind project needs a wide, consistent set of ordinary compone
 
 - **Interactive components without a framework**: datepicker, modal, drawer, speed dial and clipboard via data attributes
 - **Framework ports** with matching markup for React, Svelte and Vue
-- **Blocks**: marketing, application and e-commerce sections (a free subset, most in Pro)
+- **Blocks**: marketing, application and e-commerce sections (a free subset, most in Pro), including three [404 page blocks](https://flowbite.com/blocks/marketing/404/) at review, of which only the default example shows its code outside Pro
 - **Figma design system** kept in parity with the coded components, according to the site
 - **Built-in RTL and dark mode** guidance in the docs
 

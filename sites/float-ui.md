@@ -1,26 +1,26 @@
 ---
 title: Float UI
-description: About 200 free Tailwind sections in HTML, React, Vue and Svelte; custom no-redistribution licence despite the open-source label.
+description: Free Tailwind sections in HTML, React, Vue and Svelte, with five 404 pages; custom no-redistribution licence despite the open-source label.
 url: https://floatui.com
 type: component-library
 formats: component library (copy-paste) · website templates
-topics: [components, landing-pages]
+topics: [components, landing-pages, error-pages]
 verdict: niche
 agent: []
 pricing: free
 licence: "free, funded by sponsors (sponsor slots from $29 a month). The site calls itself free and open source, but the repo `MarsX-dev/floatui` (about 3.6k stars) has no OSI licence. Its LICENSE.md is a custom end-product licence: commercial and client work is allowed, but you may not redistribute the components, build a website builder with them, or sell themes, templates or starter kits made from them"
 licence_class: source-available
-reviewed: 2026-09-25
+reviewed: 2026-11-28
 status: active
 related: [tailgrids, headless-ui, uiverse, blocks-so]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [error-pages](../topics/error-pages.md)
 
 # Float UI
 
 ## What it is
 
-Float UI is a free set of Tailwind CSS components and website templates from the MarsX team. It is split into Marketing UI and Application UI. The marketing side has banners, CTA, team, contact, footer, logo-grid, 404, hero, FAQ, feature, pricing, testimonial, stats and newsletter sections. The app side has inputs, tables, pagination, cards, alerts, steps, tabs, navbars, select menus, modals, avatars, authentication, sidebars, radio groups and context menus. The repo holds about 200 variants across 32 categories. Each one can be copied as HTML, React, Vue or Svelte, and interactive pieces use Radix (with its Vue and Svelte ports) or Alpine.js. Five Next.js templates (Mailgo, IO Academy, Starboard, Split and Blinder) are listed as free.
+Float UI is a free set of Tailwind CSS components and website templates from the MarsX team. It is split into Marketing UI and Application UI. The marketing side has banners, CTA, team, contact, footer, logo-grid, 404, hero, FAQ, feature, pricing, testimonial, stats and newsletter sections. The app side has inputs, tables, pagination, cards, alerts, steps, tabs, navbars, select menus, modals, avatars, authentication, sidebars, radio groups and context menus. The docs index lists 31 categories at review: 14 marketing and 17 application. Each one can be copied as HTML, React, Vue or Svelte, and interactive pieces use Radix (with its Vue and Svelte ports) or Alpine.js. Five Next.js templates (Mailgo, IO Academy, Starboard, Split and Blinder) are listed as free.
 
 ## When to open it
 
@@ -30,6 +30,7 @@ When you need a plain, conventional Tailwind section fast, and especially when t
 
 - **Hero and feature sections**: many straightforward layouts that work as a clean starting point.
 - **Pricing, FAQ and testimonial sections**: the usual SaaS page parts, already responsive.
+- **404 pages**: [five components](https://floatui.com/components/404-pages) at review (with a list of items, with a logo, centered with two links, with an image, and a plain one), each with copyable code.
 - **Application UI**: tables, sidebars, steps and auth forms for dashboards.
 - **Framework tabs**: the same component in four syntaxes, handy when porting between stacks.
 - **Templates**: free Next.js starters for a product, course or agency site.
