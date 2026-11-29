@@ -15953,9 +15953,9 @@
       "formats": "one-page website gallery · section archive · template directory · public MCP server · llms.txt",
       "topics": [
         "inspiration",
-        "landing-pages",
         "agents-and-prompts",
-        "footers"
+        "footers",
+        "navigation"
       ],
       "verdict": "very-useful",
       "agent": [

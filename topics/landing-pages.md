@@ -137,7 +137,6 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Ninna UI](../sites/ninna-ui.md) — MIT React library on npm with CSS-only oklch theme presets, Radix internals, 92 free blocks and a strong llms.txt import map.
 - [Notesnook](../sites/notesnook.md) — Note app page that argues privacy by building fake note cards, a publish dialog and a clipper, each labelled with its encrypted state.
 - [on.design](../sites/on-design.md) — Design community gallery and feed with debuts, collections, jobs and a hire page for designers.
-- [One Page Love](../sites/one-page-love.md) — One-page sites and section examples; filter by style and page type, or query its free MCP for screenshots and live references.
 - [One Switch](../sites/oneswitch.md) — Mac utility that puts hide-desktop, dark mode, keep-awake, screen saver and AirPods toggles on one panel, sold with a lifetime licence.
 - [OpnForm](../sites/opnform.md) — Open-source form builder with conversational and classic layouts, unlimited responses on the free plan, and a Docker route to self-hosting.
 - [Ossium](../sites/ossium.md) — Dark developer platform with a centered discovery hero, feature previews and a dashboard route for finding open-source contribution work.
