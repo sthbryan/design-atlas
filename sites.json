@@ -19132,6 +19132,32 @@
       ]
     },
     {
+      "slug": "search-engine-land",
+      "path": "sites/search-engine-land.md",
+      "title": "Search Engine Land",
+      "description": "An editorial article comparing 51 real 404 pages from brands, grouped by tone and vertical, with best-practice notes.",
+      "url": "https://searchengineland.com/404-pages-best-practices-examples-436618",
+      "type": "gallery",
+      "formats": "editorial article · 51 real 404 examples · grouped by tone (funny, formal) and vertical (SaaS, ecommerce) · best-practice notes",
+      "topics": [
+        "error-pages",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read; the screenshots belong to the brands shown and no reuse licence is stated.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "404s",
+        "404-gallery",
+        "checklist-design",
+        "empty-states"
+      ]
+    },
+    {
       "slug": "sectionmaster",
       "path": "sites/sectionmaster.md",
       "title": "sectionmaster",

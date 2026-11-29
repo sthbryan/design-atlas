@@ -311,6 +311,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [SceneAI](../sites/sceneai.md) — Curated landing-page prompts, animated backgrounds and gradients for studying expressive web sections and motion.
 - [ScreensDesign](../sites/screensdesign.md) — Study real app onboarding, paywalls and product flows through searchable screens, chaptered videos and app breakdowns.
 - [Scrolltide](../sites/scrolltide.md) — Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.
+- [Search Engine Land](../sites/search-engine-land.md) — An editorial article comparing 51 real 404 pages from brands, grouped by tone and vertical, with best-practice notes.
 - [sectionmaster](../sites/sectionmaster.md) — A curated gallery of real website footer sections, with an llms.txt for agents.
 - [Sections.wtf](../sites/sections-wtf.md) — Short recordings of individual website sections, filterable by 22 block types with source-site and same-site links.
 - [SEESAW](../sites/seesaw.md) — About 860 hand-picked live sites, each tagged with its typefaces, plus a 630-font index.
