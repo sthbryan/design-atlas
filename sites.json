@@ -23080,6 +23080,33 @@
       ]
     },
     {
+      "slug": "uisections",
+      "path": "sites/uisections.md",
+      "title": "UI Sections",
+      "description": "A gallery of 2,111 real website sections from 305 companies, including 194 footer sections with pattern statistics.",
+      "url": "https://uisections.com",
+      "type": "gallery",
+      "formats": "website section gallery · style and type filters · company pages · pattern statistics",
+      "topics": [
+        "footers",
+        "inspiration",
+        "components"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; no reuse licence for the captured sections is stated.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "lapa-ninja",
+        "unsection",
+        "sectionmaster",
+        "one-page-love"
+      ]
+    },
+    {
       "slug": "uisfx",
       "path": "sites/uisfx.md",
       "title": "UI SFX",
