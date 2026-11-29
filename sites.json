@@ -19535,8 +19535,9 @@
       "formats": "component registry (shadcn/ui) · blocks · templates · Figma kit",
       "topics": [
         "components",
-        "landing-pages",
-        "agents-and-prompts"
+        "agents-and-prompts",
+        "cta",
+        "footers"
       ],
       "verdict": "very-useful",
       "agent": [
