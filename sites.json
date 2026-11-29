@@ -474,9 +474,9 @@
       "formats": "curated website gallery · section and page library · font index · MCP server · Chrome extension",
       "topics": [
         "inspiration",
-        "landing-pages",
         "typography-and-styles",
-        "agents-and-prompts"
+        "agents-and-prompts",
+        "navigation"
       ],
       "verdict": "very-useful",
       "agent": [
