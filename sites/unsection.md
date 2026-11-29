@@ -4,7 +4,7 @@ description: A searchable gallery of real website sections, filterable by block 
 url: https://www.unsection.com
 type: gallery
 formats: website section gallery · style and type filters · templates
-topics: [inspiration, landing-pages, components, cta]
+topics: [inspiration, components, cta, navigation]
 verdict: very-useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [landingfolio, site-of-sites, 81-web, godly]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [components](../topics/components.md), [cta](../topics/cta.md)
+[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [cta](../topics/cta.md), [navigation](../topics/navigation.md)
 
 # Unsection
 

@@ -7702,8 +7702,9 @@
       "formats": "component library (copy-paste) · website templates",
       "topics": [
         "components",
-        "landing-pages",
-        "error-pages"
+        "error-pages",
+        "cta",
+        "navigation"
       ],
       "verdict": "niche",
       "agent": [],
@@ -13880,8 +13881,9 @@
       "formats": "copy-paste Tailwind CSS component collection with a few free and paid templates",
       "topics": [
         "components",
-        "landing-pages",
-        "error-pages"
+        "error-pages",
+        "cta",
+        "navigation"
       ],
       "verdict": "useful",
       "agent": [],
@@ -15630,7 +15632,8 @@
       "formats": "animated component registry (shadcn)",
       "topics": [
         "components",
-        "motion"
+        "motion",
+        "cta"
       ],
       "verdict": "niche",
       "agent": [
@@ -21648,8 +21651,9 @@
       "formats": "component library (React + Tailwind) · UI blocks · templates · Figma design system · CLI · MCP server",
       "topics": [
         "components",
-        "landing-pages",
-        "design-md"
+        "design-md",
+        "cta",
+        "navigation"
       ],
       "verdict": "useful",
       "agent": [
@@ -23339,9 +23343,9 @@
       "formats": "website section gallery · style and type filters · templates",
       "topics": [
         "inspiration",
-        "landing-pages",
         "components",
-        "cta"
+        "cta",
+        "navigation"
       ],
       "verdict": "very-useful",
       "agent": [],
