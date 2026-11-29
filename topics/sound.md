@@ -25,6 +25,7 @@ Interface sounds for the web: semantic cue sets, synthesis libraries, sound-enab
 - [audiocn](../sites/audiocn.md) — Twenty-three audio components and sixteen Web Audio hooks for React, copied into your project with the shadcn CLI.
 - [Chrome Music Lab](../sites/chrome-music-lab.md) — Google's hands-on music experiments, useful for studying playful grids, musical controls and sound-led visual interaction.
 - [Cuelume](../sites/cuelume.md) — Seventeen synthesised interaction cues wired by data attributes and bind(), with a full agents.md guide.
+- [DailySounds](../sites/dailysounds.md) — A daily-published free sound library with 76 UI and game sounds, downloadable as MP3, WAV or OGG.
 - [Freesound](../sites/freesound.md) — 738,000+ Creative Commons sounds with a v2 API, per-file licences and Gen AI opt-out preferences; downloads need an account.
 - [Howler.js](../sites/howlerjs.md) — Small Web Audio playback library with HTML5 fallback, sprites and spatial audio, under MIT.
 - [Kenney](../sites/kenney.md) — Free CC0 game assets: thousands of 2D, 3D, UI, audio and texture packs, including interface sounds.

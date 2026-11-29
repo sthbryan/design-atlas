@@ -5048,6 +5048,33 @@
       ]
     },
     {
+      "slug": "dailysounds",
+      "path": "sites/dailysounds.md",
+      "title": "DailySounds",
+      "description": "A daily-published free sound library with 76 UI and game sounds, downloadable as MP3, WAV or OGG.",
+      "url": "https://dailysounds.org",
+      "type": "sound-library",
+      "formats": "sound library · daily uploads · MP3, WAV, OGG · ZIP kits · paid mastered packs",
+      "topics": [
+        "sound",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "The 76 UI and game sounds on the category page are free for personal and commercial projects with no credit required, downloadable as MP3, WAV or OGG; trimmed and mastered 24-bit WAVs sit behind paid sound packs.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "soundcn",
+        "uisfx",
+        "freesound",
+        "kenney",
+        "audiocn"
+      ]
+    },
+    {
       "slug": "daisyui",
       "path": "sites/daisyui.md",
       "title": "daisyUI",
