@@ -17,6 +17,7 @@ Navbars, menus and wayfinding patterns — how to structure the thing every page
 ## All sources
 
 <!-- atlas:sources:start -->
+- [Design System Gallery](../sites/design-system-gallery.md) — Reference that compares how public design systems build the same component, with navigation at 64 examples.
 - [Droppy Code](../sites/droppy-code.md) — A native Mac coding-agent app presented through detailed interface walkthroughs and a Liquid Glass visual system.
 - [Hover States](../sites/hover-states.md) — An archive of about 1,775 experimental sites since 2012, each with a short note on its interaction and credits.
 - [Kando](../sites/kando.md) — Cross-platform pie menu whose page argues for radial selection, gesture memory and a dedicated menu per application.

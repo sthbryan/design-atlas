@@ -2274,6 +2274,40 @@
       ]
     },
     {
+      "slug": "audiobits",
+      "path": "sites/audiobits.md",
+      "title": "AudioBits",
+      "description": "Procedural blend of Web Audio synthesis and catalog sounds installed as editable source, with an agent skill.",
+      "url": "https://www.audiobits.dev/",
+      "type": "sound-library",
+      "formats": "sound library · JS library · shadcn registry · agent skill",
+      "topics": [
+        "sound",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "registry",
+        "skill",
+        "mcp"
+      ],
+      "pricing": "free",
+      "licence": "Free / repository MIT; catalog source you copy is 0BSD. The npm runtime is separate from the copied recipes, so you can inspect both.",
+      "licence_class": "mixed",
+      "licences": {
+        "code": "open-source-permissive",
+        "assets": "public-domain"
+      },
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "uisfx",
+        "soundcn",
+        "sensory-ui",
+        "web-kits-audio"
+      ]
+    },
+    {
       "slug": "audiocn",
       "path": "sites/audiocn.md",
       "title": "audiocn",
@@ -5732,6 +5766,34 @@
         "inclusive-components",
         "astryx",
         "shadcn-ui"
+      ]
+    },
+    {
+      "slug": "design-system-gallery",
+      "path": "sites/design-system-gallery.md",
+      "title": "Design System Gallery",
+      "description": "Reference that compares how public design systems build the same component, with navigation at 64 examples.",
+      "url": "https://designsystem.gallery/",
+      "type": "gallery",
+      "formats": "design system gallery · component examples · AI skills",
+      "topics": [
+        "navigation",
+        "components",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Not stated (free to browse; it curates examples from other design systems rather than licensing them)",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "component-gallery",
+        "navbar-gallery",
+        "navbar-design"
       ]
     },
     {
@@ -15102,6 +15164,35 @@
       ]
     },
     {
+      "slug": "nexus-ui",
+      "path": "sites/nexus-ui.md",
+      "title": "Nexus UI",
+      "description": "UI sound effects for React and Next.js with a Mac-style preset, registry install and MCP server.",
+      "url": "https://www.nexus-ui.com/sounds",
+      "type": "sound-library",
+      "formats": "sound library · shadcn registry · MCP server",
+      "topics": [
+        "sound",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "registry",
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Freemium / the core sound library is free for personal and commercial projects via the shadcn CLI; the Pro set unlocks 48 additional sounds and the full plan.",
+      "licence_class": "mixed",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "uisfx",
+        "soundcn",
+        "audiobits",
+        "sensory-ui"
+      ]
+    },
+    {
       "slug": "nexvyn-ui",
       "path": "sites/nexvyn-ui.md",
       "title": "Nexvyn UI",
@@ -18621,7 +18712,8 @@
       "formats": "inspiration gallery (screenshots)",
       "topics": [
         "landing-pages",
-        "inspiration"
+        "inspiration",
+        "cta"
       ],
       "verdict": "useful",
       "agent": [],
@@ -21973,6 +22065,31 @@
       ]
     },
     {
+      "slug": "tiks",
+      "path": "sites/tiks.md",
+      "title": "tiks",
+      "description": "Procedural UI sounds for the web with zero audio files, four themes and framework adapters.",
+      "url": "https://rexa-developer.github.io/tiks",
+      "type": "js-library",
+      "formats": "JS library · Web Audio synthesis",
+      "topics": [
+        "sound"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free / MIT licence stated in the repository and on the site.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "uisfx",
+        "cuelume",
+        "audiobits",
+        "howlerjs"
+      ]
+    },
+    {
       "slug": "tilda",
       "path": "sites/tilda.md",
       "title": "Tilda",
@@ -23223,7 +23340,8 @@
       "topics": [
         "inspiration",
         "landing-pages",
-        "components"
+        "components",
+        "cta"
       ],
       "verdict": "very-useful",
       "agent": [],
