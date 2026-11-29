@@ -23,6 +23,7 @@ Interface sounds for the web: semantic cue sets, synthesis libraries, sound-enab
 - [@web-kits/audio](../sites/web-kits-audio.md) — Declarative Web Audio synthesis with JSON sound patches, a CLI, llms.txt and a create-sound agent skill.
 - [AudioBits](../sites/audiobits.md) — Procedural blend of Web Audio synthesis and catalog sounds installed as editable source, with an agent skill.
 - [audiocn](../sites/audiocn.md) — Twenty-three audio components and sixteen Web Audio hooks for React, copied into your project with the shadcn CLI.
+- [Button Sounds](../sites/button-sounds.md) — A free collection of 50+ multi-sampled button sounds with an npm package and React bindings.
 - [Chrome Music Lab](../sites/chrome-music-lab.md) — Google's hands-on music experiments, useful for studying playful grids, musical controls and sound-led visual interaction.
 - [Cuelume](../sites/cuelume.md) — Seventeen synthesised interaction cues wired by data attributes and bind(), with a full agents.md guide.
 - [DailySounds](../sites/dailysounds.md) — A daily-published free sound library with 76 UI and game sounds, downloadable as MP3, WAV or OGG.

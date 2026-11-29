@@ -3617,6 +3617,32 @@
       ]
     },
     {
+      "slug": "button-sounds",
+      "path": "sites/button-sounds.md",
+      "title": "Button Sounds",
+      "description": "A free collection of 50+ multi-sampled button sounds with an npm package and React bindings.",
+      "url": "https://buttons.joshwcomeau.com",
+      "type": "sound-library",
+      "formats": "sound library · npm package · React hooks · MP3 and WAV",
+      "topics": [
+        "sound",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use as an npm package and audio assets; no reuse licence text was visible in this review.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "soundcn",
+        "uisfx",
+        "howlerjs",
+        "dailysounds"
+      ]
+    },
+    {
       "slug": "canvas-ui-qwen-demo",
       "path": "sites/canvas-ui-qwen-demo.md",
       "title": "Canvas UI Qwen Demo",
