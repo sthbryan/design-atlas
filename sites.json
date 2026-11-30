@@ -474,9 +474,9 @@
       "formats": "curated website gallery · section and page library · font index · MCP server · Chrome extension",
       "topics": [
         "inspiration",
-        "landing-pages",
         "typography-and-styles",
-        "agents-and-prompts"
+        "agents-and-prompts",
+        "navigation"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -2274,6 +2274,40 @@
       ]
     },
     {
+      "slug": "audiobits",
+      "path": "sites/audiobits.md",
+      "title": "AudioBits",
+      "description": "Procedural blend of Web Audio synthesis and catalog sounds installed as editable source, with an agent skill.",
+      "url": "https://www.audiobits.dev/",
+      "type": "sound-library",
+      "formats": "sound library · JS library · shadcn registry · agent skill",
+      "topics": [
+        "sound",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "registry",
+        "skill",
+        "mcp"
+      ],
+      "pricing": "free",
+      "licence": "Free / repository MIT; catalog source you copy is 0BSD. The npm runtime is separate from the copied recipes, so you can inspect both.",
+      "licence_class": "mixed",
+      "licences": {
+        "code": "open-source-permissive",
+        "assets": "public-domain"
+      },
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "uisfx",
+        "soundcn",
+        "sensory-ui",
+        "web-kits-audio"
+      ]
+    },
+    {
       "slug": "audiocn",
       "path": "sites/audiocn.md",
       "title": "audiocn",
@@ -3580,6 +3614,32 @@
       "related": [
         "typographic-posters",
         "hover-states"
+      ]
+    },
+    {
+      "slug": "button-sounds",
+      "path": "sites/button-sounds.md",
+      "title": "Button Sounds",
+      "description": "A free collection of 50+ multi-sampled button sounds with an npm package and React bindings.",
+      "url": "https://buttons.joshwcomeau.com",
+      "type": "sound-library",
+      "formats": "sound library · npm package · React hooks · MP3 and WAV",
+      "topics": [
+        "sound",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use as an npm package and audio assets; no reuse licence text was visible in this review.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "soundcn",
+        "uisfx",
+        "howlerjs",
+        "dailysounds"
       ]
     },
     {
@@ -5014,6 +5074,33 @@
       ]
     },
     {
+      "slug": "dailysounds",
+      "path": "sites/dailysounds.md",
+      "title": "DailySounds",
+      "description": "A daily-published free sound library with 76 UI and game sounds, downloadable as MP3, WAV or OGG.",
+      "url": "https://dailysounds.org",
+      "type": "sound-library",
+      "formats": "sound library · daily uploads · MP3, WAV, OGG · ZIP kits · paid mastered packs",
+      "topics": [
+        "sound",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "The 76 UI and game sounds on the category page are free for personal and commercial projects with no credit required, downloadable as MP3, WAV or OGG; trimmed and mastered 24-bit WAVs sit behind paid sound packs.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "soundcn",
+        "uisfx",
+        "freesound",
+        "kenney",
+        "audiocn"
+      ]
+    },
+    {
       "slug": "daisyui",
       "path": "sites/daisyui.md",
       "title": "daisyUI",
@@ -5732,6 +5819,34 @@
         "inclusive-components",
         "astryx",
         "shadcn-ui"
+      ]
+    },
+    {
+      "slug": "design-system-gallery",
+      "path": "sites/design-system-gallery.md",
+      "title": "Design System Gallery",
+      "description": "Reference that compares how public design systems build the same component, with navigation at 64 examples.",
+      "url": "https://designsystem.gallery/",
+      "type": "gallery",
+      "formats": "design system gallery · component examples · AI skills",
+      "topics": [
+        "navigation",
+        "components",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Not stated (free to browse; it curates examples from other design systems rather than licensing them)",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "component-gallery",
+        "navbar-gallery",
+        "navbar-design"
       ]
     },
     {
@@ -7640,8 +7755,9 @@
       "formats": "component library (copy-paste) · website templates",
       "topics": [
         "components",
-        "landing-pages",
-        "error-pages"
+        "error-pages",
+        "cta",
+        "navigation"
       ],
       "verdict": "niche",
       "agent": [],
@@ -13818,8 +13934,9 @@
       "formats": "copy-paste Tailwind CSS component collection with a few free and paid templates",
       "topics": [
         "components",
-        "landing-pages",
-        "error-pages"
+        "error-pages",
+        "cta",
+        "navigation"
       ],
       "verdict": "useful",
       "agent": [],
@@ -15102,6 +15219,35 @@
       ]
     },
     {
+      "slug": "nexus-ui",
+      "path": "sites/nexus-ui.md",
+      "title": "Nexus UI",
+      "description": "UI sound effects for React and Next.js with a Mac-style preset, registry install and MCP server.",
+      "url": "https://www.nexus-ui.com/sounds",
+      "type": "sound-library",
+      "formats": "sound library · shadcn registry · MCP server",
+      "topics": [
+        "sound",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "registry",
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Freemium / the core sound library is free for personal and commercial projects via the shadcn CLI; the Pro set unlocks 48 additional sounds and the full plan.",
+      "licence_class": "mixed",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "uisfx",
+        "soundcn",
+        "audiobits",
+        "sensory-ui"
+      ]
+    },
+    {
       "slug": "nexvyn-ui",
       "path": "sites/nexvyn-ui.md",
       "title": "Nexvyn UI",
@@ -15539,7 +15685,8 @@
       "formats": "animated component registry (shadcn)",
       "topics": [
         "components",
-        "motion"
+        "motion",
+        "cta"
       ],
       "verdict": "niche",
       "agent": [
@@ -15806,9 +15953,9 @@
       "formats": "one-page website gallery · section archive · template directory · public MCP server · llms.txt",
       "topics": [
         "inspiration",
-        "landing-pages",
         "agents-and-prompts",
-        "footers"
+        "footers",
+        "navigation"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -18621,7 +18768,8 @@
       "formats": "inspiration gallery (screenshots)",
       "topics": [
         "landing-pages",
-        "inspiration"
+        "inspiration",
+        "cta"
       ],
       "verdict": "useful",
       "agent": [],
@@ -19037,6 +19185,32 @@
       ]
     },
     {
+      "slug": "search-engine-land",
+      "path": "sites/search-engine-land.md",
+      "title": "Search Engine Land",
+      "description": "An editorial article comparing 51 real 404 pages from brands, grouped by tone and vertical, with best-practice notes.",
+      "url": "https://searchengineland.com/404-pages-best-practices-examples-436618",
+      "type": "gallery",
+      "formats": "editorial article · 51 real 404 examples · grouped by tone (funny, formal) and vertical (SaaS, ecommerce) · best-practice notes",
+      "topics": [
+        "error-pages",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read; the screenshots belong to the brands shown and no reuse licence is stated.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "404s",
+        "404-gallery",
+        "checklist-design",
+        "empty-states"
+      ]
+    },
+    {
       "slug": "sectionmaster",
       "path": "sites/sectionmaster.md",
       "title": "sectionmaster",
@@ -19440,8 +19614,9 @@
       "formats": "component registry (shadcn/ui) · blocks · templates · Figma kit",
       "topics": [
         "components",
-        "landing-pages",
-        "agents-and-prompts"
+        "agents-and-prompts",
+        "cta",
+        "footers"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -21556,8 +21731,9 @@
       "formats": "component library (React + Tailwind) · UI blocks · templates · Figma design system · CLI · MCP server",
       "topics": [
         "components",
-        "landing-pages",
-        "design-md"
+        "design-md",
+        "cta",
+        "navigation"
       ],
       "verdict": "useful",
       "agent": [
@@ -21970,6 +22146,31 @@
         "book-of-shaders",
         "paper-shaders",
         "compute-toys"
+      ]
+    },
+    {
+      "slug": "tiks",
+      "path": "sites/tiks.md",
+      "title": "tiks",
+      "description": "Procedural UI sounds for the web with zero audio files, four themes and framework adapters.",
+      "url": "https://rexa-developer.github.io/tiks",
+      "type": "js-library",
+      "formats": "JS library · Web Audio synthesis",
+      "topics": [
+        "sound"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free / MIT licence stated in the repository and on the site.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "uisfx",
+        "cuelume",
+        "audiobits",
+        "howlerjs"
       ]
     },
     {
@@ -22958,6 +23159,33 @@
       ]
     },
     {
+      "slug": "uisections",
+      "path": "sites/uisections.md",
+      "title": "UI Sections",
+      "description": "A gallery of 2,111 real website sections from 305 companies, including 194 footer sections with pattern statistics.",
+      "url": "https://uisections.com",
+      "type": "gallery",
+      "formats": "website section gallery · style and type filters · company pages · pattern statistics",
+      "topics": [
+        "footers",
+        "inspiration",
+        "components"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; no reuse licence for the captured sections is stated.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-29",
+      "status": "active",
+      "related": [
+        "lapa-ninja",
+        "unsection",
+        "sectionmaster",
+        "one-page-love"
+      ]
+    },
+    {
       "slug": "uisfx",
       "path": "sites/uisfx.md",
       "title": "UI SFX",
@@ -23222,8 +23450,9 @@
       "formats": "website section gallery · style and type filters · templates",
       "topics": [
         "inspiration",
-        "landing-pages",
-        "components"
+        "components",
+        "cta",
+        "navigation"
       ],
       "verdict": "very-useful",
       "agent": [],

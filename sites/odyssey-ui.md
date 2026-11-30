@@ -4,7 +4,7 @@ description: Animated primitives, AI chat parts and pricing blocks built on Anim
 url: https://www.odysseyui.com
 type: component-registry
 formats: animated component registry (shadcn)
-topics: [components, motion]
+topics: [components, motion, cta]
 verdict: niche
 agent: [llms-txt, registry]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [animate-ui, shadcn-ui, radix, base-ui, headless-ui, prompt-kit]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md), [cta](../topics/cta.md)
 
 # Odyssey UI
 

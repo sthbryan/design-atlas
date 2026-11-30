@@ -4,7 +4,7 @@ description: A searchable gallery of real website sections, filterable by block 
 url: https://www.unsection.com
 type: gallery
 formats: website section gallery · style and type filters · templates
-topics: [inspiration, landing-pages, components]
+topics: [inspiration, components, cta, navigation]
 verdict: very-useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [landingfolio, site-of-sites, 81-web, godly]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [components](../topics/components.md)
+[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [cta](../topics/cta.md), [navigation](../topics/navigation.md)
 
 # Unsection
 
@@ -28,7 +28,7 @@ Use it when a page needs a specific section and you want to compare real impleme
 
 ## Most useful
 
-- **Section types**: the left category list links to stable routes such as [Hero](https://www.unsection.com/category/hero-section-design), [Feature](https://www.unsection.com/category/feature-section-design), [Pricing](https://www.unsection.com/category/pricing-section-design) and [Navbar](https://www.unsection.com/category/navbar-design).
+- **Section types**: the left category list links to stable routes such as [Hero](https://www.unsection.com/category/hero-section-design), [Feature](https://www.unsection.com/category/feature-section-design), [Pricing](https://www.unsection.com/category/pricing-section-design), [Navbar](https://www.unsection.com/category/navbar-design) and [CTA](https://www.unsection.com/category/cta-section-design), which lists 498 plus CTA sections at review with free-trial, outreach and waitlist variants.
 - **Style and type filters**: use the homepage's Style and Type controls to narrow captures by visual treatment and the kind of product or industry.
 - **Individual records**: open a card such as [CoFounder Agent Tools Feature Section](https://www.unsection.com/section/cofounder-agent-tools-feature-section). Its large capture makes the layout, type scale, palette and image treatment easy to study; Visit leads to the featured source site.
 - **Search**: the search field helps locate names or content visible in the section captures. The homepage also announces text search inside screenshots.

@@ -4,7 +4,7 @@ description: 2,000+ paid shadcn marketing and app blocks in Radix, Base UI and R
 url: https://www.shadcnblocks.com
 type: component-registry
 formats: component registry (shadcn/ui) · blocks · templates · Figma kit
-topics: [components, landing-pages, agents-and-prompts]
+topics: [components, agents-and-prompts, cta, footers]
 verdict: very-useful
 agent: [registry]
 pricing: freemium
@@ -14,13 +14,13 @@ reviewed: 2026-09-25
 status: active
 related: [shadcn-ui, kibo-ui, shadcn-studio, blocks-so, shoogle, 21st-dev]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md), [cta](../topics/cta.md), [footers](../topics/footers.md)
 
 # shadcnblocks
 
 ## What it is
 
-shadcnblocks is a commercial library of page sections and components for shadcn/ui and Tailwind, run by Rob Austin (@ausrobdev) since 2023. At review the header counted 2,028 blocks, 2,104 components, 49 pages, 20 templates (about $79 each on their own) and 14 themes. Hero (285) and feature (313) blocks are the biggest groups. There are also pricing, bento, testimonial, about, contact, integration and e-commerce sections, and app pieces such as data tables, chart groups, dashboards and application shells. Every block is published in three builds: Radix UI, Base UI and React Aria (the React Aria one is in beta). The shadcn CLI picks the build from the style in your `components.json`. The same organisation now hosts Kibo UI, and a Vue port lives on a separate site.
+shadcnblocks is a commercial library of page sections and components for shadcn/ui and Tailwind, run by Rob Austin (@ausrobdev) since 2023. At review the header counted 2,028 blocks, 2,104 components, 49 pages, 20 templates (about $79 each on their own) and 14 themes. Hero (285) and feature (313) blocks are the biggest groups. The catalogue also counts 57 CTA blocks and 45 footer blocks at review. There are also pricing, bento, testimonial, about, contact, integration and e-commerce sections, and app pieces such as data tables, chart groups, dashboards and application shells. Every block is published in three builds: Radix UI, Base UI and React Aria (the React Aria one is in beta). The shadcn CLI picks the build from the style in your `components.json`. The same organisation now hosts Kibo UI, and a Vue port lives on a separate site.
 
 ## When to open it
 

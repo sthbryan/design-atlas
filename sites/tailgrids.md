@@ -4,7 +4,7 @@ description: React and Tailwind library with blocks, Figma system, CLI, MCP serv
 url: https://tailgrids.com
 type: component-library
 formats: component library (React + Tailwind) · UI blocks · templates · Figma design system · CLI · MCP server
-topics: [components, landing-pages, design-md]
+topics: [components, design-md, cta, navigation]
 verdict: useful
 agent: [mcp, llms-txt, cli, registry]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [float-ui, shadcn-ui, shadcnblocks, kibo-ui, tailark]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [design-md](../topics/design-md.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [design-md](../topics/design-md.md), [cta](../topics/cta.md), [navigation](../topics/navigation.md)
 
 # TailGrids
 
