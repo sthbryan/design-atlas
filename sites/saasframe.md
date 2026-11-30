@@ -4,7 +4,7 @@ description: SaaS marketing pages, product screens, flows and emails tagged by p
 url: https://www.saasframe.io
 type: gallery
 formats: inspiration gallery (screenshots, flows) · Figma file downloads
-topics: [landing-pages, ux-patterns, inspiration]
+topics: [landing-pages, ux-patterns, error-pages, inspiration]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [saaspo, mobbin, best-saas-web-designs, land-book, sections-wtf]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md), [error-pages](../topics/error-pages.md), [inspiration](../topics/inspiration.md)
 
 # SaaSFrame
 
@@ -34,6 +34,7 @@ When one project spans a landing page and the product behind it, for example a p
 - **Pattern index**: roughly 120 UI patterns, including AI chat, AI generation state, prompt input, citations and multi-factor authentication
 - **Flows** that put screens in journey order, **version comparisons** of redesigned pages, and a search over the text inside screenshots (Pro)
 - **Figma files** of website pages and mobile versions (Pro)
+- **404 pages**: the `👽 404 Page` category held 61 real SaaS 404 screens at review, from Clerk, Neon and Deepgram to Spendesk and Acquire, each with a note on what the screen does and a written guide on what a 404 should say before it jokes
 
 ## Using it with agents
 

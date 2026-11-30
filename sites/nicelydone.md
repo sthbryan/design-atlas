@@ -4,7 +4,7 @@ description: Library of real SaaS screens, flows and components from 500+ apps, 
 url: https://nicelydone.club
 type: gallery
 formats: screen library · user flows · UI components · MCP server · Figma export
-topics: [inspiration, ux-patterns, agents-and-prompts]
+topics: [inspiration, ux-patterns, agents-and-prompts, error-pages]
 verdict: very-useful
 agent: [mcp, llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [mobbin, refero]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md), [error-pages](../topics/error-pages.md)
 
 # Nicelydone
 
@@ -32,6 +32,8 @@ When a specific product screen is the question: onboarding, settings, billing, e
 - Complete multi-screen user flows, not isolated shots
 - UI components in context, so a pattern shows inside a real layout
 - Copy a reference into Figma
+- **404 pages**: a dedicated 404 collection whose count label read "387+ examples" at review, with screens from Bud, Polar, Magnific, Axiom and Extend, each annotated with what recovery route it offers
+- A note on each 404 screen: some route home, some offer search and full site navigation, and some deliberately offer nothing, which is the comparison worth having
 
 ## Using it with agents
 
