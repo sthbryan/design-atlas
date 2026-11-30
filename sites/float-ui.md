@@ -4,7 +4,7 @@ description: Free Tailwind sections in HTML, React, Vue and Svelte, with five 40
 url: https://floatui.com
 type: component-library
 formats: component library (copy-paste) · website templates
-topics: [components, landing-pages, error-pages]
+topics: [components, error-pages, cta, navigation]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [tailgrids, headless-ui, uiverse, blocks-so]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [error-pages](../topics/error-pages.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [error-pages](../topics/error-pages.md), [cta](../topics/cta.md), [navigation](../topics/navigation.md)
 
 # Float UI
 
