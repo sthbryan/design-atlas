@@ -8029,6 +8029,35 @@
       ]
     },
     {
+      "slug": "foley",
+      "path": "sites/foley.md",
+      "title": "Foley",
+      "description": "28 UI sound cues in 7 families, synthesized live with Web Audio, MIT licensed, with an agents.md and no audio files.",
+      "url": "https://usefoley.dev",
+      "type": "sound-library",
+      "formats": "JavaScript sound library · ES module · React and Vue bindings · agents.md",
+      "topics": [
+        "sound",
+        "motion"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "cli",
+        "prompts"
+      ],
+      "pricing": "free",
+      "licence": "MIT licensed at review (the project says \"foley · MIT licensed\" and points at its GitHub and npm package). Cues are generated at play time rather than shipped as audio, so there is no sample licence to clear.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "sfxmint",
+        "uisfx",
+        "sensory-ui",
+        "tonejs"
+      ]
+    },
+    {
       "slug": "folios-gallery",
       "path": "sites/folios-gallery.md",
       "title": "Folios.Gallery",
@@ -11501,6 +11530,32 @@
         "mcpcn",
         "desengs",
         "designeng-tools"
+      ]
+    },
+    {
+      "slug": "itmeo",
+      "path": "sites/itmeo.md",
+      "title": "Itmeo",
+      "description": "180 free UI sounds packed as 105 clicks, 25 actions, 25 completes and 25 cancels in WAV, free for commercial use.",
+      "url": "https://itmeo.com/resources/uisounds",
+      "type": "sound-library",
+      "formats": "sound pack · WAV files · SoundCloud previews",
+      "topics": [
+        "sound",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free for personal and commercial use at review, with the page stating the pack is royalty-free for both. Download needs a free account. The page states no attribution requirement.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "mixkit-sound-effects",
+        "kenney",
+        "soundcn",
+        "dailysounds"
       ]
     },
     {
@@ -19580,6 +19635,36 @@
         "railway",
         "awwwards",
         "best-saas-web-designs"
+      ]
+    },
+    {
+      "slug": "sfxmint",
+      "path": "sites/sfxmint.md",
+      "title": "SFXMint",
+      "description": "CC0 UI sound packs with 61 sounds in 8 groups, hotlinkable MP3s, a JSON API and an MCP server for agents.",
+      "url": "https://sfxmint.com/sets/ui-soft",
+      "type": "sound-library",
+      "formats": "sound library · hotlinkable MP3 files · JSON API · MCP server · llms.txt",
+      "topics": [
+        "sound",
+        "assets"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "mcp",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "CC0 1.0 at review. Every sound is dedicated to the public domain, free for commercial use, with no attribution required and hotlinking welcome. Single files need no signup; a whole-set download takes a free account's API key.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "uisfx",
+        "freesound",
+        "soundcn",
+        "kenney"
       ]
     },
     {
