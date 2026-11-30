@@ -15346,7 +15346,8 @@
       "topics": [
         "inspiration",
         "ux-patterns",
-        "agents-and-prompts"
+        "agents-and-prompts",
+        "error-pages"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -18799,6 +18800,7 @@
       "topics": [
         "landing-pages",
         "ux-patterns",
+        "error-pages",
         "inspiration"
       ],
       "verdict": "useful",
