@@ -4392,6 +4392,7 @@
       "formats": "component library · documentation",
       "topics": [
         "components",
+        "navigation",
         "documentation"
       ],
       "verdict": "very-useful",
@@ -6342,6 +6343,61 @@
       ]
     },
     {
+      "slug": "devdesignlibrary",
+      "path": "sites/devdesignlibrary.md",
+      "title": "Dev Libraries",
+      "description": "Index of 1,407 navigation components from 92 open-source UI libraries, each with its licence and install command.",
+      "url": "https://devdesignlibrary.com/components/navigation",
+      "type": "component-registry",
+      "formats": "component index · live previews · install commands",
+      "topics": [
+        "navigation",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse. Each entry names the licence of the library it was indexed from, so the licence is per component rather than per site, and the index states no licence of its own at review.",
+      "licence_class": "mixed",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "navbar-gallery",
+        "21st-dev",
+        "ui-patterns",
+        "shadcn-ui"
+      ]
+    },
+    {
+      "slug": "devdojo",
+      "path": "sites/devdojo.md",
+      "title": "DevDojo",
+      "description": "Inspiration library of 3,960 real website sections with a public JSON API, plus fonts and design styles.",
+      "url": "https://devdojo.com/inspiration",
+      "type": "gallery",
+      "formats": "section gallery · JSON API · font and style inspiration",
+      "topics": [
+        "footers",
+        "navigation",
+        "inspiration"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Not stated for the section crops. The gallery is free to browse, its JSON endpoints answer without a key, and every section belongs to the product site it was cut from at review.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "uisections",
+        "sectionmaster",
+        "best-saas-web-designs",
+        "footer-design"
+      ]
+    },
+    {
       "slug": "devicon",
       "path": "sites/devicon.md",
       "title": "Devicon",
@@ -7970,6 +8026,35 @@
         "preline",
         "flowbite",
         "shadcn-ui"
+      ]
+    },
+    {
+      "slug": "foley",
+      "path": "sites/foley.md",
+      "title": "Foley",
+      "description": "28 UI sound cues in 7 families, synthesized live with Web Audio, MIT licensed, with an agents.md and no audio files.",
+      "url": "https://usefoley.dev",
+      "type": "sound-library",
+      "formats": "JavaScript sound library · ES module · React and Vue bindings · agents.md",
+      "topics": [
+        "sound",
+        "motion"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "cli",
+        "prompts"
+      ],
+      "pricing": "free",
+      "licence": "MIT licensed at review (the project says \"foley · MIT licensed\" and points at its GitHub and npm package). Cues are generated at play time rather than shipped as audio, so there is no sample licence to clear.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "sfxmint",
+        "uisfx",
+        "sensory-ui",
+        "tonejs"
       ]
     },
     {
@@ -11448,6 +11533,32 @@
       ]
     },
     {
+      "slug": "itmeo",
+      "path": "sites/itmeo.md",
+      "title": "Itmeo",
+      "description": "180 free UI sounds packed as 105 clicks, 25 actions, 25 completes and 25 cancels in WAV, free for commercial use.",
+      "url": "https://itmeo.com/resources/uisounds",
+      "type": "sound-library",
+      "formats": "sound pack · WAV files · SoundCloud previews",
+      "topics": [
+        "sound",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free for personal and commercial use at review, with the page stating the pack is royalty-free for both. Download needs a free account. The page states no attribution requirement.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "mixkit-sound-effects",
+        "kenney",
+        "soundcn",
+        "dailysounds"
+      ]
+    },
+    {
       "slug": "jakub-krehel-skills",
       "path": "sites/jakub-krehel-skills.md",
       "title": "Jakub Krehel's skills",
@@ -13754,6 +13865,35 @@
       ]
     },
     {
+      "slug": "maxibestof",
+      "path": "sites/maxibestof.md",
+      "title": "MaxiBestOf",
+      "description": "Hand-curated library of 231 footer section designs among 10,000 sections from real sites; Pro unlocks the set and an MCP server.",
+      "url": "https://maxibestof.one/websites/design/sections/footer",
+      "type": "gallery",
+      "formats": "section gallery · website gallery · llms.txt · MCP server on the paid plan",
+      "topics": [
+        "footers",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Pro costs $9 a month, $6 a month billed $72 a year, or $179 once for lifetime access at review, and includes the MCP server. The gallery says nothing about reusing its screenshots, so treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "footer-design",
+        "sectionmaster",
+        "lapa-ninja",
+        "saaspo"
+      ]
+    },
+    {
       "slug": "mblode-agent-skills",
       "path": "sites/mblode-agent-skills.md",
       "title": "mblode Agent Skills",
@@ -15288,7 +15428,8 @@
       "topics": [
         "inspiration",
         "ux-patterns",
-        "agents-and-prompts"
+        "agents-and-prompts",
+        "error-pages"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -18741,6 +18882,7 @@
       "topics": [
         "landing-pages",
         "ux-patterns",
+        "error-pages",
         "inspiration"
       ],
       "verdict": "useful",
@@ -18784,6 +18926,33 @@
         "saas-landing-page",
         "supahero",
         "landing-love"
+      ]
+    },
+    {
+      "slug": "saaswebsites",
+      "path": "sites/saaswebsites.md",
+      "title": "SaaS Websites",
+      "description": "Screenshot library of 84 SaaS call-to-action sections, 49 footers and 56 headers, tagged by element; a free account opens it.",
+      "url": "https://saaswebsites.com/elements/saas-call-to-action-section-examples/",
+      "type": "gallery",
+      "formats": "element gallery · page gallery · user flows · B2B email examples",
+      "topics": [
+        "cta",
+        "footers",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free with an account, since the elements page asks for a free membership before it shows the library. The site states that company names, logos and designs in its screenshots stay the property of their owners, and it gives no reuse licence of its own.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "saaspo",
+        "saasframe",
+        "best-saas-web-designs",
+        "unsection"
       ]
     },
     {
@@ -18912,6 +19081,35 @@
       "status": "active",
       "related": [
         "marathonthegame"
+      ]
+    },
+    {
+      "slug": "save-design",
+      "path": "sites/save-design.md",
+      "title": "save.design",
+      "description": "218 call-to-action sections captured from live sites and credited to their source, searchable by look or purpose; the full library is paid.",
+      "url": "https://save.design/elements/call-to-action",
+      "type": "gallery",
+      "formats": "element gallery · website analyzer · saved boards · llms.txt · MCP",
+      "topics": [
+        "cta",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "A free account opens the previews and needs no card. The whole library needs Individual at $12 a month or $10 a month billed yearly at review. Most elements are credited to the live site they were captured from, a few come from social posts credited to the network, and the page says nothing about reusing the crops.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "cta-gallery",
+        "saaspo",
+        "unsection",
+        "one-page-love"
       ]
     },
     {
@@ -19437,6 +19635,36 @@
         "railway",
         "awwwards",
         "best-saas-web-designs"
+      ]
+    },
+    {
+      "slug": "sfxmint",
+      "path": "sites/sfxmint.md",
+      "title": "SFXMint",
+      "description": "CC0 UI sound packs with 61 sounds in 8 groups, hotlinkable MP3s, a JSON API and an MCP server for agents.",
+      "url": "https://sfxmint.com/sets/ui-soft",
+      "type": "sound-library",
+      "formats": "sound library · hotlinkable MP3 files · JSON API · MCP server · llms.txt",
+      "topics": [
+        "sound",
+        "assets"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "mcp",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "CC0 1.0 at review. Every sound is dedicated to the public domain, free for commercial use, with no attribution required and hotlinking welcome. Single files need no signup; a whole-set download takes a free account's API key.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "uisfx",
+        "freesound",
+        "soundcn",
+        "kenney"
       ]
     },
     {
@@ -22937,6 +23165,7 @@
       "formats": "UI and persuasive design patterns · searchable screenshot library",
       "topics": [
         "ux-patterns",
+        "navigation",
         "inspiration"
       ],
       "verdict": "useful",
@@ -23655,6 +23884,36 @@
         "colorbox",
         "hihayk-scale",
         "poline"
+      ]
+    },
+    {
+      "slug": "uselayouts",
+      "path": "sites/uselayouts.md",
+      "title": "useLayouts",
+      "description": "13 animated navigation components for React in a free MIT collection of 69, each a single TypeScript file or a shadcn CLI install.",
+      "url": "https://uselayouts.com/components/navigation",
+      "type": "component-library",
+      "formats": "React component collection · shadcn CLI install · llms.txt",
+      "topics": [
+        "navigation",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "registry",
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "MIT licensed at review, free for personal and commercial projects with no attribution required and no sign-up to copy the code.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "navbar-gallery",
+        "navbar-design",
+        "magic-ui",
+        "shadcn-ui"
       ]
     },
     {

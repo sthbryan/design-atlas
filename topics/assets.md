@@ -91,6 +91,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Insposite](../sites/insposite.md) — Hand-picked list of 70 inspiration sites, designer portfolios and tools for design engineers, with its data file public on GitHub.
 - [Ionicons](../sites/ionicons.md) — Ionic's MIT icon set: about 1,357 SVGs in filled, outline and sharp variants, served by a lazy-loading ion-icon web component.
 - [isthereanytool](../sites/isthereanytool.md) — About 1,700 design, craft and AI tools in 19 categories, each with pricing, a why-notable note and a confidence rating; full catalogue in llms-full.txt.
+- [Itmeo](../sites/itmeo.md) — 180 free UI sounds packed as 105 clicks, 25 actions, 25 completes and 25 cancels in WAV, free for commercial use.
 - [Jitter](../sites/jitter.md) — Browser motion design editor with animation presets, Lottie and video export, and AI features for variations and bulk edits.
 - [Kenney](../sites/kenney.md) — Free CC0 game assets: thousands of 2D, 3D, UI, audio and texture packs, including interface sounds.
 - [Kitbitz](../sites/kitbitz.md) — 2,000+ hand-drawn illustrations with an artisanal, non-digital feel, free with no login required.
@@ -148,6 +149,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Screan](../sites/screan.md) — Free MIT browser studio that exports store screenshots for every size and language as one ZIP.
 - [Screen Movie](../sites/screen-movie.md) — A macOS recording and motion editor whose site shows cinematic ways to frame, zoom and animate product demos.
 - [Scroll Shaders](../sites/scrollshaders.md) — Paid library of 117 looping WebGL backgrounds, shader components and 6K stills, sold as paste-in code or as MP4 for tools that take no code.
+- [SFXMint](../sites/sfxmint.md) — CC0 UI sound packs with 61 sounds in 8 groups, hotlinkable MP3s, a JSON API and an MCP server for agents.
 - [Shapefest](../sites/shapefest.md) — A consistent 3D illustration system for studying and using floating, isometric, clay, glass, plastic, and metal forms.
 - [shieldcn](../sites/shieldcn.md) — shadcn-styled README badges, charts and headers from 45+ providers, with a README builder and agent skill.
 - [Silkscreen](../sites/silkscreen.md) — Jason Kottke's 1999 pixel typeface for small web graphics, in four cuts plus an expanded variant, uppercase only, under the OFL.

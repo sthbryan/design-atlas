@@ -4,7 +4,7 @@ description: A reference library that explains recurring interface and persuasio
 url: https://ui-patterns.com/
 type: pattern-library
 formats: UI and persuasive design patterns · searchable screenshot library
-topics: [ux-patterns, inspiration]
+topics: [ux-patterns, navigation, inspiration]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [laws-of-ux, user-interface-wiki, interface-design, awesome-design-systems]
 ---
-[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [navigation](../topics/navigation.md), [inspiration](../topics/inspiration.md)
 
 # UI-Patterns.com
 
@@ -28,7 +28,7 @@ Open the [design-pattern index](https://ui-patterns.com/patterns) when naming a 
 
 ## Most useful
 
-A detail page such as [Drag and drop](https://ui-patterns.com/patterns/drag-and-drop) puts the problem before its suggested solution, then shows an example from Stamps & Sons and notes that keyboard or other alternatives matter because dragging is not fully accessible. The screenshot browser connects examples back to named patterns and source domains. This is useful for finding a case to study, though the captures can be old and may not reflect the current site.
+A detail page such as [Drag and drop](https://ui-patterns.com/patterns/drag-and-drop) puts the problem before its suggested solution, then shows an example from Stamps & Sons and notes that keyboard or other alternatives matter because dragging is not fully accessible. The navigation collection held 86 examples at review, each captioned with the domain it came from, which makes it a quick way to see how a spread of real sites, from Squarespace to the Van Gogh Museum, handle their main menu. The screenshot browser connects examples back to named patterns and source domains. This is useful for finding a case to study, though the captures can be old and may not reflect the current site.
 
 ## Using it with agents
 
