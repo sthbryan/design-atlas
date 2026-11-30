@@ -4,7 +4,7 @@ description: Reference that compares how 95 design systems name, structure and d
 url: https://component.gallery
 type: documentation
 formats: component library · documentation
-topics: [components, documentation]
+topics: [components, navigation, documentation]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [shadcn-ui, aceternity-ui, magic-ui, uiverse, kage]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [documentation](../topics/documentation.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [navigation](../topics/navigation.md), [documentation](../topics/documentation.md)
 
 # The Component Gallery
 
@@ -35,6 +35,7 @@ The Component Gallery is a reference repository documenting how different real d
 - Per-entry badges: code examples, usage guidelines, accessibility notes, tone of voice, whether it's open source, and whether it's unmaintained.
 - Notable catalogued design systems: Polaris (Shopify), Elastic UI, Sainsbury's Design System, Ariakit, SubZero (Axis Bank), Web Awesome, Red Hat Design System, HeroUI, among others, spanning React to Web Components.
 - Search with ⌘K plus filtering by technology and by feature (accessibility, code, etc.).
+- The Navigation entry listed 62 examples at review, filtered by open source (51), code examples (50), usage guidelines (46), accessibility (24), tone of voice (11) and unmaintained (6), which is a direct answer to "how many mature systems document this component properly".
 
 ## Using it with agents
 

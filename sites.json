@@ -4392,6 +4392,7 @@
       "formats": "component library · documentation",
       "topics": [
         "components",
+        "navigation",
         "documentation"
       ],
       "verdict": "very-useful",
@@ -6339,6 +6340,32 @@
         "designmd-store",
         "getdesign-md",
         "designmd-supply"
+      ]
+    },
+    {
+      "slug": "devdesignlibrary",
+      "path": "sites/devdesignlibrary.md",
+      "title": "Dev Libraries",
+      "description": "Index of 1,407 navigation components from 92 open-source UI libraries, each with its licence and install command.",
+      "url": "https://devdesignlibrary.com/components/navigation",
+      "type": "component-registry",
+      "formats": "component index · live previews · install commands",
+      "topics": [
+        "navigation",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse. Each entry names the licence of the library it was indexed from, so the licence is per component rather than per site, and the index states no licence of its own at review.",
+      "licence_class": "mixed",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "navbar-gallery",
+        "21st-dev",
+        "ui-patterns",
+        "shadcn-ui"
       ]
     },
     {
@@ -23053,6 +23080,7 @@
       "formats": "UI and persuasive design patterns · searchable screenshot library",
       "topics": [
         "ux-patterns",
+        "navigation",
         "inspiration"
       ],
       "verdict": "useful",
@@ -23771,6 +23799,36 @@
         "colorbox",
         "hihayk-scale",
         "poline"
+      ]
+    },
+    {
+      "slug": "uselayouts",
+      "path": "sites/uselayouts.md",
+      "title": "useLayouts",
+      "description": "13 animated navigation components for React in a free MIT collection of 69, each a single TypeScript file or a shadcn CLI install.",
+      "url": "https://uselayouts.com/components/navigation",
+      "type": "component-library",
+      "formats": "React component collection · shadcn CLI install · llms.txt",
+      "topics": [
+        "navigation",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "registry",
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "MIT licensed at review, free for personal and commercial projects with no attribution required and no sign-up to copy the code.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-11-30",
+      "status": "active",
+      "related": [
+        "navbar-gallery",
+        "navbar-design",
+        "magic-ui",
+        "shadcn-ui"
       ]
     },
     {
