@@ -12,7 +12,7 @@ licence: The portfolio repository is MIT-licensed, and the component registry is
 licence_class: open-source-permissive
 reviewed: 2026-11-26
 status: broken
-note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26).
+note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06).
 related: [shadcn-ui, animate-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [inspiration](../topics/inspiration.md)

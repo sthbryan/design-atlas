@@ -1,7 +1,7 @@
 ---
 title: Stripe
 description: "Payment platform API reference: language-switchable code samples, a clear endpoint catalog and an embedded API explorer."
-url: https://stripe.com/docs/api
+url: https://docs.stripe.com/api
 type: documentation
 formats: docs · API reference · MCP server
 topics: [documentation, agents-and-prompts]
@@ -10,7 +10,7 @@ agent: [mcp, llms-txt, api]
 pricing: freemium
 licence: "The documentation and reference content are free to read; the platform's terms govern the API itself, and the site's content is all rights reserved, so treat it as look-only. The platform has paid, usage-based tiers stated on stripe.com at review. No open source licence covers the docs at review."
 licence_class: proprietary-paid
-reviewed: 2026-11-26
+reviewed: 2026-12-06
 status: active
 related: [supabase, resend]
 ---

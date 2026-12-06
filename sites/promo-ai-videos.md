@@ -11,7 +11,8 @@ pricing: freemium
 licence: Browsing the examples is free. Video generation uses one-time credit packs, starting at $19 at review. The terms say customers own the videos they make and may use them commercially; no reuse licence for showcase videos was stated, so treat those examples as look-only.
 licence_class: mixed
 reviewed: 2026-09-30
-status: active
+status: broken
+note: The site answers HTTP 503 (flagged dead by the 2026-12-06 URL health report and re-checked the same day).
 related: [motionwiki, motion-dev, vibeprompts]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)

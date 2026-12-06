@@ -12,7 +12,7 @@ licence: free (Ko-fi donations). The app's code is MIT (GitHub `marcoripa96/i0`,
 licence_class: mixed
 reviewed: 2026-11-26
 status: broken
-note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; also flagged by the 2026-11-23 URL health report).
+note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06).
 related: [iconoir, 3dicons, animated-icons, useanimations, shadcn-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [assets](../topics/assets.md), [agents-and-prompts](../topics/agents-and-prompts.md)
