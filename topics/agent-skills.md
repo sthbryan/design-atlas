@@ -32,6 +32,7 @@ Skills are instruction files (a `SKILL.md`, often with references and scripts) t
 - [Design Agent Skills](../sites/design-agent-skills.md) — A small curated repository of design skills written for AI coding agents, MIT-licensed.
 - [Design DNA](../sites/design-dna.md) — Turns references into a three-part JSON profile (tokens, style, WebGL effects), with measured colours and a ΔE verify loop.
 - [Design Lab](../sites/design-lab.md) — Interviews you, mounts five code variants on a temporary route, then writes an implementation plan.
+- [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
 - [Design Motion Principles](../sites/design-motion-principles.md) — Create or audit UI motion through Emil, Jakub and Jhey lenses; HTML audit report with looping demos.
 - [design-mobile-apps (Sleek)](../sites/design-mobile-apps.md) — REST client for Sleek's paid mobile-screen generator, with handoff to HTML, React Native or SwiftUI.
 - [Designer Skills](../sites/designer-skills.md) — 111 small design-practice skills in nine plugins, with a router that picks one entry point.

@@ -36,6 +36,7 @@ Chart components, dashboard building blocks and small data displays (spark chart
 - [Flourish](../sites/flourish.md) — An interactive data storytelling editor and gallery of working charts, maps and stories to study or adapt.
 - [Gauge UI](../sites/gauge-ui.md) — Composable SVG gauge primitives for React, where arcs, zones, ticks and needles assemble from one shared context.
 - [Grafana](../sites/grafana.md) — Observability platform reference for information-dense dashboards: metrics, logs and traces composed into flexible data visualizations.
+- [Gravity UI](../sites/gravity-ui.md) — Yandex open-source design system with a UIKit, charts, graph renderer and AI chat components, plus an agent skill.
 - [Ingot UI](../sites/ingotui.md) — 2,724 dashboard components across nine design systems for React, Figma and AI agents, with MCP and CLI access.
 - [Internet Artifacts](../sites/internet-artifacts-neal-fun.md) — Neal.fun's interactive timeline of early internet objects, built as a playful illustrated archive.
 - [Keel Workspace](../sites/keel-workspace.md) — A polished CRM workspace demo with dense pipeline metrics, source-backed agent decisions and keyboard-first review controls.
@@ -57,6 +58,7 @@ Chart components, dashboard building blocks and small data displays (spark chart
 - [Tremor](../sites/tremor.md) — Copy-paste React and Tailwind dashboard components, spark charts and 300+ free blocks, now owned by Vercel.
 - [Usecolor](../sites/usecolor.md) — OKLCH palette generator by Imperavi that builds tonal scales, semantic roles and chart-ready sets, with colour-blindness simulation.
 - [Vega-Lite Examples](../sites/vega-lite-examples.md) — The official Vega-Lite example gallery: single-file specs for statistical graphics, one per chart form.
+- [Vesture](../sites/vesture.md) — Free MIT React library of 85 themeable components with an unusual depth in data components, charts, Gantt and schedulers.
 - [Visa Product Design System](../sites/visa-design-system.md) — Visa's chart guidance and examples for business dashboards, with llms.txt and accessibility notes.
 - [Visme](../sites/visme.md) — Design tool whose page is a row of eight output types, each with its own preview and one call to action, above named case studies.
 - [Wavelength](../sites/wavelength.md) — A customer-success SaaS landing page with bright route graphics framing a working account dashboard.
