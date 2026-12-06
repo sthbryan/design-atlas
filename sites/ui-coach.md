@@ -12,7 +12,7 @@ licence: The inspiration gallery is publicly viewable. UI Coach offers a paid PR
 licence_class: not-stated
 reviewed: 2026-11-26
 status: broken
-note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; also flagged by the 2026-11-23 URL health report).
+note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06).
 related: [awwwards, siteinspire, curated-design]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
