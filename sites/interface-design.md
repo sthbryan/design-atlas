@@ -10,9 +10,8 @@ agent: [skill]
 pricing: free
 licence: free. MIT, © 2026 Damola Akinleye (GitHub `Dammyjay93/interface-design`, about 5.7k stars and about 27.6k skills.sh installs at review). Last change 2026-06-20.
 licence_class: open-source-permissive
-reviewed: 2026-11-26
-status: broken
-note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; also flagged by the 2026-11-23 URL health report).
+reviewed: 2026-12-06
+status: active
 related: [impeccable, hallmark, ui-skills, design-lab, designer-skills]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [components](../topics/components.md), [typography-and-styles](../topics/typography-and-styles.md), [ux-patterns](../topics/ux-patterns.md)
@@ -40,7 +39,7 @@ Interface Design is a design skill for product UI: dashboards, admin panels, Saa
 
 ## Using it with agents
 
-Install with `npx skills add https://github.com/dammyjay93/interface-design --skill interface-design` (add `--agent claude-code -g` or `--agent codex -g`), or through the Claude Code marketplace (`/plugin marketplace add Dammyjay93/interface-design`). It triggers on product-UI requests or `/interface-design`. The plugin route adds `/interface-design:design-review` (a five-step, lens-by-lens review with severity and an approval bar) and `/interface-design:design-deslop` (a fast pass over the diff). When the host has an inline render tool, the skill shows palettes and components as live specimens.
+Install with `npx skills add https://github.com/dammyjay93/interface-design --skill interface-design` (add `--agent claude-code -g` or `--agent codex -g`), or through the Claude Code marketplace (`/plugin marketplace add Dammyjay93/interface-design`). It triggers on product-UI requests or `/interface-design`. The plugin route adds `/interface-design:init` (start building with design principles), `/interface-design:status` (view the current system), `/interface-design:audit <path>` (check code against the system) and `/interface-design:extract` (pull patterns from existing code). When the host has an inline render tool, the skill shows palettes and components as live specimens.
 
 ## Watch out for
 
