@@ -11,7 +11,8 @@ pricing: free
 licence: MIT, stated in the repository at review (56 stars).
 licence_class: open-source-permissive
 reviewed: 2026-11-26
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [lottiefiles, rive, motion-dev]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [assets](../topics/assets.md)

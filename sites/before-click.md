@@ -12,7 +12,7 @@ licence: free to browse with no login. Paid sponsor slots run from $29 a day to 
 licence_class: mixed
 reviewed: 2026-09-25
 status: active
-related: [appshot-gallery, screan, design-mobile-apps, what-ships]
+related: [appshot-gallery, screan, what-ships]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [agent-skills](../topics/agent-skills.md)
 
@@ -56,4 +56,4 @@ The header copies `npx skills add alexszczurek/before-skills`, which installs a 
 
 ## Related
 
-[AppShot Gallery](appshot-gallery.md), [Screan](screan.md), [design-mobile-apps (Sleek)](design-mobile-apps.md), [What Ships](what-ships.md)
+[AppShot Gallery](appshot-gallery.md), [Screan](screan.md), [What Ships](what-ships.md)

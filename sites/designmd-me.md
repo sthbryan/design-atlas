@@ -12,7 +12,7 @@ licence: credits. New visitors get 4 free credits, plus 20 more on first sign-in
 licence_class: mixed
 reviewed: 2026-09-25
 status: active
-related: [designmd-supply, hyperbrowser-design-md, design-md-chrome, getdesign-md, refero-styles]
+related: [designmd-supply, hyperbrowser-design-md, getdesign-md, refero-styles]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [agents-and-prompts](../topics/agents-and-prompts.md), [typography-and-styles](../topics/typography-and-styles.md)
 
@@ -58,4 +58,4 @@ DesignMD is a tool from Crowdlinker Inc. You give it a URL and it writes a DESIG
 
 ## Related
 
-[designmd.supply](designmd-supply.md), [Hyperbrowser DESIGNMD](hyperbrowser-design-md.md), [TypeUI DESIGN.md Extractor](design-md-chrome.md), [getdesign.md](getdesign-md.md), [Refero Styles](refero-styles.md)
+[designmd.supply](designmd-supply.md), [Hyperbrowser DESIGNMD](hyperbrowser-design-md.md), [getdesign.md](getdesign-md.md), [Refero Styles](refero-styles.md)

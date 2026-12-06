@@ -12,7 +12,7 @@ licence: "Free to browse and download, and the MCP key costs nothing. Each uploa
 licence_class: not-stated
 reviewed: 2026-11-26
 status: active
-related: [design-md-format, refero-styles, vibeprompts, design-md-chrome]
+related: [refero-styles, vibeprompts]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [documentation](../topics/documentation.md), [agents-and-prompts](../topics/agents-and-prompts.md), [typography-and-styles](../topics/typography-and-styles.md)
 
@@ -53,4 +53,4 @@ There's no explicit licence stated for the code/tokens of each individual design
 
 ## Related
 
-[Google's DESIGN.md format](design-md-format.md), [Refero Styles](refero-styles.md), [VibePrompts](vibeprompts.md), [TypeUI DESIGN.md Extractor](design-md-chrome.md)
+[Refero Styles](refero-styles.md), [VibePrompts](vibeprompts.md)

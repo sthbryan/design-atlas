@@ -12,7 +12,7 @@ licence: Subscription, with the price not shown on the public page at review. Re
 licence_class: proprietary-paid
 reviewed: 2026-11-02
 status: active
-related: [vercel-web-design-guidelines, figma]
+related: [figma]
 ---
 [← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -56,4 +56,4 @@ This is one of the few design publications built with agents in mind. Issues can
 
 ## Related
 
-[Vercel Web Design Guidelines](vercel-web-design-guidelines.md), [Figma](figma.md)
+[Figma](figma.md)

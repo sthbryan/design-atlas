@@ -1,7 +1,7 @@
 ---
 title: Dev Libraries
 description: Index of 1,407 navigation components from 92 open-source UI libraries, each with its licence and install command.
-url: https://devdesignlibrary.com/components/navigation
+url: https://devlibraries.com/components/navigation
 type: component-registry
 formats: component index · live previews · install commands
 topics: [navigation, components]
@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: Free to browse. Each entry names the licence of the library it was indexed from, so the licence is per component rather than per site, and the index states no licence of its own at review.
 licence_class: mixed
-reviewed: 2026-11-30
+reviewed: 2026-12-06
 status: active
 related: [navbar-gallery, 21st-dev, ui-patterns, shadcn-ui]
 ---

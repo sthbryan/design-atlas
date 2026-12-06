@@ -11,8 +11,9 @@ pricing: paid
 licence: "the skill is MIT, © 2026 Sleek. Using it needs a sleek.design account: free accounts get one-time trial credits (about one design run), and ongoing use needs Pro at $49.99 a month or $30 a month billed yearly (20,000 AI credits a month, about 650 screens, per the skill). The repo had 6 stars at review, but skills.sh counted about 437k installs."
 licence_class: mixed
 reviewed: 2026-09-25
-status: active
-related: [superdesign-skill, huashu-design, kombai, screenshot-to-code, ui-skills]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [kombai, screenshot-to-code, ui-skills]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [components](../topics/components.md), [icons](../topics/icons.md)
 
@@ -57,4 +58,4 @@ Install with `npx skills add designed-by-ai/skills`, or use the official source 
 
 ## Related
 
-[Superdesign](superdesign-skill.md), [Huashu Design](huashu-design.md), [Kombai](kombai.md), [Screenshot to Code](screenshot-to-code.md), [UI Skills](ui-skills.md)
+[Kombai](kombai.md), [Screenshot to Code](screenshot-to-code.md), [UI Skills](ui-skills.md)

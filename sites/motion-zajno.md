@@ -12,7 +12,7 @@ licence: Public lessons and examples are viewable without payment. The footer re
 licence_class: not-stated
 reviewed: 2026-09-26
 status: active
-related: [design-motion-principles, 60fps, easing-wizard]
+related: [60fps, easing-wizard]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -51,4 +51,4 @@ No public agent integration, machine-readable guide or API was found at review. 
 
 ## Related
 
-[Design Motion Principles](design-motion-principles.md), [60fps](60fps.md), [Easing Wizard](easing-wizard.md)
+[60fps](60fps.md), [Easing Wizard](easing-wizard.md)

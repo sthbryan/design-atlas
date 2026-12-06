@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (repo-root `LICENSE`; about 9.1k stars at review, last push 2026-09-22). The `ui-skills` npm CLI (0.2.4) is MIT too.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [ui-skills, motion-primitives, prompt-kit, vercel-web-design-guidelines, impeccable, designmd]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [ui-skills, motion-primitives, prompt-kit, impeccable, designmd]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md), [motion](../topics/motion.md), [design-md](../topics/design-md.md)
 
@@ -56,4 +57,4 @@ Install one skill with `npx skills add https://github.com/ibelick/ui-skills --sk
 
 ## Related
 
-[UI Skills](ui-skills.md), [Motion Primitives](motion-primitives.md), [Prompt Kit](prompt-kit.md), [Vercel Web Design Guidelines](vercel-web-design-guidelines.md), [Impeccable](impeccable.md), [DESIGN.md](designmd.md)
+[UI Skills](ui-skills.md), [Motion Primitives](motion-primitives.md), [Prompt Kit](prompt-kit.md), [Impeccable](impeccable.md), [DESIGN.md](designmd.md)

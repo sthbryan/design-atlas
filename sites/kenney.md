@@ -12,7 +12,7 @@ licence: Assets on the asset pages are CC0, free for commercial use without attr
 licence_class: public-domain
 reviewed: 2026-11-28
 status: active
-related: [freesound, tonejs]
+related: [freesound]
 ---
 [← Atlas](../site/home.md) · Topics: [assets](../topics/assets.md), [sound](../topics/sound.md)
 
@@ -51,4 +51,4 @@ No agent channel at review: its llms.txt returns 404, and no MCP server, API, CL
 
 ## Related
 
-[Freesound](freesound.md), [Tone.js](tonejs.md)
+[Freesound](freesound.md)

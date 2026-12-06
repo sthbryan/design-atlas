@@ -11,8 +11,9 @@ pricing: free
 licence: free. The README and plugin manifest say MIT, but the repo has no licence file (about 100 stars at review, plugin version 0.10.3, last change 2026-08-25). The npm packages the skills run (`@accesslint/cli`, `@accesslint/mcp`, `@accesslint/core`, `@accesslint/chrome`) are published as MIT. A separate hosted connector needs an accesslint.com account.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [addy-osmani-web-quality-skills, anthropic-design-plugin, inclusive-components, vercel-web-design-guidelines, impeccable]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [inclusive-components, impeccable]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -59,4 +60,4 @@ Run `npx skills add AccessLint/skills`, or in Claude Code `claude plugin marketp
 
 ## Related
 
-[Web Quality Skills](addy-osmani-web-quality-skills.md), [Anthropic Design Plugin](anthropic-design-plugin.md), [Inclusive Components](inclusive-components.md), [Vercel Web Design Guidelines](vercel-web-design-guidelines.md), [Impeccable](impeccable.md)
+[Inclusive Components](inclusive-components.md), [Impeccable](impeccable.md)

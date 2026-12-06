@@ -12,7 +12,7 @@ licence: Not stated on the gallery pages (the footer links a licence page at rev
 licence_class: not-stated
 reviewed: 2026-11-28
 status: active
-related: [dataviz-project, vega-lite-examples, ant-design-charts]
+related: [dataviz-project, ant-design-charts]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md)
 
@@ -49,4 +49,4 @@ There is no llms.txt, API or MCP server. The pages are plain HTML with code bloc
 
 ## Related
 
-[Data Viz Project](dataviz-project.md), [Vega-Lite Examples](vega-lite-examples.md), [Ant Design Charts](ant-design-charts.md)
+[Data Viz Project](dataviz-project.md), [Ant Design Charts](ant-design-charts.md)

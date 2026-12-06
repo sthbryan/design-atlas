@@ -11,8 +11,9 @@ pricing: free
 licence: free skills. Apache-2.0 (repo `LICENSE`). About 8.4k GitHub stars at review; on skills.sh `design-md` has 62.6k installs and `taste-design` 18.5k. Most skills need a Google Stitch account and its MCP server set up with your own credentials; the upload script sends a Stitch API key. The README says it is not an officially supported Google product.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [designmd, getdesign-md, designmd-store, impeccable, extract-design-system]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [designmd, getdesign-md, designmd-store, impeccable]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [design-md](../topics/design-md.md), [typography-and-styles](../topics/typography-and-styles.md)
 
@@ -56,4 +57,4 @@ Install everything with `npx plugins add google-labs-code/stitch-skills --scope 
 
 ## Related
 
-[DESIGN.md](designmd.md), [getdesign.md](getdesign-md.md), [Design.md Store](designmd-store.md), [Impeccable](impeccable.md), [extract-design-system](extract-design-system.md)
+[DESIGN.md](designmd.md), [getdesign.md](getdesign-md.md), [Design.md Store](designmd-store.md), [Impeccable](impeccable.md)

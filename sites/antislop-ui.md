@@ -12,7 +12,7 @@ licence: free. MIT (© 2026 Miqdad Badjuber, GitHub `miqdadbadjuber/anti-slop`, 
 licence_class: open-source-permissive
 reviewed: 2026-09-25
 status: active
-related: [taste-skill, impeccable, hallmark, stop-slop, ui-skills]
+related: [taste-skill, impeccable, hallmark, ui-skills]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md), [landing-pages](../topics/landing-pages.md)
 
@@ -59,4 +59,4 @@ Run `npx antislop-ai` (an interactive installer that copies folders for the agen
 
 ## Related
 
-[Taste Skill](taste-skill.md), [Impeccable](impeccable.md), [Hallmark](hallmark.md), [Stop Slop](stop-slop.md), [UI Skills](ui-skills.md)
+[Taste Skill](taste-skill.md), [Impeccable](impeccable.md), [Hallmark](hallmark.md), [UI Skills](ui-skills.md)

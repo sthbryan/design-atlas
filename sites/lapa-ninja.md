@@ -12,7 +12,7 @@ licence: Free to browse; Pro costs $9 a month at review and removes ads and boar
 licence_class: proprietary-paid
 reviewed: 2026-11-28
 status: active
-related: [land-book, landingfolio, landing-love, landdding, emil-kowalski-skills]
+related: [land-book, landingfolio, landing-love, landdding]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [assets](../topics/assets.md), [footers](../topics/footers.md)
 
@@ -53,4 +53,4 @@ There is no API, MCP or `llms.txt`, and Cloudflare blocks plain HTTP clients, in
 
 ## Related
 
-[Landbook](land-book.md), [Landingfolio](landingfolio.md), [Landing Love](landing-love.md), [Landdding](landdding.md), [Emil Kowalski's skills](emil-kowalski-skills.md)
+[Landbook](land-book.md), [Landingfolio](landingfolio.md), [Landing Love](landing-love.md), [Landdding](landdding.md)

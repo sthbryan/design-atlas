@@ -11,7 +11,8 @@ pricing: free
 licence: A registry that collects components from several open sources, so each entry keeps its upstream licence. The repository records them in its third-party notices at review; check the entry you take.
 licence_class: mixed
 reviewed: 2026-11-26
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [shadcn-ui, kokonut-ui, prompt-kit]
 ---
 [← Atlas](../site/home.md) · Topics: [ai-interfaces](../topics/ai-interfaces.md), [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md)

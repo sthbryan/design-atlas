@@ -11,7 +11,8 @@ pricing: free
 licence: The public repository's MIT licence covers its software and associated documentation; keep its copyright and permission notice when reusing it. No paid plan was shown at review.
 licence_class: open-source-permissive
 reviewed: 2026-09-30
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [liquid-glass-web-react, glass-lens-react, reactbits]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [3d-and-shaders](../topics/3d-and-shaders.md), [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)

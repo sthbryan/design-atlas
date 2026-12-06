@@ -12,7 +12,7 @@ licence: Free to browse without an account. No site-wide licence for its written
 licence_class: not-stated
 reviewed: 2026-09-26
 status: active
-related: [anthropic-design-plugin, accesslint-skills, ui-ux-pro-max]
+related: [shape-of-ai, prompt-kit, kombai]
 ---
 [← Atlas](../site/home.md) · Topics: [ai-interfaces](../topics/ai-interfaces.md), [ux-patterns](../topics/ux-patterns.md), [agent-skills](../topics/agent-skills.md)
 
@@ -50,4 +50,4 @@ The [llms.txt](https://aiuxplayground.com/llms.txt) maps the site's primary sect
 
 ## Related
 
-[Anthropic Design Plugin](anthropic-design-plugin.md), [AccessLint Skills](accesslint-skills.md), [UI UX Pro Max](ui-ux-pro-max.md)
+[The Shape of AI](shape-of-ai.md), [Prompt Kit](prompt-kit.md), [Kombai](kombai.md)

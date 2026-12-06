@@ -12,7 +12,7 @@ licence: Not stated on the site; treat the example images as look-only.
 licence_class: not-stated
 reviewed: 2026-11-28
 status: active
-related: [dataviz-project, vega-lite-examples, python-graph-gallery]
+related: [dataviz-project, python-graph-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [inspiration](../topics/inspiration.md)
 
@@ -49,4 +49,4 @@ An `llms.txt` at the root lists the examples (200 at review, by size). An agent 
 
 ## Related
 
-[Data Viz Project](dataviz-project.md), [Vega-Lite Examples](vega-lite-examples.md), [Python Graph Gallery](python-graph-gallery.md)
+[Data Viz Project](dataviz-project.md), [Python Graph Gallery](python-graph-gallery.md)

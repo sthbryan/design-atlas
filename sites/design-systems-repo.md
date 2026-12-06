@@ -12,7 +12,7 @@ licence: Free to browse. No licence or terms for the directory's content were st
 licence_class: not-stated
 reviewed: 2026-09-26
 status: active
-related: [awesome-design-systems, component-gallery, carbon-design-system]
+related: [component-gallery, carbon-design-system]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [inspiration](../topics/inspiration.md)
 
@@ -44,4 +44,4 @@ Treat a directory as a starting point: select a relevant system, then compare it
 
 ## Related
 
-[Awesome Design Systems](awesome-design-systems.md), [The Component Gallery](component-gallery.md), [Carbon Design System](carbon-design-system.md)
+[The Component Gallery](component-gallery.md), [Carbon Design System](carbon-design-system.md)

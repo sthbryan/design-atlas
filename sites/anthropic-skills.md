@@ -11,8 +11,9 @@ pricing: free
 licence: "free. The repo has no root licence file. Each design skill ships its own Apache-2.0 `LICENSE.txt`, and the `canvas-fonts` are under the SIL Open Font Licence. The document skills (docx, pdf, pptx, xlsx) are source-available only and are not covered here. About 178k GitHub stars at review. skills.sh installs: `frontend-design` 923k, `canvas-design` 111k, `brand-guidelines` 96k, `theme-factory` 87k."
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [impeccable, hallmark, ui-skills, ui-ux-pro-max, typeui]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [impeccable, hallmark, ui-skills, typeui]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md), [color](../topics/color.md)
 
@@ -57,4 +58,4 @@ In Claude Code, run `/plugin marketplace add anthropics/skills` and then `/plugi
 
 ## Related
 
-[Impeccable](impeccable.md), [Hallmark](hallmark.md), [UI Skills](ui-skills.md), [UI UX Pro Max](ui-ux-pro-max.md), [TypeUI](typeui.md)
+[Impeccable](impeccable.md), [Hallmark](hallmark.md), [UI Skills](ui-skills.md), [TypeUI](typeui.md)

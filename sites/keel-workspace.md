@@ -11,7 +11,7 @@ licence: No public pricing or reuse licence was found at review; the live worksp
 licence_class: not-stated
 reviewed: 2026-09-26
 status: active
-related: [ai-ux-playground, dataviz-project, ui-playbook, design-mobile-apps]
+related: [ai-ux-playground, dataviz-project, ui-playbook]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [ai-interfaces](../topics/ai-interfaces.md), [inspiration](../topics/inspiration.md)
 
@@ -50,4 +50,4 @@ There is no published API, MCP, CLI, registry, llms.txt or skill. The live demo 
 
 ## Related
 
-[AI UX Playground](ai-ux-playground.md), [Data Viz Project](dataviz-project.md), [UI Playbook](ui-playbook.md), [design-mobile-apps (Sleek)](design-mobile-apps.md)
+[AI UX Playground](ai-ux-playground.md), [Data Viz Project](dataviz-project.md), [UI Playbook](ui-playbook.md)

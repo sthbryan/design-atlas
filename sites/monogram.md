@@ -14,7 +14,7 @@ licences:
   fonts: public-domain
 reviewed: 2026-11-11
 status: active
-related: [pixel-code, silkscreen, unscii]
+related: [silkscreen, unscii]
 ---
 [← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [assets](../topics/assets.md)
 
@@ -62,4 +62,4 @@ Nothing machine-readable: no `llms.txt`, no API, and the files live behind itch.
 
 ## Related
 
-[Pixel Code](pixel-code.md), [Silkscreen](silkscreen.md), [Unscii](unscii.md)
+[Silkscreen](silkscreen.md), [Unscii](unscii.md)
