@@ -6347,7 +6347,7 @@
       "path": "sites/devdesignlibrary.md",
       "title": "Dev Libraries",
       "description": "Index of 1,407 navigation components from 92 open-source UI libraries, each with its licence and install command.",
-      "url": "https://devdesignlibrary.com/components/navigation",
+      "url": "https://devlibraries.com/components/navigation",
       "type": "component-registry",
       "formats": "component index · live previews · install commands",
       "topics": [
@@ -6359,7 +6359,7 @@
       "pricing": "free",
       "licence": "Free to browse. Each entry names the licence of the library it was indexed from, so the licence is per component rather than per site, and the index states no licence of its own at review.",
       "licence_class": "mixed",
-      "reviewed": "2026-11-30",
+      "reviewed": "2026-12-06",
       "status": "active",
       "related": [
         "navbar-gallery",
@@ -10854,7 +10854,7 @@
       "licence_class": "mixed",
       "reviewed": "2026-11-26",
       "status": "broken",
-      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; also flagged by the 2026-11-23 URL health report).",
+      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06).",
       "related": [
         "iconoir",
         "3dicons",
@@ -11327,9 +11327,8 @@
       "pricing": "free",
       "licence": "free. MIT, © 2026 Damola Akinleye (GitHub `Dammyjay93/interface-design`, about 5.7k stars and about 27.6k skills.sh installs at review). Last change 2026-06-20.",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-26",
-      "status": "broken",
-      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; also flagged by the 2026-11-23 URL health report).",
+      "reviewed": "2026-12-06",
+      "status": "active",
       "related": [
         "impeccable",
         "hallmark",
@@ -15323,7 +15322,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-11-26",
       "status": "broken",
-      "note": "The site returns 404 on both nexui.dev and www.nexui.dev (checked twice, 2026-11-26; also flagged by the 2026-11-23 URL health report).",
+      "note": "The site returns 404 on both nexui.dev and www.nexui.dev (checked twice, 2026-11-26; still 404 on 2026-12-06).",
       "related": [
         "shadcn-ui",
         "tremor",
@@ -15791,7 +15790,7 @@
       "path": "sites/obsidianui.md",
       "title": "ObsidianUI",
       "description": "A free React component library whose live previews pair restrained documentation layouts with expressive hover and motion effects.",
-      "url": "https://obsidianui.dev/",
+      "url": "https://temp.obsidianui.dev/",
       "type": "component-library",
       "formats": "React components · Tailwind CSS · shadcn registry · API · llms.txt",
       "topics": [
@@ -15808,7 +15807,7 @@
       "pricing": "free",
       "licence": "The library is MIT licensed at review; third-party assets and dependencies retain their own licences.",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-27",
+      "reviewed": "2026-12-06",
       "status": "active",
       "related": [
         "shadcn-ui",
@@ -17122,7 +17121,8 @@
       "licence": "the terms page says every component is MIT (the Pin UI name and demo photos excepted); the GitHub repo itself has no licence file",
       "licence_class": "open-source-permissive",
       "reviewed": "2026-09-25",
-      "status": "active",
+      "status": "broken",
+      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (flagged dead by the 2026-12-06 URL health report and re-checked the same day).",
       "related": [
         "skiper-ui",
         "rareui",
@@ -17692,7 +17692,8 @@
       "licence": "Browsing the examples is free. Video generation uses one-time credit packs, starting at $19 at review. The terms say customers own the videos they make and may use them commercially; no reuse licence for showcase videos was stated, so treat those examples as look-only.",
       "licence_class": "mixed",
       "reviewed": "2026-09-30",
-      "status": "active",
+      "status": "broken",
+      "note": "The site answers HTTP 503 (flagged dead by the 2026-12-06 URL health report and re-checked the same day).",
       "related": [
         "motionwiki",
         "motion-dev",
@@ -17946,7 +17947,7 @@
       "licence_class": "open-source-permissive",
       "reviewed": "2026-11-26",
       "status": "broken",
-      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26).",
+      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06).",
       "related": [
         "shadcn-ui",
         "animate-ui"
@@ -21417,7 +21418,7 @@
       "path": "sites/stripe.md",
       "title": "Stripe",
       "description": "Payment platform API reference: language-switchable code samples, a clear endpoint catalog and an embedded API explorer.",
-      "url": "https://stripe.com/docs/api",
+      "url": "https://docs.stripe.com/api",
       "type": "documentation",
       "formats": "docs · API reference · MCP server",
       "topics": [
@@ -21433,7 +21434,7 @@
       "pricing": "freemium",
       "licence": "The documentation and reference content are free to read; the platform's terms govern the API itself, and the site's content is all rights reserved, so treat it as look-only. The platform has paid, usage-based tiers stated on stripe.com at review. No open source licence covers the docs at review.",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-11-26",
+      "reviewed": "2026-12-06",
       "status": "active",
       "related": [
         "supabase",
@@ -23061,7 +23062,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-11-26",
       "status": "broken",
-      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; also flagged by the 2026-11-23 URL health report).",
+      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06).",
       "related": [
         "awwwards",
         "siteinspire",
