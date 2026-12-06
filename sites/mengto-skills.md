@@ -11,8 +11,9 @@ pricing: free
 licence: MIT, stated in the repository LICENSE.
 licence_class: open-source-permissive
 reviewed: 2026-11-26
-status: active
-related: [typeui, design-md-chrome, agents-kit]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [typeui]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -55,4 +56,4 @@ MengTo Skills is an MIT collection of agent skills for designers and builders us
 
 ## Related
 
-[TypeUI](typeui.md), [TypeUI DESIGN.md Extractor](design-md-chrome.md), [Agents Kit](agents-kit.md)
+[TypeUI](typeui.md)

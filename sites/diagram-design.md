@@ -12,7 +12,7 @@ licence: MIT, stated on the page and in the repository at review (about 66,000 s
 licence_class: open-source-permissive
 reviewed: 2026-11-11
 status: active
-related: [anthropic-skills, typeui, design-sorcery]
+related: [typeui, design-sorcery]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [agents-and-prompts](../topics/agents-and-prompts.md), [documentation](../topics/documentation.md)
 
@@ -60,4 +60,4 @@ This is the channel: it is an installable skill, so the normal route is `npx ski
 
 ## Related
 
-[Anthropic Skills](anthropic-skills.md), [TypeUI](typeui.md), [DesignSorcery](design-sorcery.md)
+[TypeUI](typeui.md), [DesignSorcery](design-sorcery.md)

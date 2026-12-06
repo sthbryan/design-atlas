@@ -12,7 +12,7 @@ licence: MIT licensed at review (the project says "foley · MIT licensed" and po
 licence_class: open-source-permissive
 reviewed: 2026-11-30
 status: active
-related: [sfxmint, uisfx, sensory-ui, tonejs]
+related: [sfxmint, uisfx, sensory-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [sound](../topics/sound.md), [motion](../topics/motion.md)
 
@@ -56,4 +56,4 @@ Two channels. `agents.md` at the domain root is written for coding agents, and t
 
 ## Related
 
-[SFXMint](sfxmint.md), [UI SFX](uisfx.md), [sensory-ui](sensory-ui.md), [Tone.js](tonejs.md)
+[SFXMint](sfxmint.md), [UI SFX](uisfx.md), [sensory-ui](sensory-ui.md)

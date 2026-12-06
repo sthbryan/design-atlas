@@ -11,8 +11,9 @@ pricing: free
 licence: MIT, stated in the repository LICENSE.
 licence_class: open-source-permissive
 reviewed: 2026-11-26
-status: active
-related: [design-md-format, designmd, typeui]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [designmd, typeui]
 ---
 [← Atlas](../site/home.md) · Topics: [color](../topics/color.md), [design-md](../topics/design-md.md)
 
@@ -55,4 +56,4 @@ Ultimate Tokens is a perceptual colour-palette and design-token generator. It bu
 
 ## Related
 
-[Google's DESIGN.md format](design-md-format.md), [DESIGN.md](designmd.md), [TypeUI](typeui.md)
+[DESIGN.md](designmd.md), [TypeUI](typeui.md)

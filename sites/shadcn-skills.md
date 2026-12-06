@@ -12,7 +12,7 @@ licence: "free; MIT (repo `shadcn-labs/skills`, about 24 stars, last push 2026-0
 licence_class: open-source-permissive
 reviewed: 2026-09-25
 status: active
-related: [shadcn-labs, startercn, iconoir, shadcn-ui, anthropic-skills]
+related: [shadcn-labs, startercn, iconoir, shadcn-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [icons](../topics/icons.md), [components](../topics/components.md)
 
@@ -56,4 +56,4 @@ Install everything with `npx skills add shadcn-labs/skills`, or pick one with `-
 
 ## Related
 
-[Shadcn Labs](shadcn-labs.md), [startercn](startercn.md), [Iconoir](iconoir.md), [shadcn/ui](shadcn-ui.md), [Anthropic Skills](anthropic-skills.md)
+[Shadcn Labs](shadcn-labs.md), [startercn](startercn.md), [Iconoir](iconoir.md), [shadcn/ui](shadcn-ui.md)

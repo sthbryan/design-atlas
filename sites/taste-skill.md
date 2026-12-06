@@ -12,7 +12,7 @@ licence: free. MIT (© 2026 Leonxlnx, GitHub `Leonxlnx/taste-skill`, about 90k s
 licence_class: open-source-permissive
 reviewed: 2026-09-25
 status: active
-related: [impeccable, hallmark, antislop-ui, ui-skills, emil-kowalski-skills]
+related: [impeccable, hallmark, antislop-ui, ui-skills]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
 
@@ -58,4 +58,4 @@ Install everything with `npx skills add Leonxlnx/taste-skill`, or one skill with
 
 ## Related
 
-[Impeccable](impeccable.md), [Hallmark](hallmark.md), [antislop-ui](antislop-ui.md), [UI Skills](ui-skills.md), [Emil Kowalski's skills](emil-kowalski-skills.md)
+[Impeccable](impeccable.md), [Hallmark](hallmark.md), [antislop-ui](antislop-ui.md), [UI Skills](ui-skills.md)

@@ -12,7 +12,7 @@ licence: Free to use. The AntV libraries behind the gallery (G2, X6 and friends)
 licence_class: open-source-permissive
 reviewed: 2026-11-28
 status: active
-related: [vega-lite-examples, python-graph-gallery, ant-design]
+related: [python-graph-gallery, ant-design]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [components](../topics/components.md)
 
@@ -49,4 +49,4 @@ There is no llms.txt, API or MCP server. The examples are plain pages with code 
 
 ## Related
 
-[Vega-Lite Examples](vega-lite-examples.md), [Python Graph Gallery](python-graph-gallery.md), [Ant Design](ant-design.md)
+[Python Graph Gallery](python-graph-gallery.md), [Ant Design](ant-design.md)

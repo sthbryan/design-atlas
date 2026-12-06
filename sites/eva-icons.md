@@ -11,8 +11,8 @@ pricing: free
 licence: Free. MIT licensed, with no paid tier
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: stale
-note: "Unmaintained: last release in March 2020 and last commit in March 2023."
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [ionicons, bootstrap-icons, useanimations, animated-icons, iconify]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [assets](../topics/assets.md), [motion](../topics/motion.md)

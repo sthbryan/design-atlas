@@ -12,7 +12,7 @@ licence: Alpha app with a public GitHub release; no licence statement verified d
 licence_class: not-stated
 reviewed: 2026-09-26
 status: active
-related: [navbar-gallery, apple-human-interface-guidelines, design-mobile-apps]
+related: [navbar-gallery, apple-human-interface-guidelines]
 ---
 [← Atlas](../site/home.md) · Topics: [navigation](../topics/navigation.md), [inspiration](../topics/inspiration.md)
 
@@ -51,4 +51,4 @@ The page does not advertise an agent channel. Its GitHub repository and releases
 
 ## Related
 
-[Navbar Gallery](navbar-gallery.md), [Apple Human Interface Guidelines](apple-human-interface-guidelines.md), [design-mobile-apps (Sleek)](design-mobile-apps.md)
+[Navbar Gallery](navbar-gallery.md), [Apple Human Interface Guidelines](apple-human-interface-guidelines.md)

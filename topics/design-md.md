@@ -24,8 +24,6 @@ Design systems written as a single markdown file an agent can read: the librarie
 - [Ansphare](../sites/ansphare.md) — Free gallery that pairs a design with its prompt, its DESIGN.md or a skill file you can drop into Claude or Cursor.
 - [Appinspo](../sites/appinspo.md) — A curated feed of about 760 app shots by device, plus a tool that turns a screenshot into an AI style brief.
 - [Aura](../sites/aura.md) — AI landing-page builder with templates, components, assets, a ~725-file DESIGN.md library and a remote MCP.
-- [Awesome Design Skills](../sites/awesome-design-skills.md) — A curated list of 67 DESIGN.md and SKILL.md design skills for agentic tools, updated continuously (at review).
-- [Design DNA](../sites/design-dna.md) — Turns references into a three-part JSON profile (tokens, style, WebGL effects), with measured colours and a ΔE verify loop.
 - [design.dev](../sites/design-dev.md) — Free generators for DESIGN.md, AGENTS.md, CLAUDE.md and more, plus component prompts and style packs; strict terms.
 - [DESIGN.md](../sites/designmd.md) — Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
 - [Design.md Store](../sites/designmd-store.md) — 51 free brand-inspired DESIGN.md packs plus clear docs on the Google DESIGN.md format; strict reuse terms.
@@ -33,12 +31,9 @@ Design systems written as a single markdown file an agent can read: the librarie
 - [DesignMD.cc](../sites/designmd-cc.md) — Free URL-to-DESIGN.md generator measuring live CSS, with an MIT CLI and a benchmark library.
 - [designmd.supply](../sites/designmd-supply.md) — Free open-source domain-to-DESIGN.md generator; copy as markdown, Tailwind v4 theme or CSS variables.
 - [Devault](../sites/devault.md) — Library of 2,383 DESIGN.md systems free to copy, each exportable to nine formats, alongside a paid reference collection and an MCP server.
-- [extract-design-system](../sites/extract-design-system.md) — Pulls colours, fonts, spacing, radii and shadows from a public URL into starter tokens.json and tokens.css, with a CI audit.
 - [getdesign.md](../sites/getdesign-md.md) — ~73 free MIT brand-analysis DESIGN.md files with previews and a one-command CLI install.
-- [Google's DESIGN.md format](../sites/design-md-format.md) — Apache-2.0 specification and CLI that gives coding agents a persistent, structured description of a visual identity.
 - [Hallmark](../sites/hallmark.md) — MIT anti-slop skill from Together AI: picks the page structure first, then runs 57 slop-test gates.
 - [Hyperbrowser DESIGNMD](../sites/hyperbrowser-design-md.md) — Paste a domain, get a basic Google-style DESIGN.md via Hyperbrowser's branding API (bring your own key).
-- [ibelick UI Skills](../sites/ibelick-ui-skills.md) — Seven short MIT skills: baseline-ui rules, motion-performance and accessibility fixes, and an evidence-gated improve-ui auditor.
 - [Impeccable](../sites/impeccable.md) — Apache-2.0 design skill with 24 commands, a deterministic slop detector for CI, and PRODUCT.md/DESIGN.md context.
 - [Inspo](../sites/inspo.md) — Searchable archive of production-site screens with live-source links, extracted design profiles and a free hosted MCP.
 - [Layout UI](../sites/layout-ui.md) — Reskinnable component system on Base UI with semantic tokens, a layout.md theme kit, registry and MCP.
@@ -46,19 +41,11 @@ Design systems written as a single markdown file an agent can read: the librarie
 - [Neuform](../sites/neuform.md) — Remixable AI-generated landing pages with per-template design breakdowns and 71 copyable prompt skills.
 - [OpenDesign](../sites/open-design.md) — Apache-2.0 local design engine for coding agents, with 151 forkable DESIGN.md packages and MCP.
 - [Refero Styles](../sites/refero-styles.md) — 2,000+ real brand styles extracted into agent-readable DESIGN.md files, searchable by mood, with an MCP connection.
-- [Stitch Skills](../sites/stitch-skills.md) — Google Labs' Stitch skills and source of the "Stitch format"; three DESIGN.md writers with different layouts.
-- [StyleSeed](../sites/styleseed.md) — 23-skill engine that locks decisions in STYLESEED.md, builds OKLCH palettes from one colour, and scores UI to 80 or above.
-- [Superdesign](../sites/superdesign-skill.md) — Drives the hosted superdesign.dev canvas from your agent to branch drafts and compare models.
 - [TailGrids](../sites/tailgrids.md) — React and Tailwind library with blocks, Figma system, CLI, MCP server, llms.txt and a design.md; MIT core, paid Pro blocks.
 - [TypeUI](../sites/typeui.md) — Style-named design skills (SKILL.md + DESIGN.md) via an MIT CLI/registry and a paid hosted MCP.
-- [TypeUI DESIGN.md Extractor](../sites/design-md-chrome.md) — MIT Chrome extension that turns the open tab's computed styles into a DESIGN.md or SKILL.md, locally.
 - [UI Skills](../sites/ui-skills.md) — 306 design-engineering skills from 84 authors, with a routing skill, CLI, MCP and 18 real company DESIGN.md files.
-- [UI UX Pro Max](../sites/ui-ux-pro-max.md) — Searchable local database of styles, palettes and font pairs, queried by a script; writes MASTER.md plus page overrides.
-- [Ultimate Tokens](../sites/ultimate-tokens.md) — HCT palette and design-token generator exporting CSS, Tailwind, DTCG and DESIGN.md, with a brand-kit MCP.
 - [Vessa](../sites/vessa.md) — Paid hosted brand guidelines with motion tokens, a public brand.json and llms.txt per brand, and an OAuth MCP.
 - [Vibrant Design](../sites/vibrant-design.md) — Curated library of websites, sections and launch videos that turns each design into build notes and a DESIGN.md for coding agents.
-- [visualize (display.dev)](../sites/visualize.md) — Brand-aware HTML reports, decks and dashboards, checked by named bans and deterministic detectors.
-- [WebDesignHot Design MD](../sites/webdesignhot-design-md.md) — A curated catalogue of 470 DESIGN.md files in the WebDesignHot v0.2 format, with CLI and MCP for agents.
 <!-- atlas:sources:end -->
 
 ## Format comparison
@@ -77,7 +64,6 @@ Design systems written as a single markdown file an agent can read: the librarie
 | [DesignMD.cc](../sites/designmd-cc.md) | Nine-part layout | Responsive Behavior (measured breakpoints), Agent Prompt Guide; tokens JSON | Web, `npx @designmdcc/cli` | Not stated; CLI MIT |
 | [OpenDesign](../sites/open-design.md) | Nine-part layout, plus `manifest.json` and `tokens.css` | Responsive Behavior, Agent Prompt Guide with known gaps; optional USAGE.md, DTCG JSON, Tailwind v4 | GitHub repo, `od` CLI, MCP | Per package (`manifest.source`); software Apache-2.0 |
 | [TypeUI](../sites/typeui.md) | Own format: short YAML + Overview, Style Foundations, Colors | Companion `SKILL.md`: Accessibility, Writing Tone, Do/Don't rules, Component Rule Expectations, Quality Gates | `npx typeui.sh pull`, GitHub, OAuth MCP | Registry MIT; site files under an EULA |
-| [TypeUI DESIGN.md Extractor](../sites/design-md-chrome.md) | TypeUI format, no YAML | Mission, Brand, Accessibility, Writing Tone, Quality Gates (mostly fixed template text) | Chrome extension, local download | MIT template; extracted brand values aren't yours |
 | [Impeccable](../sites/impeccable.md) | Google Stitch format, written by `/impeccable document` | Separate `PRODUCT.md` (users, purpose, accessibility); its detector checks code against the documented fonts, colours, type sizes and radii | Agent skill command, `npx impeccable` | Not stated; tool Apache-2.0 |
 | [design.dev](../sites/design-dev.md) | Google spec, linted against eight rules that mirror `@google/design.md` | Exports CSS variables, Tailwind v4 or DTCG JSON; its style packs also ship as `SKILL.md`, a Cursor rule and a prompt overlay | Web generator (copy or export), style packs at fixed URLs | Not stated; Terms forbid republishing |
 | [agentcn](../sites/agentcn.md) (Extract DESIGN.md recipe) | designmd.supply's pipeline with one vision-model call | Tailwind v4 `@theme` block and CSS variables | shadcn CLI or MCP install into your agent project; needs a context.dev key | Recipe code MIT; output not stated |

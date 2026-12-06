@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (© 2025 Hardik Pandya; about 17.6k stars at review, last push 2026-03-17).
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [no-ai-slop, antislop-ui, taste-skill, ui-skills]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [antislop-ui, taste-skill, ui-skills]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [documentation](../topics/documentation.md)
 
@@ -55,4 +56,4 @@ Install with `npx skills add hardikpandya/stop-slop`, or copy the folder into yo
 
 ## Related
 
-[No AI Slop](no-ai-slop.md), [antislop-ui](antislop-ui.md), [Taste Skill](taste-skill.md), [UI Skills](ui-skills.md)
+[antislop-ui](antislop-ui.md), [Taste Skill](taste-skill.md), [UI Skills](ui-skills.md)

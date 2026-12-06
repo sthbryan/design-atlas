@@ -12,7 +12,7 @@ licence: Free and MIT-licensed. The live docs and homepage listed 136 components
 licence_class: open-source-permissive
 reviewed: 2026-09-29
 status: active
-related: [shadcn-ui, ionicons, design-mobile-apps]
+related: [shadcn-ui, ionicons]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md), [ai-interfaces](../topics/ai-interfaces.md)
 
@@ -50,4 +50,4 @@ The official `llms.txt` indexes the documentation and agent resources. The docs 
 
 ## Related
 
-[shadcn/ui](shadcn-ui.md), [Ionicons](ionicons.md), [design-mobile-apps (Sleek)](design-mobile-apps.md)
+[shadcn/ui](shadcn-ui.md), [Ionicons](ionicons.md)

@@ -13,7 +13,7 @@ licence_class: open-source-permissive
 reviewed: 2026-11-26
 status: broken
 note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; also flagged by the 2026-11-23 URL health report).
-related: [impeccable, hallmark, ui-skills, design-lab, designer-skills]
+related: [impeccable, hallmark, ui-skills]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [components](../topics/components.md), [typography-and-styles](../topics/typography-and-styles.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -59,4 +59,4 @@ Install with `npx skills add https://github.com/dammyjay93/interface-design --sk
 
 ## Related
 
-[Impeccable](impeccable.md), [Hallmark](hallmark.md), [UI Skills](ui-skills.md), [Design Lab](design-lab.md), [Designer Skills](designer-skills.md)
+[Impeccable](impeccable.md), [Hallmark](hallmark.md), [UI Skills](ui-skills.md)

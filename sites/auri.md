@@ -12,7 +12,7 @@ licence: The keyboard and core writing features have a free plan with usage limi
 licence_class: proprietary-paid
 reviewed: 2026-09-26
 status: active
-related: [aura, ai-ux-playground, appinspo, design-mobile-apps]
+related: [aura, ai-ux-playground, appinspo]
 ---
 [← Atlas](../site/home.md) · Topics: [ai-interfaces](../topics/ai-interfaces.md), [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -51,4 +51,4 @@ There is no published MCP, API, CLI, registry, llms.txt or skill for design use.
 
 ## Related
 
-[Aura](aura.md), [AI UX Playground](ai-ux-playground.md), [Appinspo](appinspo.md), [design-mobile-apps (Sleek)](design-mobile-apps.md)
+[Aura](aura.md), [AI UX Playground](ai-ux-playground.md), [Appinspo](appinspo.md)

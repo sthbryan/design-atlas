@@ -11,8 +11,9 @@ pricing: freemium
 licence: free. MIT (repo `LICENSE`). About 130.7k GitHub stars at review; skills.sh counts 371k installs of the main skill and 748k across the repo. A paid "Premium" tier is sold at uupm.cc. One bundled sibling skill (`ui-styling`) ships an Apache-2.0 `LICENSE.txt` and a folder of OFL fonts.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [impeccable, hallmark, ui-skills, typeui, anthropic-skills]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [impeccable, hallmark, ui-skills, typeui]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [design-md](../topics/design-md.md), [typography-and-styles](../topics/typography-and-styles.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -57,4 +58,4 @@ In Claude Code, run `/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skil
 
 ## Related
 
-[Impeccable](impeccable.md), [Hallmark](hallmark.md), [UI Skills](ui-skills.md), [TypeUI](typeui.md), [Anthropic Skills](anthropic-skills.md)
+[Impeccable](impeccable.md), [Hallmark](hallmark.md), [UI Skills](ui-skills.md), [TypeUI](typeui.md)

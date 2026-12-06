@@ -12,7 +12,7 @@ licence: Free plan; Individual $19.99, Team $24.99 and Enterprise $119.99 per us
 licence_class: mixed
 reviewed: 2026-09-25
 status: active
-related: [lottiefiles-motion-design, rive, animated-icons, useanimations]
+related: [rive, animated-icons, useanimations]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [assets](../topics/assets.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -56,4 +56,4 @@ The Lottie Creator MCP (`npx -y @lottiefiles/creator-mcp@latest`, MIT, 0.2.2 at 
 
 ## Related
 
-[LottieFiles Motion Design Skill](lottiefiles-motion-design.md), [Rive](rive.md), [Animated Icons](animated-icons.md), [useAnimations](useanimations.md)
+[Rive](rive.md), [Animated Icons](animated-icons.md), [useAnimations](useanimations.md)

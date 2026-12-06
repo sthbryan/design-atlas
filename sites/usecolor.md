@@ -12,7 +12,7 @@ licence: Free to use with a Pro tier at $5 per month or $50 per year at review, 
 licence_class: proprietary-paid
 reviewed: 2026-11-11
 status: active
-related: [colorbox, hihayk-scale, poline]
+related: [colorbox]
 ---
 [← Atlas](../site/home.md) · Topics: [color](../topics/color.md), [data-viz](../topics/data-viz.md)
 
@@ -60,4 +60,4 @@ Open it when the palette has a job to do — a chart, a dashboard, a status syst
 
 ## Related
 
-[ColorBox](colorbox.md), [Scale](hihayk-scale.md), [Poline](poline.md)
+[ColorBox](colorbox.md)

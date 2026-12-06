@@ -40,8 +40,6 @@ Interface sounds for the web: semantic cue sets, synthesis libraries, sound-enab
 - [SND](../sites/snd.md) — A small library of handcrafted UI sounds with an npm package that plays them from code.
 - [Sonniss](../sites/sonniss.md) — A marketplace of interface sound libraries: 185 packs of clicks, confirms and alerts, royalty-free commercial (at review).
 - [soundcn](../sites/soundcn.md) — 813 recorded UI and game sounds installed via shadcn CLI; 110 Blizzard clips are non-commercial only.
-- [tiks](../sites/tiks.md) — Procedural UI sounds for the web with zero audio files, four themes and framework adapters.
-- [Tone.js](../sites/tonejs.md) — MIT Web Audio framework with synths, effects and scheduling, for building interface cues instead of downloading them.
 - [UI SFX](../sites/uisfx.md) — 78 semantic UI sound cues in 12 swappable packs; MIT runtime, CC0 audio, llms.txt and agent guide.
 - [User Interface Wiki](../sites/user-interface-wiki.md) — Raphael Salaja's nine demo-rich articles on motion, sound and type, installable as a 152-rule agent skill.
 <!-- atlas:sources:end -->

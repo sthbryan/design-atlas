@@ -12,7 +12,7 @@ licence: Free to read and follow. The guidance is Visa's own; copying its charts
 licence_class: proprietary-free
 reviewed: 2026-11-28
 status: active
-related: [cloudscape-data-visualization, cfpb-design-system, gov-scot-design-system]
+related: [cloudscape-data-visualization, gov-scot-design-system]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [documentation](../topics/documentation.md)
 
@@ -49,4 +49,4 @@ An `llms.txt` at the design.visa.com root points at the guidance. An agent can c
 
 ## Related
 
-[Cloudscape Data Visualization](cloudscape-data-visualization.md), [CFPB Design System](cfpb-design-system.md), [Scottish Government Design System](gov-scot-design-system.md)
+[Cloudscape Data Visualization](cloudscape-data-visualization.md), [Scottish Government Design System](gov-scot-design-system.md)

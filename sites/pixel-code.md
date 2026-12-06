@@ -13,7 +13,8 @@ licence_class: open-source-permissive
 licences:
   fonts: open-source-permissive
 reviewed: 2026-11-11
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [silkscreen, monogram, fusion-pixel-font]
 ---
 [← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [assets](../topics/assets.md)

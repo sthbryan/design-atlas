@@ -11,7 +11,8 @@ pricing: free
 licence: Vega-Lite is released under the BSD 3-Clause licence; the gallery pages and their example specs follow the project licence.
 licence_class: open-source-permissive
 reviewed: 2026-11-28
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [python-graph-gallery, dataviz-project, ant-design-charts]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md)

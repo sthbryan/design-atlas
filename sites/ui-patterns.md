@@ -12,7 +12,7 @@ licence: The site's written pattern material is CC BY-NC-SA 2.5 Denmark; give at
 licence_class: cc-noncommercial
 reviewed: 2026-09-26
 status: active
-related: [laws-of-ux, user-interface-wiki, interface-design, awesome-design-systems]
+related: [laws-of-ux, user-interface-wiki, interface-design]
 ---
 [← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [navigation](../topics/navigation.md), [inspiration](../topics/inspiration.md)
 
@@ -44,4 +44,4 @@ Describe an interface pattern with the user problem it solves, the conditions wh
 
 ## Related
 
-[Laws of UX](laws-of-ux.md), [User Interface Wiki](user-interface-wiki.md), [Interface Design](interface-design.md), [Awesome Design Systems](awesome-design-systems.md)
+[Laws of UX](laws-of-ux.md), [User Interface Wiki](user-interface-wiki.md), [Interface Design](interface-design.md)

@@ -12,7 +12,7 @@ licence: gallery, gallery prompts, the MCP catalogue tools and the onboarding sk
 licence_class: proprietary-paid
 reviewed: 2026-11-11
 status: active
-related: [60fps, motionsites, motion-primitives, lottiefiles-motion-design]
+related: [60fps, motionsites, motion-primitives]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md), [inspiration](../topics/inspiration.md)
 
@@ -58,4 +58,4 @@ This is built agent-first. The site publishes `llms.txt`, a `skill.md` that an a
 
 ## Related
 
-[60fps](60fps.md), [MotionSites AI](motionsites.md), [Motion Primitives](motion-primitives.md), [LottieFiles Motion Design Skill](lottiefiles-motion-design.md)
+[60fps](60fps.md), [MotionSites AI](motionsites.md), [Motion Primitives](motion-primitives.md)

@@ -12,7 +12,7 @@ licence: Free, no account. The site's source and data files are MIT-licensed on 
 licence_class: open-source-permissive
 reviewed: 2026-09-25
 status: active
-related: [designeer, design-spells, emil-kowalski-skills, jakub-krehel-skills, minimal-gallery]
+related: [designeer, design-spells, minimal-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -54,4 +54,4 @@ No llms.txt, MCP or API. The data does live in plain TypeScript files in the pub
 
 ## Related
 
-[Designeer](designeer.md), [Design Spells](design-spells.md), [Emil Kowalski's skills](emil-kowalski-skills.md), [Jakub Krehel's skills](jakub-krehel-skills.md), [Minimal Gallery](minimal-gallery.md)
+[Designeer](designeer.md), [Design Spells](design-spells.md), [Minimal Gallery](minimal-gallery.md)

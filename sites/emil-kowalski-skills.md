@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (© 2026 Emil Kowalski, repo-root `LICENSE`; about 41k stars at review, last skill change 2026-09-15). The author's site also promotes a paid course, aiforui.dev, which you don't need to use the skills.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [jakub-krehel-skills, ui-skills, impeccable, easing-wizard, transitions-dev]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [ui-skills, impeccable, easing-wizard, transitions-dev]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [motion](../topics/motion.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -60,4 +61,4 @@ Run `npx skills@latest add emilkowalski/skills` to install all of them, or add `
 
 ## Related
 
-[Jakub Krehel's skills](jakub-krehel-skills.md), [UI Skills](ui-skills.md), [Impeccable](impeccable.md), [Easing Wizard](easing-wizard.md), [Transitions.dev](transitions-dev.md)
+[UI Skills](ui-skills.md), [Impeccable](impeccable.md), [Easing Wizard](easing-wizard.md), [Transitions.dev](transitions-dev.md)
