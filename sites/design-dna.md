@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT ("the design-dna authors"). About 1.8k GitHub stars and 5.1k skills.sh installs at review. The optional scripts need the `sharp` image library from npm.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [extract-design-system, styleseed, neuform, aura, paper-shaders]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [neuform, aura, paper-shaders]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [design-md](../topics/design-md.md), [color](../topics/color.md), [3d-and-shaders](../topics/3d-and-shaders.md)
 
@@ -56,4 +57,4 @@ Install with `npx skills add zanwei/design-dna` (add `-a claude-code -g -y` for 
 
 ## Related
 
-[extract-design-system](extract-design-system.md), [StyleSeed](styleseed.md), [Neuform](neuform.md), [Aura](aura.md), [Paper Shaders](paper-shaders.md)
+[Neuform](neuform.md), [Aura](aura.md), [Paper Shaders](paper-shaders.md)

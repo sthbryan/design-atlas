@@ -12,7 +12,7 @@ licence: Free / MIT
 licence_class: open-source-permissive
 reviewed: 2026-09-25
 status: active
-related: [circle-loaders, jakub-krehel-skills, gradient-spin, loader-buttons]
+related: [circle-loaders, gradient-spin, loader-buttons]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md)
 
@@ -54,4 +54,4 @@ Good. `/llms.txt` lists every spinner with a one-line description and its import
 
 ## Related
 
-[Circle Loaders](circle-loaders.md), [Jakub Krehel's skills](jakub-krehel-skills.md), [Gradient Spin](gradient-spin.md), [Loader Buttons](loader-buttons.md)
+[Circle Loaders](circle-loaders.md), [Gradient Spin](gradient-spin.md), [Loader Buttons](loader-buttons.md)

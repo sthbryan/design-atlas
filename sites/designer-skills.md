@@ -11,7 +11,8 @@ pricing: free
 licence: free. MIT, © 2026 MC Dean (about 2.8k stars at review; single skills show about 1.4k–2.7k installs each on skills.sh). Last push 2026-09-05.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [ui-skills, laws-of-ux, interface-design, design-system-checklist, impeccable]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md), [typography-and-styles](../topics/typography-and-styles.md), [documentation](../topics/documentation.md)

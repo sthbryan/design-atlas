@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (repo-root `LICENSE`, © 2025 Wondel.ai sp. z o.o.; about 2.3k stars at review, last change 2026-09-10). The "Further reading" links in the skills include Amazon affiliate tags.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [laws-of-ux, anthropic-design-plugin, ibelick-ui-skills, impeccable, good-ui]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [laws-of-ux, impeccable, good-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md), [typography-and-styles](../topics/typography-and-styles.md)
 
@@ -57,4 +58,4 @@ Install the design set in Claude Code with `/plugin marketplace add wondelai/ski
 
 ## Related
 
-[Laws of UX](laws-of-ux.md), [Anthropic Design Plugin](anthropic-design-plugin.md), [ibelick UI Skills](ibelick-ui-skills.md), [Impeccable](impeccable.md), [Good UI](good-ui.md)
+[Laws of UX](laws-of-ux.md), [Impeccable](impeccable.md), [Good UI](good-ui.md)

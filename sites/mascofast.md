@@ -12,7 +12,7 @@ licence: paid credits, with no free generation. Starter is $9, Growth $29 and St
 licence_class: proprietary-paid
 reviewed: 2026-09-25
 status: active
-related: [animated-icons, useanimations, icoon, lottiefiles-motion-design]
+related: [animated-icons, useanimations, icoon]
 ---
 [← Atlas](../site/home.md) · Topics: [assets](../topics/assets.md), [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -53,4 +53,4 @@ Mascofast publishes an `llms.txt` with its main pages, product facts and a note 
 
 ## Related
 
-[Animated Icons](animated-icons.md), [useAnimations](useanimations.md), [Icoon](icoon.md), [LottieFiles Motion Design Skill](lottiefiles-motion-design.md)
+[Animated Icons](animated-icons.md), [useAnimations](useanimations.md), [Icoon](icoon.md)

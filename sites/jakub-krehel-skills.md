@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (© 2026 Jakub Krehel, repo-root `LICENSE`; about 7.2k stars at review, last change 2026-08-29). The Claude Code plugin is called `interfaces` (version 1.6.3 at review).
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [emil-kowalski-skills, ui-skills, impeccable, hallmark, oklch]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [ui-skills, impeccable, hallmark, oklch]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md), [typography-and-styles](../topics/typography-and-styles.md), [color](../topics/color.md)
 
@@ -60,4 +61,4 @@ A suite of 11 skills from Jakub Krehel, who writes jakub.kr and the design engin
 
 ## Related
 
-[Emil Kowalski's skills](emil-kowalski-skills.md), [UI Skills](ui-skills.md), [Impeccable](impeccable.md), [Hallmark](hallmark.md), [OKLCH](oklch.md)
+[UI Skills](ui-skills.md), [Impeccable](impeccable.md), [Hallmark](hallmark.md), [OKLCH](oklch.md)

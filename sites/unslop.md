@@ -11,8 +11,9 @@ pricing: free
 licence: The GitHub repository (heydamir/unslop) carries a CC-BY-4.0 licence at review (21,785 stars), so it can be reused with attribution.
 licence_class: cc-attribution
 reviewed: 2026-11-26
-status: active
-related: [no-ai-slop, stop-slop, vercel-web-design-guidelines]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [impeccable]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ai-interfaces](../topics/ai-interfaces.md)
 
@@ -48,4 +49,4 @@ The skill installs into Claude Code; the repository is the source of truth for t
 
 ## Related
 
-[No AI Slop](no-ai-slop.md), [Stop Slop](stop-slop.md), [Vercel Web Design Guidelines](vercel-web-design-guidelines.md)
+[Impeccable](impeccable.md)

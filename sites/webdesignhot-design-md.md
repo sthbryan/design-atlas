@@ -11,8 +11,9 @@ pricing: free
 licence: The repository is released under the MIT licence. Each file keeps a lineage block crediting the original brand design, and the files themselves are reconstructions, not the brands' own documents.
 licence_class: open-source-permissive
 reviewed: 2026-11-28
-status: active
-related: [getdesign-md, design-md-format, hyperbrowser-design-md]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [getdesign-md, hyperbrowser-design-md]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -49,4 +50,4 @@ Install the CLI (`npx @webdesignhot/design-md submit ./DESIGN.md`) to lint and s
 
 ## Related
 
-[getdesign.md](getdesign-md.md), [Google's DESIGN.md format](design-md-format.md), [Hyperbrowser DESIGNMD](hyperbrowser-design-md.md)
+[getdesign.md](getdesign-md.md), [Hyperbrowser DESIGNMD](hyperbrowser-design-md.md)

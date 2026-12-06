@@ -12,7 +12,7 @@ licence: 'a free subset plus one-time plans: Premium $129 and Exclusive $549 (th
 licence_class: proprietary-paid
 reviewed: 2026-09-25
 status: active
-related: [rareui, devouring-details, emil-kowalski-skills, aceternity-ui, motion-primitives, cult-ui]
+related: [rareui, devouring-details, aceternity-ui, motion-primitives, cult-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md)
 
@@ -50,4 +50,4 @@ Free components install with the shadcn CLI through the `@skiper-ui` namespace, 
 
 ## Related
 
-[Rare UI](rareui.md), [Devouring Details](devouring-details.md), [Emil Kowalski's skills](emil-kowalski-skills.md), [Aceternity UI](aceternity-ui.md), [Motion Primitives](motion-primitives.md), [Cult UI](cult-ui.md)
+[Rare UI](rareui.md), [Devouring Details](devouring-details.md), [Aceternity UI](aceternity-ui.md), [Motion Primitives](motion-primitives.md), [Cult UI](cult-ui.md)

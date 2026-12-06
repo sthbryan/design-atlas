@@ -12,7 +12,7 @@ licence: free, with no account. The quota is five generations per day per IP (th
 licence_class: mixed
 reviewed: 2026-09-25
 status: active
-related: [hyperbrowser-design-md, design-md-chrome, designmd, refero-styles, open-design, getdesign-md]
+related: [hyperbrowser-design-md, designmd, refero-styles, open-design, getdesign-md]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -55,4 +55,4 @@ A side project by Aditya Raj that measures a live website and writes a DESIGN.md
 
 ## Related
 
-[Hyperbrowser DESIGNMD](hyperbrowser-design-md.md), [TypeUI DESIGN.md Extractor](design-md-chrome.md), [DESIGN.md](designmd.md), [Refero Styles](refero-styles.md), [OpenDesign](open-design.md), [getdesign.md](getdesign-md.md)
+[Hyperbrowser DESIGNMD](hyperbrowser-design-md.md), [DESIGN.md](designmd.md), [Refero Styles](refero-styles.md), [OpenDesign](open-design.md), [getdesign.md](getdesign-md.md)

@@ -11,8 +11,9 @@ pricing: free
 licence: The list repository is released under the MIT licence. Each linked skill keeps its own licence and terms.
 licence_class: open-source-permissive
 reviewed: 2026-11-28
-status: active
-related: [webdesignhot-design-md, design-agent-skills, getdesign-md]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [getdesign-md]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [agent-skills](../topics/agent-skills.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -48,4 +49,4 @@ The list itself offers no MCP, API or installable skill; it points at repositori
 
 ## Related
 
-[WebDesignHot Design MD](webdesignhot-design-md.md), [Design Agent Skills](design-agent-skills.md), [getdesign.md](getdesign-md.md)
+[getdesign.md](getdesign-md.md)

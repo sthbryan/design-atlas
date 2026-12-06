@@ -12,7 +12,7 @@ licence: Not stated on the pages reviewed at review; treat the content as a refe
 licence_class: not-stated
 reviewed: 2026-11-26
 status: active
-related: [laws-of-ux, agents-kit, designmd]
+related: [laws-of-ux, designmd]
 ---
 [← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [ai-interfaces](../topics/ai-interfaces.md)
 
@@ -54,4 +54,4 @@ The HAX (Human-AI eXperience) Toolkit design library is Microsoft's interactive 
 
 ## Related
 
-[Laws of UX](laws-of-ux.md), [Agents Kit](agents-kit.md), [DESIGN.md](designmd.md)
+[Laws of UX](laws-of-ux.md), [DESIGN.md](designmd.md)

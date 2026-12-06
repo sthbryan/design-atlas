@@ -12,7 +12,7 @@ licence: Free at review, with no account. Every pack is presented as free for pe
 licence_class: mixed
 reviewed: 2026-11-02
 status: active
-related: [iconify, free-icon-resources, lucide, icons0]
+related: [iconify, lucide, icons0]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [assets](../topics/assets.md)
 
@@ -56,4 +56,4 @@ No `llms.txt`, MCP server, API or CLI was found at review. Icon detail pages are
 
 ## Related
 
-[Iconify](iconify.md), [Free Icon Resources](free-icon-resources.md), [Lucide](lucide.md), [icons0](icons0.md)
+[Iconify](iconify.md), [Lucide](lucide.md), [icons0](icons0.md)

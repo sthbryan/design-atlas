@@ -11,7 +11,8 @@ pricing: free
 licence: The A11Y.md repository states MIT; the website describes the project as open source.
 licence_class: open-source-permissive
 reviewed: 2026-09-30
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [uswds, ui-playbook]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md)

@@ -11,7 +11,8 @@ pricing: free
 licence: The repository is released under the MIT licence. The Google Fonts themselves keep their own licences (mostly OFL).
 licence_class: open-source-permissive
 reviewed: 2026-11-28
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [usecolor, getdesign-md, ramps]
 ---
 [← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [inspiration](../topics/inspiration.md)

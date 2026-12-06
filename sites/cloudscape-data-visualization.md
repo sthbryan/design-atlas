@@ -12,7 +12,7 @@ licence: Free and open source. The Cloudscape components repository is released 
 licence_class: open-source-permissive
 reviewed: 2026-11-28
 status: active
-related: [visa-design-system, cfpb-design-system, gov-scot-design-system]
+related: [visa-design-system, gov-scot-design-system]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [documentation](../topics/documentation.md)
 
@@ -49,4 +49,4 @@ The `llms.txt` at cloudscape.design is the agent entry point: it links every doc
 
 ## Related
 
-[Visa Product Design System](visa-design-system.md), [CFPB Design System](cfpb-design-system.md), [Scottish Government Design System](gov-scot-design-system.md)
+[Visa Product Design System](visa-design-system.md), [Scottish Government Design System](gov-scot-design-system.md)

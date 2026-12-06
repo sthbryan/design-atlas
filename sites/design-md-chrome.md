@@ -11,7 +11,8 @@ pricing: free
 licence: "free. The repo is MIT, with 2,907 stars and 315 forks at review. It's also listed on the Chrome Web Store as \"DESIGN.md Style Extractor - TypeUI\" (manifest version 0.4.0). No separate terms apply to the generated files: they come from the page you're viewing plus the extension's own MIT template text."
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [typeui, designmd-cc, hyperbrowser-design-md, designmd, refero-styles]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [agents-and-prompts](../topics/agents-and-prompts.md), [typography-and-styles](../topics/typography-and-styles.md)

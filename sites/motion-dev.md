@@ -12,7 +12,7 @@ licence: Free and MIT for the `motion`, `motion/react` and `motion-v` packages; 
 licence_class: mixed
 reviewed: 2026-09-25
 status: active
-related: [motion-primitives, dialkit, easing-wizard, emil-kowalski-skills, gsap]
+related: [motion-primitives, dialkit, easing-wizard, gsap]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md), [components](../topics/components.md)
 
@@ -58,4 +58,4 @@ The site's `/llms.txt` indexes about 290 docs, tutorials and troubleshooting pag
 
 ## Related
 
-[Motion Primitives](motion-primitives.md), [DialKit](dialkit.md), [Easing Wizard](easing-wizard.md), [Emil Kowalski's skills](emil-kowalski-skills.md), [GSAP](gsap.md)
+[Motion Primitives](motion-primitives.md), [DialKit](dialkit.md), [Easing Wizard](easing-wizard.md), [GSAP](gsap.md)

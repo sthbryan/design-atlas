@@ -496,32 +496,6 @@
       ]
     },
     {
-      "slug": "a11ymd",
-      "path": "sites/a11ymd.md",
-      "title": "A11Y.md",
-      "description": "Accessibility guidance for coding agents, presented as a concise visual guide with concrete interface examples and setup steps.",
-      "url": "https://fecarrico.github.io/a11ymd/en/",
-      "type": "agent-skill",
-      "formats": "Markdown standard · WCAG 2.2 guidance · agent setup guide",
-      "topics": [
-        "agent-skills",
-        "ux-patterns"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "llms-txt"
-      ],
-      "pricing": "free",
-      "licence": "The A11Y.md repository states MIT; the website describes the project as open source.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-30",
-      "status": "active",
-      "related": [
-        "uswds",
-        "ui-playbook"
-      ]
-    },
-    {
       "slug": "aave-design",
       "path": "sites/aave-design.md",
       "title": "Aave Design & Engineering",
@@ -623,37 +597,6 @@
       ]
     },
     {
-      "slug": "accesslint-skills",
-      "path": "sites/accesslint-skills.md",
-      "title": "AccessLint Skills",
-      "description": "Five WCAG-EM accessibility skills (scan, inspect, audit, fix, diff) that grade every finding by evidence.",
-      "url": "https://github.com/AccessLint/skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection · Claude Code plugin · local MCP server",
-      "topics": [
-        "agent-skills",
-        "ux-patterns"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "mcp",
-        "cli",
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. The README and plugin manifest say MIT, but the repo has no licence file (about 100 stars at review, plugin version 0.10.3, last change 2026-08-25). The npm packages the skills run (`@accesslint/cli`, `@accesslint/mcp`, `@accesslint/core`, `@accesslint/chrome`) are published as MIT. A separate hosted connector needs an accesslint.com account.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "addy-osmani-web-quality-skills",
-        "anthropic-design-plugin",
-        "inclusive-components",
-        "vercel-web-design-guidelines",
-        "impeccable"
-      ]
-    },
-    {
       "slug": "aceternity-ui",
       "path": "sites/aceternity-ui.md",
       "title": "Aceternity UI",
@@ -707,35 +650,6 @@
       "related": [
         "lusion",
         "locomotive"
-      ]
-    },
-    {
-      "slug": "addy-osmani-web-quality-skills",
-      "path": "sites/addy-osmani-web-quality-skills.md",
-      "title": "Web Quality Skills",
-      "description": "Addy Osmani's six measurement-first skills: audit with Lighthouse and DevTools, fix, then re-run the same WCAG 2.2 audit.",
-      "url": "https://github.com/addyosmani/web-quality-skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection · Claude Code, Codex and Gemini CLI plugin",
-      "topics": [
-        "agent-skills",
-        "ux-patterns"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (repo-root `LICENSE`, © 2026 Addy Osmani; about 2.8k stars at review, version 2.0.0, last change 2026-08-24). The README calls the project unofficial.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "accesslint-skills",
-        "anthropic-design-plugin",
-        "vercel-web-design-guidelines",
-        "inclusive-components",
-        "ibelick-ui-skills"
       ]
     },
     {
@@ -861,7 +775,6 @@
       "status": "active",
       "related": [
         "21st-dev",
-        "agents-kit",
         "shadcn-ui"
       ]
     },
@@ -928,35 +841,6 @@
       ]
     },
     {
-      "slug": "agents-kit",
-      "path": "sites/agents-kit.md",
-      "title": "Agents Kit",
-      "description": "224 registry entries of React components for chat, voice agents, tool approvals and generative UI, copied into your app.",
-      "url": "https://agents-ui.github.io/agents-kit/",
-      "type": "component-registry",
-      "formats": "shadcn-compatible registry · chat and voice agent components · app examples",
-      "topics": [
-        "ai-interfaces",
-        "components",
-        "agents-and-prompts"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "registry",
-        "llms-txt"
-      ],
-      "pricing": "free",
-      "licence": "A registry that collects components from several open sources, so each entry keeps its upstream licence. The repository records them in its third-party notices at review; check the entry you take.",
-      "licence_class": "mixed",
-      "reviewed": "2026-11-26",
-      "status": "active",
-      "related": [
-        "shadcn-ui",
-        "kokonut-ui",
-        "prompt-kit"
-      ]
-    },
-    {
       "slug": "ai-ux-playground",
       "path": "sites/ai-ux-playground.md",
       "title": "AI UX Playground",
@@ -980,9 +864,9 @@
       "reviewed": "2026-09-26",
       "status": "active",
       "related": [
-        "anthropic-design-plugin",
-        "accesslint-skills",
-        "ui-ux-pro-max"
+        "shape-of-ai",
+        "prompt-kit",
+        "kombai"
       ]
     },
     {
@@ -1066,7 +950,6 @@
       "status": "active",
       "related": [
         "laws-of-ux",
-        "agents-kit",
         "designmd"
       ]
     },
@@ -1246,7 +1129,6 @@
       "reviewed": "2026-09-29",
       "status": "active",
       "related": [
-        "design-mobile-apps",
         "ionicons"
       ]
     },
@@ -1274,7 +1156,6 @@
       "reviewed": "2026-09-25",
       "status": "active",
       "related": [
-        "lottiefiles-motion-design",
         "morphrig",
         "efecto",
         "animated-icons"
@@ -1607,7 +1488,6 @@
       "reviewed": "2026-11-28",
       "status": "active",
       "related": [
-        "vega-lite-examples",
         "python-graph-gallery",
         "ant-design"
       ]
@@ -1641,68 +1521,6 @@
       ]
     },
     {
-      "slug": "anthropic-design-plugin",
-      "path": "sites/anthropic-design-plugin.md",
-      "title": "Anthropic Design Plugin",
-      "description": "Anthropic's Apache-2.0 designer plugin: structured critique, UX copy, WCAG review and handoff templates.",
-      "url": "https://github.com/anthropics/knowledge-work-plugins/tree/main/design",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection · Claude Code and Cowork plugin",
-      "topics": [
-        "agent-skills",
-        "ux-patterns",
-        "documentation"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. Apache-2.0 (repo-root `LICENSE`; `anthropics/knowledge-work-plugins` had about 25.6k stars at review). The design plugin is version 1.2.0; its folder last changed 2026-09-21.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "wondelai-skills",
-        "accesslint-skills",
-        "addy-osmani-web-quality-skills",
-        "design-system-checklist",
-        "laws-of-ux",
-        "impeccable"
-      ]
-    },
-    {
-      "slug": "anthropic-skills",
-      "path": "sites/anthropic-skills.md",
-      "title": "Anthropic Skills",
-      "description": "Anthropic's frontend-design anti-default skill plus canvas-design, theme-factory and brand-guidelines, all Apache-2.0.",
-      "url": "https://github.com/anthropics/skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection · Claude Code plugin marketplace",
-      "topics": [
-        "agent-skills",
-        "typography-and-styles",
-        "landing-pages",
-        "color"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. The repo has no root licence file. Each design skill ships its own Apache-2.0 `LICENSE.txt`, and the `canvas-fonts` are under the SIL Open Font Licence. The document skills (docx, pdf, pptx, xlsx) are source-available only and are not covered here. About 178k GitHub stars at review. skills.sh installs: `frontend-design` 923k, `canvas-design` 111k, `brand-guidelines` 96k, `theme-factory` 87k.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "impeccable",
-        "hallmark",
-        "ui-skills",
-        "ui-ux-pro-max",
-        "typeui"
-      ]
-    },
-    {
       "slug": "antislop-ui",
       "path": "sites/antislop-ui.md",
       "title": "antislop-ui",
@@ -1728,7 +1546,6 @@
         "taste-skill",
         "impeccable",
         "hallmark",
-        "stop-slop",
         "ui-skills"
       ]
     },
@@ -2106,7 +1923,6 @@
       "reviewed": "2026-11-26",
       "status": "active",
       "related": [
-        "agents-kit",
         "21st-dev",
         "shadcn-ui"
       ]
@@ -2416,59 +2232,7 @@
       "related": [
         "aura",
         "ai-ux-playground",
-        "appinspo",
-        "design-mobile-apps"
-      ]
-    },
-    {
-      "slug": "awesome-design-skills",
-      "path": "sites/awesome-design-skills.md",
-      "title": "Awesome Design Skills",
-      "description": "A curated list of 67 DESIGN.md and SKILL.md design skills for agentic tools, updated continuously (at review).",
-      "url": "https://github.com/bergside/awesome-design-skills",
-      "type": "directory",
-      "formats": "GitHub list of design skills",
-      "topics": [
-        "design-md",
-        "agent-skills",
-        "agents-and-prompts"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "The list repository is released under the MIT licence. Each linked skill keeps its own licence and terms.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-28",
-      "status": "active",
-      "related": [
-        "webdesignhot-design-md",
-        "design-agent-skills",
-        "getdesign-md"
-      ]
-    },
-    {
-      "slug": "awesome-design-systems",
-      "path": "sites/awesome-design-systems.md",
-      "title": "Awesome Design Systems",
-      "description": "A tagged index of public design systems that helps you compare their components, voice guidance, designer kits and source links.",
-      "url": "https://github.com/alexpate/awesome-design-systems",
-      "type": "directory",
-      "formats": "GitHub list of design systems and pattern libraries",
-      "topics": [
-        "components",
-        "inspiration"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "The repository is released under The Unlicense. Listed design systems keep their own terms and licences.",
-      "licence_class": "public-domain",
-      "reviewed": "2026-09-26",
-      "status": "active",
-      "related": [
-        "design-system-checklist",
-        "component-gallery",
-        "shadcn-ui"
+        "appinspo"
       ]
     },
     {
@@ -2811,7 +2575,6 @@
       "related": [
         "appshot-gallery",
         "screan",
-        "design-mobile-apps",
         "what-ships"
       ]
     },
@@ -3810,31 +3573,6 @@
       ]
     },
     {
-      "slug": "cfpb-design-system",
-      "path": "sites/cfpb-design-system.md",
-      "title": "CFPB Design System",
-      "description": "The US Consumer Financial Protection Bureau's data visualization guidelines, public domain (CC0).",
-      "url": "https://cfpb.github.io/design-system/guidelines/data-visualization-guidelines",
-      "type": "guidelines",
-      "formats": "guidelines",
-      "topics": [
-        "data-viz",
-        "documentation"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "The design system repository is released under CC0 1.0 (public domain dedication); the guidelines follow it.",
-      "licence_class": "public-domain",
-      "reviewed": "2026-11-28",
-      "status": "active",
-      "related": [
-        "gov-scot-design-system",
-        "visa-design-system",
-        "cloudscape-data-visualization"
-      ]
-    },
-    {
       "slug": "chanh-dai",
       "path": "sites/chanh-dai.md",
       "title": "Chánh Đại",
@@ -4172,7 +3910,6 @@
       "status": "active",
       "related": [
         "visa-design-system",
-        "cfpb-design-system",
         "gov-scot-design-system"
       ]
     },
@@ -4377,9 +4114,7 @@
       "reviewed": "2026-11-10",
       "status": "active",
       "related": [
-        "oklch",
-        "hihayk-scale",
-        "poline"
+        "oklch"
       ]
     },
     {
@@ -4659,8 +4394,6 @@
       "reviewed": "2026-09-26",
       "status": "active",
       "related": [
-        "design-motion-principles",
-        "emil-kowalski-skills",
         "modern-css"
       ]
     },
@@ -4775,8 +4508,7 @@
       "related": [
         "bootstrap-icons",
         "iconoir",
-        "iconify",
-        "eva-icons"
+        "iconify"
       ]
     },
     {
@@ -5234,7 +4966,6 @@
       "status": "active",
       "related": [
         "dataviz-project",
-        "vega-lite-examples",
         "python-graph-gallery"
       ]
     },
@@ -5412,8 +5143,6 @@
       "related": [
         "designeer",
         "design-spells",
-        "emil-kowalski-skills",
-        "jakub-krehel-skills",
         "minimal-gallery"
       ]
     },
@@ -5439,33 +5168,6 @@
       "related": [
         "folios-gallery",
         "wall-of-portfolios"
-      ]
-    },
-    {
-      "slug": "design-agent-skills",
-      "path": "sites/design-agent-skills.md",
-      "title": "Design Agent Skills",
-      "description": "A small curated repository of design skills written for AI coding agents, MIT-licensed.",
-      "url": "https://github.com/podo/design-agent-skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection",
-      "topics": [
-        "agent-skills",
-        "agents-and-prompts"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "The repository is released under the MIT licence.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-28",
-      "status": "active",
-      "related": [
-        "awesome-design-skills",
-        "anthropic-skills",
-        "accesslint-skills"
       ]
     },
     {
@@ -5529,126 +5231,6 @@
       ]
     },
     {
-      "slug": "design-dna",
-      "path": "sites/design-dna.md",
-      "title": "Design DNA",
-      "description": "Turns references into a three-part JSON profile (tokens, style, WebGL effects), with measured colours and a ΔE verify loop.",
-      "url": "https://github.com/zanwei/design-dna",
-      "type": "agent-skill",
-      "formats": "agent skill · JSON design-profile schema · colour-measurement scripts",
-      "topics": [
-        "agent-skills",
-        "design-md",
-        "color",
-        "3d-and-shaders"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (\"the design-dna authors\"). About 1.8k GitHub stars and 5.1k skills.sh installs at review. The optional scripts need the `sharp` image library from npm.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "extract-design-system",
-        "styleseed",
-        "neuform",
-        "aura",
-        "paper-shaders"
-      ]
-    },
-    {
-      "slug": "design-lab",
-      "path": "sites/design-lab.md",
-      "title": "Design Lab",
-      "description": "Interviews you, mounts five code variants on a temporary route, then writes an implementation plan.",
-      "url": "https://github.com/0xdesign/design-plugin",
-      "type": "agent-skill",
-      "formats": "agent skill · Claude Code plugin (`design-and-refine`)",
-      "topics": [
-        "agent-skills",
-        "ux-patterns",
-        "components"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. The README and `plugin.json` say MIT, but the repo has no licence file (GitHub shows none). About 760 stars and about 1.8k skills.sh installs at review. Plugin 1.1.0, skill last changed 2026-01-24.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "agentation",
-        "interface-design",
-        "superdesign-skill",
-        "laws-of-ux",
-        "impeccable"
-      ]
-    },
-    {
-      "slug": "design-md-chrome",
-      "path": "sites/design-md-chrome.md",
-      "title": "TypeUI DESIGN.md Extractor",
-      "description": "MIT Chrome extension that turns the open tab's computed styles into a DESIGN.md or SKILL.md, locally.",
-      "url": "https://github.com/bergside/design-md-chrome",
-      "type": "browser-extension",
-      "formats": "browser extension (Chrome, Manifest V3) · open-source repo",
-      "topics": [
-        "design-md",
-        "agents-and-prompts",
-        "typography-and-styles"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. The repo is MIT, with 2,907 stars and 315 forks at review. It's also listed on the Chrome Web Store as \"DESIGN.md Style Extractor - TypeUI\" (manifest version 0.4.0). No separate terms apply to the generated files: they come from the page you're viewing plus the extension's own MIT template text.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "typeui",
-        "designmd-cc",
-        "hyperbrowser-design-md",
-        "designmd",
-        "refero-styles"
-      ]
-    },
-    {
-      "slug": "design-md-format",
-      "path": "sites/design-md-format.md",
-      "title": "Google's DESIGN.md format",
-      "description": "Apache-2.0 specification and CLI that gives coding agents a persistent, structured description of a visual identity.",
-      "url": "https://github.com/google-labs-code/design.md",
-      "type": "documentation",
-      "formats": "format specification · CLI · examples · agent-facing docs",
-      "topics": [
-        "design-md",
-        "documentation",
-        "agents-and-prompts"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "cli",
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "Apache-2.0, stated in the repository at review (29,130 stars).",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-26",
-      "status": "active",
-      "related": [
-        "designmd",
-        "design-md-chrome",
-        "refero-styles"
-      ]
-    },
-    {
       "slug": "design-minis",
       "path": "sites/design-minis.md",
       "title": "Design Minis",
@@ -5675,66 +5257,6 @@
         "fffuel",
         "everywhere-tools",
         "ascii-studio"
-      ]
-    },
-    {
-      "slug": "design-mobile-apps",
-      "path": "sites/design-mobile-apps.md",
-      "title": "design-mobile-apps (Sleek)",
-      "description": "REST client for Sleek's paid mobile-screen generator, with handoff to HTML, React Native or SwiftUI.",
-      "url": "https://github.com/designed-by-ai/skills",
-      "type": "agent-skill",
-      "formats": "agent skill · REST client for the hosted Sleek mobile design tool",
-      "topics": [
-        "agent-skills",
-        "components",
-        "icons"
-      ],
-      "verdict": "niche",
-      "agent": [
-        "api",
-        "skill"
-      ],
-      "pricing": "paid",
-      "licence": "the skill is MIT, © 2026 Sleek. Using it needs a sleek.design account: free accounts get one-time trial credits (about one design run), and ongoing use needs Pro at $49.99 a month or $30 a month billed yearly (20,000 AI credits a month, about 650 screens, per the skill). The repo had 6 stars at review, but skills.sh counted about 437k installs.",
-      "licence_class": "mixed",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "superdesign-skill",
-        "huashu-design",
-        "kombai",
-        "screenshot-to-code",
-        "ui-skills"
-      ]
-    },
-    {
-      "slug": "design-motion-principles",
-      "path": "sites/design-motion-principles.md",
-      "title": "Design Motion Principles",
-      "description": "Create or audit UI motion through Emil, Jakub and Jhey lenses; HTML audit report with looping demos.",
-      "url": "https://github.com/kylezantos/design-motion-principles",
-      "type": "agent-skill",
-      "formats": "agent skill",
-      "topics": [
-        "agent-skills",
-        "motion"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (© 2026 Kyle Zantos). About 1.1k GitHub stars and 10.1k installs on skills.sh at review.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "lottiefiles-motion-design",
-        "mblode-agent-skills",
-        "ui-skills",
-        "impeccable",
-        "easing-wizard"
       ]
     },
     {
@@ -5870,7 +5392,6 @@
       "reviewed": "2026-09-26",
       "status": "active",
       "related": [
-        "awesome-design-systems",
         "component-gallery",
         "carbon-design-system"
       ]
@@ -5962,37 +5483,6 @@
       ]
     },
     {
-      "slug": "designer-skills",
-      "path": "sites/designer-skills.md",
-      "title": "Designer Skills",
-      "description": "111 small design-practice skills in nine plugins, with a router that picks one entry point.",
-      "url": "https://github.com/Owl-Listener/designer-skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection · Claude Code plugin marketplace · Gemini CLI extensions",
-      "topics": [
-        "agent-skills",
-        "ux-patterns",
-        "typography-and-styles",
-        "documentation"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT, © 2026 MC Dean (about 2.8k stars at review; single skills show about 1.4k–2.7k installs each on skills.sh). Last push 2026-09-05.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "ui-skills",
-        "laws-of-ux",
-        "interface-design",
-        "design-system-checklist",
-        "impeccable"
-      ]
-    },
-    {
       "slug": "designmd-cc",
       "path": "sites/designmd-cc.md",
       "title": "DesignMD.cc",
@@ -6017,7 +5507,6 @@
       "status": "active",
       "related": [
         "hyperbrowser-design-md",
-        "design-md-chrome",
         "designmd",
         "refero-styles",
         "open-design",
@@ -6051,7 +5540,6 @@
       "related": [
         "designmd-supply",
         "hyperbrowser-design-md",
-        "design-md-chrome",
         "getdesign-md",
         "refero-styles"
       ]
@@ -6139,10 +5627,8 @@
       "reviewed": "2026-11-26",
       "status": "active",
       "related": [
-        "design-md-format",
         "refero-styles",
-        "vibeprompts",
-        "design-md-chrome"
+        "vibeprompts"
       ]
     },
     {
@@ -6576,7 +6062,6 @@
       "reviewed": "2026-11-11",
       "status": "active",
       "related": [
-        "anthropic-skills",
         "typeui",
         "design-sorcery"
       ]
@@ -6938,7 +6423,6 @@
       "status": "active",
       "related": [
         "appinspo",
-        "design-mobile-apps",
         "liquid-glass"
       ]
     },
@@ -7170,36 +6654,6 @@
       ]
     },
     {
-      "slug": "emil-kowalski-skills",
-      "path": "sites/emil-kowalski-skills.md",
-      "title": "Emil Kowalski's skills",
-      "description": "Emil Kowalski's 13 motion-first skills: when to animate, exact curves and durations, Apple-style springs, animation audits.",
-      "url": "https://github.com/emilkowalski/skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection",
-      "topics": [
-        "agent-skills",
-        "motion",
-        "ux-patterns"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (© 2026 Emil Kowalski, repo-root `LICENSE`; about 41k stars at review, last skill change 2026-09-15). The author's site also promotes a paid course, aiforui.dev, which you don't need to use the skills.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "jakub-krehel-skills",
-        "ui-skills",
-        "impeccable",
-        "easing-wizard",
-        "transitions-dev"
-      ]
-    },
-    {
       "slug": "empty-states",
       "path": "sites/empty-states.md",
       "title": "Empty States",
@@ -7247,35 +6701,6 @@
         "animista",
         "gsap",
         "motion-primitives"
-      ]
-    },
-    {
-      "slug": "eva-icons",
-      "path": "sites/eva-icons.md",
-      "title": "Eva Icons",
-      "description": "Akveo's MIT pack of 490 outline and fill icons with a data-attribute replace script and four hover animations; unmaintained since 2020.",
-      "url": "https://akveo.github.io/eva-icons/",
-      "type": "icon-library",
-      "formats": "icon library",
-      "topics": [
-        "icons",
-        "assets",
-        "motion"
-      ],
-      "verdict": "niche",
-      "agent": [],
-      "pricing": "free",
-      "licence": "Free. MIT licensed, with no paid tier",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "stale",
-      "note": "Unmaintained: last release in March 2020 and last commit in March 2023.",
-      "related": [
-        "ionicons",
-        "bootstrap-icons",
-        "useanimations",
-        "animated-icons",
-        "iconify"
       ]
     },
     {
@@ -7469,38 +6894,6 @@
         "shadcn-ui",
         "dissolve",
         "tremor"
-      ]
-    },
-    {
-      "slug": "extract-design-system",
-      "path": "sites/extract-design-system.md",
-      "title": "extract-design-system",
-      "description": "Pulls colours, fonts, spacing, radii and shadows from a public URL into starter tokens.json and tokens.css, with a CI audit.",
-      "url": "https://github.com/arvindrk/extract-design-system",
-      "type": "agent-skill",
-      "formats": "agent skill · CLI · MCP server",
-      "topics": [
-        "agent-skills",
-        "design-md",
-        "color"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "mcp",
-        "cli",
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (repo `LICENSE`; npm `extract-design-system` 0.1.11). About 227 GitHub stars and 129.5k skills.sh installs at review. Extraction runs through the MIT `dembrandt` package.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "designmd-cc",
-        "designmd-supply",
-        "design-md-chrome",
-        "design-dna",
-        "stitch-skills"
       ]
     },
     {
@@ -8053,8 +7446,7 @@
       "related": [
         "sfxmint",
         "uisfx",
-        "sensory-ui",
-        "tonejs"
+        "sensory-ui"
       ]
     },
     {
@@ -8167,31 +7559,6 @@
         "typewolf",
         "typeface-fyi",
         "best-free-fonts"
-      ]
-    },
-    {
-      "slug": "fontmap",
-      "path": "sites/fontmap.md",
-      "title": "Fontmap",
-      "description": "An interactive map of 1,100+ Google Fonts placed by visual similarity, open source under MIT.",
-      "url": "https://github.com/tfrere/fontmap",
-      "type": "tool",
-      "formats": "interactive map · UMAP projection of Google Fonts",
-      "topics": [
-        "typography-and-styles",
-        "inspiration"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "The repository is released under the MIT licence. The Google Fonts themselves keep their own licences (mostly OFL).",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-28",
-      "status": "active",
-      "related": [
-        "usecolor",
-        "getdesign-md",
-        "ramps"
       ]
     },
     {
@@ -8503,31 +7870,6 @@
         "godly",
         "a1-gallery",
         "minimal-gallery"
-      ]
-    },
-    {
-      "slug": "free-icon-resources",
-      "path": "sites/free-icon-resources.md",
-      "title": "Free Icon Resources",
-      "description": "A categorized index of icon libraries, search tools, generators and learning references for choosing a specific icon source.",
-      "url": "https://github.com/noahelhadedy/free-icon-resources",
-      "type": "directory",
-      "formats": "GitHub list of icon sets, tools, Figma plugins and learning references",
-      "topics": [
-        "icons",
-        "assets"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "The repository content is dedicated to the public domain under CC0 1.0. Each linked icon set or tool has its own licence and pricing, which must be checked at its source.",
-      "licence_class": "public-domain",
-      "reviewed": "2026-09-26",
-      "status": "active",
-      "related": [
-        "iconify",
-        "lucide",
-        "tabler-icons"
       ]
     },
     {
@@ -9300,7 +8642,6 @@
       "reviewed": "2026-11-28",
       "status": "active",
       "related": [
-        "cfpb-design-system",
         "visa-design-system",
         "cloudscape-data-visualization"
       ]
@@ -9780,7 +9121,6 @@
       "status": "active",
       "related": [
         "laws-of-ux",
-        "agents-kit",
         "designmd"
       ]
     },
@@ -10091,30 +9431,6 @@
       ]
     },
     {
-      "slug": "hihayk-scale",
-      "path": "sites/hihayk-scale.md",
-      "title": "Scale",
-      "description": "Eleven-step colour scale generator where dark and light ends rotate hue and saturation separately, and the URL holds the state.",
-      "url": "https://hihayk.github.io/scale",
-      "type": "tool",
-      "formats": "colour scale generator · 11 generated steps · independent dark and light hue and saturation · copy colours or SVG · shareable URL state",
-      "topics": [
-        "color"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "No licence is stated on the page at review",
-      "licence_class": "not-stated",
-      "reviewed": "2026-11-10",
-      "status": "active",
-      "related": [
-        "colorbox",
-        "poline",
-        "oklch"
-      ]
-    },
-    {
       "slug": "hk-grotesk-wide",
       "path": "sites/hk-grotesk-wide.md",
       "title": "HK Grotesk Wide",
@@ -10305,36 +9621,6 @@
       ]
     },
     {
-      "slug": "huashu-design",
-      "path": "sites/huashu-design.md",
-      "title": "Huashu Design",
-      "description": "Chinese-language HTML skill for prototypes, decks and MP4 animations; always shows three drafts first.",
-      "url": "https://github.com/alchaincyf/huashu-design",
-      "type": "agent-skill",
-      "formats": "agent skill · HTML prototyping, slides and motion toolkit",
-      "topics": [
-        "agent-skills",
-        "motion",
-        "typography-and-styles"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT, © 2026 alchaincyf (Huashu), relicensed from a personal-use licence on 2026-05-14. About 24.5k stars and about 47k skills.sh installs at review. Last push 2026-09-22.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "hallmark",
-        "impeccable",
-        "openmotion",
-        "superdesign-skill",
-        "visualize"
-      ]
-    },
-    {
       "slug": "huemint",
       "path": "sites/huemint.md",
       "title": "Huemint",
@@ -10443,7 +9729,6 @@
       "status": "active",
       "related": [
         "designmd-cc",
-        "design-md-chrome",
         "designmd",
         "refero-styles",
         "getdesign-md"
@@ -10475,40 +9760,6 @@
         "uiverse",
         "flowbite",
         "preline"
-      ]
-    },
-    {
-      "slug": "ibelick-ui-skills",
-      "path": "sites/ibelick-ui-skills.md",
-      "title": "ibelick UI Skills",
-      "description": "Seven short MIT skills: baseline-ui rules, motion-performance and accessibility fixes, and an evidence-gated improve-ui auditor.",
-      "url": "https://github.com/ibelick/ui-skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection · CLI · MCP",
-      "topics": [
-        "agent-skills",
-        "ux-patterns",
-        "motion",
-        "design-md"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "mcp",
-        "cli",
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (repo-root `LICENSE`; about 9.1k stars at review, last push 2026-09-22). The `ui-skills` npm CLI (0.2.4) is MIT too.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "ui-skills",
-        "motion-primitives",
-        "prompt-kit",
-        "vercel-web-design-guidelines",
-        "impeccable",
-        "designmd"
       ]
     },
     {
@@ -10667,8 +9918,7 @@
         "icons0",
         "icon-foundry",
         "iconoir",
-        "morphicons",
-        "design-mobile-apps"
+        "morphicons"
       ]
     },
     {
@@ -10993,7 +10243,6 @@
       "status": "active",
       "related": [
         "iconify",
-        "free-icon-resources",
         "lucide",
         "icons0"
       ]
@@ -11332,9 +10581,7 @@
       "related": [
         "impeccable",
         "hallmark",
-        "ui-skills",
-        "design-lab",
-        "designer-skills"
+        "ui-skills"
       ]
     },
     {
@@ -11362,7 +10609,6 @@
       "reviewed": "2026-11-02",
       "status": "active",
       "related": [
-        "vercel-web-design-guidelines",
         "figma"
       ]
     },
@@ -11445,7 +10691,6 @@
       "status": "active",
       "related": [
         "bootstrap-icons",
-        "eva-icons",
         "iconsax",
         "iconify",
         "iconoir"
@@ -11555,37 +10800,6 @@
         "kenney",
         "soundcn",
         "dailysounds"
-      ]
-    },
-    {
-      "slug": "jakub-krehel-skills",
-      "path": "sites/jakub-krehel-skills.md",
-      "title": "Jakub Krehel's skills",
-      "description": "Eleven modular skills that review with evidence and polish UI, typography, colour, layout, accessibility and copy.",
-      "url": "https://github.com/jakubkrehel/skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill suite · Claude Code plugin",
-      "topics": [
-        "agent-skills",
-        "ux-patterns",
-        "typography-and-styles",
-        "color"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (© 2026 Jakub Krehel, repo-root `LICENSE`; about 7.2k stars at review, last change 2026-08-29). The Claude Code plugin is called `interfaces` (version 1.6.3 at review).",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "emil-kowalski-skills",
-        "ui-skills",
-        "impeccable",
-        "hallmark",
-        "oklch"
       ]
     },
     {
@@ -11842,8 +11056,7 @@
       "related": [
         "ai-ux-playground",
         "dataviz-project",
-        "ui-playbook",
-        "design-mobile-apps"
+        "ui-playbook"
       ]
     },
     {
@@ -11866,8 +11079,7 @@
       "reviewed": "2026-11-28",
       "status": "active",
       "related": [
-        "freesound",
-        "tonejs"
+        "freesound"
       ]
     },
     {
@@ -12485,8 +11697,7 @@
         "land-book",
         "landingfolio",
         "landing-love",
-        "landdding",
-        "emil-kowalski-skills"
+        "landdding"
       ]
     },
     {
@@ -12883,32 +12094,6 @@
       ]
     },
     {
-      "slug": "liquid-orb-editor",
-      "path": "sites/liquid-orb-editor.md",
-      "title": "Liquid Orb Editor",
-      "description": "Live WebGPU editor for liquid-glass orbs, with shareable parameter links and Web or SwiftUI/Metal code export.",
-      "url": "https://lersent001.github.io/orb/",
-      "type": "tool",
-      "formats": "WebGPU shader playground · SwiftUI/Metal exporter",
-      "topics": [
-        "3d-and-shaders",
-        "motion",
-        "ai-interfaces"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "The author's `LerSent001/orb` repository states that project code is MIT licensed; bundled Toolcraft UI code retains its original MIT notices.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-27",
-      "status": "active",
-      "related": [
-        "orbkit",
-        "shadercn",
-        "liquid-glass-web-react"
-      ]
-    },
-    {
       "slug": "liten-ui",
       "path": "sites/liten-ui.md",
       "title": "Liten UI",
@@ -12985,7 +12170,6 @@
       "status": "active",
       "related": [
         "circle-loaders",
-        "jakub-krehel-skills",
         "gradient-spin",
         "loader-buttons"
       ]
@@ -13146,35 +12330,6 @@
       ]
     },
     {
-      "slug": "lottiefiles-motion-design",
-      "path": "sites/lottiefiles-motion-design.md",
-      "title": "LottieFiles Motion Design Skill",
-      "description": "Motion-director skill: four personalities, duration and stagger tables, Disney principles adapted for UI.",
-      "url": "https://github.com/LottieFiles/motion-design-skill",
-      "type": "agent-skill",
-      "formats": "agent skill",
-      "topics": [
-        "agent-skills",
-        "motion"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (© 2025 LottieFiles). About 1.7k GitHub stars and 13.1k installs on skills.sh at review.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "design-motion-principles",
-        "mblode-agent-skills",
-        "easing-wizard",
-        "transitions-dev",
-        "ui-skills"
-      ]
-    },
-    {
       "slug": "lottiefiles",
       "path": "sites/lottiefiles.md",
       "title": "Lottie",
@@ -13198,7 +12353,6 @@
       "reviewed": "2026-09-25",
       "status": "active",
       "related": [
-        "lottiefiles-motion-design",
         "rive",
         "animated-icons",
         "useanimations"
@@ -13805,8 +12959,7 @@
       "related": [
         "animated-icons",
         "useanimations",
-        "icoon",
-        "lottiefiles-motion-design"
+        "icoon"
       ]
     },
     {
@@ -13890,38 +13043,6 @@
         "sectionmaster",
         "lapa-ninja",
         "saaspo"
-      ]
-    },
-    {
-      "slug": "mblode-agent-skills",
-      "path": "sites/mblode-agent-skills.md",
-      "title": "mblode Agent Skills",
-      "description": "Design audits with a ship verdict, Playwright probes, a 78-rule typography check, and motion curves fitted from recordings.",
-      "url": "https://github.com/mblode/agent-skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection",
-      "topics": [
-        "agent-skills",
-        "ux-patterns",
-        "motion",
-        "typography-and-styles"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (© 2026 Matthew Blode). About 130 GitHub stars but 27.1k installs on skills.sh at review. The README also promotes the author's own course, Taste Training, whose first unit is free.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "impeccable",
-        "ui-skills",
-        "hallmark",
-        "design-motion-principles",
-        "dialkit",
-        "agentation"
       ]
     },
     {
@@ -14010,33 +13131,6 @@
         "shadcn-ui",
         "agentcn",
         "21st-dev"
-      ]
-    },
-    {
-      "slug": "mengto-skills",
-      "path": "sites/mengto-skills.md",
-      "title": "MengTo Skills",
-      "description": "MIT collection of agent skills for UI work: design-first prompting, Three.js scenes, capture and prompt workflows.",
-      "url": "https://github.com/MengTo/Skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skills · prompt library · reference gallery",
-      "topics": [
-        "agent-skills",
-        "agents-and-prompts"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "MIT, stated in the repository LICENSE.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-26",
-      "status": "active",
-      "related": [
-        "typeui",
-        "design-md-chrome",
-        "agents-kit"
       ]
     },
     {
@@ -14573,7 +13667,6 @@
       "reviewed": "2026-11-11",
       "status": "active",
       "related": [
-        "pixel-code",
         "silkscreen",
         "unscii"
       ]
@@ -14691,35 +13784,6 @@
       ]
     },
     {
-      "slug": "motion-anything",
-      "path": "sites/motion-anything.md",
-      "title": "motion-anything",
-      "description": "Apache-2.0 agentic motion layer. Describe a feeling and a coding agent ships the animation as CSS, React or Lottie.",
-      "url": "https://github.com/nexu-io/motion-anything",
-      "type": "agent-skill",
-      "formats": "motion workbench · recipe library · multi-format export · agent integration",
-      "topics": [
-        "motion",
-        "agent-skills",
-        "agents-and-prompts"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill",
-        "cli"
-      ],
-      "pricing": "free",
-      "licence": "Apache-2.0, stated in the repository at review (1,126 stars, created July 2026). You supply your own agent CLI or API key, so model costs may apply.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-26",
-      "status": "active",
-      "related": [
-        "motion-dev",
-        "emil-kowalski-skills",
-        "motion-primitives"
-      ]
-    },
-    {
       "slug": "motion-canvas",
       "path": "sites/motion-canvas.md",
       "title": "Motion Canvas",
@@ -14770,7 +13834,6 @@
         "motion-primitives",
         "dialkit",
         "easing-wizard",
-        "emil-kowalski-skills",
         "gsap"
       ]
     },
@@ -14824,7 +13887,6 @@
       "reviewed": "2026-09-26",
       "status": "active",
       "related": [
-        "design-motion-principles",
         "60fps",
         "easing-wizard"
       ]
@@ -14881,8 +13943,7 @@
       "status": "active",
       "related": [
         "60fps",
-        "motion-primitives",
-        "design-motion-principles"
+        "motion-primitives"
       ]
     },
     {
@@ -14941,8 +14002,7 @@
       "related": [
         "60fps",
         "motionsites",
-        "motion-primitives",
-        "lottiefiles-motion-design"
+        "motion-primitives"
       ]
     },
     {
@@ -15552,34 +14612,6 @@
       ]
     },
     {
-      "slug": "no-ai-slop",
-      "path": "sites/no-ai-slop.md",
-      "title": "No AI Slop",
-      "description": "Removes AI writing patterns while keeping the writer's voice, and has a detect-only mode.",
-      "url": "https://github.com/petergyang/no-ai-slop",
-      "type": "agent-skill",
-      "formats": "agent skill",
-      "topics": [
-        "agent-skills",
-        "documentation"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (© 2026 Peter Yang; about 11.3k stars at review, last push 2026-09-02, plugin version 1.0.6). The README also promotes the author's paid courses and newsletter.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "stop-slop",
-        "antislop-ui",
-        "taste-skill",
-        "ui-skills"
-      ]
-    },
-    {
       "slug": "noiseandgradient",
       "path": "sites/noiseandgradient.md",
       "title": "Noise & Gradient",
@@ -15951,9 +14983,9 @@
       "reviewed": "2026-11-26",
       "status": "active",
       "related": [
-        "vercel-web-design-guidelines",
-        "emil-kowalski-skills",
-        "no-ai-slop"
+        "impeccable",
+        "hallmark",
+        "ui-skills"
       ]
     },
     {
@@ -16797,8 +15829,7 @@
       "status": "active",
       "related": [
         "shadcn-ui",
-        "ionicons",
-        "design-mobile-apps"
+        "ionicons"
       ]
     },
     {
@@ -17161,34 +16192,6 @@
       ]
     },
     {
-      "slug": "pixel-code",
-      "path": "sites/pixel-code.md",
-      "title": "Pixel Code",
-      "description": "Monospace pixel typeface built for source code, with eleven weights, programming ligatures and a contextual trick that fakes even kerning.",
-      "url": "https://qwerasd205.github.io/PixelCode/",
-      "type": "font-library",
-      "formats": "monospace pixel font · weights 100 to 950 with italics · Latin, Greek, Cyrillic and Hebrew · box drawing, geometric shapes, dingbats, braille and Powerline glyphs · ligatures, contextual alternates, pseudo-kerning, oldstyle figures",
-      "topics": [
-        "typography-and-styles",
-        "assets"
-      ],
-      "verdict": "niche",
-      "agent": [],
-      "pricing": "free",
-      "licence": "SIL Open Font License 1.1, from the repository at review (about 500 stars); download from GitHub releases",
-      "licence_class": "open-source-permissive",
-      "licences": {
-        "fonts": "open-source-permissive"
-      },
-      "reviewed": "2026-11-11",
-      "status": "active",
-      "related": [
-        "silkscreen",
-        "monogram",
-        "fusion-pixel-font"
-      ]
-    },
-    {
       "slug": "pixel-perfect",
       "path": "sites/pixel-perfect.md",
       "title": "Pixel Perfect UI",
@@ -17214,35 +16217,6 @@
         "motion-primitives",
         "aceternity-ui",
         "nexvyn-ui"
-      ]
-    },
-    {
-      "slug": "plasma-ui",
-      "path": "sites/plasma-ui.md",
-      "title": "Plasma UI",
-      "description": "React surfaces with WebGL refraction, liquid joins and grid snapping, demonstrated through a material playground and a small workspace.",
-      "url": "https://cruxgarden.github.io/plasma-ui/",
-      "type": "component-library",
-      "formats": "React container components · WebGL2 materials · interactive playground · workspace example",
-      "topics": [
-        "components",
-        "3d-and-shaders",
-        "motion",
-        "inspiration"
-      ],
-      "verdict": "niche",
-      "agent": [
-        "llms-txt"
-      ],
-      "pricing": "free",
-      "licence": "The public repository's MIT licence covers its software and associated documentation; keep its copyright and permission notice when reusing it. No paid plan was shown at review.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-30",
-      "status": "active",
-      "related": [
-        "liquid-glass-web-react",
-        "glass-lens-react",
-        "reactbits"
       ]
     },
     {
@@ -17419,30 +16393,6 @@
         "ascii-magic",
         "halftone-maker",
         "metalforge"
-      ]
-    },
-    {
-      "slug": "poline",
-      "path": "sites/poline.md",
-      "title": "Poline",
-      "description": "Palette library that draws lines between anchor colours over polar HSL coordinates, with a playground to shape the result.",
-      "url": "https://meodai.github.io/poline",
-      "type": "js-library",
-      "formats": "TypeScript library · dependency-free function · interactive playground · anchors and polar HSL maths · palette export",
-      "topics": [
-        "color"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "No licence is read on the page at review; check the repository before shipping it",
-      "licence_class": "not-stated",
-      "reviewed": "2026-11-10",
-      "status": "active",
-      "related": [
-        "colorbox",
-        "hihayk-scale",
-        "oklch"
       ]
     },
     {
@@ -17776,7 +16726,6 @@
       "status": "active",
       "related": [
         "dataviz-project",
-        "vega-lite-examples",
         "ant-design-charts"
       ]
     },
@@ -17831,7 +16780,6 @@
       "reviewed": "2026-09-26",
       "status": "active",
       "related": [
-        "vercel-web-design-guidelines",
         "framer",
         "best-saas-web-designs",
         "appinspo"
@@ -19759,8 +18707,7 @@
         "shadcn-labs",
         "startercn",
         "iconoir",
-        "shadcn-ui",
-        "anthropic-skills"
+        "shadcn-ui"
       ]
     },
     {
@@ -20137,8 +19084,7 @@
       "status": "active",
       "related": [
         "navbar-gallery",
-        "apple-human-interface-guidelines",
-        "design-mobile-apps"
+        "apple-human-interface-guidelines"
       ]
     },
     {
@@ -20489,7 +19435,6 @@
       "related": [
         "rareui",
         "devouring-details",
-        "emil-kowalski-skills",
         "aceternity-ui",
         "motion-primitives",
         "cult-ui"
@@ -20623,9 +19568,9 @@
       "reviewed": "2026-11-26",
       "status": "active",
       "related": [
-        "no-ai-slop",
-        "stop-slop",
-        "vercel-web-design-guidelines"
+        "impeccable",
+        "laws-of-ux",
+        "hallmark"
       ]
     },
     {
@@ -21326,36 +20271,6 @@
       ]
     },
     {
-      "slug": "stitch-skills",
-      "path": "sites/stitch-skills.md",
-      "title": "Stitch Skills",
-      "description": "Google Labs' Stitch skills and source of the \"Stitch format\"; three DESIGN.md writers with different layouts.",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection · plugin marketplace (Codex, Claude Code, Cursor)",
-      "topics": [
-        "agent-skills",
-        "design-md",
-        "typography-and-styles"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free skills. Apache-2.0 (repo `LICENSE`). About 8.4k GitHub stars at review; on skills.sh `design-md` has 62.6k installs and `taste-design` 18.5k. Most skills need a Google Stitch account and its MCP server set up with your own credentials; the upload script sends a Stitch API key. The README says it is not an officially supported Google product.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "designmd",
-        "getdesign-md",
-        "designmd-store",
-        "impeccable",
-        "extract-design-system"
-      ]
-    },
-    {
       "slug": "stitch",
       "path": "sites/stitch.md",
       "title": "Google Stitch",
@@ -21383,34 +20298,6 @@
         "kite",
         "brilliant",
         "croqui"
-      ]
-    },
-    {
-      "slug": "stop-slop",
-      "path": "sites/stop-slop.md",
-      "title": "Stop Slop",
-      "description": "Small prose skill listing AI phrases and sentence shapes to cut, with a 50-point score.",
-      "url": "https://github.com/hardikpandya/stop-slop",
-      "type": "agent-skill",
-      "formats": "agent skill",
-      "topics": [
-        "agent-skills",
-        "documentation"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (© 2025 Hardik Pandya; about 17.6k stars at review, last push 2026-03-17).",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "no-ai-slop",
-        "antislop-ui",
-        "taste-skill",
-        "ui-skills"
       ]
     },
     {
@@ -21489,37 +20376,6 @@
       "related": [
         "active-theory",
         "death-of-typography"
-      ]
-    },
-    {
-      "slug": "styleseed",
-      "path": "sites/styleseed.md",
-      "title": "StyleSeed",
-      "description": "23-skill engine that locks decisions in STYLESEED.md, builds OKLCH palettes from one colour, and scores UI to 80 or above.",
-      "url": "https://github.com/bitjaru/styleseed",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection · design-rule engine · Claude Code plugin marketplace",
-      "topics": [
-        "agent-skills",
-        "design-md",
-        "color",
-        "ux-patterns"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (repo `LICENSE`; plugin 4.2.0). About 965 GitHub stars at review; skills.sh counts about 800 installs per skill. Demo and docs site: styleseed-demo.vercel.app.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "impeccable",
-        "hallmark",
-        "getdesign-md",
-        "huetone",
-        "ui-ux-pro-max"
       ]
     },
     {
@@ -21661,37 +20517,6 @@
       ]
     },
     {
-      "slug": "superdesign-skill",
-      "path": "sites/superdesign-skill.md",
-      "title": "Superdesign",
-      "description": "Drives the hosted superdesign.dev canvas from your agent to branch drafts and compare models.",
-      "url": "https://github.com/superdesigndev/superdesign-skill",
-      "type": "agent-skill",
-      "formats": "agent skill · client for the hosted superdesign.dev canvas (CLI `@superdesign/cli`)",
-      "topics": [
-        "agent-skills",
-        "design-md",
-        "inspiration"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "cli",
-        "skill"
-      ],
-      "pricing": "not-stated",
-      "licence": "the skill and the CLI are MIT, © 2026 Superdesign (about 600 stars and about 9.8k skills.sh installs at review; plugin 0.6.0, CLI 0.14.0 on npm). Designing needs a superdesign.dev account, and each generation spends that account's credits.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "huashu-design",
-        "design-lab",
-        "efecto",
-        "open-design",
-        "impeccable"
-      ]
-    },
-    {
       "slug": "superfuture-design-review",
       "path": "sites/superfuture-design-review.md",
       "title": "Superfuture Design Review",
@@ -21716,7 +20541,6 @@
         "ui-skills",
         "impeccable",
         "ui-taste",
-        "emil-kowalski-skills",
         "laws-of-ux"
       ]
     },
@@ -22062,8 +20886,7 @@
         "impeccable",
         "hallmark",
         "antislop-ui",
-        "ui-skills",
-        "emil-kowalski-skills"
+        "ui-skills"
       ]
     },
     {
@@ -22321,33 +21144,6 @@
       ]
     },
     {
-      "slug": "thorvg-web",
-      "path": "sites/thorvg-web.md",
-      "title": "ThorVG Web",
-      "description": "MIT WASM renderer for Lottie and vector graphics in the browser, with WebGL and WebGPU backends.",
-      "url": "https://github.com/thorvg/thorvg.web",
-      "type": "js-library",
-      "formats": "WASM renderer · Lottie player · Canvas · WebGL and WebGPU",
-      "topics": [
-        "motion",
-        "assets"
-      ],
-      "verdict": "niche",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "MIT, stated in the repository at review (56 stars).",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-26",
-      "status": "active",
-      "related": [
-        "lottiefiles",
-        "rive",
-        "motion-dev"
-      ]
-    },
-    {
       "slug": "threejs",
       "path": "sites/threejs.md",
       "title": "Three.js",
@@ -22375,31 +21171,6 @@
         "book-of-shaders",
         "paper-shaders",
         "compute-toys"
-      ]
-    },
-    {
-      "slug": "tiks",
-      "path": "sites/tiks.md",
-      "title": "tiks",
-      "description": "Procedural UI sounds for the web with zero audio files, four themes and framework adapters.",
-      "url": "https://rexa-developer.github.io/tiks",
-      "type": "js-library",
-      "formats": "JS library · Web Audio synthesis",
-      "topics": [
-        "sound"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "Free / MIT licence stated in the repository and on the site.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-29",
-      "status": "active",
-      "related": [
-        "uisfx",
-        "cuelume",
-        "audiobits",
-        "howlerjs"
       ]
     },
     {
@@ -22452,32 +21223,6 @@
         "ui-camera",
         "craftwork",
         "before-click"
-      ]
-    },
-    {
-      "slug": "tonejs",
-      "path": "sites/tonejs.md",
-      "title": "Tone.js",
-      "description": "MIT Web Audio framework with synths, effects and scheduling, for building interface cues instead of downloading them.",
-      "url": "https://tonejs.github.io",
-      "type": "js-library",
-      "formats": "JS library (npm `tone`) · typed API docs · runnable examples",
-      "topics": [
-        "sound",
-        "documentation"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "MIT, both in the repository `Tonejs/Tone.js` (about 14.8k stars at review) and on the npm package `tone` 15.1.22.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-10-30",
-      "status": "active",
-      "related": [
-        "cuelume",
-        "freesound",
-        "mixkit-sound-effects",
-        "web-kits-audio"
       ]
     },
     {
@@ -22904,7 +21649,6 @@
       "related": [
         "designmd",
         "getdesign-md",
-        "design-md-chrome",
         "vibeprompts",
         "refero-styles"
       ]
@@ -23179,8 +21923,7 @@
       "related": [
         "laws-of-ux",
         "user-interface-wiki",
-        "interface-design",
-        "awesome-design-systems"
+        "interface-design"
       ]
     },
     {
@@ -23273,38 +22016,6 @@
         "taste-skill",
         "ui-skills",
         "superfuture-design-review"
-      ]
-    },
-    {
-      "slug": "ui-ux-pro-max",
-      "path": "sites/ui-ux-pro-max.md",
-      "title": "UI UX Pro Max",
-      "description": "Searchable local database of styles, palettes and font pairs, queried by a script; writes MASTER.md plus page overrides.",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "type": "agent-skill",
-      "formats": "agent skill collection · local search database · CLI installer",
-      "topics": [
-        "agent-skills",
-        "design-md",
-        "typography-and-styles",
-        "ux-patterns"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "cli",
-        "skill"
-      ],
-      "pricing": "freemium",
-      "licence": "free. MIT (repo `LICENSE`). About 130.7k GitHub stars at review; skills.sh counts 371k installs of the main skill and 748k across the repo. A paid \"Premium\" tier is sold at uupm.cc. One bundled sibling skill (`ui-styling`) ships an Apache-2.0 `LICENSE.txt` and a folder of OFL fonts.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "impeccable",
-        "hallmark",
-        "ui-skills",
-        "typeui",
-        "anthropic-skills"
       ]
     },
     {
@@ -23557,33 +22268,6 @@
       ]
     },
     {
-      "slug": "ultimate-tokens",
-      "path": "sites/ultimate-tokens.md",
-      "title": "Ultimate Tokens",
-      "description": "HCT palette and design-token generator exporting CSS, Tailwind, DTCG and DESIGN.md, with a brand-kit MCP.",
-      "url": "https://github.com/kimgranlund/ultimate-tokens",
-      "type": "tool",
-      "formats": "token generator · web app · web component · Figma plugin · MCP server",
-      "topics": [
-        "color",
-        "design-md"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "mcp"
-      ],
-      "pricing": "free",
-      "licence": "MIT, stated in the repository LICENSE.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-26",
-      "status": "active",
-      "related": [
-        "design-md-format",
-        "designmd",
-        "typeui"
-      ]
-    },
-    {
       "slug": "unicorn-studio",
       "path": "sites/unicorn-studio.md",
       "title": "Unicorn Studio",
@@ -23754,33 +22438,6 @@
       ]
     },
     {
-      "slug": "unslop",
-      "path": "sites/unslop.md",
-      "title": "Unslop",
-      "description": "Claude skill that turns vibecoded, AI-looking UI into a designed interface, CC-BY-4.0 with 21,785 stars.",
-      "url": "https://github.com/heydamir/unslop",
-      "type": "agent-skill",
-      "formats": "Claude skill · UI redesign workflow",
-      "topics": [
-        "agent-skills",
-        "ai-interfaces"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "The GitHub repository (heydamir/unslop) carries a CC-BY-4.0 licence at review (21,785 stars), so it can be reused with attribution.",
-      "licence_class": "cc-attribution",
-      "reviewed": "2026-11-26",
-      "status": "active",
-      "related": [
-        "no-ai-slop",
-        "stop-slop",
-        "vercel-web-design-guidelines"
-      ]
-    },
-    {
       "slug": "unsw-art-design-annual-2025",
       "path": "sites/unsw-art-design-annual-2025.md",
       "title": "UNSW Art & Design Annual 2025",
@@ -23882,9 +22539,7 @@
       "reviewed": "2026-11-11",
       "status": "active",
       "related": [
-        "colorbox",
-        "hihayk-scale",
-        "poline"
+        "colorbox"
       ]
     },
     {
@@ -24218,30 +22873,6 @@
       ]
     },
     {
-      "slug": "vega-lite-examples",
-      "path": "sites/vega-lite-examples.md",
-      "title": "Vega-Lite Examples",
-      "description": "The official Vega-Lite example gallery: single-file specs for statistical graphics, one per chart form.",
-      "url": "https://vega.github.io/vega-lite/examples",
-      "type": "gallery",
-      "formats": "chart gallery · grammar examples",
-      "topics": [
-        "data-viz"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "free",
-      "licence": "Vega-Lite is released under the BSD 3-Clause licence; the gallery pages and their example specs follow the project licence.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-28",
-      "status": "active",
-      "related": [
-        "python-graph-gallery",
-        "dataviz-project",
-        "ant-design-charts"
-      ]
-    },
-    {
       "slug": "velora-ui",
       "path": "sites/velora-ui.md",
       "title": "Velora UI",
@@ -24358,36 +22989,6 @@
         "supahero",
         "kage",
         "fffuel"
-      ]
-    },
-    {
-      "slug": "vercel-web-design-guidelines",
-      "path": "sites/vercel-web-design-guidelines.md",
-      "title": "Vercel Web Design Guidelines",
-      "description": "Tiny review skill that fetches Vercel's live Web Interface Guidelines each run and reports terse file:line findings.",
-      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
-      "type": "agent-skill",
-      "formats": "agent skill (part of Vercel's `agent-skills` collection)",
-      "topics": [
-        "agent-skills",
-        "ux-patterns"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. The `vercel-labs/agent-skills` repo (about 31.5k stars at review) has no licence file; its README only says \"MIT\" in a closing line. The rules it fetches live in `vercel-labs/web-interface-guidelines`, which does ship an MIT `LICENSE` (© 2025 Vercel Labs). skills.sh counted about 667k installs for this skill, the most of any design skill we have reviewed.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "ui-skills",
-        "ibelick-ui-skills",
-        "user-interface-wiki",
-        "impeccable",
-        "accesslint-skills",
-        "addy-osmani-web-quality-skills"
       ]
     },
     {
@@ -24591,7 +23192,6 @@
       "status": "active",
       "related": [
         "cloudscape-data-visualization",
-        "cfpb-design-system",
         "gov-scot-design-system"
       ]
     },
@@ -24618,37 +23218,6 @@
         "dataviz-project",
         "saas-landing-page",
         "figma"
-      ]
-    },
-    {
-      "slug": "visualize",
-      "path": "sites/visualize.md",
-      "title": "visualize (display.dev)",
-      "description": "Brand-aware HTML reports, decks and dashboards, checked by named bans and deterministic detectors.",
-      "url": "https://github.com/display-dev/visualize",
-      "type": "agent-skill",
-      "formats": "agent skill · artifact templates · design-system packages · deterministic detectors",
-      "topics": [
-        "agent-skills",
-        "design-md",
-        "documentation",
-        "typography-and-styles"
-      ],
-      "verdict": "very-useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT, © 2026 display.dev, with exceptions listed in `NOTICES.md`: `reference/color.md` adapts CC BY 4.0 and Apache-2.0 material, `explore-system.md` adapts Apache-2.0 material from Impeccable, and the bundled tools (axe-core, Puppeteer, jq and others) keep their own licences. About 67 stars and about 60 skills.sh installs at review. v0.7.0, released 2026-09-16.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "impeccable",
-        "hallmark",
-        "designmd",
-        "huashu-design",
-        "interface-design"
       ]
     },
     {
@@ -24781,8 +23350,7 @@
       "status": "active",
       "related": [
         "spacedrive",
-        "yaak",
-        "vercel-web-design-guidelines"
+        "yaak"
       ]
     },
     {
@@ -24951,34 +23519,6 @@
       ]
     },
     {
-      "slug": "webdesignhot-design-md",
-      "path": "sites/webdesignhot-design-md.md",
-      "title": "WebDesignHot Design MD",
-      "description": "A curated catalogue of 470 DESIGN.md files in the WebDesignHot v0.2 format, with CLI and MCP for agents.",
-      "url": "https://github.com/WebDesignHot/design-md",
-      "type": "style-library",
-      "formats": "DESIGN.md collection · CLI · MCP server",
-      "topics": [
-        "design-md",
-        "agents-and-prompts"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "mcp",
-        "cli"
-      ],
-      "pricing": "free",
-      "licence": "The repository is released under the MIT licence. Each file keeps a lineage block crediting the original brand design, and the files themselves are reconstructions, not the brands' own documents.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-11-28",
-      "status": "active",
-      "related": [
-        "getdesign-md",
-        "design-md-format",
-        "hyperbrowser-design-md"
-      ]
-    },
-    {
       "slug": "websitevice",
       "path": "sites/websitevice.md",
       "title": "Websitevice",
@@ -25118,36 +23658,6 @@
         "recent-design",
         "collect-ui",
         "60fps"
-      ]
-    },
-    {
-      "slug": "wondelai-skills",
-      "path": "sites/wondelai-skills.md",
-      "title": "Wondel.ai Skills",
-      "description": "Refactoring UI, Nielsen/Krug heuristics and web typography turned into scored audit skills.",
-      "url": "https://github.com/wondelai/skills",
-      "type": "agent-skill-collection",
-      "formats": "agent skill collection · Claude Code and Codex plugin marketplace",
-      "topics": [
-        "agent-skills",
-        "ux-patterns",
-        "typography-and-styles"
-      ],
-      "verdict": "useful",
-      "agent": [
-        "skill"
-      ],
-      "pricing": "free",
-      "licence": "free. MIT (repo-root `LICENSE`, © 2025 Wondel.ai sp. z o.o.; about 2.3k stars at review, last change 2026-09-10). The \"Further reading\" links in the skills include Amazon affiliate tags.",
-      "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "laws-of-ux",
-        "anthropic-design-plugin",
-        "ibelick-ui-skills",
-        "impeccable",
-        "good-ui"
       ]
     },
     {
@@ -25359,7 +23869,6 @@
       "reviewed": "2026-09-26",
       "status": "active",
       "related": [
-        "design-motion-principles",
         "inspiration-grid"
       ]
     }

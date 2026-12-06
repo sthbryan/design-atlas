@@ -12,7 +12,7 @@ licence: Free and MIT-licensed in the `ng-native/ng-native` repository. The proj
 licence_class: open-source-permissive
 reviewed: 2026-09-29
 status: active
-related: [design-mobile-apps, ionicons]
+related: [ionicons]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [documentation](../topics/documentation.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -50,4 +50,4 @@ The project says its documentation is published as `llms.txt` and new apps inclu
 
 ## Related
 
-[design-mobile-apps (Sleek)](design-mobile-apps.md), [Ionicons](ionicons.md)
+[Ionicons](ionicons.md)

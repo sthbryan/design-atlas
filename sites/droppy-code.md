@@ -12,7 +12,7 @@ licence: Free app; source is published under AGPL-3.0. The brand and icon are ex
 licence_class: open-source-copyleft
 reviewed: 2026-09-26
 status: active
-related: [appinspo, design-mobile-apps, liquid-glass]
+related: [appinspo, liquid-glass]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [navigation](../topics/navigation.md)
 
@@ -52,4 +52,4 @@ The app is itself an agent workspace rather than an agent-accessible design cata
 
 ## Related
 
-[Appinspo](appinspo.md), [design-mobile-apps (Sleek)](design-mobile-apps.md), [Liquid Glass](liquid-glass.md)
+[Appinspo](appinspo.md), [Liquid Glass](liquid-glass.md)
