@@ -2854,6 +2854,37 @@
       ]
     },
     {
+      "slug": "better-design",
+      "path": "sites/better-design.md",
+      "title": "Better Design",
+      "description": "MCP that gives coding agents complete design systems, UI and UX guides and review rules, with a free tier of 300 tool calls a month.",
+      "url": "https://better-design.com",
+      "type": "tool",
+      "formats": "MCP server · design systems · design guides · review rules",
+      "topics": [
+        "design-md",
+        "agents-and-prompts",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "cli",
+        "llms-txt"
+      ],
+      "pricing": "freemium",
+      "licence": "Free tier with usage limits (300 tool calls a month and 10 generation credits every 30 days at review); Pro is a paid subscription. The MCP package is described as MIT on the about page, while the design systems and guides are a paid service.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "impeccable",
+        "hallmark",
+        "mobbin",
+        "ui-skills"
+      ]
+    },
+    {
       "slug": "beui",
       "path": "sites/beui.md",
       "title": "beUI",
@@ -4429,6 +4460,35 @@
       ]
     },
     {
+      "slug": "createui",
+      "path": "sites/createui.md",
+      "title": "Create UI",
+      "description": "React and Tailwind component library with a matching Figma design system, 18,500 components and variants, and MCP plus skill access.",
+      "url": "https://createui.co",
+      "type": "component-library",
+      "formats": "React components · Figma design system · MCP server · agent skill",
+      "topics": [
+        "components",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "skill"
+      ],
+      "pricing": "freemium",
+      "licence": "Free code library to browse and install; the Figma design system and Pro code packages are one-time purchases (99 to 249 dollars at review) under a commercial licence with no redistribution.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "shadcn-ui",
+        "radix",
+        "base-ui",
+        "magic-ui"
+      ]
+    },
+    {
       "slug": "croqui",
       "path": "sites/croqui.md",
       "title": "Croqui",
@@ -5483,6 +5543,37 @@
       ]
     },
     {
+      "slug": "designlounge",
+      "path": "sites/designlounge.md",
+      "title": "Design Lounge",
+      "description": "Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.",
+      "url": "https://www.designlounge.live",
+      "type": "agent-skill-collection",
+      "formats": "agent skill · MCP server · design references · page review",
+      "topics": [
+        "agent-skills",
+        "agents-and-prompts",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "skill",
+        "prompts"
+      ],
+      "pricing": "free",
+      "licence": "Free with no account; the site says the material is free to use in products and client work but not to republish as a library. No standard open licence was stated at review.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "impeccable",
+        "hallmark",
+        "taste-skill",
+        "mobbin"
+      ]
+    },
+    {
       "slug": "designmd-cc",
       "path": "sites/designmd-cc.md",
       "title": "DesignMD.cc",
@@ -5511,6 +5602,35 @@
         "refero-styles",
         "open-design",
         "getdesign-md"
+      ]
+    },
+    {
+      "slug": "designmd-co",
+      "path": "sites/designmd-co.md",
+      "title": "DesignMD (designmd.co)",
+      "description": "Catalog of brand DESIGN.md files with an MCP server, so agents can search real design systems and pull blocks and motion per brand.",
+      "url": "https://www.designmd.co",
+      "type": "tool",
+      "formats": "DESIGN.md catalog · MCP server · reusable blocks",
+      "topics": [
+        "design-md",
+        "agents-and-prompts",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Browsing is free; Pro (10 dollars a month, or 79 dollars lifetime at review) adds the full repository over MCP, Pro blocks and higher limits. No licence statement for the brand files was verified at review, so treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "designmd",
+        "getdesign-md",
+        "designmd-cc",
+        "refero-styles"
       ]
     },
     {
@@ -8359,6 +8479,35 @@
       ]
     },
     {
+      "slug": "glinui",
+      "path": "sites/glinui.md",
+      "title": "Glin UI",
+      "description": "MIT React library of 142 accessible components with 8 surface variants, OKLCH tokens, a CLI and a Copy for AI prompt on every page.",
+      "url": "https://glinui.com",
+      "type": "component-library",
+      "formats": "React components · CLI · OKLCH design tokens · llms.txt",
+      "topics": [
+        "components",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "cli",
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "MIT for the whole library at review, with no paid tiers; third-party adapted code keeps its own attribution in the repo notices.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "shadcn-ui",
+        "radix",
+        "magic-ui",
+        "base-ui"
+      ]
+    },
+    {
       "slug": "glisse",
       "path": "sites/glisse.md",
       "title": "Glisse",
@@ -8383,6 +8532,33 @@
         "liquid-glass-web-react",
         "glass-lens-react",
         "motion-primitives"
+      ]
+    },
+    {
+      "slug": "glowui",
+      "path": "sites/glowui.md",
+      "title": "Glow UI",
+      "description": "Figma UI kit and design system for SaaS and web apps: 6,500 components and variants, 40 templates, dark mode and a wireframe mode.",
+      "url": "https://www.glowui.com",
+      "type": "design-system",
+      "formats": "Figma UI kit · design system · templates · icons",
+      "topics": [
+        "components",
+        "landing-pages",
+        "inspiration"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "One-time purchase (from 72 dollars at review) covering unlimited projects with lifetime updates; the keep-all-rights terms restrict redistribution and derivative kits. A free version with a smaller set is offered for trying it.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "figma",
+        "framer",
+        "shadcn-ui",
+        "base-ui"
       ]
     },
     {
@@ -8778,6 +8954,36 @@
       ]
     },
     {
+      "slug": "gravity-ui",
+      "path": "sites/gravity-ui.md",
+      "title": "Gravity UI",
+      "description": "Yandex open-source design system with a UIKit, charts, graph renderer and AI chat components, plus an agent skill.",
+      "url": "https://gravity-ui.com",
+      "type": "design-system",
+      "formats": "React design system · data viz · graph renderer · AI chat components · agent skill",
+      "topics": [
+        "components",
+        "data-viz",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "skill",
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "Open source; the UIKit repo root LICENSE is MIT (Yandex LLC) and Charts states MIT at review. Check each package's repo before shipping, since no single licence was verified for every package.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "carbon-design-system",
+        "base-ui",
+        "radix",
+        "tremor"
+      ]
+    },
+    {
       "slug": "great-apps",
       "path": "sites/great-apps.md",
       "title": "Great Apps",
@@ -8939,6 +9145,32 @@
       "related": [
         "ghost",
         "plausible"
+      ]
+    },
+    {
+      "slug": "haikei",
+      "path": "sites/haikei.md",
+      "title": "Haikei",
+      "description": "Free SVG generator for unique backgrounds and decorative visuals: waves, blobs, grids and gradients, exportable as SVG or PNG.",
+      "url": "https://haikei.app",
+      "type": "tool",
+      "formats": "SVG generator · background assets · PNG and SVG export",
+      "topics": [
+        "assets",
+        "color"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free with no signup at review; the terms of service are published but no specific licence for generated assets was verified, so treat exports as look-only until the terms confirm reuse.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "svgbackgrounds",
+        "noiseandgradient",
+        "coolors",
+        "huemint"
       ]
     },
     {
@@ -10418,6 +10650,35 @@
         "3dicons",
         "fffuel",
         "drawably"
+      ]
+    },
+    {
+      "slug": "inspira-ui",
+      "path": "sites/inspira-ui.md",
+      "title": "Inspira UI",
+      "description": "MIT animated component collection for Vue and Nuxt: 150 components for text effects, backgrounds, cards and visualizations, copied as source.",
+      "url": "https://inspira-ui.com/docs",
+      "type": "component-library",
+      "formats": "Vue components · Nuxt components · text animations · backgrounds",
+      "topics": [
+        "components",
+        "motion",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "MIT, stated in the repository LICENSE (about 5k GitHub stars at review); the site is free with no account.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "magic-ui",
+        "motion-dev",
+        "reactbits",
+        "shadcn-ui"
       ]
     },
     {
@@ -13131,6 +13392,35 @@
         "shadcn-ui",
         "agentcn",
         "21st-dev"
+      ]
+    },
+    {
+      "slug": "memorables",
+      "path": "sites/memorables.md",
+      "title": "Memorables",
+      "description": "Curated archive of web, interface, motion, 3D, branding and typography work, searchable by tool, style and colour, with an MCP for Pro.",
+      "url": "https://memorabl.es",
+      "type": "gallery",
+      "formats": "design archive · motion gallery · 3D and branding references",
+      "topics": [
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "The archive is free to browse with an account; no reuse licence for the featured work was stated at review, so treat everything as look-only. Paid tiers add saves, the Vault and MCP access.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "awwwards",
+        "mobbin",
+        "godly",
+        "minimal-gallery"
       ]
     },
     {
@@ -16682,6 +16972,39 @@
       ]
     },
     {
+      "slug": "properui",
+      "path": "sites/properui.md",
+      "title": "Proper UI",
+      "description": "MIT web-app design references an agent can search and install: 233 full pages, 13 flows, 446 sections, MCP, CLI, skill and llms.txt.",
+      "url": "https://properui.dev",
+      "type": "design-system",
+      "formats": "component registry · full pages · flows · MCP server · CLI · skill",
+      "topics": [
+        "components",
+        "agents-and-prompts",
+        "ux-patterns"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "mcp",
+        "cli",
+        "registry",
+        "llms-txt",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "MIT, including every base component, application screen and marketing section, with no account and no paid tier at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "shadcn-ui",
+        "base-ui",
+        "radix",
+        "mobbin"
+      ]
+    },
+    {
       "slug": "psudokit",
       "path": "sites/psudokit.md",
       "title": "PsudoKit",
@@ -19169,6 +19492,32 @@
       ]
     },
     {
+      "slug": "shots",
+      "path": "sites/shots.md",
+      "title": "Shots",
+      "description": "Free online mockup generator for screenshots: iPhone, MacBook and browser frames with layouts, zoom and animation effects.",
+      "url": "https://shots.so",
+      "type": "tool",
+      "formats": "mockup generator · screenshot presentation · device frames",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free tier plus paid subscription plans (Plus, Pro, Max at review); the terms reserve all rights in Shots IP and grant no licence for exported mockups beyond operating the service.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "appllama",
+        "appshot-gallery",
+        "fuser",
+        "screenshot-to-code"
+      ]
+    },
+    {
       "slug": "showit",
       "path": "sites/showit.md",
       "title": "Showit",
@@ -20569,6 +20918,32 @@
       ]
     },
     {
+      "slug": "svgbackgrounds",
+      "path": "sites/svgbackgrounds.md",
+      "title": "SVG Backgrounds",
+      "description": "Customizable SVG backgrounds, patterns and graphics for websites, copied as CSS, inline SVG or files, free with attribution.",
+      "url": "https://www.svgbackgrounds.com",
+      "type": "asset-library",
+      "formats": "SVG backgrounds · patterns · CSS and inline SVG export",
+      "topics": [
+        "assets",
+        "color"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free graphics can be used in personal or commercial projects with attribution, and cannot be used in competing products or redistributed as-is; premium access removes the attribution requirement at review.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "haikei",
+        "noiseandgradient",
+        "iconify",
+        "svgrepo"
+      ]
+    },
+    {
       "slug": "svgl",
       "path": "sites/svgl.md",
       "title": "Svgl",
@@ -20594,6 +20969,35 @@
         "simple-icons",
         "thesvg",
         "iconify"
+      ]
+    },
+    {
+      "slug": "svgrepo",
+      "path": "sites/svgrepo.md",
+      "title": "SVG Repo",
+      "description": "Large searchable SVG vector and icon catalog with basic editing and a free MCP server that returns author and licence per asset.",
+      "url": "https://www.svgrepo.com",
+      "type": "asset-library",
+      "formats": "SVG icons · vector catalog · MCP server · agent skill",
+      "topics": [
+        "icons",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Free to browse and use; each asset keeps its own licence and attribution terms, and the site's default terms allow commercial projects but restrict reselling or redistributing assets as-is. Check the licence on every asset before shipping.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "iconify",
+        "lucide",
+        "svgl",
+        "iconoir"
       ]
     },
     {
@@ -22047,6 +22451,38 @@
       ]
     },
     {
+      "slug": "uibrik",
+      "path": "sites/uibrik.md",
+      "title": "uibrik",
+      "description": "Animated React components and blocks with 158 free and 256 Pro items, a shadcn registry, MCP access and a one-time Pro licence.",
+      "url": "https://uibrik.com",
+      "type": "component-registry",
+      "formats": "animated components · blocks · backgrounds · MCP server · shadcn registry",
+      "topics": [
+        "components",
+        "motion",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "registry",
+        "llms-txt",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "Free items are free for commercial use from the public registry; Pro source needs a one-time 99 dollar licence per person (regular price 149 at review) and must not be shared, resold or put in a public repo.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "magic-ui",
+        "aceternity-ui",
+        "reactbits",
+        "shadcn-ui"
+      ]
+    },
+    {
       "slug": "uic-year-end-show-2025",
       "path": "sites/uic-year-end-show-2025.md",
       "title": "UIC School of Design Year End Show 2025",
@@ -23021,6 +23457,32 @@
         "refero-styles",
         "open-design",
         "dialkit"
+      ]
+    },
+    {
+      "slug": "vesture",
+      "path": "sites/vesture.md",
+      "title": "Vesture",
+      "description": "Free MIT React library of 85 themeable components with an unusual depth in data components, charts, Gantt and schedulers.",
+      "url": "https://www.vesture.dev",
+      "type": "component-library",
+      "formats": "React components · charts · data grid · Gantt · scheduler",
+      "topics": [
+        "components",
+        "data-viz"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free forever; the site states a permissive MIT licence for the whole library, with no paywalled tier at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "shadcn-ui",
+        "tremor",
+        "base-ui",
+        "radix"
       ]
     },
     {
