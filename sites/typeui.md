@@ -12,7 +12,7 @@ licence: "the CLI and the public GitHub registry (`bergside/awesome-design-skill
 licence_class: mixed
 reviewed: 2026-09-25
 status: active
-related: [designmd, getdesign-md, design-md-chrome, vibeprompts, refero-styles]
+related: [designmd, getdesign-md, vibeprompts, refero-styles]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [agents-and-prompts](../topics/agents-and-prompts.md), [typography-and-styles](../topics/typography-and-styles.md)
 
@@ -58,4 +58,4 @@ TypeUI is a platform from Bergside, the team behind Flowbite. It ships "design s
 
 ## Related
 
-[DESIGN.md](designmd.md), [getdesign.md](getdesign-md.md), [TypeUI DESIGN.md Extractor](design-md-chrome.md), [VibePrompts](vibeprompts.md), [Refero Styles](refero-styles.md)
+[DESIGN.md](designmd.md), [getdesign.md](getdesign-md.md), [VibePrompts](vibeprompts.md), [Refero Styles](refero-styles.md)

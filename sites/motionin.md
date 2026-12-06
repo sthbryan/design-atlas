@@ -12,7 +12,7 @@ licence: Free examples are marked in the gallery; full prompts and specs require
 licence_class: proprietary-paid
 reviewed: 2026-09-26
 status: active
-related: [60fps, motion-primitives, design-motion-principles]
+related: [60fps, motion-primitives]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
 
@@ -52,4 +52,4 @@ Each section has a detailed prompt and implementation specification intended for
 
 ## Related
 
-[60fps](60fps.md), [Motion Primitives](motion-primitives.md), [Design Motion Principles](design-motion-principles.md)
+[60fps](60fps.md), [Motion Primitives](motion-primitives.md)

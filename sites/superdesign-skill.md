@@ -11,8 +11,9 @@ pricing: not-stated
 licence: the skill and the CLI are MIT, © 2026 Superdesign (about 600 stars and about 9.8k skills.sh installs at review; plugin 0.6.0, CLI 0.14.0 on npm). Designing needs a superdesign.dev account, and each generation spends that account's credits.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [huashu-design, design-lab, efecto, open-design, impeccable]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [efecto, open-design, impeccable]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [design-md](../topics/design-md.md), [inspiration](../topics/inspiration.md)
 
@@ -58,4 +59,4 @@ Install with `npx skills add superdesigndev/superdesign-skill`, or in Claude Cod
 
 ## Related
 
-[Huashu Design](huashu-design.md), [Design Lab](design-lab.md), [Efecto](efecto.md), [OpenDesign](open-design.md), [Impeccable](impeccable.md)
+[Efecto](efecto.md), [OpenDesign](open-design.md), [Impeccable](impeccable.md)

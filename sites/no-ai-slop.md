@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (© 2026 Peter Yang; about 11.3k stars at review, last push 2026-09-02, plugin version 1.0.6). The README also promotes the author's paid courses and newsletter.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [stop-slop, antislop-ui, taste-skill, ui-skills]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [antislop-ui, taste-skill, ui-skills]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [documentation](../topics/documentation.md)
 
@@ -56,4 +57,4 @@ Install with `npx skills add petergyang/no-ai-slop --skill no-ai-slop --global -
 
 ## Related
 
-[Stop Slop](stop-slop.md), [antislop-ui](antislop-ui.md), [Taste Skill](taste-skill.md), [UI Skills](ui-skills.md)
+[antislop-ui](antislop-ui.md), [Taste Skill](taste-skill.md), [UI Skills](ui-skills.md)

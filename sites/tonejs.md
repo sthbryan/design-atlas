@@ -11,7 +11,8 @@ pricing: free
 licence: MIT, both in the repository `Tonejs/Tone.js` (about 14.8k stars at review) and on the npm package `tone` 15.1.22.
 licence_class: open-source-permissive
 reviewed: 2026-10-30
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [cuelume, freesound, mixkit-sound-effects, web-kits-audio]
 ---
 [← Atlas](../site/home.md) · Topics: [sound](../topics/sound.md), [documentation](../topics/documentation.md)

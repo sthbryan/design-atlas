@@ -12,7 +12,7 @@ licence: Free to read; no reuse licence for the manifesto text was stated at rev
 licence_class: not-stated
 reviewed: 2026-11-26
 status: active
-related: [no-ai-slop, stop-slop, vercel-web-design-guidelines]
+related: [impeccable, laws-of-ux, hallmark]
 ---
 [← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [documentation](../topics/documentation.md)
 
@@ -48,4 +48,4 @@ No MCP or skill is published; the manifesto works as text you paste into a promp
 
 ## Related
 
-[No AI Slop](no-ai-slop.md), [Stop Slop](stop-slop.md), [Vercel Web Design Guidelines](vercel-web-design-guidelines.md)
+[Impeccable](impeccable.md), [Laws of UX](laws-of-ux.md), [Hallmark](hallmark.md)

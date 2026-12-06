@@ -12,7 +12,7 @@ licence: Free plan; Pro Monthly (US$9 per month in the site's metadata) or Found
 licence_class: proprietary-paid
 reviewed: 2026-09-25
 status: active
-related: [lottiefiles-motion-design, morphrig, efecto, animated-icons]
+related: [morphrig, efecto, animated-icons]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [assets](../topics/assets.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -56,4 +56,4 @@ Pro accounts get a CLI and a local MCP server. You install the CLI with `npm ins
 
 ## Related
 
-[LottieFiles Motion Design Skill](lottiefiles-motion-design.md), [Morphrig](morphrig.md), [Efecto](efecto.md), [Animated Icons](animated-icons.md)
+[Morphrig](morphrig.md), [Efecto](efecto.md), [Animated Icons](animated-icons.md)

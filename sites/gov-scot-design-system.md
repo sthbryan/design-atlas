@@ -12,7 +12,7 @@ licence: Free to use under the Open Government Licence v3.0 (all content except 
 licence_class: public-domain
 reviewed: 2026-11-28
 status: active
-related: [cfpb-design-system, visa-design-system, cloudscape-data-visualization]
+related: [visa-design-system, cloudscape-data-visualization]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [documentation](../topics/documentation.md)
 
@@ -49,4 +49,4 @@ There is no llms.txt, API or MCP server. The guidance is plain pages, so an agen
 
 ## Related
 
-[CFPB Design System](cfpb-design-system.md), [Visa Product Design System](visa-design-system.md), [Cloudscape Data Visualization](cloudscape-data-visualization.md)
+[Visa Product Design System](visa-design-system.md), [Cloudscape Data Visualization](cloudscape-data-visualization.md)

@@ -12,7 +12,7 @@ licence: "the free review is usable on its own; a paid Pro tier needs a licence 
 licence_class: open-source-permissive
 reviewed: 2026-09-25
 status: active
-related: [ui-skills, impeccable, ui-taste, emil-kowalski-skills, laws-of-ux]
+related: [ui-skills, impeccable, ui-taste, laws-of-ux]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -58,4 +58,4 @@ In Claude Code run `/plugin marketplace add Superfuture/design-review` and then 
 
 ## Related
 
-[UI Skills](ui-skills.md), [Impeccable](impeccable.md), [UI Taste by Uizze](ui-taste.md), [Emil Kowalski's skills](emil-kowalski-skills.md), [Laws of UX](laws-of-ux.md)
+[UI Skills](ui-skills.md), [Impeccable](impeccable.md), [UI Taste by Uizze](ui-taste.md), [Laws of UX](laws-of-ux.md)

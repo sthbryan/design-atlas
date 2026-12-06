@@ -11,7 +11,8 @@ pricing: free
 licence: The repository is released under The Unlicense. Listed design systems keep their own terms and licences.
 licence_class: public-domain
 reviewed: 2026-09-26
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [design-system-checklist, component-gallery, shadcn-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [inspiration](../topics/inspiration.md)

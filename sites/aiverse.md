@@ -12,7 +12,7 @@ licence: "platform materials and patterns are owned or licensed by Aiverse for l
 licence_class: proprietary-paid
 reviewed: 2026-11-26
 status: active
-related: [laws-of-ux, agents-kit, designmd]
+related: [laws-of-ux, designmd]
 ---
 [← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [ai-interfaces](../topics/ai-interfaces.md)
 
@@ -55,4 +55,4 @@ Aiverse is a framework of AI UX patterns organised by interaction phase: Discove
 
 ## Related
 
-[Laws of UX](laws-of-ux.md), [Agents Kit](agents-kit.md), [DESIGN.md](designmd.md)
+[Laws of UX](laws-of-ux.md), [DESIGN.md](designmd.md)

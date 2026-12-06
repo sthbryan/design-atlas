@@ -12,7 +12,7 @@ licence: Described as free and browser-based at review; no licence for the tool'
 licence_class: not-stated
 reviewed: 2026-11-10
 status: active
-related: [oklch, hihayk-scale, poline]
+related: [oklch]
 ---
 [← Atlas](../site/home.md) · Topics: [color](../topics/color.md), [documentation](../topics/documentation.md)
 
@@ -57,4 +57,4 @@ Open it at the start of a project, before colours are chosen, when you need a ra
 
 ## Related
 
-[OKLCH](oklch.md), [Scale](hihayk-scale.md), [Poline](poline.md)
+[OKLCH](oklch.md)

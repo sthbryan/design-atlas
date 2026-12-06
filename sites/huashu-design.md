@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT, © 2026 alchaincyf (Huashu), relicensed from a personal-use licence on 2026-05-14. About 24.5k stars and about 47k skills.sh installs at review. Last push 2026-09-22.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [hallmark, impeccable, openmotion, superdesign-skill, visualize]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [hallmark, impeccable, openmotion]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)
 
@@ -59,4 +60,4 @@ Install with `npx skills add alchaincyf/huashu-design` (skills CLI 1.5.19 or lat
 
 ## Related
 
-[Hallmark](hallmark.md), [Impeccable](impeccable.md), [OpenMotion](openmotion.md), [Superdesign](superdesign-skill.md), [visualize (display.dev)](visualize.md)
+[Hallmark](hallmark.md), [Impeccable](impeccable.md), [OpenMotion](openmotion.md)

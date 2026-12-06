@@ -11,8 +11,9 @@ pricing: free
 licence: No licence is stated on the page at review
 licence_class: not-stated
 reviewed: 2026-11-10
-status: active
-related: [colorbox, poline, oklch]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [colorbox, oklch]
 ---
 [← Atlas](../site/home.md) · Topics: [color](../topics/color.md)
 
@@ -57,4 +58,4 @@ No `llms.txt` or API at review. The interface is a client-side app, so an automa
 
 ## Related
 
-[ColorBox](colorbox.md), [Poline](poline.md), [OKLCH](oklch.md)
+[ColorBox](colorbox.md), [OKLCH](oklch.md)

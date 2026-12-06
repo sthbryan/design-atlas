@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (repo-root `LICENSE`, © 2026 Addy Osmani; about 2.8k stars at review, version 2.0.0, last change 2026-08-24). The README calls the project unofficial.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [accesslint-skills, anthropic-design-plugin, vercel-web-design-guidelines, inclusive-components, ibelick-ui-skills]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [inclusive-components]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -58,4 +59,4 @@ Install with `npx skills add addyosmani/web-quality-skills`. In Claude Code you 
 
 ## Related
 
-[AccessLint Skills](accesslint-skills.md), [Anthropic Design Plugin](anthropic-design-plugin.md), [Vercel Web Design Guidelines](vercel-web-design-guidelines.md), [Inclusive Components](inclusive-components.md), [ibelick UI Skills](ibelick-ui-skills.md)
+[Inclusive Components](inclusive-components.md)

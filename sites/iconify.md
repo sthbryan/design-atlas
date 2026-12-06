@@ -12,7 +12,7 @@ licence: Free, funded by sponsors. Most of the code is MIT (a few older packages
 licence_class: mixed
 reviewed: 2026-09-25
 status: active
-related: [icons0, icon-foundry, iconoir, morphicons, design-mobile-apps]
+related: [icons0, icon-foundry, iconoir, morphicons]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [assets](../topics/assets.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -57,4 +57,4 @@ There is no llms.txt or MCP server, but agents can use the API with no key. A se
 
 ## Related
 
-[icons0](icons0.md), [Icon Foundry](icon-foundry.md), [Iconoir](iconoir.md), [morphicons](morphicons.md), [design-mobile-apps (Sleek)](design-mobile-apps.md)
+[icons0](icons0.md), [Icon Foundry](icon-foundry.md), [Iconoir](iconoir.md), [morphicons](morphicons.md)

@@ -12,7 +12,7 @@ licence: Free terminal download with early access requested for the cloud produc
 licence_class: proprietary-paid
 reviewed: 2026-11-02
 status: active
-related: [spacedrive, yaak, vercel-web-design-guidelines]
+related: [spacedrive, yaak]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [documentation](../topics/documentation.md)
 
@@ -56,4 +56,4 @@ No `llms.txt` or MCP server was found at review. The page is static text, so an 
 
 ## Related
 
-[Spacedrive](spacedrive.md), [Yaak](yaak.md), [Vercel Web Design Guidelines](vercel-web-design-guidelines.md)
+[Spacedrive](spacedrive.md), [Yaak](yaak.md)

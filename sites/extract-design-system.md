@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (repo `LICENSE`; npm `extract-design-system` 0.1.11). About 227 GitHub stars and 129.5k skills.sh installs at review. Extraction runs through the MIT `dembrandt` package.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [designmd-cc, designmd-supply, design-md-chrome, design-dna, stitch-skills]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [designmd-cc, designmd-supply]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [design-md](../topics/design-md.md), [color](../topics/color.md)
 
@@ -56,4 +57,4 @@ Install with `npx skills add arvindrk/extract-design-system`. There is also a Co
 
 ## Related
 
-[DesignMD.cc](designmd-cc.md), [designmd.supply](designmd-supply.md), [TypeUI DESIGN.md Extractor](design-md-chrome.md), [Design DNA](design-dna.md), [Stitch Skills](stitch-skills.md)
+[DesignMD.cc](designmd-cc.md), [designmd.supply](designmd-supply.md)

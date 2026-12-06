@@ -11,8 +11,9 @@ pricing: free
 licence: No licence is read on the page at review; check the repository before shipping it
 licence_class: not-stated
 reviewed: 2026-11-10
-status: active
-related: [colorbox, hihayk-scale, oklch]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [colorbox, oklch]
 ---
 [← Atlas](../site/home.md) · Topics: [color](../topics/color.md)
 
@@ -56,4 +57,4 @@ No `llms.txt` or MCP server at review. The library is small and typed, so an age
 
 ## Related
 
-[ColorBox](colorbox.md), [Scale](hihayk-scale.md), [OKLCH](oklch.md)
+[ColorBox](colorbox.md), [OKLCH](oklch.md)

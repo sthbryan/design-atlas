@@ -11,8 +11,9 @@ pricing: free
 licence: Apache-2.0, stated in the repository at review (1,126 stars, created July 2026). You supply your own agent CLI or API key, so model costs may apply.
 licence_class: open-source-permissive
 reviewed: 2026-11-26
-status: active
-related: [motion-dev, emil-kowalski-skills, motion-primitives]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [motion-dev, motion-primitives]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [agent-skills](../topics/agent-skills.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -49,4 +50,4 @@ It integrates with Claude Code, Codex, Cursor, OpenCode and Gemini CLI, and its 
 
 ## Related
 
-[Motion](motion-dev.md), [Emil Kowalski's skills](emil-kowalski-skills.md), [Motion Primitives](motion-primitives.md)
+[Motion](motion-dev.md), [Motion Primitives](motion-primitives.md)

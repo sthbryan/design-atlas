@@ -12,7 +12,7 @@ licence: Free. MIT licensed for personal and commercial use. The README notes th
 licence_class: open-source-permissive
 reviewed: 2026-09-25
 status: active
-related: [bootstrap-icons, eva-icons, iconsax, iconify, iconoir]
+related: [bootstrap-icons, iconsax, iconify, iconoir]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [assets](../topics/assets.md), [components](../topics/components.md)
 
@@ -56,4 +56,4 @@ No llms.txt or MCP server is published, but the API is small. Tell the agent to 
 
 ## Related
 
-[Bootstrap Icons](bootstrap-icons.md), [Eva Icons](eva-icons.md), [Iconsax](iconsax.md), [Iconify](iconify.md), [Iconoir](iconoir.md)
+[Bootstrap Icons](bootstrap-icons.md), [Iconsax](iconsax.md), [Iconify](iconify.md), [Iconoir](iconoir.md)

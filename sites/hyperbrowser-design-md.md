@@ -12,7 +12,7 @@ licence: the tool itself is free but needs your own Hyperbrowser API key. Hyperb
 licence_class: not-stated
 reviewed: 2026-09-25
 status: active
-related: [designmd-cc, design-md-chrome, designmd, refero-styles, getdesign-md]
+related: [designmd-cc, designmd, refero-styles, getdesign-md]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -53,4 +53,4 @@ Download the file, drop it in your project root as `DESIGN.md` and point your ag
 
 ## Related
 
-[DesignMD.cc](designmd-cc.md), [TypeUI DESIGN.md Extractor](design-md-chrome.md), [DESIGN.md](designmd.md), [Refero Styles](refero-styles.md), [getdesign.md](getdesign-md.md)
+[DesignMD.cc](designmd-cc.md), [DESIGN.md](designmd.md), [Refero Styles](refero-styles.md), [getdesign.md](getdesign-md.md)

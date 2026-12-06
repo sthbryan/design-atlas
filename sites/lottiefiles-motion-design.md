@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (© 2025 LottieFiles). About 1.7k GitHub stars and 13.1k installs on skills.sh at review.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [design-motion-principles, mblode-agent-skills, easing-wizard, transitions-dev, ui-skills]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [easing-wizard, transitions-dev, ui-skills]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [motion](../topics/motion.md)
 
@@ -57,4 +58,4 @@ Install with `npx skills add LottieFiles/motion-design-skill`, or copy `skills/m
 
 ## Related
 
-[Design Motion Principles](design-motion-principles.md), [mblode Agent Skills](mblode-agent-skills.md), [Easing Wizard](easing-wizard.md), [Transitions.dev](transitions-dev.md), [UI Skills](ui-skills.md)
+[Easing Wizard](easing-wizard.md), [Transitions.dev](transitions-dev.md), [UI Skills](ui-skills.md)

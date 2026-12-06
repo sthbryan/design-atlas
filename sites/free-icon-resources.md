@@ -11,7 +11,8 @@ pricing: free
 licence: The repository content is dedicated to the public domain under CC0 1.0. Each linked icon set or tool has its own licence and pricing, which must be checked at its source.
 licence_class: public-domain
 reviewed: 2026-09-26
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [iconify, lucide, tabler-icons]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [assets](../topics/assets.md)

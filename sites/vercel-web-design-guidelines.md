@@ -11,8 +11,9 @@ pricing: free
 licence: free. The `vercel-labs/agent-skills` repo (about 31.5k stars at review) has no licence file; its README only says "MIT" in a closing line. The rules it fetches live in `vercel-labs/web-interface-guidelines`, which does ship an MIT `LICENSE` (© 2025 Vercel Labs). skills.sh counted about 667k installs for this skill, the most of any design skill we have reviewed.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [ui-skills, ibelick-ui-skills, user-interface-wiki, impeccable, accesslint-skills, addy-osmani-web-quality-skills]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [ui-skills, user-interface-wiki, impeccable]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -57,4 +58,4 @@ Install with `npx skills add vercel-labs/agent-skills` (add `--skill web-design-
 
 ## Related
 
-[UI Skills](ui-skills.md), [ibelick UI Skills](ibelick-ui-skills.md), [User Interface Wiki](user-interface-wiki.md), [Impeccable](impeccable.md), [AccessLint Skills](accesslint-skills.md), [Web Quality Skills](addy-osmani-web-quality-skills.md)
+[UI Skills](ui-skills.md), [User Interface Wiki](user-interface-wiki.md), [Impeccable](impeccable.md)

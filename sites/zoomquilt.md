@@ -12,7 +12,7 @@ licence: Free to view. The artwork is a collaboration by named illustrators; the
 licence_class: not-stated
 reviewed: 2026-09-26
 status: active
-related: [design-motion-principles, inspiration-grid]
+related: [inspiration-grid]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)
 
@@ -49,4 +49,4 @@ There is no code sample, API or agent guide on the page. Give an agent the live 
 
 ## Related
 
-[Design Motion Principles](design-motion-principles.md), [Inspiration Grid](inspiration-grid.md)
+[Inspiration Grid](inspiration-grid.md)

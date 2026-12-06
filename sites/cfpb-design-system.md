@@ -11,7 +11,8 @@ pricing: free
 licence: The design system repository is released under CC0 1.0 (public domain dedication); the guidelines follow it.
 licence_class: public-domain
 reviewed: 2026-11-28
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [gov-scot-design-system, visa-design-system, cloudscape-data-visualization]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [documentation](../topics/documentation.md)

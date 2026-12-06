@@ -11,8 +11,9 @@ pricing: free
 licence: free. The README and `plugin.json` say MIT, but the repo has no licence file (GitHub shows none). About 760 stars and about 1.8k skills.sh installs at review. Plugin 1.1.0, skill last changed 2026-01-24.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [agentation, interface-design, superdesign-skill, laws-of-ux, impeccable]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [agentation, interface-design, laws-of-ux, impeccable]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md), [components](../topics/components.md)
 
@@ -57,4 +58,4 @@ Install with `/plugin marketplace add 0xdesign/design-plugin` and `/plugin insta
 
 ## Related
 
-[Agentation](agentation.md), [Interface Design](interface-design.md), [Superdesign](superdesign-skill.md), [Laws of UX](laws-of-ux.md), [Impeccable](impeccable.md)
+[Agentation](agentation.md), [Interface Design](interface-design.md), [Laws of UX](laws-of-ux.md), [Impeccable](impeccable.md)

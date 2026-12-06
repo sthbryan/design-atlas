@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (© 2026 Kyle Zantos). About 1.1k GitHub stars and 10.1k installs on skills.sh at review.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [lottiefiles-motion-design, mblode-agent-skills, ui-skills, impeccable, easing-wizard]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [ui-skills, impeccable, easing-wizard]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [motion](../topics/motion.md)
 
@@ -58,4 +59,4 @@ Install with `npx skills add kylezantos/design-motion-principles`, or copy the s
 
 ## Related
 
-[LottieFiles Motion Design Skill](lottiefiles-motion-design.md), [mblode Agent Skills](mblode-agent-skills.md), [UI Skills](ui-skills.md), [Impeccable](impeccable.md), [Easing Wizard](easing-wizard.md)
+[UI Skills](ui-skills.md), [Impeccable](impeccable.md), [Easing Wizard](easing-wizard.md)

@@ -12,7 +12,7 @@ licence: The public GitHub repository states MIT for the project; Inter and Reda
 licence_class: open-source-permissive
 reviewed: 2026-09-26
 status: active
-related: [design-motion-principles, emil-kowalski-skills, modern-css]
+related: [modern-css]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md), [inspiration](../topics/inspiration.md)
 
@@ -48,4 +48,4 @@ The site notes that unpublished repository articles are AI placeholders, and man
 
 ## Related
 
-[Design Motion Principles](design-motion-principles.md), [Emil Kowalski's skills](emil-kowalski-skills.md), [Modern CSS Solutions](modern-css.md)
+[Modern CSS Solutions](modern-css.md)

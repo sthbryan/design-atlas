@@ -11,8 +11,9 @@ pricing: free
 licence: free. MIT (© 2026 Matthew Blode). About 130 GitHub stars but 27.1k installs on skills.sh at review. The README also promotes the author's own course, Taste Training, whose first unit is free.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [impeccable, ui-skills, hallmark, design-motion-principles, dialkit, agentation]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [impeccable, ui-skills, hallmark, dialkit, agentation]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)
 
@@ -58,4 +59,4 @@ Install with `npx skills add mblode/agent-skills` (the README adds `-g --agent c
 
 ## Related
 
-[Impeccable](impeccable.md), [UI Skills](ui-skills.md), [Hallmark](hallmark.md), [Design Motion Principles](design-motion-principles.md), [DialKit](dialkit.md), [Agentation](agentation.md)
+[Impeccable](impeccable.md), [UI Skills](ui-skills.md), [Hallmark](hallmark.md), [DialKit](dialkit.md), [Agentation](agentation.md)

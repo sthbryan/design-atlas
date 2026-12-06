@@ -12,7 +12,7 @@ licence: MIT for the open-source component collection, stated in the repository.
 licence_class: open-source-permissive
 reviewed: 2026-11-26
 status: active
-related: [21st-dev, agents-kit, shadcn-ui]
+related: [21st-dev, shadcn-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [ai-interfaces](../topics/ai-interfaces.md)
 
@@ -56,4 +56,4 @@ Agent Elements is an open-source collection of chat and agent UI components buil
 
 ## Related
 
-[21st.dev](21st-dev.md), [Agents Kit](agents-kit.md), [shadcn/ui](shadcn-ui.md)
+[21st.dev](21st-dev.md), [shadcn/ui](shadcn-ui.md)

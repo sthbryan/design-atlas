@@ -11,8 +11,9 @@ pricing: free
 licence: The repository is released under the MIT licence.
 licence_class: open-source-permissive
 reviewed: 2026-11-28
-status: active
-related: [awesome-design-skills, anthropic-skills, accesslint-skills]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [impeccable]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -48,4 +49,4 @@ The skills are the product: copy a skill folder into the agent's skills director
 
 ## Related
 
-[Awesome Design Skills](awesome-design-skills.md), [Anthropic Skills](anthropic-skills.md), [AccessLint Skills](accesslint-skills.md)
+[Impeccable](impeccable.md)

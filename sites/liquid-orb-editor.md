@@ -11,7 +11,8 @@ pricing: free
 licence: The author's `LerSent001/orb` repository states that project code is MIT licensed; bundled Toolcraft UI code retains its original MIT notices.
 licence_class: open-source-permissive
 reviewed: 2026-09-27
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [orbkit, shadercn, liquid-glass-web-react]
 ---
 [← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [motion](../topics/motion.md), [ai-interfaces](../topics/ai-interfaces.md)

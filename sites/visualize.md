@@ -11,8 +11,9 @@ pricing: free
 licence: "free. MIT, © 2026 display.dev, with exceptions listed in `NOTICES.md`: `reference/color.md` adapts CC BY 4.0 and Apache-2.0 material, `explore-system.md` adapts Apache-2.0 material from Impeccable, and the bundled tools (axe-core, Puppeteer, jq and others) keep their own licences. About 67 stars and about 60 skills.sh installs at review. v0.7.0, released 2026-09-16."
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [impeccable, hallmark, designmd, huashu-design, interface-design]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [impeccable, hallmark, designmd, interface-design]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [design-md](../topics/design-md.md), [documentation](../topics/documentation.md), [typography-and-styles](../topics/typography-and-styles.md)
 
@@ -59,4 +60,4 @@ Install with `npx skills add display-dev/visualize --skill visualize`, which wor
 
 ## Related
 
-[Impeccable](impeccable.md), [Hallmark](hallmark.md), [DESIGN.md](designmd.md), [Huashu Design](huashu-design.md), [Interface Design](interface-design.md)
+[Impeccable](impeccable.md), [Hallmark](hallmark.md), [DESIGN.md](designmd.md), [Interface Design](interface-design.md)

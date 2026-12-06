@@ -12,7 +12,7 @@ licence: Open source; the GitHub repository (oil-oil/oil-ui) carries an MIT lice
 licence_class: open-source-permissive
 reviewed: 2026-11-26
 status: active
-related: [vercel-web-design-guidelines, emil-kowalski-skills, no-ai-slop]
+related: [impeccable, hallmark, ui-skills]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [components](../topics/components.md), [documentation](../topics/documentation.md)
 
@@ -48,4 +48,4 @@ The skill installs as a plugin in Claude Code and Codex; the site documents the 
 
 ## Related
 
-[Vercel Web Design Guidelines](vercel-web-design-guidelines.md), [Emil Kowalski's skills](emil-kowalski-skills.md), [No AI Slop](no-ai-slop.md)
+[Impeccable](impeccable.md), [Hallmark](hallmark.md), [UI Skills](ui-skills.md)

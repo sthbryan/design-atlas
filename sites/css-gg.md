@@ -13,7 +13,7 @@ licence_class: mixed
 reviewed: 2026-09-25
 status: stale
 note: Paused since the last commit and release in August 2024.
-related: [bootstrap-icons, iconoir, iconify, eva-icons]
+related: [bootstrap-icons, iconoir, iconify]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [assets](../topics/assets.md)
 
@@ -56,4 +56,4 @@ There is no llms.txt, MCP server or API. The icon CSS endpoints the old docs poi
 
 ## Related
 
-[Bootstrap Icons](bootstrap-icons.md), [Iconoir](iconoir.md), [Iconify](iconify.md), [Eva Icons](eva-icons.md)
+[Bootstrap Icons](bootstrap-icons.md), [Iconoir](iconoir.md), [Iconify](iconify.md)

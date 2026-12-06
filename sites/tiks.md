@@ -11,7 +11,8 @@ pricing: free
 licence: "Free / MIT licence stated in the repository and on the site."
 licence_class: open-source-permissive
 reviewed: 2026-11-29
-status: active
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
 related: [uisfx, cuelume, audiobits, howlerjs]
 ---
 [← Atlas](../site/home.md) · Topics: [sound](../topics/sound.md)

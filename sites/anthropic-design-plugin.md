@@ -11,8 +11,9 @@ pricing: free
 licence: free. Apache-2.0 (repo-root `LICENSE`; `anthropics/knowledge-work-plugins` had about 25.6k stars at review). The design plugin is version 1.2.0; its folder last changed 2026-09-21.
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [wondelai-skills, accesslint-skills, addy-osmani-web-quality-skills, design-system-checklist, laws-of-ux, impeccable]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [design-system-checklist, laws-of-ux, impeccable]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [ux-patterns](../topics/ux-patterns.md), [documentation](../topics/documentation.md)
 
@@ -56,4 +57,4 @@ Run `claude plugin marketplace add anthropics/knowledge-work-plugins`, then `cla
 
 ## Related
 
-[Wondel.ai Skills](wondelai-skills.md), [AccessLint Skills](accesslint-skills.md), [Web Quality Skills](addy-osmani-web-quality-skills.md), [Design System Checklist](design-system-checklist.md), [Laws of UX](laws-of-ux.md), [Impeccable](impeccable.md)
+[Design System Checklist](design-system-checklist.md), [Laws of UX](laws-of-ux.md), [Impeccable](impeccable.md)

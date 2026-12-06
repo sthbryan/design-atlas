@@ -12,7 +12,7 @@ licence: MIT for the open-source library, stated in the repository. Assistant Cl
 licence_class: mixed
 reviewed: 2026-11-26
 status: active
-related: [agents-kit, 21st-dev, shadcn-ui]
+related: [21st-dev, shadcn-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [ai-interfaces](../topics/ai-interfaces.md), [components](../topics/components.md)
 
@@ -55,4 +55,4 @@ assistant-ui is a frontend library for AI agents: composable React primitives an
 
 ## Related
 
-[Agents Kit](agents-kit.md), [21st.dev](21st-dev.md), [shadcn/ui](shadcn-ui.md)
+[21st.dev](21st-dev.md), [shadcn/ui](shadcn-ui.md)

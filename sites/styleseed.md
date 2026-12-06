@@ -11,8 +11,9 @@ pricing: free
 licence: "free. MIT (repo `LICENSE`; plugin 4.2.0). About 965 GitHub stars at review; skills.sh counts about 800 installs per skill. Demo and docs site: styleseed-demo.vercel.app."
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: active
-related: [impeccable, hallmark, getdesign-md, huetone, ui-ux-pro-max]
+status: removed
+note: Removed 2026-12-06; canonical source is hosted on GitHub; the atlas no longer lists GitHub-hosted sources.
+related: [impeccable, hallmark, getdesign-md, huetone]
 ---
 [← Atlas](../site/home.md) · Topics: [agent-skills](../topics/agent-skills.md), [design-md](../topics/design-md.md), [color](../topics/color.md), [ux-patterns](../topics/ux-patterns.md)
 
@@ -57,4 +58,4 @@ Install with `npx skills add bitjaru/styleseed`, or as a Claude Code plugin with
 
 ## Related
 
-[Impeccable](impeccable.md), [Hallmark](hallmark.md), [getdesign.md](getdesign-md.md), [Huetone](huetone.md), [UI UX Pro Max](ui-ux-pro-max.md)
+[Impeccable](impeccable.md), [Hallmark](hallmark.md), [getdesign.md](getdesign-md.md), [Huetone](huetone.md)
