@@ -33,6 +33,7 @@ Footer structure, density and content — the part of the page that quietly carr
 - [Sections.wtf](../sites/sections-wtf.md) — Short recordings of individual website sections, filterable by 22 block types with source-site and same-site links.
 - [shadcnblocks](../sites/shadcnblocks.md) — 2,000+ paid shadcn marketing and app blocks in Radix, Base UI and React Aria builds, via CLI or MCP.
 - [Tailark](../sites/tailark.md) — shadcn registry of marketing blocks, full pages and illustrations; free MIT kits plus a paid Quartz kit, in Base UI and Radix builds.
+- [Tilebit Footer Inspiration](../sites/tilebit.md) — Footer examples from named real sites, each with platform labels and a link to a Figma, Framer or Webflow wireframe.
 - [UI Sections](../sites/uisections.md) — A gallery of 2,111 real website sections from 305 companies, including 194 footer sections with pattern statistics.
 <!-- atlas:sources:end -->
 

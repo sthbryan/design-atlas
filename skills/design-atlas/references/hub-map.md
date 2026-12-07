@@ -27,5 +27,8 @@ A hub marked "none yet" has no curated picks. Query the index for its topic, the
 | `agents-and-prompts` | sites built to be consumed directly by coding agents (MCP, llms.txt, CLIs, prompts). | `shadcn-ui`, `kage`, `designmd`, `laws-of-ux`, `craftwork` | `agent-skills`, `design-md`, `documentation`, `components`, `motion`, `assets`, `ai-interfaces`, `ux-patterns`, `sound` |
 | `agent-skills` | installable skills and skill collections that give coding agents design, motion, accessibility and writing rules. | `impeccable`, `hallmark`, `taste-skill`, `antislop-ui`, `ui-skills` | `agents-and-prompts`, `ux-patterns`, `motion`, `design-md`, `typography-and-styles`, `documentation` |
 | `data-viz` | chart components, dashboard blocks and small data displays for product UI. | `evil-charts`, `tremor` | `components`, `motion`, `color`, `landing-pages` |
+| `design-tokens` | token formats, editors, synchronisation and the DTCG pipeline from Figma to CSS. | `tokens-studio`, `design-token-kit`, `winden-tokens` | `color`, `documentation`, `components` |
+| `email` | email design references, component libraries and rendering QA. | `reallygood-emails`, `react-email`, `mjml` | `components`, `cta`, `typography-and-styles` |
+| `accessibility` | contrast tools, ARIA patterns, accessible components and automated checking. | `aria-authoring-practices`, `react-aria`, `axe-core` | `components`, `color`, `documentation` |
 
 Every hub has the same sections: Start here, All sources, Patterns worth reusing, Pitfalls and Related topics. Read "Start here", "Patterns worth reusing" and "Pitfalls"; skip "All sources", because the index already lists them.
