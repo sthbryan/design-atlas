@@ -1,7 +1,7 @@
 ---
 title: ObsidianUI
 description: A free React component library whose live previews pair restrained documentation layouts with expressive hover and motion effects.
-url: https://temp.obsidianui.dev/
+url: https://www.obsidianui.dev/
 type: component-library
 formats: React components · Tailwind CSS · shadcn registry · API · llms.txt
 topics: [components, motion, inspiration]
@@ -10,8 +10,9 @@ agent: [llms-txt, registry, api]
 pricing: free
 licence: The library is MIT licensed at review; third-party assets and dependencies retain their own licences.
 licence_class: open-source-permissive
-reviewed: 2026-12-06
+reviewed: 2026-12-07
 status: active
+note: Moved off the temp.obsidianui.dev preview host, which no longer resolves; the library now lives on www.obsidianui.dev.
 related: [shadcn-ui, componentry, godly]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)
