@@ -12,6 +12,7 @@ licence: Free / `@theatre/core` and most packages Apache-2.0; the `@theatre/stud
 licence_class: mixed
 reviewed: 2026-09-25
 status: stale
+note: "Stalled since 2024: the last npm release (0.7.2) was in May 2024 and the last public commit in April 2024 moved 1.0 work to a private repo."
 related: [rive, gsap, canvas-ui, shaderfrog]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md)
