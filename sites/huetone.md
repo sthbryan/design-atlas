@@ -12,6 +12,7 @@ licence: Free / MIT (source on GitHub)
 licence_class: open-source-permissive
 reviewed: 2026-09-25
 status: stale
+note: "Dormant: the last commit was November 2023. The app still works, but expect no new features or fixes."
 related: [ramps, oklch, color-review, dialkit]
 ---
 [← Atlas](../site/home.md) · Topics: [color](../topics/color.md), [typography-and-styles](../topics/typography-and-styles.md)

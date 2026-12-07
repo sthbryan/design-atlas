@@ -12,6 +12,7 @@ licence: Free, no account. The GitHub repo (`raunofreiberg/ui-playbook`) is MIT 
 licence_class: open-source-permissive
 reviewed: 2026-09-25
 status: stale
+note: "No longer updated: nine plays, and the repository was last pushed in January 2023."
 related: [component-gallery, inclusive-components, design-system-checklist, shadcn-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [ux-patterns](../topics/ux-patterns.md), [documentation](../topics/documentation.md)

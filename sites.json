@@ -10109,6 +10109,7 @@
       "licence_class": "open-source-permissive",
       "reviewed": "2026-09-25",
       "status": "stale",
+      "note": "Dormant: the last commit was November 2023. The app still works, but expect no new features or fixes.",
       "related": [
         "ramps",
         "oklch",
@@ -18345,6 +18346,7 @@
       "licence_class": "open-source-permissive",
       "reviewed": "2026-09-25",
       "status": "stale",
+      "note": "Unmaintained: the author said so in the README in August 2025, the CLI was last published in September 2024 and only a January 2026 dependency patch followed.",
       "related": [
         "shadcn-ui",
         "radix",
@@ -21744,6 +21746,7 @@
       "licence_class": "mixed",
       "reviewed": "2026-09-25",
       "status": "stale",
+      "note": "Stalled since 2024: the last npm release (0.7.2) was in May 2024 and the last public commit in April 2024 moved 1.0 work to a private repo.",
       "related": [
         "rive",
         "gsap",
@@ -22695,6 +22698,7 @@
       "licence_class": "open-source-permissive",
       "reviewed": "2026-09-25",
       "status": "stale",
+      "note": "No longer updated: nine plays, and the repository was last pushed in January 2023.",
       "related": [
         "component-gallery",
         "inclusive-components",
