@@ -19,6 +19,7 @@ Footer structure, density and content — the part of the page that quietly carr
 
 <!-- atlas:sources:start -->
 - [23rd](../sites/23rd.md) — 14 showpiece shader, ASCII and footer components for React and Svelte 5 via the shadcn CLI, with an agent skill; no licence file.
+- [AIDesigner](../sites/aidesigner.md) — 368 footer references from live websites, tagged by 17 industries and 5 styles, plus a 707-item CTA collection.
 - [Best SaaS Web Designs](../sites/best-saas-web-designs.md) — Free, no-login catalogue of 553 SaaS sites with per-section crops, detected stack and palette, plus a free read-only MCP server.
 - [Checklist Design](../sites/checklist-design.md) — 138 design checklists by screen, component and flow, plus an agent skill that reviews a screenshot against the matching list.
 - [DevDojo](../sites/devdojo.md) — Inspiration library of 3,960 real website sections with a public JSON API, plus fonts and design styles.

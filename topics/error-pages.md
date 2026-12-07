@@ -23,16 +23,21 @@ order: 6
 - [404 Gallery](../sites/404-gallery.md) — About ninety 404 screenshots from Russian sites, each joke built around the business; no links to the live pages.
 - [404s](../sites/404s.md) — Curated gallery of 404 pages, filterable by style, interaction and industry.
 - [Awwwards](../sites/awwwards.md) — Paid-entry web design awards with jury-scored winners, interaction clips and studio credits; llms.txt plus a small awards API.
+- [Built for Mars](../sites/built-for-mars.md) — Annotated 404 examples from real companies: minigames, quizzes and in-jokes, inside a 1,517-example UX library.
 - [Checklist Design](../sites/checklist-design.md) — 138 design checklists by screen, component and flow, plus an agent skill that reviews a screenshot against the matching list.
+- [Colorlib](../sites/colorlib.md) — Editorial roundup of 29 creative 404 page examples with short commentary on each, free to read.
+- [Design4Users](../sites/design4users.md) — Focused 404 design roundup spanning playful, minimal and interactive approaches, free to read.
 - [Empty States](../sites/empty-states.md) — About sixty shipped empty states, captioned by app and platform, on one static page with no filters or links.
 - [Float UI](../sites/float-ui.md) — Free Tailwind sections in HTML, React, Vue and Svelte, with five 404 pages; custom no-redistribution licence despite the open-source label.
 - [Flowbite](../sites/flowbite.md) — Large MIT Tailwind library with data-attribute JS, React/Svelte/Vue ports, Figma kit, open-source MCP and paid Pro blocks.
 - [HTTP Cats](../sites/http-cats.md) — An image per HTTP status code plus JSON with MDN's description; MIT code, photographs with no separate licence.
+- [InternetDevels](../sites/internetdevels.md) — Compact roundup of 10 creative 404 pages: animation, illustration, humour and a playable game, free to read.
 - [Meraki UI](../sites/meraki-ui.md) — Free MIT Tailwind snippets (about 228) with left-to-right and right-to-left versions and dark mode; Alpine.js for interactive parts.
 - [Nicelydone](../sites/nicelydone.md) — Library of real SaaS screens, flows and components from 500+ apps, searchable by the words on screen.
 - [SaaSFrame](../sites/saasframe.md) — SaaS marketing pages, product screens, flows and emails tagged by page, section and UI pattern; most browsing and all Figma files are behind a Pro plan.
 - [Search Engine Land](../sites/search-engine-land.md) — An editorial article comparing 51 real 404 pages from brands, grouped by tone and vertical, with best-practice notes.
 - [Sections.wtf](../sites/sections-wtf.md) — Short recordings of individual website sections, filterable by 22 block types with source-site and same-site links.
+- [The Plus Addons](../sites/theplusaddons.md) — 20 404 examples grouped by approach with the copyable idea from each, plus a step-by-step Elementor build guide.
 - [Untitled UI](../sites/untitled-ui.md) — Large Figma and React design system with a clean component browser and a clearly marked free subset alongside paid kits.
 <!-- atlas:sources:end -->
 

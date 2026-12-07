@@ -12,7 +12,7 @@ licence: Free (donations welcome) / 38 of 41 typefaces under SIL OFL 1.1 (one al
 licence_class: mixed
 reviewed: 2026-09-25
 status: broken
-note: On 2026-10-29 the site served an "EN GRÈVE" statement supporting striking French lycéens instead of its catalogue, so the fonts could not be reached. The site itself still answers.
+note: On 2026-10-29 the site served an "EN GRÈVE" statement supporting striking French lycéens instead of its catalogue, so the fonts could not be reached. The site itself still answers, and still showed the statement on 2026-12-06.
 related: [fontshare, klim, typeface-fyi, minimal-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [assets](../topics/assets.md), [inspiration](../topics/inspiration.md)

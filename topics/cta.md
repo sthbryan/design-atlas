@@ -19,11 +19,14 @@ Calls-to-action — buttons, forms, modals and the copy around them that's meant
 ## All sources
 
 <!-- atlas:sources:start -->
+- [AIDesigner](../sites/aidesigner.md) — 368 footer references from live websites, tagged by 17 industries and 5 styles, plus a 707-item CTA collection.
 - [Checklist Design](../sites/checklist-design.md) — 138 design checklists by screen, component and flow, plus an agent skill that reviews a screenshot against the matching list.
+- [CTA Examples](../sites/ctaexamples.md) — Library of 100 CTA copy examples by goal (SaaS, trial, newsletter, survey and more) with copy-to-clipboard, plus CTA section designs.
 - [CTA Gallery](../sites/cta-gallery.md) — Calls-to-action pulled from real sites and classified by business function, with copywriting tips alongside.
 - [Evil Buttons](../sites/evil-buttons.md) — 31 playful and stateful shadcn buttons, from hold-to-confirm and cooldowns to cursor-dodging joke CTAs.
 - [Fathom Analytics](../sites/fathom.md) — Privacy-focused analytics with a pageview slider that drives the pricing comparison, so visitors explore usage before choosing a plan.
 - [Float UI](../sites/float-ui.md) — Free Tailwind sections in HTML, React, Vue and Svelte, with five 404 pages; custom no-redistribution licence despite the open-source label.
+- [Formula Won Labs](../sites/formulawonlabs.md) — 155 free MIT blocks shipped on real client sites: CTAs, pricing, forms, modals and nav, each with a usage note.
 - [Ghost](../sites/ghost.md) — Open source publishing platform with a creator-discount pricing page, a member-count control and paid Ghost(Pro) hosting.
 - [Good UI](../sites/good-ui.md) — 141 conversion patterns backed by 642 shared A/B tests; the effect sizes are paywalled.
 - [Gumroad](../sites/gumroad.md) — Creator commerce with a pricing page that turns the fee model into the whole pitch, playful coin illustrations included.
@@ -33,9 +36,11 @@ Calls-to-action — buttons, forms, modals and the copy around them that's meant
 - [Meraki UI](../sites/meraki-ui.md) — Free MIT Tailwind snippets (about 228) with left-to-right and right-to-left versions and dark mode; Alpine.js for interactive parts.
 - [Odyssey UI](../sites/odyssey-ui.md) — Animated primitives, AI chat parts and pricing blocks built on Animate UI, via the @odysseyui namespace; no licence file in the repo.
 - [SaaS Websites](../sites/saaswebsites.md) — Screenshot library of 84 SaaS call-to-action sections, 49 footers and 56 headers, tagged by element; a free account opens it.
+- [SaasBites](../sites/saasbites.md) — 116 real SaaS UI components tagged by goal, section and style, each with a breakdown of why the design decisions work.
 - [Saaspo](../sites/saaspo.md) — Free gallery of SaaS marketing pages you can filter by page type, industry, visual style, asset type and build stack, plus section and OG image views.
 - [save.design](../sites/save-design.md) — 218 call-to-action sections captured from live sites and credited to their source, searchable by look or purpose; the full library is paid.
 - [Sections.wtf](../sites/sections-wtf.md) — Short recordings of individual website sections, filterable by 22 block types with source-site and same-site links.
+- [shadcn.io](../sites/shadcn-io.md) — 100 CTA blocks for React, Vue, Svelte and Solid with semantic tokens and CSS motion, plus an MCP server on Pro.
 - [shadcnblocks](../sites/shadcnblocks.md) — 2,000+ paid shadcn marketing and app blocks in Radix, Base UI and React Aria builds, via CLI or MCP.
 - [Slidebean](../sites/slidebean.md) — Pitch-deck tool whose page splits an AI builder from a human design agency, with a checkmark proof list and a review-widget rating block.
 - [Supahero](../sites/supahero.md) — About 570 real website hero sections on one page, searchable by name but with no filters.
