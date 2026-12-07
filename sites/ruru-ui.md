@@ -12,6 +12,7 @@ licence: Free. MIT (repo `ruru-m07/ruru-ui`, about 90 GitHub stars at review)
 licence_class: open-source-permissive
 reviewed: 2026-09-25
 status: stale
+note: "Unmaintained: the author said so in the README in August 2025, the CLI was last published in September 2024 and only a January 2026 dependency patch followed."
 related: [shadcn-ui, radix, headless-ui, base-cn]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md)
