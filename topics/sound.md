@@ -21,6 +21,7 @@ Interface sounds for the web: semantic cue sets, synthesis libraries, sound-enab
 
 <!-- atlas:sources:start -->
 - [@web-kits/audio](../sites/web-kits-audio.md) — Declarative Web Audio synthesis with JSON sound patches, a CLI, llms.txt and a create-sound agent skill.
+- [Anti Studio](../sites/anti-studio.md) — Interaction sound design studio and engine: one theme object generates a coherent sound identity, free for personal use.
 - [AudioBits](../sites/audiobits.md) — Procedural blend of Web Audio synthesis and catalog sounds installed as editable source, with an agent skill.
 - [audiocn](../sites/audiocn.md) — Twenty-three audio components and sixteen Web Audio hooks for React, copied into your project with the shadcn CLI.
 - [Button Sounds](../sites/button-sounds.md) — A free collection of 50+ multi-sampled button sounds with an npm package and React bindings.
@@ -40,6 +41,7 @@ Interface sounds for the web: semantic cue sets, synthesis libraries, sound-enab
 - [SND](../sites/snd.md) — A small library of handcrafted UI sounds with an npm package that plays them from code.
 - [Sonniss](../sites/sonniss.md) — A marketplace of interface sound libraries: 185 packs of clicks, confirms and alerts, royalty-free commercial (at review).
 - [soundcn](../sites/soundcn.md) — 813 recorded UI and game sounds installed via shadcn CLI; 110 Blizzard clips are non-commercial only.
+- [Space UI Sounds](../sites/spaceui-sounds.md) — Procedural Web Audio UI sounds with an interactive studio: 27 triggers, brand voice seeds and zero audio files.
 - [UI SFX](../sites/uisfx.md) — 78 semantic UI sound cues in 12 swappable packs; MIT runtime, CC0 audio, llms.txt and agent guide.
 - [User Interface Wiki](../sites/user-interface-wiki.md) — Raphael Salaja's nine demo-rich articles on motion, sound and type, installable as a 152-rule agent skill.
 <!-- atlas:sources:end -->

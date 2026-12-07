@@ -928,6 +928,33 @@
       ]
     },
     {
+      "slug": "aidesigner",
+      "path": "sites/aidesigner.md",
+      "title": "AIDesigner",
+      "description": "368 footer references from live websites, tagged by 17 industries and 5 styles, plus a 707-item CTA collection.",
+      "url": "https://www.aidesigner.ai/references/websites/footer-examples",
+      "type": "gallery",
+      "formats": "footer gallery · CTA gallery · section references",
+      "topics": [
+        "footers",
+        "cta",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free signup opens the collections; no reuse licence for the referenced work was stated at review, so treat everything as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "footer-design",
+        "details",
+        "unsection",
+        "cta-gallery"
+      ]
+    },
+    {
       "slug": "aiverse",
       "path": "sites/aiverse.md",
       "title": "Aiverse",
@@ -1518,6 +1545,32 @@
         "shadcn-ui",
         "radix",
         "designmd"
+      ]
+    },
+    {
+      "slug": "anti-studio",
+      "path": "sites/anti-studio.md",
+      "title": "Anti Studio",
+      "description": "Interaction sound design studio and engine: one theme object generates a coherent sound identity, free for personal use.",
+      "url": "https://anti.fyi",
+      "type": "tool",
+      "formats": "sound design studio · Web Audio engine · theme JSON",
+      "topics": [
+        "sound",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free for personal projects; commercial studio use is 249 dollars per brand at review. The engine and theme format are described as open and documented, but no specific open licence was stated at review.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "soundcn",
+        "uisfx",
+        "spaceui-sounds",
+        "snd"
       ]
     },
     {
@@ -3142,7 +3195,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-11-26",
       "status": "broken",
-      "note": "The site's TLS certificate has expired, so browsers and checkers cannot establish a secure connection (checked twice, 2026-11-26; also flagged by the 2026-11-23 URL health report).",
+      "note": "The site's TLS certificate has expired, so browsers and checkers cannot establish a secure connection (checked twice, 2026-11-26; still unreachable on 2026-12-06).",
       "related": [
         "hiddenbar",
         "hazeover"
@@ -3383,6 +3436,32 @@
         "bencho",
         "curated-design",
         "a1-gallery"
+      ]
+    },
+    {
+      "slug": "built-for-mars",
+      "path": "sites/built-for-mars.md",
+      "title": "Built for Mars",
+      "description": "Annotated 404 examples from real companies: minigames, quizzes and in-jokes, inside a 1,517-example UX library.",
+      "url": "https://builtformars.com/design-examples/404-pages",
+      "type": "gallery",
+      "formats": "annotated 404 examples · UX pattern library · newsletter",
+      "topics": [
+        "error-pages",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Some examples are free to read and the newsletter is free; the full library needs a paid subscription (from 8 pounds a month at review). No reuse licence for the showcased work was stated, so treat everything as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "404s",
+        "http-cats",
+        "cta-gallery",
+        "laws-of-ux"
       ]
     },
     {
@@ -4149,6 +4228,32 @@
       ]
     },
     {
+      "slug": "colorlib",
+      "path": "sites/colorlib.md",
+      "title": "Colorlib",
+      "description": "Editorial roundup of 29 creative 404 page examples with short commentary on each, free to read.",
+      "url": "https://colorlib.com/wp/404-error-pages/",
+      "type": "gallery",
+      "formats": "404 roundup · editorial collection",
+      "topics": [
+        "error-pages",
+        "inspiration"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read; no reuse licence for the showcased designs was stated at review, so treat everything as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "404s",
+        "http-cats",
+        "httpster",
+        "theplusaddons"
+      ]
+    },
+    {
       "slug": "component-gallery",
       "path": "sites/component-gallery.md",
       "title": "The Component Gallery",
@@ -4672,6 +4777,31 @@
         "navbar-gallery",
         "footer-design",
         "gradient-buttons"
+      ]
+    },
+    {
+      "slug": "ctaexamples",
+      "path": "sites/ctaexamples.md",
+      "title": "CTA Examples",
+      "description": "Library of 100 CTA copy examples by goal (SaaS, trial, newsletter, survey and more) with copy-to-clipboard, plus CTA section designs.",
+      "url": "https://ctaexamples.com",
+      "type": "gallery",
+      "formats": "CTA copy library · CTA section examples",
+      "topics": [
+        "cta",
+        "landing-pages"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read and copy; no reuse licence was stated at review, so treat the collection as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "cta-gallery",
+        "evil-buttons",
+        "saasbites"
       ]
     },
     {
@@ -5454,6 +5584,32 @@
       "related": [
         "component-gallery",
         "carbon-design-system"
+      ]
+    },
+    {
+      "slug": "design4users",
+      "path": "sites/design4users.md",
+      "title": "Design4Users",
+      "description": "Focused 404 design roundup spanning playful, minimal and interactive approaches, free to read.",
+      "url": "https://design4users.com/web-design-inspiration-404-page-designs",
+      "type": "gallery",
+      "formats": "404 roundup · inspiration issue",
+      "topics": [
+        "error-pages",
+        "inspiration"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read; no reuse licence for the showcased work was stated at review, so treat everything as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "404s",
+        "http-cats",
+        "colorlib",
+        "internetdevels"
       ]
     },
     {
@@ -7822,6 +7978,33 @@
       ]
     },
     {
+      "slug": "formulawonlabs",
+      "path": "sites/formulawonlabs.md",
+      "title": "Formula Won Labs",
+      "description": "155 free MIT blocks shipped on real client sites: CTAs, pricing, forms, modals and nav, each with a usage note.",
+      "url": "https://www.formulawonlabs.com/blocks",
+      "type": "component-library",
+      "formats": "free blocks · copyable code · usage guidance",
+      "topics": [
+        "cta",
+        "components",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT is stated on individual blocks at review, with the block's source and pattern noted; check each block, since licensing may vary by source.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "shadcn-ui",
+        "hyperui",
+        "cta-gallery",
+        "evil-buttons"
+      ]
+    },
+    {
       "slug": "frameblox",
       "path": "sites/frameblox.md",
       "title": "Frameblox",
@@ -9407,6 +9590,33 @@
       ]
     },
     {
+      "slug": "helsinki-design-system",
+      "path": "sites/helsinki-design-system.md",
+      "title": "Helsinki Design System",
+      "description": "City of Helsinki design system with navigation patterns documented on real services: mega menus, breadcrumbs and side navigation.",
+      "url": "https://hds.hel.fi/patterns/navigation/examples",
+      "type": "design-system",
+      "formats": "design system · navigation patterns · accessibility statement",
+      "topics": [
+        "navigation",
+        "ux-patterns",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Public documentation with an accessibility statement; no licence statement was verified on the examples page at review, so treat the patterns as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "navbar-gallery",
+        "navbar-design",
+        "ui-patterns",
+        "laws-of-ux"
+      ]
+    },
+    {
       "slug": "heroicons-animated",
       "path": "sites/heroicons-animated.md",
       "title": "Heroicons Animated",
@@ -10928,6 +11138,32 @@
       "related": [
         "dataviz-project",
         "flourish"
+      ]
+    },
+    {
+      "slug": "internetdevels",
+      "path": "sites/internetdevels.md",
+      "title": "InternetDevels",
+      "description": "Compact roundup of 10 creative 404 pages: animation, illustration, humour and a playable game, free to read.",
+      "url": "https://internetdevels.com/blog/creative-404-error-pages",
+      "type": "gallery",
+      "formats": "404 roundup · editorial collection",
+      "topics": [
+        "error-pages",
+        "inspiration"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read; no reuse licence for the showcased designs was stated at review, so treat everything as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "404s",
+        "colorlib",
+        "design4users",
+        "theplusaddons"
       ]
     },
     {
@@ -18144,6 +18380,33 @@
       ]
     },
     {
+      "slug": "saasbites",
+      "path": "sites/saasbites.md",
+      "title": "SaasBites",
+      "description": "116 real SaaS UI components tagged by goal, section and style, each with a breakdown of why the design decisions work.",
+      "url": "https://www.saasbites.com",
+      "type": "pattern-library",
+      "formats": "SaaS component gallery · conversion patterns · design breakdowns",
+      "topics": [
+        "cta",
+        "landing-pages",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "not-stated",
+      "licence": "No pricing or reuse licence was stated on the homepage at review; the site says all trademarks belong to their owners, so treat everything as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "cta-gallery",
+        "evil-buttons",
+        "saaspo",
+        "landingfolio"
+      ]
+    },
+    {
       "slug": "saasframe",
       "path": "sites/saasframe.md",
       "title": "SaaSFrame",
@@ -18969,6 +19232,35 @@
         "coss-ui",
         "startercn",
         "shadercn"
+      ]
+    },
+    {
+      "slug": "shadcn-io",
+      "path": "sites/shadcn-io.md",
+      "title": "shadcn.io",
+      "description": "100 CTA blocks for React, Vue, Svelte and Solid with semantic tokens and CSS motion, plus an MCP server on Pro.",
+      "url": "https://www.shadcn.io/cta-block",
+      "type": "component-library",
+      "formats": "CTA blocks · shadcn registry · MCP server",
+      "topics": [
+        "cta",
+        "components",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Previews are free; block code is Pro (Individual 389 dollars a year, lifetime 899 at review) with a paid licence that allows use in end products but forbids redistribution on its own or in a UI kit or template.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "shadcn-ui",
+        "cta-gallery",
+        "hyperui",
+        "aceternity-ui"
       ]
     },
     {
@@ -20172,6 +20464,32 @@
       "related": [
         "warp",
         "yaak"
+      ]
+    },
+    {
+      "slug": "spaceui-sounds",
+      "path": "sites/spaceui-sounds.md",
+      "title": "Space UI Sounds",
+      "description": "Procedural Web Audio UI sounds with an interactive studio: 27 triggers, brand voice seeds and zero audio files.",
+      "url": "https://sounds.spaceui.one",
+      "type": "js-library",
+      "formats": "JavaScript library · procedural sounds · interactive studio",
+      "topics": [
+        "sound",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "not-stated",
+      "licence": "No pricing or licence statement was verified on the homepage at review, so treat the sounds as look-only and check the docs before shipping.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "soundcn",
+        "uisfx",
+        "cuelume",
+        "snd"
       ]
     },
     {
@@ -21456,6 +21774,32 @@
         "shadertoy",
         "unicorn-studio",
         "shaders"
+      ]
+    },
+    {
+      "slug": "theplusaddons",
+      "path": "sites/theplusaddons.md",
+      "title": "The Plus Addons",
+      "description": "20 404 examples grouped by approach with the copyable idea from each, plus a step-by-step Elementor build guide.",
+      "url": "https://theplusaddons.com/blog/404-page-examples",
+      "type": "gallery",
+      "formats": "404 roundup · Elementor build guide",
+      "topics": [
+        "error-pages",
+        "inspiration"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read; no reuse licence for the showcased designs was stated at review, so treat everything as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-06",
+      "status": "active",
+      "related": [
+        "404s",
+        "colorlib",
+        "design4users",
+        "internetdevels"
       ]
     },
     {
@@ -23359,7 +23703,7 @@
       "licence_class": "mixed",
       "reviewed": "2026-09-25",
       "status": "broken",
-      "note": "On 2026-10-29 the site served an \"EN GRÈVE\" statement supporting striking French lycéens instead of its catalogue, so the fonts could not be reached. The site itself still answers.",
+      "note": "On 2026-10-29 the site served an \"EN GRÈVE\" statement supporting striking French lycéens instead of its catalogue, so the fonts could not be reached. The site itself still answers, and still showed the statement on 2026-12-06.",
       "related": [
         "fontshare",
         "klim",
