@@ -1,5 +1,5 @@
 {
-"about":{"checked":"2026-12-06","generated_by":"scripts/check-urls.mjs","sites":893,"live":850,"moved":0,"blocked":37,"dead":6},
+"about":{"checked":"2026-12-07","generated_by":"scripts/check-urls.mjs","sites":893,"live":849,"moved":0,"blocked":38,"dead":6},
 "sites":[
 {"slug":"100000-stars","status":"live","http":200,"final_url":"https://stars.chromeexperiments.com/"},
 {"slug":"10xshivam","status":"live","http":200,"final_url":"https://10xshivam.dev/"},
@@ -524,7 +524,7 @@
 {"slug":"motion-primitives","status":"live","http":200,"final_url":"https://motion-primitives.com/"},
 {"slug":"motion-zajno","status":"live","http":200,"final_url":"https://motion.zajno.com/"},
 {"slug":"motionimo","status":"live","http":200,"final_url":"https://motionimo.xyz/"},
-{"slug":"motionin","status":"live","http":200,"final_url":"https://motionin.design/"},
+{"slug":"motionin","status":"blocked","http":null,"final_url":"https://motionin.design","error":"timeout"},
 {"slug":"motionsites","status":"live","http":200,"final_url":"https://motionsites.ai/"},
 {"slug":"motionvideo","status":"live","http":200,"final_url":"https://motionvideo.xyz/"},
 {"slug":"motionwiki","status":"live","http":200,"final_url":"https://www.motionwiki.com/"},
@@ -557,7 +557,7 @@
 {"slug":"number-flow","status":"live","http":200,"final_url":"https://number-flow.barvian.me/"},
 {"slug":"nur","status":"live","http":200,"final_url":"https://nurlab.xyz/"},
 {"slug":"observable-plot","status":"blocked","http":429,"final_url":"https://observablehq.com/plot","error":"HTTP 429"},
-{"slug":"obsidianui","status":"live","http":200,"final_url":"https://temp.obsidianui.dev/"},
+{"slug":"obsidianui","status":"live","http":200,"final_url":"https://www.obsidianui.dev/"},
 {"slug":"odyssey-ui","status":"live","http":200,"final_url":"https://www.odysseyui.com/"},
 {"slug":"oganna","status":"live","http":200,"final_url":"https://www.oganna.com/"},
 {"slug":"ogimage-gallery","status":"live","http":200,"final_url":"https://www.ogimage.gallery/"},
@@ -632,7 +632,7 @@
 {"slug":"railway","status":"live","http":200,"final_url":"https://railway.com/"},
 {"slug":"raine-architects","status":"live","http":200,"final_url":"https://rainearchitects.com/"},
 {"slug":"ramps","status":"live","http":200,"final_url":"https://www.ramps.studio/"},
-{"slug":"rareui","status":"blocked","http":403,"final_url":"https://rareui.com/"},
+{"slug":"rareui","status":"blocked","http":429,"final_url":"https://rareui.com/","error":"HTTP 429"},
 {"slug":"ratnesh-chipre","status":"dead","http":402,"final_url":"https://ratneshc.com/"},
 {"slug":"rauno-field-notes-5","status":"live","http":200,"final_url":"https://rauno.me/notes/5"},
 {"slug":"rave-preservation-project","status":"live","http":200,"final_url":"https://www.ravepreservationproject.com/"},
