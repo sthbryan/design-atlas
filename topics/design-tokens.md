@@ -1,0 +1,52 @@
+---
+title: Design tokens
+description: token formats, editors, synchronisation and the DTCG pipeline from Figma to CSS.
+order: 22
+---
+[← Atlas](../README.md)
+
+# Design tokens
+
+Design tokens are the named values a system reuses: colour roles, type steps, spacing, radii, motion timing. This hub covers the tools that author, version, validate and convert them, mostly in the W3C DTCG format.
+
+## Start here
+
+- [Tokens Studio](../sites/tokens-studio.md) — the team workflow: tokens authored in Figma in DTCG or the older format, theme sets, and export for code.
+- [Design Token Kit](../sites/design-token-kit.md) — the pipeline pick: validate a token file and convert it to CSS custom properties or Tailwind, from a CLI or an API.
+- [Winden Tokens](../sites/winden-tokens.md) — the free, MIT option for editing Figma variables as a spreadsheet and seeing reference graphs.
+
+## All sources
+
+<!-- atlas:sources:start -->
+- [brandmd](../sites/brandmd.md) — Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
+- [Dembrandt](../sites/dembrandt.md) — Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
+- [Design Token Kit](../sites/design-token-kit.md) — Open-source toolkit that validates, converts and previews DTCG tokens, with a CLI, API and a Figma plugin.
+- [designpull](../sites/designpull.md) — Chrome extension that combines page screenshots with CSS extraction to write a DESIGN.md, using Gemini, OpenAI, Claude or local Ollama.
+- [Google DESIGN.md](../sites/google-design-md.md) — An alpha format from Google Labs pairing design tokens with written guidance for coding agents, plus a CLI to lint it.
+- [Particles UI](../sites/particles-ui.md) — Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.
+- [shadcn Design DS Manager](../sites/shadcndesign-ds-manager.md) — Visual editor for shadcn/ui design systems: tune tokens on a live component canvas and install changes by CLI or MCP.
+- [Style Dictionary Configurator](../sites/style-dictionary-configurator.md) — Browser tool for trying Style Dictionary token transforms and seeing platform output without a local build.
+- [Tokens Studio](../sites/tokens-studio.md) — Figma plugin and token platform for authoring, theming, syncing and exporting design tokens in the W3C DTCG format.
+- [Winden Tokens](../sites/winden-tokens.md) — Free MIT Figma token manager with spreadsheet and graph views, plus palette and scale generation.
+<!-- atlas:sources:end -->
+
+## Patterns worth reusing
+
+- Keep one token source and generate every platform output from it, instead of hand-editing CSS and Tailwind separately.
+- Model themes as the same token names with different values, so components never fork per brand.
+- Validate token references in the build, so a renamed token fails loudly rather than silently falling back.
+- Treat tokens as a reviewed artefact: branches, history and approval, with the same rules as code.
+- Show token edits on real components, not swatches, before they ship.
+
+## Pitfalls
+
+- DTCG is still a draft, so an export that works today may need a version check later.
+- Hosted token platforms become the source of truth; check that export works before you depend on one.
+- An MCP server with write access can rename tokens across every consumer, so gate writes behind review.
+- Several tools call themselves open source without naming a licence; verify the repository before shipping.
+
+## Related topics
+
+- [Color](color.md)
+- [Documentation](documentation.md)
+- [Components](components.md)

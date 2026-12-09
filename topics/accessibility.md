@@ -1,0 +1,49 @@
+---
+title: Accessibility
+description: contrast tools, ARIA patterns, accessible components and automated checking.
+order: 24
+---
+[← Atlas](../README.md)
+
+# Accessibility
+
+Accessibility work splits into three jobs: get the semantics right, keep the contrast and focus states honest, and check what automated rules can see. This hub collects the references and tools for each.
+
+## Start here
+
+- [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md) — the pattern reference: roles, states and the keyboard table for every common widget.
+- [React Aria](../sites/react-aria.md) — the build pick: unstyled components and hooks that already implement the patterns, with MCP, llms.txt and a skill.
+- [axe-core](../sites/axe-core.md) — the check: the open rule engine that runs in tests and CI.
+
+## All sources
+
+<!-- atlas:sources:start -->
+- [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md) — +
+- [axe-core](../sites/axe-core.md) — +
+- [Pa11y](../sites/pa11y.md) — Open-source CLI and Node library for accessibility scans, with a CI runner and a choice of rule engines.
+- [React Aria](../sites/react-aria.md) — Adobe's unstyled React components and hooks with ARIA semantics, focus management, keyboard behaviour and i18n built in.
+- [Vercel Agent Skills](../sites/vercel-agent-skills.md) — Vercel Labs skill collection, including a web design review that checks implemented UI against a broad interface guideline set.
+- [WAVE](../sites/wave.md) — Page accessibility evaluator that overlays errors and alerts on the page, with contrast and structure panels.
+- [WebAIM Contrast Checker](../sites/webaim-contrast-checker.md) — Free contrast calculator for a foreground and background pair, with WCAG AA and AAA results and a JSON endpoint.
+<!-- atlas:sources:end -->
+
+## Patterns worth reusing
+
+- Take a pattern's keyboard table as the acceptance criteria for a component.
+- Check token pairs rather than screenshots, so every theme is covered.
+- Run automated rules in CI and fail on new issues, not on the total count.
+- Test the states behind interaction: focus, error, disabled and loading.
+- Keep one accessibility checklist that names who tests what, because tools catch only part of it.
+
+## Pitfalls
+
+- ARIA attributes do not make a broken widget work; behaviour and focus management come first.
+- Automated scans find a minority of real problems and disagree with each other.
+- Contrast ratios are a floor, not a design target.
+- A passing audit on a static page says little about modals, menus and client-rendered content.
+
+## Related topics
+
+- [Components](components.md)
+- [Color](color.md)
+- [Documentation](documentation.md)

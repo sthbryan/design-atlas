@@ -37,13 +37,16 @@ Interface sounds for the web: semantic cue sets, synthesis libraries, sound-enab
 - [Nexus UI](../sites/nexus-ui.md) — UI sound effects for React and Next.js with a Mac-style preset, registry install and MCP server.
 - [Patatap](../sites/patatap.md) — A keyboard-driven sound and shape toy where each letter triggers a brief animated mark against a quiet canvas.
 - [sensory-ui](../sites/sensory-ui.md) — Sound-enabled versions of 24 shadcn components with 17 semantic roles and nine synthesised packs.
+- [SFX Kit](../sites/sfx-kit.md) — 320 tagged CC0 WAV effects, 36 of them interface sounds, with data for choosing, timing and mixing each one.
 - [SFXMint](../sites/sfxmint.md) — CC0 UI sound packs with 61 sounds in 8 groups, hotlinkable MP3s, a JSON API and an MCP server for agents.
 - [SND](../sites/snd.md) — A small library of handcrafted UI sounds with an npm package that plays them from code.
 - [Sonniss](../sites/sonniss.md) — A marketplace of interface sound libraries: 185 packs of clicks, confirms and alerts, royalty-free commercial (at review).
 - [soundcn](../sites/soundcn.md) — 813 recorded UI and game sounds installed via shadcn CLI; 110 Blizzard clips are non-commercial only.
+- [SoundKit UI](../sites/soundkit-ui.md) — 200 CC0 interface sounds in four styles, with browser previews and a shadcn install command for React projects.
 - [Space UI Sounds](../sites/spaceui-sounds.md) — Procedural Web Audio UI sounds with an interactive studio: 27 triggers, brand voice seeds and zero audio files.
 - [UI SFX](../sites/uisfx.md) — 78 semantic UI sound cues in 12 swappable packs; MIT runtime, CC0 audio, llms.txt and agent guide.
 - [User Interface Wiki](../sites/user-interface-wiki.md) — Raphael Salaja's nine demo-rich articles on motion, sound and type, installable as a 152-rule agent skill.
+- [Web Have Sounds](../sites/web-have-sounds.md) — Zero-dependency Web Audio library that synthesises UI cues and looping states at runtime, with an agent skill.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing

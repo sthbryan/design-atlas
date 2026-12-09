@@ -1,0 +1,48 @@
+---
+title: Email
+description: email design references, component libraries and rendering QA.
+order: 23
+---
+[← Atlas](../README.md)
+
+# Email
+
+Email is web design with a smaller feature set and worse clients. This hub covers galleries of real campaigns, component and template libraries that compile to email HTML, and the QA tools that catch what your browser preview hides.
+
+## Start here
+
+- [Really Good Emails](../sites/reallygood-emails.md) — the reference gallery: real campaigns browsable by the job the email does.
+- [React Email](../sites/react-email.md) — the build pick for React projects: typed components, rendering to HTML and provider integrations.
+- [MJML](../sites/mjml.md) — the framework-neutral pick: semantic markup compiled into client-safe HTML, from a CLI or library.
+
+## All sources
+
+<!-- atlas:sources:start -->
+- [Email Love](../sites/email-love.md) — Gallery of real brand emails with mobile and dark-mode views, journeys, and an MCP server and API for agents.
+- [Litmus](../sites/litmus.md) — +
+- [Mailviews](../sites/mailviews.md) — Paid library of email components and campaign kits in HTML, Maizzle, React Email and Tailwind, with an MCP server.
+- [MJML](../sites/mjml.md) — +
+- [React Email](../sites/react-email.md) — Open-source React components for email, with a component catalogue, rendering to HTML and provider integrations.
+- [Really Good Emails](../sites/reallygood-emails.md) — Gallery of real brand email campaigns, browsable by category, with collections and an MCP server for agents.
+<!-- atlas:sources:end -->
+
+## Patterns worth reusing
+
+- Write email from components and compile it, instead of copying a table layout per campaign.
+- Keep rendering and sending separate, so the provider can change without touching templates.
+- Study real campaigns as sequences with timing, not as single hero emails.
+- Check the inbox variants that matter: mobile width, dark mode and a text-only client.
+- Keep a small device matrix for routine sends and a wider one for launches.
+
+## Pitfalls
+
+- A layout that looks right in a browser can collapse in Outlook, so preview in real clients.
+- Inspiration galleries show other companies' work: study structure, do not copy assets or markup.
+- Old campaigns carry dead codes and prices; check the date before citing one.
+- Testing services are priced for volume, so a small list rarely justifies one.
+
+## Related topics
+
+- [Components](components.md)
+- [CTA](cta.md)
+- [Typography and styles](typography-and-styles.md)
