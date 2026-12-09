@@ -125,6 +125,24 @@
       "path": "topics/data-viz.md",
       "title": "Data viz",
       "description": "chart components, dashboard blocks and small data displays for product UI."
+    },
+    {
+      "slug": "design-tokens",
+      "path": "topics/design-tokens.md",
+      "title": "Design tokens",
+      "description": "token formats, editors, synchronisation and the DTCG pipeline from Figma to CSS."
+    },
+    {
+      "slug": "email",
+      "path": "topics/email.md",
+      "title": "Email",
+      "description": "email design references, component libraries and rendering QA."
+    },
+    {
+      "slug": "accessibility",
+      "path": "topics/accessibility.md",
+      "title": "Accessibility",
+      "description": "contrast tools, ARIA patterns, accessible components and automated checking."
     }
   ],
   "sites": [
@@ -1548,6 +1566,33 @@
       ]
     },
     {
+      "slug": "anthropic-frontend-design",
+      "path": "sites/anthropic-frontend-design.md",
+      "title": "Frontend Design",
+      "description": "Anthropic's Apache-2.0 agent skill that pushes generated UI toward a deliberate visual identity instead of defaults.",
+      "url": "https://github.com/anthropics/skills",
+      "type": "agent-skill",
+      "formats": "agent skill · Claude Code plugin collection · installable through the skills CLI",
+      "topics": [
+        "agent-skills",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Apache-2.0 for the frontend-design skill, stated in its own LICENSE.txt. The repository root carried no licence file at review, so check per skill.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "vercel-agent-skills",
+        "impeccable",
+        "superdesign"
+      ]
+    },
+    {
       "slug": "anti-studio",
       "path": "sites/anti-studio.md",
       "title": "Anti Studio",
@@ -1819,6 +1864,32 @@
         "pinterest",
         "designspiration",
         "posts-design"
+      ]
+    },
+    {
+      "slug": "aria-authoring-practices",
+      "path": "sites/aria-authoring-practices.md",
+      "title": "ARIA Authoring Practices Guide",
+      "description": "+",
+      "url": "https://www.w3.org/WAI/ARIA/apg/",
+      "type": "guidelines",
+      "formats": "widget patterns · ARIA roles and states · keyboard interaction · working examples",
+      "topics": [
+        "accessibility",
+        "components",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Published by W3C under its document licence, which permits reuse with attribution. The example code is covered by W3C's software licence.",
+      "licence_class": "cc-attribution",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "react-aria",
+        "axe-core",
+        "radix"
       ]
     },
     {
@@ -2289,6 +2360,31 @@
       ]
     },
     {
+      "slug": "awesome-design-md",
+      "path": "sites/awesome-design-md.md",
+      "title": "Awesome DESIGN.md",
+      "description": "Categorised repository of DESIGN.md files for well-known brands, each with an HTML preview and often a dark one.",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "type": "directory",
+      "formats": "DESIGN.md examples · HTML previews · dark previews · copy-ready files",
+      "topics": [
+        "design-md",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT for the repository. The brand identities it analyses belong to their owners, and the README says the analyses are provided as-is.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "google-design-md",
+        "designmd",
+        "refero-styles"
+      ]
+    },
+    {
       "slug": "awwwards",
       "path": "sites/awwwards.md",
       "title": "Awwwards",
@@ -2318,6 +2414,33 @@
         "minimal-gallery",
         "siteinspire",
         "best-website-gallery"
+      ]
+    },
+    {
+      "slug": "axe-core",
+      "path": "sites/axe-core.md",
+      "title": "axe-core",
+      "description": "+",
+      "url": "https://github.com/dequelabs/axe-core",
+      "type": "js-library",
+      "formats": "accessibility rule engine · JavaScript API · CLI · test runner integrations · MCP through a separate Deque product",
+      "topics": [
+        "accessibility",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "MPL-2.0, stated in the repository.",
+      "licence_class": "open-source-copyleft",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "pa11y",
+        "wave",
+        "aria-authoring-practices"
       ]
     },
     {
@@ -3255,6 +3378,36 @@
         "hugeicons",
         "iconify",
         "simple-icons"
+      ]
+    },
+    {
+      "slug": "brandmd",
+      "path": "sites/brandmd.md",
+      "title": "brandmd",
+      "description": "Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.",
+      "url": "https://github.com/yuvrajangadsingh/brandmd",
+      "type": "tool",
+      "formats": "DESIGN.md extraction · CSS and Tailwind output · JSON tokens · MCP tool · agent skills",
+      "topics": [
+        "design-md",
+        "design-tokens",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "cli",
+        "mcp",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "MIT, stated in the repository. Optional vision extraction uses your own Gemini API key, so provider costs apply.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "designpull",
+        "dembrandt",
+        "google-design-md"
       ]
     },
     {
@@ -5285,6 +5438,35 @@
       ]
     },
     {
+      "slug": "dembrandt",
+      "path": "sites/dembrandt.md",
+      "title": "Dembrandt",
+      "description": "Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.",
+      "url": "https://github.com/dembrandt/dembrandt",
+      "type": "tool",
+      "formats": "DESIGN.md extraction · DTCG tokens · Tailwind and HTML output · MCP server · CI drift checks",
+      "topics": [
+        "design-md",
+        "design-tokens",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "MIT, stated in the repository. A hosted app is in beta and its pricing was not verified at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "brandmd",
+        "designpull",
+        "google-design-md"
+      ]
+    },
+    {
       "slug": "departure-mono",
       "path": "sites/departure-mono.md",
       "title": "Departure Mono",
@@ -5584,6 +5766,34 @@
       "related": [
         "component-gallery",
         "carbon-design-system"
+      ]
+    },
+    {
+      "slug": "design-token-kit",
+      "path": "sites/design-token-kit.md",
+      "title": "Design Token Kit",
+      "description": "Open-source toolkit that validates, converts and previews DTCG tokens, with a CLI, API and a Figma plugin.",
+      "url": "https://design-token-kit.github.io/",
+      "type": "tool",
+      "formats": "DTCG validation · CSS custom properties · Tailwind CSS v4 output · CLI · API · Figma plugin",
+      "topics": [
+        "design-tokens",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "cli",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Apache-2.0, stated by the project.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "tokens-studio",
+        "winden-tokens",
+        "style-dictionary-configurator"
       ]
     },
     {
@@ -5931,6 +6141,31 @@
         "behance",
         "active-theory",
         "closeit-fast"
+      ]
+    },
+    {
+      "slug": "designpull",
+      "path": "sites/designpull.md",
+      "title": "designpull",
+      "description": "Chrome extension that combines page screenshots with CSS extraction to write a DESIGN.md, using Gemini, OpenAI, Claude or local Ollama.",
+      "url": "https://github.com/hasi98/designpull",
+      "type": "browser-extension",
+      "formats": "screenshot capture · CSS token extraction · DESIGN.md output · choice of vision provider",
+      "topics": [
+        "design-md",
+        "design-tokens"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT, stated in the repository. Running it costs nothing beyond the model provider you choose, and local Ollama is free.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "brandmd",
+        "dembrandt",
+        "google-design-md"
       ]
     },
     {
@@ -6927,6 +7162,35 @@
         "shadcn-ui",
         "motion-primitives",
         "syntax-ui"
+      ]
+    },
+    {
+      "slug": "email-love",
+      "path": "sites/email-love.md",
+      "title": "Email Love",
+      "description": "Gallery of real brand emails with mobile and dark-mode views, journeys, and an MCP server and API for agents.",
+      "url": "https://emaillove.com/inspiration",
+      "type": "gallery",
+      "formats": "brand email gallery · full campaign view · mobile and dark mode views · journeys · MCP server · REST API",
+      "topics": [
+        "email",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Campaigns belong to the brands that sent them. The library and its MCP are free with an account, the builder and plugin plans are paid, and the API terms prohibit republishing library emails, screenshots or HTML while allowing research and some client work with attribution.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "note": "The page returned 403 to a scripted check at review while the site served normally in a browser, so this review relied on its published documentation.",
+      "related": [
+        "reallygood-emails",
+        "mailviews",
+        "react-email"
       ]
     },
     {
@@ -8176,6 +8440,31 @@
       ]
     },
     {
+      "slug": "freefrontend-404",
+      "path": "sites/freefrontend-404.md",
+      "title": "FreeFrontend 404 Templates",
+      "description": "Coded 404 page examples with demos and source links, useful for interaction and markup ideas rather than visuals alone.",
+      "url": "https://freefrontend.com/html-404-templates/",
+      "type": "gallery",
+      "formats": "coded 404 examples · demos · source links · browser support notes",
+      "topics": [
+        "error-pages",
+        "motion"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "No collection-wide licence was stated at review; individual entries carry their own terms, and one indexed example states MIT. Check each entry before reusing its code.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "uicookies-error-templates",
+        "404-gallery",
+        "http-cats"
+      ]
+    },
+    {
       "slug": "freesound",
       "path": "sites/freesound.md",
       "title": "Freesound",
@@ -8928,6 +9217,35 @@
         "internet-artifacts-neal-fun",
         "refs-gallery",
         "a1-gallery"
+      ]
+    },
+    {
+      "slug": "google-design-md",
+      "path": "sites/google-design-md.md",
+      "title": "Google DESIGN.md",
+      "description": "An alpha format from Google Labs pairing design tokens with written guidance for coding agents, plus a CLI to lint it.",
+      "url": "https://github.com/google-labs-code/design.md",
+      "type": "documentation",
+      "formats": "DESIGN.md format spec · YAML token groups · section order · CLI lint and token export",
+      "topics": [
+        "design-md",
+        "design-tokens",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "Apache-2.0, stated in the repository.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "note": "The format is marked alpha, so treat the spec as moving. It is a different format from the atlas's own site/DESIGN.md, which the design-atlas-ui skill owns.",
+      "related": [
+        "brandmd",
+        "dembrandt",
+        "designmd"
       ]
     },
     {
@@ -11301,6 +11619,35 @@
       ]
     },
     {
+      "slug": "jakubkrehel-skills",
+      "path": "sites/jakubkrehel-skills.md",
+      "title": "Jakub Krehel Skills",
+      "description": "MIT skill collection for reviewing and building product UI across accessibility, layout, motion, type, colour and copy.",
+      "url": "https://github.com/jakubkrehel/skills",
+      "type": "agent-skill-collection",
+      "formats": "agent skills · interface review · state machine inspection · layout, motion, typography and copy skills",
+      "topics": [
+        "agent-skills",
+        "motion",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill",
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "MIT, stated in the repository.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "vercel-agent-skills",
+        "impeccable",
+        "hallmark"
+      ]
+    },
+    {
       "slug": "japan-web-design",
       "path": "sites/japan-web-design.md",
       "title": "Japan Web Design Gallery",
@@ -12618,6 +12965,33 @@
       ]
     },
     {
+      "slug": "litmus",
+      "path": "sites/litmus.md",
+      "title": "Litmus",
+      "description": "+",
+      "url": "https://www.litmus.com/email-testing",
+      "type": "tool",
+      "formats": "email previews · client and device rendering · pre-send QA · REST API",
+      "topics": [
+        "email",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "paid",
+      "licence": "Paid service. Basic is listed at $99 a month and Plus at $199 a month at review, with enterprise pricing quoted. Use is governed by the plan's terms.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "mailviews",
+        "mjml",
+        "react-email"
+      ]
+    },
+    {
       "slug": "loader-buttons",
       "path": "sites/loader-buttons.md",
       "title": "Loader Buttons",
@@ -13263,6 +13637,33 @@
         "design-minis",
         "fffuel",
         "noiseandgradient"
+      ]
+    },
+    {
+      "slug": "mailviews",
+      "path": "sites/mailviews.md",
+      "title": "Mailviews",
+      "description": "Paid library of email components and campaign kits in HTML, Maizzle, React Email and Tailwind, with an MCP server.",
+      "url": "https://mailviews.com",
+      "type": "template-library",
+      "formats": "email components · campaign kits · HTML · Maizzle · React Email · Tailwind · MCP server",
+      "topics": [
+        "email",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "paid",
+      "licence": "Commercial licence. Yearly subscriptions start at $99 at review, the personal licence is perpetual and non-exclusive, and it covers unlimited end products and client work under its stated terms.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "react-email",
+        "mjml",
+        "litmus"
       ]
     },
     {
@@ -14007,6 +14408,34 @@
         "soundcn",
         "uisfx",
         "web-kits-audio"
+      ]
+    },
+    {
+      "slug": "mjml",
+      "path": "sites/mjml.md",
+      "title": "MJML",
+      "description": "+",
+      "url": "https://mjml.io",
+      "type": "js-library",
+      "formats": "MJML markup · compiler · CLI · JavaScript API · hosted API",
+      "topics": [
+        "email",
+        "components"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "cli",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "MIT, stated in the repository. A hosted API is offered separately.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "react-email",
+        "mailviews",
+        "reallygood-emails"
       ]
     },
     {
@@ -16172,6 +16601,33 @@
       ]
     },
     {
+      "slug": "pa11y",
+      "path": "sites/pa11y.md",
+      "title": "Pa11y",
+      "description": "Open-source CLI and Node library for accessibility scans, with a CI runner and a choice of rule engines.",
+      "url": "https://pa11y.org/",
+      "type": "tool",
+      "formats": "CLI · Node.js API · CI runner · dashboard and webservice · switchable rule runners",
+      "topics": [
+        "accessibility",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "LGPL-3.0 for the code, stated in the repository; the site documentation is CC BY-NC 4.0.",
+      "licence_class": "open-source-copyleft",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "axe-core",
+        "wave",
+        "aria-authoring-practices"
+      ]
+    },
+    {
       "slug": "pacdora",
       "path": "sites/pacdora.md",
       "title": "Pacdora",
@@ -16438,6 +16894,36 @@
         "shadcn-ui",
         "radix",
         "component-gallery"
+      ]
+    },
+    {
+      "slug": "particles-ui",
+      "path": "sites/particles-ui.md",
+      "title": "Particles UI",
+      "description": "Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.",
+      "url": "https://www.particles-ui.com/",
+      "type": "tool",
+      "formats": "token versioning · review and governance · Figma and code export · MCP server · CLI · API",
+      "topics": [
+        "design-tokens",
+        "components",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "cli",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Commercial hosted platform with a free plan, Pro listed at $19 a month and Team at $29 an editor a month at review. The site calls its CLI open source but does not name the licence, so verify it in the repository before shipping.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "tokens-studio",
+        "design-token-kit",
+        "shadcndesign-ds-manager"
       ]
     },
     {
@@ -17570,6 +18056,62 @@
       ]
     },
     {
+      "slug": "react-aria",
+      "path": "sites/react-aria.md",
+      "title": "React Aria",
+      "description": "Adobe's unstyled React components and hooks with ARIA semantics, focus management, keyboard behaviour and i18n built in.",
+      "url": "https://react-aria.adobe.com/",
+      "type": "component-library",
+      "formats": "React components · hooks · ARIA patterns · focus management · i18n · MCP server · llms.txt · agent skill",
+      "topics": [
+        "accessibility",
+        "components"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "mcp",
+        "llms-txt",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Apache-2.0, stated in the repository for React Aria.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "aria-authoring-practices",
+        "radix",
+        "axe-core"
+      ]
+    },
+    {
+      "slug": "react-email",
+      "path": "sites/react-email.md",
+      "title": "React Email",
+      "description": "Open-source React components for email, with a component catalogue, rendering to HTML and provider integrations.",
+      "url": "https://react.email/components",
+      "type": "component-library",
+      "formats": "React email components · rendering to HTML · templates · documentation in Markdown · agent skill",
+      "topics": [
+        "email",
+        "components"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "MIT, stated in the repository.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "mjml",
+        "mailviews",
+        "reallygood-emails"
+      ]
+    },
+    {
       "slug": "react-three-fiber",
       "path": "sites/react-three-fiber.md",
       "title": "React Three Fiber",
@@ -17680,6 +18222,33 @@
         "magic-ui",
         "reactbits",
         "useplanes"
+      ]
+    },
+    {
+      "slug": "reallygood-emails",
+      "path": "sites/reallygood-emails.md",
+      "title": "Really Good Emails",
+      "description": "Gallery of real brand email campaigns, browsable by category, with collections and an MCP server for agents.",
+      "url": "https://reallygoodemails.com",
+      "type": "gallery",
+      "formats": "campaign gallery · categories · saved collections · RGE Studio · MCP server",
+      "topics": [
+        "email",
+        "inspiration"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "The gallery is free to browse. Campaigns remain the property of the brands that sent them, and the terms allow using them for inspiration to write your own email, not republishing them. RGE Studio has free and paid plans at review.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "email-love",
+        "mailviews",
+        "mjml"
       ]
     },
     {
@@ -19176,6 +19745,30 @@
       ]
     },
     {
+      "slug": "sfx-kit",
+      "path": "sites/sfx-kit.md",
+      "title": "SFX Kit",
+      "description": "320 tagged CC0 WAV effects, 36 of them interface sounds, with data for choosing, timing and mixing each one.",
+      "url": "https://github.com/wyzowl/sfx-kit",
+      "type": "sound-library",
+      "formats": "WAV effects · JSON metadata · usage guide · catalogue",
+      "topics": [
+        "sound"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "CC0 1.0, stated in the repository: commercial use allowed, no credit required.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "soundkit-ui",
+        "web-have-sounds",
+        "soundcn"
+      ]
+    },
+    {
       "slug": "sfxmint",
       "path": "sites/sfxmint.md",
       "title": "SFXMint",
@@ -19428,6 +20021,35 @@
         "blocks-so",
         "shoogle",
         "21st-dev"
+      ]
+    },
+    {
+      "slug": "shadcndesign-ds-manager",
+      "path": "sites/shadcndesign-ds-manager.md",
+      "title": "shadcn Design DS Manager",
+      "description": "Visual editor for shadcn/ui design systems: tune tokens on a live component canvas and install changes by CLI or MCP.",
+      "url": "https://www.shadcndesign.com/ds-manager",
+      "type": "design-workspace",
+      "formats": "live component canvas · token editing · shadcn CLI install · MCP server",
+      "topics": [
+        "design-tokens",
+        "components",
+        "color"
+      ],
+      "verdict": "niche",
+      "agent": [
+        "mcp",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "Commercial product with a free plan, Pro listed at $15 a month billed yearly or $19 monthly at review. No open-source licence was found for the service.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "particles-ui",
+        "tokens-studio",
+        "shadcn-ui"
       ]
     },
     {
@@ -20446,6 +21068,32 @@
       ]
     },
     {
+      "slug": "soundkit-ui",
+      "path": "sites/soundkit-ui.md",
+      "title": "SoundKit UI",
+      "description": "200 CC0 interface sounds in four styles, with browser previews and a shadcn install command for React projects.",
+      "url": "https://soundza.com/soundkit/ui",
+      "type": "sound-library",
+      "formats": "CC0 sounds · four style sets · browser previews · shadcn registry install",
+      "topics": [
+        "sound"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "registry"
+      ],
+      "pricing": "free",
+      "licence": "CC0 1.0, stated on the kit page: commercial use allowed, no attribution required.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "sfx-kit",
+        "web-have-sounds",
+        "sensory-ui"
+      ]
+    },
+    {
       "slug": "spacedrive",
       "path": "sites/spacedrive.md",
       "title": "Spacedrive",
@@ -21049,6 +21697,30 @@
       ]
     },
     {
+      "slug": "style-dictionary-configurator",
+      "path": "sites/style-dictionary-configurator.md",
+      "title": "Style Dictionary Configurator",
+      "description": "Browser tool for trying Style Dictionary token transforms and seeing platform output without a local build.",
+      "url": "https://configurator.tokens.studio/",
+      "type": "tool",
+      "formats": "Style Dictionary configuration · in-browser transform preview · web component",
+      "topics": [
+        "design-tokens"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "not-stated",
+      "licence": "No price and no licence were stated on the configurator page or its documentation at review. Treat it as a place to experiment, not as a component you may redistribute.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "tokens-studio",
+        "design-token-kit",
+        "winden-tokens"
+      ]
+    },
+    {
       "slug": "subframe-motion",
       "path": "sites/subframe-motion.md",
       "title": "Subframe Motion",
@@ -21184,6 +21856,35 @@
         "tilda",
         "squarespace",
         "figma"
+      ]
+    },
+    {
+      "slug": "superdesign",
+      "path": "sites/superdesign.md",
+      "title": "Superdesign Skill",
+      "description": "MIT agent skill for exploring UI directions on a design canvas, extracting design systems and iterating before code.",
+      "url": "https://github.com/superdesigndev/superdesign-skill",
+      "type": "agent-skill",
+      "formats": "agent skill · CLI · design canvas · design-system extraction · presentation and graphic drafts",
+      "topics": [
+        "agent-skills",
+        "ai-interfaces",
+        "design-md"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill",
+        "cli"
+      ],
+      "pricing": "not-stated",
+      "licence": "The skill is MIT. The workflow requires the Superdesign CLI and a login, and no price for that service was stated at review, so check it before depending on it.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "impeccable",
+        "ui-skills",
+        "google-design-md"
       ]
     },
     {
@@ -21948,6 +22649,60 @@
         "squarespace",
         "showit",
         "bricks"
+      ]
+    },
+    {
+      "slug": "tilebit",
+      "path": "sites/tilebit.md",
+      "title": "Tilebit Footer Inspiration",
+      "description": "Footer examples from named real sites, each with platform labels and a link to a Figma, Framer or Webflow wireframe.",
+      "url": "https://www.tilebit.io/inspiration/footer",
+      "type": "gallery",
+      "formats": "real-site footer references · platform labels · copy to wireframe · Figma, Framer and Webflow templates",
+      "topics": [
+        "footers",
+        "landing-pages"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "paid",
+      "licence": "Commercial product with lifetime access listed at $239 one-time or $192 a year at review. A reuse licence for the copied inspiration was not verified, and a copy action is not a licence grant.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "footer-design",
+        "sectionmaster",
+        "unsection"
+      ]
+    },
+    {
+      "slug": "tokens-studio",
+      "path": "sites/tokens-studio.md",
+      "title": "Tokens Studio",
+      "description": "Figma plugin and token platform for authoring, theming, syncing and exporting design tokens in the W3C DTCG format.",
+      "url": "https://tokens.studio/",
+      "type": "tool",
+      "formats": "Figma plugin · DTCG token authoring · theme sets · Git and cloud sync · CLI export · Studio API",
+      "topics": [
+        "design-tokens",
+        "color",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "cli",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Commercial product. The Figma plugin has a free tier, the Studio plan is free and Team seats are listed at €39 a seat a month billed annually at review. No open-source licence was found for the hosted platform.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "design-token-kit",
+        "winden-tokens",
+        "penpot"
       ]
     },
     {
@@ -22854,6 +23609,30 @@
       "related": [
         "folios-gallery",
         "wall-of-portfolios"
+      ]
+    },
+    {
+      "slug": "uicookies-error-templates",
+      "path": "sites/uicookies-error-templates.md",
+      "title": "uiCookies Error Templates",
+      "description": "22 self-contained HTML error pages, including 404, 500, offline and 403, free for commercial projects.",
+      "url": "https://uicookies.com/500-error-page-templates",
+      "type": "template-library",
+      "formats": "standalone HTML templates · live demos · playful and practical variants",
+      "topics": [
+        "error-pages"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The page states all 22 templates are free for personal and commercial projects with no attribution required at review.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "freefrontend-404",
+        "404-gallery",
+        "flowbite"
       ]
     },
     {
@@ -23777,6 +24556,36 @@
       ]
     },
     {
+      "slug": "vercel-agent-skills",
+      "path": "sites/vercel-agent-skills.md",
+      "title": "Vercel Agent Skills",
+      "description": "Vercel Labs skill collection, including a web design review that checks implemented UI against a broad interface guideline set.",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "type": "agent-skill-collection",
+      "formats": "agent skills · skills CLI install · interface review checklist",
+      "topics": [
+        "agent-skills",
+        "documentation",
+        "accessibility"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill",
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "No licence file was found in the repository at review, so reuse of the skill text is not stated even though the collection is public.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "note": "The repository carried no licence file at review; treat the skill text as read-only until Vercel states one.",
+      "related": [
+        "jakubkrehel-skills",
+        "anthropic-frontend-design",
+        "axe-core"
+      ]
+    },
+    {
       "slug": "vessa",
       "path": "sites/vessa.md",
       "title": "Vessa",
@@ -24222,6 +25031,33 @@
       ]
     },
     {
+      "slug": "wave",
+      "path": "sites/wave.md",
+      "title": "WAVE",
+      "description": "Page accessibility evaluator that overlays errors and alerts on the page, with contrast and structure panels.",
+      "url": "https://wave.webaim.org/",
+      "type": "tool",
+      "formats": "page evaluation · visual overlay · contrast panel · structure outline · browser extensions · REST API",
+      "topics": [
+        "accessibility",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "WebAIM keeps copyright in the service. The online tool and extensions are free, and the API is metered with paid plans; the terms forbid reselling reports or using them in legal action.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "webaim-contrast-checker",
+        "axe-core",
+        "pa11y"
+      ]
+    },
+    {
       "slug": "wavelength",
       "path": "sites/wavelength.md",
       "title": "Wavelength",
@@ -24274,6 +25110,32 @@
       ]
     },
     {
+      "slug": "web-have-sounds",
+      "path": "sites/web-have-sounds.md",
+      "title": "Web Have Sounds",
+      "description": "Zero-dependency Web Audio library that synthesises UI cues and looping states at runtime, with an agent skill.",
+      "url": "https://github.com/NormVg/web-have-sound",
+      "type": "js-library",
+      "formats": "Web Audio synthesis · named interaction sounds · loops · data-attribute binding · custom sound registration · agent skill",
+      "topics": [
+        "sound"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "MIT, stated in the repository. No audio assets are bundled, so no separate sound licence applies.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "cuelume",
+        "web-kits-audio",
+        "sfx-kit"
+      ]
+    },
+    {
       "slug": "web-kits-audio",
       "path": "sites/web-kits-audio.md",
       "title": "@web-kits/audio",
@@ -24302,6 +25164,33 @@
         "sensory-ui",
         "soundcn",
         "dialkit"
+      ]
+    },
+    {
+      "slug": "webaim-contrast-checker",
+      "path": "sites/webaim-contrast-checker.md",
+      "title": "WebAIM Contrast Checker",
+      "description": "Free contrast calculator for a foreground and background pair, with WCAG AA and AAA results and a JSON endpoint.",
+      "url": "https://webaim.org/resources/contrastchecker/",
+      "type": "tool",
+      "formats": "hex pair checker · lightness sliders · WCAG AA and AAA results · JSON endpoint · bookmarklet",
+      "topics": [
+        "accessibility",
+        "color"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Free to use. WebAIM keeps copyright in the tool and no open licence was stated at review.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "wave",
+        "axe-core",
+        "react-aria"
       ]
     },
     {
@@ -24469,6 +25358,33 @@
         "recent-design",
         "collect-ui",
         "60fps"
+      ]
+    },
+    {
+      "slug": "winden-tokens",
+      "path": "sites/winden-tokens.md",
+      "title": "Winden Tokens",
+      "description": "Free MIT Figma token manager with spreadsheet and graph views, plus palette and scale generation.",
+      "url": "https://windentokens.com/",
+      "type": "tool",
+      "formats": "Figma plugin · spreadsheet editing · dependency graph · palette and scale generation · local MCP server",
+      "topics": [
+        "design-tokens",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "free",
+      "licence": "MIT, stated in the GitHub repository.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-07",
+      "status": "active",
+      "related": [
+        "tokens-studio",
+        "design-token-kit",
+        "huetone"
       ]
     },
     {
