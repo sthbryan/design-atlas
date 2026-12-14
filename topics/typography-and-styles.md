@@ -50,6 +50,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Case Study Club](../sites/case-study-club.md) — A weekly design publication with a restrained, print-like layout for long-form notes, portfolios and design links.
 - [Chloé Maillot](../sites/chloe-maillot.md) — A quiet design-engineer portfolio combining short editorial notes, a small component catalogue and a handmade image grid.
 - [Chornobyl Exclusion Zone — Banda](../sites/chornobyl-exclusion-zone.md) — Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
+- [Chrissie Abbott](../sites/chrissie-abbott.md) — A brutalist gallery site with bold colour, collage-like composition and a playful, raw feel.
 - [Chronicle](../sites/chronicle.md) — AI deck builder on a freeform canvas, sold on brand rules and designer-made templates rather than on generating slides from nothing.
 - [CIRKA®](../sites/cirka.md) — Singapore creative portfolio pairing extreme condensed display type and compact project metadata with a cream canvas and full case studies.
 - [Coca-Cola Visual System](../sites/coca-cola-visual-system.md) — Coca-Cola’s 2026 identity announcement and embedded film show how its signature assets extend across packaging, retail and digital work.
@@ -87,11 +88,14 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Duolingo Art Style](../sites/duolingo-art-style.md) — Duolingo’s illustrated guide to readable vector shapes, expressive characters, negative space and playful visual storytelling.
 - [Edinburgh College of Art Graduate Show 2025](../sites/eca-graduate-show-2025.md) — Edinburgh's cross-school 2025 graduate archive, searchable by discipline and theme, with student portfolios and curated collections.
 - [EISAKA DESIGN](../sites/eisaka-design.md) — Riga designer portfolio with spacious project cards for visual identity, packaging and print work.
+- [Elden Ring](../sites/elden-ring.md) — A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.
 - [everywhere.tools](../sites/everywhere-tools.md) — Small hand-picked set of 20 experimental type tools, open-source foundries, generative image tools and portfolio builders for designers.
 - [Experimental Jetset](../sites/experimental-jetset.md) — Amsterdam graphic design studio archive with category filters, alphabetical and chronological sorting, and image-led project records.
 - [Fancy Components](../sites/fancy-components.md) — Playful MIT React effects: text swaps, variable-font play, Matter.js gravity, with llms.txt and shadcn registry.
 - [Feastables](../sites/feastables.md) — MrBeast's snack brand uses neo-brutalism with bold chunky buttons and sticker-like graphics for a high-energy, tactile feel.
+- [FigChallenge](../sites/figchallenge.md) — A community platform that uses neo-brutalism with raw UI elements, colour blocking and playful typography.
 - [Figma](../sites/figma.md) — The default design canvas, with Dev Mode, Code Connect and a remote MCP server that reads designs and writes back to the canvas.
+- [Final Fantasy XIV](../sites/final-fantasy-xiv.md) — A fantasy MMO site with a rich, colourful palette, large character art and a dense, information-heavy layout.
 - [Firewatch](../sites/firewatch.md) — A launching-soon game page that uses a forest parallax effect, minimal layout and a newsletter signup to build anticipation.
 - [FlyonUI](../sites/flyonui.md) — Semantic Tailwind classes plus bundled Preline JS plugins; MIT with Preline Fair Use terms inherited, paid Pro blocks and MCP builder.
 - [Folios.Gallery](../sites/folios-gallery.md) — 23 hand-picked, expressive designer and studio portfolio sites, split into Individual and Studio, from the curator of Browse.cool.
@@ -178,6 +182,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Plnty](../sites/plnty.md) — An app site that uses neo-brutalism with bold colour and chunky components for a playful feel.
 - [Plomb Type](../sites/plomb-type.md) — Lyon type foundry with expressive specimen pages, live text controls, extensive glyph maps and real identity examples.
 - [Pointilliser](../sites/pointilliser.md) — Two browser tools turn text or images into neo-pointillist graphics made from clustered circles or 3D spheres.
+- [Problem Studio](../sites/problem-studio.md) — A studio site with complex distortion effects, oversized typography and a purposefully broken grid.
 - [PsudoKit](../sites/psudokit.md) — Dark portfolio with a restrained monospace system, thin orbital lines and a split profile and activity layout.
 - [Ramps](../sites/ramps.md) — One brand hex becomes OKLCH ramps and light/dark semantic tokens with enforced AA/AAA, via llms.txt and a JSON API.
 - [Rave Preservation Project](../sites/rave-preservation-project.md) — Archive of about 40,000 scanned rave flyers, posters and tickets from the mid-1980s to the early 2000s, grouped by country, region and city.
@@ -208,6 +213,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [SRCL](../sites/srcl.md) — Terminal-aesthetic React kit plus matching CLI framework, with llms.txt, AGENTS.md catalogue and porting skills.
 - [Studio Brot](../sites/studio-brot.md) — A German creative agency site that combines bare-bones construction with motion and cursor effects for a quirky, personal feel.
 - [Studio Dumbar](../sites/studio-dumbar.md) — Rotterdam studio portfolio for bold visual identities, motion systems and expressive typography.
+- [Studio Job](../sites/studio-job.md) — A studio site with unusual search and a brutalist layout that breaks conventional navigation.
 - [Studio Yukiko](../sites/studio-yukiko.md) — Berlin studio portfolio pairing a condensed display face with a varied project grid, category filters and editorial case studies.
 - [Taste Skill](../sites/taste-skill.md) — Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
 - [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
