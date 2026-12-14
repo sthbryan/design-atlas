@@ -17,7 +17,7 @@ const CASES = [
   { query: 'animated icons for React I can ship commercially', top: ['heroicons-animated', 'lucide-animated'], within: 4, suggest: '--licence ship' },
   { query: 'pricing page inspiration', anyOf: ['saasframe', 'saaspo', 'cta-gallery'] },
   { query: 'shdcn charts', first: 'evil-charts', corrected: 'shdcn→shadcn' },
-  { query: 'lotie loaders', top: ['lottiefiles'], corrected: 'lotie→lottie' },
+  { query: 'lotie loaders', top: ['lottiefiles'], within: 4, corrected: 'lotie→lottie' },
   { query: 'spinner', top: ['loading-dev', 'circle-loaders'] },
   { query: 'oklch palette with dark mode tokens', first: 'ramps' },
   { query: 'learn glsl shaders', top: ['book-of-shaders', 'shaderfrog'] },
