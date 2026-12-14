@@ -3810,6 +3810,32 @@
       ]
     },
     {
+      "slug": "brutalist-garden",
+      "path": "sites/brutalist-garden.md",
+      "title": "Brutalist Garden",
+      "description": "A curated gallery of brutalist website inspiration with utilitarian simplicity and raw aesthetics.",
+      "url": "https://brutalist-garden.webflow.io/",
+      "type": "gallery",
+      "formats": "gallery · brutalism · inspiration",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "curated-design",
+        "loadmore"
+      ]
+    },
+    {
       "slug": "brutalist-websites",
       "path": "sites/brutalist-websites.md",
       "title": "Brutalist Websites",
@@ -3832,6 +3858,32 @@
         "404-gallery",
         "minimal-gallery",
         "refs-gallery"
+      ]
+    },
+    {
+      "slug": "brutalweb",
+      "path": "sites/brutalweb.md",
+      "title": "Brutal Web",
+      "description": "A curated gallery of neo-brutalist websites with raw concrete aesthetics and functional design.",
+      "url": "https://brutalweb.com/",
+      "type": "gallery",
+      "formats": "gallery · brutalism · inspiration",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "brutalist-garden",
+        "curated-design"
       ]
     },
     {

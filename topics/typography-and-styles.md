@@ -47,6 +47,8 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Browse.cool](../sites/browse-cool.md) — A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
 - [BRRRANDING](../sites/brrranding.md) — Human curated identity projects with filters for industry, colour, typography, medium and year, linked to original case studies.
 - [Bruno Tome](../sites/bruno-tome.md) — A brutalist site with decorative typography, hover animation and a raw, editorial feel.
+- [Brutal Web](../sites/brutalweb.md) — A curated gallery of neo-brutalist websites with raw concrete aesthetics and functional design.
+- [Brutalist Garden](../sites/brutalist-garden.md) — A curated gallery of brutalist website inspiration with utilitarian simplicity and raw aesthetics.
 - [Brutalist Websites](../sites/brutalist-websites.md) — Gallery of brutalist sites, with the style defined up front as a reaction against comfortable, polished web design.
 - [Bungie](../sites/bungie.md) — A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
 - [Business Cards on the Web — STstudio](../sites/business-cards-on-the-web.md) — A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
