@@ -646,6 +646,32 @@
       ]
     },
     {
+      "slug": "acrnm",
+      "path": "sites/acrnm.md",
+      "title": "ACRONYM",
+      "description": "The techwear benchmark with a bare alphanumeric product-code list and spec-sheet typography.",
+      "url": "https://acrnm.com/",
+      "type": "website",
+      "formats": "brand site · techwear · brutalist",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "brutalist-websites",
+        "upperquad"
+      ]
+    },
+    {
       "slug": "active-theory",
       "path": "sites/active-theory.md",
       "title": "Active Theory",
@@ -2295,6 +2321,32 @@
       ]
     },
     {
+      "slug": "atomic-heart",
+      "path": "sites/atomic-heart.md",
+      "title": "Atomic Heart",
+      "description": "Mundfish's atompunk game site with retro space-program chrome, red graphics, and badge emblem iconography.",
+      "url": "https://atomic.mundfish.com/",
+      "type": "website",
+      "formats": "game site · atompunk · retro-futurism",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "huxley-saga"
+      ]
+    },
+    {
       "slug": "atomic-tessellator",
       "path": "sites/atomic-tessellator.md",
       "title": "Atomic Tessellator",
@@ -3911,6 +3963,32 @@
       ]
     },
     {
+      "slug": "cameronsworld",
+      "path": "sites/cameronsworld.md",
+      "title": "Cameron's World",
+      "description": "A web-collage of archived GeoCities GIFs and text with a fake Catscape Navigator browser and under-construction homes.",
+      "url": "https://www.cameronsworld.net/",
+      "type": "website",
+      "formats": "experience · webcore · collage",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "spacejam1996",
+        "vaporware94",
+        "pxpush"
+      ]
+    },
+    {
       "slug": "canvas-ui-qwen-demo",
       "path": "sites/canvas-ui-qwen-demo.md",
       "title": "Canvas UI Qwen Demo",
@@ -5094,6 +5172,32 @@
       ]
     },
     {
+      "slug": "crete",
+      "path": "sites/crete.md",
+      "title": "CRETE",
+      "description": "A biopunk roguelite site with fleshy mutation stills, organic plate frames, and DNA-rewriting copy.",
+      "url": "https://www.cretegame.com/",
+      "type": "website",
+      "formats": "game site · biopunk · roguelite",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "scorn",
+        "cyberpunk-2077",
+        "huxley-saga"
+      ]
+    },
+    {
       "slug": "croqui",
       "path": "sites/croqui.md",
       "title": "Croqui",
@@ -5526,6 +5630,33 @@
       ]
     },
     {
+      "slug": "cyberpunknet",
+      "path": "sites/cyberpunknet.md",
+      "title": "Cyberpunk.net",
+      "description": "CD Projekt Red's dark-future site with neon-on-black modules and glitch/terminal-style labels.",
+      "url": "https://www.cyberpunk.net/us/en/",
+      "type": "website",
+      "formats": "game site · cyberpunk · neo-noir",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "cd-projekt-red",
+        "tails-noir"
+      ]
+    },
+    {
       "slug": "d3",
       "path": "sites/d3.md",
       "title": "D3",
@@ -5891,6 +6022,32 @@
         "8bitcn",
         "termcn",
         "typeface-fyi"
+      ]
+    },
+    {
+      "slug": "der-baukasten",
+      "path": "sites/der-baukasten.md",
+      "title": "Der Baukasten",
+      "description": "A concept page that commits to Bauhaus rules with primary colors, Futura type, and WebGL toy blocks.",
+      "url": "https://der-baukasten.com/",
+      "type": "website",
+      "formats": "experience · bauhaus · WebGL",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "klim",
+        "curated-design"
       ]
     },
     {
@@ -7752,6 +7909,32 @@
       ]
     },
     {
+      "slug": "everlatern",
+      "path": "sites/everlatern.md",
+      "title": "Everlatern Academy",
+      "description": "A fictional university site split into Light, Green and Dark Academia quarters with chapter structure.",
+      "url": "https://www.everlatern.com/",
+      "type": "website",
+      "formats": "experience · dark academia · worldbuilding",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "publicdomainreview",
+        "grimdarkmagazine",
+        "warhammer"
+      ]
+    },
+    {
       "slug": "every-layout",
       "path": "sites/every-layout.md",
       "title": "Every Layout",
@@ -9537,6 +9720,31 @@
       ]
     },
     {
+      "slug": "gildedbog",
+      "path": "sites/gildedbog.md",
+      "title": "The Gilded Bog",
+      "description": "An artist-made site with field-guide specimens, trinket guardians, and a damp-forest taxonomy.",
+      "url": "https://thegildedbog.com/",
+      "type": "website",
+      "formats": "shop site · goblincore · cottagecore",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "everlatern",
+        "mondobruto"
+      ]
+    },
+    {
       "slug": "glass-lens-react",
       "path": "sites/glass-lens-react.md",
       "title": "glass-lens-react",
@@ -10287,6 +10495,32 @@
       ]
     },
     {
+      "slug": "grimdarkmagazine",
+      "path": "sites/grimdarkmagazine.md",
+      "title": "Grimdark Magazine",
+      "description": "A dark SFF magazine with issue storefront and review-driven editorial on a black surface.",
+      "url": "https://grimdarkmagazine.com/",
+      "type": "website",
+      "formats": "magazine · grimdark · editorial",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "warhammer",
+        "everlatern",
+        "publicdomainreview"
+      ]
+    },
+    {
       "slug": "gsap",
       "path": "sites/gsap.md",
       "title": "GSAP",
@@ -10341,6 +10575,32 @@
         "basement-studio",
         "tinloof",
         "brutalist-websites"
+      ]
+    },
+    {
+      "slug": "gt-mechanik",
+      "path": "sites/gt-mechanik.md",
+      "title": "GT Mechanik",
+      "description": "Grilli Type's cassette-futurist font microsite with signal-broadcast narrative and hardware-style controls.",
+      "url": "https://www.gt-mechanik.com/",
+      "type": "website",
+      "formats": "font site · cassette futurism · microsite",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "signalis",
+        "klim",
+        "typesafe"
       ]
     },
     {
@@ -12785,6 +13045,33 @@
       ]
     },
     {
+      "slug": "keepliminal",
+      "path": "sites/keepliminal.md",
+      "title": "Keep Liminal",
+      "description": "An endless walk through spaces between spaces with empty office corridors and dreamlike poolrooms.",
+      "url": "https://keepliminal.com/",
+      "type": "website",
+      "formats": "experience · liminal · dreamcore",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "zero-project",
+        "cameronsworld",
+        "spacejam1996"
+      ]
+    },
+    {
       "slug": "kenney",
       "path": "sites/kenney.md",
       "title": "Kenney",
@@ -14929,6 +15216,33 @@
       ]
     },
     {
+      "slug": "matheusbulitini",
+      "path": "sites/matheusbulitini.md",
+      "title": "Matheus Bulitini",
+      "description": "A Y2K-revival portfolio with chrome-inflated 3D logo, CRT-monitor nav icons, and a Winamp-style player.",
+      "url": "https://matheusbulitini.com.br/",
+      "type": "website",
+      "formats": "portfolio · Y2K futurism · 3D",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "pxpush",
+        "vaporware94",
+        "retrowave"
+      ]
+    },
+    {
       "slug": "maxibestof",
       "path": "sites/maxibestof.md",
       "title": "MaxiBestOf",
@@ -15285,6 +15599,31 @@
         "marathonthegame",
         "hellboy-web-of-wyrd",
         "cyberpunk-2077"
+      ]
+    },
+    {
+      "slug": "metropius",
+      "path": "sites/metropius.md",
+      "title": "Metropius",
+      "description": "A dieselpunk noir game site with art-deco spires, vintage transit typography, and transmedia framing.",
+      "url": "https://www.metropius.com/",
+      "type": "website",
+      "formats": "game site · dieselpunk · noir",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "huxley-saga"
       ]
     },
     {
@@ -15665,6 +16004,31 @@
       "related": [
         "folios-gallery",
         "wall-of-portfolios"
+      ]
+    },
+    {
+      "slug": "mondobruto",
+      "path": "sites/mondobruto.md",
+      "title": "Mondobruto",
+      "description": "A concrete-terrarium art studio site with macro photography of raw concrete invaded by plants.",
+      "url": "https://www.mondobruto.com/",
+      "type": "website",
+      "formats": "studio site · eco-brutalism · art",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-job"
       ]
     },
     {
@@ -16136,6 +16500,32 @@
         "refero",
         "designmd-supply",
         "curated-design"
+      ]
+    },
+    {
+      "slug": "mucha",
+      "path": "sites/mucha.md",
+      "title": "Mucha Foundation",
+      "description": "The Mucha Foundation archive site with sinuous organic linework, floral panels, and Belle Époque palette.",
+      "url": "https://muchafoundation.org/",
+      "type": "website",
+      "formats": "museum site · art nouveau · archive",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "poklonnaya9",
+        "chrissie-abbott",
+        "fiorucci"
       ]
     },
     {
@@ -18688,6 +19078,33 @@
       ]
     },
     {
+      "slug": "poklonnaya9",
+      "path": "sites/poklonnaya9.md",
+      "title": "Poklonnaya 9",
+      "description": "An Awwwards Site of the Day for an Art Deco façade tower with gold-on-dark ornamental geometry.",
+      "url": "https://poklonnaya9.site/",
+      "type": "website",
+      "formats": "real estate site · art deco · WebGL",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "mucha",
+        "armin-unruh",
+        "chrissie-abbott"
+      ]
+    },
+    {
       "slug": "poly-haven",
       "path": "sites/poly-haven.md",
       "title": "Poly Haven",
@@ -19056,6 +19473,59 @@
       "related": [
         "adityalogs",
         "chloe-maillot"
+      ]
+    },
+    {
+      "slug": "publicdomainreview",
+      "path": "sites/publicdomainreview.md",
+      "title": "Public Domain Review",
+      "description": "An editorial journal of out-of-copyright art and literature with archival plates and cream-and-ink reading surface.",
+      "url": "https://publicdomainreview.org/",
+      "type": "website",
+      "formats": "journal · dark academia · archive",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "everlatern",
+        "mucha",
+        "chrissie-abbott"
+      ]
+    },
+    {
+      "slug": "pxpush",
+      "path": "sites/pxpush.md",
+      "title": "PX Push",
+      "description": "An Awwwards-winning Y2K site with liquid-chrome WebGL mark, CRT scanlines, and Winamp-era 3D chrome.",
+      "url": "https://pxpush.com/",
+      "type": "website",
+      "formats": "portfolio · Y2K futurism · WebGL",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "matheusbulitini",
+        "vaporware94",
+        "retrowave"
       ]
     },
     {
@@ -19978,6 +20448,33 @@
       ]
     },
     {
+      "slug": "retrowave",
+      "path": "sites/retrowave.md",
+      "title": "Retrowave",
+      "description": "A synthwave site with scroll-to-accelerate neon night drive, grid horizon, striped sun, and chrome lettering.",
+      "url": "https://retrowave.si/",
+      "type": "website",
+      "formats": "experience · synthwave · outrun",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "laser-drift",
+        "pxpush",
+        "vaporware94"
+      ]
+    },
+    {
       "slug": "reverse-ui",
       "path": "sites/reverse-ui.md",
       "title": "Reverse UI",
@@ -20684,6 +21181,32 @@
         "animated-shadcn-ui",
         "backgrounds-supply",
         "aceternity-ui"
+      ]
+    },
+    {
+      "slug": "scorn",
+      "path": "sites/scorn.md",
+      "title": "Scorn",
+      "description": "Ebb Software's biomechanical horror site with Giger-esque organic architecture and fleshy growth imagery.",
+      "url": "https://scorn-game.com/",
+      "type": "website",
+      "formats": "game site · biopunk · horror",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "crete",
+        "huxley-saga"
       ]
     },
     {
@@ -21871,6 +22394,32 @@
       ]
     },
     {
+      "slug": "signalis",
+      "path": "sites/signalis.md",
+      "title": "SIGNALIS",
+      "description": "Rose Engine's cassette-futurist survival horror site with austere terminal aesthetics and cold-war retro-tech.",
+      "url": "https://rose-engine.org/signalis/",
+      "type": "website",
+      "formats": "game site · cassette futurism · terminal",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "metropius",
+        "huxley-saga"
+      ]
+    },
+    {
       "slug": "siiimple",
       "path": "sites/siiimple.md",
       "title": "Siiimple",
@@ -22501,6 +23050,32 @@
       "related": [
         "warp",
         "yaak"
+      ]
+    },
+    {
+      "slug": "spacejam1996",
+      "path": "sites/spacejam1996.md",
+      "title": "Space Jam 1996",
+      "description": "The untouched 1996 Warner Bros. site with table layout, frames, starfield background, and pixel art.",
+      "url": "https://www.spacejam.com/1996/",
+      "type": "website",
+      "formats": "archive · webcore · retro",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cameronsworld",
+        "vaporware94",
+        "pxpush"
       ]
     },
     {
@@ -23674,6 +24249,31 @@
       ]
     },
     {
+      "slug": "tails-noir",
+      "path": "sites/tails-noir.md",
+      "title": "Tails Noir",
+      "description": "A post-noir detective game site set in dystopian Vancouver with a raccoon private eye.",
+      "url": "https://rawfury.com/games/tails-noir",
+      "type": "website",
+      "formats": "game site · neo-noir · dystopian",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "huxley-saga"
+      ]
+    },
+    {
       "slug": "takayu-studio",
       "path": "sites/takayu-studio.md",
       "title": "TakayuStudio",
@@ -23787,6 +24387,31 @@
       ]
     },
     {
+      "slug": "terranil",
+      "path": "sites/terranil.md",
+      "title": "Terra Nil",
+      "description": "Free Lives' eco-reclamation game site with lush biomes, hand-drawn field-guide motif, and real conservation partnership.",
+      "url": "https://www.terranil.com/",
+      "type": "website",
+      "formats": "game site · solarpunk · field guide",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "astranova",
+        "igloo"
+      ]
+    },
+    {
       "slug": "textmotion",
       "path": "sites/textmotion.md",
       "title": "slot-text",
@@ -23839,6 +24464,32 @@
         "logo-lounge",
         "typographic-posters",
         "css-nectar"
+      ]
+    },
+    {
+      "slug": "the-finals",
+      "path": "sites/the-finals.md",
+      "title": "THE FINALS",
+      "description": "Embark's game-show shooter site with Vectorheart graphics, saturated blocks, broadcast-style modular sections.",
+      "url": "https://www.reachthefinals.com/",
+      "type": "website",
+      "formats": "game site · Vectorheart · broadcast graphics",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "apex-legends",
+        "valorant"
       ]
     },
     {
@@ -26062,6 +26713,58 @@
       ]
     },
     {
+      "slug": "vaporware94",
+      "path": "sites/vaporware94.md",
+      "title": "Vaporware 94",
+      "description": "A vaporwave FPS marketing site with pastel mall concourse, marble statues, Windows 95 screens, and VHS static.",
+      "url": "https://vaporware94.com/",
+      "type": "website",
+      "formats": "game site · vaporwave · retro",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "pxpush",
+        "vaporwaveart",
+        "cameronsworld"
+      ]
+    },
+    {
+      "slug": "vaporwaveart",
+      "path": "sites/vaporwaveart.md",
+      "title": "Vaporwave Art",
+      "description": "A vaporwave archive and print shop with gallery, generator, radio, and pink-sun marble-bust wallpapers.",
+      "url": "https://vaporwaveart.com/",
+      "type": "website",
+      "formats": "archive · vaporwave · gallery",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "vaporware94",
+        "pxpush",
+        "cameronsworld"
+      ]
+    },
+    {
       "slug": "variant",
       "path": "sites/variant.md",
       "title": "Variant",
@@ -26623,6 +27326,33 @@
         "layers",
         "minimal-gallery",
         "dark-mode-design"
+      ]
+    },
+    {
+      "slug": "warhammer",
+      "path": "sites/warhammer.md",
+      "title": "Warhammer 40,000",
+      "description": "Games Workshop's grimdark hub with cinematic key art, faction taxonomies, and lore-first copy.",
+      "url": "https://www.warhammer.com/en-US/explore/warhammer-40000",
+      "type": "website",
+      "formats": "brand site · grimdark · worldbuilding",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "grimdarkmagazine",
+        "everlatern",
+        "cyberpunk-2077"
       ]
     },
     {
@@ -27305,6 +28035,33 @@
         "marathonthegame",
         "microsoft-flight-simulator",
         "firewatch"
+      ]
+    },
+    {
+      "slug": "zero-project",
+      "path": "sites/zero-project.md",
+      "title": "Zero Project Backrooms",
+      "description": "A three.js liminal-space walkthrough with procedural world generation and ambient sound.",
+      "url": "http://zero-project.gr/backrooms",
+      "type": "website",
+      "formats": "experience · liminal · three.js",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "keepliminal",
+        "cameronsworld",
+        "spacejam1996"
       ]
     },
     {

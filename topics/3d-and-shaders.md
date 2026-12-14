@@ -29,6 +29,7 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 - [Active Theory](../sites/active-theory.md) — A creative studio portfolio built around a dark, animated particle scene and a compact route into its project work.
 - [Astra Nova](../sites/astranova.md) — A sci-fi game ecosystem site with portal-entry interaction and layered lore panels over Unreal-style key art.
 - [Atelier UI](../sites/atelier-ui.md) — An interactive library of shader and motion components with a live preview, adjustable controls and copyable implementation prompts.
+- [Atomic Heart](../sites/atomic-heart.md) — Mundfish's atompunk game site with retro space-program chrome, red graphics, and badge emblem iconography.
 - [Babylon.js](../sites/babylonjs.md) — Apache-2.0 WebGL and WebGPU engine from Microsoft, with a playground, node editors, sandbox and inspector for building 3D in the browser.
 - [Backgrounds Supply](../sites/backgrounds-supply.md) — Paid lifetime library of gradient, AI and animated hero backgrounds, plus a free Gradient Lab shader tool.
 - [Blender](../sites/blender.md) — Free GPL 3D suite for making and baking web assets, with glTF export and an official MCP server.
@@ -39,7 +40,9 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 - [Codrops](../sites/codrops.md) — Creative web demos, interaction tutorials and a handpicked site exhibition for expressive frontend design.
 - [Componentry](../sites/componentry.md) — 53 animated React effects, from text and WebGL hero backgrounds to image effects, installed through the shadcn CLI.
 - [compute.toys](../sites/compute-toys.md) — Browser playground for WebGPU compute shaders in WGSL or Slang: simulations, particles and path tracers to fork.
+- [Cyberpunk.net](../sites/cyberpunknet.md) — CD Projekt Red's dark-future site with neon-on-black modules and glitch/terminal-style labels.
 - [deck.gl](../sites/deckgl.md) — GPU-powered WebGL/WebGPU framework for large-scale spatial visualization with composable layers and views.
+- [Der Baukasten](../sites/der-baukasten.md) — A concept page that commits to Bauhaus rules with primary colors, Futura type, and WebGL toy blocks.
 - [Design Engineer Tools](../sites/designengineer-tools.md) — One-page list of about 128 apps and sites a web design engineer uses, from galleries and component kits to 3D, capture and motion tools.
 - [Drei](../sites/drei.md) — 133 MIT helpers for React Three Fiber (staging, loaders, controls, materials), with llms.txt and a docs MCP.
 - [Efecto](../sites/efecto.md) — Browser canvas your agent drives through MCP tools, plus an FX engine for dither, ASCII and halftone posters.
@@ -52,6 +55,7 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 - [Huxley Saga](../sites/huxley-saga.md) — A cinematic sci-fi site with scroll-driven title sequences and full-bleed 3D character renders.
 - [Igloo Inc](../sites/igloo.md) — An Awwwards Site of the Year winner with an immersive 3D experience and scroll-driven interaction.
 - [Interact Gallery](../sites/interact-gallery.md) — Screenshot-backed reviews of browser 3D configurators, virtual tours and interactive product experiences, sortable by UX and performance.
+- [Keep Liminal](../sites/keepliminal.md) — An endless walk through spaces between spaces with empty office corridors and dreamlike poolrooms.
 - [Ladybug](../sites/theladybug.md) — Make wild visual effects in the browser, from ASCII and dither to halftone, with no plugins and no AI.
 - [Lafys](../sites/lafys.md) — Paid library of long website prompts for Claude, Lovable and v0, each with a video of the result; conflicting licence terms.
 - [Laser Drift](../sites/laser-drift.md) — A playable WebGL arcade game with a synthwave identity, neon low-poly worlds and a radio-station framing device.
@@ -61,6 +65,7 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 - [Liquid Glass Web React](../sites/liquid-glass-web-react.md) — A detailed playground for draggable refractive lenses, with live controls for shape, light, colour fringing and motion.
 - [Loader Buttons](../sites/loader-buttons.md) — 25 experimental loading-state buttons in WebGL, SVG, Canvas and CSS; no licence published.
 - [Lusion](../sites/lusion.md) — A creative studio portfolio with sculptural 3D scenes, restrained typography and immersive project storytelling.
+- [Matheus Bulitini](../sites/matheusbulitini.md) — A Y2K-revival portfolio with chrome-inflated 3D logo, CRT-monitor nav icons, and a Winamp-style player.
 - [mesh3d](../sites/mesh3d.md) — A hand-picked gallery of interactive Three.js and WebGL sites, with separate experiment and maker directories.
 - [Messenger](../sites/messenger.md) — A browser game's illustrated tiny-planet title screen, with a single contrasting entry action and an immersive 3D scene.
 - [MetalForge](../sites/metalforge.md) — Gallery and live editor for shader animations, with SwiftUI, React Native and web outputs and an MCP beta.
@@ -75,12 +80,16 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 - [Paper Shaders](../sites/paper-shaders.md) — 30 zero-dependency WebGL2 canvas shaders for React or vanilla JS, Apache-2.0, with a full prop reference in llms.txt.
 - [PlayCanvas](../sites/playcanvas.md) — A WebGL and WebGPU engine whose Explore catalog links to live games, product configurators and real-time graphics demos.
 - [Pointilliser](../sites/pointilliser.md) — Two browser tools turn text or images into neo-pointillist graphics made from clustered circles or 3D spheres.
+- [Poklonnaya 9](../sites/poklonnaya9.md) — An Awwwards Site of the Day for an Art Deco façade tower with gold-on-dark ornamental geometry.
 - [Poly Haven](../sites/poly-haven.md) — About 2,400 CC0 HDRIs, PBR textures and models made by people, with a keyless API that asks for credit.
 - [Polygonjs](../sites/polygonjs.md) — Node-based 3D editor that compiles scenes into three.js projects; the MIT version is frozen while a paid v2 continues the product.
+- [PX Push](../sites/pxpush.md) — An Awwwards-winning Y2K site with liquid-chrome WebGL mark, CRT scanlines, and Winamp-era 3D chrome.
 - [Raine Architects](../sites/raine-architects.md) — An architecture studio site with a full-width 3D project viewer and a restrained editorial frame.
 - [React Bits](../sites/reactbits.md) — Large catalogue of animated React components and WebGL backgrounds (GSAP, three.js, Framer Motion) with an llms.txt index.
 - [React Three Fiber](../sites/react-three-fiber.md) — MIT React renderer that writes three.js scenes as JSX, with performance guides, llms-full.txt and a docs MCP.
+- [Retrowave](../sites/retrowave.md) — A synthwave site with scroll-to-accelerate neon night drive, grid horizon, striped sun, and chrome lettering.
 - [Reverse UI](../sites/reverse-ui.md) — 68 animated React feature illustrations and shader effects for SaaS pages; 19 free, the rest a one-time paid licence. MUI and Emotion.
+- [Scorn](../sites/scorn.md) — Ebb Software's biomechanical horror site with Giger-esque organic architecture and fleshy growth imagery.
 - [Scroll Shaders](../sites/scrollshaders.md) — Paid library of 117 looping WebGL backgrounds, shader components and 6K stills, sold as paste-in code or as MP4 for tools that take no code.
 - [shadercn](../sites/shadercn.md) — WebGPU ports of the Orbkit orbs in shadcn registry format; the orb files are non-commercial despite the MIT repo.
 - [Shaderfrog](../sites/shaderfrog.md) — Graph editor that splices GLSL shaders into Three.js, Babylon and PlayCanvas materials, with a community gallery.
@@ -101,7 +110,9 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 - [Unicorn Studio](../sites/unicorn-studio.md) — A visual shader editor with a gallery of animated, interactive graphics that can be embedded on websites.
 - [Unseen Studio](../sites/unseen.md) — Studio portfolio with a pastel 3D world, expressive serif and sans typography, and a filtered project grid.
 - [vgpu](../sites/vgpu.md) — A composable WebGPU library with live shader examples, versioned docs, CLI discovery and agent resources.
+- [Warhammer 40,000](../sites/warhammer.md) — Games Workshop's grimdark hub with cinematic key art, faction taxonomies, and lore-first copy.
 - [wwwtf.site](../sites/wwwtf.md) — A young gallery of 25 weird, WebGL-heavy experimental websites from the curator of Sections.wtf.
+- [Zero Project Backrooms](../sites/zero-project.md) — A three.js liminal-space walkthrough with procedural world generation and ambient sound.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing
