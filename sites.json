@@ -7619,7 +7619,7 @@
       "path": "sites/elden-ring.md",
       "title": "Elden Ring",
       "description": "A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.",
-      "url": "https://www.eldenring.com/",
+      "url": "https://www.bandainamcoent.com/games/elden-ring",
       "type": "website",
       "formats": "video game launch page · dark fantasy · cinematic",
       "topics": [
@@ -8249,7 +8249,7 @@
       "path": "sites/final-fantasy-xiv.md",
       "title": "Final Fantasy XIV",
       "description": "A fantasy MMO site with a rich, colourful palette, large character art and a dense, information-heavy layout.",
-      "url": "https://www.finalfantasyxiv.com/",
+      "url": "https://na.finalfantasyxiv.com/",
       "type": "website",
       "formats": "video game launch page · fantasy MMO · dense layout",
       "topics": [
@@ -10625,7 +10625,7 @@
       "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
       "licence_class": "not-stated",
       "reviewed": "2026-12-14",
-      "status": "active",
+      "status": "broken",
       "related": [
         "brutalist-websites",
         "basement-studio",
@@ -14133,7 +14133,7 @@
       "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
       "licence_class": "not-stated",
       "reviewed": "2026-12-14",
-      "status": "active",
+      "status": "broken",
       "related": [
         "brutalist-websites",
         "studio-brot",

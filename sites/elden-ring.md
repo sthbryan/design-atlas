@@ -1,7 +1,7 @@
 ---
 title: Elden Ring
 description: A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.
-url: https://www.eldenring.com/
+url: https://www.bandainamcoent.com/games/elden-ring
 type: website
 formats: video game launch page · dark fantasy · cinematic
 topics: [landing-pages, inspiration, motion, typography-and-styles]
