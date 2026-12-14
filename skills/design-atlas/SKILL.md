@@ -62,6 +62,7 @@ Map the request to one to three hubs.
 | A landing, launch or pricing page, a hero | `landing-pages`, `cta`, `inspiration` |
 | A game launch, entertainment or cinematic site | `landing-pages`, `inspiration`, `motion` |
 | Brutalist, raw or neo-brutalist look | `inspiration`, `typography-and-styles` |
+| A consumer brand, product or youth-facing site | `landing-pages`, `inspiration`, `typography-and-styles` |
 | Navbars, menus, footers | `navigation`, `footers` |
 | Dashboards, settings, tables, forms | `components`, `ux-patterns`, `data-viz` |
 | Charts, KPIs, small data displays | `data-viz`, `components` |
