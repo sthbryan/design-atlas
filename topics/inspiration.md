@@ -51,6 +51,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Appllama](../sites/appllama.md) — iOS app screen and flow archive with recorded walkthroughs, screen details and cross-app comparisons.
 - [AppShot Gallery](../sites/appshot-gallery.md) — Real App Store and Play Store listing screenshots and icons, filterable by genre, style and tone.
 - [Are.na](../sites/are-na.md) — Independent research-style bookmarking in connected channels, with a v3 REST API, llms.txt, official OAuth MCP server and CLI.
+- [Armin Unruh](../sites/armin-unruh.md) — An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
 - [ArtCenter Spring 2025 Grad Show](../sites/artcenter-grad-show-spring-2025.md) — A clean, searchable graduate portfolio catalogue with department routes, term filters and individual project pages.
 - [Ashish Gogula](../sites/ashish-gogula.md) — A restrained design engineer portfolio that presents a short profile beside a row of live media and visual widgets.
 - [Ashutosh Tiwari](../sites/ashutosh-tiwari.md) — A long-form developer portfolio framed by a wide illustrated hero, dashed grid rules, project cards and a command palette.
@@ -160,6 +161,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Feastables](../sites/feastables.md) — MrBeast's snack brand uses neo-brutalism with bold chunky buttons and sticker-like graphics for a high-energy, tactile feel.
 - [FigChallenge](../sites/figchallenge.md) — A community platform that uses neo-brutalism with raw UI elements, colour blocking and playful typography.
 - [Final Fantasy XIV](../sites/final-fantasy-xiv.md) — A fantasy MMO site with a rich, colourful palette, large character art and a dense, information-heavy layout.
+- [Fiorucci](../sites/fiorucci.md) — A shop site with a brutalist style, bold imagery and a raw, editorial feel.
 - [Firefly Builds](../sites/firefly-builds.md) — A personal developer portfolio with a command-palette prompt, a pull-cord motif and separate serious and playful projects.
 - [Firewatch](../sites/firewatch.md) — A launching-soon game page that uses a forest parallax effect, minimal layout and a newsletter signup to build anticipation.
 - [Flit](../sites/flit.md) — A polished macOS dictation product site with detailed interaction demos, feature explanations and a published voice-input workflow for coding agents.
@@ -192,6 +194,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Gummble](../sites/gummble.md) — Explore app screenshots and complete mobile and web flows with filters for platform, category and interface pattern.
 - [Halo Waypoint](../sites/halo-waypoint.md) — The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.
 - [Harshit Raghuwanshi](../sites/harshit-raghuwanshi.md) — A developer portfolio mixing a pixel-art workstation banner, modular project cards and a compact command palette.
+- [HAWRAF](../sites/hawraf.md) — A studio site with a brutalist layout, bold typography and an experimental, raw feel.
 - [HazeOver](../sites/hazeover.md) — Mac utility that dims every window except the active one, with intensity and animation speed as the two design controls.
 - [Hellboy Web of Wyrd](../sites/hellboy-web-of-wyrd.md) — A single-page game launch site that turns Mike Mignola's comic art into the interface, with large areas of negative space and a controlled, occult palette.
 - [HEX Swipe File](../sites/hex-swipe-file.md) — Agency-maintained reference wall of brand, web, motion and product work, filterable by tag and presented in varied image sizes.
@@ -394,6 +397,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [The Shape of AI](../sites/shape-of-ai.md) — Emily Campbell's 57 AI UX patterns in six groups, each with trade-offs and real product examples; CC BY-NC-SA.
 - [ThinkUI](../sites/thinkui.md) — Hosted MCP server giving coding agents screens, flows, components, animated icons and typefaces from shipped products.
 - [Tinloof](../sites/tinloof.md) — A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.
+- [Toggl Timesheets Magazine](../sites/toggl-timesheets.md) — A magazine-style site with brutalist design, mini-games and a playful, raw feel.
 - [Tokokino](../sites/tokokino.md) — A browser editor with reusable device-frame, screenshot and animated product-demo compositions.
 - [TOOOLS.design](../sites/toools.md) — A category-indexed directory that points designers to curated galleries, inspiration libraries, icon sets and other design resources.
 - [Toukana Interactive](../sites/toukana-interactive.md) — Indie studio site with a split game carousel, numbered project stories and colorful game art framing clear platform links.

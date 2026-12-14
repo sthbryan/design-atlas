@@ -1920,6 +1920,33 @@
       ]
     },
     {
+      "slug": "armin-unruh",
+      "path": "sites/armin-unruh.md",
+      "title": "Armin Unruh",
+      "description": "An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.",
+      "url": "https://arminunruh.com/",
+      "type": "website",
+      "formats": "portfolio site · brutalist · kinetic type",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-brot",
+        "basement-studio"
+      ]
+    },
+    {
       "slug": "artcenter-grad-show-spring-2025",
       "path": "sites/artcenter-grad-show-spring-2025.md",
       "title": "ArtCenter Spring 2025 Grad Show",
@@ -8032,6 +8059,32 @@
       ]
     },
     {
+      "slug": "fiorucci",
+      "path": "sites/fiorucci.md",
+      "title": "Fiorucci",
+      "description": "A shop site with a brutalist style, bold imagery and a raw, editorial feel.",
+      "url": "https://www.fiorucci.com/",
+      "type": "website",
+      "formats": "e-commerce site · brutalist · editorial",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-brot",
+        "basement-studio"
+      ]
+    },
+    {
       "slug": "firefly-builds",
       "path": "sites/firefly-builds.md",
       "title": "Firefly Builds",
@@ -10338,6 +10391,32 @@
       "related": [
         "anzal-abidi",
         "firefly-builds"
+      ]
+    },
+    {
+      "slug": "hawraf",
+      "path": "sites/hawraf.md",
+      "title": "HAWRAF",
+      "description": "A studio site with a brutalist layout, bold typography and an experimental, raw feel.",
+      "url": "https://www.hawraf.com/",
+      "type": "website",
+      "formats": "studio site · brutalist · experimental",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "basement-studio",
+        "tinloof"
       ]
     },
     {
@@ -23527,6 +23606,32 @@
         "basement-studio",
         "minimal-gallery",
         "curated-design"
+      ]
+    },
+    {
+      "slug": "toggl-timesheets",
+      "path": "sites/toggl-timesheets.md",
+      "title": "Toggl Timesheets Magazine",
+      "description": "A magazine-style site with brutalist design, mini-games and a playful, raw feel.",
+      "url": "https://toggl.com/timesheets-magazine-london/",
+      "type": "website",
+      "formats": "editorial magazine · brutalist · interactive",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-brot",
+        "basement-studio"
       ]
     },
     {

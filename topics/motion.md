@@ -42,6 +42,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Anti Studio](../sites/anti-studio.md) — Interaction sound design studio and engine: one theme object generates a coherent sound identity, free for personal use.
 - [Apex Legends](../sites/apex-legends.md) — A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
 - [Arc](../sites/arc-ui.md) — React components and interactive blocks with motion and live examples.
+- [Armin Unruh](../sites/armin-unruh.md) — An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
 - [ASCII Magic](../sites/ascii-magic.md) — Browser image and video studio for ASCII, dithering, mosaics and visual effects, with an MCP server for agents.
 - [ASCII Studio](../sites/ascii-studio.md) — Turns images, GIFs and video into ASCII animation and exports a self-contained React component.
 - [Atelier UI](../sites/atelier-ui.md) — An interactive library of shader and motion components with a live preview, adjustable controls and copyable implementation prompts.
