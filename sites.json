@@ -1677,7 +1677,7 @@
       "path": "sites/apex-legends.md",
       "title": "Apex Legends",
       "description": "A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.",
-      "url": "https://www.apexlegends.com/",
+      "url": "https://www.ea.com/games/apex-legends/apex-legends",
       "type": "website",
       "formats": "video game launch page · dark high-contrast · character art",
       "topics": [
@@ -6334,7 +6334,7 @@
       "path": "sites/destiny.md",
       "title": "Destiny",
       "description": "Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.",
-      "url": "https://destinythegame.com/",
+      "url": "https://www.bungie.net/7/en/Destiny",
       "type": "website",
       "formats": "video game launch page · immersive dark theme · world imagery",
       "topics": [
@@ -9335,7 +9335,7 @@
       "path": "sites/god-of-war.md",
       "title": "God of War",
       "description": "A cinematic game site with a dark, atmospheric base, large-scale imagery and a strong typographic hierarchy.",
-      "url": "https://godofwar.playstation.com/",
+      "url": "https://www.playstation.com/es-sv/god-of-war/",
       "type": "website",
       "formats": "video game launch page · cinematic · dark atmospheric",
       "topics": [
@@ -14575,7 +14575,7 @@
       "path": "sites/metro-exodus.md",
       "title": "Metro Exodus",
       "description": "A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.",
-      "url": "https://metrothegame.com/en-gb/",
+      "url": "https://www.deepsilver.com/games/metro-exodus",
       "type": "website",
       "formats": "video game launch page · dynamic background · section links",
       "topics": [
@@ -23180,7 +23180,7 @@
       "licence": "Commercial product with lifetime access listed at $239 one-time or $192 a year at review. A reuse licence for the copied inspiration was not verified, and a copy action is not a licence grant.",
       "licence_class": "proprietary-paid",
       "reviewed": "2026-12-07",
-      "status": "active",
+      "status": "broken",
       "related": [
         "footer-design",
         "sectionmaster",
@@ -23888,7 +23888,7 @@
       "path": "sites/ui-design-studio.md",
       "title": "ui-design.studio",
       "description": "A free interface gallery with credited shots, designer pages and tags for patterns such as settings, forms and navigation.",
-      "url": "https://www.ui-design.studio/",
+      "url": "https://sampler.design/",
       "type": "gallery",
       "formats": "interface gallery · designer profiles · visual tags and search",
       "topics": [
