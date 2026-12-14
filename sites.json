@@ -3645,6 +3645,33 @@
       ]
     },
     {
+      "slug": "bungie",
+      "path": "sites/bungie.md",
+      "title": "Bungie",
+      "description": "A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.",
+      "url": "https://bungie.net/",
+      "type": "website",
+      "formats": "game studio site · immersive dark theme · news and updates",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "active-theory",
+        "lusion"
+      ]
+    },
+    {
       "slug": "business-cards-on-the-web",
       "path": "sites/business-cards-on-the-web.md",
       "title": "Business Cards on the Web — STstudio",
@@ -6246,6 +6273,33 @@
         "are-na",
         "pinterest",
         "huetone"
+      ]
+    },
+    {
+      "slug": "destiny",
+      "path": "sites/destiny.md",
+      "title": "Destiny",
+      "description": "Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.",
+      "url": "https://destinythegame.com/",
+      "type": "website",
+      "formats": "video game launch page · immersive dark theme · world imagery",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "bungie",
+        "halo-waypoint"
       ]
     },
     {
@@ -9891,6 +9945,33 @@
         "typeui",
         "getdesign-md",
         "scrolltide"
+      ]
+    },
+    {
+      "slug": "halo-waypoint",
+      "path": "sites/halo-waypoint.md",
+      "title": "Halo Waypoint",
+      "description": "The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.",
+      "url": "https://halowaypoint.com/",
+      "type": "website",
+      "formats": "game hub site · responsive layout · news and stats",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "bungie",
+        "overwatch"
       ]
     },
     {
