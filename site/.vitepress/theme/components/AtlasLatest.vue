@@ -17,7 +17,7 @@ const latest = computed(() =>
     <li class="gz-header" role="presentation" aria-hidden="true" v-html="gazetteerHeaderHtml"></li>
     <li v-for="site in latest" :key="site.slug" class="gz-row">
       <span class="gz-name"><a :href="withBase(`/sites/${site.slug}`)">{{ site.title }}</a></span>
-      <span class="gz-desc">{{ site.description }}</span>
+      <span class="gz-desc">{{ site.description === '+' ? site.type : site.description }}</span>
       <span class="gz-slots" v-html="slotsHtml(site)"></span>
     </li>
   </ul>
