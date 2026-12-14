@@ -1,14 +1,14 @@
 :root {
-  --color-bg: #FFFFFF;
-  --color-surface: #F5F6F9;
+  --color-bg: #FCFCFC;
+  --color-surface: #F3F3F3;
   --color-surface-raised: #FFFFFF;
   --color-border: #E1E4EB;
   --color-border-control: #777F91;
   --color-text: #13151D;
   --color-text-muted: #565E70;
-  --color-accent: #B33820;
-  --color-accent-strong: #922810;
-  --color-accent-soft: #FFE8DF;
+  --color-accent: #303134;
+  --color-accent-strong: #101113;
+  --color-accent-soft: #E8E8E9;
   --color-focus: #13151D;
   --color-success: #2C6A3C;
   --color-success-soft: #E1F1E3;
@@ -74,16 +74,16 @@
 }
 
 :root.dark {
-  --color-bg: #101115;
-  --color-surface: #17191F;
-  --color-surface-raised: #1D2028;
+  --color-bg: #121212;
+  --color-surface: #1A1A1A;
+  --color-surface-raised: #222222;
   --color-border: #2B2E38;
   --color-border-control: #777F91;
   --color-text: #F5F6FA;
   --color-text-muted: #A8AFBF;
-  --color-accent: #FF9172;
-  --color-accent-strong: #FFB69F;
-  --color-accent-soft: #442820;
+  --color-accent: #ECECEC;
+  --color-accent-strong: #FFFFFF;
+  --color-accent-soft: #353535;
   --color-focus: #F5F6FA;
   --color-success: #8FD09E;
   --color-success-soft: #1E3324;

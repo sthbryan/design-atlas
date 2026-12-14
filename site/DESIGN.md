@@ -3,16 +3,16 @@ version: alpha
 name: Design Atlas
 description: Visual identity for the Design Atlas website, a reference wiki of reviewed design sites that designers, developers and coding agents scan, filter and read.
 colors:
-  bg: "#FFFFFF"
-  surface: "#F5F6F9"
+  bg: "#FCFCFC"
+  surface: "#F3F3F3"
   surface-raised: "#FFFFFF"
   border: "#E1E4EB"
   border-control: "#777F91"
   text: "#13151D"
   text-muted: "#565E70"
-  accent: "#B33820"
-  accent-strong: "#922810"
-  accent-soft: "#FFE8DF"
+  accent: "#303134"
+  accent-strong: "#101113"
+  accent-soft: "#E8E8E9"
   focus: "#13151D"
   success: "#2C6A3C"
   success-soft: "#E1F1E3"
@@ -211,26 +211,26 @@ The identity of the Design Atlas website, a VitePress theme in `site/.vitepress/
 
 ## Colors
 
-White and graphite surfaces use burnt orange links in light mode and coral in dark mode. Start with the system preference and offer a theme switch.
+Graphite uses charcoal accents on off-white surfaces in light mode and near-white accents on dark grey surfaces in dark mode. Start with the system preference and offer a theme switch.
 
 | Token | Light | Dark | OKLCH (light) | Job | Pairs (measured) |
 |---|---|---|---|---|---|
-| bg | #FFFFFF | #101115 | 1.000 0.000 90 | Page |  |
-| surface | #F5F6F9 | #17191F | 0.973 0.004 271 | Sidebar, legend, facts panel, table header, code |  |
-| surface-raised | #FFFFFF | #1D2028 | 1.000 0.000 90 | Topic cards, search field, buttons |  |
+| bg | #FCFCFC | #121212 | 0.991 0.000 90 | Page |  |
+| surface | #F3F3F3 | #1A1A1A | 0.964 0.000 90 | Sidebar, legend, facts panel, table header, code |  |
+| surface-raised | #FFFFFF | #222222 | 1.000 0.000 90 | Topic cards, search field, buttons |  |
 | border | #E1E4EB | #2B2E38 | 0.919 0.010 267 | Row rules and card edges; decorative, below 3:1 on purpose |  |
-| border-control | #777F91 | #777F91 | 0.596 0.029 266 | Edges of the search field and buttons | ui on bg 4.02:1 / 4.70:1; ui on surface 3.72:1 / 4.37:1; ui on surface-raised 4.02:1 / 4.06:1 |
-| text | #13151D | #F5F6FA | 0.197 0.016 274 | Body, titles, row names | text on bg 18.22:1 / 17.47:1; text on surface 16.86:1 / 16.27:1; text on surface-raised 18.22:1 / 15.08:1; text on accent-soft 15.49:1 / 12.38:1; text on success-soft 15.52:1 / 12.51:1; text on warning-soft 15.32:1 / 12.78:1; text on danger-soft 15.12:1 / 13.96:1 |
-| text-muted | #565E70 | #A8AFBF | 0.482 0.031 266 | Descriptions, metadata, look-only badge | text on bg 6.50:1 / 8.58:1; text on surface 6.01:1 / 7.99:1; text on surface-raised 6.50:1 / 7.41:1 |
-| accent | #B33820 | #FF9172 | 0.519 0.163 33 | Links, current-page mark, sidebar indicator | text on bg 5.99:1 / 8.58:1; text on surface 5.55:1 / 7.99:1; text on surface-raised 5.99:1 / 7.40:1 |
-| accent-strong | #922810 | #FFB69F | 0.441 0.146 34 | Link hover, search-match text | text on bg 8.29:1 / 11.18:1; text on accent-soft 7.05:1 / 7.93:1 |
-| accent-soft | #FFE8DF | #442820 | 0.947 0.028 43 | Button hover, search-match highlight |  |
-| focus | #13151D | #F5F6FA | 0.197 0.016 274 | Focus ring only | ui on bg 18.22:1 / 17.47:1; ui on surface 16.86:1 / 16.27:1; ui on surface-raised 18.22:1 / 15.08:1 |
-| success | #2C6A3C | #8FD09E | 0.471 0.098 150 | Ship licence badge | text on bg 6.49:1 / 10.50:1; text on success-soft 5.53:1 / 7.52:1 |
+| border-control | #777F91 | #777F91 | 0.596 0.029 266 | Edges of the search field and buttons | ui on bg 3.91:1 / 4.66:1; ui on surface 3.62:1 / 4.33:1; ui on surface-raised 4.02:1 / 3.96:1 |
+| text | #13151D | #F5F6FA | 0.197 0.016 274 | Body, titles, row names | text on bg 17.76:1 / 17.35:1; text on surface 16.42:1 / 16.12:1; text on surface-raised 18.22:1 / 14.73:1; text on accent-soft 14.88:1 / 11.36:1; text on success-soft 15.52:1 / 12.51:1; text on warning-soft 15.32:1 / 12.78:1; text on danger-soft 15.12:1 / 13.96:1 |
+| text-muted | #565E70 | #A8AFBF | 0.482 0.031 266 | Descriptions, metadata, look-only badge | text on bg 6.34:1 / 8.52:1; text on surface 5.86:1 / 7.91:1; text on surface-raised 6.50:1 / 7.23:1 |
+| accent | #303134 | #ECECEC | 0.313 0.006 271 | Links, current-page mark, sidebar indicator | text on bg 12.68:1 / 15.86:1; text on surface 11.72:1 / 14.73:1; text on surface-raised 13.01:1 / 13.47:1 |
+| accent-strong | #101113 | #FFFFFF | 0.177 0.004 264 | Link hover, search-match text | text on bg 18.41:1 / 18.73:1; text on accent-soft 15.43:1 / 12.27:1 |
+| accent-soft | #E8E8E9 | #353535 | 0.931 0.001 286 | Button hover, search-match highlight |  |
+| focus | #13151D | #F5F6FA | 0.197 0.016 274 | Focus ring only | ui on bg 17.76:1 / 17.35:1; ui on surface 16.42:1 / 16.12:1; ui on surface-raised 18.22:1 / 14.73:1 |
+| success | #2C6A3C | #8FD09E | 0.471 0.098 150 | Ship licence badge | text on bg 6.33:1 / 10.42:1; text on success-soft 5.53:1 / 7.52:1 |
 | success-soft | #E1F1E3 | #1E3324 | 0.942 0.025 149 | Ship badge fill |  |
-| warning | #8A4A00 | #E8B26A | 0.477 0.113 59 | Conditional licence, stale status | text on bg 6.86:1 / 9.89:1; text on warning-soft 5.77:1 / 7.24:1 |
+| warning | #8A4A00 | #E8B26A | 0.477 0.113 59 | Conditional licence, stale status | text on bg 6.69:1 / 9.82:1; text on warning-soft 5.77:1 / 7.24:1 |
 | warning-soft | #F8EACF | #3A2A14 | 0.941 0.039 84 | Conditional and stale badge fill, warning callout |  |
-| danger | #A93236 | #F09A9E | 0.498 0.155 23 | Broken status | text on bg 6.57:1 / 8.82:1; text on danger-soft 5.45:1 / 7.05:1 |
+| danger | #A93236 | #F09A9E | 0.498 0.155 23 | Broken status | text on bg 6.40:1 / 8.76:1; text on danger-soft 5.45:1 / 7.05:1 |
 | danger-soft | #FBE5E4 | #3B1E20 | 0.939 0.024 21 | Broken badge fill, danger callout |  |
 
 ## Typography
@@ -355,7 +355,7 @@ Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page sc
 | Row | Project value | Reason |
 |---|---|---|
 | M9 | `--dur-sidebar` moves the shared background and line | Keep the selection continuous across route changes |
-| C1 | Ink for the focus ring | A coral ring would read as another link state |
+| C1 | Ink for the focus ring | The ring outlines the entire focused control |
 | C5 | Theme switch | Keep the reader’s chosen contrast across visits |
 
 ## References
