@@ -1,7 +1,7 @@
 ---
 title: Metro Exodus
 description: A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.
-url: https://metrothegame.com/en-gb/
+url: https://www.deepsilver.com/games/metro-exodus
 type: website
 formats: video game launch page · dynamic background · section links
 topics: [landing-pages, inspiration, motion, typography-and-styles]

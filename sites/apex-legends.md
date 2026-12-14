@@ -1,7 +1,7 @@
 ---
 title: Apex Legends
 description: A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
-url: https://www.apexlegends.com/
+url: https://www.ea.com/games/apex-legends/apex-legends
 type: website
 formats: video game launch page · dark high-contrast · character art
 topics: [landing-pages, inspiration, motion, typography-and-styles]
