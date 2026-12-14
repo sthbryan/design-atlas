@@ -2132,6 +2132,33 @@
       ]
     },
     {
+      "slug": "astranova",
+      "path": "sites/astranova.md",
+      "title": "Astra Nova",
+      "description": "A sci-fi game ecosystem site with portal-entry interaction and layered lore panels over Unreal-style key art.",
+      "url": "https://astranova.world/",
+      "type": "website",
+      "formats": "sci-fi game site · portal entry · worldbuilding",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "marathonthegame",
+        "huxley-saga"
+      ]
+    },
+    {
       "slug": "astryx",
       "path": "sites/astryx.md",
       "title": "Astryx",
@@ -3137,6 +3164,33 @@
       ]
     },
     {
+      "slug": "bethesda",
+      "path": "sites/bethesda.md",
+      "title": "Bethesda",
+      "description": "A game studio hub with a dark theme, rounded cards, a franchise grid and a hidden navigation.",
+      "url": "https://bethesda.net/en/dashboard",
+      "type": "website",
+      "formats": "game studio hub · dark theme · franchise grid",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "bungie",
+        "riot-games"
+      ]
+    },
+    {
       "slug": "better-design",
       "path": "sites/better-design.md",
       "title": "Better Design",
@@ -4021,6 +4075,59 @@
       "related": [
         "typewolf",
         "siteinspire"
+      ]
+    },
+    {
+      "slug": "cd-projekt-red",
+      "path": "sites/cd-projekt-red.md",
+      "title": "CD Projekt Red",
+      "description": "A studio site with a giant centered wordmark, a manifesto statement and a culture block.",
+      "url": "https://www.cdprojektred.com/en",
+      "type": "website",
+      "formats": "game studio site · manifesto · culture",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "bungie",
+        "riot-games"
+      ]
+    },
+    {
+      "slug": "cerebrium",
+      "path": "sites/cerebrium.md",
+      "title": "Cerebrium",
+      "description": "An AI infrastructure site with a polished, technical design and an Awwwards Site of the Day award.",
+      "url": "https://cerebrium.ai/",
+      "type": "website",
+      "formats": "product site · AI infrastructure · technical",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles",
+        "ai-interfaces"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "curated-design"
       ]
     },
     {
@@ -5362,6 +5469,33 @@
         "replit",
         "prompt-kit",
         "lovable"
+      ]
+    },
+    {
+      "slug": "cyberbrokers",
+      "path": "sites/cyberbrokers.md",
+      "title": "CyberBrokers",
+      "description": "A sci-fi IP site built as a fictional futuristic OS, with holographic interfaces and glitchy components.",
+      "url": "https://cyberbrokers.com/",
+      "type": "website",
+      "formats": "sci-fi IP site · diegetic UI · holographic",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "valorant",
+        "marathonthegame"
       ]
     },
     {
@@ -11159,6 +11293,33 @@
       ]
     },
     {
+      "slug": "huxley-saga",
+      "path": "sites/huxley-saga.md",
+      "title": "Huxley Saga",
+      "description": "A cinematic sci-fi site with scroll-driven title sequences and full-bleed 3D character renders.",
+      "url": "https://huxleysaga.com/",
+      "type": "website",
+      "formats": "sci-fi IP site · cinematic · scroll-driven",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "marathonthegame",
+        "overwatch"
+      ]
+    },
+    {
       "slug": "hyperbrowser-design-md",
       "path": "sites/hyperbrowser-design-md.md",
       "title": "Hyperbrowser DESIGNMD",
@@ -11673,6 +11834,33 @@
         "rebrand-gallery",
         "fonts-in-use",
         "lovely-package"
+      ]
+    },
+    {
+      "slug": "igloo",
+      "path": "sites/igloo.md",
+      "title": "Igloo Inc",
+      "description": "An Awwwards Site of the Year winner with an immersive 3D experience and scroll-driven interaction.",
+      "url": "https://igloo.inc/",
+      "type": "website",
+      "formats": "brand site · 3D experience · scroll interaction",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "lusion",
+        "active-theory",
+        "basement-studio"
       ]
     },
     {
@@ -12981,6 +13169,32 @@
       ]
     },
     {
+      "slug": "kosinov",
+      "path": "sites/kosinov.md",
+      "title": "Kosinov",
+      "description": "A masterclass in whitespace, with nav pinned to viewport edges and a flush three-column project archive.",
+      "url": "https://kosinov.com/",
+      "type": "website",
+      "formats": "portfolio site · minimal · whitespace",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "pentagram",
+        "nendo",
+        "upperquad"
+      ]
+    },
+    {
       "slug": "kristi-digital",
       "path": "sites/kristi-digital.md",
       "title": "Kristi Digital",
@@ -13236,6 +13450,33 @@
       ]
     },
     {
+      "slug": "lando-norris",
+      "path": "sites/lando-norris.md",
+      "title": "Lando Norris",
+      "description": "An Awwwards Site of the Year and Users' Choice winner with a polished, motorsport-driven design.",
+      "url": "https://landonorris.com/",
+      "type": "website",
+      "formats": "portfolio site · motorsport · award-winning",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "overwatch",
+        "basement-studio"
+      ]
+    },
+    {
       "slug": "lapa-ninja",
       "path": "sites/lapa-ninja.md",
       "title": "Lapa Ninja",
@@ -13261,6 +13502,33 @@
         "landingfolio",
         "landing-love",
         "landdding"
+      ]
+    },
+    {
+      "slug": "laser-drift",
+      "path": "sites/laser-drift.md",
+      "title": "Laser Drift",
+      "description": "A playable WebGL arcade game with a synthwave identity, neon low-poly worlds and a radio-station framing device.",
+      "url": "https://laserdrift.com/",
+      "type": "website",
+      "formats": "interactive game · synthwave · WebGL",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "valorant",
+        "marathonthegame"
       ]
     },
     {
@@ -16005,6 +16273,33 @@
       ]
     },
     {
+      "slug": "naughty-dog",
+      "path": "sites/naughty-dog.md",
+      "title": "Naughty Dog",
+      "description": "A game studio site with polished key art up front, news cards and press coverage.",
+      "url": "https://naughtydog.com/",
+      "type": "website",
+      "formats": "game studio site · key art · news cards",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "bungie",
+        "blizzard"
+      ]
+    },
+    {
       "slug": "navbar-design",
       "path": "sites/navbar-design.md",
       "title": "Navbar Design",
@@ -16088,6 +16383,32 @@
       ]
     },
     {
+      "slug": "nendo",
+      "path": "sites/nendo.md",
+      "title": "Nendo",
+      "description": "A Tokyo studio site that is nearly all white, with a lowercase wordmark and one clean product image above a concise label.",
+      "url": "https://nendo.jp/en/",
+      "type": "website",
+      "formats": "design studio site · minimal · product-first",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "pentagram",
+        "basement-studio",
+        "tinloof"
+      ]
+    },
+    {
       "slug": "neuform",
       "path": "sites/neuform.md",
       "title": "Neuform",
@@ -16116,6 +16437,32 @@
         "refero-styles",
         "open-design",
         "vibeprompts"
+      ]
+    },
+    {
+      "slug": "neverhack",
+      "path": "sites/neverhack.md",
+      "title": "Neverhack",
+      "description": "A cybersecurity group with a restrained cyber aesthetic, grey and black with one pulsing neon accent.",
+      "url": "https://neverhack.com/en",
+      "type": "website",
+      "formats": "cybersecurity site · restrained cyber · minimal neon",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "turion-space",
+        "basement-studio"
       ]
     },
     {
@@ -16390,6 +16737,33 @@
         "basement-studio",
         "tinloof",
         "brutalist-websites"
+      ]
+    },
+    {
+      "slug": "noho",
+      "path": "sites/noho.md",
+      "title": "Noho",
+      "description": "An Awwwards Site of the Day winner with an energy-saving dark theme and 3D product interaction.",
+      "url": "https://noho.ink/",
+      "type": "website",
+      "formats": "studio site · dark theme · 3D interaction",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "lusion"
       ]
     },
     {
@@ -17888,6 +18262,32 @@
         "shadcn-ui",
         "refero-styles",
         "designmd"
+      ]
+    },
+    {
+      "slug": "pentagram",
+      "path": "sites/pentagram.md",
+      "title": "Pentagram",
+      "description": "A design studio site with editorial restraint, a fixed white header and a work grid that alternates image sizes.",
+      "url": "https://pentagram.com/",
+      "type": "website",
+      "formats": "design studio site · editorial · minimal",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "curated-design"
       ]
     },
     {
@@ -19714,6 +20114,33 @@
         "theatrejs",
         "animated-icons",
         "useanimations"
+      ]
+    },
+    {
+      "slug": "rockstar-games",
+      "path": "sites/rockstar-games.md",
+      "title": "Rockstar Games",
+      "description": "A cinematic studio site with a full-viewport marquee, thumbnail grids and minimal chrome.",
+      "url": "https://www.rockstargames.com/",
+      "type": "website",
+      "formats": "game studio site · cinematic · marquee",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "bungie",
+        "blizzard"
       ]
     },
     {
@@ -23980,6 +24407,32 @@
       ]
     },
     {
+      "slug": "toteme",
+      "path": "sites/toteme.md",
+      "title": "Toteme",
+      "description": "A fashion site built on a strict grid, where product imagery does all the work and text stays minimal.",
+      "url": "https://toteme.com/",
+      "type": "website",
+      "formats": "e-commerce site · minimal · grid",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "pentagram",
+        "nendo",
+        "curated-design"
+      ]
+    },
+    {
       "slug": "toukana-interactive",
       "path": "sites/toukana-interactive.md",
       "title": "Toukana Interactive",
@@ -24134,6 +24587,33 @@
         "3dicons",
         "sketchfab",
         "spline"
+      ]
+    },
+    {
+      "slug": "turion-space",
+      "path": "sites/turion-space.md",
+      "title": "Turion Space",
+      "description": "A space-infrastructure brand with dark orbital 3D visuals and oversized technical display type.",
+      "url": "https://turionspace.com/",
+      "type": "website",
+      "formats": "tech brand site · space · 3D visuals",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "3d-and-shaders"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "cyberpunk-2077",
+        "marathonthegame",
+        "lusion"
       ]
     },
     {
@@ -25196,6 +25676,32 @@
         "radix",
         "base-ui",
         "figma"
+      ]
+    },
+    {
+      "slug": "upperquad",
+      "path": "sites/upperquad.md",
+      "title": "Upperquad",
+      "description": "The pure-typography extreme, with a corner wordmark and one all-caps line over a vast white field.",
+      "url": "https://upperquad.com/",
+      "type": "website",
+      "formats": "studio site · minimal · typography",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "pentagram",
+        "nendo",
+        "kosinov"
       ]
     },
     {
