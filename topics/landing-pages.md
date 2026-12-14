@@ -26,6 +26,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [8bitcn](../sites/8bitcn.md) — Retro 8-bit shadcn/ui skin: 56 components, 63 blocks, game UI pieces and 21 themes.
 - [a-fresh](../sites/a-fresh.md) — A categorized website and component archive with previews, desktop and mobile views, and filters for design traits.
 - [Aceternity UI](../sites/aceternity-ui.md) — 200+ React and Tailwind landing-page components and blocks (heroes, bento grids, shaders); the elaborate blocks are paid.
+- [ACRONYM](../sites/acrnm.md) — The techwear benchmark with a bare alphanumeric product-code list and spec-sheet typography.
 - [Aditya Logs](../sites/adityalogs.md) — Monospace portfolio with inline emphasis, an activity sidebar and a compact, terminal-like visual language.
 - [Alicia Mersy](../sites/alicia-mersy.md) — A personal brutalist site with a raw, experimental layout and bold typography.
 - [Alpine Bio](../sites/alpine-bio.md) — Biotech brand landing page by Resn with ingredient macro imagery, oversized sans type and floating navigation.
@@ -36,6 +37,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Armin Unruh](../sites/armin-unruh.md) — An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
 - [Astra Nova](../sites/astranova.md) — A sci-fi game ecosystem site with portal-entry interaction and layered lore panels over Unreal-style key art.
 - [Athrix](../sites/athrix.md) — Developer portfolio with an editorial serif headline, dotted page grid and pale botanical accents.
+- [Atomic Heart](../sites/atomic-heart.md) — Mundfish's atompunk game site with retro space-program chrome, red graphics, and badge emblem iconography.
 - [Atomic Tessellator](../sites/atomic-tessellator.md) — Critical-minerals landing page with a charcoal canvas, measured serif headline and a dynamic scientific point-and-line visualization.
 - [AURAI LAB](../sites/aurai.md) — Shanghai creative studio with a pearl-toned editorial homepage and a public CityWalk product demo.
 - [Awwwards](../sites/awwwards.md) — Paid-entry web design awards with jury-scored winners, interaction clips and studio credits; llms.txt plus a small awards API.
@@ -55,6 +57,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Bricks](../sites/bricks.md) — WordPress visual builder whose pitch is the design system underneath the canvas — classes, variables, palettes and theme styles, with breakpoints on the canvas.
 - [Bruno Tome](../sites/bruno-tome.md) — A brutalist site with decorative typography, hover animation and a raw, editorial feel.
 - [Bungie](../sites/bungie.md) — A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
+- [Cameron's World](../sites/cameronsworld.md) — A web-collage of archived GeoCities GIFs and text with a fake Catscape Navigator browser and under-construction homes.
 - [Cardinal](../sites/cardinal.md) — Revenue-AI landing page with a warm graph-paper grid, hand-drawn annotations and small illustrated metric cards.
 - [CD Projekt Red](../sites/cd-projekt-red.md) — A studio site with a giant centered wordmark, a manifesto statement and a culture block.
 - [Cerebrium](../sites/cerebrium.md) — An AI infrastructure site with a polished, technical design and an Awwwards Site of the Day award.
@@ -66,6 +69,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Control](../sites/control.md) — A site that uses neo-brutalism with a control-panel aesthetic and bold, technical styling.
 - [Cotool](../sites/cotool.md) — Security AI landing page with a saturated blue field, dotted terrain artwork and a highlighted phrase inside its hero headline.
 - [Create UI](../sites/createui.md) — React and Tailwind component library with a matching Figma design system, 18,500 components and variants, and MCP plus skill access.
+- [CRETE](../sites/crete.md) — A biopunk roguelite site with fleshy mutation stills, organic plate frames, and DNA-rewriting copy.
 - [CSS Design Awards](../sites/css-design-awards.md) — A daily web-awards archive with jury ratings and links to featured sites, useful for current portfolio and campaign references.
 - [CSS Nectar](../sites/css-nectar.md) — A tagged website gallery with nominees, winners and daily selections that link from showcase cards to the live sites.
 - [CSSline](../sites/cssline.md) — A long-running web design gallery with tagged site previews, a tag browser and direct links to current sites.
@@ -75,9 +79,11 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Cursor](../sites/cursor.md) — AI code editor landing page that turns an interactive product demo into the hero, making the coding workflow the visual story.
 - [CyberBrokers](../sites/cyberbrokers.md) — A sci-fi IP site built as a fictional futuristic OS, with holographic interfaces and glitchy components.
 - [Cyberpunk 2077](../sites/cyberpunk-2077.md) — The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.
+- [Cyberpunk.net](../sites/cyberpunknet.md) — CD Projekt Red's dark-future site with neon-on-black modules and glitch/terminal-style labels.
 - [Daniel White](../sites/daniel-white.md) — A portfolio presented as an illustrated book, with warm paper tones, editorial serif typography and chapter-like project navigation.
 - [David Bagdasaryan](../sites/david-bagdasaryan.md) — A minimal designer portfolio pairs a full-bleed portrait with a small pixel mark, location details and two compact links.
 - [Dead Simple Sites](../sites/dead-simple-sites.md) — A screenshot-led archive of minimal websites, with creator names and direct visit links in a sparse grid.
+- [Der Baukasten](../sites/der-baukasten.md) — A concept page that commits to Bauhaus rules with primary colors, Futura type, and WebGL toy blocks.
 - [DesignMe](../sites/designme-agency.md) — Startup design studio portfolio with a detailed N3XT case study and a live fintech site to inspect.
 - [DesignSorcery](../sites/design-sorcery.md) — Website gallery with scroll-video previews, screenshot modes, and filters for visual style, framework, color and industry.
 - [Destiny](../sites/destiny.md) — Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.
@@ -89,6 +95,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [El Futuro Que Fue](../sites/el-futuro-que-fue.md) — A brutalist site with a raw layout and bold, experimental typography.
 - [Elden Ring](../sites/elden-ring.md) — A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.
 - [Eldora UI](../sites/eldora-ui.md) — MIT animated landing-page components, text effects, device mockups and blocks, installed via the @eldoraui shadcn namespace, with llms.txt.
+- [Everlatern Academy](../sites/everlatern.md) — A fictional university site split into Light, Green and Dark Academia quarters with chapter structure.
 - [Fantastical](../sites/fantastical.md) — Calendar app whose page stacks natural-language input, calendar sets and platform bands under press quotes from named reviewers.
 - [Feastables](../sites/feastables.md) — MrBeast's snack brand uses neo-brutalism with bold chunky buttons and sticker-like graphics for a high-energy, tactile feel.
 - [FigChallenge](../sites/figchallenge.md) — A community platform that uses neo-brutalism with raw UI elements, colour blocking and playful typography.
@@ -119,7 +126,9 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [GoodCart](../sites/goodcart.md) — E-commerce gallery of real desktop and mobile home, collection and product pages, filterable by industry, style and UX pattern.
 - [Goodest](../sites/goodest.md) — Curated design inspiration gallery with 1,097 items across apps, websites, motion, 3D, logos and more.
 - [Google Pixel design story](../sites/google-pixel-design-story.md) — A current Google Store story showing Pixel product photography, materials and editorial layout across the Pixel 11 range.
+- [Grimdark Magazine](../sites/grimdarkmagazine.md) — A dark SFF magazine with issue storefront and review-driven editorial on a black surface.
 - [GT Maru](../sites/gt-maru.md) — A neo-brutalist site that uses animation clearly and meaningfully, with bold type and thick borders.
+- [GT Mechanik](../sites/gt-mechanik.md) — Grilli Type's cassette-futurist font microsite with signal-broadcast narrative and hardware-style controls.
 - [Hallmark](../sites/hallmark.md) — MIT anti-slop skill from Together AI: picks the page structure first, then runs 57 slop-test gates.
 - [Halo Waypoint](../sites/halo-waypoint.md) — The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.
 - [Handy](../sites/handy.md) — Open-source speech-to-text app that pastes what you say into the focused field, sold on privacy and a single push-to-talk shortcut.
@@ -141,6 +150,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Japan Web Design Gallery](../sites/japan-web-design.md) — An English-language gallery of Japanese websites with visual mood filters and short editorial commentary on individual picks.
 - [Jiro](../sites/jiro.md) — Prompt library of 1,454 landing pages and sections, each previewable live and copyable as one prompt for Bolt, Lovable, v0 or Cursor.
 - [Kap](../sites/kap.md) — A screen-recorder landing page with a saturated gradient hero and a floating capture control preview.
+- [Keep Liminal](../sites/keepliminal.md) — An endless walk through spaces between spaces with empty office corridors and dreamlike poolrooms.
 - [Kibo UI](../sites/kibo-ui.md) — Free MIT shadcn companion with 41 functional components (Gantt, Kanban, editor), 28 marketing blocks and an MCP server.
 - [Kokonut UI](../sites/kokonut-ui.md) — Playful Motion components with AI inputs; llms.txt links per-component Markdown pages with full source.
 - [Kombai](../sites/kombai.md) — Credit-based frontend coding agent with an MCP server, plus a free 20,000-design gallery that copies designs as prompts.
@@ -169,12 +179,16 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Made in Webflow](../sites/made-in-webflow.md) — A searchable showcase of community websites, with category filters, live previews and an explicit cloneable-sites option.
 - [make.design](../sites/make-design.md) — Paid solo-made generator turning one prompt into landing page, app or marketing mockups as images; public showcase gallery.
 - [Marathon](../sites/marathonthegame.md) — Bungie's game launch site pairs cinematic footage with acid-lime typography and a dense, game-like navigation rail.
+- [Matheus Bulitini](../sites/matheusbulitini.md) — A Y2K-revival portfolio with chrome-inflated 3D logo, CRT-monitor nav icons, and a Winamp-style player.
 - [MenubarX](../sites/menubarx.md) — Mac app that turns the menu bar into a small browser, with per-site user agents, pinned panels and a detachable window.
 - [Metro Exodus](../sites/metro-exodus.md) — A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.
+- [Metropius](../sites/metropius.md) — A dieselpunk noir game site with art-deco spires, vintage transit typography, and transmedia framing.
 - [Microsoft Flight Simulator](../sites/microsoft-flight-simulator.md) — A majestic, cinematic launch site with a full-bleed header video, large navigation and a dark, premium tone built around flight.
 - [Minimalny](../sites/minimalny.md) — A minimal web design archive with category filters, search and compact records for each featured designer or studio.
 - [Modulify](../sites/modulify.md) — Prompt-to-website builder that ships a Postgres database, CMS, forms, analytics and hosting together, with an llms.txt that maps the whole product.
+- [Mondobruto](../sites/mondobruto.md) — A concrete-terrarium art studio site with macro photography of raw concrete invaded by plants.
 - [Motion (motionin.design)](../sites/motionin.md) — A categorized gallery of interactive web sections with live examples and detailed motion specifications.
+- [Mucha Foundation](../sites/mucha.md) — The Mucha Foundation archive site with sinuous organic linework, floral panels, and Belle Époque palette.
 - [Muzli](../sites/muzli.md) — Image-led design collections and a personalized inspiration feed, with project shots grouped by page type, style and theme.
 - [Naughty Dog](../sites/naughty-dog.md) — A game studio site with polished key art up front, news cards and press coverage.
 - [Nendo](../sites/nendo.md) — A Tokyo studio site that is nearly all white, with a lowercase wordmark and one clean product image above a concise label.
@@ -197,15 +211,19 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Playdead](../sites/playdead.md) — Game studio site with a spare dark layout, narrow uppercase typography and cinematic LIMBO and INSIDE project pages.
 - [Plnty](../sites/plnty.md) — An app site that uses neo-brutalism with bold colour and chunky components for a playful feel.
 - [Poetic](../sites/poetic.md) — Enterprise AI landing page with oversized type, proof metrics, a product walkthrough and a recovery example for evolving workflows.
+- [Poklonnaya 9](../sites/poklonnaya9.md) — An Awwwards Site of the Day for an Art Deco façade tower with gold-on-dark ornamental geometry.
 - [Preline UI](../sites/preline.md) — Tailwind components with headless JS plugins under MIT plus Fair Use terms; agent skills, block prompts, paid hosted MCP.
 - [Prezi](../sites/prezi.md) — Presentation tool whose page is organised around the room rather than the slides, with a QR join, live polls and a per-question results panel.
 - [Problem Studio](../sites/problem-studio.md) — A studio site with complex distortion effects, oversized typography and a purposefully broken grid.
 - [PsudoKit](../sites/psudokit.md) — Dark portfolio with a restrained monospace system, thin orbital lines and a split profile and activity layout.
+- [Public Domain Review](../sites/publicdomainreview.md) — An editorial journal of out-of-copyright art and literature with archival plates and cream-and-ink reading surface.
+- [PX Push](../sites/pxpush.md) — An Awwwards-winning Y2K site with liquid-chrome WebGL mark, CRT scanlines, and Winamp-era 3D chrome.
 - [Railway](../sites/railway.md) — A cloud platform with a polished illustrated homepage and a focused no-signup VM campaign page.
 - [Raine Architects](../sites/raine-architects.md) — An architecture studio site with a full-width 3D project viewer and a restrained editorial frame.
 - [Raycast](../sites/raycast.md) — Productivity launcher landing page: keyboard-first visuals and a strong voice that make a tool feel like a coherent world.
 - [Re UI](../sites/re-ui.md) — KeenThemes' shadcn registry with data grid, Gantt and calendar primitives, paid blocks and an MCP server.
 - [Replit](../sites/replit.md) — Browser development platform landing page led by the question “What will you build”, with the prompt box as the opening interaction.
+- [Retrowave](../sites/retrowave.md) — A synthwave site with scroll-to-accelerate neon night drive, grid horizon, striped sun, and chrome lettering.
 - [Riot Games](../sites/riot-games.md) — A studio site with a dark editorial grid where game-cover photography carries the colour and crimson acts as a text-and-border accent.
 - [Rockstar Games](../sites/rockstar-games.md) — A cinematic studio site with a full-viewport marquee, thumbnail grids and minimal chrome.
 - [Roze Bunker](../sites/roze-bunker.md) — A Dutch syrup brand uses art-journal aesthetics, broken grids and animations for a DIY neo-brutalist feel.
@@ -218,6 +236,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Samwrks](../sites/samwrks.md) — Sameer Singh's split-screen design portfolio, with a fixed personal introduction beside full-width case-study previews.
 - [Sanrio Games](../sites/sanrio-games.md) — Character game hub with a pastel opening, illustrated gallery and a vivid rhythm-game page built from long visual sections.
 - [save.design](../sites/save-design.md) — 218 call-to-action sections captured from live sites and credited to their source, searchable by look or purpose; the full library is paid.
+- [Scorn](../sites/scorn.md) — Ebb Software's biomechanical horror site with Giger-esque organic architecture and fleshy growth imagery.
 - [Screan](../sites/screan.md) — Free MIT browser studio that exports store screenshots for every size and language as one ZIP.
 - [Screen Movie](../sites/screen-movie.md) — A macOS recording and motion editor whose site shows cinematic ways to frame, zoom and animate product demos.
 - [Scrolltide](../sites/scrolltide.md) — Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.
@@ -230,11 +249,13 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Shochiku Games](../sites/shochiku-games.md) — Japanese publisher site pairing a green-framed game carousel with a categorized catalog and image-led title pages.
 - [Showit](../sites/showit.md) — Drag-and-drop builder sold with a testimonial wall, a checklist of layout actions and a WordPress blog bolted on for designers.
 - [Siddz](../sites/siddz.md) — Minimal portfolio with a faint graph-paper grid, compact uppercase labels and paired project previews.
+- [SIGNALIS](../sites/signalis.md) — Rose Engine's cassette-futurist survival horror site with austere terminal aesthetics and cold-war retro-tech.
 - [SiteThis](../sites/sitethis.md) — A visual archive of websites with category and style browsing, full-page previews and palette notes.
 - [SkySend](../sites/skysend.md) — Minimal encrypted file-sharing landing page that explains its security model through a centered hero, terminal install example and concise proof points.
 - [Sleeve](../sites/sleeve.md) — Desktop music accessory for Mac that exposes artwork, type, layout and backdrop as separate customisable layers, with shareable themes.
 - [Slidebean](../sites/slidebean.md) — Pitch-deck tool whose page splits an AI builder from a human design agency, with a checkmark proof list and a review-widget rating block.
 - [Snapzy](../sites/snapzy.md) — A macOS capture app whose landing page shows annotation, background presets and recording workflows in context.
+- [Space Jam 1996](../sites/spacejam1996.md) — The untouched 1996 Warner Bros. site with table layout, frames, starfield background, and pixel art.
 - [Spacedrive](../sites/spacedrive.md) — File app page whose hero is a device dashboard, with one card per machine and cloud, each showing connection state, storage bar and folder chips.
 - [Spectrum UI](../sites/spectrum-ui.md) — Free Apache-2.0 animated shadcn components and blocks, strong on AI-assistant, chart and empty-state blocks, with an MCP server.
 - [Squarespace](../sites/squarespace.md) — Website builder whose marketing page is a case study in repeated card grids and role-based labels on every section.
@@ -246,9 +267,13 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Synaptrix Labs](../sites/synaptrix-labs.md) — Neural-interface research site with neural signal artwork, a centered serif headline and a four-part platform carousel.
 - [Syntax UI (stale)](../sites/syntax-ui.md) — MIT copy-paste Tailwind and Framer Motion buttons, loaders, blocks and effects; mostly dormant, with some docs pages erroring at review.
 - [Tailark](../sites/tailark.md) — shadcn registry of marketing blocks, full pages and illustrations; free MIT kits plus a paid Quartz kit, in Base UI and Radix builds.
+- [Tails Noir](../sites/tails-noir.md) — A post-noir detective game site set in dystopian Vancouver with a raccoon private eye.
 - [TakayuStudio](../sites/takayu-studio.md) — Game UI designer's studio site connecting a motion portfolio, game UI references, browser tools and a structured course path.
 - [Tally](../sites/tally.md) — Form builder that sells restraint — plain type, a document you type into, and a free form before any signup.
 - [Taste Skill](../sites/taste-skill.md) — Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
+- [Terra Nil](../sites/terranil.md) — Free Lives' eco-reclamation game site with lush biomes, hand-drawn field-guide motif, and real conservation partnership.
+- [THE FINALS](../sites/the-finals.md) — Embark's game-show shooter site with Vectorheart graphics, saturated blocks, broadcast-style modular sections.
+- [The Gilded Bog](../sites/gildedbog.md) — An artist-made site with field-guide specimens, trinket guardians, and a damp-forest taxonomy.
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
 - [The Outline](../sites/the-outline.md) — A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
 - [Tiger Dingsun](../sites/tiger-dingsun.md) — A brutalist portfolio with experimental layout and bold, raw typography.
@@ -274,6 +299,8 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Utopia Tokyo](../sites/utopia-tokyo.md) — A Tokyo-based studio site with neo-brutalist styling, bold typography and a dark, atmospheric base.
 - [v0](../sites/v0.md) — Vercel's prompt-to-app builder on Next.js and shadcn/ui, with an OAuth MCP server, a Platform API and full docs as llms.txt.
 - [Valorant](../sites/valorant.md) — A tactical shooter site with a dark base, neon accents and sharp, angular UI elements.
+- [Vaporware 94](../sites/vaporware94.md) — A vaporwave FPS marketing site with pastel mall concourse, marble statues, Windows 95 screens, and VHS static.
+- [Vaporwave Art](../sites/vaporwaveart.md) — A vaporwave archive and print shop with gallery, generator, radio, and pink-sun marble-bust wallpapers.
 - [Velora UI](../sites/velora-ui.md) — New MIT set of 100 animated shadcn components, 31 blocks and a free landing template, each with size and dependency counts.
 - [Vengeance UI](../sites/vengeance-ui.md) — MIT animated hover, text and scroll effects plus landing blocks for Next.js, installed with shadcn from a GitHub-hosted registry.
 - [Venust Backgrounds](../sites/venust-backgrounds.md) — CC0 AI hero backgrounds sorted by page slot, each with its prompt; llms.txt and Markdown for agents.
@@ -281,6 +308,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Visme](../sites/visme.md) — Design tool whose page is a row of eight output types, each with its own preview and one call to action, above named case studies.
 - [VividSites](../sites/vividsites.md) — A prompt library of cinematic website examples, with filters, free previews, source videos and an MCP search route.
 - [Vucko](../sites/vucko.md) — A motion identity studio portfolio with vivid brand case studies and a modular, clock-and-project rail.
+- [Warhammer 40,000](../sites/warhammer.md) — Games Workshop's grimdark hub with cinematic key art, faction taxonomies, and lore-first copy.
 - [Warp](../sites/warp.md) — Developer site built as a terminal, with bracketed nav keys, numbered figure captions and a YAML file annotated in the margin.
 - [Watermelon UI](../sites/watermelon-ui.md) — MIT shadcn registry of 850+ components, blocks and dashboards with a keyless public API, llms.txt and a hosted MCP server.
 - [Wavelength](../sites/wavelength.md) — A customer-success SaaS landing page with bright route graphics framing a working account dashboard.
@@ -295,6 +323,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Yaak](../sites/yaak.md) — API client page with a light and dark toggle in the hero preview, numbered capability lines and a versioned changelog used as proof.
 - [Yalqen](../sites/yalqen.md) — A macOS developer-browser site with sky-blue editorial type and interactive demonstrations of its keyboard-first interface.
 - [YouTube Rewind](../sites/youtube-rewind.md) — A mosaic grid of memories with neo-brutalist styling, letting users explore the past through a collection of clips.
+- [Zero Project Backrooms](../sites/zero-project.md) — A three.js liminal-space walkthrough with procedural world generation and ambient sound.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing
