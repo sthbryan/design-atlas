@@ -1673,6 +1673,33 @@
       ]
     },
     {
+      "slug": "apex-legends",
+      "path": "sites/apex-legends.md",
+      "title": "Apex Legends",
+      "description": "A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.",
+      "url": "https://www.apexlegends.com/",
+      "type": "website",
+      "formats": "video game launch page · dark high-contrast · character art",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "overwatch",
+        "valorant"
+      ]
+    },
+    {
       "slug": "apmix",
       "path": "sites/apmix.md",
       "title": "apmix.ai",
@@ -9301,6 +9328,33 @@
         "curated-design",
         "appinspo",
         "best-saas-web-designs"
+      ]
+    },
+    {
+      "slug": "god-of-war",
+      "path": "sites/god-of-war.md",
+      "title": "God of War",
+      "description": "A cinematic game site with a dark, atmospheric base, large-scale imagery and a strong typographic hierarchy.",
+      "url": "https://godofwar.playstation.com/",
+      "type": "website",
+      "formats": "video game launch page · cinematic · dark atmospheric",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "overwatch",
+        "cyberpunk-2077"
       ]
     },
     {
@@ -24893,6 +24947,33 @@
         "screenshot-to-code",
         "kombai",
         "figma"
+      ]
+    },
+    {
+      "slug": "valorant",
+      "path": "sites/valorant.md",
+      "title": "Valorant",
+      "description": "A tactical shooter site with a dark base, neon accents and sharp, angular UI elements.",
+      "url": "https://playvalorant.com/",
+      "type": "website",
+      "formats": "video game launch page · dark neon · angular UI",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "cyberpunk-2077",
+        "apex-legends"
       ]
     },
     {
