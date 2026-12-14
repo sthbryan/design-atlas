@@ -44,8 +44,8 @@ export default defineConfig({
   lastUpdated: false,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
-    ['meta', { name: 'theme-color', content: '#FFFFFF', media: '(prefers-color-scheme: light)' }],
-    ['meta', { name: 'theme-color', content: '#101115', media: '(prefers-color-scheme: dark)' }],
+    ['meta', { name: 'theme-color', content: '#FCFCFC', media: '(prefers-color-scheme: light)' }],
+    ['meta', { name: 'theme-color', content: '#121212', media: '(prefers-color-scheme: dark)' }],
     ['meta', { property: 'og:site_name', content: 'Design Atlas' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:image', content: SOCIAL_IMAGE }],
