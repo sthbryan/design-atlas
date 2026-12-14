@@ -121,6 +121,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Grainient](../sites/grainient.md) — A curated library of smooth, grainy and animated gradients, plus a live shader editor for custom backgrounds.
 - [Great UI](../sites/great-ui.md) — 50 Motion and Tailwind components strong on page and theme transitions; the badge says MIT but the licence bars redistribution.
 - [GSAP](../sites/gsap.md) — Timeline animation engine, now free with every plugin under Webflow; llms.txt plus official agent skills.
+- [GT Maru](../sites/gt-maru.md) — A neo-brutalist site that uses animation clearly and meaningfully, with bold type and thick borders.
 - [Halo Waypoint](../sites/halo-waypoint.md) — The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.
 - [Hellboy Web of Wyrd](../sites/hellboy-web-of-wyrd.md) — A single-page game launch site that turns Mike Mignola's comic art into the interface, with large areas of negative space and a controlled, occult palette.
 - [Heroicons Animated](../sites/heroicons-animated.md) — 316 Heroicons outline icons with hover animations built on Motion, via shadcn registry, npm and llms.txt.
@@ -291,6 +292,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [What Ships](../sites/what-ships.md) — About 2,220 startup launch videos from X, with llms.txt, an OpenAPI description and a JSON index.
 - [Wuchang: Fallen Feathers](../sites/wuchang-fallen-feathers.md) — An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.
 - [WunderUI](../sites/wunderui.md) — Agentic React and Figma design system with 194 components, 285 screens, 181 motion effects, MCP, skills and DESIGN.md.
+- [YouTube Rewind](../sites/youtube-rewind.md) — A mosaic grid of memories with neo-brutalist styling, letting users explore the past through a collection of clips.
 - [Zian Lu](../sites/zian-lu.md) — Shanghai designer's portfolio spanning brand identity, typography and motion experiments, with concise credits and project context.
 - [Zoomquilt](../sites/zoomquilt.md) — A collaborative painting built as a seamless infinite zoom, useful for studying continuous visual transitions and layered surreal scenes.
 <!-- atlas:sources:end -->

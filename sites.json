@@ -4658,6 +4658,32 @@
       ]
     },
     {
+      "slug": "control",
+      "path": "sites/control.md",
+      "title": "Control",
+      "description": "A site that uses neo-brutalism with a control-panel aesthetic and bold, technical styling.",
+      "url": "https://cntrl.site/",
+      "type": "website",
+      "formats": "product site · neo-brutalist · control panel",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "brutalist-websites"
+      ]
+    },
+    {
       "slug": "coolors",
       "path": "sites/coolors.md",
       "title": "Coolors",
@@ -8735,6 +8761,32 @@
       ]
     },
     {
+      "slug": "from-form",
+      "path": "sites/from-form.md",
+      "title": "From Form",
+      "description": "A studio site with neo-brutalist styling, bold composition and an editorial feel.",
+      "url": "https://fromform.nl/",
+      "type": "website",
+      "formats": "studio site · neo-brutalist · editorial",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "brutalist-websites"
+      ]
+    },
+    {
       "slug": "fumadocs",
       "path": "sites/fumadocs.md",
       "title": "Fumadocs",
@@ -9385,6 +9437,32 @@
       ]
     },
     {
+      "slug": "good-measure",
+      "path": "sites/good-measure.md",
+      "title": "Good Measure",
+      "description": "A site that uses neo-brutalism with structured chaos, balancing nostalgia and modernity.",
+      "url": "https://goodmeasure.xyz/",
+      "type": "website",
+      "formats": "brand site · neo-brutalist · structured chaos",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "brutalist-websites"
+      ]
+    },
+    {
       "slug": "good-ui",
       "path": "sites/good-ui.md",
       "title": "Good UI",
@@ -9864,6 +9942,33 @@
         "animejs",
         "scrolltide",
         "reactbits"
+      ]
+    },
+    {
+      "slug": "gt-maru",
+      "path": "sites/gt-maru.md",
+      "title": "GT Maru",
+      "description": "A neo-brutalist site that uses animation clearly and meaningfully, with bold type and thick borders.",
+      "url": "https://gt-maru.com/",
+      "type": "website",
+      "formats": "portfolio site · neo-brutalist · animation",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "brutalist-websites"
       ]
     },
     {
@@ -12609,6 +12714,32 @@
         "best-website-gallery",
         "landing-gallery",
         "siiimple"
+      ]
+    },
+    {
+      "slug": "kristi-digital",
+      "path": "sites/kristi-digital.md",
+      "title": "Kristi Digital",
+      "description": "A simple, straightforward portfolio that uses neo-brutalism with easy navigation and a neatly organised layout.",
+      "url": "https://kristi.digital/",
+      "type": "website",
+      "formats": "portfolio site · neo-brutalist · simple",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "brutalist-websites"
       ]
     },
     {
@@ -15942,6 +16073,32 @@
         "evil-charts",
         "tremor",
         "d3"
+      ]
+    },
+    {
+      "slug": "nogood-studio",
+      "path": "sites/nogood-studio.md",
+      "title": "Nogood Studio",
+      "description": "A studio site with neo-brutalist styling, bold typography and a playful, energetic feel.",
+      "url": "https://nogood.studio/",
+      "type": "website",
+      "formats": "studio site · neo-brutalist · playful",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "brutalist-websites"
       ]
     },
     {
@@ -26166,6 +26323,33 @@
       "related": [
         "saas-landing-page",
         "a1-gallery"
+      ]
+    },
+    {
+      "slug": "youtube-rewind",
+      "path": "sites/youtube-rewind.md",
+      "title": "YouTube Rewind",
+      "description": "A mosaic grid of memories with neo-brutalist styling, letting users explore the past through a collection of clips.",
+      "url": "https://rewind.youtube/",
+      "type": "website",
+      "formats": "interactive experience · mosaic grid · neo-brutalist",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "brutalist-websites",
+        "curated-design"
       ]
     },
     {
