@@ -71,6 +71,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Best SaaS Web Designs](../sites/best-saas-web-designs.md) — Free, no-login catalogue of 553 SaaS sites with per-section crops, detected stack and palette, plus a free read-only MCP server.
 - [Best Website Gallery](../sites/best-website-gallery.md) — One curator's 2,640 noteworthy sites since 2008, tagged by colour, features and shipped libraries; updated irregularly.
 - [BestWebsiteTemplate.com](../sites/best-website-templates.md) — Free template directory with filters, looping homepage previews and separate design and development scores; Aries is a detailed Webflow example.
+- [Blizzard](../sites/blizzard.md) — A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
 - [BlueCanvas](../sites/bluecanvas.md) — Seoul digital studio showing live motion experiments, interactive web craft and selected client projects alongside its service work.
 - [Boring Notch (broken)](../sites/boringnotch.md) — Free Mac app that turns the MacBook notch into a hover panel for music, calendar, battery and a drag-and-drop file shelf.
 - [Browse.cool](../sites/browse-cool.md) — A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
@@ -317,6 +318,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Refero](../sites/refero.md) — Search real web and app screens by page type, UX pattern, element, flow, company, colour or font.
 - [Refs.Gallery](../sites/refs-gallery.md) — Dark 16:9 screenshot grid of 2,163 sites set entirely in a system stack, with display type tracked in at minus 0.06em.
 - [Regene Office — NOSIGNER](../sites/regene-office.md) — NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.
+- [Riot Games](../sites/riot-games.md) — A studio site with a dark editorial grid where game-cover photography carries the colour and crimson acts as a text-and-border accent.
 - [Ripplix](../sites/ripplix.md) — Real-app UI microinteractions and motion clips, searchable by product, interaction and platform.
 - [ROOM 1707](../sites/room-1707.md) — Shanghai branding studio portfolio with oversized type, sparse layouts and long-form case pages showing campaign assets in sequence.
 - [Roze Bunker](../sites/roze-bunker.md) — A Dutch syrup brand uses art-journal aesthetics, broken grids and animations for a DIY neo-brutalist feel.

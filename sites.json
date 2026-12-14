@@ -3154,6 +3154,33 @@
       ]
     },
     {
+      "slug": "blizzard",
+      "path": "sites/blizzard.md",
+      "title": "Blizzard",
+      "description": "A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.",
+      "url": "https://blizzard.com/",
+      "type": "website",
+      "formats": "game studio site · carousel hero · franchise hub",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "bungie",
+        "riot-games"
+      ]
+    },
+    {
       "slug": "blocks-so",
       "path": "sites/blocks-so.md",
       "title": "blocks.so",
@@ -19076,6 +19103,33 @@
         "aceternity-ui",
         "magic-ui",
         "skiper-ui"
+      ]
+    },
+    {
+      "slug": "riot-games",
+      "path": "sites/riot-games.md",
+      "title": "Riot Games",
+      "description": "A studio site with a dark editorial grid where game-cover photography carries the colour and crimson acts as a text-and-border accent.",
+      "url": "https://riotgames.com/en",
+      "type": "website",
+      "formats": "game studio site · dark editorial grid · multi-brand",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "bungie",
+        "overwatch"
       ]
     },
     {
