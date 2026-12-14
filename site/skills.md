@@ -7,7 +7,7 @@ description: Two installable agent skills built on the atlas. One finds and insp
 
 Design Atlas publishes two skills in the open Agent Skills format. They are separate on purpose: `design-atlas` owns finding references and the licence rules, `design-atlas-ui` owns the design direction, the build and the verification. Install both when a task needs references and code.
 
-Each skill versions independently: `design-atlas` follows its own 2.x line (currently 2.6.0) and `design-atlas-ui` its own 0.x line (currently 0.4.4), so their numbers will usually differ.
+Each skill versions independently: `design-atlas` follows its own 2.x line (currently 3.0.0) and `design-atlas-ui` its own 0.x line (currently 0.4.4), so their numbers will usually differ.
 
 | The task | The skill |
 |---|---|
@@ -39,7 +39,7 @@ Claude Code can install the atlas as a plugin, which also bundles the pages:
 
 Both installers copy the skill folder only, so the skills still work outside a clone. `design-atlas` reads a local clone or its bundled catalog, and `design-atlas-ui` carries its own references and `DESIGN.md` validator.
 
-## design-atlas (2.6.0)
+## design-atlas (3.0.0)
 
 Finds sources, then studies real examples.
 
@@ -56,6 +56,48 @@ Turns a direction into UI, or reviews one.
 - Writes or updates one `DESIGN.md` per project and validates it with the bundled `validate-design-md.mjs` before writing components.
 - Builds with the project's tokens only, then verifies with rendered evidence: test widths, every shipped theme, keyboard order and measured contrast.
 - Reviews in What, Why and Fix, ranked Blocking, Important and Polish. A review edits nothing until the user asks for fixes.
+
+## Skills that pair well with Design Atlas
+
+These are external skills, not part of the atlas. They install with the `skills` CLI (`npx skills add <owner/repo> --skill <name>`) and run in Claude Code, Codex, Cursor and others. The atlas finds references; these skills turn a direction into code or audit it. Links point to the source so you install the real thing.
+
+### Anti-slop and design review
+
+| Skill | What it does | Install / link |
+|---|---|---|
+| [unslop](https://github.com/heydamir/unslop) | Audits slop tells (purple gradients, glows, emoji labels, shouty copy, uneven spacing), sets a product-specific direction, then fixes in passes: spacing, colour, icons, copy, type, layout, details, visuals, motion. CC BY 4.0. | `npx skills add https://github.com/heydamir/unslop --skill unslop` · [skills.sh](https://www.skills.sh/heydamir/unslop/unslop) |
+| [impeccable](https://github.com/pbakaus/impeccable) | Design vocabulary plus 24 commands: critique, audit, polish, typeset, layout, animate, colorize, harden and more. Apache-2.0. | `npx impeccable install` or `npx skills add pbakaus/impeccable` · [docs](https://impeccable.style/docs) |
+| [frontend-design](https://github.com/anthropics/skills) | Anthropic's skill that forces a deliberate aesthetic direction and avoids generic AI aesthetics. | `npx skills add https://github.com/anthropics/skills --skill frontend-design` · [skills.sh](https://www.skills.sh/anthropics/skills/frontend-design) |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill) | Art direction with reference images, three design dials and a pre-flight checklist for landing pages. | `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"` · [docs](https://www.tasteskill.dev/docs) |
+| [anti-ai-slop-ui](https://github.com/rwcod/anti-ai-slop-ui) | Forces a product-specific direction, tokens and an anti-slop quality gate before UI code is written. | `npx skills add rwcod/anti-ai-slop-ui -g -y` |
+| [anti-ai-slop](https://github.com/muris11/anti-ai-slop) | 17 skills covering UI, layout, copywriting, dashboard, forms, motion and code, with ~180 P0–P6 indicators. | `npx skills add muris11/anti-ai-slop --all -g` |
+| [AntiSlopUI](https://github.com/Vanszs/AntiSlopUI) | Ban filter, positive pattern library and a design-system generator, with an award-grade tier. | `npx skills add Vanszs/AntiSlopUI` |
+| [design-review (Superfuture)](https://github.com/Superfuture/design-review) | Senior design critique ranked blocking, important, polish, with WCAG ratios and tap-target checks. | Claude Code plugin: `/plugin marketplace add Superfuture/design-review` |
+| [design-review (pproenca)](https://github.com/pproenca/dot-skills) | Read-only critique targeting "looks AI-generated / looks like a wireframe", built on Refactoring UI and WCAG. | `npx skills add https://github.com/pproenca/dot-skills --skill design-review` |
+| [design-review (humbleteam)](https://github.com/humbleteam/design-review) | 0–4 ship-readiness score, up to six prioritized issues with Before/After/Why. | `npx skills add https://github.com/humbleteam/design-review --skill design-review` |
+| [ui-polish (cindyeme)](https://github.com/cindyeme/ui-polish) | Audits and polishes UI so it feels clear, calm, trustworthy and premium. | `npx skills add cindyeme/ui-polish` |
+| [no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) | Guardrail against glassmorphism, gradient abuse, fake dashboards and vague SaaS copy. | Clone and copy to `~/.claude/skills/` |
+
+### Design direction and build
+
+| Skill | What it does | Install / link |
+|---|---|---|
+| [extract-taste (ibelick)](https://github.com/ibelick/skills) | Turns a site, image or video into a canvas of its taste: palette, fonts, type, key elements, rebuilt in real code. | `npx skills add ibelick/skills` (pick `extract-taste`) |
+| [UI Skills (ibelick)](https://github.com/ibelick/ui-skills) | 306 design-engineering skills with a CLI, MCP server and a router skill. | `npx skills add ibelick/skills` · `npx ui-skills start` · MCP: `https://www.ui-skills.com/mcp` |
+| [create-design-md (ibelick)](https://github.com/ibelick/skills) | Documents an existing product's tokens and conventions into `DESIGN.md` from repo evidence. | `npx skills add ibelick/skills` (pick `create-design-md`) |
+| [design-md (Google Labs)](https://github.com/google-labs-code/stitch-skills) | Reads a Google Stitch project and writes a semantic `DESIGN.md` as source of truth. | `npx skills add google-labs-code/stitch-skills --skill design-md --global` |
+| [shadcn](https://github.com/shadcn-ui/ui) | Reads `components.json`, runs `shadcn info`, enforces composition rules. | `pnpm dlx skills add shadcn/ui` or `npx skills@latest add shadcn-ui/ui --skill shadcn` · [docs](https://ui.shadcn.com/docs/skills) |
+| [Vercel agent skills](https://github.com/vercel-labs/agent-skills) | Web design guidelines, React best practices, composition patterns, view transitions. | `npx skills add vercel-labs/agent-skills` · [docs](https://vercel.com/docs/agent-resources/skills) |
+| [emil-design-eng](https://github.com/emilkowalski/skills) | Motion and detail craft: press feedback, tooltip delays, easing and duration rules. | `npx skills add emilkowalski/skills --skill emil-design-eng` |
+| [web-design-guidelines (Vercel)](https://github.com/vercel-labs/agent-skills) | Audits UI code against 100+ Web Interface Guidelines rules. | `npx skills add vercel-labs/agent-skills --skill web-design-guidelines` |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Searchable catalog of styles, palettes, fonts and UX rules that generates a design system. | `npx ui-ux-pro-max-cli init --ai universal` |
+| [interface-design](https://github.com/Dammyjay93/interface-design) | Coherent product and dashboard visual language that remembers decisions across sessions. | `npx skills@latest add Dammyjay93/interface-design --skill interface-design` |
+
+### Where to browse more
+
+- [skills.sh](https://skills.sh/) — Vercel's directory of agent skills, install counts and source links.
+- [uiskills.design/skills](https://uiskills.design/skills) — 677 design skills sorted by installs, each with a source link.
+- [awesomeclaude.ai](https://awesomeclaude.ai/) — Claude Code plugin and skill listings.
 
 ## What they will not do
 

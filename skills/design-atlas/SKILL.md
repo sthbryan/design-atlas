@@ -3,7 +3,7 @@ name: design-atlas
 description: Studies real designs and exported DESIGN.md styles in the Design Atlas and turns three to five of them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use.
 license: MIT
 metadata:
-  version: "2.9.2"
+  version: "3.0.0"
 ---
 
 # Design Atlas
@@ -217,6 +217,19 @@ This section applies only to code, assets or fonts the user will paste into a pr
 5. Commit on a branch, open a PR, merge by squash. The build regenerates all derived files; never edit `sites.json` or `llms.txt` by hand.
 
 Scraping: `scripts/check-urls.mjs` fetches each site's URL with a HEAD/GET and records live/blocked/moved/dead status. Moved URLs get their `url:` field updated to the final URL; dead sites get `status: broken`.
+
+## Anti-slop principles
+
+When a reference or a build looks AI-generated, apply these before shipping. They come from the companion skills (unslop, impeccable, taste-skill, frontend-design); see the atlas agent-skills topic for the full list.
+
+- **Audit first.** List every slop sign with where it lives before editing. If the screen is already good, say so and suggest small refinements.
+- **Set a direction from the product.** Five lines: product, character, world, moments, signature. Ban words like clean, modern, sleek, minimal, premium; they describe every template. Wait for confirmation before editing.
+- **Quiet chrome, one bright element.** Navigation, buttons and text use tinted neutrals and one accent. Put richness into one or two content moments (a rendered object, a chart, an image from the product's world), not the chrome.
+- **Fix in passes, in order.** Spacing, colour, icons, copy, type, layout, details, visuals, motion. Apply each pass across the whole screen before moving on.
+- **Give values, not adjectives.** Exact curves, durations, scales, bans and contrast ratios that an agent can apply and a reviewer can check.
+- **Report in a terse format.** `file:line` findings, severity tiers (blocking, important, polish), a ship verdict. Read-only audit first; edits only after approval.
+- **Save decisions.** Write the chosen tokens and rules to a file the next session reads (DESIGN.md, system.md) so the agent does not re-decide them.
+- **Measure, fix, re-measure.** Use rendered evidence (test widths, themes, keyboard order, measured contrast) instead of trusting a screenshot reading.
 
 ## Companion skills
 
