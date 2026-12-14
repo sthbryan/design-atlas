@@ -85,6 +85,8 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [BRRRANDING](../sites/brrranding.md) — Human curated identity projects with filters for industry, colour, typography, medium and year, linked to original case studies.
 - [Bruno Simon](../sites/bruno-simon.md) — A playable 3D portfolio that turns project discovery into driving through a stylized low-poly world.
 - [Bruno Tome](../sites/bruno-tome.md) — A brutalist site with decorative typography, hover animation and a raw, editorial feel.
+- [Brutal Web](../sites/brutalweb.md) — A curated gallery of neo-brutalist websites with raw concrete aesthetics and functional design.
+- [Brutalist Garden](../sites/brutalist-garden.md) — A curated gallery of brutalist website inspiration with utilitarian simplicity and raw aesthetics.
 - [Brutalist Websites](../sites/brutalist-websites.md) — Gallery of brutalist sites, with the style defined up front as a reaction against comfortable, polished web design.
 - [Built by Designers](../sites/built-by-designers.md) — Curated list of shipped creative products, filterable by category and linked from project details to their live sites.
 - [Bungie](../sites/bungie.md) — A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.

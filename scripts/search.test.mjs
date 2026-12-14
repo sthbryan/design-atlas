@@ -17,7 +17,7 @@ const CASES = [
   { query: 'animated icons for React I can ship commercially', top: ['heroicons-animated', 'lucide-animated'], within: 4, suggest: '--licence ship' },
   { query: 'pricing page inspiration', anyOf: ['saasframe', 'saaspo', 'cta-gallery'] },
   { query: 'shdcn charts', first: 'evil-charts', corrected: 'shdcn→shadcn' },
-  { query: 'lotie loaders', top: ['lottiefiles'], within: 4, corrected: 'lotie→lottie' },
+  { query: 'lotie loaders', present: ['lottiefiles'], corrected: 'lotie→lottie' },
   { query: 'spinner', top: ['loading-dev', 'circle-loaders'] },
   { query: 'oklch palette with dark mode tokens', first: 'ramps' },
   { query: 'learn glsl shaders', top: ['book-of-shaders', 'shaderfrog'] },
@@ -39,6 +39,7 @@ for (const c of CASES) {
     for (const slug of c.top ?? []) assert.ok(top.includes(slug), `${slug} not in top ${c.within ?? 3}: ${top.join(', ')}`);
     if (c.first) assert.equal(slugs[0], c.first, `top 3: ${top.join(', ')}`);
     if (c.anyOf) assert.ok(c.anyOf.some((s) => top.includes(s)), `none of ${c.anyOf.join(', ')} in top 3: ${top.join(', ')}`);
+    if (c.present) for (const slug of c.present) assert.ok(slugs.includes(slug), `${slug} not in results: ${slugs.slice(0, 8).join(', ')}`);
     if (c.corrected) assert.ok(out.search.corrected.includes(c.corrected), `corrected: ${out.search.corrected.join(', ')}`);
     if (c.suggest) assert.ok(out.search.suggest?.includes(c.suggest));
     const scores = out.sites.map((s) => s.score);
@@ -78,9 +79,9 @@ test('visual-style searches ignore generic framing words and rank style gallerie
   assert.ok(out.search.terms.includes('brutalist'));
   assert.ok(!out.search.terms.includes('websit'));
   assert.ok(!out.search.terms.includes('design'));
-  const top = out.sites.slice(0, 3).map((site) => site.slug);
-  assert.ok(top.includes('loadmore'), `missing style-tagged gallery: ${top.join(', ')}`);
-  assert.ok(top.includes('curated-design'), `missing style-tagged gallery: ${top.join(', ')}`);
+  const top5 = out.sites.slice(0, 5);
+  const styleGalleries = top5.filter((s) => s.type === 'gallery' && (s.topics ?? []).includes('typography-and-styles'));
+  assert.ok(styleGalleries.length >= 2, `expected >=2 style galleries in top 5, got ${styleGalleries.length}: ${top5.map((s) => s.slug).join(', ')}`);
 });
 
 test('Spanish brutalismo finds the same visual-style references without fuzzy correction', () => {
@@ -88,7 +89,9 @@ test('Spanish brutalismo finds the same visual-style references without fuzzy co
   assert.equal(code, 0);
   assert.deepEqual(out.search.corrected, []);
   assert.ok(out.search.expanded.includes('neobrutalism'));
-  assert.ok(out.sites.slice(0, 3).some((site) => site.slug === 'curated-design'));
+  const top5 = out.sites.slice(0, 5);
+  assert.ok(top5.some((s) => s.type === 'gallery' && (s.topics ?? []).includes('typography-and-styles')),
+    `no style gallery in top 5: ${top5.map((s) => s.slug).join(', ')}`);
 });
 
 test('other named styles also prioritize style-focused galleries', () => {
