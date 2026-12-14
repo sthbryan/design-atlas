@@ -56,6 +56,8 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Boring Notch (broken)](../sites/boringnotch.md) — Free Mac app that turns the MacBook notch into a hover panel for music, calendar, battery and a drag-and-drop file shelf.
 - [Bricks](../sites/bricks.md) — WordPress visual builder whose pitch is the design system underneath the canvas — classes, variables, palettes and theme styles, with breakpoints on the canvas.
 - [Bruno Tome](../sites/bruno-tome.md) — A brutalist site with decorative typography, hover animation and a raw, editorial feel.
+- [Brutal Web](../sites/brutalweb.md) — A curated gallery of neo-brutalist websites with raw concrete aesthetics and functional design.
+- [Brutalist Garden](../sites/brutalist-garden.md) — A curated gallery of brutalist website inspiration with utilitarian simplicity and raw aesthetics.
 - [Bungie](../sites/bungie.md) — A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
 - [Cameron's World](../sites/cameronsworld.md) — A web-collage of archived GeoCities GIFs and text with a fake Catscape Navigator browser and under-construction homes.
 - [Cardinal](../sites/cardinal.md) — Revenue-AI landing page with a warm graph-paper grid, hand-drawn annotations and small illustrated metric cards.
