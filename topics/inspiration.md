@@ -111,6 +111,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Cue](../sites/cue-design.md) — Hand-picked web interaction and UI component references with motion demos and prompts for recreating them.
 - [Curated](../sites/curated-design.md) — Live-site gallery filtered by industry and style, with a separate section library for comparing page blocks.
 - [Curations Supply](../sites/curations-supply.md) — Panda Network's directory of about 290 curated galleries, type, colour, UX and component sites, each with a logo, screenshot and one-line summary.
+- [Cyberpunk 2077](../sites/cyberpunk-2077.md) — The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.
 - [Daniel White](../sites/daniel-white.md) — A portfolio presented as an illustrated book, with warm paper tones, editorial serif typography and chapter-like project navigation.
 - [Dark Design](../sites/dark-design.md) — Browse a large gallery of dark-themed websites with category filters, new or popular sorting, and direct links to live examples.
 - [Dark Mode Design](../sites/dark-mode-design.md) — About 380 dark-by-default websites, hand-picked since 2020; plain paginated grid, no filters.
@@ -140,6 +141,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [DIA Studio](../sites/dia-studio.md) — A design studio archive with a dense monochrome work mosaic, compact filters and individual project overlays.
 - [Dribbble](../sites/dribbble.md) — Huge shot-sharing community and designer marketplace for fast visual and motion exploration; mostly concepts, no agent access.
 - [Droppy Code](../sites/droppy-code.md) — A native Mac coding-agent app presented through detailed interface walkthroughs and a Liquid Glass visual system.
+- [Dune: Spice Wars](../sites/dune-spice-wars.md) — A strategy game site with a sci-fi theme, scrollytelling and large fonts on a dark base.
 - [Duolingo Art Style](../sites/duolingo-art-style.md) — Duolingo’s illustrated guide to readable vector shapes, expressive characters, negative space and playful visual storytelling.
 - [Edinburgh College of Art Graduate Show 2025](../sites/eca-graduate-show-2025.md) — Edinburgh's cross-school 2025 graduate archive, searchable by discipline and theme, with student portfolios and curated collections.
 - [EISAKA DESIGN](../sites/eisaka-design.md) — Riga designer portfolio with spacious project cards for visual identity, packaging and print work.
@@ -148,6 +150,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Experimental Jetset](../sites/experimental-jetset.md) — Amsterdam graphic design studio archive with category filters, alphabetical and chronological sorting, and image-led project records.
 - [Eyecandy](../sites/eyecannndy.md) — Browse named visual techniques through short explanations and example clips, useful for motion and art-direction references.
 - [Fantastical](../sites/fantastical.md) — Calendar app whose page stacks natural-language input, calendar sets and platform bands under press quotes from named reviewers.
+- [Feastables](../sites/feastables.md) — MrBeast's snack brand uses neo-brutalism with bold chunky buttons and sticker-like graphics for a high-energy, tactile feel.
 - [Firefly Builds](../sites/firefly-builds.md) — A personal developer portfolio with a command-palette prompt, a pull-cord motif and separate serious and playful projects.
 - [Firewatch](../sites/firewatch.md) — A launching-soon game page that uses a forest parallax effect, minimal layout and a newsletter signup to build anticipation.
 - [Flit](../sites/flit.md) — A polished macOS dictation product site with detailed interaction demos, feature explanations and a published voice-input workflow for coding agents.
@@ -245,6 +248,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Memorables](../sites/memorables.md) — Curated archive of web, interface, motion, 3D, branding and typography work, searchable by tool, style and colour, with an MCP for Pro.
 - [mesh3d](../sites/mesh3d.md) — A hand-picked gallery of interactive Three.js and WebGL sites, with separate experiment and maker directories.
 - [Messenger](../sites/messenger.md) — A browser game's illustrated tiny-planet title screen, with a single contrasting entry action and an immersive 3D scene.
+- [Metro Exodus](../sites/metro-exodus.md) — A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.
 - [Microsoft Flight Simulator](../sites/microsoft-flight-simulator.md) — A majestic, cinematic launch site with a full-bleed header video, large navigation and a dark, premium tone built around flight.
 - [Minimal Gallery](../sites/minimal-gallery.md) — Minimalist sites and templates collected since 2013, filterable by type and platform.
 - [Minimalny](../sites/minimalny.md) — A minimal web design archive with category filters, search and compact records for each featured designer or studio.
@@ -412,6 +416,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Wedoflow](../sites/wedoflow.md) — Marketplace of 216 Webflow templates at $39 to $169 each, sold through an all-access pass, with category labels on every preview.
 - [What Ships](../sites/what-ships.md) — About 2,220 startup launch videos from X, with llms.txt, an OpenAPI description and a JSON index.
 - [Wonderlist](../sites/wonderlist.md) — 127 paid website designs in three fixed-price packages, sold as Figma files with 1,137 pages across SaaS, agency, portfolio and industry briefs.
+- [Wuchang: Fallen Feathers](../sites/wuchang-fallen-feathers.md) — An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.
 - [wwwtf.site](../sites/wwwtf.md) — A young gallery of 25 weird, WebGL-heavy experimental websites from the curator of Sections.wtf.
 - [Xnapper](../sites/xnapper.md) — A screenshot app whose homepage demonstrates framing, backgrounds, ratios and redaction in its own editor UI.
 - [Yalqen](../sites/yalqen.md) — A macOS developer-browser site with sky-blue editorial type and interactive demonstrations of its keyboard-first interface.
