@@ -1,55 +1,58 @@
 ---
 title: Utopia Tokyo
-description: A mask-themed cyberpunk experience with a red editorial grid, a safety choice and an interactive character builder.
+description: A Tokyo-based studio site with neo-brutalist styling, bold typography and a dark, atmospheric base.
 url: https://utopiatokyo.com/
 type: website
-formats: interactive 3D experience · mask collection · character builder
-topics: [inspiration, 3d-and-shaders, motion]
+formats: studio site · neo-brutalist · dark base
+topics: [landing-pages, inspiration, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
-licence: Free to browse and use in the browser. No reuse licence for the design, code or mask artwork was stated; treat it as look-only.
+licence: The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.
 licence_class: not-stated
-reviewed: 2026-09-30
+reviewed: 2026-12-14
 status: active
-related: [active-theory, lusion]
+related: [basement-studio, tinloof, brutalist-websites]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [3d-and-shaders](../topics/3d-and-shaders.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+
+
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Utopia Tokyo
 
 ## What it is
 
-Utopia Tokyo is an interactive story about traditional Japanese masks in a surveilled, futuristic city. The home page combines a mask showcase, a short setting description and a character builder with six adjustable attributes.
+Utopia Tokyo is a Tokyo-based studio site. It uses neo-brutalist styling, bold typography and a dark, atmospheric base. It is a useful example of a studio that mixes brutalism with mood.
 
 ## When to open it
 
-Open it when you are shaping a bold editorial landing page, a story-led 3D experience, or a character-customization flow that needs to feel part of the world.
+Open it for a studio or creative site that wants to feel bold and atmospheric. It is a good reference for brutalism on a dark base.
 
 ## Most useful
 
-- **Safety choice**: an opening notice explains the high-contrast effects and fast transitions, then offers Safe Mode before the experience begins.
-- **Hero grid**: saturated red fills a heavy black grid. An oversized outlined wordmark spans the top, while a three-part headline, mask carousel and compact story copy occupy separate ruled panels below it.
-- **Mask collection**: a later section can present the masks as a grid or list, then gives each one a clear visual identity within the larger fictional setting.
-- **Character builder**: six paired Japanese and English stats use sliders, a total and a mask preview to make customization legible as both game UI and art direction.
-- **Supporting frame**: coordinates, version labels, monospace microcopy and corner-cut panel edges keep the interface inside the same sci-fi visual language.
+- **Bold typography.** Oversized type that carries the page.
+- **Dark base.** A deep palette that adds mood.
+- **Brutalist styling.** Thick borders and raw structure.
+- **Atmospheric feel.** The site reads as a place, not a page.
 
 ## Using it with agents
 
-No agent interface or `llms.txt` was found; `/llms.txt` returned a designed not-found page. The browser exposes the page's headings, text, mask names and builder controls, so an agent can inspect the structure as well as the live visuals.
+No published agent channel was found. Share the live page and ask an agent to describe the relationship between the type, the dark base and the brutalist structure. Use the page as a visual reference; its design and branding are not licensed for reuse.
 
 ## Watch out for
 
-- The site warns that high-contrast visuals and rapid transitions may trigger photosensitive seizures; it offers Safe Mode at entry. Keep this kind of choice visible before effects begin.
-- The experience uses large visual panels and small technical labels. Check text size and keyboard access in the exact flow you are building.
-- No reuse licence for the site or mask artwork was stated. Treat it as a visual reference only.
+- Dark bases need contrast checks on text.
+- Brutalism on dark can feel heavy; balance with space.
+- The studio's design and assets are protected; treat them as look-only.
 
 ## Reusable ideas
 
-- Put a clear safety choice before a visually intense experience and make the reduced-effects route easy to find.
-- Use one consistent grid to connect the identity, story, image carousel and controls.
-- Pair each fictional or technical label with plain-language context so the visual world remains understandable.
+- Use bold type on a dark base for mood.
+- Combine brutalist structure with atmosphere.
+- Commit to a deep palette for immersion.
+- Let the site feel like a place.
 
 ## Related
 
-[Active Theory](active-theory.md), [Lusion](lusion.md)
+[Basement Studio](basement-studio.md), [Tinloof](tinloof.md), [Brutalist Websites](brutalist-websites.md)
