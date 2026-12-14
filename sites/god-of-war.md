@@ -1,7 +1,7 @@
 ---
 title: God of War
 description: A cinematic game site with a dark, atmospheric base, large-scale imagery and a strong typographic hierarchy.
-url: https://godofwar.playstation.com/
+url: https://www.playstation.com/es-sv/god-of-war/
 type: website
 formats: video game launch page · cinematic · dark atmospheric
 topics: [landing-pages, inspiration, motion, typography-and-styles]

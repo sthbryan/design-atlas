@@ -11,7 +11,7 @@ pricing: paid
 licence: Commercial product with lifetime access listed at $239 one-time or $192 a year at review. A reuse licence for the copied inspiration was not verified, and a copy action is not a licence grant.
 licence_class: proprietary-paid
 reviewed: 2026-12-07
-status: active
+status: broken
 related: [footer-design, sectionmaster, unsection]
 ---
 [← Atlas](../site/home.md) · Topics: [footers](../topics/footers.md), [landing-pages](../topics/landing-pages.md)

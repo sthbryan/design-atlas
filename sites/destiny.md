@@ -1,7 +1,7 @@
 ---
 title: Destiny
 description: Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.
-url: https://destinythegame.com/
+url: https://www.bungie.net/7/en/Destiny
 type: website
 formats: video game launch page · immersive dark theme · world imagery
 topics: [landing-pages, inspiration, motion, typography-and-styles]

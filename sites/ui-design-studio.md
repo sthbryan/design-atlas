@@ -1,7 +1,7 @@
 ---
 title: ui-design.studio
 description: A free interface gallery with credited shots, designer pages and tags for patterns such as settings, forms and navigation.
-url: https://www.ui-design.studio/
+url: https://sampler.design/
 type: gallery
 formats: interface gallery · designer profiles · visual tags and search
 topics: [inspiration, ux-patterns]
