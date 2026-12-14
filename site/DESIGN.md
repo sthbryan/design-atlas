@@ -3,17 +3,17 @@ version: alpha
 name: Design Atlas
 description: Visual identity for the Design Atlas website, a reference wiki of reviewed design sites that designers, developers and coding agents scan, filter and read.
 colors:
-  bg: "#F8F7F2"
-  surface: "#F1EFE7"
-  surface-raised: "#FFFDF9"
-  border: "#DFDBCE"
-  border-control: "#837752"
-  text: "#2A2618"
-  text-muted: "#625C4A"
-  accent: "#7E5E14"
-  accent-strong: "#61470D"
-  accent-soft: "#F3E7C6"
-  focus: "#2A2618"
+  bg: "#FFFFFF"
+  surface: "#F5F6F9"
+  surface-raised: "#FFFFFF"
+  border: "#E1E4EB"
+  border-control: "#777F91"
+  text: "#13151D"
+  text-muted: "#565E70"
+  accent: "#B33820"
+  accent-strong: "#922810"
+  accent-soft: "#FFE8DF"
+  focus: "#13151D"
   success: "#2C6A3C"
   success-soft: "#E1F1E3"
   warning: "#8A4A00"
@@ -23,10 +23,10 @@ colors:
 typography:
   display:
     fontFamily: "ui-sans-serif, system-ui, -apple-system, sans-serif"
-    fontSize: 49px
+    fontSize: 76px
     fontWeight: 600
     lineHeight: 1.08
-    letterSpacing: -0.02em
+    letterSpacing: -0.055em
   heading-1:
     fontFamily: "ui-sans-serif, system-ui, -apple-system, sans-serif"
     fontSize: 31px
@@ -203,34 +203,34 @@ The identity of the Design Atlas website, a VitePress theme in `site/.vitepress/
 
 - Surface: reading, with product density on the lists.
 - Audience and job: designers, developers and coding agents picking a reviewed reference and checking its licence and agent channels first, on desktop or phone.
-- Subject world: a gilded gazetteer: ruled index columns, mono metadata, survey ticks, umber ink and brass.
+- Subject world: a contemporary reference library with orbital line drawings, compact indexes and generous reading margins.
 - Signature element: the gazetteer row. Name and description, then four slots in a fixed order: verdict, licence class, agent channels, reviewed date. A header labels the columns when they fit; a legend explains the licence badges.
-- Home cover: a hero band with the title, the lede and the two ways in, a figures strip counting the catalog (references, hubs, shippable licences, latest review), the five most recent gazetteer rows, and the hubs as a numbered contents page.
-- Share identity: the gazetteer mark is a light/dark SVG favicon; the 1200 × 630 PNG social card repeats the same seal, umber paper, gold ink, brass rule, contour lines and grotesque type, so the favicon and the card read as one identity.
+- Home cover: a hero band with the title, the lede and the two ways in, a figures strip counting the catalog (references, hubs, shippable licences, latest review), four featured topics, five recent reviews and an agent installation shortcut.
+- The orbital favicon repeats the cover geometry. The existing social image retains the previous identity.
 - Will not: screenshot card grids, a gradient hero, a purple accent, colour-only licence signals, animated lists.
 
 ## Colors
 
-Two themes, no switch: the site follows the system preference automatically. Light is bone paper, umber ink and brass for links and marks. Dark is the same identity in umber and gold: #1A140E grounds, #F8F7F2 text and #EDD9A8 for links and marks, so the social card and the dark site read as one identity. Neutrals stay warm in both themes (C3); the accent is brass at hue 78 in light and gold in dark. Charts, badges and code blocks all come from these tokens.
+White and graphite surfaces use burnt orange links in light mode and coral in dark mode. Start with the system preference and offer a theme switch.
 
 | Token | Light | Dark | OKLCH (light) | Job | Pairs (measured) |
 |---|---|---|---|---|---|
-| bg | #F8F7F2 | #1A140E | 0.976 0.007 97 | Page |  |
-| surface | #F1EFE7 | #241B12 | 0.951 0.011 95 | Sidebar, legend, facts panel, table header, code |  |
-| surface-raised | #FFFDF9 | #2E2115 | 0.994 0.006 85 | Topic cards, search field, buttons |  |
-| border | #DFDBCE | #3B2E22 | 0.891 0.018 93 | Row rules and card edges; decorative, below 3:1 on purpose |  |
-| border-control | #837752 | #837752 | 0.571 0.055 92 | Edges of the search field and buttons | ui on bg 4.14:1 / 4.11:1; ui on surface 3.86:1 / 3.81:1; ui on surface-raised 4.37:1 / 3.51:1 |
-| text | #2A2618 | #F8F7F2 | 0.269 0.025 94 | Body, titles, row names | text on bg 14.10:1 / 17.02:1; text on surface 13.13:1 / 15.78:1; text on surface-raised 14.88:1 / 14.56:1; text on accent-soft 12.28:1 / 12.24:1; text on success-soft 12.88:1 / 12.60:1; text on warning-soft 12.72:1 / 12.87:1; text on danger-soft 12.55:1 / 14.06:1 |
-| text-muted | #625C4A | #CFC7B8 | 0.475 0.029 92 | Descriptions, metadata, look-only badge | text on bg 6.22:1 / 10.88:1; text on surface 5.79:1 / 10.09:1; text on surface-raised 6.56:1 / 9.31:1 |
-| accent | #7E5E14 | #EDD9A8 | 0.502 0.095 83 | Links, current-page mark, sidebar indicator | text on bg 5.60:1 / 13.12:1; text on surface 5.21:1 / 12.17:1; text on surface-raised 5.91:1 / 11.22:1 |
-| accent-strong | #61470D | #F3E7C6 | 0.416 0.079 82 | Link hover, search-match text | text on bg 8.11:1 / 14.83:1; text on accent-soft 7.06:1 / 10.66:1 |
-| accent-soft | #F3E7C6 | #3B2E22 | 0.929 0.045 90 | Button hover, search-match highlight |  |
-| focus | #2A2618 | #F8F7F2 | 0.269 0.025 94 | Focus ring only | ui on bg 14.10:1 / 17.02:1; ui on surface 13.13:1 / 15.78:1; ui on surface-raised 14.88:1 / 14.56:1 |
-| success | #2C6A3C | #8FD09E | 0.471 0.098 150 | Ship licence badge | text on bg 6.05:1 / 10.16:1; text on success-soft 5.53:1 / 7.52:1 |
+| bg | #FFFFFF | #101115 | 1.000 0.000 90 | Page |  |
+| surface | #F5F6F9 | #17191F | 0.973 0.004 271 | Sidebar, legend, facts panel, table header, code |  |
+| surface-raised | #FFFFFF | #1D2028 | 1.000 0.000 90 | Topic cards, search field, buttons |  |
+| border | #E1E4EB | #2B2E38 | 0.919 0.010 267 | Row rules and card edges; decorative, below 3:1 on purpose |  |
+| border-control | #777F91 | #777F91 | 0.596 0.029 266 | Edges of the search field and buttons | ui on bg 4.02:1 / 4.70:1; ui on surface 3.72:1 / 4.37:1; ui on surface-raised 4.02:1 / 4.06:1 |
+| text | #13151D | #F5F6FA | 0.197 0.016 274 | Body, titles, row names | text on bg 18.22:1 / 17.47:1; text on surface 16.86:1 / 16.27:1; text on surface-raised 18.22:1 / 15.08:1; text on accent-soft 15.49:1 / 12.38:1; text on success-soft 15.52:1 / 12.51:1; text on warning-soft 15.32:1 / 12.78:1; text on danger-soft 15.12:1 / 13.96:1 |
+| text-muted | #565E70 | #A8AFBF | 0.482 0.031 266 | Descriptions, metadata, look-only badge | text on bg 6.50:1 / 8.58:1; text on surface 6.01:1 / 7.99:1; text on surface-raised 6.50:1 / 7.41:1 |
+| accent | #B33820 | #FF9172 | 0.519 0.163 33 | Links, current-page mark, sidebar indicator | text on bg 5.99:1 / 8.58:1; text on surface 5.55:1 / 7.99:1; text on surface-raised 5.99:1 / 7.40:1 |
+| accent-strong | #922810 | #FFB69F | 0.441 0.146 34 | Link hover, search-match text | text on bg 8.29:1 / 11.18:1; text on accent-soft 7.05:1 / 7.93:1 |
+| accent-soft | #FFE8DF | #442820 | 0.947 0.028 43 | Button hover, search-match highlight |  |
+| focus | #13151D | #F5F6FA | 0.197 0.016 274 | Focus ring only | ui on bg 18.22:1 / 17.47:1; ui on surface 16.86:1 / 16.27:1; ui on surface-raised 18.22:1 / 15.08:1 |
+| success | #2C6A3C | #8FD09E | 0.471 0.098 150 | Ship licence badge | text on bg 6.49:1 / 10.50:1; text on success-soft 5.53:1 / 7.52:1 |
 | success-soft | #E1F1E3 | #1E3324 | 0.942 0.025 149 | Ship badge fill |  |
-| warning | #8A4A00 | #E8B26A | 0.477 0.113 59 | Conditional licence, stale status | text on bg 6.40:1 / 9.57:1; text on warning-soft 5.77:1 / 7.24:1 |
+| warning | #8A4A00 | #E8B26A | 0.477 0.113 59 | Conditional licence, stale status | text on bg 6.86:1 / 9.89:1; text on warning-soft 5.77:1 / 7.24:1 |
 | warning-soft | #F8EACF | #3A2A14 | 0.941 0.039 84 | Conditional and stale badge fill, warning callout |  |
-| danger | #A93236 | #F09A9E | 0.498 0.155 23 | Broken status | text on bg 6.12:1 / 8.54:1; text on danger-soft 5.45:1 / 7.05:1 |
+| danger | #A93236 | #F09A9E | 0.498 0.155 23 | Broken status | text on bg 6.57:1 / 8.82:1; text on danger-soft 5.45:1 / 7.05:1 |
 | danger-soft | #FBE5E4 | #3B1E20 | 0.939 0.024 21 | Broken badge fill, danger callout |  |
 
 ## Typography
@@ -240,7 +240,7 @@ Two themes, no switch: the site follows the system preference automatically. Lig
 
 | Role | Size | Weight | Line height | Tracking | Use |
 |---|---|---|---|---|---|
-| display | 31 to 49px, `clamp(1.9375rem, 1.2rem + 2.6vw, 3.0625rem)` | 600 | 1.08 | -0.02em | Home title |
+| display | 44 to 76px, `clamp(2.75rem, 6vw, 4.75rem)` | 600 | 1.08 | -0.055em | Home title with a regular italic Georgia second line in accent |
 | heading-1 | 31px | 600 | 1.15 | 0em | Page titles |
 | heading-2 | 25px | 600 | 1.2 | 0em | Sections |
 | heading-3 | 20px | 600 | 1.25 | 0em | Nav title and card titles |
@@ -253,7 +253,7 @@ Two themes, no switch: the site follows the system preference automatically. Lig
 
 - Scale: 4 to 48px (L1); gaps between groups at least twice the gaps inside one.
 - Frame: VitePress nav, sidebar and content. Prose at `max-width: 68ch` (T5); rows and legends span the content width.
-- Home: a hero band with the title, lede and the two ways in, a figures strip derived from the catalog, the five latest rows, task-based topic links, the hubs as a numbered contents list, and installation commands for compatible agents and Claude Code; the README has its own `/readme` route and the skills have `/skills`. Topics index: cards in `repeat(auto-fill, minmax(16rem, 1fr))`. Site index: labelled search field, live count, legend and rows, with 50 initially shown and more revealed on demand. Hubs: "All sources" as rows, no table of contents; hubs with more than 50 sources use the same live filter and groups of 50 as the site index. Site pages: the seven sections beside a 280px facts rail.
+- Home: a hero band with the title, lede and the two ways in, a figures strip derived from the catalog, four featured topics, five latest rows and a single install command with a link to all setup options; the README has its own `/readme` route and the skills have `/skills`. Topics index: cards in `repeat(auto-fill, minmax(min(100%, 16rem), 1fr))`. Site index: labelled search field, live count, legend and rows, with 50 initially shown and more revealed on demand. Hubs: "All sources" as rows, no table of contents; hubs with more than 50 sources use the same live filter and groups of 50 as the site index. Site pages: the seven sections beside a 280px facts rail.
 - Density: rows at least 48px with 12px padding; buttons 32px, 44px on coarse pointers (L2); search field 40px.
 
 ## Elevation and depth
@@ -269,23 +269,23 @@ Two themes, no switch: the site follows the system preference automatically. Lig
 | Component | Tokens | States |
 |---|---|---|
 | Link | `link`, underline offset 0.15em | `link-hover`; focus ring; external links open in a new tab, no icon |
-| Nav | `nav`; title in heading-3; Topics, Sites, DESIGN.md; GitHub icon; local search | Current: 2px `{colors.accent}` bar under the label; hover underline |
-| Sidebar | `{colors.surface}` | Current: accent indicator; one named disclosure per group with `aria-expanded` |
+| Nav | `nav`; title in heading-3; Topics, Sites, Skills, DESIGN.md; GitHub icon, appearance switch and local search | Current: 2px `{colors.accent}` bar under the label; hover underline |
+| Sidebar | `{colors.surface}` | Current: accent indicator inside the highlighted row; one named disclosure per group with `aria-expanded` |
 | Search field | `search-field`, `border-control` edge, magnifier, visible label | Filters live; Clear with a value; query in `?q=`; empty state names the query and offers to clear |
 | Result count | body-sm, `role="status"`, under the field | "Showing N of M sites" or "Showing N of M matches" |
 | Button | `button`, `border-control` edge | `button-hover`; press `--scale-press` |
-| Home paths | `bg`, `border`, `accent`, `text-muted`; two columns above 36rem | Whole links; hover uses `surface`; one column below 36rem |
-| Home guide | `border`, `accent`, `text-muted`; rule-separated rows | Task links lead to topic hubs |
+| Home paths | Accent primary and outlined secondary links, 48px high | Wrap on narrow screens |
+| Footer | Compact navigation below one rule | Guide, contribution and data links replace sequential paging |
 | Cover figures | `border`, `text-muted`; a `dl` between two rules, two columns below 52rem and four above | Values derived from the catalog, never typed |
-| Home hero | `surface`, `accent`; rings in `border-control` at 50%, faded before the links; station hidden under 64rem | Title, lede and two ways in on a tinted band; the only filled surface on the page |
-| Hub band | `surface`, `accent` | Every hub and index opens with its title and scope on the same band; the station mark sits at the right |
+| Home hero | Full width up to 1152px without sidebar, orbital drawing in accent | Drawing centred above the title under 768px at up to 176px high |
+| Hub heading | Title and muted introduction | Plain background |
 | Latest reviews | The same legend, header and gazetteer row as every list | Five most recent pages, newest first |
-| Topic contents | `border`, `text-muted`, mono index numbers, `surface` hover | Ordered as the hubs are numbered, count right-aligned; two columns from 1024px |
+| Featured topics | Four cards using the original topic icons | Two columns on phones and four from 960px |
 | Gazetteer header | `{colors.surface}`, `{colors.text-muted}`, bottom `border`, label type | Visible with fixed columns from 52rem; hidden below |
 | Gazetteer row | `gazetteer-row`, bottom `border`, name in label, muted description, four slots | `gazetteer-row-hover` (M9); stale and broken rows add a badge |
 | Legend | `legend`, above each list | Explains the three licence glyphs |
 | Badge | `badge-ship`, `badge-conditional`, `badge-look-only`, `badge-broken`, glyph plus word | Static; the licence class is screen-reader text |
-| Topic card | `card`, 1px `border`; title, description, site count | One link; hover edge `border-control` |
+| Topic card | `card`, 1px `border`; title, description, site count and a 48px orbital motif | One link; hover edge `border-control` |
 | Site facts | `{colors.surface}`, `{rounded.md}`; site, type, verdict, licence, agent channels, pricing, reviewed, note | Rail from 1280px, inline under the H1 below; compact label/value rows below 36rem |
 | Code | `code-block`, `code-inline`; syntax colours flattened to `{colors.text}` | VitePress copy button |
 | Steps | `steps` ruled rows with mono numbers; `steps-current` on `{colors.accent-soft}` with `{colors.accent-strong}` number, `next` in italic muted | Static; prototype on `/skills` |
@@ -304,11 +304,13 @@ Two themes, no switch: the site follows the system preference automatically. Lig
 | `--ease-out` | cubic-bezier(0.23, 1, 0.32, 1) | Button press |
 | `--dur-press` | 120ms | Button press |
 | `--scale-press` | 0.97 | Button press |
-| `--dur-hover` | 150ms | Link, nav, button and card colour |
+| `--dur-sidebar` | 200ms | Sidebar selection slides with `--ease-out` unless reduced motion is enabled |
+| `--dur-hover` | 150ms | Link, nav, button and card colour, plus page crossfade |
 | `--dur-row-out` | 100ms | Row highlight fade-out; it appears at 0ms |
 
-- No orchestrated moment (M5); filtering and search results are instant (M8, M14).
-- Reduced motion: the press scale runs only under `no-preference`; colour changes stay (M11).
+- The cover ellipses turn through 180 degrees over 24s with a pause control and a static reduced-motion version; filtering and search results are instant (M8, M14).
+- Page navigation: crossfade the content over 150ms after loading the route. Navigation controls stay live. Skip the effect under reduced motion or without View Transitions support.
+- Reduced motion: the cover and press scale run only under `no-preference`; colour changes stay (M11).
 
 ## Accessibility
 
@@ -324,14 +326,14 @@ Two themes, no switch: the site follows the system preference automatically. Lig
 | Breakpoint | What changes |
 |---|---|
 | Row container under 36rem | Slots wrap under the description, keys shown |
-| Viewport under 36rem | Home paths stack; site facts use compact label/value rows |
+| Viewport under 36rem | Home paths wrap; site facts use compact label/value rows |
 | Viewport under 52rem | Cover figures take two columns |
 | Viewport 52rem | Cover figures take four columns |
 | Row container 36rem | Slots stack in a right-hand column |
 | Row container 52rem | Header appears; slots take fixed columns (7, 8.5, 9, 6.5rem); keys become screen-reader text |
 | Viewport under 768px | Nav links move behind the menu button |
-| Viewport 960px | Sidebar stays open |
-| Viewport 1024px | Topic contents take two columns |
+| Viewport 960px | Sidebar stays open on interior pages |
+| Viewport 960px | Featured topics take four columns |
 | Viewport 1280px | Facts rail appears; below it the facts sit under the H1 |
 
 Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page scroll at 320px.
@@ -344,7 +346,7 @@ Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page sc
 - Do: write dates as `YYYY-MM-DD` and "at review" next to counts.
 - Do: derive the cover figures and every count on a page from the catalog; a typed number goes stale.
 - Don't: show screenshots, logos or favicons of reviewed sites, or put site lists in cards.
-- Don't: use `accent` beyond links, the current-page mark and the sidebar indicator.
+- Don't: use `accent` beyond the home title, orbital illustration, links, the current-page mark and the sidebar indicator.
 - Don't: add shadows, gradients or blur, or animate lists and rows.
 - Don't: use weights other than 400 and 600, or em dashes in UI copy (T11).
 
@@ -352,8 +354,9 @@ Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page sc
 
 | Row | Project value | Reason |
 |---|---|---|
-| C1 | Ink for the focus ring | A brass ring would read as another link state |
-| C5 | System theme only, no appearance switch | The reader's OS decides light or dark; an in-page toggle would fight that choice |
+| M9 | `--dur-sidebar` moves the shared background and line | Keep the selection continuous across route changes |
+| C1 | Ink for the focus ring | A coral ring would read as another link state |
+| C5 | Theme switch | Keep the reader’s chosen contrast across visits |
 
 ## References
 
@@ -374,7 +377,8 @@ Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page sc
 
 ## Provenance
 
-- Date: 2026-11-11.
+- Date: 2026-12-13.
+- Visual references via Godly on 2026-12-13 at 1280px include [Cofounder](https://cofounder.co/) for off-centre illustration and [Gumloop](https://www.gumloop.com/) for paired actions. Only layout ideas were used.
 - Read: `site/.vitepress/`, the design-atlas-ui references and the five atlas pages above.
 - Measured: contrast ratios and OKLCH values, computed from the hex values by the check.
 - Inferred: none; layout values are read from `style.css` and VitePress, not measured in a browser.
