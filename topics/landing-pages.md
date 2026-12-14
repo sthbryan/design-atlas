@@ -123,7 +123,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Hallmark](../sites/hallmark.md) — MIT anti-slop skill from Together AI: picks the page structure first, then runs 57 slop-test gates.
 - [Halo Waypoint](../sites/halo-waypoint.md) — The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.
 - [Handy](../sites/handy.md) — Open-source speech-to-text app that pastes what you say into the focused field, sold on privacy and a single push-to-talk shortcut.
-- [HAWRAF](../sites/hawraf.md) — A studio site with a brutalist layout, bold typography and an experimental, raw feel.
+- [HAWRAF (broken)](../sites/hawraf.md) — A studio site with a brutalist layout, bold typography and an experimental, raw feel.
 - [HazeOver](../sites/hazeover.md) — Mac utility that dims every window except the active one, with intensity and animation speed as the two design controls.
 - [Hellboy Web of Wyrd](../sites/hellboy-web-of-wyrd.md) — A single-page game launch site that turns Mike Mignola's comic art into the interface, with large areas of negative space and a controlled, occult palette.
 - [HEX Swipe File](../sites/hex-swipe-file.md) — Agency-maintained reference wall of brand, web, motion and product work, filterable by tag and presented in varied image sizes.
@@ -160,7 +160,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Lexington Motion — Atelier Reels](../sites/lexington-motion-atelier.md) — A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
 - [Lightswind](../sites/lightswind.md) — Huge flashy 3D/WebGL and liquid-glass library with its own CLI, MCP server and llms-full.txt.
 - [Locomotive](../sites/locomotive.md) — Montreal studio portfolio pairing an audiovisual hero with a filterable work archive and detailed project pages.
-- [Loewe Brutalist](../sites/loewe-brutalist.md) — A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
+- [Loewe Brutalist (broken)](../sites/loewe-brutalist.md) — A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
 - [Lovable](../sites/lovable.md) — AI app builder landing page with the prompt box as the central call to action, so visitors try the core interaction immediately.
 - [Lovable Prompts](../sites/lovable-prompts.md) — 122 free copy-paste prompts for Lovable, each naming the states the builder skips, with the credit cost of four builds measured and published.
 - [Luma (AI)](../sites/luma-ai.md) — Creative AI product site with a dark, editorial hero, production-focused workflow examples and pricing for multimodal creative agents.

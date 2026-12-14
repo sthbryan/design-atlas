@@ -11,7 +11,7 @@ pricing: free
 licence: The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.
 licence_class: not-stated
 reviewed: 2026-12-14
-status: active
+status: broken
 related: [brutalist-websites, studio-brot, basement-studio]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)

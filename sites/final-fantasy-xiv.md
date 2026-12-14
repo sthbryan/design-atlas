@@ -1,7 +1,7 @@
 ---
 title: Final Fantasy XIV
 description: A fantasy MMO site with a rich, colourful palette, large character art and a dense, information-heavy layout.
-url: https://www.finalfantasyxiv.com/
+url: https://na.finalfantasyxiv.com/
 type: website
 formats: video game launch page · fantasy MMO · dense layout
 topics: [landing-pages, inspiration, motion, typography-and-styles]
