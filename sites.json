@@ -5152,6 +5152,33 @@
       ]
     },
     {
+      "slug": "cyberpunk-2077",
+      "path": "sites/cyberpunk-2077.md",
+      "title": "Cyberpunk 2077",
+      "description": "The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.",
+      "url": "https://cyberpunk.net/",
+      "type": "website",
+      "formats": "video game launch page · neon HUD · glitch effects",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "metro-exodus",
+        "overwatch"
+      ]
+    },
+    {
       "slug": "d3",
       "path": "sites/d3.md",
       "title": "D3",
@@ -6965,6 +6992,33 @@
       ]
     },
     {
+      "slug": "dune-spice-wars",
+      "path": "sites/dune-spice-wars.md",
+      "title": "Dune: Spice Wars",
+      "description": "A strategy game site with a sci-fi theme, scrollytelling and large fonts on a dark base.",
+      "url": "https://dunespicewars.com/",
+      "type": "website",
+      "formats": "video game launch page · scrollytelling · large type",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "cyberpunk-2077",
+        "metro-exodus"
+      ]
+    },
+    {
       "slug": "duolingo-art-style",
       "path": "sites/duolingo-art-style.md",
       "title": "Duolingo Art Style",
@@ -7565,6 +7619,32 @@
       "related": [
         "plausible",
         "posthog"
+      ]
+    },
+    {
+      "slug": "feastables",
+      "path": "sites/feastables.md",
+      "title": "Feastables",
+      "description": "MrBeast's snack brand uses neo-brutalism with bold chunky buttons and sticker-like graphics for a high-energy, tactile feel.",
+      "url": "https://feastables.com/",
+      "type": "website",
+      "formats": "brand marketing site · neo-brutalist · e-commerce",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "gumroad",
+        "basement-studio",
+        "tinloof"
       ]
     },
     {
@@ -14326,6 +14406,33 @@
         "shadercn",
         "orbkit",
         "abstract-by-wannathis"
+      ]
+    },
+    {
+      "slug": "metro-exodus",
+      "path": "sites/metro-exodus.md",
+      "title": "Metro Exodus",
+      "description": "A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.",
+      "url": "https://metrothegame.com/en-gb/",
+      "type": "website",
+      "formats": "video game launch page · dynamic background · section links",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "hellboy-web-of-wyrd",
+        "cyberpunk-2077"
       ]
     },
     {
@@ -25572,6 +25679,33 @@
         "made-in-webflow",
         "best-website-gallery",
         "figma"
+      ]
+    },
+    {
+      "slug": "wuchang-fallen-feathers",
+      "path": "sites/wuchang-fallen-feathers.md",
+      "title": "Wuchang: Fallen Feathers",
+      "description": "An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.",
+      "url": "https://wuchanggame.com/",
+      "type": "website",
+      "formats": "video game launch page · dark theme · card grid",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "cyberpunk-2077",
+        "metro-exodus"
       ]
     },
     {
