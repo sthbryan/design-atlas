@@ -17655,6 +17655,32 @@
       ]
     },
     {
+      "slug": "plnty",
+      "path": "sites/plnty.md",
+      "title": "Plnty",
+      "description": "An app site that uses neo-brutalism with bold colour and chunky components for a playful feel.",
+      "url": "https://plnty.app/",
+      "type": "website",
+      "formats": "app marketing site · neo-brutalist · playful",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "feastables",
+        "roze-bunker",
+        "brutalist-websites"
+      ]
+    },
+    {
       "slug": "plomb-type",
       "path": "sites/plomb-type.md",
       "title": "Plomb Type",
@@ -19159,6 +19185,33 @@
         "brrranding",
         "folios-gallery",
         "awwwards"
+      ]
+    },
+    {
+      "slug": "roze-bunker",
+      "path": "sites/roze-bunker.md",
+      "title": "Roze Bunker",
+      "description": "A Dutch syrup brand uses art-journal aesthetics, broken grids and animations for a DIY neo-brutalist feel.",
+      "url": "https://rozebunker.nl/",
+      "type": "website",
+      "formats": "brand marketing site · neo-brutalist · art journal",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "feastables",
+        "studio-brot",
+        "brutalist-websites"
       ]
     },
     {
@@ -21970,6 +22023,33 @@
       ]
     },
     {
+      "slug": "studio-brot",
+      "path": "sites/studio-brot.md",
+      "title": "Studio Brot",
+      "description": "A German creative agency site that combines bare-bones construction with motion and cursor effects for a quirky, personal feel.",
+      "url": "https://studiobrot.de/",
+      "type": "website",
+      "formats": "creative agency site · brutalist · cursor effects",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "basement-studio",
+        "tinloof"
+      ]
+    },
+    {
       "slug": "studio-dumbar",
       "path": "sites/studio-dumbar.md",
       "title": "Studio Dumbar",
@@ -23479,6 +23559,32 @@
       ]
     },
     {
+      "slug": "typesafe",
+      "path": "sites/typesafe.md",
+      "title": "TypeSafe",
+      "description": "An AI product site that uses neo-brutalism with thick borders and bold type for a confident, technical feel.",
+      "url": "https://typesafe.ai/",
+      "type": "website",
+      "formats": "product marketing site · neo-brutalist · AI product",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "brutalist-websites"
+      ]
+    },
+    {
       "slug": "typeui",
       "path": "sites/typeui.md",
       "title": "TypeUI",
@@ -24599,25 +24705,26 @@
       "slug": "utopia-tokyo",
       "path": "sites/utopia-tokyo.md",
       "title": "Utopia Tokyo",
-      "description": "A mask-themed cyberpunk experience with a red editorial grid, a safety choice and an interactive character builder.",
+      "description": "A Tokyo-based studio site with neo-brutalist styling, bold typography and a dark, atmospheric base.",
       "url": "https://utopiatokyo.com/",
       "type": "website",
-      "formats": "interactive 3D experience · mask collection · character builder",
+      "formats": "studio site · neo-brutalist · dark base",
       "topics": [
+        "landing-pages",
         "inspiration",
-        "3d-and-shaders",
-        "motion"
+        "typography-and-styles"
       ],
       "verdict": "useful",
       "agent": [],
       "pricing": "free",
-      "licence": "Free to browse and use in the browser. No reuse licence for the design, code or mask artwork was stated; treat it as look-only.",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
       "licence_class": "not-stated",
-      "reviewed": "2026-09-30",
+      "reviewed": "2026-12-14",
       "status": "active",
       "related": [
-        "active-theory",
-        "lusion"
+        "basement-studio",
+        "tinloof",
+        "brutalist-websites"
       ]
     },
     {
