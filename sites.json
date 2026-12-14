@@ -4081,6 +4081,32 @@
       ]
     },
     {
+      "slug": "chrissie-abbott",
+      "path": "sites/chrissie-abbott.md",
+      "title": "Chrissie Abbott",
+      "description": "A brutalist gallery site with bold colour, collage-like composition and a playful, raw feel.",
+      "url": "https://chrissieabbott.com/",
+      "type": "website",
+      "formats": "portfolio site · brutalist gallery · collage",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-brot",
+        "basement-studio"
+      ]
+    },
+    {
       "slug": "chrome-experiments",
       "path": "sites/chrome-experiments.md",
       "title": "Chrome Experiments",
@@ -7349,6 +7375,33 @@
       ]
     },
     {
+      "slug": "elden-ring",
+      "path": "sites/elden-ring.md",
+      "title": "Elden Ring",
+      "description": "A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.",
+      "url": "https://www.eldenring.com/",
+      "type": "website",
+      "formats": "video game launch page · dark fantasy · cinematic",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "god-of-war",
+        "cyberpunk-2077"
+      ]
+    },
+    {
       "slug": "eldora-ui",
       "path": "sites/eldora-ui.md",
       "title": "Eldora UI",
@@ -7835,6 +7888,32 @@
       ]
     },
     {
+      "slug": "figchallenge",
+      "path": "sites/figchallenge.md",
+      "title": "FigChallenge",
+      "description": "A community platform that uses neo-brutalism with raw UI elements, colour blocking and playful typography.",
+      "url": "https://figchallenge.com/",
+      "type": "website",
+      "formats": "community platform · neo-brutalist · gamified",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "brutalist-websites"
+      ]
+    },
+    {
       "slug": "figma",
       "path": "sites/figma.md",
       "title": "Figma",
@@ -7923,6 +8002,33 @@
         "framegui",
         "theladybug",
         "launchvideos-gallery"
+      ]
+    },
+    {
+      "slug": "final-fantasy-xiv",
+      "path": "sites/final-fantasy-xiv.md",
+      "title": "Final Fantasy XIV",
+      "description": "A fantasy MMO site with a rich, colourful palette, large character art and a dense, information-heavy layout.",
+      "url": "https://www.finalfantasyxiv.com/",
+      "type": "website",
+      "formats": "video game launch page · fantasy MMO · dense layout",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "overwatch",
+        "cyberpunk-2077"
       ]
     },
     {
@@ -18225,6 +18331,33 @@
       ]
     },
     {
+      "slug": "problem-studio",
+      "path": "sites/problem-studio.md",
+      "title": "Problem Studio",
+      "description": "A studio site with complex distortion effects, oversized typography and a purposefully broken grid.",
+      "url": "https://problemstudio.com/",
+      "type": "website",
+      "formats": "studio site · neo-brutalist · distortion",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "tinloof",
+        "brutalist-websites"
+      ]
+    },
+    {
       "slug": "promo-ai-videos",
       "path": "sites/promo-ai-videos.md",
       "title": "Promo AI Videos",
@@ -22337,6 +22470,32 @@
       "related": [
         "designme-agency",
         "hover-states"
+      ]
+    },
+    {
+      "slug": "studio-job",
+      "path": "sites/studio-job.md",
+      "title": "Studio Job",
+      "description": "A studio site with unusual search and a brutalist layout that breaks conventional navigation.",
+      "url": "https://studio-job.com/",
+      "type": "website",
+      "formats": "studio site · brutalist · experimental navigation",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "basement-studio",
+        "tinloof"
       ]
     },
     {
