@@ -3,7 +3,7 @@ name: design-atlas
 description: Studies real designs and exported DESIGN.md styles in the Design Atlas and turns three to five of them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use.
 license: MIT
 metadata:
-  version: "2.7.0"
+  version: "2.8.0"
 ---
 
 # Design Atlas
@@ -60,6 +60,8 @@ Map the request to one to three hubs.
 | The request is about | Hubs |
 |---|---|
 | A landing, launch or pricing page, a hero | `landing-pages`, `cta`, `inspiration` |
+| A game launch, entertainment or cinematic site | `landing-pages`, `inspiration`, `motion` |
+| Brutalist, raw or neo-brutalist look | `inspiration`, `typography-and-styles` |
 | Navbars, menus, footers | `navigation`, `footers` |
 | Dashboards, settings, tables, forms | `components`, `ux-patterns`, `data-viz` |
 | Charts, KPIs, small data displays | `data-viz`, `components` |

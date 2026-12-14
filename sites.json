@@ -2613,6 +2613,33 @@
       ]
     },
     {
+      "slug": "basement-studio",
+      "path": "sites/basement-studio.md",
+      "title": "Basement Studio",
+      "description": "A neo-brutalist studio site with hard edges, dark mode and bold motion, tagged across several style labels at once.",
+      "url": "https://basement.studio/",
+      "type": "website",
+      "formats": "creative studio portfolio · neo-brutalist · animated",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "landing-pages",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The portfolio is free to browse. No reuse licence for its design, code or featured work was stated at review; treat it as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "tinloof",
+        "active-theory",
+        "lusion"
+      ]
+    },
+    {
       "slug": "baymard-ecommerce-design-examples",
       "path": "sites/baymard-ecommerce-design-examples.md",
       "title": "Baymard Ecommerce Design Examples",
@@ -7710,6 +7737,33 @@
       ]
     },
     {
+      "slug": "firewatch",
+      "path": "sites/firewatch.md",
+      "title": "Firewatch",
+      "description": "A launching-soon game page that uses a forest parallax effect, minimal layout and a newsletter signup to build anticipation.",
+      "url": "https://firewatchgame.com/",
+      "type": "website",
+      "formats": "video game launch page · parallax hero · newsletter signup",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "zelda-breath-of-the-wild",
+        "amanita-design"
+      ]
+    },
+    {
       "slug": "flit",
       "path": "sites/flit.md",
       "title": "Flit",
@@ -9905,6 +9959,33 @@
         "base-ui",
         "shadcn-ui",
         "inclusive-components"
+      ]
+    },
+    {
+      "slug": "hellboy-web-of-wyrd",
+      "path": "sites/hellboy-web-of-wyrd.md",
+      "title": "Hellboy Web of Wyrd",
+      "description": "A single-page game launch site that turns Mike Mignola's comic art into the interface, with large areas of negative space and a controlled, occult palette.",
+      "url": "https://hellboywebofwyrd.com/",
+      "type": "website",
+      "formats": "video game launch page · single-page marketing site · comic-book visual style",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "amanita-design",
+        "overwatch"
       ]
     },
     {
@@ -14302,6 +14383,33 @@
       ]
     },
     {
+      "slug": "microsoft-flight-simulator",
+      "path": "sites/microsoft-flight-simulator.md",
+      "title": "Microsoft Flight Simulator",
+      "description": "A majestic, cinematic launch site with a full-bleed header video, large navigation and a dark, premium tone built around flight.",
+      "url": "https://flightsimulator.com/",
+      "type": "website",
+      "formats": "video game launch page · cinematic hero · large navigation · store links",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "overwatch",
+        "hellboy-web-of-wyrd"
+      ]
+    },
+    {
       "slug": "minimal-gallery",
       "path": "sites/minimal-gallery.md",
       "title": "Minimal Gallery",
@@ -16548,6 +16656,33 @@
       "status": "active",
       "related": [
         "bluecanvas",
+        "active-theory"
+      ]
+    },
+    {
+      "slug": "overwatch",
+      "path": "sites/overwatch.md",
+      "title": "Overwatch",
+      "description": "Blizzard's team-based shooter site pairs a bright, optimistic hero roster with a full-screen video and a global nav.",
+      "url": "https://overwatch.blizzard.com/",
+      "type": "website",
+      "formats": "video game launch page · hero roster · news and events · store links",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals, characters or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "amanita-design",
         "active-theory"
       ]
     },
@@ -22677,6 +22812,32 @@
       ]
     },
     {
+      "slug": "tinloof",
+      "path": "sites/tinloof.md",
+      "title": "Tinloof",
+      "description": "A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.",
+      "url": "https://tinloof.com/",
+      "type": "website",
+      "formats": "creative studio portfolio · neo-brutalist · minimal",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The portfolio is free to browse. No reuse licence for its design, code or featured work was stated at review; treat it as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "basement-studio",
+        "minimal-gallery",
+        "curated-design"
+      ]
+    },
+    {
       "slug": "tokens-studio",
       "path": "sites/tokens-studio.md",
       "title": "Tokens Studio",
@@ -25548,6 +25709,33 @@
       "related": [
         "saas-landing-page",
         "a1-gallery"
+      ]
+    },
+    {
+      "slug": "zelda-breath-of-the-wild",
+      "path": "sites/zelda-breath-of-the-wild.md",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "description": "Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.",
+      "url": "https://zelda.nintendo.com/breath-of-the-wild/",
+      "type": "website",
+      "formats": "video game launch page · illustrated hero · editorial layout",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The promotional site is free to browse. No reuse licence for its copy, visuals or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "marathonthegame",
+        "microsoft-flight-simulator",
+        "firewatch"
       ]
     },
     {
