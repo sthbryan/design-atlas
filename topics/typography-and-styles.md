@@ -27,6 +27,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [A1](../sites/a1-gallery.md) — A curated gallery of live websites, full pages and individual sections, with visual filters and measured design details.
 - [Aditya Logs](../sites/adityalogs.md) — Monospace portfolio with inline emphasis, an activity sidebar and a compact, terminal-like visual language.
 - [AKU](../sites/aku.md) — Tallinn studio portfolio with spacious project listings, expressive typography and colorful visual identity case pages.
+- [Alicia Mersy](../sites/alicia-mersy.md) — A personal brutalist site with a raw, experimental layout and bold typography.
 - [Animesh Thakur](../sites/animesh-thakur.md) — A grid-based portfolio with offset display lettering, diagonal section dividers, project cards and a compact music player.
 - [Anjil](../sites/anjil-ink.md) — A restrained developer portfolio pairing a dithered travel photograph with a serif headline, concise biography and compact work timeline.
 - [Anzal Abidi](../sites/anzal-abidi.md) — A personal portfolio that frames a professional story with classical paintings, editorial type and a chaptered timeline.
@@ -44,6 +45,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Bounshy](../sites/bounshy.md) — A live Framer specimen for glitching text, particle trails and configurable colour treatments on hover.
 - [Browse.cool](../sites/browse-cool.md) — A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
 - [BRRRANDING](../sites/brrranding.md) — Human curated identity projects with filters for industry, colour, typography, medium and year, linked to original case studies.
+- [Bruno Tome](../sites/bruno-tome.md) — A brutalist site with decorative typography, hover animation and a raw, editorial feel.
 - [Brutalist Websites](../sites/brutalist-websites.md) — Gallery of brutalist sites, with the style defined up front as a reaction against comfortable, polished web design.
 - [Bungie](../sites/bungie.md) — A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
 - [Business Cards on the Web — STstudio](../sites/business-cards-on-the-web.md) — A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
@@ -89,6 +91,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Duolingo Art Style](../sites/duolingo-art-style.md) — Duolingo’s illustrated guide to readable vector shapes, expressive characters, negative space and playful visual storytelling.
 - [Edinburgh College of Art Graduate Show 2025](../sites/eca-graduate-show-2025.md) — Edinburgh's cross-school 2025 graduate archive, searchable by discipline and theme, with student portfolios and curated collections.
 - [EISAKA DESIGN](../sites/eisaka-design.md) — Riga designer portfolio with spacious project cards for visual identity, packaging and print work.
+- [El Futuro Que Fue](../sites/el-futuro-que-fue.md) — A brutalist site with a raw layout and bold, experimental typography.
 - [Elden Ring](../sites/elden-ring.md) — A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.
 - [everywhere.tools](../sites/everywhere-tools.md) — Small hand-picked set of 20 experimental type tools, open-source foundries, generative image tools and portfolio builders for designers.
 - [Experimental Jetset](../sites/experimental-jetset.md) — Amsterdam graphic design studio archive with category filters, alphabetical and chronological sorting, and image-led project records.
@@ -143,6 +146,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Lab01](../sites/lab01.md) — Sebastiano Guerriero's 12 live web-app UI experiments, each with its icons, fonts and palette listed.
 - [Linden Hill](../sites/linden-hill.md) — Serif font specimen with Regular and Italic switching, a detailed glyph map and visual examples of OpenType features.
 - [loadmo.re](../sites/loadmore.md) — Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
+- [Loewe Brutalist](../sites/loewe-brutalist.md) — A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
 - [Luzhniki identity — Art. Lebedev Studio](../sites/luzhniki-identity.md) — A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
 - [Manixh](../sites/manixh.md) — A dark developer portfolio with outlined social panels, scrolling skill marquees, project cards and a dense technical profile.
 - [Marathon](../sites/marathonthegame.md) — Bungie's game launch site pairs cinematic footage with acid-lime typography and a dense, game-like navigation rail.
@@ -221,6 +225,8 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Taste Skill](../sites/taste-skill.md) — Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
 - [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
+- [The Outline](../sites/the-outline.md) — A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
+- [Tiger Dingsun](../sites/tiger-dingsun.md) — A brutalist portfolio with experimental layout and bold, raw typography.
 - [Tilda](../sites/tilda.md) — Website builder built on a library of 550+ pre-designed blocks, with a free canvas editor and typography handled block by block.
 - [Tinloof](../sites/tinloof.md) — A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.
 - [Toggl Timesheets Magazine](../sites/toggl-timesheets.md) — A magazine-style site with brutalist design, mini-games and a playful, raw feel.

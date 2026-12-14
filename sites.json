@@ -1023,6 +1023,32 @@
       ]
     },
     {
+      "slug": "alicia-mersy",
+      "path": "sites/alicia-mersy.md",
+      "title": "Alicia Mersy",
+      "description": "A personal brutalist site with a raw, experimental layout and bold typography.",
+      "url": "https://aliciamersy.com/",
+      "type": "website",
+      "formats": "portfolio site · brutalist · experimental",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-brot",
+        "basement-studio"
+      ]
+    },
+    {
       "slug": "alpine-bio",
       "path": "sites/alpine-bio.md",
       "title": "Alpine Bio",
@@ -3648,6 +3674,33 @@
       "related": [
         "hexgl",
         "lusion"
+      ]
+    },
+    {
+      "slug": "bruno-tome",
+      "path": "sites/bruno-tome.md",
+      "title": "Bruno Tome",
+      "description": "A brutalist site with decorative typography, hover animation and a raw, editorial feel.",
+      "url": "https://brunotome.dev/",
+      "type": "website",
+      "formats": "portfolio site · brutalist · typography",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-brot",
+        "basement-studio"
       ]
     },
     {
@@ -7399,6 +7452,32 @@
       "related": [
         "designme-agency",
         "hover-states"
+      ]
+    },
+    {
+      "slug": "el-futuro-que-fue",
+      "path": "sites/el-futuro-que-fue.md",
+      "title": "El Futuro Que Fue",
+      "description": "A brutalist site with a raw layout and bold, experimental typography.",
+      "url": "https://elfuturoquefue.com/",
+      "type": "website",
+      "formats": "portfolio site · brutalist · experimental",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-brot",
+        "basement-studio"
       ]
     },
     {
@@ -13764,6 +13843,33 @@
       "related": [
         "folios-gallery",
         "siteinspire"
+      ]
+    },
+    {
+      "slug": "loewe-brutalist",
+      "path": "sites/loewe-brutalist.md",
+      "title": "Loewe Brutalist",
+      "description": "A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.",
+      "url": "https://tavanovincent.com/loewe",
+      "type": "website",
+      "formats": "experimental site · brutalist · mouse trail",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "motion",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-brot",
+        "basement-studio"
       ]
     },
     {
@@ -23309,6 +23415,32 @@
       ]
     },
     {
+      "slug": "the-outline",
+      "path": "sites/the-outline.md",
+      "title": "The Outline",
+      "description": "A magazine site with a brutalist menu, bold typography and a raw, editorial feel.",
+      "url": "https://www.outline.com/",
+      "type": "website",
+      "formats": "magazine site · brutalist · editorial",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-brot",
+        "basement-studio"
+      ]
+    },
+    {
       "slug": "the-pudding",
       "path": "sites/the-pudding.md",
       "title": "The Pudding",
@@ -23530,6 +23662,32 @@
         "book-of-shaders",
         "paper-shaders",
         "compute-toys"
+      ]
+    },
+    {
+      "slug": "tiger-dingsun",
+      "path": "sites/tiger-dingsun.md",
+      "title": "Tiger Dingsun",
+      "description": "A brutalist portfolio with experimental layout and bold, raw typography.",
+      "url": "https://tiger.exposed/",
+      "type": "website",
+      "formats": "portfolio site · brutalist · experimental",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-14",
+      "status": "active",
+      "related": [
+        "brutalist-websites",
+        "studio-brot",
+        "basement-studio"
       ]
     },
     {
