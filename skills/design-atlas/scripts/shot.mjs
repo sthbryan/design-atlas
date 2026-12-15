@@ -3,6 +3,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { basename, delimiter, join, resolve } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const DEFAULT_WIDTH = 1280;
 const DEFAULT_HEIGHT = 800;
@@ -17,6 +18,8 @@ const MAX_WAIT = 15000;
 const MIN_TIMEOUT = 5000;
 const MAX_TIMEOUT = 120000;
 const MAX_FULL_HEIGHT = 20000;
+const MAX_WIDTHS = 6;
+const NARROW_MAX = 480;
 const NETWORK_IDLE_MS = 8000;
 const NETWORK_QUIET_MS = 600;
 const FOLLOW_IDLE_MS = 4000;
@@ -27,15 +30,17 @@ const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 
 const HELP = `Usage: node scripts/shot.mjs <url> [options]
 
-Captures a public web page with a local Chromium-based browser in headless
-mode and prints JSON with the PNG paths. No browser window opens, nothing is
-installed or downloaded, and no third-party service is called. The page is
-fetched from the network, so only run this for shortlisted sites and treat the
-result as working evidence outside the repository.
+Captures a web page with a local Chromium-based browser in headless mode and
+prints JSON with the PNG paths. No browser window opens, nothing is installed
+or downloaded, and no third-party service is called. Use it for shortlisted
+reference sites, and with --local for your own preview, so an agent can look
+at rendered UI without driving a visible browser.
 
 Defaults to one desktop capture at ${DEFAULT_WIDTH}x${DEFAULT_HEIGHT}, saved in the OS temp folder
 under design-atlas-shots/. Only public http and https URLs are accepted;
-localhost, private networks and single-label hosts are refused.
+localhost, private networks and single-label hosts are refused unless --local
+is given, which also allows loopback (localhost, 127.0.0.1, ::1) and file://
+URLs. Private network addresses stay blocked.
 
 After the load event, the script waits for network requests to go quiet (up to
 ${NETWORK_IDLE_MS} ms), then for web fonts, then for --wait-for when given, and
@@ -49,6 +54,13 @@ Options:
   --mobile             phone capture with a mobile user agent (default ${MOBILE_WIDTH}x${MOBILE_HEIGHT};
                        --width and --height may override the size)
   --both               desktop ${DEFAULT_WIDTH}x${DEFAULT_HEIGHT} plus mobile ${MOBILE_WIDTH}x${MOBILE_HEIGHT}
+  --widths LIST        comma-separated viewport widths, e.g. 320,390,768,1280 (up
+                       to ${MAX_WIDTHS}). Widths up to ${NARROW_MAX} use the phone user agent and
+                       height ${MOBILE_HEIGHT}; wider ones use ${DEFAULT_HEIGHT}. --height overrides both
+  --local              also allow localhost, 127.0.0.1, ::1 and file:// URLs, for
+                       checking your own preview
+  --theme light|dark   emulate prefers-color-scheme for the capture
+  --reduced-motion     emulate prefers-reduced-motion: reduce so animations settle
   --full               capture the whole scrollable page, not only the viewport.
                        The page is scrolled once first so lazy content can load.
                        Height is capped at ${MAX_FULL_HEIGHT} px
@@ -67,14 +79,17 @@ headless flags and stall; the built-in timeout gives up and reports this, and
 
 Output JSON:
   ok, url, captured_at, directory, wait_ms, full_page, wait_for, browser,
-  browser_mode, screenshots
+  browser_mode, theme, reduced_motion, screenshots
   Each screenshot has name, width, height, file, bytes and full_page. With
   --full it also has page_height and truncated, true when the page exceeds the
-  capture limit. Width and height are read from the PNG header.
+  capture limit. Width and height are read from the PNG header. On Node.js 22
+  or newer each screenshot also has overflow_x, true when the document is wider
+  than the viewport (horizontal scrolling, a reflow failure at narrow widths).
 
-Full-page capture, --wait-for and network settling need Node.js 22 or newer,
-which provides the built-in WebSocket client. Older Node falls back to a
-viewport capture with virtual time.
+Full-page capture, --wait-for, --theme, --reduced-motion, overflow_x and
+network settling need Node.js 22 or newer, which provides the built-in
+WebSocket client. Older Node falls back to a viewport capture with virtual
+time.
 
 Exit codes: 0 captured, 2 bad arguments or URL, 3 no browser found,
 4 capture failed. Errors go to stderr.`;
@@ -105,9 +120,13 @@ function parseArgs(argv) {
     waitFor: null,
     timeout: DEFAULT_TIMEOUT,
     browser: null,
+    widths: null,
+    local: false,
+    theme: null,
+    'reduced-motion': false,
   };
-  const flags = new Set(['help', 'mobile', 'both', 'full']);
-  const valued = new Set(['out', 'width', 'height', 'wait', 'wait-for', 'timeout', 'browser']);
+  const flags = new Set(['help', 'mobile', 'both', 'full', 'local', 'reduced-motion']);
+  const valued = new Set(['out', 'width', 'height', 'wait', 'wait-for', 'timeout', 'browser', 'widths', 'theme']);
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (!arg.startsWith('--')) {
@@ -139,9 +158,24 @@ function parseArgs(argv) {
     if (key === 'height') opts.height = parseInteger(key, value, MIN_EDGE, MAX_EDGE);
     if (key === 'wait') opts.wait = parseInteger(key, value, MIN_WAIT, MAX_WAIT);
     if (key === 'timeout') opts.timeout = parseInteger(key, value, MIN_TIMEOUT, MAX_TIMEOUT);
+    if (key === 'theme') {
+      if (value !== 'light' && value !== 'dark') die(2, `--theme must be light or dark, got "${value}".`);
+      opts.theme = value;
+    }
+    if (key === 'widths') {
+      const list = value.split(',').map((part) => part.trim()).filter(Boolean);
+      if (list.length === 0) die(2, '--widths needs at least one width, such as 320,1280.');
+      if (list.length > MAX_WIDTHS) die(2, `--widths takes at most ${MAX_WIDTHS} widths, got ${list.length}.`);
+      opts.widths = [...new Set(list.map((part) => parseInteger('widths', part, MIN_EDGE, MAX_EDGE)))];
+    }
   }
+  opts.reducedMotion = opts['reduced-motion'];
+  delete opts['reduced-motion'];
   if (opts.help) return opts;
   if (!opts.url) die(2, 'a URL is required. Run --help for usage.');
+  if (opts.widths && (opts.both || opts.mobile || opts.width !== null)) {
+    die(2, '--widths sets the viewports; do not combine it with --both, --mobile or --width.');
+  }
   if (opts.both && (opts.mobile || opts.width !== null || opts.height !== null)) {
     die(2, '--both sets both viewports; do not combine it with --mobile, --width or --height.');
   }
@@ -185,21 +219,43 @@ function isPublicHost(hostname) {
   return parts.length >= 2;
 }
 
-function checkUrl(raw) {
+function isLoopbackHost(hostname) {
+  const host = hostname.replace(/^\[|\]$/g, '').toLowerCase().replace(/\.$/, '');
+  return host === 'localhost' || host.endsWith('.localhost') || host === '::1' || /^127\.\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(host);
+}
+
+function checkUrl(raw, local) {
   let url;
   try {
     url = new URL(raw);
   } catch {
+    if (local && existsSync(resolve(raw))) return pathToFileURL(resolve(raw)).href;
     die(2, `"${raw}" is not a valid URL. Use a full address such as https://example.com.`);
+  }
+  if (url.protocol === 'file:') {
+    if (!local) die(2, 'file:// URLs need --local.');
+    if (!existsSync(fileURLToPath(url))) die(2, `file not found: ${fileURLToPath(url)}`);
+    return url.href;
   }
   if (url.protocol !== 'http:' && url.protocol !== 'https:') {
     die(2, `only http and https URLs can be captured, got ${url.protocol}`);
   }
   if (url.username || url.password) die(2, 'URLs with credentials are not allowed.');
+  if (local && isLoopbackHost(url.hostname)) return url.href;
   if (!isPublicHost(url.hostname)) {
-    die(2, `refusing ${url.hostname}: only public websites can be captured. Localhost, private networks and single-label hosts are blocked.`);
+    die(2, local
+      ? `refusing ${url.hostname}: --local allows loopback and file:// only. Private network addresses stay blocked.`
+      : `refusing ${url.hostname}: only public websites can be captured. Localhost, private networks and single-label hosts are blocked. Pass --local for your own preview on localhost or a file.`);
   }
   return url.href;
+}
+
+function urlSlug(href) {
+  const url = new URL(href);
+  if (url.protocol === 'file:') {
+    return slugHost(basename(fileURLToPath(url)).replace(/\.[a-z0-9]+$/i, '')) || 'file';
+  }
+  return slugHost(url.hostname);
 }
 
 function readDir(path) {
@@ -593,6 +649,10 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
       mobile: false,
     });
     await cdp.send('Emulation.setUserAgentOverride', { userAgent: view.mobile ? MOBILE_UA : desktopUa });
+    const features = [];
+    if (opts.theme) features.push({ name: 'prefers-color-scheme', value: opts.theme });
+    if (opts.reducedMotion) features.push({ name: 'prefers-reduced-motion', value: 'reduce' });
+    if (features.length) await cdp.send('Emulation.setEmulatedMedia', { features });
     check();
     const loaded = cdp.once('Page.loadEventFired', Math.max(1, remaining()));
     const navigation = await cdp.send('Page.navigate', { url });
@@ -653,10 +713,16 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
       params.captureBeyondViewport = true;
       params.clip = clip;
     }
+    const probe = await cdp.send('Runtime.evaluate', {
+      expression: 'document.documentElement ? document.documentElement.scrollWidth - window.innerWidth : 0',
+      returnByValue: true,
+    }).catch(() => null);
+    const overflowPx = Number(probe?.result?.value) || 0;
     const shot = await cdp.send('Page.captureScreenshot', params);
     const buf = Buffer.from(shot.data, 'base64');
     const size = pngSize(buf);
-    const file = uniqueFile(dir, `${slugHost(new URL(url).hostname)}-${view.name}-${size.width}x${size.height}-${stamp(now)}`);
+    const suffix = [opts.theme, opts.reducedMotion ? 'reduced' : null].filter(Boolean).join('-');
+    const file = uniqueFile(dir, `${urlSlug(url)}-${view.name}${suffix ? `-${suffix}` : ''}-${size.width}x${size.height}-${stamp(now)}`);
     writeFileSync(file, buf);
     const result = {
       name: view.name,
@@ -665,7 +731,9 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
       file,
       bytes: buf.length,
       full_page: Boolean(opts.full),
+      overflow_x: overflowPx > 0,
     };
+    if (overflowPx > 0) result.overflow_px = overflowPx;
     if (clip) {
       result.page_height = pageHeight;
       result.truncated = truncated;
@@ -678,7 +746,7 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
 
 function captureCli(browser, view, url, opts, dir, now) {
   const profile = mkdtempSync(join(tmpdir(), 'design-atlas-profile-'));
-  const host = slugHost(new URL(url).hostname);
+  const host = urlSlug(url);
   const file = uniqueFile(dir, `${host}-${view.name}-${view.width}x${view.height}-${stamp(now)}`);
   const args = [
     browser.mode === 'headless' ? '--headless' : '--headless=new',
@@ -730,8 +798,15 @@ if (opts.help) {
   process.stdout.write(`${HELP}\n`);
   process.exit(0);
 }
-const url = checkUrl(opts.url);
-const views = opts.both
+const url = checkUrl(opts.url, opts.local);
+const views = opts.widths
+  ? opts.widths.map((width) => ({
+      name: `w${width}`,
+      width,
+      height: opts.height ?? (width <= NARROW_MAX ? MOBILE_HEIGHT : DEFAULT_HEIGHT),
+      mobile: width <= NARROW_MAX,
+    }))
+  : opts.both
   ? [
       { name: 'desktop', width: DEFAULT_WIDTH, height: DEFAULT_HEIGHT, mobile: false },
       { name: 'mobile', width: MOBILE_WIDTH, height: MOBILE_HEIGHT, mobile: true },
@@ -752,8 +827,8 @@ try {
 const browser = findBrowser(opts);
 const now = new Date();
 const hasCdp = typeof WebSocket === 'function';
-if (!hasCdp && (opts.full || opts.waitFor)) {
-  const flag = opts.full ? '--full' : '--wait-for';
+if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion)) {
+  const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : '--reduced-motion';
   die(4, `${flag} needs Node.js 22 or newer, which provides the built-in WebSocket client. Update Node or capture without ${flag}.`);
 }
 let launched = null;
@@ -807,5 +882,7 @@ process.stdout.write(`${JSON.stringify({
   wait_for: opts.waitFor,
   browser: browser.path,
   browser_mode: browser.mode,
+  theme: opts.theme,
+  reduced_motion: opts.reducedMotion,
   screenshots,
 }, null, 2)}\n`);
