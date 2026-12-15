@@ -1,19 +1,20 @@
 ---
 title: Agent skills
-description: Two installable agent skills built on the atlas. One finds and inspects references, the other builds and reviews a UI from a DESIGN.md.
+description: Three installable agent skills. design-atlas finds and inspects references, design-atlas-ui builds and reviews UI from a DESIGN.md, and better-design is a standalone all-in-one design playbook.
 ---
 
 # Agent skills
 
-Design Atlas publishes two skills in the open Agent Skills format. They are separate on purpose: `design-atlas` owns finding references and the licence rules, `design-atlas-ui` owns the design direction, the build and the verification. Install both when a task needs references and code.
+Design Atlas publishes three skills in the open Agent Skills format. They are separate on purpose: `design-atlas` owns finding references and the licence rules, `design-atlas-ui` owns its DESIGN.md workflow and atlas-based build, and `better-design` is the standalone all-in-one design playbook that works without the atlas.
 
-Each skill versions independently: `design-atlas` follows its own line (currently 3.1.0) and `design-atlas-ui` its own 0.x line (currently 0.4.4), so their numbers will usually differ.
+Each skill versions independently: `design-atlas` follows its own line (currently 3.1.0), `design-atlas-ui` its own 0.x line (currently 0.4.4) and `better-design` its own line (currently 1.0.0), so their numbers will usually differ.
 
 | The task | The skill |
 |---|---|
 | Find galleries, a library, an icon set or a font, compare directions, or check what a licence allows | `design-atlas` |
-| Build, restyle, polish or review an interface, or write a `DESIGN.md` | `design-atlas-ui` |
-| Research first, then build | both, in that order |
+| Build, restyle, polish or review an interface with the atlas DESIGN.md format | `design-atlas-ui` |
+| Set a direction and design system, build or polish a screen, or run a full design and accessibility review without other skills | `better-design` |
+| Research first, then build | `design-atlas` then `design-atlas-ui`; with `better-design`, use `design-atlas` for references only |
 
 ## Install
 
@@ -27,6 +28,7 @@ Install one skill, or target one agent:
 
 ```sh
 npx skills add sthbryan/design-atlas --skill design-atlas-ui
+npx skills add sthbryan/design-atlas --skill better-design
 npx skills add sthbryan/design-atlas --agent codex
 ```
 
@@ -37,7 +39,7 @@ Claude Code can install the atlas as a plugin, which also bundles the pages:
 /plugin install design-atlas@design-atlas
 ```
 
-Both installers copy the skill folder only, so the skills still work outside a clone. `design-atlas` reads a local clone or its bundled catalog, and `design-atlas-ui` carries its own references and `DESIGN.md` validator.
+Installers copy the selected skill folder only, so each skill works outside a clone. `design-atlas` reads a local clone or its bundled catalog, `design-atlas-ui` carries its own references and `DESIGN.md` validator, and `better-design` carries its full reference set with no atlas dependency.
 
 ## design-atlas (3.1.0)
 
@@ -56,6 +58,15 @@ Turns a direction into UI, or reviews one.
 - Writes or updates one `DESIGN.md` per project and validates it with the bundled `validate-design-md.mjs` before writing components.
 - Builds with the project's tokens only, then verifies with rendered evidence: test widths, every shipped theme, keyboard order and measured contrast.
 - Reviews in What, Why and Fix, ranked Blocking, Important and Polish. A review edits nothing until the user asks for fixes.
+
+## better-design (1.0.0)
+
+A standalone design skill for building, polishing and reviewing interfaces, inspired by the best anti-slop, UX and craft skills in this space.
+
+- Sets three dials (expression, density, motion) and a five-line direction, then runs an anti-default check against the surface or named style before choosing any visual default.
+- Records decisions in a nine-section `DESIGN.md` and builds from tokens, covering UX principles, typography, colour, layout, states, motion, copy and accessibility.
+- Fixes slop in ordered passes and reviews in What, Why, Fix ranked Blocking, Important and Polish, with an evidence level per check and explicit `Not verified` items.
+- Works on its own with any stack, defers to a project's existing DESIGN.md and to `design-atlas-ui` when that format is in use, and pairs with `design-atlas` for references.
 
 ## Skills that pair well with Design Atlas
 
@@ -111,9 +122,9 @@ These cover the rules beneath the visuals: why a flow works, how a design system
 
 ### Where to browse more
 
-- [skills.sh](https://skills.sh/) — Vercel's directory of agent skills, install counts and source links.
-- [uiskills.design/skills](https://uiskills.design/skills) — 677 design skills sorted by installs, each with a source link.
-- [awesomeclaude.ai](https://awesomeclaude.ai/) — Claude Code plugin and skill listings.
+- [skills.sh](https://skills.sh/): Vercel's directory of agent skills, install counts and source links.
+- [uiskills.design/skills](https://uiskills.design/skills): 677 design skills sorted by installs, each with a source link.
+- [awesomeclaude.ai](https://awesomeclaude.ai/): Claude Code plugin and skill listings.
 
 ## What they will not do
 
@@ -139,10 +150,10 @@ This callout and the steps below are a prototype, not part of the atlas system y
 
 ## Where the pages come from
 
-A local clone wins, then the bundled snapshot inside the skill folder. The snapshot holds metadata only, so its rows are listed under "Not checked". The skill never fetches from the network. The atlas itself is a clone of this repository, and `sites.json` and `llms.txt` are generated from the pages.
+A local clone wins, then the bundled snapshot inside the skill folder. The snapshot holds metadata only, so its rows are listed under "Not checked". The query scripts read local files only; the one opt-in network step is `design-atlas`'s headless screenshot helper, which loads a single public page in a local browser. The atlas itself is a clone of this repository, and `sites.json` and `llms.txt` are generated from the pages.
 
 ## Licence
 
 Skills and scripts are MIT, and each skill folder ships its own `LICENSE`. Atlas prose is CC BY 4.0: credit "Design Atlas contributors" and link this repository. A reviewed site's code, brand and assets stay with its owner, and the atlas grants no rights to them.
 
-Read the source: [design-atlas](../skills/design-atlas/SKILL.md) and [design-atlas-ui](../skills/design-atlas-ui/SKILL.md).
+Read the source: [design-atlas](../skills/design-atlas/SKILL.md), [design-atlas-ui](../skills/design-atlas-ui/SKILL.md) and [better-design](../skills/better-design/SKILL.md).
