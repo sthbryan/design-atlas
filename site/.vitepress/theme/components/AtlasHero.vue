@@ -11,6 +11,7 @@ const plates = [
       src: '/apollo-belvedere.webp',
       focus: '0.35 0.2',
       cell: '3',
+      'cell-light': '2',
       gamma: '1.9',
       contrast: '1.55',
       'tone-light': 'shadow',

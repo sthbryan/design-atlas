@@ -479,10 +479,15 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   height: 100%;
 }
 
+.atlas-plate--parnassus {
+  --caption-room: 4.5rem;
+}
+
+/* The print stops above its caption, which sits on clear ground like a wall label. */
 .atlas-plate--parnassus canvas {
-  inset: auto 0 0;
+  inset: auto 0 var(--caption-room);
   width: 100%;
-  height: 50%;
+  height: calc(50% - var(--caption-room));
 }
 
 .atlas-plate-copy {
@@ -628,9 +633,8 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
 
 .vp-doc .atlas-plate--parnassus .atlas-plate-caption {
   justify-self: center;
-  width: max-content;
-  max-width: 100%;
-  padding-inline: var(--space-sm);
+  padding: 0;
+  background: none;
   text-align: center;
 }
 
@@ -660,14 +664,19 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
     max-width: none;
   }
 
+  .atlas-plate--belvedere,
+  .atlas-plate--parnassus {
+    --caption-room: 5.5rem;
+  }
+
   .atlas-plate--belvedere canvas {
-    inset: auto 0 0;
+    inset: auto 0 var(--caption-room);
     width: 100%;
-    height: 46%;
+    height: calc(46% - var(--caption-room) / 2);
   }
 
   .atlas-plate--parnassus canvas {
-    height: 42%;
+    height: calc(42% - var(--caption-room) / 2);
   }
 
   .atlas-plate-ways a {

@@ -2,12 +2,14 @@
 // in one ink. Loaded as a module from the page head, so it draws before Vue hydrates; the
 // AtlasHero component calls window.atlasPlate.mount() again after client-side navigation.
 //
-// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), cell (CSS px), gamma,
+// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), cell (CSS px, with
+// optional cell-light and cell-dark), gamma,
 // contrast, tone-light and tone-dark (lit | lines | shadow), fade ("top bottom left right" as
 // fractions of the canvas, dithered rather than masked), reveal (ms) and spotlight.
 //   lit     ink where the artwork is bright (marble on a dark plate)
 //   lines   ink where it is dark (an engraving's lines)
-//   shadow  ink in the shadows of a bright subject, kept inside the subject's silhouette
+//   shadow  a bright subject drawn in dark ink, its tones stretched to the subject's own range
+//           so the marble's mid-tones keep their detail, and kept inside its silhouette
 
 const BAYER = (() => {
   let m = [[0]];
@@ -85,7 +87,8 @@ function mountCanvas(canvas) {
   let revealed = false;
 
   function sample(img) {
-    const cell = Number(d.cell || 3);
+    const dark = root.classList.contains('dark');
+    const cell = Number((dark ? d.cellDark : d.cellLight) || d.cell || 3);
     w = Math.max(1, Math.round(canvas.clientWidth / cell));
     h = Math.max(1, Math.round(canvas.clientHeight / cell));
     canvas.width = w;
@@ -103,7 +106,7 @@ function mountCanvas(canvas) {
     const px = o.getImageData(0, 0, w, h).data;
     const gamma = Number(d.gamma || 1);
     const contrast = Number(d.contrast || 1);
-    const tone = (root.classList.contains('dark') ? d.toneDark : d.toneLight) || 'lit';
+    const tone = (dark ? d.toneDark : d.toneLight) || 'lit';
     const raw = new Float32Array(w * h);
     const lit = new Float32Array(w * h);
     for (let i = 0; i < w * h; i++) {
@@ -111,6 +114,20 @@ function mountCanvas(canvas) {
       lit[i] = (Math.pow(raw[i], gamma) - 0.5) * contrast + 0.5;
     }
     const subject = tone === 'shadow' ? blur(lit, w, h, Math.max(2, Math.round(Math.min(w, h) / 60))) : null;
+    let lo = 0;
+    let hi = 1;
+    let tones = raw;
+    if (subject) {
+      // Local contrast: white marble on white paper loses its form, so lift the edges of the
+      // features (eyes, curls, folds) before stretching the tones.
+      const soft = blur(raw, w, h, Math.max(2, Math.round(Math.min(w, h) / 80)));
+      tones = raw.map((v, i) => v + 1.4 * (v - soft[i]));
+      const inside = tones.filter((_, i) => subject[i] > 0.4).sort();
+      if (inside.length > 64) {
+        lo = inside[Math.floor(inside.length * 0.04)];
+        hi = inside[Math.floor(inside.length * 0.985)];
+      }
+    }
     const [ft, fb, fl, fr] = (d.fade || '0 0 0 0').split(' ').map(Number);
     ink = new Float32Array(w * h);
     for (let y = 0; y < h; y++) {
@@ -122,7 +139,10 @@ function mountCanvas(canvas) {
         const i = y * w + x;
         let value;
         if (tone === 'lines') value = 1 - lit[i];
-        else if (tone === 'shadow') value = smooth(0.12, 0.42, subject[i]) * Math.min(1, 0.1 + Math.max(0, 0.95 - raw[i]) * 2.4);
+        else if (tone === 'shadow') {
+          const t = Math.min(1, Math.max(0, (tones[i] - lo) / (hi - lo)));
+          value = smooth(0.12, 0.42, subject[i]) * Math.pow(1 - t, 0.95);
+        }
         else value = lit[i];
         ink[i] = value * ey * (fl ? smooth(0, fl, u) ** 2 : 1) * (fr ? smooth(0, fr, 1 - u) ** 2 : 1);
       }
