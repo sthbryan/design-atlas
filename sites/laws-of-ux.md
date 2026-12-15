@@ -10,7 +10,7 @@ agent: [llms-txt]
 pricing: free
 licence: "Free to read. The Info page puts all site content, including the free 11×17\" posters, under CC BY-NC-ND 4.0: attribution is required, and commercial use and derivatives are not allowed. The site's llms.txt calls the project \"open-source\", but that licence is more restrictive than most open-source licences. Paid extras: a large index poster, the O'Reilly book (2nd edition) and a 54-card deck made with Pip Decks."
 licence_class: cc-noncommercial
-reviewed: 2026-09-25
+reviewed: 2026-12-15
 status: active
 related: [user-interface-wiki, good-ui, ui-playbook, component-gallery]
 ---

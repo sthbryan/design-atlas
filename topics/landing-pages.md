@@ -25,7 +25,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [8bit.ai](../sites/8bit.md) — Enterprise AI site that turns a dark 3D logo and streaking light into a scroll-led introduction to its services.
 - [8bitcn](../sites/8bitcn.md) — Retro 8-bit shadcn/ui skin: 56 components, 63 blocks, game UI pieces and 21 themes.
 - [a-fresh](../sites/a-fresh.md) — A categorized website and component archive with previews, desktop and mobile views, and filters for design traits.
-- [Aceternity UI](../sites/aceternity-ui.md) — 200+ React and Tailwind landing-page components and blocks (heroes, bento grids, shaders); the elaborate blocks are paid.
+- [Aceternity UI](../sites/aceternity-ui.md) — 200+ React and Tailwind landing-page components, blocks and templates; 118+ components free, All-Access paid from $169 one-time.
 - [ACRONYM](../sites/acrnm.md) — The techwear benchmark with a bare alphanumeric product-code list and spec-sheet typography.
 - [Aditya Logs](../sites/adityalogs.md) — Monospace portfolio with inline emphasis, an activity sidebar and a compact, terminal-like visual language.
 - [Alicia Mersy](../sites/alicia-mersy.md) — A personal brutalist site with a raw, experimental layout and bold typography.

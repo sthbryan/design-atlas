@@ -1,16 +1,16 @@
 ---
 title: Anime.js
-description: JavaScript animation engine with fine-grained control over complex sequences and SVG effects, and a clear, well-documented API.
+description: JavaScript animation engine (v4) with timelines, scroll, SVG, draggable, springs and WAAPI, a modular API and an easing editor.
 url: https://animejs.com
 type: js-library
-formats: JavaScript library
+formats: JavaScript library · documentation · easing editor · CodePen examples
 topics: [motion, components, documentation]
 verdict: useful
 agent: []
 pricing: free
 licence: MIT / Open source
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-15
 status: active
 related: [kinetics, css-text-effects, liquid-glass, microkit]
 ---
@@ -20,7 +20,7 @@ related: [kinetics, css-text-effects, liquid-glass, microkit]
 
 ## What it is
 
-Anime.js is a fast and flexible JavaScript library for animating almost any element on the web. It provides an intuitive API with per-property parameters, flexible keyframes, and built-in easing functions, all in 24.50 KB.
+Anime.js is a fast and flexible JavaScript library for animating almost any element on the web. At review the site shows v4 (4.0.0), with 3.2.2 and 2.1.0 still listed. It provides an intuitive API with per-property parameters, flexible keyframes and built-in easings, in a full bundle of 24.50 KB. The v4 docs include sections for Timer, Animation, Timeline, Animatable, Draggable, Scope, Scroll, SVG, Utils, Easings and WAAPI, plus an easing editor and CodePen examples.
 
 ## When to open it
 
@@ -36,7 +36,8 @@ Open Anime.js when you need fine control over complex animations, movement seque
 - **Draggable API**: interactive dragging with spring physics
 - **Timeline API**: orchestrate complex sequences
 - **Scope API**: responsive animations that react to media queries
-- **Modular**: import only what you need to minimize bundle
+- **Modular**: import only what you need; the site lists sizes per module, such as Draggable 6.41 KB, Scroll 4.30 KB and WAAPI 3.50 KB
+- **Easing editor**: a browser tool for building custom easing functions
 
 ## Using it with agents
 

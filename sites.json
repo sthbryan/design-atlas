@@ -228,10 +228,10 @@
       "slug": "21st-dev",
       "path": "sites/21st-dev.md",
       "title": "21st.dev",
-      "description": "Community registry of React and Tailwind components with many variants per pattern, a CLI and an MCP server.",
+      "description": "Community registry of 12,000+ React and Tailwind components, templates and themes, with many variants per pattern, CLI, MCP and llms.txt.",
       "url": "https://21st.dev",
       "type": "component-registry",
-      "formats": "community marketplace / registry of React components",
+      "formats": "community marketplace / registry · React components · templates · shadcn themes · shaders · gradients · MCP server",
       "topics": [
         "components",
         "agents-and-prompts",
@@ -241,12 +241,14 @@
       "agent": [
         "mcp",
         "cli",
-        "api"
+        "api",
+        "llms-txt",
+        "skill"
       ],
       "pricing": "freemium",
-      "licence": "free with a limit of 2 component copies per day; premium membership for unlimited copies and exclusive templates. Installed code stays \"in your repo, as your code,\" with no runtime package of its own.",
+      "licence": "Free browsing at review with 2 free component copies a day; membership unlocks unlimited copies and premium templates from their authors; 21st AI is a separate monthly add-on. Installed code stays in your repo as your code, with no runtime package. Authors keep ownership of their work and template authors can sell directly.",
       "licence_class": "not-stated",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-15",
       "status": "active",
       "related": [
         "shadcn-ui",
@@ -294,10 +296,10 @@
       "slug": "3dicons",
       "path": "sites/3dicons.md",
       "title": "3dicons",
-      "description": "1,500+ CC0 rendered 3D icons with an online editor and a Figma plugin.",
+      "description": "Open-source and premium 3D icons: the site says 1,500+ renders, with a CC0 V1 set, an online Pro editor and a Figma plugin.",
       "url": "https://3dicons.co",
       "type": "icon-library",
-      "formats": "asset library",
+      "formats": "asset library · online editor · Figma plugin",
       "topics": [
         "icons",
         "assets",
@@ -308,7 +310,7 @@
       "pricing": "freemium",
       "licence": "CC0 / Free (Pro available)",
       "licence_class": "public-domain",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-15",
       "status": "active",
       "related": [
         "kitbitz",
@@ -697,10 +699,10 @@
       "slug": "aceternity-ui",
       "path": "sites/aceternity-ui.md",
       "title": "Aceternity UI",
-      "description": "200+ React and Tailwind landing-page components and blocks (heroes, bento grids, shaders); the elaborate blocks are paid.",
+      "description": "200+ React and Tailwind landing-page components, blocks and templates; 118+ components free, All-Access paid from $169 one-time.",
       "url": "https://ui.aceternity.com",
       "type": "component-library",
-      "formats": "React component library for landing pages",
+      "formats": "React component library for landing pages · blocks · templates · micro-interactions · MCP server",
       "topics": [
         "components",
         "motion",
@@ -712,9 +714,9 @@
         "mcp"
       ],
       "pricing": "freemium",
-      "licence": "free core; a one-time-payment \"All-Access Pass\" for lifetime access to premium blocks and templates, with commercial use allowed and its own refund policy",
+      "licence": "Free core of 118+ components at review; a one-time \"All-Access\" pass from $169 for lifetime access to premium blocks and templates (individual templates $79), with commercial use allowed and its own refund policy",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-15",
       "status": "active",
       "related": [
         "magic-ui",
@@ -1547,10 +1549,10 @@
       "slug": "animejs",
       "path": "sites/animejs.md",
       "title": "Anime.js",
-      "description": "JavaScript animation engine with fine-grained control over complex sequences and SVG effects, and a clear, well-documented API.",
+      "description": "JavaScript animation engine (v4) with timelines, scroll, SVG, draggable, springs and WAAPI, a modular API and an easing editor.",
       "url": "https://animejs.com",
       "type": "js-library",
-      "formats": "JavaScript library",
+      "formats": "JavaScript library · documentation · easing editor · CodePen examples",
       "topics": [
         "motion",
         "components",
@@ -1561,7 +1563,7 @@
       "pricing": "free",
       "licence": "MIT / Open source",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-15",
       "status": "active",
       "related": [
         "kinetics",
@@ -9811,7 +9813,7 @@
       "pricing": "free",
       "licence": "Free to browse and free to join at review, with a claimed 30,000+ users. No licence for the identification data or the site's text is stated. Named typefaces belong to their foundries and the logos to their owners, and the Webflow templates promoted in the listings are paid products",
       "licence_class": "not-stated",
-      "reviewed": "2026-11-02",
+      "reviewed": "2026-12-15",
       "status": "active",
       "related": [
         "fonts-in-use",
@@ -15046,7 +15048,7 @@
       "pricing": "free",
       "licence": "Free to read. The Info page puts all site content, including the free 11×17\" posters, under CC BY-NC-ND 4.0: attribution is required, and commercial use and derivatives are not allowed. The site's llms.txt calls the project \"open-source\", but that licence is more restrictive than most open-source licences. Paid extras: a large index poster, the O'Reilly book (2nd edition) and a 54-card deck made with Pip Decks.",
       "licence_class": "cc-noncommercial",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-15",
       "status": "active",
       "related": [
         "user-interface-wiki",
@@ -15932,7 +15934,7 @@
       "slug": "lucide-animated",
       "path": "sites/lucide-animated.md",
       "title": "Lucide Animated",
-      "description": "467 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.",
+      "description": "469 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.",
       "url": "https://lucide-animated.com",
       "type": "icon-library",
       "formats": "animated icon library · shadcn registry · MCP server",
@@ -15951,7 +15953,7 @@
       "pricing": "free",
       "licence": "Free / MIT, with optional sponsorship. The README adds terms that forbid redistributing or reselling the demos. Lucide's own artwork is ISC",
       "licence_class": "mixed",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-15",
       "status": "active",
       "related": [
         "heroicons-animated",
@@ -21880,7 +21882,7 @@
       "pricing": "free",
       "licence": "Not stated (free to browse, with optional free member accounts; funded by sponsorships, which the site prices at $5,000 per 30-day campaign, and a job board). Each entry credits its creator and links to the source",
       "licence_class": "not-stated",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-15",
       "status": "active",
       "related": [
         "collect-ui",
