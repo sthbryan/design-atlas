@@ -25391,6 +25391,34 @@
       ]
     },
     {
+      "slug": "stylex",
+      "path": "sites/stylex.md",
+      "title": "StyleX",
+      "description": "Meta's open-source styling compiler for JavaScript apps: typed styles in code, compiled to small atomic CSS files.",
+      "url": "https://stylexjs.com",
+      "type": "js-library",
+      "formats": "JavaScript styling library · build-time compiler (Babel, PostCSS, bundler plugins) · CLI · playground · LLM Markdown guides",
+      "topics": [
+        "components",
+        "typography-and-styles",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "MIT for the StyleX code: the LICENSE in Meta's repository (github.com/facebook/stylex, which now points to meta/stylex) is MIT, and the npm packages @stylexjs/stylex (0.19.2 at review) and @stylexjs/babel-plugin are MIT. The docs are free to read. Meta brand marks stay with Meta.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "astryx",
+        "shadcn-cssinjs",
+        "shadcn-skills"
+      ]
+    },
+    {
       "slug": "subframe-motion",
       "path": "sites/subframe-motion.md",
       "title": "Subframe Motion",
