@@ -25362,6 +25362,35 @@
       ]
     },
     {
+      "slug": "stylemoth",
+      "path": "sites/stylemoth.md",
+      "title": "StyleMoth",
+      "description": "Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.",
+      "url": "https://stylemoth.com",
+      "type": "style-library",
+      "formats": "style library · DESIGN.md · JSON tokens · CSS variables · Tailwind v4 theme · starter prompts · MCP server",
+      "topics": [
+        "design-md",
+        "design-tokens",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "prompts"
+      ],
+      "pricing": "freemium",
+      "licence": "Terms effective 24 November 2026: you may use and adapt the guidance, tokens, styles and files for personal, business and client projects, and include adapted material in a finished client project. You may not resell, publish or redistribute the library or its downloads as a standalone product, competing collection or public mirror. Referenced logos, screenshots, fonts and trademarks are not granted. StyleMoth calls each system independent and not an official brand library, and says brand owners can ask for corrections or removal.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "refero-styles",
+        "designmd-store",
+        "designmd-supply"
+      ]
+    },
+    {
       "slug": "subframe-motion",
       "path": "sites/subframe-motion.md",
       "title": "Subframe Motion",
