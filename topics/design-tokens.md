@@ -21,6 +21,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [brandmd](../sites/brandmd.md) — Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
 - [Dembrandt](../sites/dembrandt.md) — Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
 - [Design Token Kit](../sites/design-token-kit.md) — Open-source toolkit that validates, converts and previews DTCG tokens, with a CLI, API and a Figma plugin.
+- [design.how](../sites/design-how.md) — Free design systems for agents: four installable systems, nine skills, 75 visuals, Markdown docs and MIT source.
 - [designpull](../sites/designpull.md) — Chrome extension that combines page screenshots with CSS extraction to write a DESIGN.md, using Gemini, OpenAI, Claude or local Ollama.
 - [Google DESIGN.md](../sites/google-design-md.md) — An alpha format from Google Labs pairing design tokens with written guidance for coding agents, plus a CLI to lint it.
 - [Particles UI](../sites/particles-ui.md) — Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.

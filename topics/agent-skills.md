@@ -26,6 +26,7 @@ Skills are instruction files (a `SKILL.md`, often with references and scripts) t
 - [BoardUI](../sites/boardui.md) — React and Tailwind design system for dashboards and agentic interfaces, with 103 components, 19 charts and an MCP server that installs source.
 - [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
 - [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
+- [design.how](../sites/design-how.md) — Free design systems for agents: four installable systems, nine skills, 75 visuals, Markdown docs and MIT source.
 - [Diagram Design](../sites/diagram-design.md) — Agent skill that draws 45 editorial diagram types as self-contained HTML and SVG, brand-matched to your site, installed in one command.
 - [Emil Kowalski's skills](../sites/emil-kowalski-skills.md) — Emil Kowalski's 19 motion-first skills: when to animate, exact curves and durations, springs, gestures, audits and mobile fixes.
 - [Estilo Mongarde](../sites/estilo-mongarde.md) — MIT agent skill that applies Matheus Mongarde's ZapFlow OS dashboard style, with light and dark CSS, React components, icons and examples.

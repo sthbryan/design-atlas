@@ -140,6 +140,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [DataViz Inspiration](../sites/dataviz-inspiration.md) — A Pinterest-style gallery of hundreds of chart examples sorted by tool and chart type.
 - [David Bagdasaryan](../sites/david-bagdasaryan.md) — A minimal designer portfolio pairs a full-bleed portrait with a small pixel mark, location details and two compact links.
 - [Dead Simple Sites](../sites/dead-simple-sites.md) — A screenshot-led archive of minimal websites, with creator names and direct visit links in a sparse grid.
+- [Deck.Gallery](../sites/deck-gallery.md) — Curated gallery of 240+ real presentation decks and 14,000+ slides, with an MCP connector and llms.txt for agents.
 - [Der Baukasten](../sites/der-baukasten.md) — A concept page that commits to Bauhaus rules with primary colors, Futura type, and WebGL toy blocks.
 - [DesEngs](../sites/desengs.md) — Dated feed of about 106 design-engineering links (tools, libraries, essays, jobs) plus site, minimal-site and designer galleries; MIT source.
 - [Design Academy Eindhoven Graduation Show 2025](../sites/design-academy-eindhoven-graduation-show-2025.md) — DAE's 2025 graduate exhibition page links its visual show presentation to a filterable archive of individual BA and MA projects.
