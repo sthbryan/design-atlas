@@ -30,6 +30,7 @@ Chart components, dashboard building blocks and small data displays (spark chart
 - [DataViz Inspiration](../sites/dataviz-inspiration.md) — A Pinterest-style gallery of hundreds of chart examples sorted by tool and chart type.
 - [deck.gl](../sites/deckgl.md) — GPU-powered WebGL/WebGPU framework for large-scale spatial visualization with composable layers and views.
 - [Detail](../sites/detail.md) — A software-quality landing page built around a stark diagonal chart graphic and short product evidence.
+- [Estilo Mongarde](../sites/estilo-mongarde.md) — MIT agent skill that applies Matheus Mongarde's ZapFlow OS dashboard style, with light and dark CSS, React components, icons and examples.
 - [Evil Charts](../sites/evil-charts.md) — Animated shadcn chart components on Recharts or ECharts, with llms.txt, a skill and an MCP server.
 - [ExpoKit](../sites/expokit.md) — Copy-paste UI components, blocks, app templates and charts for Expo and React Native, added with a CLI.
 - [Flourish](../sites/flourish.md) — An interactive data storytelling editor and gallery of working charts, maps and stories to study or adapt.

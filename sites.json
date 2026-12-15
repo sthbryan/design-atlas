@@ -8434,6 +8434,34 @@
       ]
     },
     {
+      "slug": "estilo-mongarde",
+      "path": "sites/estilo-mongarde.md",
+      "title": "Estilo Mongarde",
+      "description": "MIT agent skill that applies Matheus Mongarde's ZapFlow OS dashboard style, with light and dark CSS, React components, icons and examples.",
+      "url": "https://github.com/xCONEx/estilo-mongarde",
+      "type": "agent-skill",
+      "formats": "Agent Skill · light and dark CSS system · React components · 233 Lucide SVG icons · HTML examples",
+      "topics": [
+        "agent-skills",
+        "typography-and-styles",
+        "data-viz"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "MIT (© 2026 Matheus Mongarde; repository xCONEx/estilo-mongarde, v2.1.0, about 61 stars and 11 forks at review, created 14 December 2026). The README credits the visual style to Matheus Mongarde and ZapFlow OS and says the repo only packages it as a skill. Keep the CSS credit comment and LICENSE-ZapFlow.txt when copying CSS or components, and do not use the ZapFlow name or logo in your product. The 233 SVG icons are Lucide under ISC.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "interface-design",
+        "tremor",
+        "refero-styles"
+      ]
+    },
+    {
       "slug": "everlatern",
       "path": "sites/everlatern.md",
       "title": "Everlatern Academy",
