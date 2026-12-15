@@ -25,6 +25,8 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 - [axe-core](../sites/axe-core.md) — +
 - [Bits UI](../sites/bits-ui.md) — Headless, unstyled, accessible components for Svelte 5, with per-component llms.txt docs and complete Markdown documentation.
 - [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
+- [Fragiola](../sites/fragiola.md) — Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
+- [GOV.UK Design System](../sites/gov-uk-design-system.md) — GOV.UK styles, components and patterns for government services, with accessibility guidance and research notes; free under OGL v3.0.
 - [Nuxt UI](../sites/nuxt-ui.md) — Free Vue UI library of 125+ accessible components on Reka UI and Tailwind CSS, with MCP, agent skill and an llms.txt family.
 - [Pa11y](../sites/pa11y.md) — Open-source CLI and Node library for accessibility scans, with a CI runner and a choice of rule engines.
 - [Playwright CLI](../sites/playwright-cli.md) — Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.

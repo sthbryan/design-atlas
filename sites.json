@@ -198,6 +198,33 @@
       ]
     },
     {
+      "slug": "18f-ux-guide",
+      "path": "sites/18f-ux-guide.md",
+      "title": "18F UX Guide",
+      "description": "18F's practical UX guide: research planning, interviews, prototypes and design systems, with templates; public domain (CC0), archived in 2025.",
+      "url": "https://guides.18f.org/ux-guide/",
+      "type": "guidelines",
+      "formats": "UX guide · research methods · templates · prototype guidance · design system guidance",
+      "topics": [
+        "ux-patterns",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Public domain in the United States and waived worldwide under the CC0 1.0 Universal dedication at review; readers are invited to fork and adapt it.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "note": "Archived as of January 20, 2025; kept online as a reference and not updated.",
+      "related": [
+        "nielsen-norman-group",
+        "ux-patterns-guide",
+        "checklist-design",
+        "a11y-project"
+      ]
+    },
+    {
       "slug": "21st-dev",
       "path": "sites/21st-dev.md",
       "title": "21st.dev",
@@ -8271,6 +8298,38 @@
       ]
     },
     {
+      "slug": "eased",
+      "path": "sites/eased.md",
+      "title": "Eased UI",
+      "description": "Motion-first React components for shadcn: 75 free MIT components, 60 Pro pieces, tuned springs, MCP server, agent skill and llms.txt.",
+      "url": "https://eased.dev",
+      "type": "component-registry",
+      "formats": "shadcn component registry · motion inspector · MCP server · agent skill · llms.txt",
+      "topics": [
+        "components",
+        "motion",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp",
+        "skill",
+        "registry"
+      ],
+      "pricing": "freemium",
+      "licence": "75 free components under MIT at review. Eased UI Pro is a one-time purchase with a commercial licence for unlimited personal and client projects, no redistribution as a component library, UI kit or template pack. At review Solo was $79 (founding price, regular $199) and Team covers up to 10 developers at $449 regular price.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "motion-primitives",
+        "beui",
+        "reactbits",
+        "shadcn-ui"
+      ]
+    },
+    {
       "slug": "easing-wizard",
       "path": "sites/easing-wizard.md",
       "title": "Easing Wizard",
@@ -9929,6 +9988,38 @@
       ]
     },
     {
+      "slug": "fragiola",
+      "path": "sites/fragiola.md",
+      "title": "Fragiola",
+      "description": "Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.",
+      "url": "https://fragiola.com",
+      "type": "component-library",
+      "formats": "headless component libraries · shadcn registry · live examples · MCP server · agent skills · llms.txt",
+      "topics": [
+        "components",
+        "agents-and-prompts",
+        "accessibility"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp",
+        "skill",
+        "registry"
+      ],
+      "pricing": "free",
+      "licence": "Free to use at review: docs, live examples and source on GitHub under the fragiola organisation, with Fragiola UI copied through the shadcn registry. The site did not state a reuse licence for the packages or docs, so check the GitHub repos before shipping.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ark-ui",
+        "base-ui",
+        "shadcn-ui",
+        "nuxt-ui"
+      ]
+    },
+    {
       "slug": "frameblox",
       "path": "sites/frameblox.md",
       "title": "Frameblox",
@@ -11136,6 +11227,33 @@
       "related": [
         "visa-design-system",
         "cloudscape-data-visualization"
+      ]
+    },
+    {
+      "slug": "gov-uk-design-system",
+      "path": "sites/gov-uk-design-system.md",
+      "title": "GOV.UK Design System",
+      "description": "GOV.UK styles, components and patterns for government services, with accessibility guidance and research notes; free under OGL v3.0.",
+      "url": "https://design-system.service.gov.uk",
+      "type": "design-system",
+      "formats": "styles · components · patterns · accessibility guidance · community and roadmap · GOV.UK Frontend",
+      "topics": [
+        "documentation",
+        "accessibility",
+        "ux-patterns"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "All content is available under the Open Government Licence v3.0 at review, except where stated. GOV.UK Frontend code is open source on GitHub (alphagov/govuk-frontend).",
+      "licence_class": "cc-attribution",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "gov-scot-design-system",
+        "design-system-gallery",
+        "component-gallery",
+        "a11y-project"
       ]
     },
     {
@@ -14099,6 +14217,36 @@
       "status": "active",
       "related": [
         "freesound"
+      ]
+    },
+    {
+      "slug": "keyframery",
+      "path": "sites/keyframery.md",
+      "title": "Keyframery",
+      "description": "MIT-licensed library of 99 UI SDK components for React, Vue and Svelte, animated in plain CSS with five switchable motion styles and agent skill.",
+      "url": "https://keyframery.com",
+      "type": "component-library",
+      "formats": "component library · UI SDK components · plain CSS motion · optional Motion build · agent skill · llms.txt",
+      "topics": [
+        "components",
+        "motion",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Free and open source under MIT at review, with source on GitHub at keyframery/keyframery.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ark-ui",
+        "reka-ui",
+        "bits-ui",
+        "motion-primitives"
       ]
     },
     {
