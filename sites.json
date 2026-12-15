@@ -11409,6 +11409,31 @@
       ]
     },
     {
+      "slug": "growth-design",
+      "path": "sites/growth-design.md",
+      "title": "Growth.Design",
+      "description": "66 free comic-format UX case studies and a psychology principles library that explain why real products work, plus paid courses.",
+      "url": "https://growth.design",
+      "type": "gallery",
+      "formats": "case studies · comics · psychology principles · newsletter · paid courses",
+      "topics": [
+        "ux-patterns",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free case studies and a free newsletter subscription at review (sign-up required to get weekly comics). Courses and masterclasses are paid. The site states all rights reserved; no reuse licence is published.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "the-uxologist",
+        "nielsen-norman-group",
+        "ux-knowledge-base"
+      ]
+    },
+    {
       "slug": "gsap",
       "path": "sites/gsap.md",
       "title": "GSAP",
@@ -29079,6 +29104,32 @@
       ]
     },
     {
+      "slug": "ux-writing-hub",
+      "path": "sites/ux-writing-hub.md",
+      "title": "UX Writing Hub",
+      "description": "UX writing and content design hub with a free blog, podcast, free courses and style guide roundups, plus paid academy training and agency work.",
+      "url": "https://uxwritinghub.com",
+      "type": "documentation",
+      "formats": "blog · podcast · free courses · newsletter · style guide roundup · job board · paid academy and agency",
+      "topics": [
+        "ux-patterns",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free to read at review: blog, podcast, newsletter, two free courses, job board and guides such as the 16 content style guides roundup. The UX Writing Academy, company training, workshops and agency services are paid. No reuse licence is stated.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ux-center",
+        "the-uxologist",
+        "nielsen-norman-group",
+        "ux-patterns-guide"
+      ]
+    },
+    {
       "slug": "v-fonts",
       "path": "sites/v-fonts.md",
       "title": "V-Fonts",
@@ -30633,6 +30684,35 @@
         "keepliminal",
         "cameronsworld",
         "spacejam1996"
+      ]
+    },
+    {
+      "slug": "zeroheight",
+      "path": "sites/zeroheight.md",
+      "title": "zeroheight",
+      "description": "Design system management platform: connect Figma, Storybook and code, publish docs, manage tokens and give agents context over MCP.",
+      "url": "https://zeroheight.com",
+      "type": "design-workspace",
+      "formats": "design system platform · documentation sites · design tokens · AI assistant · MCP server · API",
+      "topics": [
+        "documentation",
+        "design-tokens",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Commercial platform with a free plan at review ($0, 1 editor, 1 styleguide, 1 token set, MCP with 500 calls a month). Starter is $49 per editor a month billed yearly at review (about $59 monthly), Enterprise has custom pricing. Content and tools belong to zeroheight.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "design-system-gallery",
+        "component-gallery",
+        "specimen"
       ]
     },
     {
