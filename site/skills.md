@@ -67,7 +67,6 @@ These are external skills, not part of the atlas. They install with the `skills`
 |---|---|---|
 | [unslop](https://github.com/heydamir/unslop) | Audits slop tells (purple gradients, glows, emoji labels, shouty copy, uneven spacing), sets a product-specific direction, then fixes in passes: spacing, colour, icons, copy, type, layout, details, visuals, motion. CC BY 4.0. | `npx skills add https://github.com/heydamir/unslop --skill unslop` · [skills.sh](https://www.skills.sh/heydamir/unslop/unslop) |
 | [impeccable](https://github.com/pbakaus/impeccable) | Design vocabulary plus 24 commands: critique, audit, polish, typeset, layout, animate, colorize, harden and more. Apache-2.0. | `npx impeccable install` or `npx skills add pbakaus/impeccable` · [docs](https://impeccable.style/docs) |
-| [frontend-design](https://github.com/anthropics/skills) | Anthropic's skill that forces a deliberate aesthetic direction and avoids generic AI aesthetics. | `npx skills add https://github.com/anthropics/skills --skill frontend-design` · [skills.sh](https://www.skills.sh/anthropics/skills/frontend-design) |
 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Art direction with reference images, three design dials and a pre-flight checklist for landing pages. | `npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend"` · [docs](https://www.tasteskill.dev/docs) |
 | [anti-ai-slop-ui](https://github.com/rwcod/anti-ai-slop-ui) | Forces a product-specific direction, tokens and an anti-slop quality gate before UI code is written. | `npx skills add rwcod/anti-ai-slop-ui -g -y` |
 | [anti-ai-slop](https://github.com/muris11/anti-ai-slop) | 17 skills covering UI, layout, copywriting, dashboard, forms, motion and code, with ~180 P0–P6 indicators. | `npx skills add muris11/anti-ai-slop --all -g` |
@@ -77,6 +76,11 @@ These are external skills, not part of the atlas. They install with the `skills`
 | [design-review (humbleteam)](https://github.com/humbleteam/design-review) | 0–4 ship-readiness score, up to six prioritized issues with Before/After/Why. | `npx skills add https://github.com/humbleteam/design-review --skill design-review` |
 | [ui-polish (cindyeme)](https://github.com/cindyeme/ui-polish) | Audits and polishes UI so it feels clear, calm, trustworthy and premium. | `npx skills add cindyeme/ui-polish` |
 | [no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) | Guardrail against glassmorphism, gradient abuse, fake dashboards and vague SaaS copy. | Clone and copy to `~/.claude/skills/` |
+| [anti-slop](https://github.com/molveau/skills) | Removes the AI-generated look from a UI: sets a direction, lists 20 tells and ships a `detect-tells` script beside five other skills. MIT. | `npx skills add molveau/skills -s anti-slop` |
+| [design-taste](https://github.com/arez-xd/ux-ui-design-taste) | Product-designer judgment for coding agents, built to separate intentional UI from generated slop. MIT. | `npx skills add arez-xd/ux-ui-design-taste --skill design-taste` |
+| [interface-craft](https://github.com/jramiresbrito/interface-craft) | One skill that gathers rules from Emil Kowalski, Rauno Freiberg, the Vercel Web Interface Guidelines and Refactoring UI into build, review and break modes. MIT. | `npx skills add jramiresbrito/interface-craft` |
+| [finesse](https://github.com/arjunlohan/finesse) | Design-engineering craft as defaults: motion tokens, interaction states, depth, type, layout, colour, performance and accessibility. MIT. | `npx skills add arjunlohan/finesse` |
+| [design-review skills (Nightingall)](https://github.com/Nightingall/design-review-skills) | Two reviews: a Dieter Rams product-judgement review and a UI craft review drawn from Müller-Brockmann. MIT. | Claude Code plugin: `/plugin marketplace add Nightingall/design-review-skills` |
 
 ### Design direction and build
 
@@ -88,10 +92,22 @@ These are external skills, not part of the atlas. They install with the `skills`
 | [design-md (Google Labs)](https://github.com/google-labs-code/stitch-skills) | Reads a Google Stitch project and writes a semantic `DESIGN.md` as source of truth. | `npx skills add google-labs-code/stitch-skills --skill design-md --global` |
 | [shadcn](https://github.com/shadcn-ui/ui) | Reads `components.json`, runs `shadcn info`, enforces composition rules. | `pnpm dlx skills add shadcn/ui` or `npx skills@latest add shadcn-ui/ui --skill shadcn` · [docs](https://ui.shadcn.com/docs/skills) |
 | [Vercel agent skills](https://github.com/vercel-labs/agent-skills) | Web design guidelines, React best practices, composition patterns, view transitions. | `npx skills add vercel-labs/agent-skills` · [docs](https://vercel.com/docs/agent-resources/skills) |
-| [emil-design-eng](https://github.com/emilkowalski/skills) | Motion and detail craft: press feedback, tooltip delays, easing and duration rules. | `npx skills add emilkowalski/skills --skill emil-design-eng` |
+| [emil-design-eng](https://github.com/emilkowalski/skills) | Motion and detail craft: press feedback, tooltip delays, easing and duration rules. The 19-skill suite also covers animate, choreograph, gestures, apple-design, review-animations, improve-animations, break-ui and learn-taste. MIT. | `npx skills add emilkowalski/skills --skill emil-design-eng` · [all skills](https://emilkowal.ski/skill) |
 | [web-design-guidelines (Vercel)](https://github.com/vercel-labs/agent-skills) | Audits UI code against 100+ Web Interface Guidelines rules. | `npx skills add vercel-labs/agent-skills --skill web-design-guidelines` |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Searchable catalog of styles, palettes, fonts and UX rules that generates a design system. | `npx ui-ux-pro-max-cli init --ai universal` |
 | [interface-design](https://github.com/Dammyjay93/interface-design) | Coherent product and dashboard visual language that remembers decisions across sessions. | `npx skills@latest add Dammyjay93/interface-design --skill interface-design` |
+
+### UX principles and interface craft
+
+These cover the rules beneath the visuals: why a flow works, how a design system holds together and which failures block a ship. The principles themselves live in the atlas as [Laws of UX](../sites/laws-of-ux.md).
+
+| Skill | What it does | Install / link |
+|---|---|---|
+| [laws-of-ux (FasalZein)](https://github.com/FasalZein/design-skills) | Turns 30 Laws of UX into constraints grouped by engineering decision, with a decision matrix and audit, beside `design-craft` and `design-qa` quality gates. Licence not stated in the repo at check; read it before reuse. | `npx skills add FasalZein/design-skills -g -s laws-of-ux` |
+| [raphaelsalaja/skills](https://github.com/raphaelsalaja/skills) | 52 interface skills: laws-of-ux, colour, motion, defaults, copy, restraint, verification, keyboard and alignment. MIT. | `npx skills add raphaelsalaja/skills` |
+| [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | Modular review and polish suite: better-interface, better-ui, better-typography, better-colors, better-layout, better-accessibility, better-writing and more. MIT. | `npx skills add jakubkrehel/skills` |
+| [dembrandt-skills](https://github.com/dembrandt/dembrandt-skills) | 45 design-system skills that load when relevant: Nielsen heuristics, WCAG, modular type scales, algorithmic palettes, elevation, button states and dark mode. MIT. | `npx skills add dembrandt/dembrandt-skills --all` |
+| [AccessLint skills](https://github.com/AccessLint/skills) | Five WCAG 2.2 skills: scan, inspect, an audit method, fixes and diffs, with severity and evidence for each finding. MIT stated in the README; no licence file at check. | `npx skills add AccessLint/skills` |
 
 ### Where to browse more
 
@@ -115,7 +131,7 @@ A small Vue take on the mdxcn pattern, built with the site tokens and no React o
 
 <AtlasCallout title="Prototype" tone="tip">
 
-This callout and the steps below are a prototype, not part of the atlas system yet. They borrow the dashed frame and the title on the top edge from mdxcn, and restyle them with the bone and brass palette.
+This callout and the steps below are a prototype, not part of the atlas system yet. They borrow the dashed frame and the title on the top edge from mdxcn, and restyle them with the graphite palette.
 
 </AtlasCallout>
 
