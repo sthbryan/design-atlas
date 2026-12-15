@@ -12,7 +12,7 @@ licence: Browsing the examples is free. Video generation uses one-time credit pa
 licence_class: mixed
 reviewed: 2026-09-30
 status: broken
-note: The site answers HTTP 503 (flagged dead by the 2026-12-06 URL health report and re-checked the same day).
+note: The site answers HTTP 503 (flagged dead by the 2026-12-06 URL health report and re-checked the same day; still 503 on 2026-12-15).
 related: [motionwiki, motion-dev, vibeprompts]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)

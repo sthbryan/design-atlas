@@ -11608,6 +11608,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-12-14",
       "status": "broken",
+      "note": "The original site is gone. The domain now redirects to a 2019 It's Nice That article about the studio's closure (checked 2026-12-15).",
       "related": [
         "brutalist-websites",
         "basement-studio",
@@ -12700,7 +12701,7 @@
       "licence_class": "mixed",
       "reviewed": "2026-11-26",
       "status": "broken",
-      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06).",
+      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06 and 2026-12-15).",
       "related": [
         "iconoir",
         "3dicons",
@@ -15297,6 +15298,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-12-14",
       "status": "broken",
+      "note": "The URL now redirects to glevsky.com, an unrelated Webflow developer site. The experiment is no longer online (checked 2026-12-15).",
       "related": [
         "brutalist-websites",
         "studio-brot",
@@ -17913,7 +17915,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-11-26",
       "status": "broken",
-      "note": "The site returns 404 on both nexui.dev and www.nexui.dev (checked twice, 2026-11-26; still 404 on 2026-12-06).",
+      "note": "The site returns 404 on both nexui.dev and www.nexui.dev (checked twice, 2026-11-26; still 404 on 2026-12-06 and 2026-12-15).",
       "related": [
         "shadcn-ui",
         "tremor",
@@ -20653,7 +20655,7 @@
       "licence_class": "mixed",
       "reviewed": "2026-09-30",
       "status": "broken",
-      "note": "The site answers HTTP 503 (flagged dead by the 2026-12-06 URL health report and re-checked the same day).",
+      "note": "The site answers HTTP 503 (flagged dead by the 2026-12-06 URL health report and re-checked the same day; still 503 on 2026-12-15).",
       "related": [
         "motionwiki",
         "motion-dev",
@@ -26383,7 +26385,7 @@
       "licence": "Commercial product with lifetime access listed at $239 one-time or $192 a year at review. A reuse licence for the copied inspiration was not verified, and a copy action is not a licence grant.",
       "licence_class": "proprietary-paid",
       "reviewed": "2026-12-07",
-      "status": "broken",
+      "status": "active",
       "related": [
         "footer-design",
         "sectionmaster",
@@ -27207,7 +27209,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-11-26",
       "status": "broken",
-      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06).",
+      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06 and 2026-12-15).",
       "related": [
         "awwwards",
         "siteinspire",
