@@ -9,23 +9,19 @@ description: Three installable agent skills. design-atlas finds and inspects ref
 import AtlasPalette from "./.vitepress/theme/components/AtlasPalette.vue"
 </script>
 
-**Better Design** takes a rough brief through mockups, a design decision, implementation and verification. It works offline with the material in your project. The optional Atlas adds real examples when a design question needs research.
+[**Better Design**](#better-design) is our standalone UI design skill at Design Atlas. It turns a rough brief into mockups, waits for your choice and builds the selected interface. It works offline with your project. Atlas research is optional.
+
+We combined lessons from design, UX and accessibility reviews into one workflow. [Read the skill](../skills/better-design/SKILL.md) or [see what shaped it](../skills/better-design/CREDITS.md).
 
 ## Install
 
-Any agent the [`skills` CLI](https://github.com/vercel-labs/skills) supports:
+Install Better Design on its own with the [skills CLI](https://github.com/vercel-labs/skills).
 
 ```sh
-npx skills add sthbryan/design-atlas
-```
-
-Install one skill, or target one agent:
-
-```sh
-npx skills add sthbryan/design-atlas --skill design-atlas-ui
 npx skills add sthbryan/design-atlas --skill better-design
-npx skills add sthbryan/design-atlas --agent codex
 ```
+
+To install all three Design Atlas skills, run `npx skills add sthbryan/design-atlas`.
 
 Claude Code can install the atlas as a plugin, which also bundles the pages:
 
@@ -36,7 +32,7 @@ Claude Code can install the atlas as a plugin, which also bundles the pages:
 
 Installers copy the selected skill folder only, so each skill works outside a clone. `design-atlas` reads a local clone or its bundled catalog, `design-atlas-ui` carries its own references and `DESIGN.md` validator, and `better-design` carries its full reference set with no atlas dependency.
 
-## Better Design (1.0.0)
+## Better Design (1.0.0) {#better-design}
 
 Try a brief with an unresolved decision.
 
