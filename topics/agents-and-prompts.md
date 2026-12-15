@@ -121,7 +121,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Lottie](../sites/lottiefiles.md) — Huge Lottie library, Creator editor with an MIT MCP, and dotLottie players; its licence and terms conflict.
 - [Lounchpad](../sites/lounchpad.md) — Site selling reusable AI skills and prompt templates that claim to cut token costs; sparse landing with no public catalogue.
 - [Lovable Prompts](../sites/lovable-prompts.md) — 122 free copy-paste prompts for Lovable, each naming the states the builder skips, with the credit cost of four builds measured and published.
-- [Lucide Animated](../sites/lucide-animated.md) — 467 hover-animated Lucide icons with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
+- [Lucide Animated](../sites/lucide-animated.md) — 467 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
 - [MagicPath](../sites/magicpath.md) — Design interactive interfaces on a shared canvas, then browse live prototypes and bring selected designs into code with supported agents.
 - [make.design](../sites/make-design.md) — Paid solo-made generator turning one prompt into landing page, app or marketing mockups as images; public showcase gallery.
 - [mapcn](../sites/mapcn.md) — Map components distributed as a shadcn/ui registry, with a "copy prompt for your agent" button.
@@ -185,6 +185,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [SkySend](../sites/skysend.md) — Minimal encrypted file-sharing landing page that explains its security model through a centered hero, terminal install example and concise proof points.
 - [Slidshift](../sites/slidshift.md) — Library of 1,180 designed presentation slides in 45 categories, copyable to Figma or as HTML for AI chats; 135 free.
 - [Smooth UI](../sites/smooth-ui.md) — 198 MIT animated components with a large AI-interface set, llms.txt, JSON catalog and a no-auth REST API.
+- [Snapicon](../sites/snapicon.md) — 1,671 animated SVG icons for React and Next.js: 250 free, one-time Pro licences, shadcn registry, Figma, MCP server and llms.txt.
 - [Spline](../sites/spline.md) — Browser and desktop 3D tool with an event system, code and glTF export, and an MCP server in the desktop app.
 - [squig](../sites/squig.md) — A wireframing canvas where real UI components render as hand-drawn sketches, with an agent bridge into the open tab.
 - [SRCL](../sites/srcl.md) — Terminal-aesthetic React kit plus matching CLI framework, with llms.txt, AGENTS.md catalogue and porting skills.
