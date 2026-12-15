@@ -116,7 +116,7 @@ Rules for the file:
 
 The agent skills live in `skills/<name>/`, and `.claude-plugin/` publishes them as a Claude Code plugin. When you change one:
 
-- Keep one owner per rule. `design-atlas` owns finding references, the brief and the licence rules in its `references/licence-guide.md`. `design-atlas-ui` owns the DESIGN.md workflow, the visual rules and verification. Point to the owner instead of restating a rule in the other skill.
+- Keep one owner per rule. `design-atlas` owns finding references, the brief and the licence rules in its `references/licence-guide.md`. `design-atlas-ui` owns its DESIGN.md workflow, the visual rules and verification. `better-design` is a standalone synthesis: it repeats rules on purpose so it can be installed alone, and defers to a project's DESIGN.md and to `design-atlas-ui` when that format is in use. When the atlas skills share a rule, point to the owner instead of restating it in the other atlas skill.
 - Keep each skill folder self-contained, because installers copy only that folder. Never link across skills with a relative path; name the sibling skill in backticks.
 - Keep the frontmatter to `name` (equal to the folder name), `description` (at most 1,024 characters, no angle brackets, naming the sibling skill as the boundary), `license` and `metadata`.
 - Don't edit `skills/design-atlas/references/catalog.json`, `hub-map.md` or `search-index.json`. `bun run build` writes them from the site pages, and `bun run check` fails when they are stale.
@@ -124,6 +124,7 @@ The agent skills live in `skills/<name>/`, and `.claude-plugin/` publishes them 
 - Scripts use Node built-ins only, with no dependencies and no comments. They print JSON on stdout, errors on stderr and answer `--help`.
 - Run the skill's evals before you open a pull request: `bun run evals` (`node scripts/evals.mjs`) validates the cases in `evals/evals.json` and the queries in `evals/triggers.json`, runs deterministic smoke checks with the skill present and verifies they are unavailable without it, and marks transcript-dependent cases as skipped. It does not run live agent transcripts; say in the pull request which cases you ran and what changed.
 - For a release, bump `metadata.version` in each changed `SKILL.md` and `version` in `.claude-plugin/plugin.json` together.
+- Each skill folder ships its own `LICENSE` and `CREDITS.md`. A new skill also needs `references/`, `evals/evals.json` and `evals/triggers.json`, and must be registered in `scripts/evals.mjs`, `.claude-plugin/`, `README.md`, `AGENTS.md`, `site/skills.md` and the skill list `scripts/build.mjs` writes to `llms.txt`.
 - `bun run check` also checks that every relative link in `skills/` resolves.
 
 ## The styles corpus

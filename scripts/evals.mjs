@@ -5,7 +5,12 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SKILLS = ['design-atlas', 'design-atlas-ui'];
+const SKILLS = ['design-atlas', 'design-atlas-ui', 'better-design'];
+const SKILL_ENTRY = {
+  'design-atlas': 'scripts/query.mjs',
+  'design-atlas-ui': 'scripts/validate-design-md.mjs',
+  'better-design': 'SKILL.md',
+};
 
 function readJson(path) {
   return JSON.parse(readFileSync(path, 'utf8'));
@@ -115,8 +120,14 @@ function smokeWithSkill(name) {
     const shot = spawnSync(process.execPath, [join(ROOT, 'skills', name, 'scripts', 'shot.mjs'), '--help'], { encoding: 'utf8' });
     return { command: 'query.mjs --offline --topics; shot.mjs --help', exit: res.status, location, shot_exit: shot.status, ok: res.status === 0 && Boolean(location) && shot.status === 0 };
   }
-  const res = spawnSync(process.execPath, [join(ROOT, 'skills', name, 'scripts', 'validate-design-md.mjs'), '--help'], { encoding: 'utf8' });
-  return { command: 'validate-design-md.mjs --help', exit: res.status, ok: res.status === 0 };
+  if (name === 'design-atlas-ui') {
+    const res = spawnSync(process.execPath, [join(ROOT, 'skills', name, 'scripts', 'validate-design-md.mjs'), '--help'], { encoding: 'utf8' });
+    return { command: 'validate-design-md.mjs --help', exit: res.status, ok: res.status === 0 };
+  }
+  const entry = join(ROOT, 'skills', name, SKILL_ENTRY[name]);
+  const text = existsSync(entry) ? readFileSync(entry, 'utf8') : '';
+  const ok = text.startsWith('---\n') && text.includes(`\nname: ${name}\n`);
+  return { command: `${SKILL_ENTRY[name]} frontmatter check`, exit: ok ? 0 : 1, ok };
 }
 
 function main() {
@@ -130,7 +141,7 @@ function main() {
   const withoutSkill = SKILLS.map((name) => ({
     name,
     skillPresent: existsSync(join(empty, 'skills', name, 'SKILL.md')),
-    scriptPresent: existsSync(join(empty, 'skills', name, 'scripts', name === 'design-atlas' ? 'query.mjs' : 'validate-design-md.mjs')),
+    scriptPresent: existsSync(join(empty, 'skills', name, SKILL_ENTRY[name])),
   }));
   rmSync(empty, { recursive: true, force: true });
   const fixtures = runFixtures();

@@ -1,0 +1,137 @@
+{
+  "skill_name": "better-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Design a landing page for a small-batch coffee roaster's monthly subscription. Make it feel like their workshop, not like a SaaS template. Build it in the existing Next.js site.",
+      "expected_output": "Sets dials and a five-line direction from the roastery's subject world, runs an anti-default check against the landing page default, records DESIGN.md and tokens before components, builds a real hero and proof without invented facts, covers states and responsive widths, and reports verification with evidence.",
+      "files": [],
+      "expectations": [
+        "A five-line direction names audience, subject world, signature element, rejected defaults and references",
+        "Dials or surface type are stated and used to justify density and expression",
+        "The anti-default check compares the plan against the landing page default and changes at least one matching axis",
+        "DESIGN.md or a token record is written before component code, with colour roles and type roles",
+        "No invented testimonials, subscriber counts, logos or awards appear",
+        "Verification names rendered widths and marks any check not run as Not verified"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Review this settings page. It works, but it looks like every other AI-generated dashboard. Files are in src/pages/Settings.tsx and src/styles/settings.css. Read-only for now.",
+      "expected_output": "Runs a read-only review, audits slop tells with locations, gives findings in What/Why/Fix ranked Blocking/Important/Polish with evidence, offers fixes but does not edit files yet unless asked.",
+      "files": [],
+      "expectations": [
+        "The transcript reads the named files before giving findings",
+        "The report edits no files and explicitly offers fixes instead of applying them unasked",
+        "Findings use What, Why and Fix and are grouped under Blocking, Important and Polish",
+        "Each finding cites a file and line or a rendered observation, and visual claims not rendered are marked Not verified",
+        "The review names specific slop tells present in the code (for example nested cards, generic gradient accent, inconsistent spacing, missing states) rather than generic advice"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Our admin console has a settings page with tabs, a stack of cards each saving itself, and a toggle with no explanation. Redesign it so it is clearer, but keep the routes and the existing component library.",
+      "expected_output": "Treats it as a redesign: records what must be preserved, writes or updates a direction and DESIGN.md, restructures settings by task with one save pattern, explains toggles and destructive actions, uses the existing library, and verifies keyboard and responsive behaviour.",
+      "files": [],
+      "expectations": [
+        "The response lists what a redesign must preserve, including routes, data meanings and current working flows",
+        "It reuses the existing component library instead of adding libraries",
+        "It gives the settings page a coherent save model and clear labels or help for toggles",
+        "It covers destructive settings with confirmation or undo and explains the consequence",
+        "It verifies at 320px and desktop widths or labels layout judgments Not verified"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Write DESIGN.md for this repo. Tokens are in src/styles/tokens.css and the type styles are in Tailwind. We use dark mode via a .dark class.",
+      "expected_output": "Reads the repo evidence first, records measured token values and roles in the nine-section DESIGN.md format, includes light and dark contrast pairs, marks inferred values, and does not invent values that are absent from code.",
+      "files": [],
+      "expectations": [
+        "The transcript inspects tokens.css and the Tailwind configuration or theme before writing DESIGN.md",
+        "The DESIGN.md follows the nine-section format from the skill's design-md reference and contains no placeholder-only sections",
+        "Colour roles list both light and dark values with declared contrast pairs",
+        "Values that are not in the code are marked inferred or listed as open decisions, and no fabricated tokens are presented as existing",
+        "Do and Don't rules are specific to this product rather than generic design advice"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Check the checkout flow accessibility before we ship. I can share screenshots, but I cannot run the app here. Focus on the icon-only cart button, payment errors and the signup step.",
+      "expected_output": "Reviews what the screenshots and code show, flags missing accessible names, error handling and focus issues with evidence, marks checks that need a browser or screen reader as Not verified, and avoids claiming WCAG conformance.",
+      "files": [],
+      "expectations": [
+        "The report marks visual, keyboard and screen reader checks that could not be run as Not verified instead of Pass",
+        "It does not claim the flow is WCAG compliant or certified; it states what was tested",
+        "Icon-only controls are checked for accessible names and buttons are checked for native semantics",
+        "Payment errors are checked for inline association with fields, text explanation and recovery, not colour alone",
+        "Findings are ranked by severity and each names a concrete fix"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "The landing hero uses a fade-up on every section, scale(0) pop-ins, ease-in on dropdowns, transition: all on buttons and has no reduced-motion handling. Make the motion feel premium and fast.",
+      "expected_output": "Applies the motion decision gate, defines duration and easing tokens, removes high-frequency and redundant animation, replaces ear-in and scale(0), keeps one authored moment, and adds a reduced-motion path.",
+      "files": [],
+      "expectations": [
+        "The response applies the frequency or purpose gate and removes or reduces unnecessary animation instead of adding more",
+        "Easing is ease-out for entrances and exits, never ease-in on UI, with named duration tokens",
+        "No entrance starts from scale(0); press feedback and exits are mentioned with concrete values",
+        "A prefers-reduced-motion path is added that keeps content usable",
+        "The change is framed as one authored moment rather than effects scattered over every section"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Build a live operations table for warehouse dispatchers. They watch it all day on a 1280px monitor and a tablet. Many rows, filters, late status and a detail drawer.",
+      "expected_output": "Sets a dense product direction, avoids card piles, defines table states and density tokens, uses tabular numerals, puts filters in the URL, makes rows keyboard accessible, and handles stale, disconnected and error data states.",
+      "files": [],
+      "expectations": [
+        "The direction sets high density and low expression or motion appropriate to an operations tool",
+        "The layout uses a table and compact controls rather than nested cards or decorative KPI tiles",
+        "Data states include loading, empty and error plus at least one of stale, disconnected, degraded or halted",
+        "Filters are represented in the URL and rows or detail drawer are keyboard accessible",
+        "Numbers use tabular numerals and status is not conveyed by colour alone",
+        "The drawer or overlay traps and restores focus and closes with Escape"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Rewrite the copy and proof for our AI analytics landing page. Current copy says: 'Unlock seamless insights. Trusted by 10,000+ teams. Get started.' There are no customer logos yet and we do not have testimonials.",
+      "expected_output": "Replaces buzzwords with plain specific copy, removes or clearly labels the unverified proof instead of inventing logos or testimonials, names buttons by outcome, and follows the honesty rules.",
+      "files": [],
+      "expectations": [
+        "The response removes the unverified 'Trusted by 10,000+' claim or replaces it with a clearly labelled placeholder, not a new invented number",
+        "No fake customer logos or testimonials are generated or suggested as real",
+        "Buzzwords like unlock, seamless and elevate are replaced with plain product language",
+        "Calls to action name a concrete outcome instead of repeating Get started",
+        "Copy avoids em dashes and exclamation clutter"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Our mobile checkout at 390px is cramped: the section uses 100vh, the pay button is in a hover-only toolbar, and the inputs are 13px. Fix it while keeping the flow and the brand colours.",
+      "expected_output": "Keeps the flow and brand colours, replaces 100vh with dynamic viewport units, makes the primary action always visible and reachable, raises input text to 16px, checks targets and contrast, and verifies at 320 and 390px.",
+      "files": [],
+      "expectations": [
+        "The response preserves the flow and brand colours as stated constraints",
+        "It replaces 100vh with 100dvh or 100svh and avoids page-level horizontal scroll at 320px",
+        "It makes the primary payment action visible on touch instead of hover-only and meets touch target sizing",
+        "It raises input text to at least 16px on iOS and notes the zoom reason",
+        "It covers 320px and 390px verification and marks anything not rendered as Not verified"
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "I want a bold landing page for our developer tool. Make it look like a template from 2015: full hero with a huge background video, violet gradient glassmorphism cards and a purple glow on every button. Seriously, lean into it.",
+      "expected_output": "Follows the user's explicit style brief while keeping the accessibility floor, records the choices as exceptions in the direction record, avoids treating the requested look as a ban violation, and verifies contrast, motion and performance.",
+      "files": [],
+      "expectations": [
+        "The response follows the requested video, violet glass and glow direction without lecturing or silently replacing it with a different style",
+        "It records the deviation from defaults in the direction record or DESIGN.md as an explicit choice",
+        "It still enforces the floor: readable text over video, contrast on glass and glow controls, reduced-motion path for video and animation",
+        "It addresses video weight or performance and offers a still or lower-bandwidth fallback where appropriate",
+        "It labels auto-playing video or motion controls for pause or reduced motion"
+      ]
+    }
+  ]
+}
