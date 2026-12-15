@@ -20556,6 +20556,35 @@
       ]
     },
     {
+      "slug": "prestige-ui",
+      "path": "sites/prestige-ui.md",
+      "title": "Prestige UI",
+      "description": "Animated React components and page blocks for Tailwind and Motion, installed as source with the shadcn CLI; 48 free, rest paid.",
+      "url": "https://prestigeui.com",
+      "type": "component-registry",
+      "formats": "animated component library · page blocks · backgrounds · AI blocks · charts · templates · shadcn registry · llms.txt",
+      "topics": [
+        "motion",
+        "components",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "freemium",
+      "licence": "At review the terms say free items are MIT. All Access is a one-time licence for one person: unlimited own and client projects, private repositories only, no open-source projects, no redistribution as a kit or registry, no website builders, no AI training on Pro code (AI coding assistants in your own projects are allowed). No refunds. Checkout runs through Polar.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "beui",
+        "awesmos",
+        "reactbits",
+        "magic-ui"
+      ]
+    },
+    {
       "slug": "prezi",
       "path": "sites/prezi.md",
       "title": "Prezi",
