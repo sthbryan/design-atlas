@@ -1,9 +1,13 @@
-// Ordered (Bayer 8×8) dither of an image into a transparent canvas, one ink colour.
-// The canvas stays invisible until its first frame is drawn, so a slow image never
-// shows an empty plate. Options come from data attributes on the canvas:
-// src, invert (ink the dark lines of a print), crop ("x y w h" as fractions), focus ("x y"), cell (CSS px), gamma, contrast,
-// quiet ("from to": fade the ink in from the left, or from the top on tall canvases),
-// reveal (ms) and spotlight (brighten the plate around a mouse pointer).
+// Home plate: ordered (Bayer 8×8) dither of a public-domain artwork into a transparent canvas,
+// in one ink. Loaded as a module from the page head, so it draws before Vue hydrates; the
+// AtlasHero component calls window.atlasPlate.mount() again after client-side navigation.
+//
+// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), cell (CSS px), gamma,
+// contrast, tone-light and tone-dark (lit | lines | shadow), fade ("top bottom left right" as
+// fractions of the canvas, dithered rather than masked), reveal (ms) and spotlight.
+//   lit     ink where the artwork is bright (marble on a dark plate)
+//   lines   ink where it is dark (an engraving's lines)
+//   shadow  ink in the shadows of a bright subject, kept inside the subject's silhouette
 
 const BAYER = (() => {
   let m = [[0]];
@@ -29,16 +33,48 @@ function load(src) {
   return images.get(src);
 }
 
-function inkColor(canvas) {
-  const [r, g, b] = getComputedStyle(canvas).color.match(/[\d.]+/g).map(Number);
-  return [r, g, b];
+// Resolve any CSS colour (including color-mix, which computes to color(srgb …)) to 0–255 RGB.
+function rgb(value) {
+  const probe = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+  probe.fillStyle = value;
+  probe.fillRect(0, 0, 1, 1);
+  return Array.from(probe.getImageData(0, 0, 1, 1).data.slice(0, 3));
 }
 
-export function mountDither(canvas) {
+const smooth = (a, b, x) => {
+  const t = Math.min(1, Math.max(0, (x - a) / (b - a)));
+  return t * t * (3 - 2 * t);
+};
+
+function blur(src, w, h, r) {
+  const tmp = new Float32Array(w * h);
+  const out = new Float32Array(w * h);
+  for (let y = 0; y < h; y++) {
+    let acc = 0;
+    for (let x = -r; x <= r; x++) acc += src[y * w + Math.min(w - 1, Math.max(0, x))];
+    for (let x = 0; x < w; x++) {
+      tmp[y * w + x] = acc / (2 * r + 1);
+      acc += src[y * w + Math.min(w - 1, x + r + 1)] - src[y * w + Math.max(0, x - r)];
+    }
+  }
+  for (let x = 0; x < w; x++) {
+    let acc = 0;
+    for (let y = -r; y <= r; y++) acc += tmp[Math.min(h - 1, Math.max(0, y)) * w + x];
+    for (let y = 0; y < h; y++) {
+      out[y * w + x] = acc / (2 * r + 1);
+      acc += tmp[Math.min(h - 1, y + r + 1) * w + x] - tmp[Math.max(0, y - r) * w + x];
+    }
+  }
+  return out;
+}
+
+function mountCanvas(canvas) {
+  if (canvas.atlasDispose) return canvas.atlasDispose;
   const d = canvas.dataset;
+  const root = document.documentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const ctx = canvas.getContext('2d');
-  let lum = null;
+  let ink = null;
   let frame = null;
   let w = 0;
   let h = 0;
@@ -63,31 +99,36 @@ export function mountDither(canvas) {
     const sw = cw * img.naturalWidth;
     const sh = ch * img.naturalHeight;
     const scale = Math.max(w / sw, h / sh);
-    const dw = sw * scale;
-    const dh = sh * scale;
-    o.drawImage(img, cx * img.naturalWidth, cy * img.naturalHeight, sw, sh, (w - dw) * fx, (h - dh) * fy, dw, dh);
+    o.drawImage(img, cx * img.naturalWidth, cy * img.naturalHeight, sw, sh, (w - sw * scale) * fx, (h - sh * scale) * fy, sw * scale, sh * scale);
     const px = o.getImageData(0, 0, w, h).data;
     const gamma = Number(d.gamma || 1);
     const contrast = Number(d.contrast || 1);
-    const invert = 'invert' in d;
-    const [qa, qb] = (d.quiet || '0 0').split(' ').map(Number);
-    const tall = h > w * 1.05;
-    lum = new Float32Array(w * h);
+    const tone = (root.classList.contains('dark') ? d.toneDark : d.toneLight) || 'lit';
+    const raw = new Float32Array(w * h);
+    const lit = new Float32Array(w * h);
+    for (let i = 0; i < w * h; i++) {
+      raw[i] = (0.2126 * px[i * 4] + 0.7152 * px[i * 4 + 1] + 0.0722 * px[i * 4 + 2]) / 255;
+      lit[i] = (Math.pow(raw[i], gamma) - 0.5) * contrast + 0.5;
+    }
+    const subject = tone === 'shadow' ? blur(lit, w, h, Math.max(2, Math.round(Math.min(w, h) / 60))) : null;
+    const [ft, fb, fl, fr] = (d.fade || '0 0 0 0').split(' ').map(Number);
+    ink = new Float32Array(w * h);
     for (let y = 0; y < h; y++) {
+      const v = y / h;
+      // Squared ramps keep the first rows of a fade empty instead of sprinkling stray dots.
+      const ey = (ft ? smooth(0, ft, v) ** 2 : 1) * (fb ? smooth(0, fb, 1 - v) ** 2 : 1);
       for (let x = 0; x < w; x++) {
+        const u = x / w;
         const i = y * w + x;
-        let v = (0.2126 * px[i * 4] + 0.7152 * px[i * 4 + 1] + 0.0722 * px[i * 4 + 2]) / 255;
-        v = (Math.pow(v, gamma) - 0.5) * contrast + 0.5;
-        if (invert) v = 1 - v;
-        if (qb > qa) {
-          const k = Math.min(1, Math.max(0, ((tall ? y / h : x / w) - qa) / (qb - qa)));
-          v *= k * k * (3 - 2 * k);
-        }
-        lum[i] = v;
+        let value;
+        if (tone === 'lines') value = 1 - lit[i];
+        else if (tone === 'shadow') value = smooth(0.12, 0.42, subject[i]) * Math.min(1, 0.1 + Math.max(0, 0.95 - raw[i]) * 2.4);
+        else value = lit[i];
+        ink[i] = value * ey * (fl ? smooth(0, fl, u) ** 2 : 1) * (fr ? smooth(0, fr, 1 - u) ** 2 : 1);
       }
     }
     frame = ctx.createImageData(w, h);
-    const [r, g, b] = inkColor(canvas);
+    const [r, g, b] = rgb(getComputedStyle(canvas).color);
     for (let i = 0; i < w * h; i++) frame.data.set([r, g, b], i * 4);
   }
 
@@ -97,10 +138,10 @@ export function mountDither(canvas) {
     for (let y = 0; y < h; y++) {
       for (let x = 0; x < w; x++) {
         const i = y * w + x;
-        let v = lum[i] + bias;
+        let v = ink[i] + bias;
         if (pointer) {
           const k = Math.max(0, 1 - Math.hypot(x - pointer[0], y - pointer[1]) / radius);
-          v += k * k * 0.3;
+          v += k * k * 0.3 * (ink[i] > 0.02 ? 1 : 0);
         }
         data[i * 4 + 3] = v > BAYER[(y & 7) * 8 + (x & 7)] ? 255 : 0;
       }
@@ -108,16 +149,12 @@ export function mountDither(canvas) {
     ctx.putImageData(frame, 0, 0);
   }
 
-  function show() {
-    canvas.dataset.ready = '';
-  }
-
   function reveal() {
     const ms = Number(d.reveal || 0);
+    canvas.dataset.ready = '';
     if (!ms || reduced.matches) {
       bias = 0;
       draw();
-      show();
       return;
     }
     const start = performance.now();
@@ -129,7 +166,6 @@ export function mountDither(canvas) {
     };
     bias = -1;
     draw();
-    show();
     raf = requestAnimationFrame(step);
   }
 
@@ -154,11 +190,11 @@ export function mountDither(canvas) {
   });
   resize.observe(canvas);
   const theme = new MutationObserver(() => revealed && render());
-  theme.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+  theme.observe(root, { attributes: true, attributeFilter: ['class'] });
 
   const host = canvas.parentElement;
   const move = (event) => {
-    if (event.pointerType !== 'mouse' || reduced.matches || !lum || bias !== 0) return;
+    if (event.pointerType !== 'mouse' || reduced.matches || !ink || bias !== 0) return;
     const rect = canvas.getBoundingClientRect();
     pointer = [((event.clientX - rect.left) / rect.width) * w, ((event.clientY - rect.top) / rect.height) * h];
     cancelAnimationFrame(raf);
@@ -175,7 +211,7 @@ export function mountDither(canvas) {
     host.addEventListener('pointerleave', leave);
   }
 
-  return () => {
+  canvas.atlasDispose = () => {
     disposed = true;
     cancelAnimationFrame(raf);
     clearTimeout(timer);
@@ -183,5 +219,16 @@ export function mountDither(canvas) {
     theme.disconnect();
     host.removeEventListener('pointermove', move);
     host.removeEventListener('pointerleave', leave);
+    delete canvas.atlasDispose;
   };
+  return canvas.atlasDispose;
 }
+
+function mount() {
+  const name = document.documentElement.dataset.plate;
+  const canvas = document.querySelector(`[data-plate-name="${name}"] canvas`) || document.querySelector('.atlas-plate canvas');
+  return canvas ? mountCanvas(canvas) : undefined;
+}
+
+window.atlasPlate = { mount };
+mount();

@@ -45,9 +45,12 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     // Pick the home plate before first paint and keep it for the browser session, so a reload
-    // shows the same one. ?plate= forces one without storing it. To add a plate, list it here,
-    // in AtlasHero.vue and in the plate visibility rule in style.css.
-    ['script', {}, "(()=>{const p=['belvedere','parnassus'],k='atlas-plate',q=new URLSearchParams(location.search).get('plate');let v=p.includes(q)?q:null;if(!v){try{v=sessionStorage.getItem(k)}catch{}if(!p.includes(v)){v=p[Math.random()*p.length|0];try{sessionStorage.setItem(k,v)}catch{}}}document.documentElement.dataset.plate=v})()"],
+    // shows the same one; ?plate= forces one without storing it. Preload its image, and mark the
+    // page as scrolled from here rather than from Vue, so the navigation never flashes its
+    // background before hydration. To add a plate, list it here, in AtlasHero.vue and in the
+    // plate visibility rule in style.css.
+    ['script', {}, "(()=>{const p=['belvedere','parnassus'],k='atlas-plate',r=document.documentElement,q=new URLSearchParams(location.search).get('plate');let v=p.includes(q)?q:null;if(!v){try{v=sessionStorage.getItem(k)}catch{}if(!p.includes(v)){v=p[Math.random()*p.length|0];try{sessionStorage.setItem(k,v)}catch{}}}r.dataset.plate=v;if(location.pathname==='/'||location.pathname==='/index.html'){const l=document.createElement('link');l.rel='preload';l.as='image';l.href='/apollo-'+v+'.webp';l.fetchPriority='high';document.head.appendChild(l)}const s=()=>r.classList.toggle('atlas-scrolled',scrollY>0);s();addEventListener('scroll',s,{passive:true})})()"],
+    ['script', { type: 'module', src: '/plate.js' }],
     ['meta', { name: 'theme-color', content: '#FCFCFC', media: '(prefers-color-scheme: light)' }],
     ['meta', { name: 'theme-color', content: '#121212', media: '(prefers-color-scheme: dark)' }],
     ['meta', { property: 'og:site_name', content: 'Design Atlas' }],
