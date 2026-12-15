@@ -26,6 +26,7 @@ Skills are instruction files (a `SKILL.md`, often with references and scripts) t
 - [BoardUI](../sites/boardui.md) — React and Tailwind design system for dashboards and agentic interfaces, with 103 components, 19 charts and an MCP server that installs source.
 - [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
 - [Diagram Design](../sites/diagram-design.md) — Agent skill that draws 45 editorial diagram types as self-contained HTML and SVG, brand-matched to your site, installed in one command.
+- [Emil Kowalski's skills](../sites/emil-kowalski-skills.md) — Emil Kowalski's 19 motion-first skills: when to animate, exact curves and durations, springs, gestures, audits and mobile fixes.
 - [Frontend Design](../sites/anthropic-frontend-design.md) — Anthropic's Apache-2.0 agent skill that pushes generated UI toward a deliberate visual identity instead of defaults.
 - [Hallmark](../sites/hallmark.md) — MIT anti-slop skill from Together AI: picks the page structure first, then runs 57 slop-test gates.
 - [HextaUI](../sites/hexta-ui.md) — shadcn/ui blocks for AI chat interfaces, covering streaming, tool calls, voice and agent states, with an MCP server and Markdown docs.
@@ -33,6 +34,7 @@ Skills are instruction files (a `SKILL.md`, often with references and scripts) t
 - [Interface Design](../sites/interface-design.md) — Craft skill for dashboards and SaaS UI that saves design decisions to system.md across sessions.
 - [Jakub Krehel Skills](../sites/jakubkrehel-skills.md) — MIT skill collection for reviewing and building product UI across accessibility, layout, motion, type, colour and copy.
 - [Layro](../sites/layro.md) — React component marketplace that coding agents search and install from over MCP, with every component reviewed and runnable in a sandbox first.
+- [Lounchpad](../sites/lounchpad.md) — Site selling reusable AI skills and prompt templates that claim to cut token costs; sparse landing with no public catalogue.
 - [MotionWiki](../sites/motionwiki.md) — Browse creative systems and free skill previews, or study its own editorial catalog and live project previews for web and brand inspiration.
 - [Nord Design System](../sites/nord-design-system.md) — Nordhealth's health-care design system, with 65 Web Components documented as contracts, status badges and installable agent skills.
 - [Nucleo](../sites/nucleo.md) — A polished SVG icon system with sharply differentiated families, a desktop editor, and an agent workflow for licensed icons.

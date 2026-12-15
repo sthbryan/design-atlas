@@ -20,6 +20,7 @@ Interfaces for AI products: chat and agent components, patterns for oversight an
 ## All sources
 
 <!-- atlas:sources:start -->
+- [affectUI](../sites/affectui.md) — 307 agent-ready React UI items for AI products: 75 free MIT items, Pro one-time, with shadcn registry, MCP and llms.txt.
 - [Agent Elements](../sites/agent-elements.md) — Copyable chat and agent UI components for shadcn/ui: tool cards, streaming states, plan approvals and diffs.
 - [Agentation](../sites/agentation.md) — React toolbar that turns click-to-annotate feedback into selectors and file paths agents can act on over MCP.
 - [agentcn](../sites/agentcn.md) — Backend agent recipes in shadcn format (19 recipes × 4 frameworks), including one that extracts a DESIGN.md; no UI.
@@ -72,6 +73,7 @@ Interfaces for AI products: chat and agent components, patterns for oversight an
 - [Nous Portal](../sites/nous-portal.md) — A dark AI service portal with a fixed resource rail, editorial typography, model catalog and clear subscription comparisons.
 - [OpenShaderLibrary](../sites/openshader-library.md) — 117 shader effects written once and exported for React, React Native and SwiftUI, so web and native apps share the same visuals.
 - [Orbkit](../sites/orbkit.md) — 33 state-driven WebGL orbs for voice and chat agents, with llms.txt, a skill, a JSON API and a shadcn install.
+- [OrbUI](../sites/orbui.md) — 113 animated React components for AI interfaces with design tokens, five motion personalities and a free tier of 20.
 - [PanelUI](../sites/panelui.md) — MIT React Native component library for Expo, with Tailwind styling, live examples and agent resources.
 - [Planes](../sites/useplanes.md) — 230+ animated React components for shadcn/ui and Next.js, shipped as React, Tailwind and Motion source.
 - [Poetic](../sites/poetic.md) — Enterprise AI landing page with oversized type, proof metrics, a product walkthrough and a recovery example for evolving workflows.
