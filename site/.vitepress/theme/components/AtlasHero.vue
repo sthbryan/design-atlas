@@ -1,5 +1,5 @@
 <script setup>
-import { onBeforeUnmount, onMounted } from 'vue';
+import { onBeforeUnmount, onMounted, ref } from 'vue';
 
 // Every plate renders on the server; the head script in config.js picks one per browser
 // session before first paint and /plate.js (public/) draws it before hydration. After
@@ -63,6 +63,7 @@ const plates = [
       gamma: '0.9',
       contrast: '1.8',
       sharpen: '2.5',
+      style: 'coarse',
       'tone-light': 'lines',
       'tone-dark': 'lines',
       fade: '0.58 0.16 0 0',
@@ -72,7 +73,41 @@ const plates = [
   },
 ];
 
-onMounted(() => window.atlasPlate?.mount());
+// Preview switcher: on the dev server and Vercel previews only, to compare every plate in
+// every style without query parameters. Choices last for the browser session.
+const preview = ref(false);
+const current = ref({ plate: '', style: '' });
+const styleNames = { coarse: 'Coarse', fine: 'Fine', line: 'Line art', screen: 'Line screen' };
+
+function read() {
+  let style = '';
+  try { style = sessionStorage.getItem('atlas-plate-style') || ''; } catch {}
+  current.value = { plate: document.documentElement.dataset.plate, style };
+}
+
+function nextPlate() {
+  const names = plates.map((p) => p.name);
+  const next = names[(names.indexOf(current.value.plate) + 1) % names.length];
+  document.documentElement.dataset.plate = next;
+  try { sessionStorage.setItem('atlas-plate', next); } catch {}
+  window.atlasPlate?.remount();
+  read();
+}
+
+function setStyle(style) {
+  try {
+    if (style) sessionStorage.setItem('atlas-plate-style', style);
+    else sessionStorage.removeItem('atlas-plate-style');
+  } catch {}
+  window.atlasPlate?.remount();
+  read();
+}
+
+onMounted(() => {
+  window.atlasPlate?.mount();
+  preview.value = import.meta.env.DEV || location.hostname.endsWith('.vercel.app');
+  read();
+});
 
 onBeforeUnmount(() => {
   for (const canvas of document.querySelectorAll('.atlas-plate canvas')) canvas.atlasDispose?.();
@@ -107,4 +142,14 @@ onBeforeUnmount(() => {
       <a :href="plate.source">{{ plate.caption[1] }}</a>
     </p>
   </section>
+  <div v-if="preview" class="atlas-plate-lab" role="group" aria-label="Plate preview">
+    <button type="button" @click="nextPlate">{{ current.plate }} ↻</button>
+    <button
+      v-for="(label, key) in { '': 'Default', ...styleNames }"
+      :key="key"
+      type="button"
+      :aria-pressed="current.style === key"
+      @click="setStyle(key)"
+    >{{ label }}</button>
+  </div>
 </template>

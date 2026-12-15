@@ -409,6 +409,7 @@ Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page sc
 - Standard: values below follow `resolved-conflicts.md` in the `design-atlas-ui` skill except where the Overrides table names a token.
 - Visual references via Godly on 2026-12-13 at 1280px include [Cofounder](https://cofounder.co/) for off-centre illustration and [Gumloop](https://www.gumloop.com/) for paired actions. Only layout ideas were used.
 - Changed on 2026-12-15: the AI-generated Atlas cover became two dithered public-domain plates of Apollo shown at random, the navigation turned transparent at the top of the home page, which also fixes the solid accent square shown while the old image loaded.
+- Changed on 2026-12-15: plates take a `data-style` (coarse or fine Atkinson, line art, line screen); the dev server and Vercel previews show a switcher to cycle plates and styles for review.
 - Changed on 2026-12-15: plates dither at one dot per device pixel instead of 2 px cells, chosen over line art and a line screen in a side-by-side render test.
 - Changed on 2026-12-15: four engraved plates (Goltzius's Apollo Belvedere replacing the marble photograph, Parnassus enlarged, della Bella's Minerva, Volpato's School of Athens) in two layouts, dithered with Atkinson error diffusion for sharper hair and faces.
 - Changed on 2026-12-15: light-mode Belvedere is drawn in grey with a dissolving outline and keeps its hair, face and drapery detail, Parnassus is printed in pale grey in both themes, and plate captions no longer sit over the art.
