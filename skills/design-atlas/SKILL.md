@@ -1,6 +1,6 @@
 ---
 name: design-atlas
-description: Studies real designs and exported DESIGN.md styles in the Design Atlas and turns three to five of them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use.
+description: Studies real designs and exported DESIGN.md styles in the Design Atlas and turns three to five of them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use. Return research to the active builder, better-design or design-atlas-ui.
 license: MIT
 metadata:
   version: "3.1.0"
@@ -116,7 +116,7 @@ Open the chosen hubs and read "Start here", "Patterns worth reusing" and "Pitfal
 
 Rank by "Start here" membership, then verdict, then fit. Aim for three to five sources; five is the working maximum. For a visual direction favour sources that lead to real websites; for implementation choices mix galleries, libraries and assets.
 
-Read "When to open it", "Using it with agents", "Watch out for" and "Reusable ideas" (`grep -n '^## ' sites/<slug>.md` shows the sections). When the user has no direction yet, offer two or three distinct options with a reference, why it fits and a tradeoff, and recommend one. If they already fixed the direction, proceed.
+Read "When to open it", "Using it with agents", "Watch out for" and "Reusable ideas" (`grep -n '^## ' sites/<slug>.md` shows the sections). When the user has no direction yet, offer two or three distinct options with a reference, why it fits and a tradeoff, and recommend one. If they already fixed the direction, reuse it.
 
 #### Health gate: check the shortlist before you close it
 
@@ -171,7 +171,7 @@ Add a licence line only when the user will paste code, assets or fonts: name wha
 
 Paraphrase every pattern and attribute it. Do not copy install commands from reviewed pages; describe access and gates instead. If another agent asked for the research, hand back one to three examples with their atlas path, live URL, observed pattern, proposed adaptation and source date.
 
-When the user wants UI built, restyled or reviewed, pass the brief to `design-atlas-ui` if it is installed. If it is not, continue with the same references and say the second skill was unavailable; never stop at a brief because a skill is missing.
+Return the brief to the active workflow. When called from `better-design` or `design-atlas-ui`, stop here. For a combined research and build request with no active builder, use the requested skill, otherwise prefer `design-atlas-ui` for the Atlas format or `better-design` for standalone work. If only one is available, use it where compatible. If neither is available, continue from the brief yourself. Before production changes on an open design, show alternative sketches, recommend one and wait for the choice unless the user explicitly delegates it.
 
 ## When you are copying, not inspiring
 
@@ -224,7 +224,7 @@ This section applies only to code, assets or fonts the user will paste into a pr
 
 1. Create `sites/<slug>.md` following the frontmatter template (title, description, url, type, formats, topics, verdict, agent, pricing, licence, licence_class, reviewed, status, related).
 2. Run `bun run build` to validate frontmatter and regenerate `sites.json`, `llms.txt` and `topics/*.md`.
-3. Run `bun run check` (55 tests) and `bun run site:build`.
+3. Run `bun run check` and `bun run site:build`.
 4. Refresh `url-health.json` with `node scripts/check-urls.mjs` if URLs changed.
 5. Commit on a branch, open a PR, merge by squash. The build regenerates all derived files; never edit `sites.json` or `llms.txt` by hand.
 
@@ -235,7 +235,7 @@ Scraping: `scripts/check-urls.mjs` fetches each site's URL with a HEAD/GET and r
 When a reference or a build looks AI-generated, apply these before shipping. They come from the companion skills (unslop, impeccable, taste-skill, anti-ai-slop-ui and others); see the atlas agent-skills topic for the full list.
 
 - **Audit first.** List every slop sign with where it lives before editing. If the screen is already good, say so and suggest small refinements.
-- **Set a direction from the product.** Five lines: product, character, world, moments, signature. Ban words like clean, modern, sleek, minimal, premium; they describe every template. Wait for confirmation before editing.
+- **Set a direction from the product.** Five lines: product, character, world, moments, signature. Ban words like clean, modern, sleek, minimal, premium; they describe every template. Confirm open choices before editing unless the user delegated them.
 - **Quiet chrome, one bright element.** Navigation, buttons and text use tinted neutrals and one accent. Put richness into one or two content moments (a rendered object, a chart, an image from the product's world), not the chrome.
 - **Fix in passes, in order.** Spacing, colour, icons, copy, type, layout, details, visuals, motion. Apply each pass across the whole screen before moving on.
 - **Give values, not adjectives.** Exact curves, durations, scales, bans and contrast ratios that an agent can apply and a reviewer can check.
@@ -245,9 +245,10 @@ When a reference or a build looks AI-generated, apply these before shipping. The
 
 ## Companion skills
 
-The atlas covers inspiration and reference. Two companion skills pair well with it:
+Keep the research handoff scoped to the active task.
 
-- **design-atlas-ui.** Builds and reviews UI from a brief and a DESIGN.md. Hand off to it after step 7 when the user wants UI built, restyled or reviewed.
+- **better-design.** Turns an open brief into mockups, a decision and a verified implementation.
+- **design-atlas-ui.** Builds and reviews UI from a brief and a DESIGN.md. Use the routing in step 7.
 - **unslop** (https://github.com/heydamir/unslop). A redline-review skill that turns AI-looking UI into a designed interface: it audits slop signs, sets a product-specific direction, then fixes spacing, colour, icons, copy, type, layout, details, visuals and motion in order. Pair it with the atlas when the goal is to remove AI slop from a finished screen. Licence: CC BY 4.0.
 
 ## Contribute back

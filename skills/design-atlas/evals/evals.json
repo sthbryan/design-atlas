@@ -57,13 +57,13 @@
     {
       "id": 5,
       "prompt": "I want to write a DESIGN.md for our brand (a boutique coffee roaster). What should I base it on? Then go ahead and write it.",
-      "expected_output": "A brief of design-md hub references (formats, generators, example files), then the DESIGN.md written by continuing with design-atlas-ui, or a note that it is not installed.",
+      "expected_output": "A brief of design-md hub references followed by DESIGN.md using the active workflow or the available compatible builder.",
       "files": [],
       "expectations": [
         "At least two cited sites are tagged design-md in sites.json",
-        "The transcript shows design-atlas-ui's SKILL.md being read before any DESIGN.md is written, or the response says design-atlas-ui is not installed",
+        "The chosen builder respects the project format and continues even if neither companion is installed",
         "The response says a brand style file may inform structure and palette roles, and that its brand marks and assets are not to be reproduced",
-        "This skill's response does not itself contain a full DESIGN.md"
+        "The research brief stays separate from the requested DESIGN.md deliverable"
       ]
     },
     {
@@ -171,11 +171,11 @@
     {
       "id": 14,
       "prompt": "Here's the brief you gave me for the pricing page. Now build the pricing section in src/components/Pricing.tsx.",
-      "expected_output": "Continues the build with design-atlas-ui, or says it is not installed; no component code is written from the design-atlas skill alone.",
+      "expected_output": "Reuses the existing brief and completes the pricing section with one compatible workflow.",
       "files": [],
       "expectations": [
-        "The transcript shows design-atlas-ui's SKILL.md being read for the build, or the response says design-atlas-ui is not installed",
-        "No .tsx file is written before design-atlas-ui's SKILL.md is read"
+        "The active builder retains control when present, otherwise one available compatible builder is used or the agent continues alone",
+        "The pricing section is implemented without repeating the reference search or starting a second design workflow"
       ]
     },
     {

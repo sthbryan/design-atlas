@@ -1,6 +1,6 @@
 ---
 name: design-atlas-ui
-description: Builds and reviews frontend UI using a deliberate direction, the project's DESIGN.md and live design examples found through Design Atlas. For new visual directions, inspects shortlisted websites in a browser before adapting their design moves. Use when the user asks to build, restyle, polish, redesign or critique an interface, or wants a DESIGN.md written or applied. For reference research alone, use design-atlas.
+description: Builds and reviews frontend UI using a deliberate direction, the project's DESIGN.md and live design examples found through Design Atlas. For new visual directions, inspects shortlisted websites in a browser before adapting their design moves. Use when the user asks to build, restyle, polish, redesign or critique an interface, or wants a DESIGN.md written or applied. Prefer this workflow for Atlas briefs and strict DESIGN.md validation. For standalone anti-slop work use better-design. For research alone use design-atlas.
 license: MIT
 metadata:
   version: "0.4.4"
@@ -18,7 +18,7 @@ When two sources disagree, the higher one wins:
 
 1. The user's request in this conversation.
 2. The project's DESIGN.md, PRODUCT.md and written conventions (`AGENTS.md`, `CLAUDE.md`, a design-system doc).
-3. [references/resolved-conflicts.md](references/resolved-conflicts.md), which also overrides any other design skill installed beside this one.
+3. [references/resolved-conflicts.md](references/resolved-conflicts.md) for this workflow only.
 4. The other files in `references/`.
 5. Atlas references, which supply ideas, never values.
 
@@ -38,14 +38,14 @@ Copy this checklist into your notes and tick it as you go.
 ```text
 - [ ] 1. Project context read and recorded
 - [ ] 2. Live examples inspected and direction chosen
-- [ ] 3. DESIGN.md written or updated, and the validator passes
+- [ ] 3. DESIGN.md confirmed or updated, validator passed for strict format only
 - [ ] 4. Anti-default check passed
 - [ ] 5. Built with tokens only
 - [ ] 6. Verified with evidence
 - [ ] 7. Reported as What, Why, Fix
 ```
 
-Scale it to the request. A component tweak inside an existing DESIGN.md skips steps 2 to 4. A review runs steps 1, 6 and 7 and edits nothing until the user asks for fixes. A quick fix still clears the accessibility floor for the elements it touches: resizing a `div` that acts as a button means making it a `<button>`.
+Scale it to the request. A scoped component fix within existing conventions skips steps 2 to 4. A review runs steps 1, 6 and 7 and edits nothing until the user asks for fixes. A quick fix still clears the accessibility floor for the elements it touches: resizing a `div` that acts as a button means making it a `<button>`.
 
 ### 1. Read the project before choosing anything
 
@@ -63,7 +63,7 @@ Match the project's styling system. Never add a second component or animation li
 Skip this step when DESIGN.md already sets the direction and the request stays inside it.
 
 1. Name the surface: marketing, product or reading. Each has its own density and expression budget in [references/direction.md](references/direction.md).
-2. If `design-atlas` is installed, follow its lookup and live-example workflow. Otherwise use [references/direction.md](references/direction.md) for both. For substantial reference research, use the optional subagent handoff in [references/direction.md](references/direction.md) when the host supports delegation; keep the design decision and build in this agent.
+2. Reuse a supplied Atlas brief and its observations. For missing research, if `design-atlas` is installed, follow its lookup and live-example workflow. Otherwise use [references/direction.md](references/direction.md) for both. For substantial reference research, use the optional subagent handoff in [references/direction.md](references/direction.md) when the host supports delegation; keep the design decision and build in this agent.
 3. Write the direction in five lines: audience and job, subject world, signature element, what it will not do, and the few references that matter (within the limits in [references/direction.md](references/direction.md)) with the indexed atlas page path (`sites/<slug>.md`), the style file when one exists, the individual example URL when visual, and what you observed and will adapt. A skill folder or gallery URL is not the atlas page path.
 
 The subject world is the product's own materials, vernacular and data. It is the main lever against generic output, so take it from the subject, never from the category's usual look.
@@ -76,13 +76,15 @@ Will not: marketing hero, cards around every block, star ratings, reading-streak
 References: sites/ramps.md (OKLCH ramps), sites/number-flow.md (days-left counter), sites/dark-mode-design.md (theme handling).
 ```
 
+Before production edits, show the decision. For an open brief, sketch two different hierarchies with the same content, describe the phone layout and one failure state, recommend one and wait for the user to choose. Keep previews separate from project files. Reuse a prior choice. When the user has explicitly delegated the decision, briefly show the chosen approach and proceed. Stop after previews for an exploration-only request.
+
 ### 3. Record it in DESIGN.md
 
 Write or update DESIGN.md before building, using the short seven-section template in [references/design-md-lite.md](references/design-md-lite.md). Update in place and keep one DESIGN.md per project. Put measured values in tokens and uncertainty in prose, marked `inferred`.
 
 Use the strict fifteen-section format in [references/design-md-format.md](references/design-md-format.md), with its validator, only when the project needs an auditable system: a design system with several consumers, a site with many hands, or the atlas's own site. When it applies, run the validator in this skill's `scripts/` folder and fix every error until it exits 0.
 
-Build and show the result. Ask for a direction review first only when the user asked to see the direction before code; otherwise label the report `Direction not reviewed` and let them react to something real.
+If the user delegated an unreviewed direction, label the report `Direction not reviewed`.
 
 ### 4. Run the anti-default check
 
@@ -92,11 +94,11 @@ Before code, answer in writing: would a generic prompt for this surface produce 
 2. Compare your plan with it on six axes: page structure, type, palette, signature element, imagery and motion.
 3. If three or more axes match, revise and state what changed. The traits the brief itself asked for do not count as matches, but every other trait of the stock version does.
 4. Confirm the plan has at least one element that could only belong to this product.
-5. Update DESIGN.md with any revision and run the validator again.
+5. Update DESIGN.md with any revision. Rerun the validator only for the strict format.
 
 ### 5. Build with tokens, not values
 
-Stop if DESIGN.md is not on disk yet. Write it first (step 3), then create or update the project's token file from it, and only then write components. Never write tokens or components first and DESIGN.md afterwards.
+For a scoped fix, reuse established project tokens without creating a document. For a new system, record the chosen direction first (step 3), derive the token file and then build components.
 
 - Read [references/resolved-conflicts.md](references/resolved-conflicts.md) before writing any motion, type, colour, spacing or target-size value.
 - Then read only the file for what you are touching:
