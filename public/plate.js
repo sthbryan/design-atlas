@@ -143,7 +143,12 @@ function mountCanvas(canvas) {
         if (tone === 'lines') value = 1 - lit[i];
         else if (tone === 'shadow') {
           const t = Math.min(1, Math.max(0, (tones[i] - lo) / (hi - lo)));
-          value = smooth(0.06, 0.3, subject[i]) * Math.pow(1 - t, 0.95);
+          // Near the silhouette, pixels as dark as the photograph's backdrop are backdrop, not
+          // shadow: drop them so the outline dissolves into the page instead of drawing a rim,
+          // while the curls (mid-grey marble between dark gaps) survive.
+          const m = subject[i];
+          const rim = m < 0.6 ? smooth(0.05, 0.2, raw[i]) + smooth(0.3, 0.6, m) * (1 - smooth(0.05, 0.2, raw[i])) : 1;
+          value = smooth(0.12, 0.42, m) * rim * Math.pow(1 - t, 0.95);
         }
         else value = lit[i];
         ink[i] = value * ey * (fl ? smooth(0, fl, u) ** 2 : 1) * (fr ? smooth(0, fr, 1 - u) ** 2 : 1);

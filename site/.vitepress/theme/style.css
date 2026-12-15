@@ -456,6 +456,11 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   color: var(--plate-ink);
 }
 
+/* In light mode the statue is drawn in grey, a step back from the title. */
+:root:not(.dark) .atlas-plate--belvedere {
+  --plate-art: color-mix(in srgb, var(--color-text) 62%, var(--color-bg));
+}
+
 /* The engraving is a background to the title: printed pale, in grey rather than full ink. */
 .atlas-plate--parnassus {
   --plate-art: color-mix(in srgb, var(--color-text) 42%, var(--color-bg));
@@ -477,10 +482,11 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   opacity: 1;
 }
 
+/* The statue starts below the navigation so the laurel never runs under its links. */
 .atlas-plate--belvedere canvas {
-  inset: 0 0 0 auto;
+  inset: var(--vp-nav-height) 0 0 auto;
   width: min(58%, 120svh);
-  height: 100%;
+  height: calc(100% - var(--vp-nav-height));
 }
 
 .atlas-plate--parnassus {
