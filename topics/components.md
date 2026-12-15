@@ -90,6 +90,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Design System Gallery](../sites/design-system-gallery.md) — Reference that compares how public design systems build the same component, with navigation at 64 examples.
 - [Design Systems Repo](../sites/design-systems-repo.md) — An alphabetized catalog of public design systems, style guides and pattern libraries with direct links to their source sites.
 - [design.dev](../sites/design-dev.md) — Free generators for DESIGN.md, AGENTS.md, CLAUDE.md and more, plus component prompts and style packs; strict terms.
+- [design.how](../sites/design-how.md) — Free design systems for agents: four installable systems, nine skills, 75 visuals, Markdown docs and MIT source.
 - [DesignBookmark Motion](../sites/design-bookmark-motion.md) — Library of animated UI components with free live previews, code and prompts for Claude and Codex, plus a paid Pro tier.
 - [Designeer](../sites/designeer.md) — Curated directory of tools, components, galleries and assets for design engineers; a directory of directories.
 - [DesignEng](../sites/designeng-tools.md) — About 200 design-engineering links by category (component kits, icons, tools, agent skills, inspiration, people) with pricing filters and saves.

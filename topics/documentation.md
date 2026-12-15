@@ -63,6 +63,7 @@ How sites document components, design systems and style — for human readers an
 - [Helsinki Design System](../sites/helsinki-design-system.md) — City of Helsinki design system with navigation patterns documented on real services: mega menus, breadcrumbs and side navigation.
 - [IBM Design Language color](../sites/ibm-design-language-color.md) — IBM's color reference shows palette families, accepted gradients, UI themes, accessibility rules and examples in use.
 - [Inclusive Components](../sites/inclusive-components.md) — Heydon Pickering's 11 in-depth posts on making common components accessible, each ending in a checklist.
+- [Interface Lineage](../sites/interface-lineage.md) — Library of 500+ interface dissections, patterns and principles with demos, a lineage graph, Markdown pages and a paid MCP.
 - [Josh W. Comeau](../sites/josh-w-comeau.md) — Interactive CSS guides where you can resize layouts, change rules and inspect the resulting interface.
 - [Laws of UX](../sites/laws-of-ux.md) — 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
 - [Linear](../sites/linear.md) — Issue tracking API developers hub: a compact GraphQL doc structure, an explorable schema and MCP access for agents.

@@ -6357,6 +6357,35 @@
       ]
     },
     {
+      "slug": "deck-gallery",
+      "path": "sites/deck-gallery.md",
+      "title": "Deck.Gallery",
+      "description": "Curated gallery of 240+ real presentation decks and 14,000+ slides, with an MCP connector and llms.txt for agents.",
+      "url": "https://www.deck.gallery",
+      "type": "gallery",
+      "formats": "curated presentation deck gallery · slide search · MCP server · ChatGPT plugin · llms.txt · public catalog JSON",
+      "topics": [
+        "inspiration",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "llms-txt",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Free browsing shows 6 slides per archived deck; a verified free account also gets today's new deck in full for 24 hours. Pro is $15 a month or $144 a year at review, and Team $20 per seat a month. Terms from Anymo Ltd (updated 21 November 2026) keep rights with the deck holders, allow no bulk copying, mirroring, resale or AI training, and grant no licence to third-party material.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "slidshift",
+        "slidebean",
+        "prezi"
+      ]
+    },
+    {
       "slug": "deckgl",
       "path": "sites/deckgl.md",
       "title": "deck.gl",
@@ -6600,6 +6629,36 @@
         "designmd-supply",
         "vibeprompts",
         "shadcn-ui"
+      ]
+    },
+    {
+      "slug": "design-how",
+      "path": "sites/design-how.md",
+      "title": "design.how",
+      "description": "Free design systems for agents: four installable systems, nine skills, 75 visuals, Markdown docs and MIT source.",
+      "url": "https://design.how",
+      "type": "design-system",
+      "formats": "four installable design systems · shadcn registry · 9 agent skills · 75 visual skills · Markdown docs · llms.txt · directory",
+      "topics": [
+        "agent-skills",
+        "components",
+        "design-tokens"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "registry",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Free. The source on GitHub (arla6ka/design.how) is MIT at review. The four systems install free from the shadcn registry; the nine skills need an email signup at review to get the install command and zip. The live site did not state a separate licence for the system content beyond the MIT source.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "shadcn-ui",
+        "design-system-checklist",
+        "estilo-mongarde"
       ]
     },
     {
@@ -13238,6 +13297,36 @@
         "impeccable",
         "hallmark",
         "ui-skills"
+      ]
+    },
+    {
+      "slug": "interface-lineage",
+      "path": "sites/interface-lineage.md",
+      "title": "Interface Lineage",
+      "description": "Library of 500+ interface dissections, patterns and principles with demos, a lineage graph, Markdown pages and a paid MCP.",
+      "url": "https://interfacelineage.com",
+      "type": "pattern-library",
+      "formats": "interface dissections · patterns · principles · live demos · lineage graph · Markdown twins · llms.txt · MCP server",
+      "topics": [
+        "ux-patterns",
+        "documentation",
+        "agents-and-prompts"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "mcp",
+        "llms-txt"
+      ],
+      "pricing": "freemium",
+      "licence": "Free to read, quote and cite with attribution, with no account needed. A Founding Membership is one payment of €199, limited to 100 at review, and adds a personal MCP token; teams of three or more pay from €149 per seat, with a 14-day refund. The writing and demos are all rights reserved; screenshots belong to their makers; mirroring a substantial part of the collection and machine training are reserved under the site licence and German copyright (UrhG).",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ui-patterns",
+        "laws-of-ux",
+        "mobbin",
+        "60fps"
       ]
     },
     {
