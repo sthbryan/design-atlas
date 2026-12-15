@@ -123,6 +123,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Gallereee](../sites/gallereee.md) — A portfolio gallery filterable by visual style, with individual records that link to the published sites.
 - [Galmuri](../sites/galmuri.md) — Pixel font family in six cuts covering all 11,172 Hangul syllables, installed via npm or one CSS link and licensed under the OFL.
 - [getdesign.md](../sites/getdesign-md.md) — ~73 free MIT brand-analysis DESIGN.md files with previews and a one-command CLI install.
+- [Ghostty](../sites/ghostty.md) — Terminal emulator homepage that puts one large ASCII ghost inside a minimal window frame on a near-black canvas.
 - [God of War](../sites/god-of-war.md) — A cinematic game site with a dark, atmospheric base, large-scale imagery and a strong typographic hierarchy.
 - [Good Measure](../sites/good-measure.md) — A site that uses neo-brutalism with structured chaos, balancing nostalgia and modernity.
 - [Google Evolving Identity](../sites/google-evolving-identity.md) — Google's 2015 identity story, with visual studies of its logotype, animated dots, compact G, color and product applications.
