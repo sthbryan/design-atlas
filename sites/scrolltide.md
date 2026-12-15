@@ -10,7 +10,7 @@ agent: [prompts, mcp]
 pricing: paid
 licence: Paid. At this review the monthly plan is $29 a month (down from $39, with a fair use of 10 premium copies a week), yearly is $108 billed as $9 a month, and lifetime is $239 one-time (down from $299). The 3D templates, UI screens, shader backgrounds and the MCP server come only with yearly and lifetime, while monthly covers the core library. A personal and client-use licence is included on all plans.
 licence_class: proprietary-paid
-reviewed: 2026-11-11
+reviewed: 2026-12-15
 status: active
 related: [kage, refero-styles, animejs, kinetics]
 ---
@@ -30,7 +30,8 @@ Scrolltide is a curated library of templates and prompts built around cinematic,
 
 ## Most useful
 
-- The catalog states 145 templates (landing pages, heroes, portfolios, 3D sites), 95 components, 55 shaders, 24 sections (pricing, footers, CTAs, forms) and 14 UI screens (dashboards, finance, commerce) at this review.
+- The catalog states 145 templates (landing pages, heroes, portfolios, 3D sites), 150 components, 177 shaders, 24 sections (pricing, footers, CTAs, forms) and 14 UI screens (dashboards, finance, commerce) at this review. Components and shaders are included with the yearly and lifetime plans.
+- Each component page is one prompt for one piece (buttons, cards, loaders, navigation, 3D). Each shader page says the background comes three ways: an MP4 or a still image, and a single-file React component with no dependencies.
 - Stack covered: React, Vite, Next.js, Tailwind, Framer Motion, GSAP, Three.js, WebGL and Lenis.
 - Filters by type, framework and aesthetic within each category (Library, Components, Shaders, Sections, UI).
 - The yearly and lifetime plans unlock 3D templates, UI screens, shaders and the MCP server that the monthly plan doesn't include.

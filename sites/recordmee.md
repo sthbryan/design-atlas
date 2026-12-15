@@ -20,7 +20,7 @@ related: [godly, awwwards, land-book, motionsites]
 
 ## What it is
 
-Recordmee is a showcase of web designs organised by prompt. Each card shows a preview and a "Get prompt" action. The design gallery at design.recordmee.com leans on 3D heroes, product studios and landing pages, while recordmee.com/sections/3d groups 3D scenes, characters, orbs and product renders into its own section. The site sells its own prompt packs and a skill aimed at coding agents, and links a daily inspiration account on X.
+Recordmee is a showcase of web designs organised by prompt. Each card shows a preview and a "Get prompt" action. The design gallery at design.recordmee.com leans on 3D heroes, product studios and landing pages, while recordmee.com/sections/3d groups 3D scenes, characters, orbs and product renders into its own section. The site sells its own prompt packs and a skill aimed at coding agents, and links a daily inspiration account on X. A separate subdomain, 3d.site.recordmee.com, serves a 3D-only page: it lists named 3D scenes such as Kombucha Bottles, Luminara, Aetheris Voyage Hero and Facet Glass Hero, each with a Get prompt button, and says the prompts work with Claude, Cursor, Windsurf and Lovable.
 
 ## When to open it
 
@@ -30,7 +30,7 @@ Recordmee is a showcase of web designs organised by prompt. Each card shows a pr
 
 ## Most useful
 
-- The 3D section gathers many distinct scenes in one place: glass orbs, character studios, product stages, abstract landscapes and dark sci-fi heroes.
+- The 3D section gathers many distinct scenes in one place: glass orbs, character studios, product stages, abstract landscapes and dark sci-fi heroes. The 3d.site.recordmee.com subdomain filters the catalogue to 3D only, with about thirty named prompts at review.
 - Entries have project names such as Orbit Engineers, Sentinel or Nightmast 3Dstudio, which makes them easy to search for again.
 - The design library mixes 3D work with classic SaaS and portfolio layouts, which helps separate a 3D move from a stock landing-page pattern.
 
