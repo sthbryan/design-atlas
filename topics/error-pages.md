@@ -19,7 +19,7 @@ order: 6
 ## All sources
 
 <!-- atlas:sources:start -->
-- [23rd](../sites/23rd.md) — 14 showpiece shader, ASCII and footer components for React and Svelte 5 via the shadcn CLI, with an agent skill; no licence file.
+- [23rd](../sites/23rd.md) — 20 showpiece shader, ASCII and interactive components for React via the shadcn CLI, with an agent skill; no licence file.
 - [404 Gallery](../sites/404-gallery.md) — About ninety 404 screenshots from Russian sites, each joke built around the business; no links to the live pages.
 - [404s](../sites/404s.md) — Curated gallery of 404 pages, filterable by style, interaction and industry.
 - [Awwwards](../sites/awwwards.md) — Paid-entry web design awards with jury-scored winners, interaction clips and studio credits; llms.txt plus a small awards API.

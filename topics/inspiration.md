@@ -25,7 +25,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [21st.dev](../sites/21st-dev.md) — Community registry of 12,000+ React and Tailwind components, templates and themes, with many variants per pattern, CLI, MCP and llms.txt.
 - [404 Gallery](../sites/404-gallery.md) — About ninety 404 screenshots from Russian sites, each joke built around the business; no links to the live pages.
 - [404s](../sites/404s.md) — Curated gallery of 404 pages, filterable by style, interaction and industry.
-- [60fps](../sites/60fps.md) — About 2,080 real iOS interaction recordings with storyboards, a glossary, llms.txt and a paid MCP that returns motion breakdowns.
+- [60fps](../sites/60fps.md) — 2,000+ real iOS interaction recordings with storyboards, a glossary, llms.txt and a paid MCP that returns motion breakdowns.
 - [81-web](../sites/81-web.md) — A Japanese web design archive with filters for type, category, color, font, tags, studio and date, plus desktop/mobile and cover/masonry views.
 - [8bit.ai](../sites/8bit.md) — Enterprise AI site that turns a dark 3D logo and streaking light into a scroll-led introduction to its services.
 - [a-fresh](../sites/a-fresh.md) — A categorized website and component archive with previews, desktop and mobile views, and filters for design traits.
@@ -51,7 +51,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [apmix.ai](../sites/apmix.md) — An AI API landing page that pairs a geometric mesh with side-by-side terminal sessions and a usage dashboard.
 - [Appinspo](../sites/appinspo.md) — A curated feed of about 760 app shots by device, plus a tool that turns a screenshot into an AI style brief.
 - [Appllama](../sites/appllama.md) — iOS app screen and flow archive with recorded walkthroughs, screen details and cross-app comparisons.
-- [AppShot Gallery](../sites/appshot-gallery.md) — Real App Store and Play Store listing screenshots and icons, filterable by genre, style and tone.
+- [AppShot Gallery](../sites/appshot-gallery.md) — 828 real App Store listing screenshot sets and icons, filterable by genre, style and tone, plus an MCP for search and screenshot generation.
 - [Arche Directory](../sites/arche-directory.md) — Hand-picked sites, 11,219 sections and web-app flows and UI elements, free to browse; Arche MCP and web apps in Pro at $7/month.
 - [Are.na](../sites/are-na.md) — Independent research-style bookmarking in connected channels, with a v3 REST API, llms.txt, official OAuth MCP server and CLI.
 - [Armin Unruh](../sites/armin-unruh.md) — An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
