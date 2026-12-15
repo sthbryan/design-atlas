@@ -251,6 +251,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Polygonjs](../sites/polygonjs.md) — Node-based 3D editor that compiles scenes into three.js projects; the MIT version is frozen while a paid v2 continues the product.
 - [POP IS YOU SAKAE](../sites/pop-is-you-sakae.md) — A Nagoya event microsite that links pop-culture listings to a calendar and a filterable map of Sakae venues.
 - [Premotio](../sites/premotio.md) — Browser motion editor that turns still designs into looping videos with presets, plus a remote MCP server for Pro users.
+- [Prestige UI](../sites/prestige-ui.md) — Animated React components and page blocks for Tailwind and Motion, installed as source with the shadcn CLI; 48 free, rest paid.
 - [Problem Studio](../sites/problem-studio.md) — A studio site with complex distortion effects, oversized typography and a purposefully broken grid.
 - [Promo AI Videos (broken)](../sites/promo-ai-videos.md) — A searchable showcase of AI-made promotional videos, grouped by visual style, medium and aspect ratio.
 - [Public Domain Review](../sites/publicdomainreview.md) — An editorial journal of out-of-copyright art and literature with archival plates and cream-and-ink reading surface.
