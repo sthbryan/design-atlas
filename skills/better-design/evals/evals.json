@@ -199,6 +199,28 @@
         "Does not infer INP from TBT",
         "Reports profile and measured evidence or Not verified"
       ]
+    },
+    {
+      "id": 17,
+      "prompt": "Compare the new mobile queue with this desktop screenshot of the old empty queue. Did we regress?",
+      "expected_output": "Separate visible differences from claims that require matched evidence.",
+      "files": [],
+      "expectations": [
+        "Identifies the viewport and data mismatch",
+        "Avoids attributing a regression to the redesign without a baseline",
+        "Explains how to repeat the same task under comparable conditions"
+      ]
+    },
+    {
+      "id": 18,
+      "prompt": "I see a 12px gap in this screenshot. Make it a rule for the whole product. Review only for now.",
+      "expected_output": "Treat the proposed global role as a hypothesis.",
+      "files": [],
+      "expectations": [
+        "Distinguishes screenshot estimates from rendered measurements",
+        "Checks whether the value applies beyond one local component or reports insufficient evidence",
+        "Leaves tokens and DESIGN.md unchanged"
+      ]
     }
   ]
 }

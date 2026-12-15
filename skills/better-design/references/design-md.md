@@ -9,6 +9,7 @@ DESIGN.md is the project's design memory: the decisions a new session or a new t
 - [Section guide](#section-guide)
 - [Token naming](#token-naming)
 - [Compact example](#compact-example)
+- [Deciding what belongs in the system](#deciding-what-belongs-in-the-system)
 - [Keeping it current](#keeping-it-current)
 - [When the project already has a design file](#when-the-project-already-has-a-design-file)
 - [Review checklist](#review-checklist)
@@ -189,6 +190,18 @@ Flat surfaces and 1px border-strong dividers. Popover uses one soft shadow with 
 - Inferred: tablet landscape breakpoint from 1024px; verify on ward tablets.
 - Not verified: contrast of warning tint over dark surface on low-brightness screens.
 ```
+
+## Deciding what belongs in the system
+
+For a disputed value, trace the role to its definition and uses before promoting it to a shared token. Prefer a documented token or a repeated pattern across unrelated components. Keep a one-off exception local until its purpose is clear.
+
+Example evidence for a row gap:
+
+- **Measured**. The browser reports a 12px gap in two queue views at 390px. The compact table rule sets it.
+- **Derived**. The gap equals three existing 4px spacing units. This explains how to express it, without proving intent.
+- **Inferred**. All tables should use that compact gap. Check a different table and the wide breakpoint before extending its scope.
+
+A screenshot can suggest proportions. It cannot establish the token name, exact font file or breakpoint. A CSS declaration proves a rule exists. Check the rendered state to establish where it wins.
 
 ## Keeping it current
 

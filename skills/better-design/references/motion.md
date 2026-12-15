@@ -176,5 +176,6 @@ Use springs where physics sells the interaction: drag, flick, sheets, reordering
 - Springs default to no bounce; bounce only after momentum.
 - Stagger 30 to 80ms, one group per view, non-blocking.
 - Gestures track 1:1, preserve velocity, have keyboard/tap alternative, respect touch-action.
+- Drag slowly, reverse halfway and release. Drive the sheet and its backdrop from the same progress so the dimming reverses immediately. On cancellation restore both layers and the original focus target.
 - `prefers-reduced-motion` path exists and keeps the interface usable.
 - Transform and opacity animation only for continuous motion; measured jank on mobile is fixed or the animation removed.

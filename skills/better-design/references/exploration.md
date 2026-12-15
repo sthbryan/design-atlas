@@ -10,6 +10,10 @@ Example brief: “Modernise the repair desk.” A mechanic returning from lunch 
 
 Gather different kinds of inspiration. A paper job ticket can suggest which details stay together. A station departure board can suggest alignment for deadlines. A colleague's current workflow can reveal the need to retain a filter after opening a job. Label analogies as hypotheses. Cite a URL only for a source actually visited. Keep a short note on the useful move and the aspect to reject, such as the departure board's distance-oriented text size.
 
+When inspiration is vague, inventory the things people handle, the terms they use and the constraints that shape their work. Turn one relationship into a layout. A harbour crew needs berth length and the next safe tide window together. A schedule aligned to the tide is more useful than a generic dashboard in maritime colours. If replacing the dashboard with an editorial poster or terminal still leaves that question unanswered, the alternative is another template.
+
+Test a reference on a different object. If a museum programme uses large dates to connect exhibitions across rooms, try that relationship on a workshop reservation with overlapping sessions. Compare whether the date helps people choose. Drop the treatment if it hides capacity or makes adjacent times harder to compare.
+
 ## Two sketches, one dataset
 
 Illustrative records only. Both options use the same tasks, missing part and deadlines so the user can compare structure. Treat square brackets as controls.

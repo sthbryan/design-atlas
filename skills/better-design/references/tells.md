@@ -2,6 +2,8 @@
 
 Search the changed files and the rendered screen. Treat visual patterns as questions. Keep a convention that serves the task or brand. Report the concrete loss of clarity, identity or usability before suggesting a change.
 
+Look for a cluster across unrelated views. The same promotional headline, three equal cards and status pills on a dashboard, a settings form and a receipt suggest the template is deciding the hierarchy. Repeated navigation or the same status treatment for the same state can improve recognition. In copy, preserve distinctive local terms and the author’s rhythm. One punctuation mark is weak evidence.
+
 | Detect | Replace |
 |---|---|
 | Purple, violet or indigo to blue or pink gradients; glowing orbs; gradient text | Intentional surfaces, one accent, emphasis by size or weight |

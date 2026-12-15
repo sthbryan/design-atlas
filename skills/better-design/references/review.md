@@ -30,6 +30,12 @@ For a quick review of a small change, keep the report short: one screen or a few
 
 When several findings share a cause, lead with the first change that removes the most friction. If both a summary card and a detail panel disagree about a deadline, reconcile their data before adjusting emphasis. Report the single cause, the affected views and how to reproduce it. Keep cosmetic refinements separate.
 
+For a comparison, name the task and success condition first. Match data, permissions, viewport, theme and interaction state on both sides. If one screenshot shows a full list and the other shows an empty state, compare only shared elements and state what remains unknown. Classify regressions separately from inherited defects. A missing baseline leaves attribution open.
+
+For a change to a shared primitive, inspect a consumer outside the edited route. A new button minimum width may improve a form and push the final action off a narrow table. Report both contexts. Keep unresolved automated flags separate from confirmed failures and list which interactions still need assistive technology testing.
+
+For an advisory question, test whether the proposed feature earns its place before polishing it. If a “ready today” counter repeats the visible queue length, remove it in a sketch. Keep it if it communicates an otherwise hidden total across pages. Explain who would miss the information and what decision would change. Give a recommendation without a release verdict when the evidence only supports a design choice.
+
 ## Severity ladder
 
 | Level | Meaning | Examples |
