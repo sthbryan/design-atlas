@@ -641,6 +641,32 @@
       ]
     },
     {
+      "slug": "accessibility-insights",
+      "path": "sites/accessibility-insights.md",
+      "title": "Accessibility Insights",
+      "description": "Microsoft's free accessibility testing tools: browser extension for web and desktop app for Windows, with FastPass, Live Inspect and contrast checks.",
+      "url": "https://accessibilityinsights.io",
+      "type": "tool",
+      "formats": "browser extension · Windows desktop app · FastPass · Live Inspect · Color Contrast Analyzer · open source",
+      "topics": [
+        "accessibility",
+        "ux-patterns"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free at review, by Microsoft. The tools are open source on GitHub; the accessibility-insights-web repository was MIT at review. Site content follows Microsoft's terms of use.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "axe-core",
+        "wave",
+        "a11y-project",
+        "webaim-contrast-checker"
+      ]
+    },
+    {
       "slug": "aceternity-ui",
       "path": "sites/aceternity-ui.md",
       "title": "Aceternity UI",
@@ -1840,6 +1866,31 @@
       "related": [
         "shane-chellam",
         "harshit-raghuwanshi"
+      ]
+    },
+    {
+      "slug": "apca-contrast-calculator",
+      "path": "sites/apca-contrast-calculator.md",
+      "title": "APCA Contrast Calculator",
+      "description": "APCA contrast calculator for light-on-dark and dark-on-light text, with Lc values, font weight and size tables and WCAG 2 bridge levels.",
+      "url": "https://apcacontrast.com",
+      "type": "tool",
+      "formats": "contrast calculator · Lc values · Bronze levels · Silver font lookup table · WCAG 2 bridge mapping",
+      "topics": [
+        "accessibility",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use at review. The site says the APCA algorithm is available for free use with web content and points to the APCA-W3 GitHub repository for licence details; the page is by Myndex Technologies, which keeps its trademarks and site rights.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "webaim-contrast-checker",
+        "a11y-project",
+        "colorbox"
       ]
     },
     {
@@ -18182,6 +18233,32 @@
       ]
     },
     {
+      "slug": "nielsen-norman-group",
+      "path": "sites/nielsen-norman-group.md",
+      "title": "Nielsen Norman Group",
+      "description": "NN/g research articles, videos and study guides on usability and UX, plus paid courses and a $249/year membership for self-paced courses.",
+      "url": "https://www.nngroup.com",
+      "type": "documentation",
+      "formats": "research articles · videos · study guides · glossary · courses · UX certification · consulting",
+      "topics": [
+        "ux-patterns",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Articles and videos are free to read at review. Live and self-paced courses, UX certification, team training and consulting are paid; membership was $249 a year for 30+ self-paced courses at review. No reuse licence for the content is stated.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "the-uxologist",
+        "ux-patterns-for-developers",
+        "ux-knowledge-base",
+        "a11y-project"
+      ]
+    },
+    {
       "slug": "nike-why-do-it",
       "path": "sites/nike-why-do-it.md",
       "title": "Nike Why Do It?",
@@ -30006,6 +30083,32 @@
         "wave",
         "axe-core",
         "react-aria"
+      ]
+    },
+    {
+      "slug": "webaim",
+      "path": "sites/webaim.md",
+      "title": "WebAIM",
+      "description": "WebAIM accessibility resources: WCAG checklist, WAVE, contrast checker, the WebAIM Million report, screen reader survey and training.",
+      "url": "https://webaim.org",
+      "type": "guidelines",
+      "formats": "WCAG checklist · WAVE evaluator · contrast checker · research reports · survey · articles · training",
+      "topics": [
+        "accessibility",
+        "ux-patterns"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Web resources are free at review. WebAIM offers paid training, consulting and evaluation; it keeps copyright in its content and no open reuse licence is stated.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "wave",
+        "webaim-contrast-checker",
+        "a11y-project",
+        "pa11y"
       ]
     },
     {
