@@ -20,19 +20,19 @@ related: [better-design, lovable-prompts, prompt-kit, vibeprompts]
 
 ## What it is
 
-Lounchpad, spelled with an o, markets itself as a Skill Engineer for creators and developers. Its benefits page describes a workflow: choose from 300+ pre-built design systems, get optimised prompts, generate reusable skills and deploy them. It claims token cost savings of up to 70%, 40 hours saved a month and $500 saved per project. At review, the homepage, benefits page and legal pages were the only content reachable; no catalogue, sample skill files or public documentation were shown.
+Lounchpad, spelled with an o, markets itself as a Skill Engineer for creators and developers. Its benefits page describes a workflow: choose from 300+ pre-built design systems, get optimised prompts, generate reusable skills and deploy them. It claims token cost savings of up to 70%, 40 hours saved a month and $500 saved per project. At review, no downloadable skill files, samples or public documentation were available. The skill.lounchpad.com subdomain shows a different page: a list of named skills with a Request Access button, such as Skill Engineer V39, Motion Magic M12, Graphic Designer VD28, Animation Studio A15 and UI Component UI7, mixed with generic engineering skills like Database Master, DevOps Pipeline and Web Scraper Elite. That page claims 300+ skills, $7.6M MRR in its launch month and 78.6k installs for Skill Engineer V39 in two weeks.
 
 ## When to open it
 
 - When you are evaluating tools that package reusable skill files for AI workflows, as one more example of the category.
 - When you want to see how a marketing page frames token savings for teams.
-- Not when you need to inspect real skills or prompts, because none are public.
+- When you need to check whether a listed skill actually exists, because the subdomain gives only names, one-line descriptions and a Request Access button.
 
 ## Most useful
 
 - The idea of packaging a project's prompts as reusable skills that can be shared across a team.
 - The four-step workflow on the benefits page: pick a design system, get prompts, generate skills, deploy.
-- A vocabulary around token costs, context management and prompt iterations for teams.
+- The skill.lounchpad.com list is the only catalogue visible at review: about thirty named skills across design, motion, UI and general development, each with a short description and install counts.
 
 ## Using it with agents
 
@@ -40,7 +40,8 @@ No MCP server, API, CLI, llms.txt or downloadable skill files were found at revi
 
 ## Watch out for
 
-- The savings numbers (70% token reduction, 40 hours a month, $500 per project) appear without a source or method. Treat them as marketing claims, not measured results.
+- The savings numbers (70% token reduction, 40 hours a month, $500 per project), the $7.6M MRR in the launch month and the install counts appear without a source or method. Treat them as marketing claims, not measured results.
+- The subdomain mixes design skills with unrelated ones like Database Master, Web Scraper Elite, Reverse Engine and DevOps Pipeline, all with the same template description. That makes the list look auto-generated; ask for a sample before requesting access.
 - The terms give Lounchpad all rights in its content and forbid reproduction without permission. Do not copy its templates or branding.
 - No public pricing page was reachable, and the terms mention subscriptions. Confirm the cost before signing up.
 - The site claims tools are created and tested by the team, but no examples were visible to check.
