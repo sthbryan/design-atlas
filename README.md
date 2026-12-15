@@ -59,7 +59,7 @@ See [AGENTS.md](AGENTS.md) for the full reading workflow.
 
 Two installable skills in the open Agent Skills format:
 
-- [`design-atlas`](skills/design-atlas/SKILL.md) (2.6.0) studies real designs and exported style files and turns three to five of them into one visual direction: query the index, read hubs, inspect live examples, pull the style files for the shortlist, write a brief with a five-line direction. Licence is a footnote, not a gate.
+- [`design-atlas`](skills/design-atlas/SKILL.md) (3.1.0) studies real designs and exported style files and turns three to five of them into one visual direction: query the index, read hubs, inspect live examples (in a browser or with its headless `shot.mjs` capture), pull the style files for the shortlist, write a brief with a five-line direction. Licence is a footnote, not a gate.
 - [`design-atlas-ui`](skills/design-atlas-ui/SKILL.md) (0.4.4) builds and reviews UI from that direction: short-form `DESIGN.md` by default, tokens only, rendered evidence.
 
 Install both with the [skills CLI](https://github.com/vercel-labs/skills) for any compatible agent. Add `--agent <name>` to choose a target, or `--skill <name>` to install one skill:
@@ -76,7 +76,7 @@ Claude Code can also install the atlas as a plugin from its marketplace:
 /plugin install design-atlas@design-atlas
 ```
 
-The plugin includes the atlas pages. The skills CLI installs the skill folders without the full wiki, so `design-atlas` uses a local clone or its bundled catalog when the atlas is not present locally. The skill never fetches from the network.
+The plugin includes the atlas pages. The skills CLI installs the skill folders without the full wiki, so `design-atlas` uses a local clone or its bundled catalog when the atlas is not present locally. No skill fetches from the network except the opt-in headless screenshot helper in `design-atlas`, which loads one public page in a local browser.
 
 ## Website
 
