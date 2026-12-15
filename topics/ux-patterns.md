@@ -21,6 +21,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 
 <!-- atlas:sources:start -->
 - [abtest.design](../sites/abtest-design.md) — Curated index of A/B tests from real apps, each card naming the change, the company and the measured lift.
+- [Accessibility Insights](../sites/accessibility-insights.md) — Microsoft's free accessibility testing tools: browser extension for web and desktop app for Windows, with FastPass, Live Inspect and contrast checks.
 - [AI UX Playground](../sites/ai-ux-playground.md) — A practical AI-interface reference with named patterns, live interaction demos, product teardowns, and agent skills.
 - [Aiverse](../sites/aiverse.md) — AI UX patterns framework with 40 patterns across five interaction phases, backed by 300+ product examples.
 - [Angular Native](../sites/angular-native.md) — Alpha MIT framework for building native iOS and Android apps with Angular, Expo and React Native's rendering layer.
@@ -86,6 +87,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Motion Design Principles by Zajno](../sites/motion-zajno.md) — An interactive lesson site that demonstrates easing, stagger, masking, parallax, zoom and other interface motion techniques.
 - [NameThatUI](../sites/name-that-ui.md) — A visual dictionary of UI elements that turns a bad description into the right name, the API symbol and an agent prompt.
 - [Nicelydone](../sites/nicelydone.md) — Library of real SaaS screens, flows and components from 500+ apps, searchable by the words on screen.
+- [Nielsen Norman Group](../sites/nielsen-norman-group.md) — NN/g research articles, videos and study guides on usability and UX, plus paid courses and a $249/year membership for self-paced courses.
 - [Notesnook](../sites/notesnook.md) — Note app page that argues privacy by building fake note cards, a publish dialog and a clipper, each labelled with its encrypted state.
 - [One Switch](../sites/oneswitch.md) — Mac utility that puts hide-desktop, dark mode, keep-awake, screen saver and AirPods toggles on one panel, sold with a lifetime licence.
 - [OpnForm](../sites/opnform.md) — Open-source form builder with conversational and classic layouts, unlimited responses on the free plan, and a Docker route to self-hosting.
@@ -137,6 +139,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [UX Patterns Guide](../sites/ux-patterns-guide.md) — 298 UX/UI patterns in 14 problem families, with 20 lessons, 14 principle chapters, practice cases and work tools; free in-browser.
 - [ux.center](../sites/ux-center.md) — Free UX patterns, guides, a 20-example microcopy library and audit tools by a designer who also sells UX audits and sprints.
 - [Variant](../sites/variant.md) — Explore a prompt-led stream of live interface experiments, then use the examples as inspiration for your own visual direction.
+- [WebAIM](../sites/webaim.md) — WebAIM accessibility resources: WCAG checklist, WAVE, contrast checker, the WebAIM Million report, screen reader survey and training.
 - [Websitevice](../sites/websitevice.md) — A website inspiration directory organized by industry and site purpose, with short notes on why each example is notable.
 <!-- atlas:sources:end -->
 

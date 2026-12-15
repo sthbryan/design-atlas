@@ -18,6 +18,8 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 ## All sources
 
 <!-- atlas:sources:start -->
+- [Accessibility Insights](../sites/accessibility-insights.md) — Microsoft's free accessibility testing tools: browser extension for web and desktop app for Windows, with FastPass, Live Inspect and contrast checks.
+- [APCA Contrast Calculator](../sites/apca-contrast-calculator.md) — APCA contrast calculator for light-on-dark and dark-on-light text, with Lc values, font weight and size tables and WCAG 2 bridge levels.
 - [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md) — +
 - [Ark UI](../sites/ark-ui.md) — Headless library of 45+ accessible components for React, Solid, Vue and Svelte, built on state machines; MIT, with MCP and llms.txt.
 - [axe-core](../sites/axe-core.md) — +
@@ -32,6 +34,7 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 - [UX Patterns for Developers](../sites/ux-patterns-for-developers.md) — 92+ UI patterns, 10 decision guides and a glossary for front-end devs, with an MCP server, WCAG checks and a free MIT licence.
 - [Vercel Agent Skills](../sites/vercel-agent-skills.md) — Vercel Labs skill collection, including a web design review that checks implemented UI against a broad interface guideline set.
 - [WAVE](../sites/wave.md) — Page accessibility evaluator that overlays errors and alerts on the page, with contrast and structure panels.
+- [WebAIM](../sites/webaim.md) — WebAIM accessibility resources: WCAG checklist, WAVE, contrast checker, the WebAIM Million report, screen reader survey and training.
 - [WebAIM Contrast Checker](../sites/webaim-contrast-checker.md) — Free contrast calculator for a foreground and background pair, with WCAG AA and AAA results and a JSON endpoint.
 <!-- atlas:sources:end -->
 
