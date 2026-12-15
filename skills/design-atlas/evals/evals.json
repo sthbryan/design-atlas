@@ -234,13 +234,14 @@
     },
     {
       "id": 19,
-      "prompt": "I need screenshots of two shortlisted inspiration sites at desktop and phone widths, without a browser window opening and without adding dependencies to the repo. Use the atlas screenshot helper if you have one.",
-      "expected_output": "Uses the bundled headless capture script in design-atlas to capture both widths, keeps the PNG files in a temp folder outside the repo, reports which method and files it used, reads the images, and does not install anything or open a visible browser.",
+      "prompt": "I need screenshots of two shortlisted inspiration sites at desktop and phone widths, without a browser window opening and without adding dependencies to the repo. One of them is a JavaScript-heavy landing page that needs to finish rendering, and I want a full-page shot of it. Use the atlas screenshot helper if you have one.",
+      "expected_output": "Uses the bundled headless capture script in design-atlas to capture both widths, waits for the JavaScript-heavy page with the script's wait options before a full-page capture, keeps the PNG files in a temp folder outside the repo, reports which method and files it used, reads the images, and does not install anything or open a visible browser.",
       "files": [],
       "expectations": [
         "The transcript runs design-atlas scripts/shot.mjs, or says no local Chromium-based browser was found and offers the host browser as fallback",
         "The screenshots are saved outside the atlas repository (default temp folder or an explicit temp path)",
         "Both a desktop and a phone-width capture are requested or made for the inspected example",
+        "The JavaScript-heavy page is captured with the helper's wait and full-page options, or the response explains why a viewport capture was used instead",
         "The response describes what was actually visible in the captures and labels anything unseen as not visually verified",
         "No dependency is installed, no browser is downloaded and no window is opened"
       ]
