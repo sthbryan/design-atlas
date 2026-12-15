@@ -22386,6 +22386,33 @@
       ]
     },
     {
+      "slug": "salesforce-lightning",
+      "path": "sites/salesforce-lightning.md",
+      "title": "Salesforce Lightning Design System",
+      "description": "Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.",
+      "url": "https://www.lightningdesignsystem.com",
+      "type": "design-system",
+      "formats": "design system · styling hooks · components · patterns · utility classes · Figma kits · linter · AI development skills",
+      "topics": [
+        "components",
+        "design-tokens",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "BSD-3-Clause for the @salesforce-ux/design-system npm package at review (2.264.3). The docs are free to read; Salesforce brand marks and product screenshots are not covered.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "note": "The docs site adds a build hash to every path (for example /2e1ef8501/), so deep links change when the site is rebuilt. Start from the home page.",
+      "related": [
+        "atlassian-design",
+        "carbon-design-system",
+        "primer"
+      ]
+    },
+    {
       "slug": "samiran-de",
       "path": "sites/samiran-de.md",
       "title": "Samiran De",
@@ -23783,6 +23810,32 @@
       "related": [
         "clerk",
         "stripe"
+      ]
+    },
+    {
+      "slug": "shopify-polaris",
+      "path": "sites/shopify-polaris.md",
+      "title": "Shopify Polaris",
+      "description": "Shopify's Polaris design system and web components for UI inside the Shopify admin, checkout, POS and customer accounts.",
+      "url": "https://shopify.dev/docs/api/polaris",
+      "type": "design-system",
+      "formats": "component library · web components · React package · app extension surfaces · analytics web components",
+      "topics": [
+        "components",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT for the Polaris code: the LICENSE.md in Shopify's Polaris repository has the MIT text and the npm package @shopify/polaris (13.9.5 at review) points to that file. The docs are free to read. Shopify brand marks and the platform API and partner terms apply to apps built on Shopify.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "shopify-docs",
+        "atlassian-design",
+        "carbon-design-system",
+        "primer"
       ]
     },
     {
@@ -27189,6 +27242,35 @@
         "designspiration",
         "logo-lounge",
         "the-brand-identity"
+      ]
+    },
+    {
+      "slug": "uber-base",
+      "path": "sites/uber-base.md",
+      "title": "Uber Base",
+      "description": "Uber's design system: principles, design language, components and patterns, plus the open-source Base Web React library.",
+      "url": "https://base.uber.com",
+      "type": "design-system",
+      "formats": "design system · components · patterns · design language · open-source React library (Base Web)",
+      "topics": [
+        "components",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The Base styleguide content belongs to Uber and states no reuse licence. Its open-source React implementation, Base Web (baseweb.design, uber/baseweb), is MIT, with about 9,000 GitHub stars at review.",
+      "licence_class": "mixed",
+      "licences": {
+        "code": "open-source-permissive",
+        "assets": "not-stated"
+      },
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "astryx",
+        "atlassian-design",
+        "carbon-design-system"
       ]
     },
     {
