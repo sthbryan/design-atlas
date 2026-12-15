@@ -1,0 +1,27 @@
+# Find and test a palette
+
+Start with the colours the product already owns. Check its theme tokens, packaging, photographs or supplied artwork and ask which values are fixed if it matters. A logo colour may be suitable for large areas yet need a separate ink for small links.
+
+## Explore before committing
+
+1. List the decisions colour should help with. For a transit board, riders must distinguish a chosen line from a delay. Reserve status roles and pair them with words or symbols before picking decorative accents.
+2. If the direction is open, compare two candidates on the same small screen with real content. For example, keep the route colour on the line marker in one version and use it for the selected row in the other. Show a primary action, a muted label, keyboard focus and a warning together. Explain what the eye finds first and recommend one option.
+3. If Design Atlas is available, search its colour topic for a specific gap. Study `sites/ramps.md` for tonal scales, `sites/radix.md` for assigning steps to roles or `sites/realtime-colors.md` for previewing the balance of colours. Use local material when offline. Keep private brand assets and tokens out of external generators.
+4. Ask for the user's choice before implementation unless they have already approved a direction or delegated the decision. Record the chosen roles and their tested backgrounds in the existing system.
+
+## Generate a starting point locally
+
+Run from the Better Design folder with Node. Quote hex values to keep the shell from interpreting a hash as a comment.
+
+```sh
+node scripts/palette.mjs generate '#b7492e'
+node scripts/palette.mjs check '#b7492e' '#fff' '#717783' '#fff'
+```
+
+`generate` returns JSON for light and dark themes. It tints the ground from one seed, then mixes toward black or white in sRGB until the accent works on both backgrounds. It also checks the button label, primary and muted text, and control edge. Each theme lists the exact pairs tested. Preserve a locked brand value separately if the generated accent changes. For a full perceptual scale or additional semantic roles, use [colour](color.md).
+
+`check` accepts one or more pairs of opaque three- or six-digit sRGB hex values. It returns the ratio and separate AA results for normal text, large text and required non-text visuals. Evaluate the relevant boolean in JSON. A successful command only means the inputs were processed. For example, `#717783` against white rounds to 4.50 but fails the unrounded 4.5 threshold.
+
+## Verify in context
+
+Use the W3C definitions of [relative luminance](https://www.w3.org/TR/WCAG22/#dfn-relative-luminance), [text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) and [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html). Check normal text at 4.5:1 and large text or essential control boundaries at 3:1. Inspect the rendered result in each supported theme and state. For opacity, shadows, gradients or images, measure the actual composite at the weakest spot. Check that meaning survives without colour. Report untested states explicitly.
