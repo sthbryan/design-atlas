@@ -1,6 +1,6 @@
 <script setup>
 import { computed, ref } from 'vue';
-import { theme } from '../../../../skills/better-design/scripts/colour.mjs';
+import { theme } from '../../../../skills/execute-design/scripts/colour.mjs';
 
 const seed = ref('#b7492e');
 const examples = computed(() => [false, true].map(dark => {

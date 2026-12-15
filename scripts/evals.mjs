@@ -5,11 +5,11 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SKILLS = ['design-atlas', 'design-atlas-ui', 'better-design'];
+const SKILLS = ['design-atlas', 'design-atlas-ui', 'execute-design'];
 const SKILL_ENTRY = {
   'design-atlas': 'scripts/query.mjs',
   'design-atlas-ui': 'scripts/validate-design-md.mjs',
-  'better-design': 'scripts/check-ui.mjs',
+  'execute-design': 'scripts/check-ui.mjs',
 };
 
 function readJson(path) {
@@ -124,7 +124,7 @@ function smokeWithSkill(name) {
     const res = spawnSync(process.execPath, [join(ROOT, 'skills', name, 'scripts', 'validate-design-md.mjs'), '--help'], { encoding: 'utf8' });
     return { command: 'validate-design-md.mjs --help', exit: res.status, ok: res.status === 0 };
   }
-  const dir = mkdtempSync(join(tmpdir(), 'better-design-'));
+  const dir = mkdtempSync(join(tmpdir(), 'execute-design-'));
   try {
     cpSync(join(ROOT, 'skills', name), join(dir, name), { recursive: true });
     const text = readFileSync(join(dir, name, 'SKILL.md'), 'utf8');

@@ -20,7 +20,7 @@ Before any UI work on the atlas website, read `site/DESIGN.md` and take every va
 
 ## Agent skills
 
-`skills/design-atlas/`, `skills/design-atlas-ui/` and `skills/better-design/` are installable agent skills built on or alongside this atlas; the README's "Agent skills" section says what each does and how to install them. `better-design` is standalone and does not depend on the atlas. Inside a clone, `node skills/design-atlas/scripts/query.mjs --help` is a quick way to filter `sites.json` by topic, licence class, agent channel and verdict, and `--search "free text"` ranks sites by relevance. To edit a skill, follow "Edit the skills" in [CONTRIBUTING.md](CONTRIBUTING.md).
+`skills/design-atlas/`, `skills/design-atlas-ui/` and `skills/execute-design/` are installable agent skills built on or alongside this atlas; the README's "Agent skills" section says what each does and how to install them. `execute-design` is standalone and does not depend on the atlas. Inside a clone, `node skills/design-atlas/scripts/query.mjs --help` is a quick way to filter `sites.json` by topic, licence class, agent channel and verdict, and `--search "free text"` ranks sites by relevance. To edit a skill, follow "Edit the skills" in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Generated content: never edit by hand
 

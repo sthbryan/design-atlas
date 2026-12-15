@@ -1,6 +1,6 @@
 ---
 name: design-atlas-ui
-description: Builds and reviews frontend UI using a deliberate direction, the project's DESIGN.md and live design examples found through Design Atlas. For new visual directions, inspects shortlisted websites in a browser before adapting their design moves. Use when the user asks to build, restyle, polish, redesign or critique an interface, or wants a DESIGN.md written or applied. Prefer this workflow for Atlas briefs and strict DESIGN.md validation. For standalone anti-slop work use better-design. For research alone use design-atlas.
+description: Build or review UI from an Atlas brief, apply the project's Atlas DESIGN.md or validate its strict fifteen-section format. Use for Atlas-specific token and rendered UI checks. For standalone design from mockups through implementation use execute-design. For research alone use design-atlas.
 license: MIT
 metadata:
   version: "0.4.4"

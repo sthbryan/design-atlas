@@ -1,6 +1,6 @@
 ---
 title: Agent skills
-description: Three installable agent skills. design-atlas finds and inspects references, design-atlas-ui builds and reviews UI from a DESIGN.md, and better-design is a standalone all-in-one design playbook.
+description: Three installable agent skills. design-atlas finds and inspects references, design-atlas-ui builds and reviews UI from a DESIGN.md, and execute-design is a standalone all-in-one design playbook.
 ---
 
 # Agent skills
@@ -9,17 +9,19 @@ description: Three installable agent skills. design-atlas finds and inspects ref
 import AtlasPalette from "./.vitepress/theme/components/AtlasPalette.vue"
 </script>
 
-[**Better Design**](#better-design) is our standalone UI design skill at Design Atlas. It turns a rough brief into mockups, waits for your choice and builds the selected interface. It works offline with your project. Atlas research is optional.
+[**Execute Design**](#execute-design) is our standalone UI design skill at Design Atlas. It turns a rough brief into mockups, waits for your choice and builds the selected interface. It works offline with your project. Atlas research is optional.
 
-We combined lessons from design, UX and accessibility reviews into one workflow. [Read the skill](../skills/better-design/SKILL.md) or [see what shaped it](../skills/better-design/CREDITS.md).
+We combined lessons from design, UX and accessibility reviews into one workflow. [Read the skill](../skills/execute-design/SKILL.md) or [see what shaped it](../skills/execute-design/CREDITS.md).
 
 ## Install
 
-Install Better Design on its own with the [skills CLI](https://github.com/vercel-labs/skills).
+Install Execute Design on its own with the [skills CLI](https://github.com/vercel-labs/skills).
 
 ```sh
-npx skills add sthbryan/design-atlas --skill better-design
+npx skills add sthbryan/design-atlas --skill execute-design
 ```
+
+Upgrading from `better-design`? Install `execute-design` and update saved prompts to use the new name.
 
 To install all three Design Atlas skills, run `npx skills add sthbryan/design-atlas`.
 
@@ -30,9 +32,9 @@ Claude Code can install the atlas as a plugin, which also bundles the pages:
 /plugin install design-atlas@design-atlas
 ```
 
-Installers copy the selected skill folder only, so each skill works outside a clone. `design-atlas` reads a local clone or its bundled catalog, `design-atlas-ui` carries its own references and `DESIGN.md` validator, and `better-design` carries its full reference set with no atlas dependency.
+Installers copy the selected skill folder only, so each skill works outside a clone. `design-atlas` reads a local clone or its bundled catalog, `design-atlas-ui` carries its own references and `DESIGN.md` validator, and `execute-design` carries its full reference set with no atlas dependency.
 
-## Better Design (1.0.0) {#better-design}
+## Execute Design (1.0.0) {#execute-design}
 
 Try a brief with an unresolved decision.
 
@@ -40,7 +42,7 @@ Try a brief with an unresolved decision.
 
 ### Start with the job
 
-A mechanic wants a job they can start. A receptionist needs to know whose pickup is at risk. Which decision matters most on this shared screen? Better Design explores both with the same illustrative records.
+A mechanic wants a job they can start. A receptionist needs to know whose pickup is at risk. Which decision matters most on this shared screen? Execute Design explores both with the same illustrative records.
 
 **Option A · Pickup order**
 
@@ -72,7 +74,7 @@ Pick a starting colour. The preview uses the same local calculations as the skil
 
 The ratio compares the status text with the background shown. Normal text needs at least 4.5:1 for WCAG AA. Test images, gradients, transparency and focus indicators on the rendered screen separately.
 
-Run these commands from the installed Better Design folder to get the full roles and check your own pairs.
+Run these commands from the installed Execute Design folder to get the full roles and check your own pairs.
 
 ```sh
 node scripts/palette.mjs generate '#b7492e'
@@ -102,7 +104,7 @@ Finds sources, then studies real examples.
 
 ## design-atlas-ui (0.4.4)
 
-Turns a direction into UI, or reviews one.
+Use this when your project follows the Atlas DESIGN.md format. For example, an existing site can add a dark theme, validate its colour pairs and check the rendered result against the recorded tokens. Execute Design works independently for general UI work.
 
 - Reads `DESIGN.md`, `PRODUCT.md` and the stack before choosing anything, then names a five-line direction: audience, subject world, signature element, what it will not do, and references.
 - Shows the direction before implementation. Validates the strict fifteen-section format with the bundled validator when that format applies.
@@ -127,4 +129,4 @@ A local clone wins, then the bundled snapshot inside the skill folder. The snaps
 
 Skills and scripts are MIT, and each skill folder ships its own `LICENSE`. Atlas prose is CC BY 4.0: credit "Design Atlas contributors" and link this repository. A reviewed site's code, brand and assets stay with its owner, and the atlas grants no rights to them.
 
-Read the source: [design-atlas](../skills/design-atlas/SKILL.md), [design-atlas-ui](../skills/design-atlas-ui/SKILL.md) and [better-design](../skills/better-design/SKILL.md).
+Read the source: [design-atlas](../skills/design-atlas/SKILL.md), [design-atlas-ui](../skills/design-atlas-ui/SKILL.md) and [execute-design](../skills/execute-design/SKILL.md).

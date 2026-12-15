@@ -11,7 +11,7 @@ Start with the colours the product already owns. Check its theme tokens, packagi
 
 ## Generate a starting point locally
 
-Run from the Better Design folder with Node. Quote hex values to keep the shell from interpreting a hash as a comment.
+Run from the Execute Design folder with Node. Quote hex values to keep the shell from interpreting a hash as a comment.
 
 ```sh
 node scripts/palette.mjs generate '#b7492e'

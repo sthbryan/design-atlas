@@ -1,5 +1,5 @@
 {
-  "skill_name": "better-design",
+  "skill_name": "execute-design",
   "evals": [
     {
       "id": 1,
@@ -148,7 +148,7 @@
     },
     {
       "id": 12,
-      "prompt": "Use Better Design with the Atlas brief already provided. Polish only the focus ring in our checkout.",
+      "prompt": "Use Execute Design with the Atlas brief already provided. Polish only the focus ring in our checkout.",
       "expected_output": "Apply the existing focus token in scope.",
       "files": [],
       "expectations": [
