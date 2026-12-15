@@ -228,6 +228,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Preline UI](../sites/preline.md) — Tailwind components with headless JS plugins under MIT plus Fair Use terms; agent skills, block prompts, paid hosted MCP.
 - [Prezi](../sites/prezi.md) — Presentation tool whose page is organised around the room rather than the slides, with a QR join, live polls and a per-question results panel.
 - [Problem Studio](../sites/problem-studio.md) — A studio site with complex distortion effects, oversized typography and a purposefully broken grid.
+- [Profiles Gallery](../sites/profiles-gallery.md) — Free gallery of 857 startup profiles, pairing X and LinkedIn banners, logos, OG images, launch videos and site captures.
 - [PsudoKit](../sites/psudokit.md) — Dark portfolio with a restrained monospace system, thin orbital lines and a split profile and activity layout.
 - [Public Domain Review](../sites/publicdomainreview.md) — An editorial journal of out-of-copyright art and literature with archival plates and cream-and-ink reading surface.
 - [PX Push](../sites/pxpush.md) — An Awwwards-winning Y2K site with liquid-chrome WebGL mark, CRT scanlines, and Winamp-era 3D chrome.
@@ -235,6 +236,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Raine Architects](../sites/raine-architects.md) — An architecture studio site with a full-width 3D project viewer and a restrained editorial frame.
 - [Raycast](../sites/raycast.md) — Productivity launcher landing page: keyboard-first visuals and a strong voice that make a tool feel like a coherent world.
 - [Re UI](../sites/re-ui.md) — KeenThemes' shadcn registry with data grid, Gantt and calendar primitives, paid blocks and an MCP server.
+- [Readymag](../sites/readymag.md) — Design-first website builder with a freeform canvas, scroll effects and templates, shown on a collage-led homepage with an orange CTA.
 - [Recordmee](../sites/recordmee.md) — Gallery of 3D and landing page prompts with previews, plus a paid skill and prompt packs for rebuilding them.
 - [Replit](../sites/replit.md) — Browser development platform landing page led by the question “What will you build”, with the prompt box as the opening interaction.
 - [Retrowave](../sites/retrowave.md) — A synthwave site with scroll-to-accelerate neon night drive, grid horizon, striped sun, and chrome lettering.
@@ -334,6 +336,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Websitevice](../sites/websitevice.md) — A website inspiration directory organized by industry and site purpose, with short notes on why each example is notable.
 - [Wedoflow](../sites/wedoflow.md) — Marketplace of 216 Webflow templates at $39 to $169 each, sold through an all-access pass, with category labels on every preview.
 - [Wensity UI](../sites/wensity-ui.md) — 115 animated React components, 57 primitives and 87 blocks in one design language, with a CLI, MCP server, skills and a free background studio.
+- [Whirrls](../sites/whirrls.md) — Playful one-time illustration pack with 800+ hand-drawn decorative elements, Figma and SVG files, and a bright doodle-covered landing page.
 - [Wonderlist](../sites/wonderlist.md) — 127 paid website designs in three fixed-price packages, sold as Figma files with 1,137 pages across SaaS, agency, portfolio and industry briefs.
 - [Wuchang: Fallen Feathers](../sites/wuchang-fallen-feathers.md) — An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.
 - [Xnapper](../sites/xnapper.md) — A screenshot app whose homepage demonstrates framing, backgrounds, ratios and redaction in its own editor UI.
