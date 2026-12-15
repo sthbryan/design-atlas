@@ -37,7 +37,19 @@ These sources informed the design decisions. The skill runs without any of them 
 
 ## Decisions from the companion list
 
-The former Skills page listed individual skills, collections and a directory. For collections we studied selected modules. These decisions document where the sources agree and where we chose a narrower rule.
+On 2026-12-15, the research pass covered the 31 entries on the [previous Skills page](https://github.com/sthbryan/design-atlas/blob/d20bb3d/site/skills.md) and Anthropic Frontend Design. The reading count covers 179 distinct primary `SKILL.md` files. It excludes generated distribution copies, repeat readings, linked manuals and the third-party catalogue indexed by UI Skills. Some modules cover tooling outside the scope of this skill.
+
+| Reading scope | Files |
+|---|---:|
+| First 16 entries, including both Nightingall reviews and the Muris11 loader | 17 |
+| Remaining Muris11 modules | 16 |
+| Anthropic Frontend Design | 1 |
+| ibelick extraction and documentation, Stitch design-md, shadcn, UI UX Pro Max and interface-design | 6 |
+| [Emil Kowalski](https://github.com/emilkowalski/skills/tree/8660ace) and [Vercel](https://github.com/vercel-labs/agent-skills/tree/18e8440) | 22 + 9 |
+| [FasalZein](https://github.com/FasalZein/design-skills/tree/872c97f), [Jakub Krehel](https://github.com/jakubkrehel/skills/tree/f8457b0) and [AccessLint](https://github.com/AccessLint/skills/tree/4d9c575) | 4 + 17 + 7 |
+| [Raphael Salaja](https://github.com/raphaelsalaja/skills/tree/80c0b85) and [Dembrandt](https://github.com/dembrandt/dembrandt-skills/tree/639cdf6) | 35 + 45 |
+
+These decisions document where the sources agree and where we chose a narrower rule.
 
 | Decision | Sources and limits |
 |---|---|
