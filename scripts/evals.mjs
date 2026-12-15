@@ -1,5 +1,5 @@
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { cpSync, writeFileSync, existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +9,7 @@ const SKILLS = ['design-atlas', 'design-atlas-ui', 'better-design'];
 const SKILL_ENTRY = {
   'design-atlas': 'scripts/query.mjs',
   'design-atlas-ui': 'scripts/validate-design-md.mjs',
-  'better-design': 'SKILL.md',
+  'better-design': 'scripts/check-ui.mjs',
 };
 
 function readJson(path) {
@@ -124,10 +124,28 @@ function smokeWithSkill(name) {
     const res = spawnSync(process.execPath, [join(ROOT, 'skills', name, 'scripts', 'validate-design-md.mjs'), '--help'], { encoding: 'utf8' });
     return { command: 'validate-design-md.mjs --help', exit: res.status, ok: res.status === 0 };
   }
-  const entry = join(ROOT, 'skills', name, SKILL_ENTRY[name]);
-  const text = existsSync(entry) ? readFileSync(entry, 'utf8') : '';
-  const ok = text.startsWith('---\n') && text.includes(`\nname: ${name}\n`);
-  return { command: `${SKILL_ENTRY[name]} frontmatter check`, exit: ok ? 0 : 1, ok };
+  const dir = mkdtempSync(join(tmpdir(), 'better-design-'));
+  try {
+    cpSync(join(ROOT, 'skills', name), join(dir, name), { recursive: true });
+    const text = readFileSync(join(dir, name, 'SKILL.md'), 'utf8');
+    const entry = join(dir, name, SKILL_ENTRY[name]);
+    writeFileSync(join(dir, 'sample.html'), [
+      '<a href="#orders">Orders</a>',
+      'button { transition: opacity 120ms }',
+      '<a href="#">Supercharge your workflow</a>',
+      'button { transition: all 1s; outline: 0; }',
+      '.title { background-clip: text }',
+    ].join('\n'));
+    const res = spawnSync(process.execPath, [entry, 'sample.html'], { cwd: dir, encoding: 'utf8' });
+    const hits = res.status === 0 ? JSON.parse(res.stdout).candidates : [];
+    const actual = hits.map(h => h.line + '/' + h.rule).sort();
+    const expected = ['3/generic-claim', '3/placeholder-link', '4/focus-reset', '4/transition-all', '5/gradient-text'];
+    const ok = text.startsWith('---\n') && text.includes(`\nname: ${name}\n`) &&
+      hits.every(h => h.file === 'sample.html') && JSON.stringify(actual) === JSON.stringify(expected);
+    return { command: 'standalone check-ui.mjs sample.html', exit: res.status, actual, ok };
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 }
 
 function main() {
