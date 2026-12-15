@@ -13,6 +13,7 @@ Typography carries most of the interface. Get the scale, line-height, weight and
 - [Truncation and overflow](#truncation-and-overflow)
 - [Links, punctuation and detail](#links-punctuation-and-detail)
 - [Accessibility and performance](#accessibility-and-performance)
+- [Measure and fluid type in practice](#measure-and-fluid-type-in-practice)
 - [Checklist](#checklist)
 
 ## Families and loading
@@ -122,6 +123,15 @@ Rules:
 - Use `lang` attributes on pages and inline foreign-language phrases for screen readers and hyphenation.
 - Preload the primary font, avoid loading fonts below the fold, use `font-display: swap`, and measure CLS from font swap. A flash of unstyled text is better than invisible text for seconds.
 - A wall of text with no headings, lists or spacing needs structure before font changes.
+
+## Measure and fluid type in practice
+
+- `ch` is the width of the zero, so `65ch` renders well over 65 average characters in most fonts. Set `max-width` around 55 to 60ch and count characters in the rendered line. Aim for about 45 to 90 characters, with 60 to 75 for long reading.
+- Web body text usually sits between 15 and 25px with line spacing of 120 to 145%. Use either a first-line indent or space between paragraphs, never both.
+- Neighbouring steps on a type scale should differ by at least about 25%, or the eye will not register them as different.
+- Fluid type: slope = (max size − min size) ÷ (max viewport − min viewport); intercept = min size − slope × min viewport; write `clamp(min, intercept + slope × 100vw, max)` with rem for the sizes. Keep the maximum at or below about 2.5 times the minimum (one author's rule of thumb) and check at 200% zoom that text still grows.
+- Before replacing quotes, dashes or spacing in copy, mark code, URLs, email addresses, identifiers and measurements as literal and leave them untouched.
+- Report typography evidence at its real level: written in source, computed in the browser (including which font actually loaded), or seen in the rendered glyphs.
 
 ## Checklist
 

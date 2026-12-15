@@ -160,6 +160,12 @@ For repeated rows, assign stable positions to the values people scan and let one
 - Empty states are onboarding: explain the value, show an example and offer one primary action.
 - Re-engagement messages should be few and specific. Do not nag with badges for things the user already dismissed.
 
+## Cognitive load
+
+Separate the load the task itself carries from the load the design adds, and cut the second. For each screen count decisions asked of the person, things they must remember from an earlier screen, new concepts introduced and steps to finish. As a working threshold (judgment, from inclusive design practice): more than three decisions, three remembered items, one new concept or five steps on one screen is a redesign signal. Walk the flow as someone tired, interrupted and new to the product.
+
+Save progress automatically in any flow longer than about three steps, and never make people start over when a session expires: restore what they entered after they sign in again.
+
 ## Quick diagnosis
 
 When a flow feels wrong, ask these before changing pixels:

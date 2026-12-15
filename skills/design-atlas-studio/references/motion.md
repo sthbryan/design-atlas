@@ -13,6 +13,8 @@ Motion is feedback, explanation and continuity. It is not a finishing layer spri
 - [Popovers, tooltips and overlays](#popovers-tooltips-and-overlays)
 - [Icons, tabs and layout changes](#icons-tabs-and-layout-changes)
 - [Stagger and lists](#stagger-and-lists)
+- [Choreography](#choreography)
+- [Removing motion](#removing-motion)
 - [Drawers, sheets and drag](#drawers-sheets-and-drag)
 - [Reduced motion](#reduced-motion)
 - [Performance](#performance)
@@ -132,6 +134,26 @@ Use springs where physics sells the interaction: drag, flick, sheets, reordering
 - Use one staggered group per view, not every section fading in as you scroll. Rows and table items should appear immediately; reserve entrance choreography for occasional empty-to-content transitions or onboarding moments.
 - Stagger only meaningful chunks (title, description, actions), not every individual word or icon.
 - When a list updates live, animate the new or changed row subtly (brief tint or fade) instead of replaying the whole list entrance.
+
+## Choreography
+
+When several elements move together, plan it as one motion before writing code.
+
+- Give each moving part a role: **lead** (carries the change), **support** (follows it), **decoration** (fades only) or **static**. Two leads means the hierarchy is unclear.
+- One entrance per container. Do not animate a parent in and also stagger its children.
+- Order by importance, not by DOM order, and let the gaps shrink as the sequence goes on. Exits happen together, with no reverse stagger.
+- A leaving element leaves the layout at once so its siblings close the gap while it fades.
+- Sub-animations inside one component share one curve and duration family.
+- Forward navigation moves content toward the start edge; going back reverses it.
+- Scale duration with the size of the change, for example `clamp(150ms, distance / 500, 270ms)`.
+- Attention loops start after about 2.5s, repeat at most every 6s and stop while the person interacts.
+- Deliberate actions (hold to confirm, destructive press) may animate slowly; the system's answer arrives fast.
+- Under reduced motion the whole group appears together.
+- Write a short timeline table (element, role, start, duration, curve) first. If it is hard to write, the motion is too busy.
+
+## Removing motion
+
+Before deleting an animation, check what depends on it: an element whose resting state is its animated end state stays invisible, and unmount timing can break when an exit disappears. Remove count-up numbers, charts that redraw from zero on mount and loading indicators for work that finishes in under about 300ms.
 
 ## Drawers, sheets and drag
 

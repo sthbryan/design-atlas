@@ -50,6 +50,18 @@ For a seed catalogue, hold the cultivar, price, sowing window and action fixed. 
 
 Choose fidelity by uncertainty. A wireframe can settle reading order. A palette needs real text and controls. A gesture needs a short interactive prototype with an equivalent keyboard path. Show the user the output, label anything simulated and avoid sending private work to external services.
 
+## Interactive variants
+
+When the question is about feel (density, motion, an interaction model), static mockups mislead. Build throwaway variants in one preview instead:
+
+- Name each variant by what it tries and the axis it varies ("Dense ledger, density", "Card stack, layout"). Avoid "Option A".
+- Every variant works, with the same realistic content, at full size in its real surroundings. No thumbnail grid.
+- Switching is instant: number keys and arrows, with the current variant in the URL so a link reproduces it. Add a replay key when a variant moves.
+- The switcher is small, neutral and fixed; move it to the top if a variant uses the bottom edge.
+- Capture each variant headlessly for the comparison: `node scripts/shot.mjs <preview-url>?v=2 --local --widths 390,1280`.
+- If two variants converge, drop one. After a choice, offer one short round of refinements around the winner.
+- Delete the prototype once the winner moves into production, and check nothing imports from it.
+
 ## Evaluate before building
 
 Give a realistic task without revealing the answer, such as “A customer arrives at 14:00. Which job needs attention?” Note the first action, wrong turns and recovery. Record only observed behaviour. A designer's walkthrough is a prediction until someone actually tries it. If both options fail, revise the shared assumption before polishing either one.

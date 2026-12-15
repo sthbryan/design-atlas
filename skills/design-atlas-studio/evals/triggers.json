@@ -1,4 +1,6 @@
 [
+  {"query": "captura mi preview en localhost a 320 y 1280 en modo oscuro sin abrir el navegador y dime qué se rompe", "should_trigger": true},
+  {"query": "stress-test this customer table with worst-case data and check it for layout shift", "should_trigger": true},
   {"query": "Antes de programar, enséñame dos mockups para la cola de pedidos", "should_trigger": true},
   {"query": "Generate light and dark UI palettes from #b7492e and check body contrast", "should_trigger": true},
   {"query": "Audit our checkout with Lighthouse and explain PageSpeed field data", "should_trigger": true},
