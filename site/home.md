@@ -44,15 +44,8 @@ sidebar: false
   <a href="/skills#install">Setup guide →</a>
 </div>
 
-<div class="atlas-install">
-<div>
-
 Install the skills to search the catalog, turn references into a working interface and apply a standalone design playbook with your coding agent.
 
 ```sh
 npx skills add sthbryan/design-atlas
 ```
-
-</div>
-<AtlasOrbit />
-</div>

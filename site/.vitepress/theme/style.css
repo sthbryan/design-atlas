@@ -1,5 +1,4 @@
 :root {
-  --color-cover-ink: #233BE4;
   --color-bg: #FCFCFC;
   --color-surface: #F3F3F3;
   --color-surface-raised: #FFFFFF;
@@ -19,7 +18,6 @@
   --color-danger-soft: #FBE5E4;
 
   --dur-transit: 3s;
-  --orbit-period: 24s;
   --font-editorial: Georgia, serif;
   --font-heading: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -76,7 +74,6 @@
 }
 
 :root.dark {
-  --color-cover-ink: #A5B6FF;
   --color-bg: #121212;
   --color-surface: #1A1A1A;
   --color-surface-raised: #222222;
@@ -412,22 +409,23 @@ body {
 
 .atlas-titan {
   position: relative;
-  background: var(--color-cover-ink);
+  background: var(--color-accent);
   mix-blend-mode: multiply;
 }
 
 .atlas-titan img {
-  filter: contrast(1.1);
+  filter: grayscale(1) contrast(1.1);
   width: 100%;
   mix-blend-mode: screen;
 }
 
 .dark .atlas-titan {
+  background: var(--color-accent-strong);
   mix-blend-mode: screen;
 }
 
 .dark .atlas-titan img {
-  filter: contrast(1.1) invert(1);
+  filter: grayscale(1) contrast(1.1) invert(1);
   mix-blend-mode: multiply;
 }
 
@@ -452,48 +450,35 @@ body {
   to { stroke-dashoffset: -101; }
 }
 
-.atlas-install {
-  display: grid;
-  align-items: center;
-  gap: var(--space-xl);
-}
-
-.atlas-install > div {
-  min-width: 0;
-}
-
-.atlas-install .atlas-orbit {
-  max-width: 15rem;
-  justify-self: center;
+:root .atlas-home .VPDoc {
+  padding-top: 0;
 }
 
 .atlas-hero {
+  min-height: calc(100svh - var(--vp-nav-height));
+  align-content: center;
   background: var(--color-bg);
   display: grid;
   align-items: center;
   gap: var(--space-xl);
-  padding-block: var(--space-lg) var(--space-2xl);
-}
-
-.atlas-orbit {
-  width: 100%;
-  color: var(--color-accent);
+  padding-block: var(--space-xl);
 }
 
 @media (min-width: 48rem) {
-  .atlas-install {
-    grid-template-columns: 1fr 15rem;
+  .atlas-hero {
+    grid-template-columns: 1fr 1.15fr;
+    margin-inline: clamp(-7rem, 36rem - 45vw, 0px);
   }
 
-  .atlas-hero {
-    grid-template-columns: 1.2fr 1fr;
+  .atlas-titan {
+    width: min(100%, 80svh);
+    justify-self: center;
   }
 }
 
 @media (max-width: 47.999rem) {
   .atlas-hero {
     text-align: center;
-    padding-top: 0;
   }
 
   .vp-doc .atlas-hero-lede {
@@ -506,7 +491,7 @@ body {
 
   .atlas-titan {
     grid-row: 1;
-    width: min(67vw, 18rem);
+    width: min(78vw, clamp(8rem, 100svh - 30rem, 22rem));
     justify-self: center;
   }
 }
@@ -570,54 +555,6 @@ body {
   font-family: var(--font-editorial);
   font-weight: var(--weight-regular);
   color: var(--color-accent);
-}
-
-.atlas-orbit {
-  position: relative;
-}
-
-.atlas-orbit > svg {
-  width: 100%;
-  height: 100%;
-}
-
-.atlas-orbit button {
-  display: none;
-  position: absolute;
-  bottom: 0;
-  right: 0;
-  width: var(--control-height);
-  height: var(--control-height);
-  border-radius: var(--radius-pill);
-  border: var(--rule-width) solid var(--color-border-control);
-  color: var(--color-text-muted);
-  background: var(--color-bg);
-}
-
-.atlas-orbit button:hover {
-  background: var(--color-accent-soft);
-  color: var(--color-accent-strong);
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .atlas-orbit button {
-    display: grid;
-    place-items: center;
-  }
-
-  .atlas-orbit ellipse {
-    transform-box: fill-box;
-    transform-origin: center;
-    animation: orbit-turn var(--orbit-period) linear infinite;
-  }
-
-  .atlas-orbit.paused ellipse {
-    animation-play-state: paused;
-  }
-}
-
-@keyframes orbit-turn {
-  to { transform: rotate(180deg); }
 }
 
 .atlas-section,
