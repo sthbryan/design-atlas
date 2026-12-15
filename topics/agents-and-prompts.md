@@ -34,6 +34,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Annnimate](../sites/annnimate.md) — 105 GSAP components in React, Vue and HTML from a studio, with an MCP for paid subscribers.
 - [Ansphare](../sites/ansphare.md) — Free gallery that pairs a design with its prompt, its DESIGN.md or a skill file you can drop into Claude or Cursor.
 - [Appinspo](../sites/appinspo.md) — A curated feed of about 760 app shots by device, plus a tool that turns a screenshot into an AI style brief.
+- [Arche Directory](../sites/arche-directory.md) — Hand-picked sites, 11,219 sections and web-app flows and UI elements, free to browse; Arche MCP and web apps in Pro at $7/month.
 - [Are.na](../sites/are-na.md) — Independent research-style bookmarking in connected channels, with a v3 REST API, llms.txt, official OAuth MCP server and CLI.
 - [ASCII Magic](../sites/ascii-magic.md) — Browser image and video studio for ASCII, dithering, mosaics and visual effects, with an MCP server for agents.
 - [Aura](../sites/aura.md) — AI landing-page builder with templates, components, assets, a ~725-file DESIGN.md library and a remote MCP.
@@ -202,6 +203,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Uizze](../sites/uizze.md) — Searchable library of real web and iOS screens and user flows, built to give coding agents design taste.
 - [unstill](../sites/unstill.md) — Copy-paste React components, motion pieces, shaders and complete sites; free core, Pro prompts, Studio adds source and MCP.
 - [User Interface Wiki](../sites/user-interface-wiki.md) — Raphael Salaja's nine demo-rich articles on motion, sound and type, installable as a 152-rule agent skill.
+- [UX Patterns for Developers](../sites/ux-patterns-for-developers.md) — 92+ UI patterns, 10 decision guides and a glossary for front-end devs, with an MCP server, WCAG checks and a free MIT licence.
 - [v0](../sites/v0.md) — Vercel's prompt-to-app builder on Next.js and shadcn/ui, with an OAuth MCP server, a Platform API and full docs as llms.txt.
 - [Venust Backgrounds](../sites/venust-backgrounds.md) — CC0 AI hero backgrounds sorted by page slot, each with its prompt; llms.txt and Markdown for agents.
 - [Vessa](../sites/vessa.md) — Paid hosted brand guidelines with motion tokens, a public brand.json and llms.txt per brand, and an OAuth MCP.

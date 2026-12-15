@@ -27,6 +27,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [Particles UI](../sites/particles-ui.md) — Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.
 - [Salesforce Lightning Design System](../sites/salesforce-lightning.md) — Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.
 - [shadcn Design DS Manager](../sites/shadcndesign-ds-manager.md) — Visual editor for shadcn/ui design systems: tune tokens on a live component canvas and install changes by CLI or MCP.
+- [Specimen](../sites/specimen.md) — Archive of 1,290 design systems measured from live product sites, with DESIGN.md, CSS variables, Tailwind themes and JSON exports.
 - [Style Dictionary Configurator](../sites/style-dictionary-configurator.md) — Browser tool for trying Style Dictionary token transforms and seeing platform output without a local build.
 - [StyleMoth](../sites/stylemoth.md) — Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.
 - [Tokens Studio](../sites/tokens-studio.md) — Figma plugin and token platform for authoring, theming, syncing and exporting design tokens in the W3C DTCG format.

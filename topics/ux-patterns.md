@@ -26,6 +26,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Angular Native](../sites/angular-native.md) — Alpha MIT framework for building native iOS and Android apps with Angular, Expo and React Native's rendering layer.
 - [antislop-ui](../sites/antislop-ui.md) — Purpose-gated UI rules, honesty gates and an evidence-backed Delivery Gate, including dashboard tells.
 - [Appllama](../sites/appllama.md) — iOS app screen and flow archive with recorded walkthroughs, screen details and cross-app comparisons.
+- [Arche Directory](../sites/arche-directory.md) — Hand-picked sites, 11,219 sections and web-app flows and UI elements, free to browse; Arche MCP and web apps in Pro at $7/month.
 - [Atlassian Design](../sites/atlassian-design.md) — Atlassian's design system: tokens, primitives, component guidelines and accessibility rules, with llms.txt files for agents.
 - [AURAI LAB](../sites/aurai.md) — Shanghai creative studio with a pearl-toned editorial homepage and a public CityWalk product demo.
 - [Auri (auri.ai)](../sites/auri.md) — Interactive demos of an AI keyboard, visual chat and notes show how assistant features can fit into everyday writing flows.
@@ -92,6 +93,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Oversight Supply](../sites/oversight-supply.md) — Paid library of Webflow and Framer templates plus standalone creative sections, with previews and prompt-based project handoff.
 - [Page Flows](../sites/page-flows.md) — Recorded web and app journeys with annotated steps, screen references and UI examples.
 - [Pairfect](../sites/pairfect.md) — Relationship activity app landing page with a two-person demo, activity previews and a free-plus-paid pricing ladder.
+- [PATTTTERNS](../sites/patttterns.md) — Open catalog of 356 real UX flows and UI components in 22 categories, captured from shipped products; free to browse.
 - [Plausible Analytics](../sites/plausible.md) — Privacy-first web analytics: a pageview slider for pricing, a compact one-page dashboard and an AGPL self-hosted edition.
 - [Playwright CLI](../sites/playwright-cli.md) — Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.
 - [PostHog](../sites/posthog.md) — Product analytics suite where dashboards combine trends, funnels and retention, with a free tier generous enough to start from.
@@ -100,8 +102,10 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Rauno's Field Notes #5](../sites/rauno-field-notes-5.md) — A video-backed interaction study of stacked sidebar cards, hover cues, hit areas and dismissal motion.
 - [Reeoo](../sites/reeoo.md) — Searchable references for websites, apps, store screenshots, event cards, icons and tools, with filters for industry, colour, style and layout.
 - [Refero](../sites/refero.md) — Search real web and app screens by page type, UX pattern, element, flow, company, colour or font.
+- [SaaS Boat](../sites/saas-boat.md) — SaaS UX library of 4,728 screenshots, 1,490 heuristic audits and 576 flows from 299 products; free tier and $149/year full access.
 - [SaasBites](../sites/saasbites.md) — 116 real SaaS UI components tagged by goal, section and style, each with a breakdown of why the design decisions work.
 - [SaaSFrame](../sites/saasframe.md) — SaaS marketing pages, product screens, flows and emails tagged by page, section and UI pattern; most browsing and all Figma files are behind a Pro plan.
+- [Screenrove](../sites/screenrove.md) — Screens, flows and written design guides for 223 SaaS products, free after sign-up, with an MCP for coding agents.
 - [ScreensDesign](../sites/screensdesign.md) — Study real app onboarding, paywalls and product flows through searchable screens, chaptered videos and app breakdowns.
 - [Snapzy](../sites/snapzy.md) — A macOS capture app whose landing page shows annotation, background presets and recording workflows in context.
 - [Sona UI](../sites/sona-ui.md) — Small MIT set of accessible animated React components with an agent manifest, catalog, skill and read-only API through shadcn.
@@ -113,9 +117,11 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Tally](../sites/tally.md) — Form builder that sells restraint — plain type, a document you type into, and a free form before any signup.
 - [The Internet Designs](../sites/the-internet-designs.md) — Free UI inspiration gallery of designs from X and Pinterest, with masonry browsing, category tabs and colour search.
 - [The Shape of AI](../sites/shape-of-ai.md) — Emily Campbell's 57 AI UX patterns in six groups, each with trade-offs and real product examples; CC BY-NC-SA.
+- [The UXologist](../sites/the-uxologist.md) — Behavioural psychology for product teams: 105 principles with 415 sources, 31 annotated product journeys and a Decision Lab; freemium.
 - [ThinkUI](../sites/thinkui.md) — Hosted MCP server giving coding agents screens, flows, components, animated icons and typefaces from shipped products.
 - [Typeform](../sites/typeform.md) — Form platform whose site leads with an MCP banner and a one-question-at-a-time form, plus AI products for research and growth.
 - [UI Discovery](../sites/ui-discovery.md) — Search real website, app and section captures by product, industry, style or query, with palettes, type and an MCP/API for agents.
+- [UI Lane](../sites/ui-lane.md) — Screen-by-screen flows from 1,835 Android apps, covering onboarding, sign-in, paywalls, search and settings; free to browse, with MCP.
 - [UI Playbook (stale)](../sites/ui-playbook.md) — Rauno Freiberg's nine component "plays" listing the states, traps and ARIA rules each one needs.
 - [UI Skills](../sites/ui-skills.md) — 306 design-engineering skills from 84 authors, with a routing skill, CLI, MCP and 18 real company DESIGN.md files.
 - [UI Taste by Uizze](../sites/ui-taste.md) — Short product-first playbooks for web and iOS UI, with an optional paid MCP of real screens.
@@ -125,6 +131,9 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Uizze](../sites/uizze.md) — Searchable library of real web and iOS screens and user flows, built to give coding agents design taste.
 - [User Interface Wiki](../sites/user-interface-wiki.md) — Raphael Salaja's nine demo-rich articles on motion, sound and type, installable as a 152-rule agent skill.
 - [UserOnboard](../sites/useronboard.md) — Annotated onboarding teardowns presented as navigable screen sequences, useful for studying flow, hierarchy and progressive disclosure.
+- [UX Knowledge Base](../sites/ux-knowledge-base.md) — fuguUX knowledge base of 110 UX patterns, 31 principles, 23 processes and 10 standards, each tied to open sources; free.
+- [UX Patterns for Developers](../sites/ux-patterns-for-developers.md) — 92+ UI patterns, 10 decision guides and a glossary for front-end devs, with an MCP server, WCAG checks and a free MIT licence.
+- [UX Patterns Guide](../sites/ux-patterns-guide.md) — 298 UX/UI patterns in 14 problem families, with 20 lessons, 14 principle chapters, practice cases and work tools; free in-browser.
 - [Variant](../sites/variant.md) — Explore a prompt-led stream of live interface experiments, then use the examples as inspiration for your own visual direction.
 - [Websitevice](../sites/websitevice.md) — A website inspiration directory organized by industry and site purpose, with short notes on why each example is notable.
 <!-- atlas:sources:end -->

@@ -2007,6 +2007,36 @@
       ]
     },
     {
+      "slug": "arche-directory",
+      "path": "sites/arche-directory.md",
+      "title": "Arche Directory",
+      "description": "Hand-picked sites, 11,219 sections and web-app flows and UI elements, free to browse; Arche MCP and web apps in Pro at $7/month.",
+      "url": "https://arche.directory",
+      "type": "gallery",
+      "formats": "website gallery · section library · web app flows and UI elements · MCP server · llms.txt",
+      "topics": [
+        "inspiration",
+        "ux-patterns",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "llms-txt"
+      ],
+      "pricing": "freemium",
+      "licence": "Free browsing and a free account at review, with 20 Arche MCP lookups a day and `llms.txt` and `sites.json`. Arche Pro is $7 a month or $40 a year via Paddle, with 14-day refunds. Sites, screenshots and tokens remain under their owners' rights and the site's terms.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "mobbin",
+        "refero",
+        "screenrove",
+        "saas-boat"
+      ]
+    },
+    {
       "slug": "are-na",
       "path": "sites/are-na.md",
       "title": "Are.na",
@@ -19785,6 +19815,32 @@
       ]
     },
     {
+      "slug": "patttterns",
+      "path": "sites/patttterns.md",
+      "title": "PATTTTERNS",
+      "description": "Open catalog of 356 real UX flows and UI components in 22 categories, captured from shipped products; free to browse.",
+      "url": "https://patttterns.com",
+      "type": "pattern-library",
+      "formats": "pattern library · UX flow catalog · UI component catalog",
+      "topics": [
+        "ux-patterns",
+        "inspiration",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review, with no account seen. No reuse licence or terms for the pattern captures were stated on the site.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ux-patterns-for-developers",
+        "mobbin",
+        "ui-patterns"
+      ]
+    },
+    {
       "slug": "pdfcn",
       "path": "sites/pdfcn.md",
       "title": "pdfcn",
@@ -22221,6 +22277,32 @@
       ]
     },
     {
+      "slug": "saas-boat",
+      "path": "sites/saas-boat.md",
+      "title": "SaaS Boat",
+      "description": "SaaS UX library of 4,728 screenshots, 1,490 heuristic audits and 576 flows from 299 products; free tier and $149/year full access.",
+      "url": "https://saasboat.com",
+      "type": "gallery",
+      "formats": "screenshot gallery · heuristic audits · user flow diagrams · Figma plugin",
+      "topics": [
+        "ux-patterns",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free plan gives 50 screenshots a month at review. Full access is $149 a year or $19.90 a month through Gumroad. Screenshots capture third-party products and remain with their owners; the site states no reuse licence for its content.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "mobbin",
+        "screenrove",
+        "arche-directory",
+        "nicelydone"
+      ]
+    },
+    {
       "slug": "saas-landing-page",
       "path": "sites/saas-landing-page.md",
       "title": "SaaS Landing Page",
@@ -22729,6 +22811,34 @@
         "ui-camera",
         "backgrounds-supply",
         "craftwork"
+      ]
+    },
+    {
+      "slug": "screenrove",
+      "path": "sites/screenrove.md",
+      "title": "Screenrove",
+      "description": "Screens, flows and written design guides for 223 SaaS products, free after sign-up, with an MCP for coding agents.",
+      "url": "https://screenrove.com",
+      "type": "gallery",
+      "formats": "screenshot gallery · user flows · written design guides · MCP server",
+      "topics": [
+        "inspiration",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "free",
+      "licence": "Free sign-up at review to see all screens. The site says original interfaces belong to their owners; no reuse licence for the captures or guides was stated.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "mobbin",
+        "saas-boat",
+        "arche-directory",
+        "nicelydone"
       ]
     },
     {
@@ -24712,6 +24822,32 @@
       ]
     },
     {
+      "slug": "specimen",
+      "path": "sites/specimen.md",
+      "title": "Specimen",
+      "description": "Archive of 1,290 design systems measured from live product sites, with DESIGN.md, CSS variables, Tailwind themes and JSON exports.",
+      "url": "https://specimen.nexonauts.com",
+      "type": "style-library",
+      "formats": "design system archive · DESIGN.md · CSS variables · Tailwind v4 theme · W3C design tokens · JSON",
+      "topics": [
+        "design-md",
+        "design-tokens",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review, with no pricing page seen. Extractions come from public product sites and remain with their owners; the project's source is on GitHub (kanakkholwal/specimen), but no licence for the extracted data was stated.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "design-system-gallery",
+        "component-gallery",
+        "design-systems-repo"
+      ]
+    },
+    {
       "slug": "spectrum-ui",
       "path": "sites/spectrum-ui.md",
       "title": "Spectrum UI",
@@ -26316,6 +26452,31 @@
       ]
     },
     {
+      "slug": "the-uxologist",
+      "path": "sites/the-uxologist.md",
+      "title": "The UXologist",
+      "description": "Behavioural psychology for product teams: 105 principles with 415 sources, 31 annotated product journeys and a Decision Lab; freemium.",
+      "url": "https://theuxologist.com",
+      "type": "pattern-library",
+      "formats": "psychology library · UI examples · case studies · decision tool",
+      "topics": [
+        "ux-patterns",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free account at review gives all 105 ingredient summaries and selected guides, UI examples and case studies. Practitioner membership is GBP 5.99 a month or GBP 59.99 a year, paid via Stripe. No reuse licence stated; content belongs to the site.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ux-patterns-guide",
+        "ux-knowledge-base",
+        "checklist-design"
+      ]
+    },
+    {
       "slug": "theatrejs",
       "path": "sites/theatrejs.md",
       "title": "Theatre.js",
@@ -27497,6 +27658,34 @@
       ]
     },
     {
+      "slug": "ui-lane",
+      "path": "sites/ui-lane.md",
+      "title": "UI Lane",
+      "description": "Screen-by-screen flows from 1,835 Android apps, covering onboarding, sign-in, paywalls, search and settings; free to browse, with MCP.",
+      "url": "https://uilane.com",
+      "type": "gallery",
+      "formats": "app flow gallery · screenshots · patterns · glossary · MCP server",
+      "topics": [
+        "inspiration",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "free",
+      "licence": "Free to browse at review, with no account seen. Screens capture third-party Android apps and remain under their owners' rights; no reuse licence for the captures was stated.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "mobbin",
+        "gummble",
+        "patttterns",
+        "arche-directory"
+      ]
+    },
+    {
       "slug": "ui-layouts",
       "path": "sites/ui-layouts.md",
       "title": "UI Layouts",
@@ -28502,6 +28691,85 @@
         "framegui",
         "filmagic",
         "pacdora"
+      ]
+    },
+    {
+      "slug": "ux-knowledge-base",
+      "path": "sites/ux-knowledge-base.md",
+      "title": "UX Knowledge Base",
+      "description": "fuguUX knowledge base of 110 UX patterns, 31 principles, 23 processes and 10 standards, each tied to open sources; free.",
+      "url": "https://uxkb.fuguux.com",
+      "type": "pattern-library",
+      "formats": "knowledge base · concept graph · sourced reference",
+      "topics": [
+        "ux-patterns",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read at review, with no account seen. The FAQ says pages are drafted with LLM help from openly licensed sources and cited, but states no licence for its own pages.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ux-patterns-for-developers",
+        "ux-patterns-guide",
+        "ui-patterns"
+      ]
+    },
+    {
+      "slug": "ux-patterns-for-developers",
+      "path": "sites/ux-patterns-for-developers.md",
+      "title": "UX Patterns for Developers",
+      "description": "92+ UI patterns, 10 decision guides and a glossary for front-end devs, with an MCP server, WCAG checks and a free MIT licence.",
+      "url": "https://uxpatterns.dev",
+      "type": "pattern-library",
+      "formats": "pattern library · decision guides · glossary · MCP server · llms.txt",
+      "topics": [
+        "ux-patterns",
+        "accessibility",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "Free and open source under MIT at review. Patterns, guides and glossary are documentation; the MCP server and site code live in the public thedaviddias/ux-patterns-for-developers repository.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ui-patterns",
+        "ux-patterns-guide",
+        "patttterns"
+      ]
+    },
+    {
+      "slug": "ux-patterns-guide",
+      "path": "sites/ux-patterns-guide.md",
+      "title": "UX Patterns Guide",
+      "description": "298 UX/UI patterns in 14 problem families, with 20 lessons, 14 principle chapters, practice cases and work tools; free in-browser.",
+      "url": "https://uxpatternsguide.com",
+      "type": "pattern-library",
+      "formats": "pattern library · learning path · practice cases · work tools",
+      "topics": [
+        "ux-patterns",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read at review, with progress saved in the browser. No reuse licence for the lessons, patterns or templates was stated.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ux-patterns-for-developers",
+        "ux-knowledge-base",
+        "checklist-design"
       ]
     },
     {
