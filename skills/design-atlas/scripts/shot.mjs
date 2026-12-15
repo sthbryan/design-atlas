@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync } from 'node:fs';
+import { spawn, spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { basename, delimiter, join, resolve } from 'node:path';
 
@@ -16,6 +16,12 @@ const MIN_WAIT = 0;
 const MAX_WAIT = 15000;
 const MIN_TIMEOUT = 5000;
 const MAX_TIMEOUT = 120000;
+const MAX_FULL_HEIGHT = 20000;
+const NETWORK_IDLE_MS = 8000;
+const NETWORK_QUIET_MS = 600;
+const FOLLOW_IDLE_MS = 4000;
+const FONT_WAIT_MS = 3000;
+const DEVTOOLS_START_MS = 15000;
 const MOBILE_UA = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36';
 const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 
@@ -31,16 +37,24 @@ Defaults to one desktop capture at ${DEFAULT_WIDTH}x${DEFAULT_HEIGHT}, saved in 
 under design-atlas-shots/. Only public http and https URLs are accepted;
 localhost, private networks and single-label hosts are refused.
 
+After the load event, the script waits for network requests to go quiet (up to
+${NETWORK_IDLE_MS} ms), then for web fonts, then for --wait-for when given, and
+then for --wait. This gives pages that draw after load time to finish before
+the capture.
+
 Options:
   --out DIR            save screenshots in DIR instead of the temp folder
   --width N            viewport width in px (default ${DEFAULT_WIDTH}, ${MIN_EDGE}-${MAX_EDGE})
-  --height N           viewport height in px (default ${DEFAULT_HEIGHT}, ${MIN_EDGE}-${MAX_EDGE}).
-                       Use a taller value such as 1800 to see below the fold;
-                       captures show one viewport, not the full scroll height
+  --height N           viewport height in px (default ${DEFAULT_HEIGHT}, ${MIN_EDGE}-${MAX_EDGE})
   --mobile             phone capture with a mobile user agent (default ${MOBILE_WIDTH}x${MOBILE_HEIGHT};
                        --width and --height may override the size)
   --both               desktop ${DEFAULT_WIDTH}x${DEFAULT_HEIGHT} plus mobile ${MOBILE_WIDTH}x${MOBILE_HEIGHT}
-  --wait MS            virtual time to let the page render (default ${DEFAULT_WAIT}, ${MIN_WAIT}-${MAX_WAIT})
+  --full               capture the whole scrollable page, not only the viewport.
+                       The page is scrolled once first so lazy content can load.
+                       Height is capped at ${MAX_FULL_HEIGHT} px
+  --wait MS            settle time in real milliseconds after load (default ${DEFAULT_WAIT}, ${MIN_WAIT}-${MAX_WAIT})
+  --wait-for SELECTOR  wait until a CSS selector matches in the page before the
+                       settle time; useful for apps that render after load
   --timeout MS         maximum time per capture (default ${DEFAULT_TIMEOUT}, ${MIN_TIMEOUT}-${MAX_TIMEOUT})
   --browser PATH       browser binary to use; overrides CHROME_PATH and detection
   --help               show this text
@@ -52,9 +66,15 @@ headless flags and stall; the built-in timeout gives up and reports this, and
 --browser can point at another binary.
 
 Output JSON:
-  ok, url, captured_at, directory, wait_ms, browser, browser_mode, screenshots
-  Each screenshot has name, width, height, file and bytes. Width and height
-  are read from the PNG header.
+  ok, url, captured_at, directory, wait_ms, full_page, wait_for, browser,
+  browser_mode, screenshots
+  Each screenshot has name, width, height, file, bytes and full_page. With
+  --full it also has page_height and truncated, true when the page exceeds the
+  capture limit. Width and height are read from the PNG header.
+
+Full-page capture, --wait-for and network settling need Node.js 22 or newer,
+which provides the built-in WebSocket client. Older Node falls back to a
+viewport capture with virtual time.
 
 Exit codes: 0 captured, 2 bad arguments or URL, 3 no browser found,
 4 capture failed. Errors go to stderr.`;
@@ -80,12 +100,14 @@ function parseArgs(argv) {
     height: null,
     mobile: false,
     both: false,
+    full: false,
     wait: DEFAULT_WAIT,
+    waitFor: null,
     timeout: DEFAULT_TIMEOUT,
     browser: null,
   };
-  const flags = new Set(['help', 'mobile', 'both']);
-  const valued = new Set(['out', 'width', 'height', 'wait', 'timeout', 'browser']);
+  const flags = new Set(['help', 'mobile', 'both', 'full']);
+  const valued = new Set(['out', 'width', 'height', 'wait', 'wait-for', 'timeout', 'browser']);
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (!arg.startsWith('--')) {
@@ -109,6 +131,10 @@ function parseArgs(argv) {
     }
     if (key === 'out') opts.out = value;
     if (key === 'browser') opts.browser = value;
+    if (key === 'wait-for') {
+      if (!value.trim()) die(2, '--wait-for needs a CSS selector.');
+      opts.waitFor = value;
+    }
     if (key === 'width') opts.width = parseInteger(key, value, MIN_EDGE, MAX_EDGE);
     if (key === 'height') opts.height = parseInteger(key, value, MIN_EDGE, MAX_EDGE);
     if (key === 'wait') opts.wait = parseInteger(key, value, MIN_WAIT, MAX_WAIT);
@@ -118,6 +144,9 @@ function parseArgs(argv) {
   if (!opts.url) die(2, 'a URL is required. Run --help for usage.');
   if (opts.both && (opts.mobile || opts.width !== null || opts.height !== null)) {
     die(2, '--both sets both viewports; do not combine it with --mobile, --width or --height.');
+  }
+  if (opts.wait >= opts.timeout) {
+    die(2, `--wait (${opts.wait} ms) must be less than --timeout (${opts.timeout} ms).`);
   }
   return opts;
 }
@@ -328,7 +357,326 @@ function pngSize(buf) {
   return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
 }
 
-function capture(browser, view, url, opts, dir, now) {
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+class Cdp {
+  constructor(socket) {
+    this.socket = socket;
+    this.nextId = 0;
+    this.pending = new Map();
+    this.listeners = new Map();
+    socket.addEventListener('message', (event) => this.receive(event.data));
+    socket.addEventListener('close', () => this.closeAll(new Error('the browser debugging connection closed')));
+    socket.addEventListener('error', () => this.closeAll(new Error('the browser debugging connection failed')));
+  }
+
+  receive(raw) {
+    let message;
+    try {
+      message = JSON.parse(typeof raw === 'string' ? raw : String(raw));
+    } catch {
+      return;
+    }
+    if (message.id && this.pending.has(message.id)) {
+      const { resolve, reject } = this.pending.get(message.id);
+      this.pending.delete(message.id);
+      if (message.error) reject(new Error(message.error.message || 'browser protocol error'));
+      else resolve(message.result);
+      return;
+    }
+    if (message.method) {
+      for (const listener of this.listeners.get(message.method) ?? []) listener(message.params ?? {});
+    }
+  }
+
+  send(method, params = {}) {
+    return new Promise((resolve, reject) => {
+      const id = this.nextId + 1;
+      this.nextId = id;
+      this.pending.set(id, { resolve, reject });
+      try {
+        this.socket.send(JSON.stringify({ id, method, params }));
+      } catch (error) {
+        this.pending.delete(id);
+        reject(error);
+      }
+    });
+  }
+
+  on(method, listener) {
+    const list = this.listeners.get(method) ?? [];
+    list.push(listener);
+    this.listeners.set(method, list);
+    return () => {
+      this.listeners.set(method, (this.listeners.get(method) ?? []).filter((item) => item !== listener));
+    };
+  }
+
+  once(method, timeout) {
+    return new Promise((resolve, reject) => {
+      let off = () => {};
+      const timer = setTimeout(() => {
+        off();
+        reject(new Error(`timed out waiting for ${method}`));
+      }, timeout);
+      off = this.on(method, (params) => {
+        clearTimeout(timer);
+        off();
+        resolve(params);
+      });
+    });
+  }
+
+  close() {
+    try {
+      this.socket.close();
+    } catch {}
+  }
+
+  closeAll(error) {
+    for (const { reject } of this.pending.values()) reject(error);
+    this.pending.clear();
+  }
+}
+
+function launchBrowser(browser, timeout) {
+  return new Promise((resolve, reject) => {
+    const profile = mkdtempSync(join(tmpdir(), 'design-atlas-profile-'));
+    const args = [
+      browser.mode === 'headless' ? '--headless' : '--headless=new',
+      '--disable-gpu',
+      '--hide-scrollbars',
+      '--no-first-run',
+      '--no-default-browser-check',
+      '--disable-extensions',
+      '--disable-sync',
+      '--disable-translate',
+      '--mute-audio',
+      `--user-data-dir=${profile}`,
+      '--remote-debugging-port=0',
+      `--window-size=${DEFAULT_WIDTH},${DEFAULT_HEIGHT}`,
+      'about:blank',
+    ];
+    const proc = spawn(browser.path, args, { stdio: ['ignore', 'ignore', 'pipe'] });
+    let err = '';
+    let settled = false;
+    let timer;
+    const finish = (fn, value) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      fn(value);
+    };
+    timer = setTimeout(() => {
+      try {
+        proc.kill();
+      } catch {}
+      finish(reject, new Error(`browser did not open its debugging port within ${timeout} ms. Some desktop browser builds stall in headless mode; try --browser with another Chromium-based binary, or raise --timeout.`));
+    }, timeout);
+    proc.stderr.setEncoding('utf8');
+    proc.stderr.on('data', (chunk) => {
+      err += chunk;
+      const match = err.match(/DevTools listening on (ws:\/\/\S+)/);
+      if (match) finish(resolve, { proc, profile, wsUrl: match[1] });
+    });
+    proc.on('error', (error) => finish(reject, new Error(`could not start ${browser.path}: ${error.message}`)));
+    proc.on('exit', (code, signal) => {
+      const detail = err.split('\n').map((line) => line.trim()).filter(Boolean).slice(-2).join(' | ');
+      finish(reject, new Error(`browser exited before capture (exit ${code ?? `signal ${signal}`})${detail ? `: ${detail}` : ''}. Try --browser with another Chromium-based binary.`));
+    });
+  });
+}
+
+async function stopBrowser(launched) {
+  if (!launched) return;
+  const { proc, profile } = launched;
+  if (proc.exitCode === null && proc.signalCode === null) {
+    await new Promise((resolve) => {
+      let done = false;
+      const finish = () => {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        resolve();
+      };
+      const timer = setTimeout(() => {
+        try {
+          proc.kill('SIGKILL');
+        } catch {}
+        finish();
+      }, 2000);
+      proc.once('exit', finish);
+      try {
+        proc.kill();
+      } catch {
+        finish();
+      }
+    });
+  }
+  try {
+    rmSync(profile, { recursive: true, force: true });
+  } catch {}
+}
+
+async function pageSocketUrl(browserWsUrl, timeout) {
+  const port = new URL(browserWsUrl).port;
+  const deadline = Date.now() + timeout;
+  let lastError = null;
+  while (Date.now() < deadline) {
+    try {
+      const response = await fetch(`http://127.0.0.1:${port}/json/list`);
+      const targets = await response.json();
+      const page = targets.find((target) => target.type === 'page' && target.webSocketDebuggerUrl);
+      if (page) return page.webSocketDebuggerUrl;
+    } catch (error) {
+      lastError = error;
+    }
+    await sleep(100);
+  }
+  throw new Error(`could not reach the browser debugging port${lastError ? `: ${lastError.message}` : ''}`);
+}
+
+async function networkQuiet(state, budget) {
+  const start = Date.now();
+  while (Date.now() - start < budget) {
+    if (state.pending.size === 0 && Date.now() - state.lastActivity >= NETWORK_QUIET_MS) return;
+    await sleep(100);
+  }
+}
+
+async function scrollThroughPage(cdp, viewHeight, remaining, check) {
+  const totalResult = await cdp.send('Runtime.evaluate', {
+    expression: 'Math.max(document.documentElement ? document.documentElement.scrollHeight : 0, document.body ? document.body.scrollHeight : 0)',
+    returnByValue: true,
+  });
+  const total = Number(totalResult.result?.value) || 0;
+  if (total <= viewHeight) return;
+  const steps = Math.min(60, Math.ceil(total / viewHeight));
+  const step = Math.ceil(total / steps);
+  for (let y = step; y < total; y += step) {
+    check();
+    await cdp.send('Runtime.evaluate', { expression: `window.scrollTo({ top: ${y}, left: 0, behavior: 'instant' })` });
+    await sleep(150);
+  }
+  check();
+  await cdp.send('Runtime.evaluate', { expression: "window.scrollTo({ top: 0, left: 0, behavior: 'instant' })" });
+  await sleep(200);
+}
+
+async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
+  const start = Date.now();
+  const remaining = () => opts.timeout - (Date.now() - start);
+  const timeoutMessage = () => `capture timed out after ${opts.timeout} ms. Some desktop browser builds stall in headless mode; try --browser with another Chromium-based binary, raise --timeout, or lower --wait.`;
+  const check = () => {
+    if (remaining() <= 0) throw new Error(timeoutMessage());
+  };
+  const state = { pending: new Set(), lastActivity: Date.now() };
+  const offs = [
+    cdp.on('Network.requestWillBeSent', (params) => {
+      if (params.requestId) state.pending.add(params.requestId);
+      state.lastActivity = Date.now();
+    }),
+    cdp.on('Network.loadingFinished', (params) => {
+      if (params.requestId) state.pending.delete(params.requestId);
+      state.lastActivity = Date.now();
+    }),
+    cdp.on('Network.loadingFailed', (params) => {
+      if (params.requestId) state.pending.delete(params.requestId);
+      state.lastActivity = Date.now();
+    }),
+  ];
+  try {
+    await cdp.send('Emulation.setDeviceMetricsOverride', {
+      width: view.width,
+      height: view.height,
+      deviceScaleFactor: 1,
+      mobile: false,
+    });
+    await cdp.send('Emulation.setUserAgentOverride', { userAgent: view.mobile ? MOBILE_UA : desktopUa });
+    check();
+    const loaded = cdp.once('Page.loadEventFired', Math.max(1, remaining()));
+    const navigation = await cdp.send('Page.navigate', { url });
+    if (navigation.errorText) throw new Error(`could not load ${url}: ${navigation.errorText}`);
+    try {
+      await loaded;
+    } catch {
+      throw new Error(`page load did not finish within ${opts.timeout} ms. Raise --timeout or check the URL.`);
+    }
+    state.lastActivity = Date.now();
+    await networkQuiet(state, Math.min(NETWORK_IDLE_MS, Math.max(0, remaining())));
+    check();
+    await Promise.race([
+      cdp.send('Runtime.evaluate', {
+        expression: 'document.fonts && document.fonts.ready ? document.fonts.ready.then(() => true) : true',
+        awaitPromise: true,
+        returnByValue: true,
+      }).catch(() => null),
+      sleep(Math.min(FONT_WAIT_MS, Math.max(0, remaining()))),
+    ]);
+    if (opts.waitFor) {
+      const waitForMessage = `--wait-for "${opts.waitFor}" did not match within ${opts.timeout} ms. Check the selector or raise --timeout.`;
+      for (;;) {
+        if (remaining() <= 0) throw new Error(waitForMessage);
+        const found = await cdp.send('Runtime.evaluate', {
+          expression: `Boolean(document.querySelector(${JSON.stringify(opts.waitFor)}))`,
+          returnByValue: true,
+        });
+        if (found.exceptionDetails) throw new Error(`--wait-for "${opts.waitFor}" is not a valid CSS selector.`);
+        if (found.result?.value === true) break;
+        await sleep(100);
+      }
+    }
+    if (opts.full) {
+      await scrollThroughPage(cdp, view.height, remaining, check);
+      state.lastActivity = Date.now();
+      await networkQuiet(state, Math.min(FOLLOW_IDLE_MS, Math.max(0, remaining())));
+    }
+    check();
+    if (opts.wait > remaining()) throw new Error(timeoutMessage());
+    await sleep(opts.wait);
+    check();
+    let clip = null;
+    let pageHeight = null;
+    let truncated = false;
+    if (opts.full) {
+      const metrics = await cdp.send('Page.getLayoutMetrics');
+      const size = metrics.cssContentSize ?? metrics.contentSize ?? {};
+      const pageWidth = Math.max(view.width, Math.ceil(Number(size.width) || view.width));
+      pageHeight = Math.max(view.height, Math.ceil(Number(size.height) || view.height));
+      const width = Math.min(pageWidth, MAX_EDGE);
+      const height = Math.min(pageHeight, MAX_FULL_HEIGHT);
+      truncated = pageWidth > width || pageHeight > height;
+      clip = { x: 0, y: 0, width, height, scale: 1 };
+    }
+    const params = { format: 'png', fromSurface: true };
+    if (clip) {
+      params.captureBeyondViewport = true;
+      params.clip = clip;
+    }
+    const shot = await cdp.send('Page.captureScreenshot', params);
+    const buf = Buffer.from(shot.data, 'base64');
+    const size = pngSize(buf);
+    const file = uniqueFile(dir, `${slugHost(new URL(url).hostname)}-${view.name}-${size.width}x${size.height}-${stamp(now)}`);
+    writeFileSync(file, buf);
+    const result = {
+      name: view.name,
+      width: size.width,
+      height: size.height,
+      file,
+      bytes: buf.length,
+      full_page: Boolean(opts.full),
+    };
+    if (clip) {
+      result.page_height = pageHeight;
+      result.truncated = truncated;
+    }
+    return result;
+  } finally {
+    for (const off of offs) off();
+  }
+}
+
+function captureCli(browser, view, url, opts, dir, now) {
   const profile = mkdtempSync(join(tmpdir(), 'design-atlas-profile-'));
   const host = slugHost(new URL(url).hostname);
   const file = uniqueFile(dir, `${host}-${view.name}-${view.width}x${view.height}-${stamp(now)}`);
@@ -369,7 +717,7 @@ function capture(browser, view, url, opts, dir, now) {
       rmSync(file, { force: true });
       throw error;
     }
-    return { name: view.name, width: size.width, height: size.height, file, bytes: buf.length };
+    return { name: view.name, width: size.width, height: size.height, file, bytes: buf.length, full_page: false };
   } finally {
     try {
       rmSync(profile, { recursive: true, force: true });
@@ -403,20 +751,60 @@ try {
 }
 const browser = findBrowser(opts);
 const now = new Date();
-const screenshots = [];
-for (const view of views) {
-  try {
-    screenshots.push(capture(browser, view, url, opts, directory, now));
-  } catch (error) {
-    die(4, error.message);
-  }
+const hasCdp = typeof WebSocket === 'function';
+if (!hasCdp && (opts.full || opts.waitFor)) {
+  const flag = opts.full ? '--full' : '--wait-for';
+  die(4, `${flag} needs Node.js 22 or newer, which provides the built-in WebSocket client. Update Node or capture without ${flag}.`);
 }
+let launched = null;
+let failure = null;
+const screenshots = [];
+try {
+  if (hasCdp) {
+    const startBudget = Math.min(DEVTOOLS_START_MS, opts.timeout);
+    launched = await launchBrowser(browser, startBudget);
+    const pageWsUrl = await pageSocketUrl(launched.wsUrl, startBudget);
+    const socket = new WebSocket(pageWsUrl);
+    await new Promise((resolve, reject) => {
+      const timer = setTimeout(() => reject(new Error('the browser debugging connection timed out')), startBudget);
+      socket.addEventListener('open', () => {
+        clearTimeout(timer);
+        resolve();
+      }, { once: true });
+      socket.addEventListener('error', () => {
+        clearTimeout(timer);
+        reject(new Error('could not connect to the browser debugging socket'));
+      }, { once: true });
+    });
+    const cdp = new Cdp(socket);
+    await cdp.send('Page.enable');
+    await cdp.send('Network.enable');
+    await cdp.send('Runtime.enable');
+    const uaResult = await cdp.send('Runtime.evaluate', { expression: 'navigator.userAgent', returnByValue: true });
+    const desktopUa = String(uaResult.result?.value ?? '');
+    for (const view of views) {
+      screenshots.push(await captureCdp(cdp, desktopUa, view, url, opts, directory, now));
+    }
+    cdp.close();
+  } else {
+    for (const view of views) {
+      screenshots.push(captureCli(browser, view, url, opts, directory, now));
+    }
+  }
+} catch (error) {
+  failure = error;
+} finally {
+  if (launched) await stopBrowser(launched);
+}
+if (failure) die(4, failure.message);
 process.stdout.write(`${JSON.stringify({
   ok: true,
   url,
   captured_at: now.toISOString(),
   directory,
   wait_ms: opts.wait,
+  full_page: Boolean(opts.full),
+  wait_for: opts.waitFor,
   browser: browser.path,
   browser_mode: browser.mode,
   screenshots,

@@ -59,7 +59,7 @@ See [AGENTS.md](AGENTS.md) for the full reading workflow.
 
 Three installable skills in the open Agent Skills format:
 
-- [`design-atlas`](skills/design-atlas/SKILL.md) (3.1.0) studies real designs and exported style files and turns three to five of them into one visual direction: query the index, read hubs, inspect live examples (in a browser or with its headless `shot.mjs` capture), pull the style files for the shortlist, write a brief with a five-line direction. Licence is a footnote, not a gate.
+- [`design-atlas`](skills/design-atlas/SKILL.md) (3.2.0) studies real designs and exported style files and turns three to five of them into one visual direction: query the index, read hubs, inspect live examples (in a browser or with its headless `shot.mjs` capture, including full-page shots), pull the style files for the shortlist, write a brief with a five-line direction. Licence is a footnote, not a gate.
 - [`design-atlas-ui`](skills/design-atlas-ui/SKILL.md) (0.4.4) builds and reviews UI from that direction: short-form `DESIGN.md` by default, tokens only, rendered evidence.
 - [`better-design`](skills/better-design/SKILL.md) (1.0.0) is a standalone all-in-one design skill: sets a defensible visual direction, applies UX principles, records a nine-section `DESIGN.md`, then builds, polishes or reviews UI with evidence. It works without the atlas or the other skills.
 
