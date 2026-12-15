@@ -475,11 +475,11 @@ html[data-plate="athens"] .atlas-plate--athens {
 
 /* Scenes behind the title are printed in a soft grey, a step under full ink. */
 .atlas-plate--band {
-  --plate-art: color-mix(in srgb, var(--color-text) 64%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-text) 52%, var(--color-bg));
 }
 
 .dark .atlas-plate--band {
-  --plate-art: color-mix(in srgb, var(--color-text) 66%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-text) 56%, var(--color-bg));
 }
 
 .atlas-plate canvas {
