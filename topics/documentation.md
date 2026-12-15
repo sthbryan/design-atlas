@@ -25,7 +25,7 @@ How sites document components, design systems and style — for human readers an
 - [Ahmad Shadeed](../sites/ishadeed.md) — Hands-on CSS layout articles and an interactive lab for inspecting modern selectors, grids and container queries.
 - [Amp](../sites/amp.md) — Coding agent site with an opinionated manifesto, a chronological changelog and dark app vignettes built around cloud orbs.
 - [Angular Native](../sites/angular-native.md) — Alpha MIT framework for building native iOS and Android apps with Angular, Expo and React Native's rendering layer.
-- [Anime.js](../sites/animejs.md) — JavaScript animation engine with fine-grained control over complex sequences and SVG effects, and a clear, well-documented API.
+- [Anime.js](../sites/animejs.md) — JavaScript animation engine (v4) with timelines, scroll, SVG, draggable, springs and WAAPI, a modular API and an easing editor.
 - [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md) — +
 - [Astryx](../sites/astryx.md) — Meta's React design system with rich form controls, strong accessibility hooks and a plugin-based table.
 - [Athas](../sites/athas.md) — Free open-source workspace for coding agents, with a sky-blue product-led site and a picker for agents and sandboxes.

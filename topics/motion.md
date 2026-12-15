@@ -25,7 +25,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [A-Frame](../sites/aframe.md) — An HTML-first framework for interactive WebXR scenes, with live 3D examples and a visual inspector.
 - [Aave Design & Engineering](../sites/aave-design.md) — Aave Labs’ engineering article pairs live glass-effect controls with a cross-browser SVG displacement and WebGL implementation.
 - [Abeto](../sites/abeto.md) — An interactive studio portfolio pairing a warm, illustrated botanical hero with realtime digital experiences.
-- [Aceternity UI](../sites/aceternity-ui.md) — 200+ React and Tailwind landing-page components and blocks (heroes, bento grids, shaders); the elaborate blocks are paid.
+- [Aceternity UI](../sites/aceternity-ui.md) — 200+ React and Tailwind landing-page components, blocks and templates; 118+ components free, All-Access paid from $169 one-time.
 - [ACRONYM](../sites/acrnm.md) — The techwear benchmark with a bare alphanumeric product-code list and spec-sheet typography.
 - [Active Theory](../sites/active-theory.md) — A creative studio portfolio built around a dark, animated particle scene and a compact route into its project work.
 - [Amacro](../sites/amacro.md) — 86 full-screen theme and page reveal effects on View Transitions, delivered as copyable CSS snippets.
@@ -36,7 +36,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Animate UI](../sites/animate-ui.md) — Animated Radix/Base UI/Headless UI primitives, styled components and 260 animated Lucide icons via the shadcn CLI.
 - [Animated Icons](../sites/animated-icons.md) — 4,000+ recolourable Lottie/SVG/GIF icons; free tier plus one-time All-Access, no attribution needed.
 - [Animated shadcn/ui](../sites/animated-shadcn-ui.md) — Alpha MIT set of stock shadcn/ui components with Motion added, installed via its own CLI or npm package.
-- [Anime.js](../sites/animejs.md) — JavaScript animation engine with fine-grained control over complex sequences and SVG effects, and a clear, well-documented API.
+- [Anime.js](../sites/animejs.md) — JavaScript animation engine (v4) with timelines, scroll, SVG, draggable, springs and WAAPI, a modular API and an easing editor.
 - [Animista](../sites/animista.md) — A live CSS animation workbench with preview objects, timing controls and copyable generated keyframes.
 - [Annnimate](../sites/annnimate.md) — 105 GSAP components in React, Vue and HTML from a studio, with an MCP for paid subscribers.
 - [Ansphare](../sites/ansphare.md) — Free gallery that pairs a design with its prompt, its DESIGN.md or a skill file you can drop into Claude or Cursor.
@@ -187,7 +187,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Lottie](../sites/lottiefiles.md) — Huge Lottie library, Creator editor with an MIT MCP, and dotLottie players; its licence and terms conflict.
 - [Lottie Web](../sites/lottie-web.md) — Airbnb's original Lottie player for the web, rendering After Effects JSON exports in SVG, canvas or HTML.
 - [Lottielab](../sites/lottielab.md) — Lottie editor for product teams, from Figma or After Effects imports to one animation file that ships to iOS, Android and web.
-- [Lucide Animated](../sites/lucide-animated.md) — 467 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
+- [Lucide Animated](../sites/lucide-animated.md) — 469 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
 - [Luna UI](../sites/luna-ui.md) — Framer startup templates and case studies with cinematic imagery, oversized type and scroll driven product showcases.
 - [Lusion](../sites/lusion.md) — A creative studio portfolio with sculptural 3D scenes, restrained typography and immersive project storytelling.
 - [Made in Webflow](../sites/made-in-webflow.md) — A searchable showcase of community websites, with category filters, live previews and an explicit cloneable-sites option.

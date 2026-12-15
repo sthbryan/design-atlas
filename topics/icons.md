@@ -20,7 +20,7 @@ Icon sets for interfaces and marketing pages, from outline SVG systems to animat
 ## All sources
 
 <!-- atlas:sources:start -->
-- [3dicons](../sites/3dicons.md) — 1,500+ CC0 rendered 3D icons with an online editor and a Figma plugin.
+- [3dicons](../sites/3dicons.md) — Open-source and premium 3D icons: the site says 1,500+ renders, with a CC0 V1 set, an online Pro editor and a Figma plugin.
 - [Animate UI](../sites/animate-ui.md) — Animated Radix/Base UI/Headless UI primitives, styled components and 260 animated Lucide icons via the shadcn CLI.
 - [Animated Icons](../sites/animated-icons.md) — 4,000+ recolourable Lottie/SVG/GIF icons; free tier plus one-time All-Access, no attribution needed.
 - [Bootstrap Icons](../sites/bootstrap-icons.md) — Bootstrap's official MIT set of 2,078 icons on a 16px grid, delivered as SVG, sprite, icon font, npm, Composer and Figma.
@@ -51,7 +51,7 @@ Icon sets for interfaces and marketing pages, from outline SVG systems to animat
 - [Ionicons](../sites/ionicons.md) — Ionic's MIT icon set: about 1,357 SVGs in filled, outline and sharp variants, served by a lazy-loading ion-icon web component.
 - [Keyline Icons](../sites/keyline-icons.md) — 1,940 MIT icons in four styles (stroke, two-tone, duotone, fill) and two corner cuts, with React, CLI, MCP and Iconify.
 - [Lucide](../sites/lucide.md) — Community fork of Feather with about 1,850 ISC-licensed stroke icons, official packages for most frameworks, llms.txt docs and shadcn's default.
-- [Lucide Animated](../sites/lucide-animated.md) — 467 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
+- [Lucide Animated](../sites/lucide-animated.md) — 469 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
 - [Material Symbols](../sites/material-symbols.md) — Google's Apache 2.0 variable icon font: about 3,900 symbols in three styles with fill, weight, grade and optical size axes.
 - [morphicons](../sites/morphicons.md) — Tiny zero-dependency library that morphs any stroke icon into another using interruptible springs.
 - [Morphrig](../sites/morphrig.md) — Interactive manual on how SVG icon morphing works, with measured browser findings and llms-full.txt.

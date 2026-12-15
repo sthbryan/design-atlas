@@ -10,7 +10,7 @@ agent: [skill]
 pricing: free
 licence: Not stated (free to browse, with optional free member accounts; funded by sponsorships, which the site prices at $5,000 per 30-day campaign, and a job board). Each entry credits its creator and links to the source
 licence_class: not-stated
-reviewed: 2026-09-25
+reviewed: 2026-12-15
 status: active
 related: [collect-ui, inspora, posts-design, appshot-gallery, minimal-gallery]
 ---
@@ -30,7 +30,8 @@ Recent is a curated visual feed with separate galleries for design work, website
 
 ## Most useful
 
-- The [Design feed](https://recent.design/) has discipline filters including Web, Interface, Branding, Product, Typography, Motion, Illustration, 3D, Editorial, Print and Packaging. Open a detail page to see its capture, creator/source, category and any style, colour or interaction tags.
+- The [Design feed](https://recent.design/) has discipline filters at review for Web, Interface, Branding, Motion, Illustration, Posters and Print. Open a detail page to see its capture, creator/source, category and any style, colour or interaction tags.
+- A strip of design jobs from the [job board](https://recent.design/jobs) sits between feed entries on the home page; some posts are sponsored.
 - The [Websites gallery](https://recent.design/websites) filters by industry, such as AI, Agency, Portfolio, SaaS, Ecommerce, Editorial and Personal. Its [Nothing to Watch detail](https://recent.design/i/6wmr7uw-nothing-to-watch) is a concrete route from a curated capture to a live site, with 3D, Interactive, Animation, Dark, Transitions and Custom Cursor tags.
 - Separate galleries cover [OG images](https://recent.design/og-images), [App Store screenshots](https://recent.design/app-store-screenshots) and [app icons](https://recent.design/app-icons).
 - The [Skills directory](https://recent.design/skills) groups third-party repositories under Interface, Research, Development and Motion. Its install controls point to external skill projects; Recent does not provide a gallery API or its own design skill.

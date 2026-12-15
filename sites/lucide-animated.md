@@ -1,6 +1,6 @@
 ---
 title: Lucide Animated
-description: 467 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
+description: 469 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
 url: https://lucide-animated.com
 type: icon-library
 formats: animated icon library · shadcn registry · MCP server
@@ -10,7 +10,7 @@ agent: [mcp, llms-txt, registry, skill]
 pricing: free
 licence: Free / MIT, with optional sponsorship. The README adds terms that forbid redistributing or reselling the demos. Lucide's own artwork is ISC
 licence_class: mixed
-reviewed: 2026-09-25
+reviewed: 2026-12-15
 status: active
 related: [heroicons-animated, morphicons, icons0, animated-icons, shadcn-ui]
 ---
@@ -20,7 +20,7 @@ related: [heroicons-animated, morphicons, icons0, animated-icons, shadcn-ui]
 
 ## What it is
 
-Lucide Animated is an open-source collection of Lucide icons that play a small animation on hover. Dmytro (`@pqoqubbw` on GitHub and X) started it in October 2024 as practice after the animations.dev course, and it has grown to about 8,100 stars on `pqoqubbw/icons`. The site's icon index and registry list 467 icons, though some page copy still says 350+. Each icon is a TypeScript React component that uses Motion to draw a path, spin a gear or shake a bell. It is delivered one file at a time through the shadcn CLI. Community ports exist for Svelte, Vue, Angular and Flutter, and Heroicons Animated copies its approach for Heroicons.
+Lucide Animated is an open-source collection of Lucide icons that play a small animation on hover. Dmytro (`@pqoqubbw` on GitHub and X) started it in October 2024 as practice after the animations.dev course, and it has grown to about 8,400 stars on `pqoqubbw/icons`. At review the site's stats list 469 available icons, though some page and `llms.txt` copy still says 350+. Each icon is a TypeScript React component that uses Motion to draw a path, spin a gear or shake a bell. It is delivered one file at a time through the shadcn CLI. Community ports exist for Svelte, Vue, Angular and Flutter, and Heroicons Animated copies its approach for Heroicons.
 
 ## When to open it
 

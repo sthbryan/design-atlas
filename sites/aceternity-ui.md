@@ -1,16 +1,16 @@
 ---
 title: Aceternity UI
-description: 200+ React and Tailwind landing-page components and blocks (heroes, bento grids, shaders); the elaborate blocks are paid.
+description: 200+ React and Tailwind landing-page components, blocks and templates; 118+ components free, All-Access paid from $169 one-time.
 url: https://ui.aceternity.com
 type: component-library
-formats: React component library for landing pages
+formats: React component library for landing pages · blocks · templates · micro-interactions · MCP server
 topics: [components, motion, inspiration, landing-pages]
 verdict: very-useful
 agent: [mcp]
 pricing: freemium
-licence: free core; a one-time-payment "All-Access Pass" for lifetime access to premium blocks and templates, with commercial use allowed and its own refund policy
+licence: Free core of 118+ components at review; a one-time "All-Access" pass from $169 for lifetime access to premium blocks and templates (individual templates $79), with commercial use allowed and its own refund policy
 licence_class: proprietary-paid
-reviewed: 2026-09-25
+reviewed: 2026-12-15
 status: active
 related: [magic-ui, motion-primitives, shadcn-ui, reactbits, kinetics]
 ---
@@ -20,7 +20,7 @@ related: [magic-ui, motion-primitives, shadcn-ui, reactbits, kinetics]
 
 ## What it is
 
-A library of components, blocks and templates for landing pages, built with React, Tailwind CSS and Framer Motion. The site states more than 200 production-ready components and blocks, and mentions being used by people at companies like Google, Microsoft or SpaceX (a claim and figure stated by the site itself).
+A library of components, blocks, templates, landing pages and micro-interactions for landing pages, built with React, Tailwind CSS and Motion. At review the site states 200+ production-ready pieces in total, while its agent page lists 118+ components, 185+ blocks, 17 templates and 5 landing pages, and the home page claims 120,000+ founders, developers and creators use it (figures stated by the site itself).
 
 ## When to open it
 
@@ -28,15 +28,15 @@ When a project needs eye-catching visual effects (animated backgrounds, bento gr
 
 ## Most useful
 
-Categories with several variants each: heroes, feature sections, bento grids, logo clouds, shaders, background effects, cards, navbars, footers, pricing and testimonials. Three ways to consume it: copy-paste the code from the site, install via npm, or use its own CLI for scaffolding.
+Categories with several variants each: heroes, feature sections, bento grids, logo clouds, shaders, background effects, cards, navbars, footers, pricing and testimonials. Three ways to consume it: copy-paste the code, install via shadcn CLI or npm, or let an agent install through MCP. Free components number 118+ at review; blocks, templates and landing pages are mostly paid, with templates at $79 each or in All-Access from $169 one-time.
 
 ## Using it with agents
 
-The site mentions connecting your own agent to an Aceternity UI MCP server to build components automatically; the exact setup details couldn't be verified because the specific docs page returned a 404 during this review.
+Aceternity now documents connecting Claude Code, Codex, Cursor, Copilot, Gemini CLI, Windsurf, v0, Lovable and other MCP agents to its registry; the setup guide is at `/docs/cli`. Once connected, you describe the section you need, such as a pricing section with a spotlight, and the agent pulls real Aceternity code into your repo.
 
 ## Watch out for
 
-It depends on Framer Motion, a heavier dependency than plain CSS: watch bundle size if many animated components are used at once. The more elaborate blocks and templates (large bento grids, shaders) sit behind the paid tier; the free tier only covers basic components and blocks.
+It depends on Motion, a heavier dependency than plain CSS: watch bundle size if many animated components are used at once. The more elaborate blocks and templates (large bento grids, shaders) sit behind the paid tier; the free tier covers 118+ components at review.
 
 ## Reusable ideas
 
