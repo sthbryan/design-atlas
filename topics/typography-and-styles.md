@@ -239,6 +239,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Studio Dumbar](../sites/studio-dumbar.md) — Rotterdam studio portfolio for bold visual identities, motion systems and expressive typography.
 - [Studio Job](../sites/studio-job.md) — A studio site with unusual search and a brutalist layout that breaks conventional navigation.
 - [Studio Yukiko](../sites/studio-yukiko.md) — Berlin studio portfolio pairing a condensed display face with a varied project grid, category filters and editorial case studies.
+- [StyleX](../sites/stylex.md) — Meta's open-source styling compiler for JavaScript apps: typed styles in code, compiled to small atomic CSS files.
 - [Taste Skill](../sites/taste-skill.md) — Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
 - [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.

@@ -101,6 +101,7 @@ How sites document components, design systems and style — for human readers an
 - [Skrewww](../sites/skrewww.md) — React design system where one component set adapts through tokens across shape, surface and brand, with contracts agents can read.
 - [startercn](../sites/startercn.md) — MIT Next.js template for publishing your own shadcn registry, with Fumadocs docs, llms.txt and skill discovery.
 - [Stripe](../sites/stripe.md) — Payment platform API reference: language-switchable code samples, a clear endpoint catalog and an embedded API explorer.
+- [StyleX](../sites/stylex.md) — Meta's open-source styling compiler for JavaScript apps: typed styles in code, compiled to small atomic CSS files.
 - [Supabase](../sites/supabase.md) — Open source Postgres platform docs: guide and reference paths organized by product, client libraries in many languages, MCP and llms.txt.
 - [Super](../sites/super.md) — Turns a Notion page into a website, sold on a themed layer — custom fonts, icons, illustrations and components over a plain document.
 - [T3 Code](../sites/t3-code.md) — Open-source control plane for coding agents, shown on a dark grid hero with floating provider icons and agent-ready docs.
