@@ -24,5 +24,7 @@
   {"query": "i want an agent to draw screens in a real editable file, what design canvases take an MCP connection?", "should_trigger": true},
   {"query": "which DESIGN.md format should we follow so our agent keeps the brand straight?", "should_trigger": true},
   {"query": "any component systems where the agent already knows the components and there is an MCP server or a registry?", "should_trigger": true},
-  {"query": "turn this folder of downloaded markdown style files into site pages in the atlas repo and run the build", "should_trigger": false}
+  {"query": "turn this folder of downloaded markdown style files into site pages in the atlas repo and run the build", "should_trigger": false},
+  {"query": "grab headless screenshots of these reference sites at desktop and phone widths without opening my browser or installing anything", "should_trigger": true},
+  {"query": "screenshot every page of my running localhost:3000 app so I can check the QA flow", "should_trigger": false}
 ]

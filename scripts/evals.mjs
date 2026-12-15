@@ -112,7 +112,8 @@ function smokeWithSkill(name) {
     const res = spawnSync(process.execPath, [join(ROOT, 'skills', name, 'scripts', 'query.mjs'), '--offline', '--topics'], { encoding: 'utf8' });
     let location = null;
     try { location = JSON.parse(res.stdout).location; } catch {}
-    return { command: 'query.mjs --offline --topics', exit: res.status, location, ok: res.status === 0 && Boolean(location) };
+    const shot = spawnSync(process.execPath, [join(ROOT, 'skills', name, 'scripts', 'shot.mjs'), '--help'], { encoding: 'utf8' });
+    return { command: 'query.mjs --offline --topics; shot.mjs --help', exit: res.status, location, shot_exit: shot.status, ok: res.status === 0 && Boolean(location) && shot.status === 0 };
   }
   const res = spawnSync(process.execPath, [join(ROOT, 'skills', name, 'scripts', 'validate-design-md.mjs'), '--help'], { encoding: 'utf8' });
   return { command: 'validate-design-md.mjs --help', exit: res.status, ok: res.status === 0 };
