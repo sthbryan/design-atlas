@@ -1,6 +1,6 @@
 ---
 title: Lucide Animated
-description: 467 hover-animated Lucide icons with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
+description: 467 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
 url: https://lucide-animated.com
 type: icon-library
 formats: animated icon library · shadcn registry · MCP server

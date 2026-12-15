@@ -15784,7 +15784,7 @@
       "slug": "lucide-animated",
       "path": "sites/lucide-animated.md",
       "title": "Lucide Animated",
-      "description": "467 hover-animated Lucide icons with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.",
+      "description": "467 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.",
       "url": "https://lucide-animated.com",
       "type": "icon-library",
       "formats": "animated icon library · shadcn registry · MCP server",
@@ -24827,6 +24827,38 @@
         "shadcn-ui",
         "kokonut-ui",
         "animate-ui"
+      ]
+    },
+    {
+      "slug": "snapicon",
+      "path": "sites/snapicon.md",
+      "title": "Snapicon",
+      "description": "1,671 animated SVG icons for React and Next.js: 250 free, one-time Pro licences, shadcn registry, Figma, MCP server and llms.txt.",
+      "url": "https://snapicon.dev",
+      "type": "icon-library",
+      "formats": "animated SVG icon library · Figma components · shadcn registry · MCP server · CLI install · llms.txt",
+      "topics": [
+        "icons",
+        "components",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp",
+        "skill",
+        "registry"
+      ],
+      "pricing": "freemium",
+      "licence": "250 Community icons are free forever for personal and commercial use at review, with a free 250-icon Figma Community file under CC BY 4.0. Paid one-time licences: Personal $29 Early Bird (regular $49), Team $89 (regular $129, up to 5 seats), Agency $199 (regular $299, unlimited seats, white-label); lifetime updates included. Paid icons follow the site's licence agreement.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "animated-icons",
+        "lucide-animated",
+        "heroicons-animated",
+        "icons8-mcp"
       ]
     },
     {
