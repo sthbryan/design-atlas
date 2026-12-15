@@ -90,12 +90,14 @@ How sites document components, design systems and style — for human readers an
 - [Refero Styles](../sites/refero-styles.md) — 2,000+ real brand styles extracted into agent-readable DESIGN.md files, searchable by mood, with an MCP connection.
 - [Resend](../sites/resend.md) — Developer email API reference: a crisp entry point for auth and base URLs, clean response codes and an MCP server.
 - [SakaniUI](../sites/sakaniui.md) — Token-driven React design system with a Liquid Glass surface layer, 130+ components, 42 blocks and Figma parity.
+- [Salesforce Lightning Design System](../sites/salesforce-lightning.md) — Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.
 - [Scottish Government Design System](../sites/gov-scot-design-system.md) — Scotland's charts guidance: how to present numerical data accessibly, under the Open Government Licence.
 - [Sent](../sites/sent.md) — Developer-tool landing page for one SMS, WhatsApp and RCS API, with a cost estimator and a per-country rate sheet instead of plan cards.
 - [Shadcn Labs](../sites/shadcn-labs.md) — Index of the independent Shadcn Labs registries: termcn, pdfcn, emailcn, ogimagecn, shadercn and more.
 - [shadcn/ui](../sites/shadcn-ui.md) — Accessible React components copied into your repo and edited freely, with llms.txt, a CLI and an MCP registry.
 - [shieldcn](../sites/shieldcn.md) — shadcn-styled README badges, charts and headers from 45+ providers, with a README builder and agent skill.
 - [Shopify Developer Docs](../sites/shopify-docs.md) — Developer docs with strong top-level wayfinding that separates apps, storefronts, agents and references, so different tasks feel distinct.
+- [Shopify Polaris](../sites/shopify-polaris.md) — Shopify's Polaris design system and web components for UI inside the Shopify admin, checkout, POS and customer accounts.
 - [Skrewww](../sites/skrewww.md) — React design system where one component set adapts through tokens across shape, surface and brand, with contracts agents can read.
 - [startercn](../sites/startercn.md) — MIT Next.js template for publishing your own shadcn registry, with Fumadocs docs, llms.txt and skill discovery.
 - [Stripe](../sites/stripe.md) — Payment platform API reference: language-switchable code samples, a clear endpoint catalog and an embedded API explorer.
@@ -109,6 +111,7 @@ How sites document components, design systems and style — for human readers an
 - [Twentyfirst UI](../sites/twentyfirst-ui.md) — Two MIT-licensed React UI kits, Halo and Pro, sharing one component API so a product can swap its look without changing code.
 - [Two.js](../sites/two-js.md) — Renderer-agnostic 2D drawing API in JavaScript, with the same scene graph running in SVG, canvas or WebGL.
 - [Typographer](../sites/typographer.md) — Font discovery, testing and syncing tool with 10,000+ typefaces and a licence that covers small sites.
+- [Uber Base](../sites/uber-base.md) — Uber's design system: principles, design language, components and patterns, plus the open-source Base Web React library.
 - [UI Playbook (stale)](../sites/ui-playbook.md) — Rauno Freiberg's nine component "plays" listing the states, traps and ARIA rules each one needs.
 - [UIAble](../sites/uiable.md) — 790+ components, 390+ blocks and templates built on shadcn/ui and Base UI, with command-palette-searchable docs.
 - [Uwarp](../sites/uwarp.md) — Free collection of browser tools for designers, from image and document converters to icons, colour and media.
