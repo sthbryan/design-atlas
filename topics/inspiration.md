@@ -445,6 +445,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
 - [THE FINALS](../sites/the-finals.md) — Embark's game-show shooter site with Vectorheart graphics, saturated blocks, broadcast-style modular sections.
 - [The Gilded Bog](../sites/gildedbog.md) — An artist-made site with field-guide specimens, trinket guardians, and a damp-forest taxonomy.
+- [The Internet Designs](../sites/the-internet-designs.md) — Free UI inspiration gallery of designs from X and Pinterest, with masonry browsing, category tabs and colour search.
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
 - [The Outline](../sites/the-outline.md) — A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
 - [The Plus Addons](../sites/theplusaddons.md) — 20 404 examples grouped by approach with the copyable idea from each, plus a step-by-step Elementor build guide.
