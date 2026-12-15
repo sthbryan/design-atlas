@@ -6,7 +6,7 @@
     {
       "name": "design-atlas",
       "source": "./",
-      "description": "Three skills for coding agents: design-atlas finds reviewed design references in the Design Atlas and writes a cited, licence-checked brief; design-atlas-ui builds and reviews UI from a DESIGN.md; execute-design is a standalone all-in-one design playbook."
+      "description": "Three skills for coding agents: design-atlas finds reviewed design references in the Design Atlas and writes a cited, licence-checked brief; design-atlas-ui builds and reviews UI from a DESIGN.md; design-atlas-studio is a standalone all-in-one design playbook."
     }
   ]
 }

@@ -1,12 +1,12 @@
 ---
-name: execute-design
+name: design-atlas-studio
 description: Brainstorm, mock up, design, implement and critique web or product UI. Use for generic-looking screens, redesigns, flows, palettes, DESIGN.md, accessibility and web performance reviews. Works independently. Optional design-atlas research and existing design-atlas-ui records are supported.
 license: MIT
 metadata:
   version: "1.0.0"
 ---
 
-# Execute Design
+# Design Atlas Studio
 
 Design the decision a person needs to make. Work from their content, constraints and surroundings. Leave them with a screen they can use, or with a choice they can make if the design is still open.
 

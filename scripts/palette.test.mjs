@@ -3,7 +3,7 @@ import { spawnSync } from 'node:child_process';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 
-const script = fileURLToPath(new URL('../skills/execute-design/scripts/palette.mjs', import.meta.url));
+const script = fileURLToPath(new URL('../skills/design-atlas-studio/scripts/palette.mjs', import.meta.url));
 const invoke = (...args) => spawnSync(process.execPath, [script, ...args], { encoding: 'utf8' });
 
 function read(...args) {

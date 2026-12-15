@@ -1,5 +1,5 @@
 {
-  "skill_name": "execute-design",
+  "skill_name": "design-atlas-studio",
   "evals": [
     {
       "id": 1,
@@ -148,7 +148,7 @@
     },
     {
       "id": 12,
-      "prompt": "Use Execute Design with the Atlas brief already provided. Polish only the focus ring in our checkout.",
+      "prompt": "Use Design Atlas Studio with the Atlas brief already provided. Polish only the focus ring in our checkout.",
       "expected_output": "Apply the existing focus token in scope.",
       "files": [],
       "expectations": [

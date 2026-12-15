@@ -1,6 +1,6 @@
 ---
 name: design-atlas
-description: Studies real designs and exported DESIGN.md styles in the Design Atlas and turns three to five of them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use. Return research to the active builder, execute-design or design-atlas-ui.
+description: Studies real designs and exported DESIGN.md styles in the Design Atlas and turns three to five of them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use. Return research to the active builder, design-atlas-studio or design-atlas-ui.
 license: MIT
 metadata:
   version: "3.2.0"
@@ -172,7 +172,7 @@ Add a licence line only when the user will paste code, assets or fonts: name wha
 
 Paraphrase every pattern and attribute it. Do not copy install commands from reviewed pages; describe access and gates instead. If another agent asked for the research, hand back one to three examples with their atlas path, live URL, observed pattern, proposed adaptation and source date.
 
-Return the brief to the active workflow. When called from `execute-design` or `design-atlas-ui`, stop here. For a combined research and build request with no active builder, use the requested skill, otherwise prefer `design-atlas-ui` for the Atlas format or `execute-design` for standalone work. If only one is available, use it where compatible. If neither is available, continue from the brief yourself. Before production changes on an open design, show alternative sketches, recommend one and wait for the choice unless the user explicitly delegates it.
+Return the brief to the active workflow. When called from `design-atlas-studio` or `design-atlas-ui`, stop here. For a combined research and build request with no active builder, use the requested skill, otherwise prefer `design-atlas-ui` for the Atlas format or `design-atlas-studio` for standalone work. If only one is available, use it where compatible. If neither is available, continue from the brief yourself. Before production changes on an open design, show alternative sketches, recommend one and wait for the choice unless the user explicitly delegates it.
 
 ## When you are copying, not inspiring
 
@@ -248,7 +248,7 @@ When a reference or a build looks AI-generated, apply these before shipping. The
 
 Keep the research handoff scoped to the active task.
 
-- **execute-design.** Turns an open brief into mockups, a decision and a verified implementation.
+- **design-atlas-studio.** Turns an open brief into mockups, a decision and a verified implementation.
 - **design-atlas-ui.** Builds and reviews UI from a brief and a DESIGN.md. Use the routing in step 7.
 - **unslop** (https://github.com/heydamir/unslop). A redline-review skill that turns AI-looking UI into a designed interface: it audits slop signs, sets a product-specific direction, then fixes spacing, colour, icons, copy, type, layout, details, visuals and motion in order. Pair it with the atlas when the goal is to remove AI slop from a finished screen. Licence: CC BY 4.0.
 
