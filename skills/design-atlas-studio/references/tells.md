@@ -51,3 +51,6 @@ Look for a cluster across unrelated views. The same promotional headline, three 
 | Charts that redraw from zero on every mount; numbers that count up on load; spinners on work under 300ms | Charts that update in place; final numbers at once; no indicator for instant work |
 | After a cleanup: grey #161616, Inter and the old brand colour on a single button; or the next trend (glass, bento, grain) replacing the removed one | A direction chosen for this product, not the absence of the last one |
 | Light or dark mode chosen by category ("dev tools are dark") | The theme that fits where and when people use it |
+| A solid or tinted block painted behind an image or canvas so a blend mode can colour it; on a slow load it shows as an empty square | Nothing behind media until its first frame: reserve the box, fade the media in when it has drawn, keep any plate colour part of the design in every state |
+| Copy laid over a busy picture, rescued with a dark scrim or a blur | A quiet zone in the artwork itself: crop, place or fade the picture where the copy sits |
+| Generated "classical" or stock art with no source; a dither effect on any image | A real, credited work with a known licence, chosen because its subject says something about the product |

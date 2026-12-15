@@ -12,6 +12,7 @@ Words are interface. They label actions, explain states, set expectations and ca
 - [Success and confirmation](#success-and-confirmation)
 - [Numbers, dates and units](#numbers-dates-and-units)
 - [Honesty and proof](#honesty-and-proof)
+- [Artwork and photography](#artwork-and-photography)
 - [Placeholder content](#placeholder-content)
 - [Punctuation and mechanics](#punctuation-and-mechanics)
 - [Internationalisation and RTL](#internationalisation-and-rtl)
@@ -102,6 +103,14 @@ Rules:
 - Before/after claims, performance numbers and security statements must be measured or sourced. State the conditions in a footnote if the number needs context.
 - Privacy and pricing copy must match actual behaviour. "No credit card required" must be true of the flow, not just the marketing page.
 - Placeholders, sample charts and demo screens are labelled when a real user might mistake them for live data.
+
+## Artwork and photography
+
+- Prefer the product's own photographs and screens. When the brief calls for art you do not have, look for open-access collections before generating anything: The Met, Cleveland Museum of Art, Rijksmuseum, National Gallery of Art and Art Institute of Chicago publish CC0 images with APIs, and Wikimedia Commons states a licence per file.
+- Check two rights: the artwork's (public domain by age) and the photograph's. A museum's CC0 tag covers both; on Commons, read the photo's own licence tag. Record title, date, holder, photographer, source URL and licence next to the asset.
+- Credit the work where it appears, like a museum caption: title, holder, date, licence, linked to the source. A credit is also a design element; give it a fixed place.
+- Crop for the context and the reader. Head and shoulders of a statue carry the idea; full figures can bring nudity a home page does not need. Choose the crop per breakpoint.
+- An effect (dither, halftone, duotone) is applied to a chosen work, not used to disguise a weak one. Bake heavy processing at build time or draw it once on a canvas that stays hidden until its first frame.
 
 ## Placeholder content
 

@@ -23,6 +23,8 @@ Write or update DESIGN.md when:
 - fixing slop or redesigning a screen, so the new direction is recorded once
 - an agent needs to build multiple screens consistently across sessions
 
+The test of a good record: a second agent that has only DESIGN.md and the brief could build the first screen without asking a question. Write constraints, not adjectives: "one warm accent, no glow" instead of "premium".
+
 Skip a full DESIGN.md for a one-line tweak inside an already documented system; update the relevant line if a token changes. Do not create a second design document beside DESIGN.md. If the project uses a different file name or format (design tokens, PRODUCT.md, a theme file), extend that source of truth instead of maintaining competing files.
 
 ## Record format

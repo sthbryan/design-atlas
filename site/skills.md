@@ -34,7 +34,7 @@ Claude Code can install the atlas as a plugin, which also bundles the pages:
 
 Installers copy the selected skill folder only, so each skill works outside a clone. `design-atlas` reads a local clone or its bundled catalog, `design-atlas-ui` carries its own references and `DESIGN.md` validator, and `design-atlas-studio` carries its full reference set with no atlas dependency.
 
-## Design Atlas Studio (1.1.0) {#design-atlas-studio}
+## Design Atlas Studio (1.2.0) {#design-atlas-studio}
 
 Try a brief with an unresolved decision.
 
