@@ -103,7 +103,7 @@ Suggested widths for web: 320, 360, 390, 768, 1024, 1280, 1440 and the widest la
 
 ## Pre-ship gate
 
-Use this as a binary gate before calling work done. Each row is `Pass`, `Fail` or `N/A` with evidence or reason. Any `Fail` on a floor row makes the verdict `Not ready` or `Ship after fixes`, not `Ship`.
+Use this as a binary gate before calling work done. Each row is `Pass`, `Fail`, `Not verified` or `N/A` with evidence or reason. Unverified critical paths preclude a Ship verdict. Any `Fail` on a floor row makes the verdict `Not ready` or `Ship after fixes`, not `Ship`.
 
 | Gate | Pass condition |
 |---|---|
