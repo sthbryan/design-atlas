@@ -1,11 +1,12 @@
-// Home plate: ordered (Bayer 8×8) dither of a public-domain artwork into a transparent canvas,
+// Home plate: Atkinson error-diffusion dither (ordered Bayer 8×8 on request) of a public-domain artwork into a transparent canvas,
 // in one ink. Loaded as a module from the page head, so it draws before Vue hydrates; the
 // AtlasHero component calls window.atlasPlate.mount() again after client-side navigation.
 //
 // Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), cell (CSS px, with
-// optional cell-light and cell-dark), gamma,
+// optional cell-light and cell-dark), sharpen (local contrast, 0–3), gamma,
 // contrast, tone-light and tone-dark (lit | lines | shadow), fade ("top bottom left right" as
-// fractions of the canvas, dithered rather than masked), reveal (ms) and spotlight.
+// fractions of the canvas, dithered rather than masked), dither (atkinson | bayer), reveal (ms)
+// and spotlight.
 //   lit     ink where the artwork is bright (marble on a dark plate)
 //   lines   ink where it is dark (an engraving's lines)
 //   shadow  a bright subject drawn in dark ink, its tones stretched to the subject's own range
@@ -111,7 +112,14 @@ function mountCanvas(canvas) {
     const lit = new Float32Array(w * h);
     for (let i = 0; i < w * h; i++) {
       raw[i] = (0.2126 * px[i * 4] + 0.7152 * px[i * 4 + 1] + 0.0722 * px[i * 4 + 2]) / 255;
-      lit[i] = (Math.pow(raw[i], gamma) - 0.5) * contrast + 0.5;
+    }
+    // data-sharpen lifts local contrast first, for tonal engravings whose fine stipple would
+    // otherwise average out to one grey.
+    const sharpen = Number(d.sharpen || 0);
+    const soft = sharpen ? blur(raw, w, h, 2) : null;
+    for (let i = 0; i < w * h; i++) {
+      const v = sharpen ? Math.min(1, Math.max(0, raw[i] + sharpen * (raw[i] - soft[i]))) : raw[i];
+      lit[i] = (Math.pow(v, gamma) - 0.5) * contrast + 0.5;
     }
     const subject = tone === 'shadow' ? blur(lit, w, h, Math.max(2, Math.round(Math.min(w, h) / 60))) : null;
     let lo = 0;
@@ -159,18 +167,53 @@ function mountCanvas(canvas) {
     for (let i = 0; i < w * h; i++) frame.data.set([r, g, b], i * 4);
   }
 
+  // Atkinson error diffusion: passes 6/8 of each pixel's error to six neighbours and drops
+  // the rest, which keeps fine edges crisp and leaves highlights clean.
+  // ?dither=bayer (or data-dither) switches back to the ordered 8×8 pattern for comparison.
+  const algo = new URLSearchParams(location.search).get('dither') || d.dither || 'atkinson';
+  let err = null;
+
   function draw() {
     const data = frame.data;
     const radius = Math.max(w, h) * 0.18;
-    for (let y = 0; y < h; y++) {
-      for (let x = 0; x < w; x++) {
-        const i = y * w + x;
-        let v = ink[i] + bias;
-        if (pointer) {
-          const k = Math.max(0, 1 - Math.hypot(x - pointer[0], y - pointer[1]) / radius);
-          v += k * k * 0.3 * (ink[i] > 0.02 ? 1 : 0);
+    const value = (i, x, y) => {
+      let v = ink[i] + bias;
+      if (pointer) {
+        const k = Math.max(0, 1 - Math.hypot(x - pointer[0], y - pointer[1]) / radius);
+        v += k * k * 0.3 * (ink[i] > 0.02 ? 1 : 0);
+      }
+      return v;
+    };
+    if (algo === 'atkinson') {
+      if (!err || err.length !== w * h) err = new Float32Array(w * h);
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          const i = y * w + x;
+          err[i] = Math.max(0, value(i, x, y));
         }
-        data[i * 4 + 3] = v > BAYER[(y & 7) * 8 + (x & 7)] ? 255 : 0;
+      }
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          const i = y * w + x;
+          const on = err[i] > 0.5;
+          data[i * 4 + 3] = on ? 255 : 0;
+          const e = (err[i] - (on ? 1 : 0)) / 8;
+          if (x + 1 < w) err[i + 1] += e;
+          if (x + 2 < w) err[i + 2] += e;
+          if (y + 1 < h) {
+            if (x > 0) err[i + w - 1] += e;
+            err[i + w] += e;
+            if (x + 1 < w) err[i + w + 1] += e;
+          }
+          if (y + 2 < h) err[i + 2 * w] += e;
+        }
+      }
+    } else {
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          const i = y * w + x;
+          data[i * 4 + 3] = value(i, x, y) > BAYER[(y & 7) * 8 + (x & 7)] ? 255 : 0;
+        }
       }
     }
     ctx.putImageData(frame, 0, 0);
