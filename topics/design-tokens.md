@@ -32,6 +32,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [StyleMoth](../sites/stylemoth.md) — Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.
 - [Tokens Studio](../sites/tokens-studio.md) — Figma plugin and token platform for authoring, theming, syncing and exporting design tokens in the W3C DTCG format.
 - [Winden Tokens](../sites/winden-tokens.md) — Free MIT Figma token manager with spreadsheet and graph views, plus palette and scale generation.
+- [zeroheight](../sites/zeroheight.md) — Design system management platform: connect Figma, Storybook and code, publish docs, manage tokens and give agents context over MCP.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing

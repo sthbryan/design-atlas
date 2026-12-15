@@ -64,6 +64,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Google Arts & Culture](../sites/google-arts-and-culture.md) — Museum collections and interactive exhibits for studying editorial art storytelling, high-resolution viewing and playful cultural experiences.
 - [Grafana](../sites/grafana.md) — Observability platform reference for information-dense dashboards: metrics, logs and traces composed into flexible data visualizations.
 - [Great Apps](../sites/great-apps.md) — A small, opinionated gallery of about 216 well-crafted indie iOS apps, from the curator of Sections.wtf.
+- [Growth.Design](../sites/growth-design.md) — 66 free comic-format UX case studies and a psychology principles library that explain why real products work, plus paid courses.
 - [Gummble](../sites/gummble.md) — Explore app screenshots and complete mobile and web flows with filters for platform, category and interface pattern.
 - [Gumroad](../sites/gumroad.md) — Creator commerce with a pricing page that turns the fee model into the whole pitch, playful coin illustrations included.
 - [Harshit Raghuwanshi](../sites/harshit-raghuwanshi.md) — A developer portfolio mixing a pixel-art workstation banner, modular project cards and a compact command palette.
@@ -137,6 +138,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [UX Knowledge Base](../sites/ux-knowledge-base.md) — fuguUX knowledge base of 110 UX patterns, 31 principles, 23 processes and 10 standards, each tied to open sources; free.
 - [UX Patterns for Developers](../sites/ux-patterns-for-developers.md) — 92+ UI patterns, 10 decision guides and a glossary for front-end devs, with an MCP server, WCAG checks and a free MIT licence.
 - [UX Patterns Guide](../sites/ux-patterns-guide.md) — 298 UX/UI patterns in 14 problem families, with 20 lessons, 14 principle chapters, practice cases and work tools; free in-browser.
+- [UX Writing Hub](../sites/ux-writing-hub.md) — UX writing and content design hub with a free blog, podcast, free courses and style guide roundups, plus paid academy training and agency work.
 - [ux.center](../sites/ux-center.md) — Free UX patterns, guides, a 20-example microcopy library and audit tools by a designer who also sells UX audits and sprints.
 - [Variant](../sites/variant.md) — Explore a prompt-led stream of live interface experiments, then use the examples as inspiration for your own visual direction.
 - [WebAIM](../sites/webaim.md) — WebAIM accessibility resources: WCAG checklist, WAVE, contrast checker, the WebAIM Million report, screen reader survey and training.
