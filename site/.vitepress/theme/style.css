@@ -440,7 +440,7 @@ html[data-plate] .atlas-plate {
 html[data-plate="belvedere"] .atlas-plate--belvedere,
 html[data-plate="parnassus"] .atlas-plate--parnassus,
 html[data-plate="minerva"] .atlas-plate--minerva,
-html[data-plate="athens"] .atlas-plate--athens {
+html[data-plate="pantheon"] .atlas-plate--pantheon {
   display: grid;
 }
 
