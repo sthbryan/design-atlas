@@ -22,49 +22,49 @@ colors:
   danger-soft: "#FBE5E4"
 typography:
   display:
-    fontFamily: "ui-sans-serif, system-ui, -apple-system, sans-serif"
+    fontFamily: "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
     fontSize: 76px
     fontWeight: 600
     lineHeight: 1.08
     letterSpacing: -0.055em
   heading-1:
-    fontFamily: "ui-sans-serif, system-ui, -apple-system, sans-serif"
+    fontFamily: "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
     fontSize: 31px
     fontWeight: 600
     lineHeight: 1.15
     letterSpacing: 0em
   heading-2:
-    fontFamily: "ui-sans-serif, system-ui, -apple-system, sans-serif"
+    fontFamily: "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
     fontSize: 25px
     fontWeight: 600
     lineHeight: 1.2
     letterSpacing: 0em
   heading-3:
-    fontFamily: "ui-sans-serif, system-ui, -apple-system, sans-serif"
+    fontFamily: "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
     fontSize: 20px
     fontWeight: 600
     lineHeight: 1.25
     letterSpacing: 0em
   body:
-    fontFamily: system-ui
+    fontFamily: "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
     fontSize: 16px
     fontWeight: 400
     lineHeight: 1.55
     letterSpacing: 0em
   body-sm:
-    fontFamily: system-ui
+    fontFamily: "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
     fontSize: 14px
     fontWeight: 400
     lineHeight: 1.45
     letterSpacing: 0em
   label:
-    fontFamily: system-ui
+    fontFamily: "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
     fontSize: 14px
     fontWeight: 600
     lineHeight: 1.3
     letterSpacing: 0em
   code:
-    fontFamily: ui-monospace, SF Mono, Menlo, Consolas, monospace
+    fontFamily: "ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
     fontSize: 14px
     fontWeight: 400
     lineHeight: 1.5
@@ -111,6 +111,27 @@ components:
   button-hover:
     backgroundColor: "{colors.accent-soft}"
     textColor: "{colors.text}"
+  button-primary:
+    backgroundColor: "{colors.accent}"
+    textColor: "{colors.bg}"
+    typography: "{typography.label}"
+    rounded: "{rounded.lg}"
+    height: 48px
+    padding: 0px 16px
+  button-primary-hover:
+    backgroundColor: "{colors.accent-strong}"
+    textColor: "{colors.bg}"
+  callout-title:
+    backgroundColor: "{colors.bg}"
+    textColor: "{colors.accent}"
+    typography: "{typography.code}"
+    padding: 0px 4px
+  sidebar-item-active:
+    backgroundColor: "{colors.accent-soft}"
+    textColor: "{colors.text}"
+    typography: "{typography.label}"
+    rounded: "{rounded.md}"
+    padding: 8px
   table-header:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.text-muted}"
@@ -206,7 +227,7 @@ The identity of the Design Atlas website, a VitePress theme in `site/.vitepress/
 - Subject world: a contemporary reference library with orbital line drawings, compact indexes and generous reading margins.
 - Signature element: the gazetteer row. Name and description, then four slots in a fixed order: verdict, licence class, agent channels, reviewed date. A header labels the columns when they fit; a legend explains the licence badges.
 - Home cover: a hero band with the title, the lede and the two ways in, a figures strip counting the catalog (references, hubs, shippable licences, latest review), four featured topics, five recent reviews and an agent installation shortcut.
-- The orbital favicon repeats the cover geometry. The existing social image retains the previous identity.
+- The orbital favicon repeats the cover geometry; the social image still shows the previous identity.
 - Will not: screenshot card grids, a gradient hero, a purple accent, colour-only licence signals, animated lists.
 
 ## Colors
@@ -235,7 +256,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 
 ## Typography
 
-- Families: system grotesque for headings and body, so every machine renders the same stack without a webfont; code and metadata use the system monospace stack.
+- Families: one system grotesque stack (`ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif`) for headings, labels and body, so every machine renders close to the same text without a webfont; code and metadata use the system monospace stack. The home display line sets its second line in regular italic Georgia, a system serif, in `{colors.accent}`.
 - Scale: 1.25 from a 16px body (T6), 14px for dense rows (T4), weights 400 and 600 only. Headings stay at 20px or more and never set figures; dates and counts use `tabular-nums`.
 
 | Role | Size | Weight | Line height | Tracking | Use |
@@ -262,7 +283,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 
 ## Shapes
 
-- `sm` 4px on badges and inline code; `md` 6px on the search field, buttons, code blocks, legend and facts panel; `lg` 10px on topic cards; `pill` unused. Rows are square.
+- `sm` 4px on badges and inline code; `md` 6px on the search field, buttons, code blocks, legend, facts panel and the sidebar selection; `lg` 10px on topic cards and home paths; `pill` 999px on the orbit pause control and the sidebar selection marker. Rows are square.
 
 ## Components
 
@@ -271,10 +292,11 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 | Link | `link`, underline offset 0.15em | `link-hover`; focus ring; external links open in a new tab, no icon |
 | Nav | `nav`; title in heading-3; Topics, Sites, Skills, DESIGN.md; GitHub icon, appearance switch and local search | Current: 2px `{colors.accent}` bar under the label; hover underline |
 | Sidebar | `{colors.surface}` | Current: accent indicator inside the highlighted row; one named disclosure per group with `aria-expanded` |
-| Search field | `search-field`, `border-control` edge, magnifier, visible label | Filters live; Clear with a value; query in `?q=`; empty state names the query and offers to clear |
+| Search field | `search-field`, `border-control` edge, magnifier, visible label | Filters live; 2px `focus` ring on `:focus-within`; Clear with a value; query in `?q=`; empty state names the query and offers to clear |
 | Result count | body-sm, `role="status"`, under the field | "Showing N of M sites" or "Showing N of M matches" |
-| Button | `button`, `border-control` edge | `button-hover`; press `--scale-press` |
-| Home paths | Accent primary and outlined secondary links, 48px high | Wrap on narrow screens |
+| Button | `button`, `border-control` edge | `button-hover`; press `--scale-press`; 44px high on coarse pointers |
+| Home paths | `button-primary` accent link and outlined secondary link, 48px high | `button-primary-hover`; wrap and stretch on narrow screens |
+| Sidebar item | `sidebar-item-active` on the current row | Active row gets the accent indicator; hover text stays 400 |
 | Footer | Compact navigation below one rule | Guide, contribution and data links replace sequential paging |
 | Cover figures | `border`, `text-muted`; a `dl` between two rules, two columns below 52rem and four above | Values derived from the catalog, never typed |
 | Home hero | Full width up to 1152px without sidebar, orbital drawing in accent | Drawing centred above the title under 768px at up to 176px high |
@@ -290,7 +312,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 | Code | `code-block`, `code-inline`; syntax colours flattened to `{colors.text}` | VitePress copy button |
 | Steps | `steps` ruled rows with mono numbers; `steps-current` on `{colors.accent-soft}` with `{colors.accent-strong}` number, `next` in italic muted | Static; prototype on `/skills` |
 | Prose table | `table-header` | Static |
-| Callout | `callout` dashed frame with the title on the top edge; `callout-tip` on `{colors.accent-soft}`, `callout-warning` on `{colors.warning-soft}`, `callout-danger` on `{colors.danger-soft}` | Static; prototype on `/skills` |
+| Callout | `callout` dashed frame; `callout-title` sits on the top edge; `callout-tip` on `{colors.accent-soft}`, `callout-warning` on `{colors.warning-soft}`, `callout-danger` on `{colors.danger-soft}` | Static; prototype on `/skills` |
 
 - Long lists: reveal 50 rows per action, with Virtua window virtualization for pointer scrolling and measured, variable row heights. Tab navigation switches to the complete revealed list so every link stays reachable; those offscreen rows defer painting with `content-visibility: auto` and an initial 8rem block estimate. Small hubs retain their complete static lists.
 
@@ -326,15 +348,14 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 | Breakpoint | What changes |
 |---|---|
 | Row container under 36rem | Slots wrap under the description, keys shown |
-| Viewport under 36rem | Home paths wrap; site facts use compact label/value rows |
-| Viewport under 52rem | Cover figures take two columns |
-| Viewport 52rem | Cover figures take four columns |
 | Row container 36rem | Slots stack in a right-hand column |
 | Row container 52rem | Header appears; slots take fixed columns (7, 8.5, 9, 6.5rem); keys become screen-reader text |
-| Viewport under 768px | Nav links move behind the menu button |
-| Viewport 960px | Sidebar stays open on interior pages |
-| Viewport 960px | Featured topics take four columns |
-| Viewport 1280px | Facts rail appears; below it the facts sit under the H1 |
+| Viewport under 36rem | Home paths wrap and stretch; site facts use compact label/value rows; topic card titles return to 16px and counts may wrap |
+| Viewport under 48rem | Hero becomes one column with the orbital drawing above the title and centred text |
+| Viewport 52rem | Cover figures take four columns instead of two |
+| Viewport 768px | Nav links move behind the menu button |
+| Viewport 960px | Sidebar stays open on interior pages; featured topics take two columns below 960px and four from 960px |
+| Viewport 1280px | Facts rail appears; inline facts are hidden |
 
 Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page scroll at 320px.
 
@@ -345,10 +366,12 @@ Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page sc
 - Do: search the full catalog, including visible licence badge labels, verdict, status and reviewed date, while revealing index rows in groups of 50.
 - Do: write dates as `YYYY-MM-DD` and "at review" next to counts.
 - Do: derive the cover figures and every count on a page from the catalog; a typed number goes stale.
+- Do: keep the type stacks, colours, spacing and motion in this file and in `style.css` identical, and change both in the same commit.
 - Don't: show screenshots, logos or favicons of reviewed sites, or put site lists in cards.
-- Don't: use `accent` beyond the home title, orbital illustration, links, the current-page mark and the sidebar indicator.
+- Don't: use `accent` as decoration. It is reserved for the home title and primary path, the orbital illustration, links, the current-page mark, the sidebar indicator and selection marker, card counts, the callout title and the current step.
 - Don't: add shadows, gradients or blur, or animate lists and rows.
 - Don't: use weights other than 400 and 600, or em dashes in UI copy (T11).
+- Don't: add a colour to `style.css` without a Colors row, or add a colour token here without a contrast pair where it carries text or a control edge.
 
 ## Overrides
 
@@ -371,15 +394,19 @@ Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page sc
 ## Agent guide
 
 - New colour: add it to the front matter, both themes in `style.css` and the Colors table with OKLCH and pairs, then run the check.
-- New state: a suffixed component such as `button-hover`. New motion value: an Overrides row naming the token.
+- New state or component: add a suffixed component such as `button-hover` to the front matter only when it has its own token set, and add a row to the Components table.
+- New breakpoint: add a row in Responsive behaviour and the matching media query in `style.css`.
+- New motion value: an Overrides row naming the token.
 - Example requests: "Add a 'New this month' badge." "Review the site index at 320px and 1280px in both themes."
-- Known gaps: prose tables and code blocks keep VitePress padding; no chart palette, syntax colours, print styles or right-to-left test.
+- Known gaps: prose tables and code blocks keep VitePress padding; the social image is the previous identity; no chart palette, syntax colours, print styles or right-to-left test.
 
 ## Provenance
 
-- Date: 2026-12-13.
+- Date: 2026-12-15.
+- Standard: values below follow `resolved-conflicts.md` in the `design-atlas-ui` skill except where the Overrides table names a token.
 - Visual references via Godly on 2026-12-13 at 1280px include [Cofounder](https://cofounder.co/) for off-centre illustration and [Gumloop](https://www.gumloop.com/) for paired actions. Only layout ideas were used.
-- Read: `site/.vitepress/`, the design-atlas-ui references and the five atlas pages above.
+- Changed on 2026-12-15: documentation pass aligned the type stacks with `style.css`, added the primary path, callout title and sidebar selection components, corrected the accent and pill notes, and sorted the responsive table. No colour or motion token changed.
+- Read: `site/.vitepress/`, `site/.vitepress/theme/style.css`, the design-atlas-ui references and the five atlas pages above.
 - Measured: contrast ratios and OKLCH values, computed from the hex values by the check.
 - Inferred: none; layout values are read from `style.css` and VitePress, not measured in a browser.
 - Unverified: system font metrics on Windows and Android; the Ramps and Phosphor sites.
