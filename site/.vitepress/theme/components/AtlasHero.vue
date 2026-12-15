@@ -13,7 +13,6 @@ const plates = [
     art: {
       src: '/apollo-goltzius.webp',
       focus: '0.3 0.3',
-      cell: '2',
       gamma: '0.8',
       contrast: '2.2',
       'tone-light': 'lines',
@@ -30,7 +29,6 @@ const plates = [
       src: '/apollo-parnassus.webp',
       crop: '0.15 0.03 0.7 0.97',
       focus: '0.5 0.45',
-      cell: '2',
       gamma: '1.1',
       contrast: '2.2',
       'tone-light': 'lines',
@@ -46,7 +44,6 @@ const plates = [
     art: {
       src: '/minerva-della-bella.webp',
       focus: '0.5 0.35',
-      cell: '2',
       gamma: '1.3',
       contrast: '2.4',
       'tone-light': 'lines',
@@ -63,7 +60,6 @@ const plates = [
       src: '/school-of-athens-volpato.webp',
       crop: '0.26 0 0.48 1',
       focus: '0.5 0.3',
-      cell: '2',
       gamma: '0.9',
       contrast: '1.8',
       sharpen: '2.5',

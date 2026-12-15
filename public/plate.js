@@ -1,9 +1,9 @@
-// Home plate: Atkinson error-diffusion dither (ordered Bayer 8×8 on request) of a public-domain artwork into a transparent canvas,
+// Home plate: Atkinson error-diffusion dither, one dot per device pixel, (ordered Bayer 8×8 on request) of a public-domain artwork into a transparent canvas,
 // in one ink. Loaded as a module from the page head, so it draws before Vue hydrates; the
 // AtlasHero component calls window.atlasPlate.mount() again after client-side navigation.
 //
-// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), cell (CSS px, with
-// optional cell-light and cell-dark), sharpen (local contrast, 0–3), gamma,
+// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), cell (CSS px, or
+// "device" for one dot per physical pixel, the default; optional cell-light and cell-dark), sharpen (local contrast, 0–3), gamma,
 // contrast, tone-light and tone-dark (lit | lines | shadow), fade ("top bottom left right" as
 // fractions of the canvas, dithered rather than masked), dither (atkinson | bayer), reveal (ms)
 // and spotlight.
@@ -89,7 +89,11 @@ function mountCanvas(canvas) {
 
   function sample(img) {
     const dark = root.classList.contains('dark');
-    const cell = Number((dark ? d.cellDark : d.cellLight) || d.cell || 3);
+    const asked = (dark ? d.cellDark : d.cellLight) || d.cell || 'device';
+    // One dot per physical pixel keeps an engraving's hatching; the cap keeps a 4K screen's
+    // redraws (reveal, spotlight) to a few million pixels.
+    const area = canvas.clientWidth * canvas.clientHeight;
+    const cell = Math.max(asked === 'device' ? 1 / (devicePixelRatio || 1) : Number(asked), Math.sqrt(area / 3e6));
     w = Math.max(1, Math.round(canvas.clientWidth / cell));
     h = Math.max(1, Math.round(canvas.clientHeight / cell));
     canvas.width = w;
@@ -116,7 +120,7 @@ function mountCanvas(canvas) {
     // data-sharpen lifts local contrast first, for tonal engravings whose fine stipple would
     // otherwise average out to one grey.
     const sharpen = Number(d.sharpen || 0);
-    const soft = sharpen ? blur(raw, w, h, 2) : null;
+    const soft = sharpen ? blur(raw, w, h, Math.max(1, Math.round(4 / cell))) : null;
     for (let i = 0; i < w * h; i++) {
       const v = sharpen ? Math.min(1, Math.max(0, raw[i] + sharpen * (raw[i] - soft[i]))) : raw[i];
       lit[i] = (Math.pow(v, gamma) - 0.5) * contrast + 0.5;
