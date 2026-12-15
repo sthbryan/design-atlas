@@ -3,6 +3,7 @@ version: alpha
 name: Design Atlas
 description: Visual identity for the Design Atlas website, a reference wiki of reviewed design sites that designers, developers and coding agents scan, filter and read.
 colors:
+  cover-ink: "#233BE4"
   bg: "#FCFCFC"
   surface: "#F3F3F3"
   surface-raised: "#FFFFFF"
@@ -236,6 +237,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 
 | Token | Light | Dark | OKLCH (light) | Job | Pairs (measured) |
 |---|---|---|---|---|---|
+| cover-ink | #233BE4 | #A5B6FF | 0.471 0.250 267 | Decorative dither print only |  |
 | bg | #FCFCFC | #121212 | 0.991 0.000 90 | Page |  |
 | surface | #F3F3F3 | #1A1A1A | 0.964 0.000 90 | Sidebar, legend, facts panel, table header, code |  |
 | surface-raised | #FFFFFF | #222222 | 1.000 0.000 90 | Topic cards, search field, buttons |  |
@@ -299,7 +301,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 | Sidebar item | `sidebar-item-active` on the current row | Active row gets the accent indicator; hover text stays 400 |
 | Footer | Compact navigation below one rule | Guide, contribution and data links replace sequential paging |
 | Cover figures | `border`, `text-muted`; a `dl` between two rules, two columns below 52rem and four above | Values derived from the catalog, never typed |
-| Home hero | Full width up to 1152px without sidebar, orbital drawing in accent | Drawing centred above the title under 768px at up to 176px high |
+| Home hero | Full width up to 1152px without sidebar, dithered Atlas carrying a celestial globe in cover-ink | Drawing centred above the title under 768px at up to 288px high |
 | Hub heading | Title and muted introduction | Plain background |
 | Latest reviews | The same legend, header and gazetteer row as every list | Five most recent pages, newest first |
 | Featured topics | Four cards using the original topic icons | Two columns on phones and four from 960px |
@@ -330,7 +332,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 | `--dur-hover` | 150ms | Link, nav, button and card colour, plus page crossfade |
 | `--dur-row-out` | 100ms | Row highlight fade-out; it appears at 0ms |
 
-- The cover ellipses turn through 180 degrees over 24s with a pause control and a static reduced-motion version; filtering and search results are instant (M8, M14).
+- The installation section’s orbital ellipses turn through 180 degrees over 24s with a pause control and a static reduced-motion version; filtering and search results are instant (M8, M14).
 - Page navigation: crossfade the content over 150ms after loading the route. Navigation controls stay live. Skip the effect under reduced motion or without View Transitions support.
 - Reduced motion: the cover and press scale run only under `no-preference`; colour changes stay (M11).
 
@@ -351,7 +353,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 | Row container 36rem | Slots stack in a right-hand column |
 | Row container 52rem | Header appears; slots take fixed columns (7, 8.5, 9, 6.5rem); keys become screen-reader text |
 | Viewport under 36rem | Home paths wrap and stretch; site facts use compact label/value rows; topic card titles return to 16px and counts may wrap |
-| Viewport under 48rem | Hero becomes one column with the orbital drawing above the title and centred text |
+| Viewport under 48rem | Hero becomes one column with the Atlas print above the title and centred text |
 | Viewport 52rem | Cover figures take four columns instead of two |
 | Viewport 768px | Nav links move behind the menu button |
 | Viewport 960px | Sidebar stays open on interior pages; featured topics take two columns below 960px and four from 960px |
@@ -377,6 +379,7 @@ Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page sc
 
 | Row | Project value | Reason |
 |---|---|---|
+| Cover | `--dur-transit` traces the globe once over 3s under no-preference | Echo the installation illustration without a loop |
 | M9 | `--dur-sidebar` moves the shared background and line | Keep the selection continuous across route changes |
 | C1 | Ink for the focus ring | The ring outlines the entire focused control |
 | C5 | Theme switch | Keep the reader’s chosen contrast across visits |
@@ -403,6 +406,7 @@ Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page sc
 ## Provenance
 
 - Date: 2026-12-15.
+- Cover art: original AI-generated Atlas engraving in WebP. The cobalt print and celestial motif draw on supplied dither examples.
 - Standard: values below follow `resolved-conflicts.md` in the `design-atlas-ui` skill except where the Overrides table names a token.
 - Visual references via Godly on 2026-12-13 at 1280px include [Cofounder](https://cofounder.co/) for off-centre illustration and [Gumloop](https://www.gumloop.com/) for paired actions. Only layout ideas were used.
 - Changed on 2026-12-15: documentation pass aligned the type stacks with `style.css`, added the primary path, callout title and sidebar selection components, corrected the accent and pill notes, and sorted the responsive table. No colour or motion token changed.

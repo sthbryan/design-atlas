@@ -1,4 +1,5 @@
 :root {
+  --color-cover-ink: #233BE4;
   --color-bg: #FCFCFC;
   --color-surface: #F3F3F3;
   --color-surface-raised: #FFFFFF;
@@ -17,6 +18,7 @@
   --color-danger: #A93236;
   --color-danger-soft: #FBE5E4;
 
+  --dur-transit: 3s;
   --orbit-period: 24s;
   --font-editorial: Georgia, serif;
   --font-heading: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -74,6 +76,7 @@
 }
 
 :root.dark {
+  --color-cover-ink: #A5B6FF;
   --color-bg: #121212;
   --color-surface: #1A1A1A;
   --color-surface-raised: #222222;
@@ -407,7 +410,65 @@ body {
   }
 }
 
+.atlas-titan {
+  position: relative;
+  background: var(--color-cover-ink);
+  mix-blend-mode: multiply;
+}
+
+.atlas-titan img {
+  filter: contrast(1.1);
+  width: 100%;
+  mix-blend-mode: screen;
+}
+
+.dark .atlas-titan {
+  mix-blend-mode: screen;
+}
+
+.dark .atlas-titan img {
+  filter: contrast(1.1) invert(1);
+  mix-blend-mode: multiply;
+}
+
+/* Trace the near side of the printed orbit once. */
+.atlas-titan svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  color: var(--color-bg);
+  stroke-dasharray: 3 105;
+  stroke-dashoffset: 4;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .atlas-titan path {
+    animation: atlas-transit var(--dur-transit) ease-in-out;
+  }
+}
+
+@keyframes atlas-transit {
+  from { stroke-dashoffset: 4; }
+  to { stroke-dashoffset: -101; }
+}
+
+.atlas-install {
+  display: grid;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.atlas-install > div {
+  min-width: 0;
+}
+
+.atlas-install .atlas-orbit {
+  max-width: 15rem;
+  justify-self: center;
+}
+
 .atlas-hero {
+  background: var(--color-bg);
   display: grid;
   align-items: center;
   gap: var(--space-xl);
@@ -420,6 +481,10 @@ body {
 }
 
 @media (min-width: 48rem) {
+  .atlas-install {
+    grid-template-columns: 1fr 15rem;
+  }
+
   .atlas-hero {
     grid-template-columns: 1.2fr 1fr;
   }
@@ -439,9 +504,10 @@ body {
     justify-content: center;
   }
 
-  .atlas-orbit {
+  .atlas-titan {
     grid-row: 1;
-    height: min(44vw, 11rem);
+    width: min(67vw, 18rem);
+    justify-self: center;
   }
 }
 
