@@ -1,8 +1,9 @@
 <script setup>
-import { onBeforeUnmount, onMounted, ref } from 'vue';
-import { mountDither } from '../dither.js';
+import { onBeforeUnmount, onMounted } from 'vue';
 
-// Both plates render on the server; the head script in config.js picks one before first paint.
+// Both plates render on the server; the head script in config.js picks one before first paint
+// and /plate.js (public/) draws it before hydration. After client-side navigation the module
+// is already loaded, so mount again here.
 const plates = [
   {
     name: 'belvedere',
@@ -12,7 +13,9 @@ const plates = [
       cell: '3',
       gamma: '1.9',
       contrast: '1.55',
-      quiet: '0 0.14',
+      'tone-light': 'shadow',
+      'tone-dark': 'lit',
+      fade: '0 0.2 0.14 0',
     },
     caption: ['Plate I · Apollo Belvedere', 'Vatican Museums · c. 120–140 CE · Public domain'],
     source: 'https://commons.wikimedia.org/wiki/File:Belvedere_Apollo_Pio-Clementino_Inv1015.jpg',
@@ -26,23 +29,20 @@ const plates = [
       cell: '2',
       gamma: '1.1',
       contrast: '2.2',
-      invert: '',
+      'tone-light': 'lines',
+      'tone-dark': 'lines',
+      fade: '0.45 0.22 0 0',
     },
     caption: ['Plate II · Apollo on Parnassus', 'Marcantonio Raimondi after Raphael · c. 1517 · The Met, CC0'],
     source: 'https://www.metmuseum.org/art/collection/search/345269',
   },
 ];
 
-const canvases = ref([]);
-let dispose;
+onMounted(() => window.atlasPlate?.mount());
 
-onMounted(() => {
-  const chosen = document.documentElement.dataset.plate || plates[0].name;
-  const canvas = canvases.value.find((c) => c.closest(`[data-plate-name="${chosen}"]`)) || canvases.value[0];
-  dispose = mountDither(canvas);
+onBeforeUnmount(() => {
+  for (const canvas of document.querySelectorAll('.atlas-plate canvas')) canvas.atlasDispose?.();
 });
-
-onBeforeUnmount(() => dispose?.());
 </script>
 
 <template>
@@ -54,7 +54,6 @@ onBeforeUnmount(() => dispose?.());
     :aria-labelledby="`atlas-plate-${plate.name}`"
   >
     <canvas
-      ref="canvases"
       aria-hidden="true"
       v-bind="Object.fromEntries(Object.entries(plate.art).map(([k, v]) => [`data-${k}`, v]))"
       data-reveal="1100"

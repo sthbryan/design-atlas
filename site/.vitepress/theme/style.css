@@ -417,33 +417,18 @@ body {
   overflow-x: clip;
 }
 
-/* At the very top the navigation sits on the plate without its own background or rule. */
-:root .atlas-home .VPNavBar.top:not(.screen-open),
-:root .atlas-home .VPNavBar.top:not(.screen-open) .content-body {
+/* At the very top the navigation sits on the plate without its own background or rule. The
+   head script in config.js sets .atlas-scrolled, so this holds before Vue hydrates. The extra
+   .VPNav outweighs VitePress's scoped selectors. */
+:root:not(.atlas-scrolled) .atlas-home .VPNav .VPNavBar:not(.screen-open),
+:root:not(.atlas-scrolled) .atlas-home .VPNav .VPNavBar:not(.screen-open) .content-body {
   border-bottom-color: transparent;
   background-color: transparent;
 }
 
-:root .atlas-home .VPNavBar.top:not(.screen-open) .divider,
-:root .atlas-home .VPNavBar.top:not(.screen-open) .divider-line {
+:root:not(.atlas-scrolled) .atlas-home .VPNav .VPNavBar:not(.screen-open) .divider,
+:root:not(.atlas-scrolled) .atlas-home .VPNav .VPNavBar:not(.screen-open) .divider-line {
   background-color: transparent;
-}
-
-html[data-plate="belvedere"] .atlas-home .VPNavBar.top:not(.screen-open) {
-  --color-text: #F4F2EC;
-  --color-text-muted: #B9B7B0;
-  --color-accent: #F4F2EC;
-  --vp-c-text-1: #F4F2EC;
-  --vp-c-text-2: #B9B7B0;
-  --vp-c-text-3: #B9B7B0;
-  --vp-c-bg-alt: #1C1D20;
-  --vp-c-bg-soft: #1C1D20;
-  --vp-c-divider: #2B2E38;
-  --vp-c-gutter: #2B2E38;
-  --vp-c-border: #777F91;
-  --vp-c-default-soft: #1C1D20;
-  --vp-input-switch-bg-color: #1C1D20;
-  --vp-c-brand-1: #F4F2EC;
 }
 
 html:not([data-plate="parnassus"]) .atlas-plate--parnassus,
@@ -456,6 +441,7 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   --plate-ink: var(--color-text);
   --plate-muted: var(--color-text-muted);
   --plate-caption: var(--color-text-muted);
+  --plate-art: var(--color-text);
   position: relative;
   isolation: isolate;
   display: grid;
@@ -470,17 +456,15 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   color: var(--plate-ink);
 }
 
-.atlas-plate--belvedere {
-  --plate-bg: #0E0F11;
-  --plate-ink: #F4F2EC;
-  --plate-muted: #B9B7B0;
-  --plate-caption: #8E8C86;
+/* An engraving's lines in full white read as a negative on the dark page; print them in silver. */
+.dark .atlas-plate--parnassus {
+  --plate-art: color-mix(in srgb, var(--color-text) 80%, var(--color-bg));
 }
 
 .atlas-plate canvas {
   position: absolute;
   z-index: -1;
-  color: var(--plate-ink);
+  color: var(--plate-art);
   image-rendering: pixelated;
   opacity: 0;
 }
@@ -498,8 +482,7 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
 .atlas-plate--parnassus canvas {
   inset: auto 0 0;
   width: 100%;
-  height: 46%;
-  mask: linear-gradient(to bottom, transparent, #000 42%);
+  height: 50%;
 }
 
 .atlas-plate-copy {
