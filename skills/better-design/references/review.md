@@ -226,7 +226,7 @@ Use the project's search tooling. This list is a starting point, not a substitut
 
 When the deliverable is DESIGN.md or the system behind it, review it for:
 
-- **Completeness:** the nine sections are present and not empty placeholders.
+- **Completeness:** the adopted format covers all required roles, without empty placeholders. Use nine sections for a new standalone record.
 - **Consistency:** every token referenced by a component exists; no unused or duplicate roles; type roles match typography; states covered for main components.
 - **Contrast:** each text and UI pair declared with light and dark values and checked; contrast ratios match computed values.
 - **Specificity:** do's and don'ts name this product's rules, not generic advice; signature element described; rejected options recorded.
@@ -234,4 +234,4 @@ When the deliverable is DESIGN.md or the system behind it, review it for:
 - **Implementation match:** rendered UI uses the tokens and rules; if code disagrees, either the code or DESIGN.md is wrong and both need updating together.
 - **No brand leakage:** values and rules belong to this product; references are credited, not copied as assets.
 
-A DESIGN.md that is thorough but unused by the code is documentation debt. Update it with the change or delete the stale part.
+A DESIGN.md that is thorough but unused by the code is documentation debt. In a read-only review identify the stale part. Update it only when implementing an authorised change.

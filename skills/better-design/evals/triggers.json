@@ -1,4 +1,7 @@
 [
+  {"query": "Antes de programar, enséñame dos mockups para la cola de pedidos", "should_trigger": true},
+  {"query": "Generate light and dark UI palettes from #b7492e and check body contrast", "should_trigger": true},
+  {"query": "Audit our checkout with Lighthouse and explain PageSpeed field data", "should_trigger": true},
   {"query": "design a landing page for our indie coffee subscription, make it feel like their workshop", "should_trigger": true},
   {"query": "this settings page works but looks like every other AI-generated dashboard, review it", "should_trigger": true},
   {"query": "make our SaaS dashboard feel more intentional and less generic", "should_trigger": true},

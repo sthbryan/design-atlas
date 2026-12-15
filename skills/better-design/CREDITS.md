@@ -14,9 +14,9 @@ This skill was written from scratch after studying the skills and standards belo
 | better-* suite (typography, colors, motion, accessibility, layout, writing, interface, UI) | Jakub Krehel | MIT | Exact typography and accessibility thresholds, state and motion rules, review severity |
 | Laws of UX | Jon Yablonski and contributors | Concepts studied; no text or poster art used | Law names and decision heuristics, rewritten for practical use |
 | raphael salaja skills (restraint, defaults, motion, copy, keyboard, states, forms, viewports, vitals, verify, overlays, icons, prose) | Raphael Salaja | MIT | Restraint rules, keyboard and state checks, typography and copy defaults |
-| laws-of-ux, design-craft and design-qa | Fasal Zein | No licence stated at check; concepts only, no text used | Gate structure, binary pass or fail checks, evidence per row |
+| laws-of-ux, design-craft and design-qa | Fasal Zein | MIT stated in README, no licence file at review, concepts only | Gate structure, binary pass or fail checks, evidence per row |
 | web-design-guidelines, composition patterns | Vercel | MIT | Mechanical interface rules for focus, forms, motion, content handling and i18n |
-| anti-slop | Molveau and contributors | MIT | Slop tell catalogue, ratchet checks, copy and stock-token tells |
+| anti-slop | Molveau and contributors | MIT code, CC BY 4.0 material in the playbook | Slop tell catalogue, ratchet checks, copy and stock-token tells |
 | interface-craft | J. Ramirez Brito | MIT | Motion defaults, states, data views, content and numbers |
 | finesse | Arjun Lohan | MIT | Motion tokens, interaction states, surfaces, gestures, performance |
 | dembrandt-skills | deBrandt | MIT | System-level rules for colour, type, elevation, buttons and dark mode |
@@ -24,6 +24,16 @@ This skill was written from scratch after studying the skills and standards belo
 | design-review-skills (Dieter Rams review, UI craft review) | Nightingale | MIT | Product-judgement and craft-review lenses |
 | extract-taste and UI skills | ibelick | MIT | Taste extraction through palette, type, elements and application |
 | create-design-md and DESIGN.md conventions | ibelick, Google Labs Stitch skills | MIT, Apache-2.0 | Design records as an agent memory, role-based tokens |
+
+## How the research changed the workflow
+
+These sources informed the design decisions. The skill runs without any of them installed.
+
+- [Design Council](https://www.designcouncil.org.uk/our-resources/the-double-diamond/), [GOV.UK prototyping](https://www.gov.uk/service-manual/design/making-prototypes) and [Superpowers brainstorming](https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md) informed the split between exploring alternatives and committing to one. Keep the prototypes disposable and preserve explicit delegation.
+- [Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) from Anthropic informed the removal test for labels, typography and structural decoration. The brief and task determine which conventions survive.
+- [Nielsen Norman Group on visual design](https://www.nngroup.com/articles/principles-visual-design/) and [usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) informed comparison by alignment, grouping, recognition and error recovery.
+- [no-slop-ui](https://github.com/LeoStehlik/no-slop-ui), [anti-ai-slop-ui](https://github.com/rwcod/anti-ai-slop-ui), [anti-ai-slop](https://github.com/muris11/anti-ai-slop), [AntiSlopUI](https://github.com/Vanszs/AntiSlopUI) and [interface-design](https://github.com/Dammyjay93/interface-design) informed the choice between scanning, comparison and action before styling. The substitution test keeps a justified convention even if a scanner flags it.
+- [Web Quality Skills](https://github.com/addyosmani/web-quality-skills), [webapp-testing](https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md) and [AccessLint](https://github.com/AccessLint/skills) informed the reproducible failure, retry and measurement workflow. Standards and metric sources are linked in the palette and web audit guides.
 
 ## Atlas pages used
 
