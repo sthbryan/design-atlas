@@ -1,13 +1,16 @@
-// Home plate: ordered (Bayer 8×8) dither of a public-domain artwork into a transparent canvas,
+// Home plate: Atkinson error-diffusion dither (ordered Bayer 8×8 on request) of a public-domain artwork into a transparent canvas,
 // in one ink. Loaded as a module from the page head, so it draws before Vue hydrates; the
 // AtlasHero component calls window.atlasPlate.mount() again after client-side navigation.
 //
-// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), cell (CSS px), gamma,
+// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), cell (CSS px, with
+// optional cell-light and cell-dark), sharpen (local contrast, 0–3), gamma,
 // contrast, tone-light and tone-dark (lit | lines | shadow), fade ("top bottom left right" as
-// fractions of the canvas, dithered rather than masked), reveal (ms) and spotlight.
+// fractions of the canvas, dithered rather than masked), dither (atkinson | bayer), reveal (ms)
+// and spotlight.
 //   lit     ink where the artwork is bright (marble on a dark plate)
 //   lines   ink where it is dark (an engraving's lines)
-//   shadow  ink in the shadows of a bright subject, kept inside the subject's silhouette
+//   shadow  a bright subject drawn in dark ink, its tones stretched to the subject's own range
+//           so the marble's mid-tones keep their detail, and kept inside its silhouette
 
 const BAYER = (() => {
   let m = [[0]];
@@ -85,7 +88,8 @@ function mountCanvas(canvas) {
   let revealed = false;
 
   function sample(img) {
-    const cell = Number(d.cell || 3);
+    const dark = root.classList.contains('dark');
+    const cell = Number((dark ? d.cellDark : d.cellLight) || d.cell || 3);
     w = Math.max(1, Math.round(canvas.clientWidth / cell));
     h = Math.max(1, Math.round(canvas.clientHeight / cell));
     canvas.width = w;
@@ -103,14 +107,37 @@ function mountCanvas(canvas) {
     const px = o.getImageData(0, 0, w, h).data;
     const gamma = Number(d.gamma || 1);
     const contrast = Number(d.contrast || 1);
-    const tone = (root.classList.contains('dark') ? d.toneDark : d.toneLight) || 'lit';
+    const tone = (dark ? d.toneDark : d.toneLight) || 'lit';
     const raw = new Float32Array(w * h);
     const lit = new Float32Array(w * h);
     for (let i = 0; i < w * h; i++) {
       raw[i] = (0.2126 * px[i * 4] + 0.7152 * px[i * 4 + 1] + 0.0722 * px[i * 4 + 2]) / 255;
-      lit[i] = (Math.pow(raw[i], gamma) - 0.5) * contrast + 0.5;
+    }
+    // data-sharpen lifts local contrast first, for tonal engravings whose fine stipple would
+    // otherwise average out to one grey.
+    const sharpen = Number(d.sharpen || 0);
+    const soft = sharpen ? blur(raw, w, h, 2) : null;
+    for (let i = 0; i < w * h; i++) {
+      const v = sharpen ? Math.min(1, Math.max(0, raw[i] + sharpen * (raw[i] - soft[i]))) : raw[i];
+      lit[i] = (Math.pow(v, gamma) - 0.5) * contrast + 0.5;
     }
     const subject = tone === 'shadow' ? blur(lit, w, h, Math.max(2, Math.round(Math.min(w, h) / 60))) : null;
+    let lo = 0;
+    let hi = 1;
+    let tones = raw;
+    if (subject) {
+      // Local contrast: white marble on white paper loses its form, so lift the edges of the
+      // features (eyes, curls, folds) before stretching the tones.
+      // Two scales: the fine pass keeps curls and eyelids crisp, the coarse one the larger folds.
+      const fine = blur(raw, w, h, 1);
+      const soft = blur(raw, w, h, Math.max(2, Math.round(Math.min(w, h) / 80)));
+      tones = raw.map((v, i) => v + 1.6 * (v - fine[i]) + 0.9 * (fine[i] - soft[i]));
+      const inside = tones.filter((_, i) => subject[i] > 0.4).sort();
+      if (inside.length > 64) {
+        lo = inside[Math.floor(inside.length * 0.04)];
+        hi = inside[Math.floor(inside.length * 0.985)];
+      }
+    }
     const [ft, fb, fl, fr] = (d.fade || '0 0 0 0').split(' ').map(Number);
     ink = new Float32Array(w * h);
     for (let y = 0; y < h; y++) {
@@ -122,7 +149,15 @@ function mountCanvas(canvas) {
         const i = y * w + x;
         let value;
         if (tone === 'lines') value = 1 - lit[i];
-        else if (tone === 'shadow') value = smooth(0.12, 0.42, subject[i]) * Math.min(1, 0.1 + Math.max(0, 0.95 - raw[i]) * 2.4);
+        else if (tone === 'shadow') {
+          const t = Math.min(1, Math.max(0, (tones[i] - lo) / (hi - lo)));
+          // Near the silhouette, pixels as dark as the photograph's backdrop are backdrop, not
+          // shadow: drop them so the outline dissolves into the page instead of drawing a rim,
+          // while the curls (mid-grey marble between dark gaps) survive.
+          const m = subject[i];
+          const rim = m < 0.6 ? smooth(0.05, 0.2, raw[i]) + smooth(0.3, 0.6, m) * (1 - smooth(0.05, 0.2, raw[i])) : 1;
+          value = smooth(0.12, 0.42, m) * rim * Math.pow(1 - t, 0.95);
+        }
         else value = lit[i];
         ink[i] = value * ey * (fl ? smooth(0, fl, u) ** 2 : 1) * (fr ? smooth(0, fr, 1 - u) ** 2 : 1);
       }
@@ -132,18 +167,53 @@ function mountCanvas(canvas) {
     for (let i = 0; i < w * h; i++) frame.data.set([r, g, b], i * 4);
   }
 
+  // Atkinson error diffusion: passes 6/8 of each pixel's error to six neighbours and drops
+  // the rest, which keeps fine edges crisp and leaves highlights clean.
+  // ?dither=bayer (or data-dither) switches back to the ordered 8×8 pattern for comparison.
+  const algo = new URLSearchParams(location.search).get('dither') || d.dither || 'atkinson';
+  let err = null;
+
   function draw() {
     const data = frame.data;
     const radius = Math.max(w, h) * 0.18;
-    for (let y = 0; y < h; y++) {
-      for (let x = 0; x < w; x++) {
-        const i = y * w + x;
-        let v = ink[i] + bias;
-        if (pointer) {
-          const k = Math.max(0, 1 - Math.hypot(x - pointer[0], y - pointer[1]) / radius);
-          v += k * k * 0.3 * (ink[i] > 0.02 ? 1 : 0);
+    const value = (i, x, y) => {
+      let v = ink[i] + bias;
+      if (pointer) {
+        const k = Math.max(0, 1 - Math.hypot(x - pointer[0], y - pointer[1]) / radius);
+        v += k * k * 0.3 * (ink[i] > 0.02 ? 1 : 0);
+      }
+      return v;
+    };
+    if (algo === 'atkinson') {
+      if (!err || err.length !== w * h) err = new Float32Array(w * h);
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          const i = y * w + x;
+          err[i] = Math.max(0, value(i, x, y));
         }
-        data[i * 4 + 3] = v > BAYER[(y & 7) * 8 + (x & 7)] ? 255 : 0;
+      }
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          const i = y * w + x;
+          const on = err[i] > 0.5;
+          data[i * 4 + 3] = on ? 255 : 0;
+          const e = (err[i] - (on ? 1 : 0)) / 8;
+          if (x + 1 < w) err[i + 1] += e;
+          if (x + 2 < w) err[i + 2] += e;
+          if (y + 1 < h) {
+            if (x > 0) err[i + w - 1] += e;
+            err[i + w] += e;
+            if (x + 1 < w) err[i + w + 1] += e;
+          }
+          if (y + 2 < h) err[i + 2 * w] += e;
+        }
+      }
+    } else {
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          const i = y * w + x;
+          data[i * 4 + 3] = value(i, x, y) > BAYER[(y & 7) * 8 + (x & 7)] ? 255 : 0;
+        }
       }
     }
     ctx.putImageData(frame, 0, 0);

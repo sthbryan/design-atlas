@@ -431,9 +431,17 @@ body {
   background-color: transparent;
 }
 
-html:not([data-plate="parnassus"]) .atlas-plate--parnassus,
-html[data-plate="parnassus"] .atlas-plate--belvedere {
+/* One plate per page: the one the head script chose, or the first without JavaScript. */
+.atlas-plate ~ .atlas-plate,
+html[data-plate] .atlas-plate {
   display: none;
+}
+
+html[data-plate="belvedere"] .atlas-plate--belvedere,
+html[data-plate="parnassus"] .atlas-plate--parnassus,
+html[data-plate="minerva"] .atlas-plate--minerva,
+html[data-plate="athens"] .atlas-plate--athens {
+  display: grid;
 }
 
 .atlas-plate {
@@ -456,9 +464,22 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   color: var(--plate-ink);
 }
 
-/* An engraving's lines in full white read as a negative on the dark page; print them in silver. */
-.dark .atlas-plate--parnassus {
-  --plate-art: color-mix(in srgb, var(--color-text) 80%, var(--color-bg));
+/* Figures beside the title are drawn in grey, a step back from it. */
+.atlas-plate--side {
+  --plate-art: color-mix(in srgb, var(--color-text) 58%, var(--color-bg));
+}
+
+.dark .atlas-plate--side {
+  --plate-art: color-mix(in srgb, var(--color-text) 78%, var(--color-bg));
+}
+
+/* Scenes behind the title are printed in a soft grey, a step under full ink. */
+.atlas-plate--band {
+  --plate-art: color-mix(in srgb, var(--color-text) 52%, var(--color-bg));
+}
+
+.dark .atlas-plate--band {
+  --plate-art: color-mix(in srgb, var(--color-text) 56%, var(--color-bg));
 }
 
 .atlas-plate canvas {
@@ -473,16 +494,22 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   opacity: 1;
 }
 
-.atlas-plate--belvedere canvas {
-  inset: 0 0 0 auto;
+/* The figure starts below the navigation so its head never runs under the links. */
+.atlas-plate--side canvas {
+  inset: var(--vp-nav-height) 0 0 auto;
   width: min(58%, 120svh);
-  height: 100%;
+  height: calc(100% - var(--vp-nav-height));
 }
 
-.atlas-plate--parnassus canvas {
-  inset: auto 0 0;
+.atlas-plate--band {
+  --caption-room: 4.5rem;
+}
+
+/* The print stops above its caption, which sits on clear ground like a wall label. */
+.atlas-plate--band canvas {
+  inset: auto 0 var(--caption-room);
   width: 100%;
-  height: 50%;
+  height: calc(66% - var(--caption-room));
 }
 
 .atlas-plate-copy {
@@ -490,7 +517,7 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   max-width: min(46rem, 52%);
 }
 
-.atlas-plate--parnassus .atlas-plate-copy {
+.atlas-plate--band .atlas-plate-copy {
   align-self: start;
   justify-self: center;
   width: 100%;
@@ -507,7 +534,7 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   color: var(--plate-muted);
 }
 
-.vp-doc .atlas-plate--parnassus .atlas-plate-welcome {
+.vp-doc .atlas-plate--band .atlas-plate-welcome {
   margin: 0 auto var(--space-xl);
   font-family: var(--font-code);
   font-size: 0.6875rem;
@@ -533,7 +560,7 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   font-style: italic;
 }
 
-.atlas-home .vp-doc .atlas-plate--parnassus h1 {
+.atlas-home .vp-doc .atlas-plate--band h1 {
   font-family: var(--font-heading);
   font-size: clamp(2.75rem, min(6.6vw, 11svh), 7rem);
   font-weight: var(--weight-strong);
@@ -541,7 +568,7 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   letter-spacing: -0.05em;
 }
 
-.atlas-plate--parnassus h1 em {
+.atlas-plate--band h1 em {
   display: block;
   font-family: var(--font-editorial);
   font-size: 1.04em;
@@ -559,7 +586,7 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   text-wrap: pretty;
 }
 
-.vp-doc .atlas-plate--parnassus .atlas-plate-lede {
+.vp-doc .atlas-plate--band .atlas-plate-lede {
   margin-inline: auto;
 }
 
@@ -569,7 +596,7 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   gap: var(--space-md);
 }
 
-.atlas-plate--parnassus .atlas-plate-ways {
+.atlas-plate--band .atlas-plate-ways {
   justify-content: center;
 }
 
@@ -626,11 +653,10 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   color: var(--plate-caption);
 }
 
-.vp-doc .atlas-plate--parnassus .atlas-plate-caption {
+.vp-doc .atlas-plate--band .atlas-plate-caption {
   justify-self: center;
-  width: max-content;
-  max-width: 100%;
-  padding-inline: var(--space-sm);
+  padding: 0;
+  background: none;
   text-align: center;
 }
 
@@ -660,14 +686,19 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
     max-width: none;
   }
 
-  .atlas-plate--belvedere canvas {
-    inset: auto 0 0;
-    width: 100%;
-    height: 46%;
+  .atlas-plate--side,
+  .atlas-plate--band {
+    --caption-room: 5.5rem;
   }
 
-  .atlas-plate--parnassus canvas {
-    height: 42%;
+  .atlas-plate--side canvas {
+    inset: auto 0 var(--caption-room);
+    width: 100%;
+    height: calc(48% - var(--caption-room) / 2);
+  }
+
+  .atlas-plate--band canvas {
+    height: calc(54% - var(--caption-room) / 2);
   }
 
   .atlas-plate-ways a {
