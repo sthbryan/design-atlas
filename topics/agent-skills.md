@@ -24,9 +24,11 @@ Skills are instruction files (a `SKILL.md`, often with references and scripts) t
 - [antislop-ui](../sites/antislop-ui.md) — Purpose-gated UI rules, honesty gates and an evidence-backed Delivery Gate, including dashboard tells.
 - [before.click](../sites/before-click.md) — 361 App Store screenshot strips, paywalls and onboarding flows, plus an MIT ASO agent skill.
 - [BoardUI](../sites/boardui.md) — React and Tailwind design system for dashboards and agentic interfaces, with 103 components, 19 charts and an MCP server that installs source.
+- [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
 - [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
 - [Diagram Design](../sites/diagram-design.md) — Agent skill that draws 45 editorial diagram types as self-contained HTML and SVG, brand-matched to your site, installed in one command.
 - [Emil Kowalski's skills](../sites/emil-kowalski-skills.md) — Emil Kowalski's 19 motion-first skills: when to animate, exact curves and durations, springs, gestures, audits and mobile fixes.
+- [FasalZein Design Skills](../sites/fasalzein-design-skills.md) — Choose UX principles by the decision at hand, then check the resulting flow in source and in a running browser.
 - [Frontend Design](../sites/anthropic-frontend-design.md) — Anthropic's Apache-2.0 agent skill that pushes generated UI toward a deliberate visual identity instead of defaults.
 - [Hallmark](../sites/hallmark.md) — MIT anti-slop skill from Together AI: picks the page structure first, then runs 57 slop-test gates.
 - [HextaUI](../sites/hexta-ui.md) — shadcn/ui blocks for AI chat interfaces, covering streaming, tool calls, voice and agent states, with an MCP server and Markdown docs.
@@ -35,10 +37,12 @@ Skills are instruction files (a `SKILL.md`, often with references and scripts) t
 - [Jakub Krehel Skills](../sites/jakubkrehel-skills.md) — MIT skill collection for reviewing and building product UI across accessibility, layout, motion, type, colour and copy.
 - [Layro](../sites/layro.md) — React component marketplace that coding agents search and install from over MCP, with every component reviewed and runnable in a sandbox first.
 - [Lounchpad](../sites/lounchpad.md) — Site selling reusable AI skills and prompt templates that claim to cut token costs; sparse landing with no public catalogue.
+- [Molveau Skills](../sites/molveau-skills.md) — Review a generic interface with a source scanner, a direction exercise and separate checks for contrast, motion and copy.
 - [MotionWiki](../sites/motionwiki.md) — Browse creative systems and free skill previews, or study its own editorial catalog and live project previews for web and brand inspiration.
 - [Nord Design System](../sites/nord-design-system.md) — Nordhealth's health-care design system, with 65 Web Components documented as contracts, status badges and installable agent skills.
 - [Nucleo](../sites/nucleo.md) — A polished SVG icon system with sharply differentiated families, a desktop editor, and an agent workflow for licensed icons.
 - [Oil UI](../sites/oiloil.md) — Open-source UI design skill for Claude Code and Codex that teaches agents to produce designed interfaces.
+- [Playwright CLI](../sites/playwright-cli.md) — Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.
 - [Remotion Agent Skills](../sites/remotion-skills.md) — Official agent skills for Remotion video projects, covering creation, markup, maps, captions, rendering and upgrades.
 - [Shadcn Labs Skills](../sites/shadcn-skills.md) — Six MIT skills: launch a shadcn registry, generate, audit and extend SVG icon sets, Tailwind-to-StyleX.
 - [Skrewww](../sites/skrewww.md) — React design system where one component set adapts through tokens across shape, surface and brand, with contracts agents can read.

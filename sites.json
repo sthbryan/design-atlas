@@ -4512,6 +4512,36 @@
       ]
     },
     {
+      "slug": "chrome-devtools-mcp",
+      "path": "sites/chrome-devtools-mcp.md",
+      "title": "Chrome DevTools for agents",
+      "description": "Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.",
+      "url": "https://developer.chrome.com/docs/devtools/agents",
+      "type": "agent-skill-collection",
+      "formats": "Chrome DevTools MCP server · CLI · browser debugging skills",
+      "topics": [
+        "agent-skills",
+        "accessibility",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "skill",
+        "mcp",
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "Free at review. BSD-3-Clause for the Chrome DevTools MCP repository. Chrome and Google services have their own terms.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "playwright-cli",
+        "axe-core",
+        "inclusive-components"
+      ]
+    },
+    {
       "slug": "chrome-experiments",
       "path": "sites/chrome-experiments.md",
       "title": "Chrome Experiments",
@@ -8480,6 +8510,34 @@
       "related": [
         "oneswitch",
         "sleeve"
+      ]
+    },
+    {
+      "slug": "fasalzein-design-skills",
+      "path": "sites/fasalzein-design-skills.md",
+      "title": "FasalZein Design Skills",
+      "description": "Choose UX principles by the decision at hand, then check the resulting flow in source and in a running browser.",
+      "url": "https://www.skills.sh/fasalzein/design-skills",
+      "type": "agent-skill-collection",
+      "formats": "UX heuristics · design reviews · UI verification scripts",
+      "topics": [
+        "agent-skills",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill",
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "Free at review. The project README declares MIT. A separate repository licence file was not present at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "laws-of-ux",
+        "interface-design",
+        "superfuture-design-review"
       ]
     },
     {
@@ -16447,6 +16505,37 @@
       ]
     },
     {
+      "slug": "molveau-skills",
+      "path": "sites/molveau-skills.md",
+      "title": "Molveau Skills",
+      "description": "Review a generic interface with a source scanner, a direction exercise and separate checks for contrast, motion and copy.",
+      "url": "https://www.molveau.ca/skills",
+      "type": "agent-skill-collection",
+      "formats": "agent skills · Node scripts · MCP server",
+      "topics": [
+        "agent-skills",
+        "ux-patterns",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill",
+        "cli",
+        "mcp",
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "Free at review. Molveau's original code is MIT. The anti-slop playbook includes material adapted from unslop under CC BY 4.0. Keep upstream notices and credits.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "antislop-ui",
+        "impeccable",
+        "taste-skill"
+      ]
+    },
+    {
       "slug": "monash-mada-now-2025",
       "path": "sites/monash-mada-now-2025.md",
       "title": "Monash MADA Now 2025",
@@ -19579,6 +19668,35 @@
         "tabbied",
         "compute-toys",
         "shaderfrog"
+      ]
+    },
+    {
+      "slug": "playwright-cli",
+      "path": "sites/playwright-cli.md",
+      "title": "Playwright CLI",
+      "description": "Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.",
+      "url": "https://www.skills.sh/microsoft/playwright-cli/playwright-cli",
+      "type": "agent-skill",
+      "formats": "browser automation · command line · agent skill",
+      "topics": [
+        "agent-skills",
+        "accessibility",
+        "ux-patterns"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "skill",
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "Free at review. Microsoft publishes the CLI and skill under Apache-2.0 in the repository licence.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "chrome-devtools-mcp",
+        "axe-core",
+        "aria-authoring-practices"
       ]
     },
     {

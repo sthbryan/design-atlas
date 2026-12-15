@@ -50,6 +50,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [editorcn](../sites/editorcn.md) — Tiptap toolbar and Notion-style block editors plus a read-only renderer, styled for shadcn apps.
 - [Emil Kowalski's skills](../sites/emil-kowalski-skills.md) — Emil Kowalski's 19 motion-first skills: when to animate, exact curves and durations, springs, gestures, audits and mobile fixes.
 - [Empty States](../sites/empty-states.md) — About sixty shipped empty states, captioned by app and platform, on one static page with no filters or links.
+- [FasalZein Design Skills](../sites/fasalzein-design-skills.md) — Choose UX principles by the decision at hand, then check the resulting flow in source and in a running browser.
 - [Fathom Analytics](../sites/fathom.md) — Privacy-focused analytics with a pageview slider that drives the pricing comparison, so visitors explore usage before choosing a plan.
 - [Fillout](../sites/fillout.md) — Form builder with unlimited forms and seats on every plan, 50+ field types, and AI or drag-and-drop authoring; now presented as "by Zite".
 - [Firefly Builds](../sites/firefly-builds.md) — A personal developer portfolio with a command-palette prompt, a pull-cord motif and separate serious and playful projects.
@@ -78,6 +79,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Luma Events](../sites/luma-events.md) — Event platform with a Spanish-language landing page built around floating invitation cards, a centered headline and a clear create-event path.
 - [Metabase](../sites/metabase.md) — Open source BI with explorable dashboards: a free AGPL edition with unlimited users and cloud plans that start as a trial.
 - [Mobbin](../sites/mobbin.md) — The biggest library of real app screens and flows, searchable by agents through its own MCP server; strict terms.
+- [Molveau Skills](../sites/molveau-skills.md) — Review a generic interface with a source scanner, a direction exercise and separate checks for contrast, motion and copy.
 - [Motion Design Principles by Zajno](../sites/motion-zajno.md) — An interactive lesson site that demonstrates easing, stagger, masking, parallax, zoom and other interface motion techniques.
 - [NameThatUI](../sites/name-that-ui.md) — A visual dictionary of UI elements that turns a bad description into the right name, the API symbol and an agent prompt.
 - [Nicelydone](../sites/nicelydone.md) — Library of real SaaS screens, flows and components from 500+ apps, searchable by the words on screen.
@@ -89,6 +91,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Page Flows](../sites/page-flows.md) — Recorded web and app journeys with annotated steps, screen references and UI examples.
 - [Pairfect](../sites/pairfect.md) — Relationship activity app landing page with a two-person demo, activity previews and a free-plus-paid pricing ladder.
 - [Plausible Analytics](../sites/plausible.md) — Privacy-first web analytics: a pageview slider for pricing, a compact one-page dashboard and an AGPL self-hosted edition.
+- [Playwright CLI](../sites/playwright-cli.md) — Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.
 - [PostHog](../sites/posthog.md) — Product analytics suite where dashboards combine trends, funnels and retention, with a free tier generous enough to start from.
 - [Primer](../sites/primer.md) — GitHub's design system, with tokens, primitives, component docs, UI patterns and an MCP server for agents.
 - [Proper UI](../sites/properui.md) — MIT web-app design references an agent can search and install: 233 full pages, 13 flows, 446 sections, MCP, CLI, skill and llms.txt.

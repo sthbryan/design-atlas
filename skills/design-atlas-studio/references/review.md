@@ -28,6 +28,14 @@ A review is evidence-based and read-only until the user asks for fixes. A build 
 
 For a quick review of a small change, keep the report short: one screen or a few components need only the findings that matter plus a verdict. Do not run a 60-row checklist for a button spacing fix.
 
+When several findings share a cause, lead with the first change that removes the most friction. If both a summary card and a detail panel disagree about a deadline, reconcile their data before adjusting emphasis. Report the single cause, the affected views and how to reproduce it. Keep cosmetic refinements separate.
+
+For a comparison, name the task and success condition first. Match data, permissions, viewport, theme and interaction state on both sides. If one screenshot shows a full list and the other shows an empty state, compare only shared elements and state what remains unknown. Classify regressions separately from inherited defects. A missing baseline leaves attribution open.
+
+For a change to a shared primitive, inspect a consumer outside the edited route. A new button minimum width may improve a form and push the final action off a narrow table. Report both contexts. Keep unresolved automated flags separate from confirmed failures and list which interactions still need assistive technology testing.
+
+For an advisory question, test whether the proposed feature earns its place before polishing it. If a “ready today” counter repeats the visible queue length, remove it in a sketch. Keep it if it communicates an otherwise hidden total across pages. Explain who would miss the information and what decision would change. Give a recommendation without a release verdict when the evidence only supports a design choice.
+
 ## Severity ladder
 
 | Level | Meaning | Examples |
@@ -103,7 +111,7 @@ Suggested widths for web: 320, 360, 390, 768, 1024, 1280, 1440 and the widest la
 
 ## Pre-ship gate
 
-Use this as a binary gate before calling work done. Each row is `Pass`, `Fail` or `N/A` with evidence or reason. Any `Fail` on a floor row makes the verdict `Not ready` or `Ship after fixes`, not `Ship`.
+Use this as a binary gate before calling work done. Each row is `Pass`, `Fail`, `Not verified` or `N/A` with evidence or reason. Unverified critical paths preclude a Ship verdict. Any `Fail` on a floor row makes the verdict `Not ready` or `Ship after fixes`, not `Ship`.
 
 | Gate | Pass condition |
 |---|---|
@@ -226,7 +234,7 @@ Use the project's search tooling. This list is a starting point, not a substitut
 
 When the deliverable is DESIGN.md or the system behind it, review it for:
 
-- **Completeness:** the nine sections are present and not empty placeholders.
+- **Completeness:** the adopted format covers all required roles, without empty placeholders. Use nine sections for a new standalone record.
 - **Consistency:** every token referenced by a component exists; no unused or duplicate roles; type roles match typography; states covered for main components.
 - **Contrast:** each text and UI pair declared with light and dark values and checked; contrast ratios match computed values.
 - **Specificity:** do's and don'ts name this product's rules, not generic advice; signature element described; rejected options recorded.
@@ -234,4 +242,4 @@ When the deliverable is DESIGN.md or the system behind it, review it for:
 - **Implementation match:** rendered UI uses the tokens and rules; if code disagrees, either the code or DESIGN.md is wrong and both need updating together.
 - **No brand leakage:** values and rules belong to this product; references are credited, not copied as assets.
 
-A DESIGN.md that is thorough but unused by the code is documentation debt. Update it with the change or delete the stale part.
+A DESIGN.md that is thorough but unused by the code is documentation debt. In a read-only review identify the stale part. Update it only when implementing an authorised change.

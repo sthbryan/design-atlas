@@ -31,6 +31,7 @@ How sites document components, design systems and style — for human readers an
 - [Babylon.js](../sites/babylonjs.md) — Apache-2.0 WebGL and WebGPU engine from Microsoft, with a playground, node editors, sandbox and inspector for building 3D in the browser.
 - [Base UI](../sites/base-ui.md) — Unstyled, accessible React primitives from the Radix, Floating UI and MUI teams, now shadcn's default.
 - [Carbon Design System](../sites/carbon-design-system.md) — IBM's Apache-2.0 system: about 50 components, 2,775 icons and 1,576 pictograms, llms.txt, and an IBMid-gated MCP.
+- [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
 - [Clerk](../sites/clerk.md) — User management API reference: frontend, backend and platform APIs separated by intended use, with llms.txt published.
 - [Cloudscape Data Visualization](../sites/cloudscape-data-visualization.md) — Amazon's data-vis pattern page: charts for cloud consoles, an open-source system and a full llms.txt.
 - [ColorBox](../sites/colorbox.md) — Palette generator built on OKLCH and OKLAB, checking WCAG contrast as you edit and exporting CSS, Tailwind, Figma tokens or JSON.

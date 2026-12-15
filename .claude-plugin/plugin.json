@@ -1,7 +1,7 @@
 {
   "name": "design-atlas",
   "version": "3.3.0",
-  "description": "Three skills for coding agents: design-atlas studies real designs and exported style files and turns three to five of them into one direction; design-atlas-ui builds and reviews UI from that direction and a DESIGN.md; better-design is a standalone all-in-one design playbook for direction, build, polish and review.",
+  "description": "Three skills for coding agents: design-atlas studies real designs and exported style files and turns three to five of them into one direction; design-atlas-ui builds and reviews UI from that direction and a DESIGN.md; design-atlas-studio is a standalone all-in-one design playbook for direction, build, polish and review.",
   "author": { "name": "Bryan Villafuerte" },
   "homepage": "https://github.com/sthbryan/design-atlas",
   "repository": "https://github.com/sthbryan/design-atlas",

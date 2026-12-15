@@ -1,0 +1,57 @@
+# From a brief to a choice
+
+Use this when the structure, identity or interaction model is still open. Keep sketches disposable. A sketch tests a decision. A production component carries a maintenance cost.
+
+## Frame the question
+
+Write a sentence with a person, moment, decision and consequence. Name the riskiest assumption. Use existing evidence before asking a question. Distinguish a user statement, something observed in the current product and a hypothesis to test.
+
+Example brief: “Modernise the repair desk.” A mechanic returning from lunch needs to find the next useful job before the afternoon pickups. If assignments are fixed, availability outweighs the whole queue. If staff allocate work together, comparison across jobs matters more. Ask which situation is real.
+
+Gather different kinds of inspiration. A paper job ticket can suggest which details stay together. A station departure board can suggest alignment for deadlines. A colleague's current workflow can reveal the need to retain a filter after opening a job. Label analogies as hypotheses. Cite a URL only for a source actually visited. Keep a short note on the useful move and the aspect to reject, such as the departure board's distance-oriented text size.
+
+When inspiration is vague, inventory the things people handle, the terms they use and the constraints that shape their work. Turn one relationship into a layout. A harbour crew needs berth length and the next safe tide window together. A schedule aligned to the tide is more useful than a generic dashboard in maritime colours. If replacing the dashboard with an editorial poster or terminal still leaves that question unanswered, the alternative is another template.
+
+Test a reference on a different object. If a museum programme uses large dates to connect exhibitions across rooms, try that relationship on a workshop reservation with overlapping sessions. Compare whether the date helps people choose. Drop the treatment if it hides capacity or makes adjacent times harder to compare.
+
+## Two sketches, one dataset
+
+Illustrative records only. Both options use the same tasks, missing part and deadlines so the user can compare structure. Treat square brackets as controls.
+
+### A. Pickup order
+
+```text
+Today's pickups                 [All mechanics ▾]
+Time    Job          Readiness       Next action
+14:00   18 · brake   Needs cable     [Check stock]
+14:30   24 · wheel   Ready           [Start job]
+16:00   31 · chain   In progress     [Resume]
+```
+
+Useful for a dispatcher promising times to customers. The first row demands intervention, even though another job can start sooner. At phone width, keep time and job on the first line, status and action on the second. Maintain time order. After stock arrives, update readiness in place and announce the change.
+
+### B. Work that can start
+
+```text
+Next available                         Due 14:30
+24 · Wheel alignment                  [Start job]
+
+In progress        31 · Chain   16:00   [Resume]
+Waiting for parts  18 · Brake   14:00   [Check stock]
+```
+
+Useful for a mechanic picking a job. The prominent action saves scanning, but the earliest deadline risks being missed. Keep blocked work visible above the fold on a phone. If the start request fails, retain job 24, explain the error and allow retry. If someone else took it, refresh availability instead.
+
+**Decision.** For a shared counter, recommend A. Ask whether a late pickup or an idle mechanic costs more. A user can combine A's ordered list with B's explicit readiness, provided the combined result still has one clear ordering rule. Wait for the choice. Do not prebuild both routes.
+
+## When appearance is the question
+
+For a seed catalogue, hold the cultivar, price, sowing window and action fixed. Compare a photograph-led field guide with a planting calendar. The guide helps identify a variety. The calendar makes overlapping planting windows obvious. Show the same cultivar in both. Include a long name, out-of-season state and phone crop. Pair a readable text face with a measured numeric column in the calendar. In the guide, reserve the photograph for identification and keep the name on an opaque ground.
+
+Choose fidelity by uncertainty. A wireframe can settle reading order. A palette needs real text and controls. A gesture needs a short interactive prototype with an equivalent keyboard path. Show the user the output, label anything simulated and avoid sending private work to external services.
+
+## Evaluate before building
+
+Give a realistic task without revealing the answer, such as “A customer arrives at 14:00. Which job needs attention?” Note the first action, wrong turns and recovery. Record only observed behaviour. A designer's walkthrough is a prediction until someone actually tries it. If both options fail, revise the shared assumption before polishing either one.
+
+After selection carry forward the key decision, the rejected tradeoff, reference provenance and the state most likely to break. If the request was exploration only, end with the chosen concept. If implementation was requested, move into the existing project system.

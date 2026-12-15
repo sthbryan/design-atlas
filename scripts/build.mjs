@@ -314,7 +314,7 @@ outputs.set('llms.txt', [
   '- [DESIGN.md](site/DESIGN.md): the visual identity for the atlas website, in the DESIGN.md format the design-atlas-ui skill reads',
   '- [design-atlas skill](skills/design-atlas/SKILL.md): an agent skill that queries this atlas and writes a cited, licence-checked brief',
   '- [design-atlas-ui skill](skills/design-atlas-ui/SKILL.md): an agent skill that builds and reviews UI from a DESIGN.md, using this atlas for references',
-  '- [better-design skill](skills/better-design/SKILL.md): a standalone all-in-one design skill for direction, UX, tokens, build, polish and evidence-based review',
+  '- [design-atlas-studio skill](skills/design-atlas-studio/SKILL.md): a standalone all-in-one design skill for direction, UX, tokens, build, polish and evidence-based review',
   '',
 ].join('\n'));
 

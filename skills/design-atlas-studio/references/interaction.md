@@ -22,6 +22,10 @@ This file covers how controls behave: states, forms, overlays, keyboard, touch a
 
 ## Interactive states
 
+For a tricky state transition, use an existing component preview or isolated local fixture. Trace reachable states from the code and hold each long enough to inspect. For example, delay a save, attempt a second submit, return a conflict, then retry after refreshing the record. Verify the pending label, number of requests, preserved input and final focus. Avoid impossible combinations such as success and rejection for the same request. Keep fixture controls out of production and use an existing sandbox for read-only reviews.
+
+Before adding a variant, write the valid combinations. A repair can be waiting for parts, ready or in progress. Derive the action and label from that single state. Independent flags for ready, blocked and started allow impossible combinations. Compose the existing row, status and action primitives. Keep focus on the updated action if it still exists. If the row leaves the filtered view, place focus on the next logical job or the empty-state heading and announce what changed.
+
 Every interactive control defines the states that apply to it:
 
 | State | What it looks like | Notes |

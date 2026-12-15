@@ -73,6 +73,7 @@ Rules:
 
 - Start at 320px width. Nothing should require horizontal page scrolling at 320px (except deliberate data tables or canvases inside their own scroll container). Test 320, 360, 390, 768, 1024, 1280 and your widest layout.
 - Set breakpoints by content, not by device brands. Common places are 36rem, 48rem, 64rem, 80rem and 96rem. Add a breakpoint only where the layout breaks, and let components use container queries so they respond to their own space.
+- Test the actual switch. For a 640px container query, resize the component’s parent through 639, 640 and 641px with the sidebar open. Try a fresh load at the boundary as well as resizing. A viewport screenshot alone can miss a broken panel.
 - Mobile-first CSS: base styles for the smallest layout, enhance with `min-width` queries. Avoid hiding essential functionality on mobile; restructure it into accessible navigation, tabs or stacked sections.
 - Fluid type and spacing with `clamp()` reduces breakpoint jumps, but test extremes. Do not let body text drop below 15px or headings become giant on ultrawide screens.
 - Stacked layouts must keep the logical reading and DOM order. Do not use `order` to rearrange content visually in a way that breaks keyboard and screen reader order.
@@ -87,6 +88,7 @@ Rules:
 ## Layout stability and performance
 
 - Give images, video, iframes and embeds explicit `width` and `height` or `aspect-ratio` to prevent layout shift. Reserve space for async content, ads, banners and late fonts.
+- Reproduce a suspected jump on a cold load with a slow response. Identify what arrived late and what moved beneath it. An expanded section after a click may be intentional. A delayed banner that moves a button under the pointer needs reserved space. Replay the same sequence after the fix.
 - Below-the-fold images use `loading="lazy"` and `decoding="async"`; critical above-the-fold images use `fetchpriority="high"` and are not lazy-loaded. Preload key fonts; avoid loading large images for hidden breakpoints via `srcset` and `sizes`.
 - Avoid layout reads such as `getBoundingClientRect`, `offsetHeight` or `scrollTop` inside render or resize loops. Batch reads and writes; prefer CSS transforms, grid and sticky over JS positioning.
 - Large lists: virtualise or paginate above roughly 50 to 100 complex rows; use `content-visibility: auto` for long offscreen sections where appropriate. Never render thousands of DOM nodes for a dashboard table.

@@ -20,7 +20,9 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 <!-- atlas:sources:start -->
 - [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md) — +
 - [axe-core](../sites/axe-core.md) — +
+- [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
 - [Pa11y](../sites/pa11y.md) — Open-source CLI and Node library for accessibility scans, with a CI runner and a choice of rule engines.
+- [Playwright CLI](../sites/playwright-cli.md) — Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.
 - [React Aria](../sites/react-aria.md) — Adobe's unstyled React components and hooks with ARIA semantics, focus management, keyboard behaviour and i18n built in.
 - [Vercel Agent Skills](../sites/vercel-agent-skills.md) — Vercel Labs skill collection, including a web design review that checks implemented UI against a broad interface guideline set.
 - [WAVE](../sites/wave.md) — Page accessibility evaluator that overlays errors and alerts on the page, with contrast and structure panels.

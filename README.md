@@ -32,7 +32,7 @@ The agent gets back a shortlist, not a screenshot. Inspiration is the normal cas
 * **Topic hubs.** Curated entry points for inspiration, landing pages, components, motion, icons, colour, dashboards and agent workflows.
 * **Exported styles.** A curated corpus of `DESIGN.md` files with source URLs under `styles/`, indexed by `styles/index.json`. The full catalogue of 1,343 styles is indexed inside the `design-atlas` skill.
 * **Machine-readable indexes.** `llms.txt` and `sites.json` carry the same metadata for filtering, and `query.mjs` filters by topic, licence, agent channel, verdict and freshness.
-* **Three agent skills.** `design-atlas` turns three to five references into one visual direction. `design-atlas-ui` builds and reviews UI from that direction with rendered evidence. `better-design` is a standalone all-in-one design skill covering direction, UX, tokens, build, polish and review.
+* **Three agent skills.** `design-atlas` turns three to five references into one visual direction. `design-atlas-ui` builds and reviews UI from that direction with rendered evidence. `design-atlas-studio` is a standalone all-in-one design skill covering direction, UX, tokens, build, polish and review.
 * **System theme website.** The VitePress site follows the reader's OS light or dark preference automatically, with no switch.
 
 > Atlas pages record what was reviewed. For visual work, inspect a few live examples in a browser before choosing a direction: the live site is the evidence.
@@ -60,15 +60,15 @@ See [AGENTS.md](AGENTS.md) for the full reading workflow.
 Three installable skills in the open Agent Skills format:
 
 - [`design-atlas`](skills/design-atlas/SKILL.md) (3.2.0) studies real designs and exported style files and turns three to five of them into one visual direction: query the index, read hubs, inspect live examples (in a browser or with its headless `shot.mjs` capture, including full-page shots), pull the style files for the shortlist, write a brief with a five-line direction. Licence is a footnote, not a gate.
-- [`design-atlas-ui`](skills/design-atlas-ui/SKILL.md) (0.4.4) builds and reviews UI from that direction: short-form `DESIGN.md` by default, tokens only, rendered evidence.
-- [`better-design`](skills/better-design/SKILL.md) (1.0.0) is a standalone all-in-one design skill: sets a defensible visual direction, applies UX principles, records a nine-section `DESIGN.md`, then builds, polishes or reviews UI with evidence. It works without the atlas or the other skills.
+- [`design-atlas-ui`](skills/design-atlas-ui/SKILL.md) (0.4.4) implements Atlas briefs and checks rendered UI against project tokens. It includes the validator for the strict fifteen-section Atlas `DESIGN.md` format.
+- [`design-atlas-studio`](skills/design-atlas-studio/SKILL.md) (1.0.0) explores UI alternatives, shows mockups and waits for a choice on open briefs. It generates and tests colour roles locally, builds the chosen direction and checks accessibility and performance. It works independently with optional Atlas research.
 
 Install all three with the [skills CLI](https://github.com/vercel-labs/skills) for any compatible agent. Add `--agent <name>` to choose a target, or `--skill <name>` to install one skill:
 
 ```sh
 npx skills add sthbryan/design-atlas
 npx skills add sthbryan/design-atlas --agent codex
-npx skills add sthbryan/design-atlas --skill better-design
+npx skills add sthbryan/design-atlas --skill design-atlas-studio
 ```
 
 Claude Code can also install the atlas as a plugin from its marketplace:

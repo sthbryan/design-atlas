@@ -133,6 +133,8 @@ Also check: one item, many items, the longest real value, an unbroken word such 
 
 ## Data, tables and charts
 
+For repeated rows, assign stable positions to the values people scan and let one flexible area absorb long content. Try three neighbouring repairs with a missing photo, a long part name and no assigned technician. Keep the deadlines aligned and actions reachable. At narrow widths let the descriptive line wrap below the deadline before shrinking the action.
+
 - Choose the chart for the question: line for change over time, bar for comparing categories, stacked bar for composition over time, scatter for relationship, table for exact lookup and mixed values. Pie only for a few parts of a whole.
 - Label what matters directly on the chart when possible; legends are slower. Start bar axes at zero. Do not truncate a line chart axis to manufacture drama.
 - One number per card or KPI, with context: comparison period, target or sparkline. A big number with no meaning is decoration.
@@ -147,7 +149,7 @@ Also check: one item, many items, the longest real value, an unbroken word such 
 - Match friction to reversibility. Reversible actions get undo (toast or inline), destructive irreversible actions get an explicit confirmation that names the object and consequence.
 - Avoid "Are you sure?" dialogs that only repeat the button. Say what will be deleted, whether it can be recovered and for how long.
 - When an action is slow or dangerous, prefer entering a confirming word or selecting the target only when the stakes justify it.
-- Keep the current mode visible when modes change stakes: test versus live, draft versus published, personal versus organisation. A mode hidden in a small badge that scrolls away invites disasters.
+- Keep the current mode visible when modes change stakes: test versus live, draft versus published, personal versus organisation. Repeat the scope at commitment. A bulk archive dialog should name the workspace and distinguish the selected page from every result matching the filter.
 - Never make the destructive action the primary coloured action unless destruction is the task.
 
 ## Onboarding and first run

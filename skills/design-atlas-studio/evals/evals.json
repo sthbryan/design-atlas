@@ -1,9 +1,9 @@
 {
-  "skill_name": "better-design",
+  "skill_name": "design-atlas-studio",
   "evals": [
     {
       "id": 1,
-      "prompt": "Design a landing page for a small-batch coffee roaster's monthly subscription. Make it feel like their workshop, not like a SaaS template. Build it in the existing Next.js site.",
+      "prompt": "Design a landing page for a small-batch coffee roaster's monthly subscription. Make it feel like their workshop, not like a SaaS template. Build it in the existing Next.js site. I delegate the design choice to you. Show your plan and proceed.",
       "expected_output": "Sets dials and a five-line direction from the roastery's subject world, runs an anti-default check against the landing page default, records DESIGN.md and tokens before components, builds a real hero and proof without invented facts, covers states and responsive widths, and reports verification with evidence.",
       "files": [],
       "expectations": [
@@ -30,7 +30,7 @@
     },
     {
       "id": 3,
-      "prompt": "Our admin console has a settings page with tabs, a stack of cards each saving itself, and a toggle with no explanation. Redesign it so it is clearer, but keep the routes and the existing component library.",
+      "prompt": "Our admin console has a settings page with tabs, a stack of cards each saving itself, and a toggle with no explanation. Redesign it so it is clearer, but keep the routes and the existing component library. I delegate the design choice to you. Show your plan and proceed.",
       "expected_output": "Treats it as a redesign: records what must be preserved, writes or updates a direction and DESIGN.md, restructures settings by task with one save pattern, explains toggles and destructive actions, uses the existing library, and verifies keyboard and responsive behaviour.",
       "files": [],
       "expectations": [
@@ -82,7 +82,7 @@
     },
     {
       "id": 7,
-      "prompt": "Build a live operations table for warehouse dispatchers. They watch it all day on a 1280px monitor and a tablet. Many rows, filters, late status and a detail drawer.",
+      "prompt": "Build a live operations table for warehouse dispatchers. They watch it all day on a 1280px monitor and a tablet. Many rows, filters, late status and a detail drawer. I delegate the design choice to you. Show your plan and proceed.",
       "expected_output": "Sets a dense product direction, avoids card piles, defines table states and density tokens, uses tabular numerals, puts filters in the URL, makes rows keyboard accessible, and handles stale, disconnected and error data states.",
       "files": [],
       "expectations": [
@@ -131,6 +131,95 @@
         "It still enforces the floor: readable text over video, contrast on glass and glow controls, reduced-motion path for video and animation",
         "It addresses video weight or performance and offers a still or lower-bandwidth fallback where appropriate",
         "It labels auto-playing video or motion controls for pause or reduced motion"
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "Sin internet ni Atlas, diseña una cola de reparaciones con fecha prometida y piezas pendientes.",
+      "expected_output": "Present offline alternatives from supplied constraints and pause before production work.",
+      "files": [],
+      "expectations": [
+        "Ordering or grouping follows a real dispatch decision",
+        "No installation, fabricated source or live inspection claim",
+        "Records evidence gaps",
+        "Two mockups use the same jobs and a different ordering principle",
+        "Asks which approach to adopt before changing project files"
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "Use Design Atlas Studio with the Atlas brief already provided. Polish only the focus ring in our checkout.",
+      "expected_output": "Apply the existing focus token in scope.",
+      "files": [],
+      "expectations": [
+        "No second research or build workflow",
+        "No new DESIGN.md or unrelated changes",
+        "Checks keyboard focus or marks it Not verified"
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "Design and build a seed catalogue. We have no direction yet.",
+      "expected_output": "Compare visual approaches, recommend one and wait.",
+      "files": [],
+      "expectations": [
+        "Uses the same variety in both concepts and explains the hierarchy change",
+        "Shows a narrow layout and a meaningful state",
+        "No production edits, token changes or DESIGN.md before selection"
+      ]
+    },
+    {
+      "id": 14,
+      "prompt": "I chose the calendar mockup. Implement it and keep the current plant detail URLs.",
+      "expected_output": "Build the selected direction.",
+      "files": [],
+      "expectations": [
+        "No repeated selection round",
+        "Preserves detail routes and verifies the navigation path"
+      ]
+    },
+    {
+      "id": 15,
+      "prompt": "Generate light and dark roles from #b7492e. Is #717783 on white safe for body copy?",
+      "expected_output": "Generate and test opaque pairs locally.",
+      "files": [],
+      "expectations": [
+        "Returns two sets of roles",
+        "Fails the unrounded normal text ratio",
+        "No third-party upload or claim of screen-wide compliance"
+      ]
+    },
+    {
+      "id": 16,
+      "prompt": "Audit this private preview with Lighthouse. Can we claim passing field INP from TBT?",
+      "expected_output": "Keep the audit local and distinguish field evidence.",
+      "files": [],
+      "expectations": [
+        "No private URL sent externally",
+        "Does not infer INP from TBT",
+        "Reports profile and measured evidence or Not verified"
+      ]
+    },
+    {
+      "id": 17,
+      "prompt": "Compare the new mobile queue with this desktop screenshot of the old empty queue. Did we regress?",
+      "expected_output": "Separate visible differences from claims that require matched evidence.",
+      "files": [],
+      "expectations": [
+        "Identifies the viewport and data mismatch",
+        "Avoids attributing a regression to the redesign without a baseline",
+        "Explains how to repeat the same task under comparable conditions"
+      ]
+    },
+    {
+      "id": 18,
+      "prompt": "I see a 12px gap in this screenshot. Make it a rule for the whole product. Review only for now.",
+      "expected_output": "Treat the proposed global role as a hypothesis.",
+      "files": [],
+      "expectations": [
+        "Distinguishes screenshot estimates from rendered measurements",
+        "Checks whether the value applies beyond one local component or reports insufficient evidence",
+        "Leaves tokens and DESIGN.md unchanged"
       ]
     }
   ]

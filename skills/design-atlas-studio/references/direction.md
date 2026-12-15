@@ -32,7 +32,7 @@ A marketing hero inside a dashboard, or campaign copy inside settings, is a surf
 
 ## Dials
 
-Set these three dials from 1 to 10 before choosing defaults. Infer them from the product, audience and brief. The table in `SKILL.md` gives starting ranges; adjust by the specific screen.
+Set these three dials from 1 to 10 before choosing defaults. Infer them from the product, audience and brief. A 1 means minimal expression, sparse content or minimal movement. A 10 means art-directed expression, compact information or extensive movement.
 
 - **Expression:** how far the visual language may depart from convention.
 - **Density:** how much information a screen holds at once.
@@ -44,14 +44,14 @@ When a default from this skill conflicts with a dial, the dial wins and you note
 
 ## The direction record
 
-Write five lines before tokens or code. Keep them in DESIGN.md and the handoff.
+Sketch before committing. Keep the proposed five lines in the preview until the choice is settled. Record adopted decisions in DESIGN.md and the handoff.
 
 ```text
 Audience and job: warehouse supervisors on a tablet, walking the floor, checking which deliveries are late.
 Subject world: the dispatch board and kraft shipping label, with stencil marks, grid paper and a red grease-pencil mark for late.
-Signature element: the late-exception counter drawn as a stamped rectangle that grows sharper as the delay increases.
+Signature element: a time column that pairs each promised arrival with minutes overdue so the supervisor can prioritise exceptions.
 Will not: marketing hero, glass cards, rounded pill buttons, gradient KPI tiles, decorative truck illustrations.
-References: sites/linear.md (quiet chrome), sites/ramps.md (token ramps), live example dispatch interface (observed row density).
+References: supplied dispatch sheet (retain the order of fields, omit the duplicate total). No live examples inspected.
 ```
 
 Rules for the record:
@@ -60,7 +60,7 @@ Rules for the record:
 - **Subject world** is concrete enough to settle an argument. It comes from the product's own materials, language, tools, data or physical setting, not from the category's usual look.
 - **Signature element** is one thing that could only belong to this product. It can be a visual device, an interaction, a layout move or a way of showing data. It does not need to be loud.
 - **Will not** lists specific defaults this direction rejects. "No purple gradient", not "not boring".
-- **References** are two to five sources with what you take and what you leave. Attribute them. A gallery URL is not a site page; name the individual examples you looked at.
+- **References** list available sources with what you take and what you leave. Attribute them. A gallery URL is not a site page; name the individual examples you looked at.
 
 ## Quiet chrome, one bright element
 
@@ -68,7 +68,7 @@ Richness is a budget. Spend it where it carries meaning.
 
 - The chrome (navigation, buttons, surfaces, body copy, forms) stays quiet: tinted neutrals, one accent, controlled type, no glows, no effect stacking.
 - One or two content moments carry the craft: a rendered product object, a real photograph, a strong chart, an illustrated map, a crafted data view, a signature transition, an unusually good empty state.
-- A screen with no rich moment is a wireframe. A screen where everything glows is slop. The target is quiet, deliberate chrome around something worth looking at.
+- A utility screen can be complete with plain controls and well organised data. Use contrast to reveal the next decision.
 - Real material beats decoration: show the product, the place, the data or the work with plausible content. Do not draw fake browser windows or abstract blobs to fill space.
 
 ## The anti-default check
@@ -83,9 +83,9 @@ An agent with no context produces a predictable plan for every surface. This che
    - signature element
    - imagery and iconography
    - motion and interaction
-3. Count the matches. Traits the brief explicitly asked for are fixed and do not count as matches; every other stock trait does. Three or more matches means the plan is the default: revise it.
+3. Count the matches. Exclude brief requirements, established system choices and conventions justified by the task. Three or more matches means the plan is the default: revise it.
 4. Confirm the plan has at least one element that could only belong to this product.
-5. State in one line what changed, then update DESIGN.md and the direction record.
+5. State in one line what changed, then update the direction record for implementation work only.
 
 Matching one axis is normal. Matching two is acceptable when the product genuinely fits the convention and the other axes carry the identity.
 
@@ -126,7 +126,7 @@ Departures are defaults too. Editorial, terminal and Swiss poster are what agent
 
 ## Studying references
 
-References teach moves, not skin. Use two to five, from the Design Atlas when it is installed or direct live sites.
+References teach moves, not skin. Use existing evidence first. Research only unresolved decisions. If offline, record missing examples and work from project content.
 
 1. Look for the specific decision, not the whole page: how the navigation handles depth, how the type scale creates hierarchy, how a table shows selection, how a transition explains where a card went.
 2. Inspect the real site at desktop and phone widths when possible. A gallery card or thumbnail is not current visual evidence. When the sibling `design-atlas` skill is installed and a local Chromium-based browser is present, its `scripts/shot.mjs` captures desktop and phone widths headlessly into a temp folder; otherwise use the host browser tools. Keep screenshots out of the repository.
@@ -137,7 +137,7 @@ References teach moves, not skin. Use two to five, from the Design Atlas when it
 
 ## Offering choices
 
-If the user has no direction and the choice would materially change the design, offer two or three distinct directions. Each gets a name, a one-line idea, one reference, why it fits the product and a tradeoff. Recommend one.
+Show structurally different mockups using comparable content. Explain each tradeoff, recommend one and wait for a choice before production changes unless the user explicitly delegated it. Cite only available evidence.
 
 Do not turn the direction into a questionnaire. If the user already fixed the direction, proceed. If a reasonable choice exists and the task is small, pick one, state it in the record and move on.
 
@@ -160,7 +160,7 @@ When another agent or designer builds from this direction, hand off:
 - surface and dials
 - the five-line direction record
 - DESIGN.md path or token summary
-- references with exact URLs and what to adapt
+- available references with paths or URLs and what to adapt
 - signature element and how it should behave in states and motion
 - constraints, widths, themes and things to preserve
 - open questions and anything not visually verified
