@@ -456,9 +456,13 @@ html[data-plate="parnassus"] .atlas-plate--belvedere {
   color: var(--plate-ink);
 }
 
-/* An engraving's lines in full white read as a negative on the dark page; print them in silver. */
+/* The engraving is a background to the title: printed pale, in grey rather than full ink. */
+.atlas-plate--parnassus {
+  --plate-art: color-mix(in srgb, var(--color-text) 42%, var(--color-bg));
+}
+
 .dark .atlas-plate--parnassus {
-  --plate-art: color-mix(in srgb, var(--color-text) 80%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-text) 48%, var(--color-bg));
 }
 
 .atlas-plate canvas {

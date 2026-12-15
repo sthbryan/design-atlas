@@ -120,8 +120,10 @@ function mountCanvas(canvas) {
     if (subject) {
       // Local contrast: white marble on white paper loses its form, so lift the edges of the
       // features (eyes, curls, folds) before stretching the tones.
+      // Two scales: the fine pass keeps curls and eyelids crisp, the coarse one the larger folds.
+      const fine = blur(raw, w, h, 1);
       const soft = blur(raw, w, h, Math.max(2, Math.round(Math.min(w, h) / 80)));
-      tones = raw.map((v, i) => v + 1.4 * (v - soft[i]));
+      tones = raw.map((v, i) => v + 1.6 * (v - fine[i]) + 0.9 * (fine[i] - soft[i]));
       const inside = tones.filter((_, i) => subject[i] > 0.4).sort();
       if (inside.length > 64) {
         lo = inside[Math.floor(inside.length * 0.04)];
@@ -141,7 +143,7 @@ function mountCanvas(canvas) {
         if (tone === 'lines') value = 1 - lit[i];
         else if (tone === 'shadow') {
           const t = Math.min(1, Math.max(0, (tones[i] - lo) / (hi - lo)));
-          value = smooth(0.12, 0.42, subject[i]) * Math.pow(1 - t, 0.95);
+          value = smooth(0.06, 0.3, subject[i]) * Math.pow(1 - t, 0.95);
         }
         else value = lit[i];
         ink[i] = value * ey * (fl ? smooth(0, fl, u) ** 2 : 1) * (fr ? smooth(0, fr, 1 - u) ** 2 : 1);
