@@ -203,6 +203,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Metropius](../sites/metropius.md) — A dieselpunk noir game site with art-deco spires, vintage transit typography, and transmedia framing.
 - [MicroKit](../sites/microkit.md) — 49 React microinteractions with polished transitions, ready to copy and adapt.
 - [Microsoft Flight Simulator](../sites/microsoft-flight-simulator.md) — A majestic, cinematic launch site with a full-bleed header video, large navigation and a dark, premium tone built around flight.
+- [Molveau Skills](../sites/molveau-skills.md) — Review a generic interface with a source scanner, a direction exercise and separate checks for contrast, motion and copy.
 - [Mondobruto](../sites/mondobruto.md) — A concrete-terrarium art studio site with macro photography of raw concrete invaded by plants.
 - [morphicons](../sites/morphicons.md) — Tiny zero-dependency library that morphs any stroke icon into another using interruptible springs.
 - [Morphrig](../sites/morphrig.md) — Interactive manual on how SVG icon morphing works, with measured browser findings and llms-full.txt.
