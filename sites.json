@@ -1235,6 +1235,36 @@
       ]
     },
     {
+      "slug": "amp",
+      "path": "sites/amp.md",
+      "title": "Amp",
+      "description": "Coding agent site with an opinionated manifesto, a chronological changelog and dark app vignettes built around cloud orbs.",
+      "url": "https://ampcode.com",
+      "type": "website",
+      "formats": "product site · coding agent and cloud orbs · desktop, web, mobile and CLI · docs and llms.txt with raw Markdown",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "Proprietary coding agent and cloud service; no public source repository at review. Hobby is free with your own subscriptions or keys, pay-as-you-go or self-hosted orbs. Individual starts at $20 a month with $20 in credits and 45,000 orb minutes; Teams adds no extra charge; Enterprise is custom. Prices and orb sizes at review.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "t3-code",
+        "factory",
+        "claude-code",
+        "opencode"
+      ]
+    },
+    {
       "slug": "angular-native",
       "path": "sites/angular-native.md",
       "title": "Angular Native",
@@ -1699,6 +1729,37 @@
         "uisfx",
         "spaceui-sounds",
         "snd"
+      ]
+    },
+    {
+      "slug": "antigravity",
+      "path": "sites/antigravity.md",
+      "title": "Google Antigravity",
+      "description": "Google's agent platform site with an oversized headline, a product family for app, IDE, CLI and SDK, and use-case pages.",
+      "url": "https://antigravity.google",
+      "type": "website",
+      "formats": "product site · AI agent platform · desktop app, IDE, extensions, CLI and Python SDK · docs with llms.txt and JSON APIs",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "cli",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Proprietary Google product and service; source is not public at review. Individual is $0 a month with a baseline weekly quota; higher quotas and more models come with Google AI Pro and Ultra plans. Business runs through Google Cloud and Gemini Enterprise Standard or Plus plans from $30 per seat a month at review. Workspace accounts may need a personal account or a Cloud project. Confirm regional terms and data use.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "t3-code",
+        "claude-code",
+        "codex",
+        "opencode"
       ]
     },
     {
@@ -2270,6 +2331,39 @@
         "componentry",
         "godly",
         "shadcn-ui"
+      ]
+    },
+    {
+      "slug": "athas",
+      "path": "sites/athas.md",
+      "title": "Athas",
+      "description": "Free open-source workspace for coding agents, with a sky-blue product-led site and a picker for agents and sandboxes.",
+      "url": "https://athas.dev",
+      "type": "website",
+      "formats": "product site · AI coding workspace · terminal, editor and Git · docs with llms.txt and llms-full.txt",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "The editor and code are AGPL-3.0 and allow commercial use; the site lists free, Pro and Team plans at review. Pro is $20 a month with $20 of included AI credit and Team is $40 a seat a month with a two-seat minimum; hosted model API use is billed at list price plus 10% on every plan. Hosted services and brand are proprietary; the free editor works without an account.",
+      "licence_class": "mixed",
+      "licences": {
+        "code": "open-source-copyleft"
+      },
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "t3-code",
+        "zed",
+        "claude-code",
+        "opencode"
       ]
     },
     {
@@ -4669,6 +4763,36 @@
       ]
     },
     {
+      "slug": "claude-code",
+      "path": "sites/claude-code.md",
+      "title": "Claude Code",
+      "description": "Anthropic's coding agent page, using a warm cream canvas, oversized serif title and a sidebar UI mockup.",
+      "url": "https://claude.com/product/claude-code",
+      "type": "website",
+      "formats": "product site · AI coding agent for terminal, IDE, desktop and web · docs with llms.txt and llms-full.txt · MCP support",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "cli"
+      ],
+      "pricing": "paid",
+      "licence": "Proprietary Anthropic product and service; no public source repository at review. Included with paid Claude plans: Pro from $17 a month billed annually or $20 monthly, and Team from $20 a seat a month annually or $25 monthly, with usage limits. The Free plan does not include Claude Code at review. API use bills at standard token rates. Confirm limits and regional availability.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "codex",
+        "cursor",
+        "t3-code",
+        "visual-studio-code"
+      ]
+    },
+    {
       "slug": "clerk",
       "path": "sites/clerk.md",
       "title": "Clerk",
@@ -4692,6 +4816,39 @@
       "related": [
         "supabase",
         "linear"
+      ]
+    },
+    {
+      "slug": "cline",
+      "path": "sites/cline.md",
+      "title": "Cline",
+      "description": "Open-source coding agent site that frames its name in braces and splits desktop, IDE and CLI routes into colour cards.",
+      "url": "https://cline.bot",
+      "type": "website",
+      "formats": "product site · coding agent for desktop, IDE, CLI and SDK · MCP marketplace · docs with llms.txt",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "The agent is open source under Apache-2.0 at review (github.com/cline/cline, about 72,000 stars). Free for individual developers with no seat fees; model inference bills at usage rates or with your own key, and Enterprise is custom. Hosted and enterprise services have separate terms; site content and brand are look-only.",
+      "licence_class": "mixed",
+      "licences": {
+        "code": "open-source-permissive"
+      },
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "opencode",
+        "claude-code",
+        "visual-studio-code",
+        "t3-code"
       ]
     },
     {
@@ -4820,6 +4977,39 @@
       "related": [
         "flourish",
         "uiuno"
+      ]
+    },
+    {
+      "slug": "codex",
+      "path": "sites/codex.md",
+      "title": "Codex",
+      "description": "OpenAI's coding agent product page, pairing a text-led tour with plan cards and Markdown docs for agents.",
+      "url": "https://openai.com/codex/",
+      "type": "website",
+      "formats": "product site · AI coding agent for desktop, CLI, IDE, web and iOS · docs with llms.txt and Markdown pages · Apache-2.0 CLI source",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "Proprietary OpenAI product and hosted service; source is not public except the Apache-2.0 CLI repository at github.com/openai/codex. Codex comes with ChatGPT plans, with limited Free and Go access in the desktop app at review and fuller access from Plus up. Pricing lists Plus at $20 a month, Pro from $100, and Business from $20 per user a month billed annually for two or more seats. Credits and API keys bill separately. Site and brand are look-only.",
+      "licence_class": "mixed",
+      "licences": {
+        "code": "open-source-permissive"
+      },
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "claude-code",
+        "cursor",
+        "t3-code",
+        "visual-studio-code"
       ]
     },
     {
@@ -8458,6 +8648,37 @@
       ]
     },
     {
+      "slug": "factory",
+      "path": "sites/factory.md",
+      "title": "Factory",
+      "description": "Enterprise AI coding agent site with a stark white brutalist hero, monospace subline and terminal download command.",
+      "url": "https://factory.com",
+      "type": "website",
+      "formats": "product site · agent-native software platform · Droid CLI, desktop and web apps · API and docs with llms.txt and OpenAPI",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "cli",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Proprietary Factory platform and hosted service. Free is $0 with bring-your-own inference; Pro is $20, Plus $100 and Max $200 a month; Teams is $60 a month plus $40 a month per person for up to 10 seats; Business and Enterprise are custom. Customers retain their data and outputs, while Factory gets a licence to use codebases and accounts and may use aggregated de-identified data for improvement and marketing. Terms at review.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "amp",
+        "t3-code",
+        "claude-code",
+        "codex"
+      ]
+    },
+    {
       "slug": "fancy-components",
       "path": "sites/fancy-components.md",
       "title": "Fancy Components",
@@ -10025,6 +10246,32 @@
       "related": [
         "gumroad",
         "framer"
+      ]
+    },
+    {
+      "slug": "ghostty",
+      "path": "sites/ghostty.md",
+      "title": "Ghostty",
+      "description": "Terminal emulator homepage that puts one large ASCII ghost inside a minimal window frame on a near-black canvas.",
+      "url": "https://ghostty.org",
+      "type": "website",
+      "formats": "product site · terminal emulator · downloads and docs",
+      "topics": [
+        "landing-pages",
+        "documentation",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free and open source under MIT; the app repository is github.com/ghostty-org/ghostty and the website has a separate repository at review. No paid tier; brand and site content are look-only.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "warp",
+        "zed",
+        "visual-studio-code"
       ]
     },
     {
@@ -18519,6 +18766,39 @@
       ]
     },
     {
+      "slug": "opencode",
+      "path": "sites/opencode.md",
+      "title": "OpenCode",
+      "description": "Open-source coding agent with a stark white, monospaced landing page and black product cards for desktop, terminal, mobile and SDK.",
+      "url": "https://opencode.ai",
+      "type": "website",
+      "formats": "product site · open-source coding agent · desktop, terminal, mobile and SDK · docs with llms.txt and Markdown pages · CLI",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "Code is MIT; hosted services such as OpenCode Go and Console, plus site content, are proprietary under terms updated 25 November 2026. Open-source use with your own keys is free; Go plans start at $10 a month and Go Plus at $40 a month at review, with free models also listed. The terms say content from unpaid accounts may be used to improve services; check them before use.",
+      "licence_class": "mixed",
+      "licences": {
+        "code": "open-source-permissive"
+      },
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "cline",
+        "t3-code",
+        "claude-code",
+        "codex"
+      ]
+    },
+    {
       "slug": "openmotion",
       "path": "sites/openmotion.md",
       "title": "OpenMotion",
@@ -25034,6 +25314,38 @@
       ]
     },
     {
+      "slug": "t3-code",
+      "path": "sites/t3-code.md",
+      "title": "T3 Code",
+      "description": "Open-source control plane for coding agents, shown on a dark grid hero with floating provider icons and agent-ready docs.",
+      "url": "https://t3.codes",
+      "type": "website",
+      "formats": "product site · open-source agent control plane · desktop, web and mobile apps · docs with llms.txt, Markdown pages and JSON API",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "cli",
+        "skill",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "MIT for the source, with the name, logo and trademarks excluded. The product is free and works with your own agent subscription; T3 Connect remote access was free for up to three hosts at review. Site copy and brand assets are look-only.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "athas",
+        "claude-code",
+        "codex",
+        "opencode"
+      ]
+    },
+    {
       "slug": "tabbied",
       "path": "sites/tabbied.md",
       "title": "Tabbied",
@@ -28210,6 +28522,39 @@
       ]
     },
     {
+      "slug": "visual-studio-code",
+      "path": "sites/visual-studio-code.md",
+      "title": "Visual Studio Code",
+      "description": "Microsoft's code editor site, leading with agent orchestration, dark editor mockups and a live open-source feed.",
+      "url": "https://code.visualstudio.com",
+      "type": "website",
+      "formats": "product site · code editor and agent host · extensions marketplace · docs with llms.txt and Markdown docs",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "Editor binaries are free under Microsoft Software License Terms; source at github.com/microsoft/vscode is MIT. Extensions and the Marketplace have their own terms. GitHub Copilot features need a Copilot plan or another provider through BYOK at review; Copilot Free adds a monthly allowance. Microsoft collects telemetry unless most of it is switched off.",
+      "licence_class": "mixed",
+      "licences": {
+        "code": "open-source-permissive"
+      },
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "cursor",
+        "zed",
+        "claude-code",
+        "codex"
+      ]
+    },
+    {
       "slug": "vividsites",
       "path": "sites/vividsites.md",
       "title": "VividSites",
@@ -28998,6 +29343,39 @@
         "basement-studio",
         "brutalist-websites",
         "curated-design"
+      ]
+    },
+    {
+      "slug": "zed",
+      "path": "sites/zed.md",
+      "title": "Zed",
+      "description": "Rust code editor site with a blueprint grid, oversized serif headline and paired mockups for Zed and Delta.",
+      "url": "https://zed.dev",
+      "type": "website",
+      "formats": "product site · code editor and agent panel · Delta code forge · docs with llms.txt · CLI",
+      "topics": [
+        "ai-interfaces",
+        "landing-pages",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "The core editor source mixes GPL-3.0 and Apache-2.0 licences; hosted AI services and paid plans are proprietary. Personal is free forever with your own API keys or external agents. Pro is $10 a month with $5 of included tokens and usage beyond that; Business is $30 per seat a month. Prices at review.",
+      "licence_class": "mixed",
+      "licences": {
+        "code": "open-source-copyleft"
+      },
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "visual-studio-code",
+        "cursor",
+        "athas",
+        "t3-code"
       ]
     },
     {

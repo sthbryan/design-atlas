@@ -30,12 +30,14 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Aditya Logs](../sites/adityalogs.md) — Monospace portfolio with inline emphasis, an activity sidebar and a compact, terminal-like visual language.
 - [Alicia Mersy](../sites/alicia-mersy.md) — A personal brutalist site with a raw, experimental layout and bold typography.
 - [Alpine Bio](../sites/alpine-bio.md) — Biotech brand landing page by Resn with ingredient macro imagery, oversized sans type and floating navigation.
+- [Amp](../sites/amp.md) — Coding agent site with an opinionated manifesto, a chronological changelog and dark app vignettes built around cloud orbs.
 - [antislop-ui](../sites/antislop-ui.md) — Purpose-gated UI rules, honesty gates and an evidence-backed Delivery Gate, including dashboard tells.
 - [Anzal Abidi](../sites/anzal-abidi.md) — A personal portfolio that frames a professional story with classical paintings, editorial type and a chaptered timeline.
 - [Apex Legends](../sites/apex-legends.md) — A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
 - [apmix.ai](../sites/apmix.md) — An AI API landing page that pairs a geometric mesh with side-by-side terminal sessions and a usage dashboard.
 - [Armin Unruh](../sites/armin-unruh.md) — An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
 - [Astra Nova](../sites/astranova.md) — A sci-fi game ecosystem site with portal-entry interaction and layered lore panels over Unreal-style key art.
+- [Athas](../sites/athas.md) — Free open-source workspace for coding agents, with a sky-blue product-led site and a picker for agents and sandboxes.
 - [Athrix](../sites/athrix.md) — Developer portfolio with an editorial serif headline, dotted page grid and pale botanical accents.
 - [Atomic Heart](../sites/atomic-heart.md) — Mundfish's atompunk game site with retro space-program chrome, red graphics, and badge emblem iconography.
 - [Atomic Tessellator](../sites/atomic-tessellator.md) — Critical-minerals landing page with a charcoal canvas, measured serif headline and a dynamic scientific point-and-line visualization.
@@ -66,7 +68,10 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Cerebrium](../sites/cerebrium.md) — An AI infrastructure site with a polished, technical design and an Awwwards Site of the Day award.
 - [Charm](../sites/charm.md) — Purple, playful developer-tools homepage that turns a family of terminal UI libraries into a cohesive visual brand.
 - [Chrissie Abbott](../sites/chrissie-abbott.md) — A brutalist gallery site with bold colour, collage-like composition and a playful, raw feel.
+- [Claude Code](../sites/claude-code.md) — Anthropic's coding agent page, using a warm cream canvas, oversized serif title and a sidebar UI mockup.
+- [Cline](../sites/cline.md) — Open-source coding agent site that frames its name in braces and splits desktop, IDE and CLI routes into colour cards.
 - [Code and Chill](../sites/code-and-chill.md) — Animated UI components and website templates in plain HTML, CSS and JS, with a licence for client work.
+- [Codex](../sites/codex.md) — OpenAI's coding agent product page, pairing a text-led tour with plan cards and Markdown docs for agents.
 - [Compresto](../sites/compresto.md) — A media-compression product page with clear before-and-after demos and measured output changes for each format.
 - [Conduit](../sites/conduit.md) — Hospitality AI site that pairs a restrained serif hero with a live-looking omnichannel inbox and an escalation workflow.
 - [Control](../sites/control.md) — A site that uses neo-brutalism with a control-panel aesthetic and bold, technical styling.
@@ -100,6 +105,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Elden Ring](../sites/elden-ring.md) — A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.
 - [Eldora UI](../sites/eldora-ui.md) — MIT animated landing-page components, text effects, device mockups and blocks, installed via the @eldoraui shadcn namespace, with llms.txt.
 - [Everlatern Academy](../sites/everlatern.md) — A fictional university site split into Light, Green and Dark Academia quarters with chapter structure.
+- [Factory](../sites/factory.md) — Enterprise AI coding agent site with a stark white brutalist hero, monospace subline and terminal download command.
 - [Fantastical](../sites/fantastical.md) — Calendar app whose page stacks natural-language input, calendar sets and platform bands under press quotes from named reviewers.
 - [Feastables](../sites/feastables.md) — MrBeast's snack brand uses neo-brutalism with bold chunky buttons and sticker-like graphics for a high-energy, tactile feel.
 - [FigChallenge](../sites/figchallenge.md) — A community platform that uses neo-brutalism with raw UI elements, colour blocking and playful typography.
@@ -120,6 +126,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Fuser](../sites/fuser.md) — A polished recipe page explains an image workflow with a connected input, recipe and output diagram.
 - [Gallereee](../sites/gallereee.md) — A portfolio gallery filterable by visual style, with individual records that link to the published sites.
 - [GetLayers](../sites/getlayers.md) — Paid library of WebGL scenes, gradients and cinematic templates, each copied as one prompt; MCP needs the top tier.
+- [Ghostty](../sites/ghostty.md) — Terminal emulator homepage that puts one large ASCII ghost inside a minimal window frame on a near-black canvas.
 - [Gil Huybrecht](../sites/gil-huybrecht.md) — Art director portfolio using a black canvas, dense project thumbnails and a compact service and recognition index.
 - [Glow UI](../sites/glowui.md) — Figma UI kit and design system for SaaS and web apps: 6,500 components and variants, 40 templates, dark mode and a wireframe mode.
 - [GOATED UI](../sites/goated-ui.md) — Free gallery of live websites and Open Graph cards, with category pages and detail records linking to original sites.
@@ -129,6 +136,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Good UI](../sites/good-ui.md) — 141 conversion patterns backed by 642 shared A/B tests; the effect sizes are paywalled.
 - [GoodCart](../sites/goodcart.md) — E-commerce gallery of real desktop and mobile home, collection and product pages, filterable by industry, style and UX pattern.
 - [Goodest](../sites/goodest.md) — Curated design inspiration gallery with 1,097 items across apps, websites, motion, 3D, logos and more.
+- [Google Antigravity](../sites/antigravity.md) — Google's agent platform site with an oversized headline, a product family for app, IDE, CLI and SDK, and use-case pages.
 - [Google Pixel design story](../sites/google-pixel-design-story.md) — A current Google Store story showing Pixel product photography, materials and editorial layout across the Pixel 11 range.
 - [Grimdark Magazine](../sites/grimdarkmagazine.md) — A dark SFF magazine with issue storefront and review-driven editorial on a black surface.
 - [GT Maru](../sites/gt-maru.md) — A neo-brutalist site that uses animation clearly and meaningfully, with bold type and thick borders.
@@ -204,6 +212,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Notesnook](../sites/notesnook.md) — Note app page that argues privacy by building fake note cards, a publish dialog and a clipper, each labelled with its encrypted state.
 - [on.design](../sites/on-design.md) — Design community gallery and feed with debuts, collections, jobs and a hire page for designers.
 - [One Switch](../sites/oneswitch.md) — Mac utility that puts hide-desktop, dark mode, keep-awake, screen saver and AirPods toggles on one panel, sold with a lifetime licence.
+- [OpenCode](../sites/opencode.md) — Open-source coding agent with a stark white, monospaced landing page and black product cards for desktop, terminal, mobile and SDK.
 - [OpnForm](../sites/opnform.md) — Open-source form builder with conversational and classic layouts, unlimited responses on the free plan, and a Docker route to self-hosting.
 - [Ossium](../sites/ossium.md) — Dark developer platform with a centered discovery hero, feature previews and a dashboard route for finding open-source contribution work.
 - [Oversight Supply](../sites/oversight-supply.md) — Paid library of Webflow and Framer templates plus standalone creative sections, with previews and prompt-based project handoff.
@@ -271,6 +280,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Supermassive Games](../sites/supermassive-games.md) — Game studio site built around cinematic title art, with a poster catalogue and dedicated pages for its narrative games.
 - [Synaptrix Labs](../sites/synaptrix-labs.md) — Neural-interface research site with neural signal artwork, a centered serif headline and a four-part platform carousel.
 - [Syntax UI (stale)](../sites/syntax-ui.md) — MIT copy-paste Tailwind and Framer Motion buttons, loaders, blocks and effects; mostly dormant, with some docs pages erroring at review.
+- [T3 Code](../sites/t3-code.md) — Open-source control plane for coding agents, shown on a dark grid hero with floating provider icons and agent-ready docs.
 - [Tailark](../sites/tailark.md) — shadcn registry of marketing blocks, full pages and illustrations; free MIT kits plus a paid Quartz kit, in Base UI and Radix builds.
 - [Tails Noir](../sites/tails-noir.md) — A post-noir detective game site set in dystopian Vancouver with a raccoon private eye.
 - [TakayuStudio](../sites/takayu-studio.md) — Game UI designer's studio site connecting a motion portfolio, game UI references, browser tools and a structured course path.
@@ -312,6 +322,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Venust Backgrounds](../sites/venust-backgrounds.md) — CC0 AI hero backgrounds sorted by page slot, each with its prompt; llms.txt and Markdown for agents.
 - [VibeUI](../sites/vibeui.md) — 92 copyable layout-only prompts in 15 section types, each paired with a style screenshot.
 - [Visme](../sites/visme.md) — Design tool whose page is a row of eight output types, each with its own preview and one call to action, above named case studies.
+- [Visual Studio Code](../sites/visual-studio-code.md) — Microsoft's code editor site, leading with agent orchestration, dark editor mockups and a live open-source feed.
 - [VividSites](../sites/vividsites.md) — A prompt library of cinematic website examples, with filters, free previews, source videos and an MCP search route.
 - [Vucko](../sites/vucko.md) — A motion identity studio portfolio with vivid brand case studies and a modular, clock-and-project rail.
 - [Warhammer 40,000](../sites/warhammer.md) — Games Workshop's grimdark hub with cinematic key art, faction taxonomies, and lore-first copy.
@@ -329,6 +340,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Yaak](../sites/yaak.md) — API client page with a light and dark toggle in the hero preview, numbered capability lines and a versioned changelog used as proof.
 - [Yalqen](../sites/yalqen.md) — A macOS developer-browser site with sky-blue editorial type and interactive demonstrations of its keyboard-first interface.
 - [YouTube Rewind](../sites/youtube-rewind.md) — A mosaic grid of memories with neo-brutalist styling, letting users explore the past through a collection of clips.
+- [Zed](../sites/zed.md) — Rust code editor site with a blueprint grid, oversized serif headline and paired mockups for Zed and Delta.
 - [Zero Project Backrooms](../sites/zero-project.md) — A three.js liminal-space walkthrough with procedural world generation and ambient sound.
 <!-- atlas:sources:end -->
 
