@@ -13,6 +13,7 @@ Colour is a role system, not a palette of pretty hex values. Define what each co
 - [Data colour](#data-colour)
 - [Surfaces, elevation and gradients](#surfaces-elevation-and-gradients)
 - [Accessibility details](#accessibility-details)
+- [Perceptual checks](#perceptual-checks)
 - [Checklist](#checklist)
 
 ## Roles before values
@@ -121,6 +122,13 @@ WCAG 2.2 AA is the floor:
 - Use `prefers-contrast: more` if supported to strengthen borders and text; at minimum do not break when the OS increases contrast.
 - Error states must not rely on red outlines alone; include text and icon, and associate messages with fields via `aria-describedby` and `aria-invalid`.
 - Colour tokens should never be the only difference between "clickable" and "static" elements.
+
+## Perceptual checks
+
+- **Gamut.** When an OKLCH colour falls outside sRGB or P3, reduce chroma and keep lightness and hue. CSS maps `oklch()` this way for you; a hand-written conversion to hex often clips each channel and shifts the hue, so convert with a library that gamut-maps.
+- **Ramps.** Build a shade ramp from its middle step first, then the two ends, then fill between. A good ramp has even perceptual steps between neighbours, in colour and in greyscale.
+- **Derive, do not hard-code.** Record how roles are produced (text is the best-contrast option on its surface, hover is the accent mixed toward the text colour with `color-mix()`, ramp roles are pinned by step) so regenerating the palette keeps every mapping.
+- **APCA as a second opinion.** WCAG 2 ratios remain the compliance answer. APCA predicts readability better in two known places: it rates light text on dark grounds lower than WCAG 2 does, and white text on saturated mid-tones such as orange higher. Useful starting floors are Lc 90 preferred and 75 minimum for body text, 60 for other content text, 45 for large headings, and 30 for placeholder and disabled text. When the two disagree, meet WCAG 2 and treat the APCA result as a reason to adjust weight, size or tone. The APCA constants carry their own licence, so do not copy its implementation into a project.
 
 ## Checklist
 

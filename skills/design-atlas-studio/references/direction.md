@@ -6,6 +6,7 @@ Direction is the set of choices that makes a screen belong to this product inste
 
 - [Surfaces](#surfaces)
 - [Dials](#dials)
+- [Before picking colours and theme](#before-picking-colours-and-theme)
 - [The direction record](#the-direction-record)
 - [Quiet chrome, one bright element](#quiet-chrome-one-bright-element)
 - [The anti-default check](#the-anti-default-check)
@@ -41,6 +42,15 @@ Set these three dials from 1 to 10 before choosing defaults. Infer them from the
 Write them down: "Expression 4, Density 8, Motion 2." They settle later arguments: a dense operations console does not get soft pastel gradients and staggered hero cards; an art-directed launch page does not get generic dashboard tables.
 
 When a default from this skill conflicts with a dial, the dial wins and you note the reason in one line. Example: a luxury editorial site at Expression 8 may use a serif display face and generous whitespace, while a finance dashboard at Expression 3 uses one sans family and dense rows.
+
+## Before picking colours and theme
+
+- **Colour strategy first.** Decide how much of the surface colour may own: restrained (neutrals plus one accent on actions and state), committed (one hue covers roughly a third to a half of the surface), full (three or four hues with distinct roles) or drenched (colour is the ground). Pick values only after the strategy.
+- **Light or dark from the scene.** Write one sentence about where and when the product is used ("a dispatcher's counter under daylight, glanced at between customers"). Derive the theme from that sentence, never from the category.
+- **Working screens stay working screens.** For a dashboard or tool, the concept may set type, palette, density and one signature move. Do not dress the screen as the object that inspired it: no function-key bars, instrument bezels, ledger rules or terminal chrome unless the product is that thing.
+- **Empty character words do not count as direction.** Clean, modern, sleek, minimal and premium describe every stock template. Replace each with the decision it hides: which weight, which spacing, which material.
+- **Avoid repeating yourself.** Check the log of directions used in earlier work (see [taste](taste.md)). If the same palette, pairing or hero structure keeps appearing, pick again. A similar prompt should not yield the same plan.
+- **Show the plan concretely.** A pitch names four to six hex values with roles, the type roles with sizes, an ASCII wireframe of the first viewport and the one alignment rule that holds the page together.
 
 ## The direction record
 

@@ -3,7 +3,7 @@ name: design-atlas
 description: Studies real designs and exported DESIGN.md styles in the Design Atlas and turns three to five of them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use. Return research to the active builder, design-atlas-studio or design-atlas-ui.
 license: MIT
 metadata:
-  version: "3.2.0"
+  version: "3.3.0"
 ---
 
 # Design Atlas
@@ -144,7 +144,7 @@ node "$SKILL_DIR/scripts/shot.mjs" https://example.com --full
 node "$SKILL_DIR/scripts/shot.mjs" https://example.com --wait-for "main h1" --wait 3000
 ```
 
-`shot.mjs` detects Chrome, Chromium, Edge or Brave in standard locations plus Playwright and Puppeteer browser caches, refuses local and private hosts, and prints JSON with the PNG paths. By default the files go to the OS temp folder, outside the repository. Pass `--browser PATH` or set `CHROME_PATH` when detection misses your browser; `--help` lists the options. After the load event it waits for network requests to go quiet, for web fonts, for an optional `--wait-for` selector and then for `--wait` milliseconds of real time. Use `--full` for the whole scrollable page (capped at 20000 px tall), or `--height` and `--both` for another viewport size or the phone layout. `--full`, `--wait-for` and the network wait need Node.js 22 or newer; older Node falls back to a viewport capture with virtual time. If no browser is found or the capture fails, use the host's browser tools instead and say which method you used. Read the PNG before describing the page.
+`shot.mjs` detects Chrome, Chromium, Edge or Brave in standard locations plus Playwright and Puppeteer browser caches, refuses local and private hosts, and prints JSON with the PNG paths. By default the files go to the OS temp folder, outside the repository. Pass `--browser PATH` or set `CHROME_PATH` when detection misses your browser; `--help` lists the options. After the load event it waits for network requests to go quiet, for web fonts, for an optional `--wait-for` selector and then for `--wait` milliseconds of real time. Use `--full` for the whole scrollable page (capped at 20000 px tall), or `--height` and `--both` for another viewport size or the phone layout. `--widths 320,390,768,1280` captures several viewports in one run, `--theme dark` and `--reduced-motion` emulate those preferences, and `--local` also accepts `localhost`, `127.0.0.1` and `file://` so the same helper can check a preview of the user's own work without opening a browser window. Each capture reports `overflow_x` when the page scrolls sideways. `--full`, `--wait-for` and the network wait need Node.js 22 or newer; older Node falls back to a viewport capture with virtual time. If no browser is found or the capture fails, use the host's browser tools instead and say which method you used. Read the PNG before describing the page.
 
 If the capture shows a loader or an empty shell, wait for a selector with `--wait-for`, raise `--wait`, or use `--full`, then capture again before judging. Look at desktop and narrow widths when the host supports it.
 

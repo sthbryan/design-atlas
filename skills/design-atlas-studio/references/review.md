@@ -11,6 +11,9 @@ A review is evidence-based and read-only until the user asks for fixes. A build 
 - [Verification matrix](#verification-matrix)
 - [Pre-ship gate](#pre-ship-gate)
 - [Fix passes for slop or redesign](#fix-passes-for-slop-or-redesign)
+- [Diagnose vague feedback](#diagnose-vague-feedback)
+- [Score the plan before building](#score-the-plan-before-building)
+- [Weigh the evidence](#weigh-the-evidence)
 - [Report template](#report-template)
 - [Fast code patterns to search](#fast-code-patterns-to-search)
 - [When you cannot render](#when-you-cannot-render)
@@ -133,6 +136,18 @@ Use this as a binary gate before calling work done. Each row is `Pass`, `Fail`, 
 | System | DESIGN.md and tokens updated and match implementation; nothing hard-coded outside tokens |
 | Restraint | No unrequested sections, options, sounds, badges or abstractions; no debug or scratch files in diff |
 
+### Finish pass
+
+Run these before the verdict on new screens and redesigns:
+
+- **Fresh eyes.** When the host supports subagents, give a reviewer the brief, the direction and the screenshots, without the build conversation, and ask what it would change first.
+- **Captures you looked at.** Settle entrance motion (`--reduced-motion` in `scripts/shot.mjs`) before capturing, then open each PNG and confirm it is not blank, half-loaded or the wrong section. Include the width the user actually works at.
+- **Every reachable state.** Open, closed, hover, focus, error, empty and overlong content, with the worst-case fixture from [stress testing](stress-test.md).
+- **Memory test.** Describe the first viewport as someone would an hour later. If the description is only a mood ("clean, modern"), the screen has no idea yet.
+- **Personas.** Walk the main flow as an impatient expert, a first-time visitor, a keyboard or screen-reader user, someone on a phone with one hand, and someone trying to break it.
+- **Remove one thing.** Take out the least useful decorative element before shipping.
+- **Stop rule.** Cap fix rounds at about three and stop when a round changes nothing. Record a waived check and its reason instead of working around it.
+
 ## Fix passes for slop or redesign
 
 When a screen looks generated and needs a rewrite, do not edit pixels randomly. Work in passes across the whole screen, in this order:
@@ -147,6 +162,25 @@ When a screen looks generated and needs a rewrite, do not edit pixels randomly. 
 8. **Motion and detail.** Reduce or rebuild animation with the motion tokens, press feedback and reduced-motion path. Finish optical alignment and icon consistency.
 
 If most lines will change, plan all passes first and write the new version once, ensuring every pass is applied. Do not mix a polish pass into a structural rewrite. When the screen is already designed and only has a few tells, apply only the relevant passes and list bigger suggestions in the report instead of changing them unasked.
+
+## Diagnose vague feedback
+
+| Complaint | Usual cause | First fix |
+|---|---|---|
+| "Feels cheap" or "busy" | Too many elements compete at the same weight | Quiet the competitors before making the primary louder |
+| "Looks generic" | Default structure, palette and type on every axis | Re-run the anti-default check; find one product-specific move |
+| "Hard to scan" | No shared baseline or column; labels and values mixed | Align comparable values; group by proximity |
+| "Flat" or "lifeless" | Everything on one surface, no hierarchy in type | Add one elevation step or a clear size jump, not decoration |
+| "Too much" | Several bright moments | Keep one signature element; return the rest to chrome |
+| "Something is off" | Spacing off-scale, mismatched radii, mixed icon styles | Snap to the scale, make corners concentric, use one icon set |
+
+## Score the plan before building
+
+For new screens, score the written plan from 1 to 5 on argument (does it answer the task), hierarchy, specificity to this product, restraint, execution risk and variety against recent work. Revise anything under 3 before writing production code. When a reflex rule from [tells](tells.md) is overridden on purpose, record the rule, the reason and the evidence that the exception serves the task. Floor rules (accessibility, honesty, working controls) are never waived.
+
+## Weigh the evidence
+
+When guidance conflicts, prefer it in this order: published standards such as WCAG; platform guidelines and large published studies (Apple HIG, Material, GOV.UK, Baymard); practitioner research and established design systems; then taste. Label advice with no source as judgment. Five participants find most usability problems in a flow; a claim about rates or preferences needs a larger sample.
 
 ## Report template
 
@@ -206,7 +240,7 @@ Use the project's search tooling. This list is a starting point, not a substitut
 | `transition:\s*all` or `transition-all` | Unintended animations and layout work |
 | `scale(0)` or `scale(0.0` in entrance | Elements appearing from nothing |
 | `ease-in\b` on UI transitions | Slow start feels sluggish |
-| `\b100vh\b` on mobile full-height sections | Browser chrome overlap; use `dvh`/`svh` |
+| `\b100vh\b` on mobile full-height sections | Browser chrome overlap; use `svh` for sections, `dvh` for app shells |
 | `href="#"`, empty `onClick`, `TODO` handlers | Dead controls |
 | `user-scalable=no` or `maximum-scale=1` | Blocks zoom |
 | `placeholder=` without a label nearby | Placeholder-only fields |

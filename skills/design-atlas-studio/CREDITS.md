@@ -60,6 +60,31 @@ These decisions document where the sources agree and where we chose a narrower r
 | Compose existing controls and preserve focus across changes | [shadcn](https://github.com/shadcn-ui/ui/tree/HEAD/skills/shadcn), [Vercel composition patterns and web-design-guidelines](https://github.com/vercel-labs/agent-skills) and [FasalZein laws-of-ux](https://github.com/FasalZein/design-skills/tree/HEAD/laws-of-ux). Keep implementation advice framework independent. |
 | Give feedback in place and keep frequent actions fast | [Emil Kowalski](https://github.com/emilkowalski/skills), [finesse](https://github.com/arjunlohan/finesse), [Raphael Salaja’s restraint](https://github.com/raphaelsalaja/skills) and [Jakub Krehel’s better-ui](https://github.com/jakubkrehel/skills). Use a single visible result for routine changes. |
 
+## Second research pass, 2026-12-15
+
+Version 1.1.0 added worst-case data and layout-shift testing, a phone baseline, interactive variants, plan scoring, a finish pass, taste capture, perceptual colour checks, validation timing and more slop tells. These sources informed it. Ideas were restated; no sentences, code or tables were copied. Thresholds marked as judgment in the references come from a single source.
+
+| Source | Author | Licence | What informed this skill |
+|---|---|---|---|
+| [break-ui, mobile-native](https://github.com/emilkowalski/skill/tree/64eb3de), [fix-layout-shift, learn-taste, pick-ui-library, prototype](https://github.com/emilkowalski/skills/tree/f2a50de), choreograph, remove-animations | Emil Kowalski | MIT | Worst-case fixtures and grading, layout-shift protocol and fixes, `svh` over `dvh` for sections, phone baseline, taste capture, library choice, interactive variant picker, choreography roles, removal checks |
+| [Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | Anthropic | Apache-2.0 | Additional slop tells: middle-dot meta strings, arrows everywhere, cream and clay palettes, reflexive numbering |
+| [unslop](https://github.com/heydamir/unslop/tree/620163e) | Damir Sokolovsky | CC BY 4.0 | Additional tells for dashboards, logos, AI imagery and post-cleanup fallbacks |
+| [impeccable](https://github.com/pbakaus/impeccable/tree/9e460a8) 4.11 and [taste-skill](https://github.com/Leonxlnx/taste-skill/tree/6c0b5c7) 2.5.1 | Paul Bakaus; Leon Lin | Apache-2.0; MIT | Colour strategy before colours, theme from the scene of use, ghost-card and shadow tells, finish gate and memory test |
+| [GUIdance](https://github.com/Sladeck/GUIdance/tree/7e71075) | Sladeck | MIT | Concentric radii, one elevation cue, icon sizing, validation timing, rendered measure versus `ch`, source tiers |
+| [practicaltypography](https://github.com/danium/practicaltypography/tree/dc7c25f) after Matthew Butterick's Practical Typography | danium | MIT | Type ranges, literal spans before punctuation rewrites, typography evidence levels |
+| [apca-contrast-skill](https://github.com/rhino-ty/apca-contrast-skill/tree/ed53b9b) | rhino-ty | MIT, APCA constants under the Limited W3 License | APCA as a second opinion beside WCAG 2 and its Lc floors; no APCA code is included |
+| [skill.color-expert](https://github.com/meodai/skill.color-expert/tree/5bf7c77) | David Aerne (meodai) | CC BY 4.0 | Gamut mapping by chroma, flat perceptual ramps, derived colour roles |
+| [inclusive-design-skills](https://github.com/Owl-Listener/inclusive-design-skills/tree/6e0740f) | Owl-Listener | MIT | Cognitive-load counts, autosave and session recovery, density levels |
+| [refactoring-ui-skill](https://github.com/s0xDk/refactoring-ui-skill/tree/4887214), concepts from Refactoring UI | s0xDk | MIT for the write-up | Symptom to cause diagnosis, scale step spacing, ramp construction |
+| [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills/tree/d0ee2fa) | plugin87 | MIT | Fresh-context critic, gates are not evidence of taste, capture protocol |
+| [Hallmark](https://github.com/Nutlope/hallmark/tree/04977e1) | Nutlope | MIT | Plan scoring, variety against earlier builds, waiver records, page budgets |
+| [better-design](https://github.com/Moddingflow/better-design/tree/c373ad7) | Moddingflow | MIT | Optical centring, upload states, blind multi-brief testing |
+| [design-system-skills](https://github.com/dylantarre/design-system-skills/tree/45bddad) | Dylan Tarre | MIT | Layout primitive vocabulary, fluid type formula |
+| [ux-writing-skill](https://github.com/content-designer/ux-writing-skill/tree/98cacde) | content-designer | MIT | Reading-level targets, voice chart |
+| [GOV.UK Design System validation pattern](https://design-system.service.gov.uk/patterns/validation/) | Government Digital Service | OGL v3 (docs), MIT (code) | Error title prefix, `novalidate`, forgiving input formats |
+
+Foundations cited as concepts: Every Layout (Heydon Pickering, Andy Bell), Utopia fluid type, Material 3 shape and elevation, Apple Human Interface Guidelines, Baymard Institute form research, and Maxwell Barvian's fluid type and zoom analysis.
+
 ## Atlas pages used
 
 From `sites/`: impeccable.md, taste-skill.md, ui-taste.md, emil-kowalski-skills.md, jakubkrehel-skills.md, laws-of-ux.md, dembrandt.md, vercel-agent-skills.md, shadcn-skills.md, superfuture-design-review.md, google-design-md.md. From `topics/`: design-md.md, ux-patterns.md, motion.md, typography-and-styles.md, color.md, agent-skills.md.

@@ -17,7 +17,9 @@ This file covers how controls behave: states, forms, overlays, keyboard, touch a
 - [Loading and pending states](#loading-and-pending-states)
 - [Keyboard and focus](#keyboard-and-focus)
 - [Touch and pointer](#touch-and-pointer)
+- [Libraries and platform features](#libraries-and-platform-features)
 - [URL and persistence](#url-and-persistence)
+- [Validation timing](#validation-timing)
 - [Checklist](#checklist)
 
 ## Interactive states
@@ -164,6 +166,14 @@ States are designed, not left to browser defaults. Theme selection highlight, ca
 - Respect safe areas on notched phones. Keep bottom-fixed actions above the keyboard and away from system home indicators.
 - Test with large text, one-handed use and reduced dexterity; spacing between destructive and primary actions prevents mistakes.
 
+## Libraries and platform features
+
+Read the manifest first and reuse what the project already has. When something is missing, recommend one library with its reason, not a menu, and do not swap an installed dependency without being asked.
+
+Hand-rolled versions of these usually fail on focus, interruption or accessibility: toasts, dialogs built from `div`s, drawer and sheet gestures, number transitions done by re-rendering text, comboboxes and command palettes, OTP fields, and lists of a thousand rows rendered in full. Use a maintained primitive (for React, for example Base UI or Radix, cmdk, Sonner, Vaul, input-otp, NumberFlow, dnd kit, a virtualiser) or the native element.
+
+Check what the platform now does natively before writing a widget: `<dialog>` with light dismiss, the Popover API and anchor positioning, `:user-invalid` for errors shown after interaction, `field-sizing: content` for growing text areas, the customisable `select` where supported, and `isComposing` so Enter does not submit during IME input. Provide fallbacks where support is incomplete. Phone-specific settings live in [stress testing](stress-test.md#phone-baseline).
+
 ## URL and persistence
 
 - Filters, search terms, sort order, active tabs and pagination live in the URL when users benefit from sharing, bookmarking, reloading or using back. Do not persist sensitive or ephemeral state in URLs.
@@ -171,6 +181,14 @@ States are designed, not left to browser defaults. Theme selection highlight, ca
 - Restore form drafts when safe and expected (long forms, checkout); do not restore stale data after explicit clear. Respect privacy when storing drafts.
 - Preferences such as theme or density persist per user in local storage with a system default; server-stored settings follow the project's auth and sync rules.
 - On reload, keep the user where they were: filter state, open panel where meaningful, scroll position after back navigation (unless content changed). Never lose work silently.
+
+## Validation timing
+
+- Long forms: validate a field when the person leaves it, and clear its error as soon as the value becomes valid.
+- Short forms and one-question pages: validate when they press continue. Add `novalidate` and use your own messages, so browser bubbles do not compete with the design's errors.
+- Accept the formats people type. Ignore spaces, hyphens, brackets and full stops in phone numbers, card numbers and codes. Reject only values that cannot be right, such as month 13.
+- On a failed submit, move focus to an error summary that links to each field, and prefix the page title with "Error: " so screen readers announce it first.
+- File uploads need drop zone, picker, rejected file with the reason, progress, preview and retry.
 
 ## Checklist
 

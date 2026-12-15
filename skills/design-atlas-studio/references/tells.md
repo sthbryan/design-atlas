@@ -28,8 +28,26 @@ Look for a cluster across unrelated views. The same promotional headline, three 
 | `hover:scale-*` entertainment on every control; missing `:active` feedback | Subtle press state on pressable controls only |
 | One-sided colour stripe on cards or alerts | Full border, soft tint, icon and label, or nothing |
 | Nested cards and every block boxed in a rounded container | Spacing and alignment first; reserve containers for real grouping |
-| 100vh mobile sections; fixed heights that clip; horizontal scroll at 320px | `100dvh`, min-height, fluid layout |
+| 100vh mobile sections; fixed heights that clip; horizontal scroll at 320px | `100svh` or min-height for page sections (`dvh` only for app shells and overlays), fluid layout |
 | Justified body text, lines beyond 75 characters, missing measure cap | Start-aligned text with a max width |
 | Redundant toasts for visible results; confirmations for reversible actions | Let the screen show the result; undo instead of confirm where faster |
 | Buzzword copy: seamless, elevate, unlock, supercharge, next-level, revolutionise, effortless | Plain words that name the task and the object |
 | "It's not just X, it's Y", stacked exclamation marks, ALL CAPS shouting | One direct claim, sentence case, punctuation that stays calm |
+| Greeting headline on a work screen ("Welcome back, Sam 👋") | The work itself: what changed, what needs attention |
+| A change with no base ("+12%"), mixed number formats on one screen | Name the period and comparison; one number format per kind of value |
+| A sparkline or mini chart on every stat card; equal cards each holding the same chart | One chart where a trend matters; plain values elsewhere |
+| Meta strings joined by middle dots, "WORD — fragment" labels, an arrow on every link | Plain labels; an arrow only where it signals moving on |
+| 01 / 02 / 03 numbering on content that is not a sequence | Numbers only for real steps or ranks |
+| One word of a headline singled out (italic, colour, underline, highlight) by reflex | A headline that reads well without the trick |
+| Cream ground with a clay or terracotta accent; near-black #0B0B0B or #111 as a house style | A palette derived from the product's own material |
+| The same soft `rgba(0,0,0,.1)` shadow on every card; a 1px border under a wide soft shadow ("ghost card") | Elevation only where something floats; one border or one shadow, not both |
+| Hard zero-blur offset shadows outside a deliberate neobrutalist direction | Shadows that match the light the rest of the page implies |
+| Headings at weight 800 to 900 by default; several near-identical greys for text | Two or three text weights and two text colours with distinct roles |
+| Logo as a gradient tile with a sparkle; robots, brains or circuits for "AI" | The product's real mark; show what the AI produces |
+| Three or more hero actions; chips and avatars stacked under the buttons | One primary action and at most one secondary |
+| A visual in every section; text baked into images; grain or `feTurbulence` noise; grid or stripe backgrounds with no map behind them | Images where they explain something, live text, plain surfaces |
+| Spacing values off the scale (13px, 27px); trailing periods on short labels; "Search anything…" | Scale steps only; bare labels; a placeholder that names what can be found |
+| A modal for a task that needs no interruption | Inline editing, a side panel or a new page |
+| Charts that redraw from zero on every mount; numbers that count up on load; spinners on work under 300ms | Charts that update in place; final numbers at once; no indicator for instant work |
+| After a cleanup: grey #161616, Inter and the old brand colour on a single button; or the next trend (glass, bento, grain) replacing the removed one | A direction chosen for this product, not the absence of the last one |
+| Light or dark mode chosen by category ("dev tools are dark") | The theme that fits where and when people use it |

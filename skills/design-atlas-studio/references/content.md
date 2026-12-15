@@ -15,6 +15,7 @@ Words are interface. They label actions, explain states, set expectations and ca
 - [Placeholder content](#placeholder-content)
 - [Punctuation and mechanics](#punctuation-and-mechanics)
 - [Internationalisation and RTL](#internationalisation-and-rtl)
+- [Readability targets](#readability-targets)
 - [Checklist](#checklist)
 
 ## Voice and point of view
@@ -131,6 +132,10 @@ Rules:
 - Use `lang` attributes on html and inline foreign phrases. Fonts must cover the target scripts or have deliberate fallbacks; line-height may need adjustment for CJK, Devanagari or Arabic scripts.
 - Do not use flags as language switchers or culture-specific metaphors (baseball, Thanksgiving, driving directions) without checking markets. Keep date, currency, name and address formats locale-aware.
 - Text in images does not translate. Prefer live text; when an image must contain text, provide localised versions and alt text per locale.
+
+## Readability targets
+
+Aim for roughly a seventh-grade reading level for general audiences and about tenth grade for professional tools. Keep a small voice chart in DESIGN.md: for a few core concepts, the words to use, the words to avoid and how much to say.
 
 ## Checklist
 

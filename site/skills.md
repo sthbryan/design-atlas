@@ -34,7 +34,7 @@ Claude Code can install the atlas as a plugin, which also bundles the pages:
 
 Installers copy the selected skill folder only, so each skill works outside a clone. `design-atlas` reads a local clone or its bundled catalog, `design-atlas-ui` carries its own references and `DESIGN.md` validator, and `design-atlas-studio` carries its full reference set with no atlas dependency.
 
-## Design Atlas Studio (1.0.0) {#design-atlas-studio}
+## Design Atlas Studio (1.1.0) {#design-atlas-studio}
 
 Try a brief with an unresolved decision.
 
@@ -102,7 +102,7 @@ Finds sources, then studies real examples.
 - For visual work, looks at a few shortlisted sites, in a browser tab or with the bundled `shot.mjs` headless capture when a local Chromium-based browser is present, and records what it sees while keeping a source's own interface separate from the examples it lists.
 - Returns a brief with the atlas page, the live example, the observed design move, the licence class and the review date, and marks anything it could not check.
 
-## design-atlas-ui (0.4.4)
+## design-atlas-ui (0.5.0)
 
 Use this when your project follows the Atlas DESIGN.md format. For example, an existing site can add a dark theme, validate its colour pairs and check the rendered result against the recorded tokens. Design Atlas Studio works independently for general UI work.
 

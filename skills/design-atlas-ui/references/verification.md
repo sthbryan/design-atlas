@@ -33,9 +33,10 @@ Such a row reads `PASS (inline, not saved)`, never a bare `PASS`, and its Eviden
 ## Tools, in order of preference
 
 1. A browser tool the host already provides, such as a DevTools, Playwright or browser-pane MCP server.
-2. The project's own test tooling at its pinned versions: Playwright, Cypress, Storybook or Lighthouse from `devDependencies`.
-3. axe-core or Lighthouse already in the project. If neither is present, propose an exact version and wait for approval. Never run `@latest`.
-4. No browser at all: run the static checks (the ban list, token use, labels, reduced-motion guards), and mark every rendered check `Not verified`.
+2. The bundled headless helper, `scripts/shot.mjs` in this skill folder, when a local Chromium-based browser is installed. It opens no window and installs nothing. Run `node scripts/shot.mjs http://127.0.0.1:8000/ --local --widths 320,390,768,1280 --full` once per theme with `--theme light` or `--theme dark`, add `--reduced-motion` for the settled capture and `--wait-for <selector>` for client-rendered pages, then read every PNG it lists. Each capture reports `overflow_x`, which answers the 320px reflow probe. It cannot press keys or force states, so keyboard, focus and state checks still need tool 1, 3 or a manual note.
+3. The project's own test tooling at its pinned versions: Playwright, Cypress, Storybook or Lighthouse from `devDependencies`.
+4. axe-core or Lighthouse already in the project. If neither is present, propose an exact version and wait for approval. Never run `@latest`.
+5. No browser at all: run the static checks (the ban list, token use, labels, reduced-motion guards), and mark every rendered check `Not verified`.
 
 These checks run against the local preview and never send project content anywhere. The separate reference-research step in `direction.md` may open shortlisted public websites.
 
@@ -57,11 +58,12 @@ Stay within the P2 round limit: the steps below make one round.
 4. **Manual accessibility checks.** Run the list at the end of `accessibility.md` and record the number of Tab stops, the order and ring visibility for each flow.
 5. **Contrast.** Measure the pairs listed in `color.md` from computed styles on the rendered page, in every theme.
 6. **Targets and overflow.** Run the probes below at the two narrowest L3 widths.
-7. **States.** Force empty, loading and error states through fixtures, props or network blocking, and capture each.
-8. **Motion.** With reduced motion off, read computed `transition-duration` and `transition-timing-function` for animated elements and compare them with the token block. With it on, confirm no element moves.
-9. **Console.** Record console errors, failed requests and hydration warnings.
-10. **Numbers.** Run the checks in [Numbers add up](#numbers-add-up).
-11. **Checklist.** Fill the evidence checklist, then write the report.
+7. **States.** Force empty, loading and error states through fixtures, props or network blocking, and capture each. Add one worst-case fixture fed through the same data boundary as the demo data: the longest legal names, unbroken emails, missing optional fields, non-Latin and right-to-left text, extreme numbers, every status at once, and zero, one, one page plus one and a thousand rows. Grade each break Broken, Ugly or Fragile.
+8. **Layout shift.** On a production build with a slow network and CPU throttling, load each route and record it; then trigger an error under a field, a label that changes length, a counter that gains a digit and a dialog opening. Fix the cause by reserving space, never by hiding or delaying content.
+9. **Motion.** With reduced motion off, read computed `transition-duration` and `transition-timing-function` for animated elements and compare them with the token block. With it on, confirm no element moves.
+10. **Console.** Record console errors, failed requests and hydration warnings.
+11. **Numbers.** Run the checks in [Numbers add up](#numbers-add-up).
+12. **Checklist.** Fill the evidence checklist, then write the report.
 
 ## Probes
 
