@@ -12,7 +12,7 @@ licence: "`thinking-orbs` is MIT and free on npm; Libraries Pro ($9/mo solo, $39
 licence_class: mixed
 reviewed: 2026-09-25
 status: active
-related: [reactbits, magic-ui, rareui, liquid-glass, circle-loaders]
+related: [libraries-dev, reactbits, magic-ui, rareui, liquid-glass, circle-loaders]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md), [ai-interfaces](../topics/ai-interfaces.md)
 
@@ -55,4 +55,4 @@ Every library page has a Copy prompt button that packs the install line, usage a
 
 ## Related
 
-[React Bits](reactbits.md), [Magic UI](magic-ui.md), [Rare UI](rareui.md), [Liquid Glass](liquid-glass.md), [Circle Loaders](circle-loaders.md)
+[Libraries.dev](libraries-dev.md), [React Bits](reactbits.md), [Magic UI](magic-ui.md), [Rare UI](rareui.md), [Liquid Glass](liquid-glass.md), [Circle Loaders](circle-loaders.md)
