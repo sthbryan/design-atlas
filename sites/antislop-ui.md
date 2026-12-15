@@ -8,9 +8,9 @@ topics: [agent-skills, ux-patterns, landing-pages]
 verdict: useful
 agent: [skill]
 pricing: free
-licence: free. MIT (© 2026 Miqdad Badjuber, GitHub `miqdadbadjuber/anti-slop`, about 3.7k stars at review, created 2026-08-07, last push 2026-09-24, version 3.2.16).
+licence: free. MIT (© 2026 Miqdad Badjuber, GitHub `miqdadbadjuber/anti-slop`, about 11.3k stars at review, last push 2026-12-13; skills.sh lists 14.0K installs for the UI skill and first saw it on 2026-08-15).
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-15
 status: active
 related: [taste-skill, impeccable, hallmark, ui-skills]
 ---
@@ -20,7 +20,7 @@ related: [taste-skill, impeccable, hallmark, ui-skills]
 
 ## What it is
 
-antislop-ui is the interface part of antislop, Miqdad Badjuber's rule set for keeping generic "AI slop" out of UI, copy and code. The repo has six skills: a core (`antislop`, 52 KB) that is always loaded, plus `antislop-ui` (27 KB), `antislop-copywriting`, `antislop-code`, `antislop-layoutmobile` and `antislop-human`, which bundles a WCAG contrast script and a small local MCP server for it. The core calls itself a filter, not a style guide: it doesn't ban techniques, only techniques used without a reason, and it asks for a written one-line reason for every major choice. It defines 38 rules in three tiers (hard gates, purpose gates with dose limits, and consistency locks) and a "liveliness" bar, because a page stripped of slop can end up sterile, which also counts as failure. The UI skill lists about 45 tells, each written as Tell, Why and Fix with the rule it breaks, and ends with a 15-item checklist. On skills.sh each skill had about 2.6k to 3.6k installs at review.
+antislop-ui is the interface part of antislop, Miqdad Badjuber's rule set for keeping generic "AI slop" out of UI, copy and code. The repo has six skills: a core (`antislop`, 52 KB) that is always loaded, plus `antislop-ui` (27 KB), `antislop-copywriting`, `antislop-code`, `antislop-layoutmobile` and `antislop-human`, which bundles a WCAG contrast script and a small local MCP server for it. The core calls itself a filter, not a style guide: it doesn't ban techniques, only techniques used without a reason, and it asks for a written one-line reason for every major choice. It defines 38 rules in three tiers (hard gates, purpose gates with dose limits, and consistency locks) and a "liveliness" bar, because a page stripped of slop can end up sterile, which also counts as failure. The UI skill lists about 45 tells, each written as Tell, Why and Fix with the rule it breaks, and ends with a 15-item checklist. At review skills.sh listed 14.0K installs for `antislop-ui` alone, and the GitHub repo had about 11.3k stars.
 
 ## When to open it
 
@@ -46,7 +46,7 @@ Run `npx antislop-ai` (an interactive installer that copies folders for the agen
 - The During-or-After question comes at the start of every UI session.
 - It's young and moves fast, with many R-number cross-references that make it slow to read.
 - Some defaults are debatable: bento grids, three pricing tiers and a highlighted middle tier all count as tells.
-- The Claude Code plugin starts a local contrast MCP server through Python. No network calls or telemetry were found; the repo's CI only checks the repo itself.
+- The Claude Code plugin starts a local contrast MCP server through Python. No network calls or telemetry were found; the repo's CI only checks the repo itself. On skills.sh the security audits show Pass for Gen Agent Trust Hub and Socket, and a Warn from Snyk at review; read the Snyk note before installing.
 - It shares Taste Skill's design-read template and em-dash ban but uses three-level dials where Taste uses 1–10, and it overlaps Impeccable on eyebrow pills, side stripes, fake terminals and glow.
 
 ## Reusable ideas

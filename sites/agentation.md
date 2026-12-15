@@ -10,7 +10,7 @@ agent: [mcp, skill]
 pricing: free
 licence: free for individuals and companies for internal use, according to the site. You need a commercial licence to redistribute it inside a product you sell. The npm packages (`agentation` 3.1.2, `agentation-mcp` 1.3.2) declare `PolyForm-Shield-1.0.0`. The repo's LICENSE file is headed PolyForm Shield, but its body is a short custom text that bans competing products. It is source-available, not open source.
 licence_class: source-available
-reviewed: 2026-09-25
+reviewed: 2026-12-15
 status: active
 related: [dialkit, screenshot-to-code, impeccable, efecto]
 ---

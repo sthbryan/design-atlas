@@ -1,6 +1,6 @@
 ---
 title: 8bitcn
-description: "Retro 8-bit shadcn/ui skin: 56 components, 63 blocks, game UI pieces and 21 themes."
+description: "Retro 8-bit shadcn/ui skin: 101 components, 63 blocks, game UI pieces and themes."
 url: https://www.8bitcn.com
 type: component-library
 formats: component library · blocks (shadcn registry)
@@ -10,7 +10,7 @@ agent: [registry]
 pricing: free
 licence: free; MIT (repo `TheOrcDev/8bitcn-ui`). The retro font it loads, Press Start 2P, comes from Google Fonts under its own licence.
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-15
 status: active
 related: [shadcn-ui, evil-buttons, termcn, srcl, dither-kit]
 ---
@@ -20,7 +20,7 @@ related: [shadcn-ui, evil-buttons, termcn, srcl, dither-kit]
 
 ## What it is
 
-8bitcn (styled "8bitcn/ui") is a shadcn/ui registry that reskins the usual primitives as 8-bit game UI: pixel borders, chunky shadows and an optional pixel font. It is built by OrcDev with outside contributors on Next.js, Tailwind and Radix, and it is part of Vercel's open-source programme. At review time the public registry listed 121 items (56 components, 63 blocks, 2 pages), the repository had about 2k GitHub stars, and v2 (March 2026) had added a new landing page, dozens of page blocks and 9 extra themes.
+8bitcn (styled "8bitcn/ui") is a shadcn/ui registry that reskins the usual primitives as 8-bit game UI: pixel borders, chunky shadows and an optional pixel font. It is built by OrcDev with outside contributors on Next.js, Tailwind and Radix, and it is part of Vercel's open-source programme. At review the public registry listed 167 items (101 components, 63 blocks, 2 pages and 1 other item), the repository had about 2,100 GitHub stars and last push 2026-12-14, and the v2 page still announced 35 new blocks.
 
 ## When to open it
 
@@ -33,7 +33,7 @@ related: [shadcn-ui, evil-buttons, termcn, srcl, dither-kit]
 - **Game pieces**: health, mana and XP bars, an enemy health display, inventory item slots and a switch that turns the retro effects on and off.
 - **Marketing blocks**: heroes, feature grids, pricing tiers, FAQs, testimonials, timelines, comparison CTAs, team grids and several playable 404 pages (brick breaker, crate pusher).
 - **Game screens**: main and pause menus, save slots, quest log, character sheet, leaderboard, dialogue box and a game-over screen.
-- **Themes**: 21 copy-paste colour themes, from console homages to fantasy names like Dungeon Torch and Lava Core, in light and dark.
+- **Themes**: a set of copy-paste colour themes, from console homages to fantasy names like Dungeon Torch and Lava Core, in light and dark.
 
 ## Using it with agents
 
