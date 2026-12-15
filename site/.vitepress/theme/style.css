@@ -473,13 +473,13 @@ html[data-plate="athens"] .atlas-plate--athens {
   --plate-art: color-mix(in srgb, var(--color-text) 78%, var(--color-bg));
 }
 
-/* Scenes behind the title are printed pale, in grey rather than full ink. */
+/* Scenes behind the title are printed in a soft grey, a step under full ink. */
 .atlas-plate--band {
-  --plate-art: color-mix(in srgb, var(--color-text) 42%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-text) 64%, var(--color-bg));
 }
 
 .dark .atlas-plate--band {
-  --plate-art: color-mix(in srgb, var(--color-text) 48%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-text) 66%, var(--color-bg));
 }
 
 .atlas-plate canvas {
@@ -509,7 +509,7 @@ html[data-plate="athens"] .atlas-plate--athens {
 .atlas-plate--band canvas {
   inset: auto 0 var(--caption-room);
   width: 100%;
-  height: calc(58% - var(--caption-room));
+  height: calc(66% - var(--caption-room));
 }
 
 .atlas-plate-copy {
@@ -694,11 +694,11 @@ html[data-plate="athens"] .atlas-plate--athens {
   .atlas-plate--side canvas {
     inset: auto 0 var(--caption-room);
     width: 100%;
-    height: calc(46% - var(--caption-room) / 2);
+    height: calc(48% - var(--caption-room) / 2);
   }
 
   .atlas-plate--band canvas {
-    height: calc(46% - var(--caption-room) / 2);
+    height: calc(54% - var(--caption-room) / 2);
   }
 
   .atlas-plate-ways a {
