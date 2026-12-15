@@ -28,6 +28,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [Salesforce Lightning Design System](../sites/salesforce-lightning.md) — Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.
 - [shadcn Design DS Manager](../sites/shadcndesign-ds-manager.md) — Visual editor for shadcn/ui design systems: tune tokens on a live component canvas and install changes by CLI or MCP.
 - [Style Dictionary Configurator](../sites/style-dictionary-configurator.md) — Browser tool for trying Style Dictionary token transforms and seeing platform output without a local build.
+- [StyleMoth](../sites/stylemoth.md) — Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.
 - [Tokens Studio](../sites/tokens-studio.md) — Figma plugin and token platform for authoring, theming, syncing and exporting design tokens in the W3C DTCG format.
 - [Winden Tokens](../sites/winden-tokens.md) — Free MIT Figma token manager with spreadsheet and graph views, plus palette and scale generation.
 <!-- atlas:sources:end -->
