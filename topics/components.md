@@ -220,6 +220,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Paper Shaders](../sites/paper-shaders.md) — 30 zero-dependency WebGL2 canvas shaders for React or vanilla JS, Apache-2.0, with a full prop reference in llms.txt.
 - [Park UI](../sites/park-ui.md) — Source-distributed component system on Ark UI and Panda CSS, with CLI install and docs as markdown.
 - [Particles UI](../sites/particles-ui.md) — Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.
+- [PATTTTERNS](../sites/patttterns.md) — Open catalog of 356 real UX flows and UI components in 22 categories, captured from shipped products; free to browse.
 - [pdfcn](../sites/pdfcn.md) — React PDF primitives and 20 invoice/report/label templates for Takumi or Forme, installed via shadcn CLI.
 - [Penpot](../sites/penpot.md) — MPL-2.0, self-hostable Figma alternative with CSS Flex/Grid layout, W3C-format design tokens and an official MCP server.
 - [Phosphor](../sites/phosphor.md) — MIT icon family of about 1,500 glyphs in six weights, from thin to duotone, with React, Vue, Flutter, Swift and web font packages.
