@@ -89,6 +89,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Design Engineer Tools](../sites/designengineer-tools.md) — One-page list of about 128 apps and sites a web design engineer uses, from galleries and component kits to 3D, capture and motion tools.
 - [Design Minis](../sites/design-minis.md) — Directory of small design tools filtered by category and price, including effects, backgrounds, motion, type and image editors.
 - [Design Spells](../sites/design-spells.md) — 337 hand-picked recordings of micro-interactions and easter eggs; llms.txt plus a Markdown homepage via Accept header.
+- [DesignBookmark Motion](../sites/design-bookmark-motion.md) — Library of animated UI components with free live previews, code and prompts for Claude and Codex, plus a paid Pro tier.
 - [Destiny](../sites/destiny.md) — Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.
 - [Detail (detail.design)](../sites/detail-design.md) — About 130 curated interface details (interaction, copy, accessibility, motion) with an installable agent skill for polish.
 - [Details](../sites/details.md) — About 3,155 hand-tagged captures of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.

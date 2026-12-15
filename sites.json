@@ -6513,6 +6513,36 @@
       ]
     },
     {
+      "slug": "design-bookmark-motion",
+      "path": "sites/design-bookmark-motion.md",
+      "title": "DesignBookmark Motion",
+      "description": "Library of animated UI components with free live previews, code and prompts for Claude and Codex, plus a paid Pro tier.",
+      "url": "https://designbookmark.com/motion",
+      "type": "component-library",
+      "formats": "animated UI component library · live previews · HTML, CSS and JavaScript or React and Tailwind code · Claude and Codex prompts · llms.txt",
+      "topics": [
+        "motion",
+        "components",
+        "agents-and-prompts"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "prompts"
+      ],
+      "pricing": "freemium",
+      "licence": "All previews are free. At review the Motion page said 45 or 46 components include free code and prompts, and Motion Pro was $6 a month billed $72 a year. The Pro page says subscribers may use the code in their own projects but may not share, resell or republish the files, and directs commercial licensing questions to hello@designbookmark.com. It did not publish a clear licence for every free component, and the parent directory's terms cover listings rather than component code.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "design-bookmark",
+        "amicro",
+        "orbui",
+        "scrolltide"
+      ]
+    },
+    {
       "slug": "design-bookmark",
       "path": "sites/design-bookmark.md",
       "title": "DesignBookmark",
@@ -25888,6 +25918,32 @@
         "marathonthegame",
         "apex-legends",
         "valorant"
+      ]
+    },
+    {
+      "slug": "the-internet-designs",
+      "path": "sites/the-internet-designs.md",
+      "title": "The Internet Designs",
+      "description": "Free UI inspiration gallery of designs from X and Pinterest, with masonry browsing, category tabs and colour search.",
+      "url": "https://theinternetdesigns.com",
+      "type": "gallery",
+      "formats": "curated UI design gallery · masonry feed from X and Pinterest · categories, search and colour filter · public Next.js source",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse; no pricing page or site terms were found at review. The public GitHub repository (36 stars at review) carries a proprietary all-rights-reserved licence, and package.json marks it UNLICENSED, so the source is visible but not open source. Posts and media come from X, Pinterest and their creators; check the original creator's rights before reusing any design.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "refero",
+        "appinspo",
+        "profiles-gallery"
       ]
     },
     {
