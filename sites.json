@@ -9970,6 +9970,31 @@
       ]
     },
     {
+      "slug": "gifenc",
+      "path": "sites/gifenc.md",
+      "title": "gifenc",
+      "description": "Small, fast pure-JavaScript GIF encoder with a color quantizer and palette mapping, for canvas frames in browser or Node.",
+      "url": "https://github.com/mattdesl/gifenc",
+      "type": "js-library",
+      "formats": "JavaScript library · ESM and CommonJS · browser and Node.js",
+      "topics": [
+        "assets",
+        "motion"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT, per the repository licence at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "squoosh",
+        "shotreel",
+        "compresto"
+      ]
+    },
+    {
       "slug": "gil-huybrecht",
       "path": "sites/gil-huybrecht.md",
       "title": "Gil Huybrecht",
@@ -13704,6 +13729,33 @@
       ]
     },
     {
+      "slug": "konva",
+      "path": "sites/konva.md",
+      "title": "Konva",
+      "description": "2D canvas scene graph for interactive editors, whiteboards and diagrams, with drag, transforms, filters and export.",
+      "url": "https://konvajs.org",
+      "type": "js-library",
+      "formats": "JavaScript library · Canvas 2D scene graph · React, Vue, Svelte and Angular wrappers · llms.txt",
+      "topics": [
+        "components",
+        "motion"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "MIT, per the repository LICENSE at review. No licence key is needed.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "two-js",
+        "threejs",
+        "lume"
+      ]
+    },
+    {
       "slug": "korea-web-design",
       "path": "sites/korea-web-design.md",
       "title": "Korea Web Design",
@@ -14285,11 +14337,45 @@
       "reviewed": "2026-09-25",
       "status": "active",
       "related": [
+        "libraries-dev",
         "reactbits",
         "magic-ui",
         "rareui",
         "liquid-glass",
         "circle-loaders"
+      ]
+    },
+    {
+      "slug": "libraries-dev",
+      "path": "sites/libraries-dev.md",
+      "title": "Libraries.dev",
+      "description": "Nine MIT effect libraries and three on-device models for AI interfaces, with agent skill, llms.txt and copy-ready prompts.",
+      "url": "https://libraries.dev",
+      "type": "component-library",
+      "formats": "React and SwiftUI effect libraries · npm packages · on-device models · agent skill · llms.txt · copy prompts",
+      "topics": [
+        "components",
+        "motion",
+        "ai-interfaces",
+        "agents-and-prompts"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "mcp",
+        "llms-txt",
+        "prompts",
+        "skill"
+      ],
+      "pricing": "freemium",
+      "licence": "The nine effect libraries are MIT and free on npm at review. Models ship under the Libraries.dev Model License, free for personal and non-commercial use; commercial apps need Pro up to 10,000 monthly users, Business up to 50,000 or Enterprise above. Pro is $9 a month and Business $29 a month for 3 seats; site content and Pro presets are not MIT.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "libraries-dev-orbs",
+        "reactbits",
+        "magic-ui",
+        "aceternity-ui"
       ]
     },
     {
@@ -14777,6 +14863,32 @@
       ]
     },
     {
+      "slug": "lottie-web",
+      "path": "sites/lottie-web.md",
+      "title": "Lottie Web",
+      "description": "Airbnb's original Lottie player for the web, rendering After Effects JSON exports in SVG, canvas or HTML.",
+      "url": "https://github.com/airbnb/lottie-web",
+      "type": "js-library",
+      "formats": "JavaScript library · SVG, canvas and HTML renderers · Bodymovin export plugin",
+      "topics": [
+        "motion",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT for the player and repository code (Airbnb). The Bodymovin plugin for After Effects is listed on aescripts and Adobe Exchange separately.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "lottiefiles",
+        "lottielab",
+        "rive",
+        "useanimations"
+      ]
+    },
+    {
       "slug": "lottiefiles",
       "path": "sites/lottiefiles.md",
       "title": "Lottie",
@@ -15050,6 +15162,31 @@
       ]
     },
     {
+      "slug": "lume",
+      "path": "sites/lume.md",
+      "title": "Lume",
+      "description": "HTML custom elements for 3D scenes, rendered with CSS3D, WebGL or both, from a small web graphics toolkit.",
+      "url": "https://lume.io",
+      "type": "js-library",
+      "formats": "JavaScript library · HTML custom elements · CSS3D and WebGL renderers · TypeScript",
+      "topics": [
+        "3d-and-shaders",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT, per the repository licence at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "threejs",
+        "react-three-fiber",
+        "spline"
+      ]
+    },
+    {
       "slug": "luna-ui",
       "path": "sites/luna-ui.md",
       "title": "Luna UI",
@@ -15294,6 +15431,32 @@
         "kombai",
         "v0",
         "framer"
+      ]
+    },
+    {
+      "slug": "manim",
+      "path": "sites/manim.md",
+      "title": "Manim Community",
+      "description": "Python framework and CLI for programmatic math and explainer animations, with scenes, LaTeX and video renders.",
+      "url": "https://www.manim.community",
+      "type": "tool",
+      "formats": "Python framework · CLI renderer · IPython magic · Docker image",
+      "topics": [
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "MIT, with copyright held by 3Blue1Brown LLC and the Manim Community Developers, per the two licence files in the repository at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "motion-canvas",
+        "remotion",
+        "animejs"
       ]
     },
     {
@@ -17916,6 +18079,30 @@
       ]
     },
     {
+      "slug": "ola",
+      "path": "sites/ola.md",
+      "title": "Ola",
+      "description": "Small JavaScript library that interpolates numbers in real time, with no tick loop, for custom canvas and DOM motion.",
+      "url": "https://github.com/franciscop/ola",
+      "type": "js-library",
+      "formats": "JavaScript library · ES module and CDN script",
+      "topics": [
+        "motion"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT, per the repository licence at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "animejs",
+        "shifty",
+        "gsap"
+      ]
+    },
+    {
       "slug": "oldschool-pc-fonts",
       "path": "sites/oldschool-pc-fonts.md",
       "title": "Oldschool PC Font Pack",
@@ -17989,6 +18176,35 @@
         "siteinspire",
         "godly",
         "minimal-gallery"
+      ]
+    },
+    {
+      "slug": "one-design",
+      "path": "sites/one-design.md",
+      "title": "One Design",
+      "description": "Browser studio for bento grids, App Store screenshots, device frames, backdrops and social sizes, with an MCP server.",
+      "url": "https://one.design",
+      "type": "tool",
+      "formats": "browser design tools · MCP server · llms.txt",
+      "topics": [
+        "assets",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "llms-txt"
+      ],
+      "pricing": "freemium",
+      "licence": "The terms, updated 9 December 2026, say your files and what you make stay yours and the tools run in your browser. The site and tools remain proprietary. Free tier with limits; Pro and Lifetime plans at review.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "shotreel",
+        "squoosh",
+        "appshot-gallery",
+        "djectstudio"
       ]
     },
     {
@@ -20790,6 +21006,33 @@
       ]
     },
     {
+      "slug": "remotion-skills",
+      "path": "sites/remotion-skills.md",
+      "title": "Remotion Agent Skills",
+      "description": "Official agent skills for Remotion video projects, covering creation, markup, maps, captions, rendering and upgrades.",
+      "url": "https://github.com/remotion-dev/skills",
+      "type": "agent-skill-collection",
+      "formats": "Agent skill collection · 14 skills · installable with skills CLI, Remotion CLI or GitHub CLI",
+      "topics": [
+        "agent-skills",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Free to install. The repository had no licence file at review and GitHub reports none. The Remotion framework itself uses the source-available Remotion License, free for individuals and teams up to three people.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "remotion",
+        "emil-kowalski-skills",
+        "ui-skills"
+      ]
+    },
+    {
       "slug": "remotion",
       "path": "sites/remotion.md",
       "title": "Remotion",
@@ -22654,6 +22897,30 @@
       "related": [
         "navbar-gallery",
         "apple-human-interface-guidelines"
+      ]
+    },
+    {
+      "slug": "shifty",
+      "path": "sites/shifty.md",
+      "title": "Shifty",
+      "description": "Lightweight TypeScript tweening engine with promises, playback control and hooks, built to sit under custom animation code.",
+      "url": "https://github.com/jeremyckahn/shifty",
+      "type": "js-library",
+      "formats": "JavaScript and TypeScript library · UMD, ESM and CommonJS · TypeDoc API reference",
+      "topics": [
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT, per the repository licence at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "gsap",
+        "ola",
+        "animejs"
       ]
     },
     {
@@ -25821,6 +26088,30 @@
       ]
     },
     {
+      "slug": "tweenjs",
+      "path": "sites/tweenjs.md",
+      "title": "TweenJS",
+      "description": "Part of CreateJS, a chained tweening library for JavaScript object properties and CSS styles, last updated in 2023.",
+      "url": "https://github.com/CreateJS/TweenJS",
+      "type": "js-library",
+      "formats": "JavaScript library · CreateJS suite · npm package tweenjs",
+      "topics": [
+        "motion"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT, per the repository licence and package metadata at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "shifty",
+        "gsap",
+        "ola"
+      ]
+    },
+    {
       "slug": "twentyfirst-ui",
       "path": "sites/twentyfirst-ui.md",
       "title": "Twentyfirst UI",
@@ -25848,6 +26139,31 @@
         "shadcn-ui",
         "beamline-ui",
         "wunderui"
+      ]
+    },
+    {
+      "slug": "two-js",
+      "path": "sites/two-js.md",
+      "title": "Two.js",
+      "description": "Renderer-agnostic 2D drawing API in JavaScript, with the same scene graph running in SVG, canvas or WebGL.",
+      "url": "https://two.js.org",
+      "type": "js-library",
+      "formats": "JavaScript library · SVG, canvas and WebGL renderers · TypeScript types",
+      "topics": [
+        "motion",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT, per the repository licence at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "konva",
+        "threejs",
+        "animejs"
       ]
     },
     {
