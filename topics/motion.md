@@ -283,6 +283,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Scroll Shaders](../sites/scrollshaders.md) — Paid library of 117 looping WebGL backgrounds, shader components and 6K stills, sold as paste-in code or as MP4 for tools that take no code.
 - [Scrolltide](../sites/scrolltide.md) — Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.
 - [Sera UI](../sites/sera-ui.md) — About 90 MIT animated React and Tailwind components via shadcn registry URLs; now owned by Pimjo, repo quiet since February 2026.
+- [Shader Gradient](../sites/shader-gradient.md) — Web editor, Figma and Framer plugins and an MIT React component for looping 3D shader gradients.
 - [Shaders](../sites/shaders.md) — MIT WebGPU component library with 200 shader effects for React, Vue, Svelte and Solid, plus a paid pro library, visual editor and MCP server.
 - [Shane Chellam](../sites/shane-chellam.md) — An interactive portfolio that turns a career into a four-stop 3D bike journey with a clear one-page recruiter route.
 - [Shifty](../sites/shifty.md) — Lightweight TypeScript tweening engine with promises, playback control and hooks, built to sit under custom animation code.
