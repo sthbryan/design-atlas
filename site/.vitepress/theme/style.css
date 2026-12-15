@@ -440,7 +440,7 @@ html[data-plate] .atlas-plate {
 html[data-plate="belvedere"] .atlas-plate--belvedere,
 html[data-plate="parnassus"] .atlas-plate--parnassus,
 html[data-plate="minerva"] .atlas-plate--minerva,
-html[data-plate="athens"] .atlas-plate--athens {
+html[data-plate="pantheon"] .atlas-plate--pantheon {
   display: grid;
 }
 
@@ -1495,4 +1495,42 @@ html[data-plate="athens"] .atlas-plate--athens {
   ::view-transition {
     pointer-events: none;
   }
+}
+
+/* Preview-only plate switcher (dev server and Vercel previews). */
+.atlas-plate-lab {
+  position: fixed;
+  left: 50%;
+  bottom: 1rem;
+  z-index: 40;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+  width: max-content;
+  max-width: calc(100vw - 1rem);
+  padding: 0.25rem;
+  translate: -50% 0;
+  border: 1px solid var(--color-border, var(--vp-c-divider));
+  border-radius: 1.25rem;
+  background: var(--color-bg, var(--vp-c-bg));
+  font: 500 0.75rem/1 var(--vp-font-family-mono);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+}
+
+.atlas-plate-lab button {
+  white-space: nowrap;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  color: var(--color-text, var(--vp-c-text-1));
+}
+
+.atlas-plate-lab button:first-child {
+  min-width: 8rem;
+  text-transform: capitalize;
+}
+
+.atlas-plate-lab button[aria-pressed='true'] {
+  background: var(--color-text, var(--vp-c-text-1));
+  color: var(--color-bg, var(--vp-c-bg));
 }

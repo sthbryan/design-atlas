@@ -1,9 +1,9 @@
-// Home plate: Atkinson error-diffusion dither (ordered Bayer 8×8 on request) of a public-domain artwork into a transparent canvas,
+// Home plate: Atkinson error-diffusion dither, one dot per device pixel, (ordered Bayer 8×8 on request) of a public-domain artwork into a transparent canvas,
 // in one ink. Loaded as a module from the page head, so it draws before Vue hydrates; the
 // AtlasHero component calls window.atlasPlate.mount() again after client-side navigation.
 //
-// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), cell (CSS px, with
-// optional cell-light and cell-dark), sharpen (local contrast, 0–3), gamma,
+// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), style, cell (CSS px,
+// or "device" for one dot per physical pixel; optional cell-light and cell-dark), sharpen (local contrast, 0–3), gamma,
 // contrast, tone-light and tone-dark (lit | lines | shadow), fade ("top bottom left right" as
 // fractions of the canvas, dithered rather than masked), dither (atkinson | bayer), reveal (ms)
 // and spotlight.
@@ -11,6 +11,16 @@
 //   lines   ink where it is dark (an engraving's lines)
 //   shadow  a bright subject drawn in dark ink, its tones stretched to the subject's own range
 //           so the marble's mid-tones keep their detail, and kept inside its silhouette
+// Styles (data-style, ?style=, or sessionStorage atlas-plate-style from the preview switcher):
+//   coarse  Atkinson in 2 px cells     fine    Atkinson, one dot per device pixel
+//   line    the artwork's own tones, tinted, no dither
+//   screen  parallel lines at 30° that swell with the tone, like a banknote engraving
+const STYLES = ['coarse', 'fine', 'line', 'screen'];
+function styleOf(d) {
+  let s = new URLSearchParams(location.search).get('style');
+  try { s = s || sessionStorage.getItem('atlas-plate-style'); } catch {}
+  return STYLES.includes(s) ? s : STYLES.includes(d.style) ? d.style : 'fine';
+}
 
 const BAYER = (() => {
   let m = [[0]];
@@ -86,10 +96,17 @@ function mountCanvas(canvas) {
   let pointer = null;
   let disposed = false;
   let revealed = false;
+  let style = 'fine';
+  let cell = 1;
 
   function sample(img) {
     const dark = root.classList.contains('dark');
-    const cell = Number((dark ? d.cellDark : d.cellLight) || d.cell || 3);
+    style = styleOf(d);
+    const asked = (dark ? d.cellDark : d.cellLight) || d.cell || (style === 'coarse' ? '2' : 'device');
+    // One dot per physical pixel keeps an engraving's hatching; the cap keeps a 4K screen's
+    // redraws (reveal, spotlight) to a few million pixels.
+    const area = canvas.clientWidth * canvas.clientHeight;
+    cell = Math.max(asked === 'device' ? 1 / (devicePixelRatio || 1) : Number(asked), Math.sqrt(area / 3e6));
     w = Math.max(1, Math.round(canvas.clientWidth / cell));
     h = Math.max(1, Math.round(canvas.clientHeight / cell));
     canvas.width = w;
@@ -116,7 +133,7 @@ function mountCanvas(canvas) {
     // data-sharpen lifts local contrast first, for tonal engravings whose fine stipple would
     // otherwise average out to one grey.
     const sharpen = Number(d.sharpen || 0);
-    const soft = sharpen ? blur(raw, w, h, 2) : null;
+    const soft = sharpen ? blur(raw, w, h, Math.max(1, Math.round(4 / cell))) : null;
     for (let i = 0; i < w * h; i++) {
       const v = sharpen ? Math.min(1, Math.max(0, raw[i] + sharpen * (raw[i] - soft[i]))) : raw[i];
       lit[i] = (Math.pow(v, gamma) - 0.5) * contrast + 0.5;
@@ -184,7 +201,23 @@ function mountCanvas(canvas) {
       }
       return v;
     };
-    if (algo === 'atkinson') {
+    if (style === 'line') {
+      for (let i = 0; i < w * h; i++) data[i * 4 + 3] = Math.min(1, Math.max(0, value(i, i % w, (i / w) | 0))) * 255;
+    } else if (style === 'screen') {
+      // Line pitch of 4 CSS px; each line's half-width is the tone, antialiased over one dot.
+      const pitch = 4 / cell;
+      const ca = Math.cos(0.52);
+      const sa = Math.sin(0.52);
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          const i = y * w + x;
+          const v = Math.min(1, value(i, x, y));
+          const t = (y * ca - x * sa) / pitch;
+          const dist = Math.abs(t - Math.floor(t) - 0.5) * 2;
+          data[i * 4 + 3] = v > 0.03 ? Math.min(1, Math.max(0, (v - dist) * pitch * 0.5 + 0.5)) * 255 : 0;
+        }
+      }
+    } else if (algo === 'atkinson') {
       if (!err || err.length !== w * h) err = new Float32Array(w * h);
       for (let y = 0; y < h; y++) {
         for (let x = 0; x < w; x++) {
@@ -300,5 +333,11 @@ function mount() {
   return canvas ? mountCanvas(canvas) : undefined;
 }
 
-window.atlasPlate = { mount };
+// The preview switcher changes plate or style in place.
+function remount() {
+  for (const canvas of document.querySelectorAll('.atlas-plate canvas')) canvas.atlasDispose?.();
+  return mount();
+}
+
+window.atlasPlate = { mount, remount, styles: STYLES };
 mount();

@@ -1,5 +1,5 @@
 <script setup>
-import { onBeforeUnmount, onMounted } from 'vue';
+import { onBeforeUnmount, onMounted, ref } from 'vue';
 
 // Every plate renders on the server; the head script in config.js picks one per browser
 // session before first paint and /plate.js (public/) draws it before hydration. After
@@ -13,7 +13,6 @@ const plates = [
     art: {
       src: '/apollo-goltzius.webp',
       focus: '0.3 0.3',
-      cell: '2',
       gamma: '0.8',
       contrast: '2.2',
       'tone-light': 'lines',
@@ -30,7 +29,6 @@ const plates = [
       src: '/apollo-parnassus.webp',
       crop: '0.15 0.03 0.7 0.97',
       focus: '0.5 0.45',
-      cell: '2',
       gamma: '1.1',
       contrast: '2.2',
       'tone-light': 'lines',
@@ -46,7 +44,6 @@ const plates = [
     art: {
       src: '/minerva-della-bella.webp',
       focus: '0.5 0.35',
-      cell: '2',
       gamma: '1.3',
       contrast: '2.4',
       'tone-light': 'lines',
@@ -57,26 +54,57 @@ const plates = [
     source: 'https://www.metmuseum.org/art/collection/search/376866',
   },
   {
-    name: 'athens',
-    layout: 'band',
+    name: 'pantheon',
+    layout: 'side',
     art: {
-      src: '/school-of-athens-volpato.webp',
-      crop: '0.26 0 0.48 1',
-      focus: '0.5 0.3',
-      cell: '2',
-      gamma: '0.9',
-      contrast: '1.8',
-      sharpen: '2.5',
+      src: '/pantheon-piranesi.webp',
+      focus: '0.4 0.5',
+      gamma: '0.55',
+      contrast: '1.9',
       'tone-light': 'lines',
-      'tone-dark': 'lines',
-      fade: '0.58 0.16 0 0',
+      'tone-dark': 'lit',
+      fade: '0.15 0.25 0.2 0.2',
     },
-    caption: ['Plate IV · The School of Athens', 'Giovanni Volpato after Raphael · c. 1781 · The Met, CC0'],
-    source: 'https://www.metmuseum.org/art/collection/search/716834',
+    caption: ['Plate IV · The Pantheon', 'Giovanni Battista Piranesi · Vedute di Roma · The Met, CC0'],
+    source: 'https://www.metmuseum.org/art/collection/search/348799',
   },
 ];
 
-onMounted(() => window.atlasPlate?.mount());
+// Preview switcher: on the dev server and Vercel previews only, to compare every plate in
+// every style without query parameters. Choices last for the browser session.
+const preview = ref(false);
+const current = ref({ plate: '', style: '' });
+const styleNames = { coarse: 'Coarse', fine: 'Fine', line: 'Line art', screen: 'Line screen' };
+
+function read() {
+  let style = '';
+  try { style = sessionStorage.getItem('atlas-plate-style') || ''; } catch {}
+  current.value = { plate: document.documentElement.dataset.plate, style };
+}
+
+function nextPlate() {
+  const names = plates.map((p) => p.name);
+  const next = names[(names.indexOf(current.value.plate) + 1) % names.length];
+  document.documentElement.dataset.plate = next;
+  try { sessionStorage.setItem('atlas-plate', next); } catch {}
+  window.atlasPlate?.remount();
+  read();
+}
+
+function setStyle(style) {
+  try {
+    if (style) sessionStorage.setItem('atlas-plate-style', style);
+    else sessionStorage.removeItem('atlas-plate-style');
+  } catch {}
+  window.atlasPlate?.remount();
+  read();
+}
+
+onMounted(() => {
+  window.atlasPlate?.mount();
+  preview.value = import.meta.env.DEV || location.hostname.endsWith('.vercel.app');
+  read();
+});
 
 onBeforeUnmount(() => {
   for (const canvas of document.querySelectorAll('.atlas-plate canvas')) canvas.atlasDispose?.();
@@ -111,4 +139,14 @@ onBeforeUnmount(() => {
       <a :href="plate.source">{{ plate.caption[1] }}</a>
     </p>
   </section>
+  <div v-if="preview" class="atlas-plate-lab" role="group" aria-label="Plate preview">
+    <button type="button" @click="nextPlate">{{ current.plate }} ↻</button>
+    <button
+      v-for="(label, key) in { '': 'Default', ...styleNames }"
+      :key="key"
+      type="button"
+      :aria-pressed="current.style === key"
+      @click="setStyle(key)"
+    >{{ label }}</button>
+  </div>
 </template>
