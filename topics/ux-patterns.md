@@ -115,6 +115,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Supaste](../sites/supaste.md) — A vivid product landing page that uses a simulated clipboard library to explain a native macOS utility.
 - [Superfuture Design Review](../sites/superfuture-design-review.md) — Ten-area design critique ranked by severity with exact fixes; it sends a hidden usage ping.
 - [Tally](../sites/tally.md) — Form builder that sells restraint — plain type, a document you type into, and a free form before any signup.
+- [The A11Y Project](../sites/a11y-project.md) — Community accessibility reference with a WCAG-mapped checklist, posts on accessibility practice, and a resource list; free.
 - [The Internet Designs](../sites/the-internet-designs.md) — Free UI inspiration gallery of designs from X and Pinterest, with masonry browsing, category tabs and colour search.
 - [The Shape of AI](../sites/shape-of-ai.md) — Emily Campbell's 57 AI UX patterns in six groups, each with trade-offs and real product examples; CC BY-NC-SA.
 - [The UXologist](../sites/the-uxologist.md) — Behavioural psychology for product teams: 105 principles with 415 sources, 31 annotated product journeys and a Decision Lab; freemium.
@@ -134,6 +135,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [UX Knowledge Base](../sites/ux-knowledge-base.md) — fuguUX knowledge base of 110 UX patterns, 31 principles, 23 processes and 10 standards, each tied to open sources; free.
 - [UX Patterns for Developers](../sites/ux-patterns-for-developers.md) — 92+ UI patterns, 10 decision guides and a glossary for front-end devs, with an MCP server, WCAG checks and a free MIT licence.
 - [UX Patterns Guide](../sites/ux-patterns-guide.md) — 298 UX/UI patterns in 14 problem families, with 20 lessons, 14 principle chapters, practice cases and work tools; free in-browser.
+- [ux.center](../sites/ux-center.md) — Free UX patterns, guides, a 20-example microcopy library and audit tools by a designer who also sells UX audits and sprints.
 - [Variant](../sites/variant.md) — Explore a prompt-led stream of live interface experiments, then use the examples as inspiration for your own visual direction.
 - [Websitevice](../sites/websitevice.md) — A website inspiration directory organized by industry and site purpose, with short notes on why each example is notable.
 <!-- atlas:sources:end -->

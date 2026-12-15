@@ -88,6 +88,7 @@ How sites document components, design systems and style — for human readers an
 - [Primer](../sites/primer.md) — GitHub's design system, with tokens, primitives, component docs, UI patterns and an MCP server for agents.
 - [Radix](../sites/radix.md) — WorkOS-maintained primitives, Themes, 15px icons and the 12-step Radix Colors system.
 - [Refero Styles](../sites/refero-styles.md) — 2,000+ real brand styles extracted into agent-readable DESIGN.md files, searchable by mood, with an MCP connection.
+- [registry.directory](../sites/registry-directory.md) — Discovery layer for shadcn/ui registries: browse, search and compare 163 public registries with JSON index, Markdown and OpenAPI.
 - [Resend](../sites/resend.md) — Developer email API reference: a crisp entry point for auth and base URLs, clean response codes and an MCP server.
 - [SakaniUI](../sites/sakaniui.md) — Token-driven React design system with a Liquid Glass surface layer, 130+ components, 42 blocks and Figma parity.
 - [Salesforce Lightning Design System](../sites/salesforce-lightning.md) — Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.
@@ -98,6 +99,7 @@ How sites document components, design systems and style — for human readers an
 - [shieldcn](../sites/shieldcn.md) — shadcn-styled README badges, charts and headers from 45+ providers, with a README builder and agent skill.
 - [Shopify Developer Docs](../sites/shopify-docs.md) — Developer docs with strong top-level wayfinding that separates apps, storefronts, agents and references, so different tasks feel distinct.
 - [Shopify Polaris](../sites/shopify-polaris.md) — Shopify's Polaris design system and web components for UI inside the Shopify admin, checkout, POS and customer accounts.
+- [shx.app](../sites/shx.md) — Search and live preview for 211 public shadcn registries and 9.1k items, with dependency comparison and shadcn CLI installs.
 - [Skrewww](../sites/skrewww.md) — React design system where one component set adapts through tokens across shape, surface and brand, with contracts agents can read.
 - [startercn](../sites/startercn.md) — MIT Next.js template for publishing your own shadcn registry, with Fumadocs docs, llms.txt and skill discovery.
 - [Stripe](../sites/stripe.md) — Payment platform API reference: language-switchable code samples, a clear endpoint catalog and an embedded API explorer.
@@ -119,6 +121,7 @@ How sites document components, design systems and style — for human readers an
 - [Uwarp](../sites/uwarp.md) — Free collection of browser tools for designers, from image and document converters to icons, colour and media.
 - [UX Knowledge Base](../sites/ux-knowledge-base.md) — fuguUX knowledge base of 110 UX patterns, 31 principles, 23 processes and 10 standards, each tied to open sources; free.
 - [UX Patterns Guide](../sites/ux-patterns-guide.md) — 298 UX/UI patterns in 14 problem families, with 20 lessons, 14 principle chapters, practice cases and work tools; free in-browser.
+- [ux.center](../sites/ux-center.md) — Free UX patterns, guides, a 20-example microcopy library and audit tools by a designer who also sells UX audits and sprints.
 - [Vercel Agent Skills](../sites/vercel-agent-skills.md) — Vercel Labs skill collection, including a web design review that checks implemented UI against a broad interface guideline set.
 - [Visa Product Design System](../sites/visa-design-system.md) — Visa's chart guidance and examples for business dashboards, with llms.txt and accessibility notes.
 - [Visual Studio Code](../sites/visual-studio-code.md) — Microsoft's code editor site, leading with agent orchestration, dark editor mockups and a live open-source feed.

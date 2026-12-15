@@ -514,6 +514,32 @@
       ]
     },
     {
+      "slug": "a11y-project",
+      "path": "sites/a11y-project.md",
+      "title": "The A11Y Project",
+      "description": "Community accessibility reference with a WCAG-mapped checklist, posts on accessibility practice, and a resource list; free.",
+      "url": "https://www.a11yproject.com",
+      "type": "guidelines",
+      "formats": "accessibility checklist · articles · resources · open-source Eleventy site",
+      "topics": [
+        "accessibility",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use at review, supported by sponsors and Open Collective. The site says its code is open source on GitHub (a11yproject/a11yproject.com); it does not state a licence for the written content on its About page.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "webaim-contrast-checker",
+        "aria-authoring-practices",
+        "checklist-design",
+        "pa11y"
+      ]
+    },
+    {
       "slug": "aave-design",
       "path": "sites/aave-design.md",
       "title": "Aave Design & Engineering",
@@ -2094,6 +2120,36 @@
       ]
     },
     {
+      "slug": "ark-ui",
+      "path": "sites/ark-ui.md",
+      "title": "Ark UI",
+      "description": "Headless library of 45+ accessible components for React, Solid, Vue and Svelte, built on state machines; MIT, with MCP and llms.txt.",
+      "url": "https://ark-ui.com",
+      "type": "component-library",
+      "formats": "headless component library · multi-framework docs · MCP servers · llms.txt",
+      "topics": [
+        "components",
+        "accessibility",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp"
+      ],
+      "pricing": "free",
+      "licence": "Free and open source under MIT at review, a project by Chakra Systems with source at chakra-ui/ark.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "base-ui",
+        "reka-ui",
+        "bits-ui",
+        "nuxt-ui"
+      ]
+    },
+    {
       "slug": "armin-unruh",
       "path": "sites/armin-unruh.md",
       "title": "Armin Unruh",
@@ -3494,6 +3550,35 @@
         "motion-primitives",
         "evil-charts",
         "sona-ui"
+      ]
+    },
+    {
+      "slug": "bits-ui",
+      "path": "sites/bits-ui.md",
+      "title": "Bits UI",
+      "description": "Headless, unstyled, accessible components for Svelte 5, with per-component llms.txt docs and complete Markdown documentation.",
+      "url": "https://bits-ui.com",
+      "type": "component-library",
+      "formats": "Svelte component library · headless primitives · llms.txt docs",
+      "topics": [
+        "components",
+        "accessibility",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "Free and open source under MIT at review, with source at huntabyte/bits-ui.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ark-ui",
+        "reka-ui",
+        "base-ui",
+        "shadcn-ui"
       ]
     },
     {
@@ -18438,6 +18523,38 @@
       ]
     },
     {
+      "slug": "nuxt-ui",
+      "path": "sites/nuxt-ui.md",
+      "title": "Nuxt UI",
+      "description": "Free Vue UI library of 125+ accessible components on Reka UI and Tailwind CSS, with MCP, agent skill and an llms.txt family.",
+      "url": "https://ui.nuxt.com",
+      "type": "component-library",
+      "formats": "Vue component library · Tailwind components · Figma kit · MCP server · agent skill · OpenAPI · llms.txt",
+      "topics": [
+        "components",
+        "accessibility",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp",
+        "skill",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Free and open source under MIT at review, with source at nuxt/ui.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "reka-ui",
+        "ark-ui",
+        "base-ui",
+        "daisyui"
+      ]
+    },
+    {
       "slug": "observable-plot",
       "path": "sites/observable-plot.md",
       "title": "Observable Plot",
@@ -21720,6 +21837,36 @@
       ]
     },
     {
+      "slug": "registry-directory",
+      "path": "sites/registry-directory.md",
+      "title": "registry.directory",
+      "description": "Discovery layer for shadcn/ui registries: browse, search and compare 163 public registries with JSON index, Markdown and OpenAPI.",
+      "url": "https://registry.directory",
+      "type": "directory",
+      "formats": "registry index · search · JSON index · Markdown pages · OpenAPI · llms.txt",
+      "topics": [
+        "components",
+        "agents-and-prompts",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Free to use at review. The catalog is published at stable JSON and Markdown URLs; no reuse licence for the catalog is stated on the site. Some outbound links are affiliate links.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "shx",
+        "shadcn-ui",
+        "shadcn-io",
+        "21st-dev"
+      ]
+    },
+    {
       "slug": "reicon",
       "path": "sites/reicon.md",
       "title": "Reicon",
@@ -21748,6 +21895,34 @@
         "mx-icons",
         "iconoir",
         "icons0"
+      ]
+    },
+    {
+      "slug": "reka-ui",
+      "path": "sites/reka-ui.md",
+      "title": "Reka UI",
+      "description": "Unstyled, accessible Vue primitives: 40+ components, WAI-ARIA behaviour, keyboard and RTL support; free, open source, MIT.",
+      "url": "https://reka-ui.com",
+      "type": "component-library",
+      "formats": "Vue component library · headless primitives · styled examples · llms.txt",
+      "topics": [
+        "components",
+        "accessibility"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "Free and open source under MIT at review, with source at unovue/reka-ui and funding through GitHub sponsors and Open Collective.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ark-ui",
+        "bits-ui",
+        "nuxt-ui",
+        "base-ui"
       ]
     },
     {
@@ -24054,6 +24229,32 @@
         "squarespace",
         "tilda",
         "wedoflow"
+      ]
+    },
+    {
+      "slug": "shx",
+      "path": "sites/shx.md",
+      "title": "shx.app",
+      "description": "Search and live preview for 211 public shadcn registries and 9.1k items, with dependency comparison and shadcn CLI installs.",
+      "url": "https://shx.app",
+      "type": "directory",
+      "formats": "registry index · live previews · dependency comparison · shadcn CLI",
+      "topics": [
+        "components",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use at review. Components stay with their authors and inherit their licences; the site states to check each registry's licence before use.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "registry-directory",
+        "shadcn-ui",
+        "shadcn-io",
+        "21st-dev"
       ]
     },
     {
@@ -28691,6 +28892,34 @@
         "framegui",
         "filmagic",
         "pacdora"
+      ]
+    },
+    {
+      "slug": "ux-center",
+      "path": "sites/ux-center.md",
+      "title": "ux.center",
+      "description": "Free UX patterns, guides, a 20-example microcopy library and audit tools by a designer who also sells UX audits and sprints.",
+      "url": "https://ux.center",
+      "type": "pattern-library",
+      "formats": "UX patterns · guides · microcopy examples · glossary · interactive tools · llms.txt",
+      "topics": [
+        "ux-patterns",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "freemium",
+      "licence": "Free to read at review, in Turkish, English and German, with no account. Paid services are separate: a $79 single-flow UX audit, a $399 whole-app audit and $999 or $1,949 design-and-ship sprints. No reuse licence for the free content is stated.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ux-patterns-for-developers",
+        "the-uxologist",
+        "checklist-design",
+        "baymard-ecommerce-design-examples"
       ]
     },
     {
