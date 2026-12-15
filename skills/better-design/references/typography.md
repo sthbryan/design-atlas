@@ -1,0 +1,137 @@
+# Typography
+
+Typography carries most of the interface. Get the scale, line-height, weight and measure right before adding typefaces or effects. Use the project's styling system for every fix instead of adding ad hoc classes.
+
+## Contents
+
+- [Families and loading](#families-and-loading)
+- [Roles and scale](#roles-and-scale)
+- [Line height and weight](#line-height-and-weight)
+- [Tracking and case](#tracking-and-case)
+- [Measure and wrapping](#measure-and-wrapping)
+- [Numerals and data](#numerals-and-data)
+- [Truncation and overflow](#truncation-and-overflow)
+- [Links, punctuation and detail](#links-punctuation-and-detail)
+- [Accessibility and performance](#accessibility-and-performance)
+- [Checklist](#checklist)
+
+## Families and loading
+
+- Most products need one or two families. Marketing, editorial or brand surfaces may use three. Every extra family, weight and size dilutes hierarchy and adds loading cost.
+- Pair for contrast: a serif display with a sans body, a grotesque with a mono label, a warm text face with a geometric display. Two near-identical sans faces read as a mistake.
+- Choose faces from the subject world and dials, not category reflex. Inter or Geist alone is fine when the project already uses them; choosing the default because it is safe is not a direction.
+- Load every weight and style the design uses. Browsers synthesise missing bold or italic and distort the face. If synthesis is disabled, verify the fallback and disable only the unwanted mode.
+- Prefer `font-weight`, `font-variation-settings` only for axes without a property, and `font-variant-numeric` over raw feature tags. Use properties so fallbacks still work.
+- Define fallback stacks that match metrics where possible (`size-adjust`, `ascent-override`, `descent-override` on a local fallback face) to reduce layout shift.
+- Load fonts with `font-display: swap`, preload only the faces needed above the fold, and subset to the character sets used. Do not load five weights to use two.
+- System fonts are a valid deliberate choice for speed and native feel, especially in product UI. Name the full stack and check rendering on Windows and macOS if both matter.
+- Never use a font you have no right to embed. Check licence when copying or self-hosting fonts.
+
+## Roles and scale
+
+Define sizes by role, not isolated numbers. Each role carries size, line-height, weight and tracking together. A modular ratio between 1.2 and 1.25 works for product UI; 1.25 to 1.333 suits marketing pages. Do not invent a new size for one label.
+
+A starting scale, to adapt to the product's text and density:
+
+| Role | Size | Line height | Weight | Tracking | Use |
+|---|---|---|---|---|---|
+| caption | 12px / 0.75rem | 16px | 400 to 500 | 0 | Timestamps, helper metadata, footnotes |
+| label | 13px / 0.8125rem | 16px | 500 | 0 (uppercase +0.05em) | Field labels, table headers, chips |
+| body-sm | 14px / 0.875rem | 20px | 400 | 0 | Secondary text, dense tables, compact UI |
+| body | 16px / 1rem | 24px (1.5) | 400 | 0 | Default reading and form text |
+| lead | 18px / 1.125rem | 28px | 400 | 0 | Intro paragraphs, marketing subheads |
+| h4 | 20px / 1.25rem | 26px | 500 to 600 | -0.01em | Card titles, subsection headings |
+| h3 | 24px / 1.5rem | 30px | 600 | -0.01em | Section headings |
+| h2 | 32px / 2rem | 38px | 600 | -0.015em | Page section titles |
+| h1 | 40px / 2.5rem | 46px | 600 | -0.02em | Page title |
+| display | 56 to 72px | 1.05 | 500 to 700 | -0.02 to -0.03em | Marketing hero only, usually capped at 6rem |
+
+Rules:
+
+- Heading sizes descend with level. A subordinate heading never overpowers its parent; where the scale runs out, separate deep levels by weight or colour.
+- Do not skip levels in markup for style. Use the heading level that describes structure and the class for its size.
+- A heading is not smaller than body text unless it is a deliberate overline or label. Avoid tiny tracked overlines above every section.
+- Set `html` font size at the browser default and size with `rem`; never shrink the root font size to fit. Users who increase their default font size should get larger text, not broken layout.
+- Fluid type with `clamp()` suits marketing headings, for example `clamp(2.25rem, 1.5rem + 3vw, 4.5rem)`. Keep body text stable or gently fluid; do not shrink body text on mobile below 15px, and keep form inputs at 16px minimum on iOS.
+- Monospace belongs to code, data, IDs and measurement, unless the subject world genuinely uses it. Do not use monospace as a shortcut for technical character.
+
+## Line height and weight
+
+- Use unitless line-height so it scales with font size. Fixed pixel line-height breaks when text wraps or zooms.
+- Display and tight headings: 1.05 to 1.15. Headings: 1.15 to 1.3. Body copy: 1.5 to 1.6. Long-form reading: 1.5 to 1.65. Labels and single-line UI: 1.2 to 1.4.
+- Any text that can wrap to three or more lines gets at least 1.4, even inside a constrained card or row.
+- Weight 400 or heavier below 18px. Light weights 100 to 300 only at 28px and above, and still check contrast; light text on light backgrounds is hard to read regardless of size.
+- Use no more than three weights in a product. Two (400 and 600) usually suffice. Avoid intermediate weights that exist only on one platform or get synthesised.
+- Selected tabs, buttons and list rows should not shift layout when weight changes. Use a hidden bold placeholder, colour and background, or a fixed width instead of bolding on selection.
+- Uppercase needs more tracking and usually a smaller size. Never set long body text in uppercase; short labels only.
+
+## Tracking and case
+
+- Headings at 24px and up take -0.01 to -0.02em; large display may reach -0.02 to -0.03em. Keep -0.04em as a floor; beyond that letters collide.
+- Uppercase labels at 14px or less take +0.05em. Small caps and all-caps buttons also need spacial tracking if they are used at all.
+- Body copy stays at 0. Do not add tracking to entire paragraphs for style unless the design deliberately uses it with a verified legibility check.
+- Set text in natural case in source and transform with `text-transform` for display. A redesign should not require rewriting copy.
+- Avoid all-caps sentences and long labels. Use sentence case for buttons, labels, errors and headings unless the brand explicitly establishes title case.
+- Kerning is on by default in modern fonts. Do not set `font-kerning: none` to "fix" spacing; adjust tracking or choose another face.
+
+## Measure and wrapping
+
+- Long-form text caps at 60 to 75 characters per line (about 65ch ideal). Use `max-width` in `ch` or a matching pixel cap. Interface labels and short descriptions can be narrower.
+- Left-align interface text (`text-align: start`, which also handles RTL). Justified text belongs only in deliberate editorial layouts with hyphenation.
+- `text-wrap: balance` on headings and short descriptions evens out line breaks. Never on long paragraphs; Chromium stops balancing beyond a few lines. `text-wrap: pretty` prevents a single orphan word on the last line of paragraphs and is safe for long-form.
+- Use `overflow-wrap: break-word` where long URLs, hashes, emails or product codes could overflow. Keep `min-width: 0` on flex and grid children that contain truncating text.
+- Avoid manual `<br>` in headings. Let the measure wrap, or use `max-width` per heading when the line break is a deliberate part of the composition (verify at narrow widths and zoom).
+- `white-space: nowrap` on short labels, badges and buttons where a break looks broken, not on anything that can grow with localization.
+- Hyphenation only for long editorial text with `lang` set and `hyphens: auto`; never in interface labels or buttons.
+- Vertical rhythm: keep spacing between headings and following body smaller than the space before the heading. A heading belongs to what follows it.
+- Check wrapping at 320px, at 200% zoom and with translated or longer text.
+
+## Numerals and data
+
+- `font-variant-numeric: tabular-nums` for timers, counters, prices, scores, KPI values and numeric table columns. Leave numbers in prose proportional.
+- Align numeric table columns right and keep one decimal precision per column. Use locale-aware formatting via `Intl.NumberFormat`.
+- Pair units with non-breaking spaces where they must stay together: `10 MB`, `$12`, `2 h 15 min`, `⌘ K`.
+- Break long numeric strings gracefully on small screens instead of overflowing or clipping.
+- Show signs, deltas and direction with text or icon plus colour, never colour alone.
+
+## Truncation and overflow
+
+- Single line: `overflow: hidden; text-overflow: ellipsis; white-space: nowrap;` (Tailwind `truncate`). Multi-line: line-clamp with overflow hidden; test the ellipsis at real widths.
+- Every truncated value needs a way back to the full value: a tooltip available on hover and focus, an expand control, a detail panel or a title attribute used with visible affordance. Titles alone are not enough on touch or keyboard.
+- Truncate where content is genuinely secondary (long file names, URLs in a table). Do not truncate the primary heading or the answer the user came for.
+- Prefer wrap over truncation for error messages, field labels and anything the user must act on.
+- When text is clamped in a card, keep the whole card or title link accessible; do not hide the only route to the detail.
+
+## Links, punctuation and detail
+
+- Underline links in running text. In navigation, cards and standalone actions, underline on hover and style the link distinctly. Never rely on colour alone to identify a link.
+- Set `text-underline-offset` so the underline clears descenders, and use reasonable thickness. Prefer `text-decoration-skip-ink: auto` and check underlines that cross descenders.
+- Render typographic punctuation: curly quotes and apostrophes, en dash for ranges, ellipsis character for UI truncation or intentional pauses, multiplication sign for dimensions. Code keeps straight quotes.
+- UI labels use sentence case and plain punctuation. Avoid exclamation marks, multiple question marks and decorative symbols in labels.
+- Do not use em dashes in UI copy or interface microcopy; use commas, colons, parentheses or two sentences. (Technical or legal text follows the project's editorial rules.)
+- Font features such as small caps, old-style figures or ligatures are optional polish. Turn them on through properties where available, check the typeface supports them, and disable if the fallback renders missing glyphs.
+- Drop caps, hanging punctuation, pull quotes and editorial grids belong to reading or brand surfaces; do not apply them to product controls.
+
+## Accessibility and performance
+
+- Body text and placeholders meet 4.5:1 contrast; large text 3:1. Do not use transparency to make secondary text if it fails contrast; use a token with verified contrast.
+- Text must survive 200% zoom and browser text resize without clipping or overlapping. Avoid fixed-height containers for text; use min-height and allow growth.
+- Keep form inputs at 16px or more on iOS so focusing does not zoom the page. Never disable user scaling in the viewport meta.
+- Ensure focus indicators remain visible around text links and controls, with 3:1 contrast against adjacent colours.
+- Line height and letter spacing may be overridden by reader tools; leave room so customized spacing does not clip content.
+- Use `lang` attributes on pages and inline foreign-language phrases for screen readers and hyphenation.
+- Preload the primary font, avoid loading fonts below the fold, use `font-display: swap`, and measure CLS from font swap. A flash of unstyled text is better than invisible text for seconds.
+- A wall of text with no headings, lists or spacing needs structure before font changes.
+
+## Checklist
+
+- One to three families, every used weight loaded, fallbacks defined.
+- Semantic role scale, heading levels descend, no random sizes.
+- Line-height unitless and adequate for wrapping text.
+- Measure capped, headings balanced, no orphans or widows at target widths.
+- Weight 400 or heavier below 18px; no light-weight small text.
+- Tracking by size; body tracking zero; natural case in source.
+- Numerals tabular where values change or compare.
+- Truncation has a way back; long words and URLs break; no overflow at 320px or 200% zoom.
+- Links underlined in prose; focus visible; contrast measured.
+- Inputs at 16px on iOS; fonts preloaded and swapped; CLS checked.

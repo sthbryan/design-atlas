@@ -1,0 +1,168 @@
+# Direction
+
+Direction is the set of choices that makes a screen belong to this product instead of to its category. Decide it before tokens, components or copy. This file covers surfaces, dials, the direction record, the anti-default check, stock looks and how to study references.
+
+## Contents
+
+- [Surfaces](#surfaces)
+- [Dials](#dials)
+- [The direction record](#the-direction-record)
+- [Quiet chrome, one bright element](#quiet-chrome-one-bright-element)
+- [The anti-default check](#the-anti-default-check)
+- [Surface defaults to beat](#surface-defaults-to-beat)
+- [Named styles and their stock versions](#named-styles-and-their-stock-versions)
+- [Studying references](#studying-references)
+- [Offering choices](#offering-choices)
+- [Redesigns](#redesigns)
+- [Handoff brief](#handoff-brief)
+
+## Surfaces
+
+Pick one surface per screen. Each has its own job, density and expression budget.
+
+| Surface | Job | Density | Expression | Entry point |
+|---|---|---|---|---|
+| Marketing | Convince a stranger to try, buy or book | Low to medium | One bold move plus restraint | One clear claim and primary action above the fold |
+| Product | Let a person finish work | High, without card piles | Quiet chrome, rich work surface | The task, status and next action visible at once |
+| Reading | Let a person read or look something up | Medium | Typography carries the look | Title, metadata and readable measure |
+| Transactional | Complete a payment, booking or signup | Low to medium | Reassuring, minimal surprises | Total, steps and a persistent primary action |
+| Editorial or brand | Make a mood or story memorable | Low | Art direction leads | A single strong image, scene or typographic gesture |
+
+A marketing hero inside a dashboard, or campaign copy inside settings, is a surface mismatch. Split the surfaces.
+
+## Dials
+
+Set these three dials from 1 to 10 before choosing defaults. Infer them from the product, audience and brief. The table in `SKILL.md` gives starting ranges; adjust by the specific screen.
+
+- **Expression:** how far the visual language may depart from convention.
+- **Density:** how much information a screen holds at once.
+- **Motion:** how much animation and gesture the interface uses.
+
+Write them down: "Expression 4, Density 8, Motion 2." They settle later arguments: a dense operations console does not get soft pastel gradients and staggered hero cards; an art-directed launch page does not get generic dashboard tables.
+
+When a default from this skill conflicts with a dial, the dial wins and you note the reason in one line. Example: a luxury editorial site at Expression 8 may use a serif display face and generous whitespace, while a finance dashboard at Expression 3 uses one sans family and dense rows.
+
+## The direction record
+
+Write five lines before tokens or code. Keep them in DESIGN.md and the handoff.
+
+```text
+Audience and job: warehouse supervisors on a tablet, walking the floor, checking which deliveries are late.
+Subject world: the dispatch board and kraft shipping label, with stencil marks, grid paper and a red grease-pencil mark for late.
+Signature element: the late-exception counter drawn as a stamped rectangle that grows sharper as the delay increases.
+Will not: marketing hero, glass cards, rounded pill buttons, gradient KPI tiles, decorative truck illustrations.
+References: sites/linear.md (quiet chrome), sites/ramps.md (token ramps), live example dispatch interface (observed row density).
+```
+
+Rules for the record:
+
+- **Audience and job** names the person, the setting and the decision they came to make. Not "users" or "anyone".
+- **Subject world** is concrete enough to settle an argument. It comes from the product's own materials, language, tools, data or physical setting, not from the category's usual look.
+- **Signature element** is one thing that could only belong to this product. It can be a visual device, an interaction, a layout move or a way of showing data. It does not need to be loud.
+- **Will not** lists specific defaults this direction rejects. "No purple gradient", not "not boring".
+- **References** are two to five sources with what you take and what you leave. Attribute them. A gallery URL is not a site page; name the individual examples you looked at.
+
+## Quiet chrome, one bright element
+
+Richness is a budget. Spend it where it carries meaning.
+
+- The chrome (navigation, buttons, surfaces, body copy, forms) stays quiet: tinted neutrals, one accent, controlled type, no glows, no effect stacking.
+- One or two content moments carry the craft: a rendered product object, a real photograph, a strong chart, an illustrated map, a crafted data view, a signature transition, an unusually good empty state.
+- A screen with no rich moment is a wireframe. A screen where everything glows is slop. The target is quiet, deliberate chrome around something worth looking at.
+- Real material beats decoration: show the product, the place, the data or the work with plausible content. Do not draw fake browser windows or abstract blobs to fill space.
+
+## The anti-default check
+
+An agent with no context produces a predictable plan for every surface. This check runs before code, for new work and redesigns, and never gets skipped because the brief names a style.
+
+1. Write the default plan for this surface in three lines, or start from the stock version of the named style in the table below.
+2. Compare your plan with it on six axes:
+   - page structure and section order
+   - typography family, scale and treatment
+   - palette and colour roles
+   - signature element
+   - imagery and iconography
+   - motion and interaction
+3. Count the matches. Traits the brief explicitly asked for are fixed and do not count as matches; every other stock trait does. Three or more matches means the plan is the default: revise it.
+4. Confirm the plan has at least one element that could only belong to this product.
+5. State in one line what changed, then update DESIGN.md and the direction record.
+
+Matching one axis is normal. Matching two is acceptable when the product genuinely fits the convention and the other axes carry the identity.
+
+## Surface defaults to beat
+
+| Surface | The predictable plan |
+|---|---|
+| Landing page | Centred hero with a pill badge, two-line headline, two buttons over a soft glow. Logo strip, three icon cards, alternating image and text rows, three testimonials, three pricing tiers with the middle highlighted, FAQ accordion, four-column footer. Indigo accent, fade-up on every section. |
+| Dashboard | Fixed left sidebar, top bar with search and avatar, four KPI cards with green plus-percentage, one line chart titled Overview, one table with Name, Status, Date, Actions. Slate greys, every block in a rounded card with a small shadow. |
+| Settings | Left tabs, a stack of cards each saving itself, toggles with no explanation, red Delete button floating alone. |
+| Pricing | Three equal columns, Most popular badge on the middle, equal-length checkmark lists, monthly yearly toggle, FAQ. |
+| Docs | Left navigation, narrow centred prose, right table of contents, purple accent, monospace headings, search box styled like a code editor. |
+| Portfolio | Huge name, cream background, high-contrast serif display, terracotta accent, grid of project cards that zoom on hover. |
+| AI product | Near-black background, purple to cyan gradient, sparkle icons, glowing orb, chat box in the hero, faint grid lines. |
+| Checkout | Stepper with three circles, grey form card, tiny muted labels, blue pay button, no order summary on mobile. |
+| Data table | Zebra stripes, every column except one left aligned, tiny grey headers, no empty state, pagination hidden at the bottom. |
+| Component or design system demo | Same radius, same soft shadow and same lift-on-hover on every element, icon in a tinted square above every label. |
+
+## Named styles and their stock versions
+
+When the brief names a style, that style has a default version too. The requested traits are fixed; the rest of the stock look is the thing to beat.
+
+| Style | Stock version |
+|---|---|
+| Brutalist | Thick black borders on every box, yellow or lime accent, hard offset shadows, all-caps headings, a rotated sticker. |
+| Glass | Purple to blue gradient or blurred colour blobs behind frosted white cards, hairline white edges, heavy blur on every layer, low-contrast white text. |
+| Y2K or acid | Chrome gradient headings, magenta and cyan glow on black, warped type, stars and sparkles, scrolling marquee. |
+| Minimal SaaS | White background, Inter, one indigo accent, centred hero, three feature cards, soft shadows, lots of empty space with no idea. |
+| Luxury | Cream or black ground, high-contrast serif in tracked capitals, gold hairlines, tiny letter-spaced labels. |
+| Editorial | Cream paper, high-contrast serif, hairline rules, small monospace labels, asymmetric image grid. |
+| Terminal | Near-black, one neon accent, monospace everywhere, visible grid lines, fake command prompts. |
+| Swiss poster | Uppercase grotesque, heavy grid, single red accent, oversized numbers. |
+| Kids | Rainbow primaries, emoji icons, bubbly rounded display face, confetti on success, bounce on everything. |
+| Pixel or retro game | One pixel font for everything, CRT scanlines and glow, saturated primaries, blinking cursor. |
+| Dark AI tool | Near-black, violet gradient, glass panels, sparkle icons, glowing border around one card. |
+
+Departures are defaults too. Editorial, terminal and Swiss poster are what agents reach for when told to avoid the list above. Choosing one still needs a reason from the subject world, not just the wish to look different.
+
+## Studying references
+
+References teach moves, not skin. Use two to five, from the Design Atlas when it is installed or direct live sites.
+
+1. Look for the specific decision, not the whole page: how the navigation handles depth, how the type scale creates hierarchy, how a table shows selection, how a transition explains where a card went.
+2. Inspect the real site at desktop and phone widths when possible. A gallery card or thumbnail is not current visual evidence. When the sibling `design-atlas` skill is installed and a local Chromium-based browser is present, its `scripts/shot.mjs` captures desktop and phone widths headlessly into a temp folder; otherwise use the host browser tools. Keep screenshots out of the repository.
+3. Separate what you measured or saw from what the atlas page or your memory says. Label unseen judgments `not visually verified`.
+4. Extract the transferable rule in your own words and write down what you will not carry over (brand marks, distinctive copy, proprietary layouts, signature illustrations).
+5. For a whole look, study the palette roles, type roles, spacing rhythm, radius and elevation language, component states and motion feel, then rebuild those values for the new product's content. Do not republish another brand's tokens as your own brand.
+6. Licence matters only when code, fonts, icons or images will be copied into the product. Ideas need no permission; assets do. When copying, check the source's licence and attribution requirement first.
+
+## Offering choices
+
+If the user has no direction and the choice would materially change the design, offer two or three distinct directions. Each gets a name, a one-line idea, one reference, why it fits the product and a tradeoff. Recommend one.
+
+Do not turn the direction into a questionnaire. If the user already fixed the direction, proceed. If a reasonable choice exists and the task is small, pick one, state it in the record and move on.
+
+## Redesigns
+
+A redesign inherits trust and habits. Before changing visuals, list what must stay:
+
+- routes, URLs, deep links and navigation labels people know
+- data meanings, status colours with established meanings, and legal or factual copy
+- working flows and keyboard behaviour, especially frequent operator paths
+- brand elements that are fixed by the brief or existing guidelines
+- content hierarchy that already works
+
+Then change only the layer the brief names. A polish request keeps layout and palette unless the audit shows they are the problem. A full redesign writes a new direction record and maps old components to new tokens instead of silently dropping edge cases.
+
+## Handoff brief
+
+When another agent or designer builds from this direction, hand off:
+
+- surface and dials
+- the five-line direction record
+- DESIGN.md path or token summary
+- references with exact URLs and what to adapt
+- signature element and how it should behave in states and motion
+- constraints, widths, themes and things to preserve
+- open questions and anything not visually verified
+
+Keep it short enough to read in one pass. The build agent owns execution; the brief owns intent.

@@ -39,7 +39,7 @@ sidebar: false
   <a href="/skills#install">Setup guide →</a>
 </div>
 
-Install both skills to search the catalog and turn references into a working interface with your coding agent.
+Install the skills to search the catalog, turn references into a working interface and apply a standalone design playbook with your coding agent.
 
 ```sh
 npx skills add sthbryan/design-atlas
