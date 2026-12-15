@@ -141,9 +141,10 @@ References teach moves, not skin. Use existing evidence first. Research only unr
 1. Look for the specific decision, not the whole page: how the navigation handles depth, how the type scale creates hierarchy, how a table shows selection, how a transition explains where a card went.
 2. Inspect the real site at desktop and phone widths when possible. A gallery card or thumbnail is not current visual evidence. When the sibling `design-atlas` skill is installed and a local Chromium-based browser is present, its `scripts/shot.mjs` captures desktop and phone widths headlessly into a temp folder; otherwise use the host browser tools. Keep screenshots out of the repository.
 3. Separate what you measured or saw from what the atlas page or your memory says. Label unseen judgments `not visually verified`.
-4. Extract the transferable rule in your own words and write down what you will not carry over (brand marks, distinctive copy, proprietary layouts, signature illustrations).
+4. Extract the transferable rule in your own words. Sort each reference into **Keep** (density, composition, material, type rhythm, colour temperature, motion attitude), **Change** (subject, copy, exact layout) and **Do not copy** (brand marks, distinctive copy, claims, proprietary layouts, signature illustrations). Label each note `observed`, `provided` or `inferred`.
 5. For a whole look, study the palette roles, type roles, spacing rhythm, radius and elevation language, component states and motion feel, then rebuild those values for the new product's content. Do not republish another brand's tokens as your own brand.
-6. Licence matters only when code, fonts, icons or images will be copied into the product. Ideas need no permission; assets do. When copying, check the source's licence and attribution requirement first.
+6. For an existing brand, read colours and fonts from its own stylesheet or tokens (search the CSS for hex, `rgb(`, `oklch(` and `font-family`). Never reproduce a brand palette from memory.
+7. Licence matters only when code, fonts, icons or images will be copied into the product. Ideas need no permission; assets do. When copying, check the source's licence and attribution requirement first.
 
 ## Offering choices
 

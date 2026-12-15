@@ -44,6 +44,7 @@ Skills are instruction files (a `SKILL.md`, often with references and scripts) t
 - [Nord Design System](../sites/nord-design-system.md) — Nordhealth's health-care design system, with 65 Web Components documented as contracts, status badges and installable agent skills.
 - [Nucleo](../sites/nucleo.md) — A polished SVG icon system with sharply differentiated families, a desktop editor, and an agent workflow for licensed icons.
 - [Oil UI](../sites/oiloil.md) — Open-source UI design skill for Claude Code and Codex that teaches agents to produce designed interfaces.
+- [OpenDesign](../sites/open-design.md) — Apache-2.0 local design engine for coding agents, with 151 forkable DESIGN.md packages, a large skill catalogue and MCP.
 - [Playwright CLI](../sites/playwright-cli.md) — Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.
 - [Remotion Agent Skills](../sites/remotion-skills.md) — Official agent skills for Remotion video projects, covering creation, markup, maps, captions, rendering and upgrades.
 - [Shadcn Labs Skills](../sites/shadcn-skills.md) — Six MIT skills: launch a shadcn registry, generate, audit and extend SVG icon sets, Tailwind-to-StyleX.

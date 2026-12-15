@@ -81,6 +81,7 @@ Version 1.1.0 added worst-case data and layout-shift testing, a phone baseline, 
 | [better-design](https://github.com/Moddingflow/better-design/tree/c373ad7) | Moddingflow | MIT | Optical centring, upload states, blind multi-brief testing |
 | [design-system-skills](https://github.com/dylantarre/design-system-skills/tree/45bddad) | Dylan Tarre | MIT | Layout primitive vocabulary, fluid type formula |
 | [ux-writing-skill](https://github.com/content-designer/ux-writing-skill/tree/98cacde) | content-designer | MIT | Reading-level targets, voice chart |
+| [OpenDesign](https://github.com/nexu-io/open-design/tree/b7b1fc1): `skills/reference-design-contract`, `apps/daemon/src/prompts/discovery.ts`, `docs/critique-theater.md` | Powerformer, Inc. (nexu-io) | Apache-2.0 | Keep, Change and Do not copy per reference with observed, provided and inferred labels; colours read from the brand's CSS, never from memory; the second-agent test for a design record; re-scoring after the build; accent seen at most twice; weighted jury with the author's score at zero; the responsive width sweep |
 | [GOV.UK Design System validation pattern](https://design-system.service.gov.uk/patterns/validation/) | Government Digital Service | OGL v3 (docs), MIT (code) | Error title prefix, `novalidate`, forgiving input formats |
 
 Foundations cited as concepts: Every Layout (Heydon Pickering, Andy Bell), Utopia fluid type, Material 3 shape and elevation, Apple Human Interface Guidelines, Baymard Institute form research, and Maxwell Barvian's fluid type and zoom analysis.

@@ -11,6 +11,7 @@ Read back through the session and the diff for five kinds of evidence:
 - **Repeated nudges** on one value. Record where it ended up, not each step.
 - **Rejections**: reverted commits, discarded variants, a chosen mockup over another.
 - **Confirmed non-obvious choices**: "yes, keep the numbers right-aligned in that column".
+- **Approved options outrank reviews.** When a reviewer, a jury or a checklist asks to change something the user picked on sight, report the finding and leave the choice standing unless it breaks a floor rule (accessibility, honesty, a working control).
 
 ## Turn signals into rules
 

@@ -140,7 +140,7 @@ Use this as a binary gate before calling work done. Each row is `Pass`, `Fail`, 
 
 Run these before the verdict on new screens and redesigns:
 
-- **Fresh eyes.** When the host supports subagents, give a reviewer the brief, the direction and the screenshots, without the build conversation, and ask what it would change first.
+- **Fresh eyes.** When the host supports subagents, give a reviewer the brief, the direction and the screenshots, without the build conversation, and ask what it would change first. For a full jury, score critic, brand, accessibility and copy separately and weight the critic most (0.4, then 0.2 each). The author's own score counts for nothing.
 - **Captures you looked at.** Settle entrance motion (`--reduced-motion` in `scripts/shot.mjs`) before capturing, then open each PNG and confirm it is not blank, half-loaded or the wrong section. Include the width the user actually works at.
 - **Every reachable state.** Open, closed, hover, focus, error, empty and overlong content, with the worst-case fixture from [stress testing](stress-test.md).
 - **Memory test.** Describe the first viewport as someone would an hour later. If the description is only a mood ("clean, modern"), the screen has no idea yet.
@@ -176,7 +176,7 @@ If most lines will change, plan all passes first and write the new version once,
 
 ## Score the plan before building
 
-For new screens, score the written plan from 1 to 5 on argument (does it answer the task), hierarchy, specificity to this product, restraint, execution risk and variety against recent work. Revise anything under 3 before writing production code. When a reflex rule from [tells](tells.md) is overridden on purpose, record the rule, the reason and the evidence that the exception serves the task. Floor rules (accessibility, honesty, working controls) are never waived.
+For new screens, score the written plan from 1 to 5 on argument (does it answer the task), hierarchy, specificity to this product, restraint, execution risk and variety against recent work. Revise anything under 3 before writing production code, then score the built screen again on the same axes: an argument that held on paper can drift in the build. Two passes are normal. When a reflex rule from [tells](tells.md) is overridden on purpose, record the rule, the reason and the evidence that the exception serves the task. Floor rules (accessibility, honesty, working controls) are never waived.
 
 ## Weigh the evidence
 

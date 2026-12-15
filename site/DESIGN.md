@@ -224,11 +224,11 @@ The identity of the Design Atlas website, a VitePress theme in `site/.vitepress/
 
 - Surface: reading, with product density on the lists.
 - Audience and job: designers, developers and coding agents picking a reviewed reference and checking its licence and agent channels first, on desktop or phone.
-- Subject world: a contemporary reference library with orbital line drawings, compact indexes and generous reading margins.
+- Subject world: a contemporary reference library shown as a museum print room: one public-domain plate under a caption, compact indexes and generous reading margins.
 - Signature element: the gazetteer row. Name and description, then four slots in a fixed order: verdict, licence class, agent channels, reviewed date. A header labels the columns when they fit; a legend explains the licence badges.
-- Home cover: a hero band with the title, the lede and the two ways in, a figures strip counting the catalog (references, hubs, shippable licences, latest review), four featured topics, five recent reviews and an agent installation shortcut.
+- Home cover: a full-viewport plate, picked at random once per browser session (kept in `sessionStorage`): Apollo Belvedere on a near-black plate beside Roman capitals, or Raimondi's Parnassus engraving printed on the page under a centred sans title. Both are public-domain works, Bayer-dithered in one ink and credited like an exhibit. The navigation has no background or rule while the page sits at the top, so it reads as part of the plate. Then a figures strip counting the catalog (references, hubs, shippable licences, latest review), four featured topics, five recent reviews and an agent installation shortcut.
 - The orbital favicon repeats the cover geometry; the social image still shows the previous identity.
-- Will not: screenshot card grids, a gradient hero, a purple accent, colour-only licence signals, animated lists.
+- Will not: screenshot card grids, a gradient hero, a purple accent, colour-only licence signals, animated lists, AI-generated cover art, a plate without its credit.
 
 ## Colors
 
@@ -298,8 +298,9 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 | Home paths | `button-primary` accent link and outlined secondary link, 48px high | `button-primary-hover`; wrap and stretch on narrow screens |
 | Sidebar item | `sidebar-item-active` on the current row | Active row gets the accent indicator; hover text stays 400 |
 | Footer | Compact navigation below one rule | Guide, contribution and data links replace sequential paging |
-| Cover figures | `border`, `text-muted`; a `dl` between two rules, two columns below 52rem and four above | Values derived from the catalog, never typed |
-| Home hero | At least one small viewport minus navigation, up to 1376px wide. Atlas uses graphite accent in light mode and white accent-strong in dark mode | Drawing centred above the title under 768px at 128 to 352px high, reserving 30rem for navigation and copy |
+| Cover figures | `border`, `text-muted`; a `dl` between two rules, two columns below 52rem and four above; values in the editorial serif at 28 to 44px, like a colophon | Values derived from the catalog, never typed |
+| Home section headings | Editorial serif, regular weight, 28 to 40px, so the plate's voice continues below the fold | Other pages keep the sans h2 |
+| Home plate | Full-bleed, one small viewport tall, running under the transparent navigation. A head script sets `html[data-plate]` before first paint and keeps it for the session (`?plate=belvedere` or `?plate=parnassus` forces one without storing it). A new plate is listed in `config.js`, `AtlasHero.vue` and the visibility rule in `style.css`. Belvedere: plate `#0E0F11`, ink `#F4F2EC`, muted `#B9B7B0`, caption `#8E8C86` in both themes, the nav switches to light text at the top; 3px cells over the right 58%. Parnassus: page `bg` and `text` as ink in each theme, the engraving's lines inked (light on dark in dark mode), 2px cells across the lower half, faded in from its top edge. The canvas (8×8 Bayer) fades in only after its first frame; the ink resolves over 1.1s and brightens around a mouse pointer | Static frame with reduced motion; touch has no spotlight; title scales with the viewport height as well as its width |
 | Hub heading | Title and muted introduction | Plain background |
 | Latest reviews | The same legend, header and gazetteer row as every list | Five most recent pages, newest first |
 | Featured topics | Four cards using the original topic icons | Two columns on phones and four from 960px |
@@ -351,7 +352,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 | Row container 36rem | Slots stack in a right-hand column |
 | Row container 52rem | Header appears; slots take fixed columns (7, 8.5, 9, 6.5rem); keys become screen-reader text |
 | Viewport under 36rem | Home paths wrap and stretch; site facts use compact label/value rows; topic card titles return to 16px and counts may wrap |
-| Viewport under 48rem | Hero becomes one column with the Atlas print above the title and centred text |
+| Viewport under 48rem | Plate copy sits at the top; the artwork fills the lower 42 to 46%; the paths stretch |
 | Viewport 52rem | Cover figures take four columns instead of two |
 | Viewport 768px | Nav links move behind the menu button |
 | Viewport 960px | Sidebar stays open on interior pages; featured topics take two columns below 960px and four from 960px |
@@ -404,9 +405,10 @@ Test at 320, 390, 768 and 1280px plus 200% zoom (L3), with no horizontal page sc
 ## Provenance
 
 - Date: 2026-12-15.
-- Cover art: original AI-generated Atlas engraving in WebP. The monochrome print and celestial motif draw on supplied dither examples.
+- Cover art: Apollo Belvedere (Vatican Museums, Roman copy c. 120–140 CE), photograph by Marie-Lan Nguyen (Jastrow) released into the public domain on Wikimedia Commons, cropped to head and shoulders; and Marcantonio Raimondi, Apollo on Parnassus after Raphael, c. 1517, The Met, CC0, cropped to the upper 57%. Both are dithered in the browser. Direction drawn from supplied references (Hermes Desktop, earningscalls.dev, img-dither): one ink, one plate, a museum caption.
 - Standard: values below follow `resolved-conflicts.md` in the `design-atlas-ui` skill except where the Overrides table names a token.
 - Visual references via Godly on 2026-12-13 at 1280px include [Cofounder](https://cofounder.co/) for off-centre illustration and [Gumloop](https://www.gumloop.com/) for paired actions. Only layout ideas were used.
+- Changed on 2026-12-15: the AI-generated Atlas cover became two dithered public-domain plates of Apollo shown at random, the navigation turned transparent at the top of the home page, which also fixes the solid accent square shown while the old image loaded.
 - Changed on 2026-12-15: documentation pass aligned the type stacks with `style.css`, added the primary path, callout title and sidebar selection components, corrected the accent and pill notes, and sorted the responsive table. No colour or motion token changed.
 - Read: `site/.vitepress/`, `site/.vitepress/theme/style.css`, the design-atlas-ui references and the five atlas pages above.
 - Measured: contrast ratios and OKLCH values, computed from the hex values by the check.

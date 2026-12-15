@@ -17,7 +17,6 @@
   --color-danger: #A93236;
   --color-danger-soft: #FBE5E4;
 
-  --dur-transit: 3s;
   --font-editorial: Georgia, serif;
   --font-heading: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -407,154 +406,290 @@ body {
   }
 }
 
-.atlas-titan {
-  position: relative;
-  background: var(--color-accent);
-  mix-blend-mode: multiply;
-}
-
-.atlas-titan img {
-  filter: grayscale(1) contrast(1.1);
-  width: 100%;
-  mix-blend-mode: screen;
-}
-
-.dark .atlas-titan {
-  background: var(--color-accent-strong);
-  mix-blend-mode: screen;
-}
-
-.dark .atlas-titan img {
-  filter: grayscale(1) contrast(1.1) invert(1);
-  mix-blend-mode: multiply;
-}
-
-/* Trace the near side of the printed orbit once. */
-.atlas-titan svg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  color: var(--color-bg);
-  stroke-dasharray: 3 105;
-  stroke-dashoffset: 4;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .atlas-titan path {
-    animation: atlas-transit var(--dur-transit) ease-in-out;
-  }
-}
-
-@keyframes atlas-transit {
-  from { stroke-dashoffset: 4; }
-  to { stroke-dashoffset: -101; }
-}
-
+/* Home plate: one public-domain artwork, Bayer-dithered in a single ink and credited like an
+   exhibit. The head script in config.js picks Belvedere (a dark plate in both themes) or
+   Parnassus (an engraving printed on the page) before first paint. */
 :root .atlas-home .VPDoc {
   padding-top: 0;
 }
 
-.atlas-hero {
-  min-height: calc(100svh - var(--vp-nav-height));
-  align-content: center;
-  background: var(--color-bg);
+:root .atlas-home .VPContent {
+  overflow-x: clip;
+}
+
+/* At the very top the navigation sits on the plate without its own background or rule. */
+:root .atlas-home .VPNavBar.top:not(.screen-open),
+:root .atlas-home .VPNavBar.top:not(.screen-open) .content-body {
+  border-bottom-color: transparent;
+  background-color: transparent;
+}
+
+:root .atlas-home .VPNavBar.top:not(.screen-open) .divider,
+:root .atlas-home .VPNavBar.top:not(.screen-open) .divider-line {
+  background-color: transparent;
+}
+
+html[data-plate="belvedere"] .atlas-home .VPNavBar.top:not(.screen-open) {
+  --color-text: #F4F2EC;
+  --color-text-muted: #B9B7B0;
+  --color-accent: #F4F2EC;
+  --vp-c-text-1: #F4F2EC;
+  --vp-c-text-2: #B9B7B0;
+  --vp-c-text-3: #B9B7B0;
+  --vp-c-bg-alt: #1C1D20;
+  --vp-c-bg-soft: #1C1D20;
+  --vp-c-divider: #2B2E38;
+  --vp-c-gutter: #2B2E38;
+  --vp-c-border: #777F91;
+  --vp-c-default-soft: #1C1D20;
+  --vp-input-switch-bg-color: #1C1D20;
+  --vp-c-brand-1: #F4F2EC;
+}
+
+html:not([data-plate="parnassus"]) .atlas-plate--parnassus,
+html[data-plate="parnassus"] .atlas-plate--belvedere {
+  display: none;
+}
+
+.atlas-plate {
+  --plate-bg: var(--color-bg);
+  --plate-ink: var(--color-text);
+  --plate-muted: var(--color-text-muted);
+  --plate-caption: var(--color-text-muted);
+  position: relative;
+  isolation: isolate;
   display: grid;
-  align-items: center;
-  gap: var(--space-xl);
-  padding-block: var(--space-xl);
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  gap: var(--space-2xl);
+  min-height: 100svh;
+  margin-top: calc(-1 * var(--vp-nav-height));
+  margin-inline: calc(50% - 50vw);
+  padding: calc(var(--vp-nav-height) + var(--space-3xl)) max(var(--space-lg), calc(50vw - 36rem)) var(--space-xl);
+  background: var(--plate-bg);
+  color: var(--plate-ink);
 }
 
-@media (min-width: 48rem) {
-  .atlas-hero {
-    grid-template-columns: 1fr 1.15fr;
-    margin-inline: clamp(-7rem, 36rem - 45vw, 0px);
-  }
-
-  .atlas-titan {
-    width: min(100%, 80svh);
-    justify-self: center;
-  }
+.atlas-plate--belvedere {
+  --plate-bg: #0E0F11;
+  --plate-ink: #F4F2EC;
+  --plate-muted: #B9B7B0;
+  --plate-caption: #8E8C86;
 }
 
-@media (max-width: 47.999rem) {
-  .atlas-hero {
-    text-align: center;
-  }
-
-  .vp-doc .atlas-hero-lede {
-    margin-inline: auto;
-  }
-
-  .atlas-hero-ways {
-    justify-content: center;
-  }
-
-  .atlas-titan {
-    grid-row: 1;
-    width: min(78vw, clamp(8rem, 100svh - 30rem, 22rem));
-    justify-self: center;
-  }
+.atlas-plate canvas {
+  position: absolute;
+  z-index: -1;
+  color: var(--plate-ink);
+  image-rendering: pixelated;
+  opacity: 0;
 }
 
-.atlas-home .vp-doc h1 {
-  font-size: var(--text-display);
-  line-height: var(--leading-display);
-  letter-spacing: -0.055em;
+.atlas-plate canvas[data-ready] {
+  opacity: 1;
 }
 
-.vp-doc .atlas-hero-lede {
-  max-width: 46ch;
-  margin: var(--space-lg) 0 var(--space-2xl);
-  font-size: clamp(var(--text-body), 1.5vw, var(--text-h3));
+.atlas-plate--belvedere canvas {
+  inset: 0 0 0 auto;
+  width: min(58%, 120svh);
+  height: 100%;
+}
+
+.atlas-plate--parnassus canvas {
+  inset: auto 0 0;
+  width: 100%;
+  height: 46%;
+  mask: linear-gradient(to bottom, transparent, #000 42%);
+}
+
+.atlas-plate-copy {
+  align-self: center;
+  max-width: min(46rem, 52%);
+}
+
+.atlas-plate--parnassus .atlas-plate-copy {
+  align-self: start;
+  justify-self: center;
+  width: 100%;
+  max-width: 50rem;
+  text-align: center;
+}
+
+.vp-doc .atlas-plate-welcome {
+  margin: 0 0 var(--space-lg);
+  font-family: var(--font-editorial);
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  font-style: italic;
+  line-height: 1;
+  color: var(--plate-muted);
+}
+
+.vp-doc .atlas-plate--parnassus .atlas-plate-welcome {
+  margin: 0 auto var(--space-xl);
+  font-family: var(--font-code);
+  font-size: 0.6875rem;
+  font-style: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--plate-ink);
+}
+
+.atlas-home .vp-doc .atlas-plate h1 {
+  margin: 0;
+  font-family: var(--font-editorial);
+  font-size: clamp(2.75rem, min(7.2vw, 12svh), 7.75rem);
+  font-weight: var(--weight-regular);
+  line-height: 0.92;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  text-wrap: balance;
+  color: var(--plate-ink);
+}
+
+.atlas-plate h1 em {
+  font-style: italic;
+}
+
+.atlas-home .vp-doc .atlas-plate--parnassus h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(2.75rem, min(6.6vw, 11svh), 7rem);
+  font-weight: var(--weight-strong);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+}
+
+.atlas-plate--parnassus h1 em {
+  display: block;
+  font-family: var(--font-editorial);
+  font-size: 1.04em;
+  font-weight: var(--weight-regular);
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+
+.vp-doc .atlas-plate-lede {
+  max-width: 44ch;
+  margin: var(--space-xl) 0 var(--space-2xl);
+  font-size: clamp(var(--text-body), 1.3vw, 1.1875rem);
   line-height: var(--leading-body);
-  color: var(--color-text-muted);
+  color: var(--plate-muted);
   text-wrap: pretty;
 }
 
-.atlas-hero-ways {
-  display: flex;
-  gap: var(--space-md);
-  flex-wrap: wrap;
+.vp-doc .atlas-plate--parnassus .atlas-plate-lede {
+  margin-inline: auto;
 }
 
-.vp-doc a.atlas-hero-way {
+.atlas-plate-ways {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.atlas-plate--parnassus .atlas-plate-ways {
+  justify-content: center;
+}
+
+.vp-doc .atlas-plate-ways a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: var(--space-md);
   min-height: var(--row-min-height);
   padding-inline: var(--space-lg);
-  border: var(--rule-width) solid var(--color-border-control);
+  border: var(--rule-width) solid color-mix(in srgb, var(--plate-ink) 60%, transparent);
   border-radius: var(--radius-lg);
+  background: var(--plate-bg);
   font-size: var(--text-sm);
   font-weight: var(--weight-strong);
-  color: var(--color-text);
+  color: var(--plate-ink);
   text-decoration: none;
+  transition: background-color var(--dur-hover) var(--ease-out), color var(--dur-hover) var(--ease-out);
 }
 
-.vp-doc a.atlas-hero-way:hover {
-  background: var(--color-surface);
+.vp-doc .atlas-plate-ways a:hover {
+  background: color-mix(in srgb, var(--plate-ink) 10%, var(--plate-bg));
 }
 
-.vp-doc a.atlas-hero-way:first-child {
-  background: var(--color-accent);
+.vp-doc .atlas-plate-ways a:first-child {
   border-color: transparent;
-  color: var(--color-bg);
+  background: var(--plate-ink);
+  color: var(--plate-bg);
 }
 
-.vp-doc a.atlas-hero-way:first-child:hover {
-  background: var(--color-accent-strong);
+.vp-doc .atlas-plate-ways a:first-child:hover {
+  background: color-mix(in srgb, var(--plate-ink) 85%, var(--plate-bg));
 }
 
-.atlas-hero-way span {
+.vp-doc .atlas-plate-ways a:focus-visible {
+  outline: 2px solid var(--plate-ink);
+  outline-offset: 3px;
+}
+
+.atlas-plate-ways span {
   font-size: var(--text-h3);
 }
 
-.atlas-home h1 em {
-  display: block;
-  font-family: var(--font-editorial);
-  font-weight: var(--weight-regular);
-  color: var(--color-accent);
+.vp-doc .atlas-plate-caption {
+  justify-self: start;
+  margin: 0;
+  padding: var(--space-xs) var(--space-sm) var(--space-xs) 0;
+  background: var(--plate-bg);
+  font-family: var(--font-code);
+  font-size: 0.6875rem;
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--plate-caption);
+}
+
+.vp-doc .atlas-plate--parnassus .atlas-plate-caption {
+  justify-self: center;
+  width: max-content;
+  max-width: 100%;
+  padding-inline: var(--space-sm);
+  text-align: center;
+}
+
+.vp-doc .atlas-plate-caption a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.vp-doc .atlas-plate-caption a:hover {
+  color: var(--plate-ink);
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .atlas-plate canvas {
+    transition: opacity 200ms var(--ease-out);
+  }
+}
+
+@media (max-width: 47.999rem) {
+  .atlas-plate {
+    padding-top: calc(var(--vp-nav-height) + var(--space-2xl));
+  }
+
+  .atlas-plate-copy {
+    align-self: start;
+    max-width: none;
+  }
+
+  .atlas-plate--belvedere canvas {
+    inset: auto 0 0;
+    width: 100%;
+    height: 46%;
+  }
+
+  .atlas-plate--parnassus canvas {
+    height: 42%;
+  }
+
+  .atlas-plate-ways a {
+    flex: 1 0 auto;
+  }
 }
 
 .atlas-section,
@@ -569,6 +704,13 @@ body {
 
 .atlas-section {
   justify-content: space-between;
+}
+
+.atlas-home .vp-doc .atlas-section h2 {
+  font-family: var(--font-editorial);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: var(--weight-regular);
+  letter-spacing: -0.01em;
 }
 
 .vp-doc .atlas-section h2 {
@@ -624,10 +766,6 @@ body {
     padding: var(--space-md);
   }
 
-  .atlas-hero-way {
-    flex: 1 0 auto;
-  }
-
   .vp-doc .atlas-figure:last-child dd {
     font-size: var(--text-h3);
   }
@@ -665,8 +803,9 @@ body {
 
 .vp-doc .atlas-figure dd {
   margin: var(--space-xs) 0 0;
-  font-size: var(--text-h2);
-  font-weight: var(--weight-strong);
+  font-family: var(--font-editorial);
+  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+  font-weight: var(--weight-regular);
   line-height: var(--leading-h2);
   font-variant-numeric: tabular-nums;
 }
@@ -781,6 +920,12 @@ body {
   border-bottom: var(--rule-width) solid var(--color-border);
   background-color: var(--color-bg);
   transition: background-color var(--dur-row-out) ease;
+}
+
+/* Five rows only: render them, so a stacked phone row never paints late. */
+.atlas-home .vp-doc .gz-row {
+  content-visibility: visible;
+  contain-intrinsic-block-size: none;
 }
 
 .vp-doc .gz-row:hover {

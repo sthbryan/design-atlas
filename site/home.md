@@ -6,22 +6,7 @@ aside: false
 sidebar: false
 ---
 
-<section class="atlas-hero">
-  <div>
-    <h1>The library for <em>web design</em></h1>
-    <p class="atlas-hero-lede">Explore websites, interface patterns and tools. Each review explains what works, where it falls short and what you can reuse.</p>
-    <div class="atlas-hero-ways">
-      <a class="atlas-hero-way" href="/sites/">Explore sites <span aria-hidden="true">→</span></a>
-      <a class="atlas-hero-way" href="/topics/">Browse topics</a>
-    </div>
-  </div>
-  <div class="atlas-titan" aria-hidden="true">
-    <img src="/atlas.webp" width="1254" height="1254" fetchpriority="high" alt="">
-    <svg viewBox="0 0 1254 1254" fill="none">
-      <path d="M223 559 Q650 510 1062 390" pathLength="100" stroke="currentColor" stroke-width="10" stroke-linecap="round" />
-    </svg>
-  </div>
-</section>
+<AtlasHero />
 
 <AtlasCover />
 

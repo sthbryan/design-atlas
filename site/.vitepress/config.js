@@ -44,6 +44,10 @@ export default defineConfig({
   lastUpdated: false,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    // Pick the home plate before first paint and keep it for the browser session, so a reload
+    // shows the same one. ?plate= forces one without storing it. To add a plate, list it here,
+    // in AtlasHero.vue and in the plate visibility rule in style.css.
+    ['script', {}, "(()=>{const p=['belvedere','parnassus'],k='atlas-plate',q=new URLSearchParams(location.search).get('plate');let v=p.includes(q)?q:null;if(!v){try{v=sessionStorage.getItem(k)}catch{}if(!p.includes(v)){v=p[Math.random()*p.length|0];try{sessionStorage.setItem(k,v)}catch{}}}document.documentElement.dataset.plate=v})()"],
     ['meta', { name: 'theme-color', content: '#FCFCFC', media: '(prefers-color-scheme: light)' }],
     ['meta', { name: 'theme-color', content: '#121212', media: '(prefers-color-scheme: dark)' }],
     ['meta', { property: 'og:site_name', content: 'Design Atlas' }],
