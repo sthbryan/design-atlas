@@ -106,6 +106,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Landing.Gallery](../sites/landing-gallery.md) — A landing page library with filters for page type, site builder and framework, plus desktop, mobile and OG image previews.
 - [Landingfolio](../sites/landingfolio.md) — Landing page and section galleries with an MCP that returns screenshots, categories and source links to coding agents.
 - [Laws of UX](../sites/laws-of-ux.md) — 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
+- [Libraries.dev](../sites/libraries-dev.md) — Nine MIT effect libraries and three on-device models for AI interfaces, with agent skill, llms.txt and copy-ready prompts.
 - [Libraries.dev: Thinking orbs](../sites/libraries-dev-orbs.md) — MIT React loading orbs with nine AI "thinking" states, copy-prompt buttons and an installable agent skill.
 - [LocalMode UI](../sites/localmode-ui.md) — MIT shadcn registry of local-first AI components and runnable browser demos for chat, RAG, vision, audio and privacy flows.
 - [Lottie](../sites/lottiefiles.md) — Huge Lottie library, Creator editor with an MIT MCP, and dotLottie players; its licence and terms conflict.
@@ -131,6 +132,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Neuform](../sites/neuform.md) — Remixable AI-generated landing pages with per-template design breakdowns and 71 copyable prompt skills.
 - [Nicelydone](../sites/nicelydone.md) — Library of real SaaS screens, flows and components from 500+ apps, searchable by the words on screen.
 - [No AI Slop Manifesto](../sites/slop-manifesto.md) — The No AI Slop manifesto from the AIE Code Summit, a short set of principles for shipping designed interfaces.
+- [One Design](../sites/one-design.md) — Browser studio for bento grids, App Store screenshots, device frames, backdrops and social sizes, with an MCP server.
 - [One Page Love](../sites/one-page-love.md) — One-page sites and section examples; filter by style and page type, or query its free MCP for screenshots and live references.
 - [OpenDesign](../sites/open-design.md) — Apache-2.0 local design engine for coding agents, with 151 forkable DESIGN.md packages and MCP.
 - [OpenMotion](../sites/openmotion.md) — Free closed desktop app that drives your Claude Code or Codex CLI to turn a brief into editable launch videos; nothing for your own agent to call.
