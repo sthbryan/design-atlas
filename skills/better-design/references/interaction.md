@@ -22,6 +22,8 @@ This file covers how controls behave: states, forms, overlays, keyboard, touch a
 
 ## Interactive states
 
+Before adding a variant, write the valid combinations. A repair can be waiting for parts, ready or in progress. Derive the action and label from that single state. Independent flags for ready, blocked and started allow impossible combinations. Compose the existing row, status and action primitives. Keep focus on the updated action if it still exists. If the row leaves the filtered view, place focus on the next logical job or the empty-state heading and announce what changed.
+
 Every interactive control defines the states that apply to it:
 
 | State | What it looks like | Notes |

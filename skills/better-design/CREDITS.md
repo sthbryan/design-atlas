@@ -35,6 +35,19 @@ These sources informed the design decisions. The skill runs without any of them 
 - [no-slop-ui](https://github.com/LeoStehlik/no-slop-ui), [anti-ai-slop-ui](https://github.com/rwcod/anti-ai-slop-ui), [anti-ai-slop](https://github.com/muris11/anti-ai-slop), [AntiSlopUI](https://github.com/Vanszs/AntiSlopUI) and [interface-design](https://github.com/Dammyjay93/interface-design) informed the choice between scanning, comparison and action before styling. The substitution test keeps a justified convention even if a scanner flags it.
 - [Web Quality Skills](https://github.com/addyosmani/web-quality-skills), [webapp-testing](https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md) and [AccessLint](https://github.com/AccessLint/skills) informed the reproducible failure, retry and measurement workflow. Standards and metric sources are linked in the palette and web audit guides.
 
+## Decisions from the companion list
+
+The former Skills page listed individual skills, collections and a directory. For collections we studied selected modules. These decisions document where the sources agree and where we chose a narrower rule.
+
+| Decision | Sources and limits |
+|---|---|
+| Preserve useful structure when removing repeated labels and containers | [unslop](https://github.com/heydamir/unslop), [Impeccable](https://github.com/pbakaus/impeccable), [Molveau anti-slop](https://github.com/molveau/skills) and [ui-polish](https://github.com/cindyeme/ui-polish). Keep a repeated action if it prevents a long return journey. |
+| Choose density from the task and check it with realistic content | [Taste Skill](https://github.com/Leonxlnx/taste-skill), [design-taste](https://github.com/arez-xd/ux-ui-design-taste), [interface-craft](https://github.com/jramiresbrito/interface-craft) and [Dembrandt hierarchy](https://github.com/dembrandt/dembrandt-skills). [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) illustrates category-based generation. A category cannot determine a brand palette. |
+| Separate task failure from visual polish and identify the first repair | [Superfuture](https://github.com/Superfuture/design-review), [pproenca](https://github.com/pproenca/dot-skills/tree/HEAD/skills/.curated/design-review), [humbleteam](https://github.com/humbleteam/design-review) and [Nightingall](https://github.com/Nightingall/design-review-skills). Evidence replaces an arbitrary aggregate score. |
+| Measure existing roles and preserve them on redesign | [extract-taste and create-design-md](https://github.com/ibelick/skills) and [Stitch design-md](https://github.com/google-labs-code/stitch-skills). [UI Skills](https://github.com/ibelick/ui-skills) provided discovery only. |
+| Compose existing controls and preserve focus across changes | [shadcn](https://github.com/shadcn-ui/ui/tree/HEAD/skills/shadcn), [Vercel composition patterns and web-design-guidelines](https://github.com/vercel-labs/agent-skills) and [FasalZein laws-of-ux](https://github.com/FasalZein/design-skills/tree/HEAD/laws-of-ux). Keep implementation advice framework independent. |
+| Give feedback in place and keep frequent actions fast | [Emil Kowalski](https://github.com/emilkowalski/skills), [finesse](https://github.com/arjunlohan/finesse), [Raphael Salaja’s restraint](https://github.com/raphaelsalaja/skills) and [Jakub Krehel’s better-ui](https://github.com/jakubkrehel/skills). Use a single visible result for routine changes. |
+
 ## Atlas pages used
 
 From `sites/`: impeccable.md, taste-skill.md, ui-taste.md, emil-kowalski-skills.md, jakubkrehel-skills.md, laws-of-ux.md, dembrandt.md, vercel-agent-skills.md, shadcn-skills.md, superfuture-design-review.md, google-design-md.md. From `topics/`: design-md.md, ux-patterns.md, motion.md, typography-and-styles.md, color.md, agent-skills.md.

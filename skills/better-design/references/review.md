@@ -28,6 +28,8 @@ A review is evidence-based and read-only until the user asks for fixes. A build 
 
 For a quick review of a small change, keep the report short: one screen or a few components need only the findings that matter plus a verdict. Do not run a 60-row checklist for a button spacing fix.
 
+When several findings share a cause, lead with the first change that removes the most friction. If both a summary card and a detail panel disagree about a deadline, reconcile their data before adjusting emphasis. Report the single cause, the affected views and how to reproduce it. Keep cosmetic refinements separate.
+
 ## Severity ladder
 
 | Level | Meaning | Examples |
