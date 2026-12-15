@@ -27,6 +27,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Aave Design & Engineering](../sites/aave-design.md) — Aave Labs’ engineering article pairs live glass-effect controls with a cross-browser SVG displacement and WebGL implementation.
 - [Aceternity UI](../sites/aceternity-ui.md) — 200+ React and Tailwind landing-page components and blocks (heroes, bento grids, shaders); the elaborate blocks are paid.
 - [Adobe Spectrum](../sites/adobe-spectrum.md) — Adobe's Spectrum design system pairs visual foundations, components and patterns with separate open-source implementations.
+- [affectUI](../sites/affectui.md) — 307 agent-ready React UI items for AI products: 75 free MIT items, Pro one-time, with shadcn registry, MCP and llms.txt.
 - [Ahmad Shadeed](../sites/ishadeed.md) — Hands-on CSS layout articles and an interactive lab for inspecting modern selectors, grids and container queries.
 - [AI Canvas](../sites/aicanvas.md) — Complete React design systems and 98 standalone components for AI coding agents, installed with one command.
 - [ai2](../sites/ai2.md) — Agent-native shadcn-compatible component system with variant matrices, one token source and an MCP registry.
@@ -52,6 +53,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [AudioBits](../sites/audiobits.md) — Procedural blend of Web Audio synthesis and catalog sounds installed as editable source, with an agent skill.
 - [audiocn](../sites/audiocn.md) — Twenty-three audio components and sixteen Web Audio hooks for React, copied into your project with the shadcn CLI.
 - [Aura](../sites/aura.md) — AI landing-page builder with templates, components, assets, a ~725-file DESIGN.md library and a remote MCP.
+- [Awesmos](../sites/awesmos.md) — One-time paid library of 150 animated React components, 42 heroes and 20 templates, each with source and an AI prompt; MCP in the top plan.
 - [Base CN](../sites/base-cn.md) — Community port of the shadcn/ui components to Base UI, installed through a namespaced registry.
 - [Base UI](../sites/base-ui.md) — Unstyled, accessible React primitives from the Radix, Floating UI and MUI teams, now shadcn's default.
 - [Beamline UI](../sites/beamline-ui.md) — 240+ polished React components and 340+ complete product screens with real motion, sold once, wired for MCP.
@@ -94,6 +96,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [devl](../sites/devl.md) — Sean Brydon's 158 SaaS screens and blocks built on coss-ui, each installable from a shadcn registry.
 - [dissolve](../sites/dissolve.md) — Open-source animated UI components for React Native and React, copied into your app with an agent prompt and CLI.
 - [Dither Kit](../sites/dither-kit.md) — Dithered canvas charts (area, bar, pie, radar) with a Recharts-style API and a single Markdown docs file.
+- [DjectStudio](../sites/djectstudio.md) — Design store of Framer and Next.js website templates, Figma UI kits, decks, icons and mockups, with free assets and an All-Access pass.
 - [Dot Matrix](../sites/dot-matrix.md) — 90 dot-grid loading animations as a shadcn registry, with a props playground; licence is restrictive.
 - [Drawably](../sites/drawably.md) — MIT hand-drawn UI controls that sketch fresh on each mount, keep native inputs and ship an agent.md.
 - [Drei](../sites/drei.md) — 133 MIT helpers for React Three Fiber (staging, loaders, controls, materials), with llms.txt and a docs MCP.
@@ -203,6 +206,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Open UI](../sites/open-ui.md) — Cross-system component research that maps names, visual states and behavior differences for common web controls.
 - [Opensource UI](../sites/opensource-ui.md) — MIT React and Tailwind catalogue of about 190 copy-paste pieces, including device mockups and widgets, with llms.txt and an agent skill.
 - [Orbkit](../sites/orbkit.md) — 33 state-driven WebGL orbs for voice and chat agents, with llms.txt, a skill, a JSON API and a shadcn install.
+- [OrbUI](../sites/orbui.md) — 113 animated React components for AI interfaces with design tokens, five motion personalities and a free tier of 20.
 - [OriginKit](../sites/originkit.md) — An interactive component catalogue for shader, cursor, animation and other high-impact web effects, with live parameter controls.
 - [PaceUI](../sites/paceui.md) — React components, animated crafts, page blocks and app templates with live previews and a shadcn-compatible registry.
 - [Painting Loaders](../sites/painterly.md) — Slow p5.brush loaders that paint Monet-style scenes; each copies out as one standalone HTML file.
@@ -298,6 +302,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Uiverse](../sites/uiverse.md) — Community gallery of copy-paste CSS and Tailwind UI snippets.
 - [unlumen UI](../sites/unlumen-ui.md) — Animated React registry forked from Animate UI, with motion primitives, copyable components and a paid Pro set.
 - [Unsection](../sites/unsection.md) — A searchable gallery of real website sections, filterable by block type, visual style and industry.
+- [unstill](../sites/unstill.md) — Copy-paste React components, motion pieces, shaders and complete sites; free core, Pro prompts, Studio adds source and MCP.
 - [Untitled UI](../sites/untitled-ui.md) — Large Figma and React design system with a clean component browser and a clearly marked free subset alongside paid kits.
 - [v0](../sites/v0.md) — Vercel's prompt-to-app builder on Next.js and shadcn/ui, with an OAuth MCP server, a Platform API and full docs as llms.txt.
 - [Velora UI](../sites/velora-ui.md) — New MIT set of 100 animated shadcn components, 31 blocks and a free landing template, each with size and dependency counts.

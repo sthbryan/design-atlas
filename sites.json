@@ -771,6 +771,37 @@
       ]
     },
     {
+      "slug": "affectui",
+      "path": "sites/affectui.md",
+      "title": "affectUI",
+      "description": "307 agent-ready React UI items for AI products: 75 free MIT items, Pro one-time, with shadcn registry, MCP and llms.txt.",
+      "url": "https://www.affectui.com",
+      "type": "component-registry",
+      "formats": "component library · screens · blocks · illustrations · shadcn registry · MCP · llms.txt",
+      "topics": [
+        "components",
+        "ai-interfaces",
+        "agents-and-prompts"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "mcp",
+        "registry"
+      ],
+      "pricing": "freemium",
+      "licence": "The 75 free items are MIT according to its llms.txt. The other 232 are Pro, a one-time purchase ($249 individual and $699 team at review) with a commercial licence for unlimited projects. Pro source is fetched with an access token.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "assistant-ui",
+        "boardui",
+        "hexta-ui",
+        "orbui"
+      ]
+    },
+    {
       "slug": "aframe",
       "path": "sites/aframe.md",
       "title": "A-Frame",
@@ -2519,6 +2550,38 @@
       ]
     },
     {
+      "slug": "awesmos",
+      "path": "sites/awesmos.md",
+      "title": "Awesmos",
+      "description": "One-time paid library of 150 animated React components, 42 heroes and 20 templates, each with source and an AI prompt; MCP in the top plan.",
+      "url": "https://awesmos.com",
+      "type": "component-library",
+      "formats": "component library · blocks · hero sections · templates · AI prompts · MCP · llms.txt",
+      "topics": [
+        "components",
+        "motion",
+        "landing-pages",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp",
+        "prompts"
+      ],
+      "pricing": "freemium",
+      "licence": "Plans are one-time payments at review: Pro $49, Pro+ $129, All Access $199 and Team $399 for up to 10 seats (launch prices). Each plan includes a commercial licence for the buyer's own projects; client work and the Awesmos MCP need All Access or Team. Free items are marked Free.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "21st-dev",
+        "magic-ui",
+        "aceternity-ui",
+        "reactbits"
+      ]
+    },
+    {
       "slug": "awesome-design-md",
       "path": "sites/awesome-design-md.md",
       "title": "Awesome DESIGN.md",
@@ -3364,6 +3427,31 @@
         "marathonthegame",
         "bungie",
         "riot-games"
+      ]
+    },
+    {
+      "slug": "blobmaker",
+      "path": "sites/blobmaker.md",
+      "title": "Blobmaker",
+      "description": "Free generator for random organic SVG blob shapes with complexity and contrast controls; now folded into Haikei.",
+      "url": "https://www.blobmaker.app",
+      "type": "tool",
+      "formats": "SVG generator · browser tool",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "A free tool by z creative labs; no licence terms were stated at review. The banner says it is now part of Haikei.app. Shapes are generated for download as SVG or copyable code, but no explicit licence was found.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "haikei",
+        "fffuel",
+        "svgbackgrounds",
+        "wave"
       ]
     },
     {
@@ -4782,6 +4870,32 @@
       ]
     },
     {
+      "slug": "collletttivo",
+      "path": "sites/collletttivo.md",
+      "title": "Collletttivo",
+      "description": "Independent open-source type foundry with 16 OFL typefaces, specimens and downloads, free for personal and commercial work.",
+      "url": "https://www.collletttivo.it",
+      "type": "font-library",
+      "formats": "open-source typefaces · type specimens · collective",
+      "topics": [
+        "typography-and-styles",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "All Collletttivo fonts are free under the SIL Open Font License (OFL) according to its licensing page. Credit the designer and the foundry when publishing work that features the fonts; users may not claim full credit, sell the fonts or re-license derivatives. A LICENSE.txt ships with every download.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "fontshare",
+        "v-fonts",
+        "fontinlogo",
+        "best-free-fonts"
+      ]
+    },
+    {
       "slug": "color-review",
       "path": "sites/color-review.md",
       "title": "Color.review",
@@ -4828,6 +4942,32 @@
       "reviewed": "2026-11-10",
       "status": "active",
       "related": [
+        "oklch"
+      ]
+    },
+    {
+      "slug": "colorhunt",
+      "path": "sites/colorhunt.md",
+      "title": "Color Hunt",
+      "description": "Hand-picked four-colour palette gallery with tags, likes and copyable hex codes; free to browse, no licence stated.",
+      "url": "https://colorhunt.co",
+      "type": "tool",
+      "formats": "palette gallery · colour tool",
+      "topics": [
+        "color",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "No licence or terms page was found at review. Palettes are presented for free browsing and use, but no reuse terms are stated; treat the site content as look-only and re-check before redistributing a curated set.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "coolors",
+        "huemint",
+        "ramps",
         "oklch"
       ]
     },
@@ -7383,6 +7523,35 @@
       ]
     },
     {
+      "slug": "djectstudio",
+      "path": "sites/djectstudio.md",
+      "title": "DjectStudio",
+      "description": "Design store of Framer and Next.js website templates, Figma UI kits, decks, icons and mockups, with free assets and an All-Access pass.",
+      "url": "https://djectstudio.com",
+      "type": "template-library",
+      "formats": "templates · UI kits · Figma · Framer · Next.js · Tailwind · llms.txt",
+      "topics": [
+        "assets",
+        "landing-pages",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "freemium",
+      "licence": "Individual products are one-time purchases (most seen at $15 to $99 at review) and some are free, with an All-Access pass at $149 a year. The terms and licence page govern each product's use; check the licence per template before client work.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "craftwork",
+        "figma",
+        "framer",
+        "best-website-templates"
+      ]
+    },
+    {
       "slug": "doodad-dither-me-this",
       "path": "sites/doodad-dither-me-this.md",
       "title": "Dither Me This",
@@ -7657,6 +7826,31 @@
       ]
     },
     {
+      "slug": "easings",
+      "path": "sites/easings.md",
+      "title": "Easings.net",
+      "description": "Open-source cheat sheet of 30 easing functions with live curves, CSS cubic-bezier values and TypeScript code.",
+      "url": "https://easings.net",
+      "type": "tool",
+      "formats": "easing reference · CSS and TypeScript snippets",
+      "topics": [
+        "motion"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use. The site source code (GitHub ai/easings.net, about 8.7k stars at review) is GPL-3.0. The easing functions are common mathematical formulas; check GPL obligations before reusing the site's code.",
+      "licence_class": "open-source-copyleft",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "easing-wizard",
+        "epic-easing",
+        "animista",
+        "transitions-dev"
+      ]
+    },
+    {
       "slug": "easy-ui",
       "path": "sites/easy-ui.md",
       "title": "Easy UI",
@@ -7908,6 +8102,35 @@
         "reallygood-emails",
         "mailviews",
         "react-email"
+      ]
+    },
+    {
+      "slug": "emil-kowalski-skills",
+      "path": "sites/emil-kowalski-skills.md",
+      "title": "Emil Kowalski's skills",
+      "description": "Emil Kowalski's 19 motion-first skills: when to animate, exact curves and durations, springs, gestures, audits and mobile fixes.",
+      "url": "https://github.com/emilkowalski/skills",
+      "type": "agent-skill-collection",
+      "formats": "agent skill collection · Claude Code plugin",
+      "topics": [
+        "agent-skills",
+        "motion",
+        "ux-patterns"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "free. MIT (© 2026 Emil Kowalski, repo-root LICENSE; about 65k stars at review, last push 2026-12-13). The author's site also promotes a paid course, aiforui.dev, which you do not need to use the skills.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ui-skills",
+        "impeccable",
+        "easing-wizard",
+        "transitions-dev"
       ]
     },
     {
@@ -14608,6 +14831,32 @@
       ]
     },
     {
+      "slug": "lounchpad",
+      "path": "sites/lounchpad.md",
+      "title": "Lounchpad",
+      "description": "Site selling reusable AI skills and prompt templates that claim to cut token costs; sparse landing with no public catalogue.",
+      "url": "https://lounchpad.com",
+      "type": "tool",
+      "formats": "AI skill generator · prompt templates · design systems",
+      "topics": [
+        "agents-and-prompts",
+        "agent-skills"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "not-stated",
+      "licence": "The page title calls it a free design tool, but no pricing page was reachable at review and the terms say some features may need a paid subscription. The footer says all tools are Lounchpad's intellectual property, and the terms forbid reproducing or distributing the content without permission.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "better-design",
+        "lovable-prompts",
+        "prompt-kit",
+        "vibeprompts"
+      ]
+    },
+    {
       "slug": "lovable-prompts",
       "path": "sites/lovable-prompts.md",
       "title": "Lovable Prompts",
@@ -16798,6 +17047,35 @@
       ]
     },
     {
+      "slug": "neaticons",
+      "path": "sites/neaticons.md",
+      "title": "Neat Icons",
+      "description": "8,600+ icons in six styles on a 24px grid with SVG, React, Figma and MCP; 201 free, $49 one-time paid.",
+      "url": "https://neaticons.com",
+      "type": "icon-library",
+      "formats": "icon library · Figma file · SVG and React · MCP · llms.txt",
+      "topics": [
+        "icons",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Neat Icons keeps copyright. The free 201 icons (all styles, SVG and React) can be used in personal and commercial projects, including the free MCP tier with no key. Personal is $49 one-time for one person and Team $129 for five at review, with no resale or redistribution, no icon fonts or UI kits, and no use in logos or trademarks.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "hugeicons",
+        "iconify",
+        "phosphor",
+        "lucide"
+      ]
+    },
+    {
       "slug": "needle-engine",
       "path": "sites/needle-engine.md",
       "title": "Needle Engine",
@@ -18083,6 +18361,38 @@
       ]
     },
     {
+      "slug": "orbui",
+      "path": "sites/orbui.md",
+      "title": "OrbUI",
+      "description": "113 animated React components for AI interfaces with design tokens, five motion personalities and a free tier of 20.",
+      "url": "https://orbui.dev",
+      "type": "component-library",
+      "formats": "React component library · motion system · agent prompts · llms.txt",
+      "topics": [
+        "ai-interfaces",
+        "components",
+        "motion",
+        "agents-and-prompts"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "prompts"
+      ],
+      "pricing": "freemium",
+      "licence": "Free tier has 20 components with full source and no account; all 113 plus future components are Pro Lifetime ($19 at review, $69 list price, limited seats). The terms allow use and changes in unlimited personal and commercial projects, including client work, but forbid reselling or sharing the source, building a competing library, or publishing Pro source publicly.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "assistant-ui",
+        "boardui",
+        "hexta-ui",
+        "thinking-orbs",
+        "affectui"
+      ]
+    },
+    {
       "slug": "originkit",
       "path": "sites/originkit.md",
       "title": "OriginKit",
@@ -18138,6 +18448,36 @@
         "design-sorcery",
         "saaspo",
         "base-ui"
+      ]
+    },
+    {
+      "slug": "outclass",
+      "path": "sites/outclass.md",
+      "title": "Outclass",
+      "description": "AI app designer that turns prompts, screenshots or recordings into mobile screens, editable Figma layers and MCP output.",
+      "url": "https://outclass.design",
+      "type": "ai-builder",
+      "formats": "AI design generator · Figma export · HTML/CSS export · MCP · llms.txt",
+      "topics": [
+        "design-md",
+        "agents-and-prompts",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "The AI policy assigns generated designs to the user and allows commercial and client use; Outclass keeps its software, templates and animations, and third-party stock photos, logos and fonts keep their own licences. At review: a 3-day trial with a card, Pro at $9 a month and a Team plan per seat.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "banani",
+        "stitch",
+        "superdesign",
+        "mobbin"
       ]
     },
     {
@@ -20158,6 +20498,34 @@
         "posts-design",
         "appshot-gallery",
         "minimal-gallery"
+      ]
+    },
+    {
+      "slug": "recordmee",
+      "path": "sites/recordmee.md",
+      "title": "Recordmee",
+      "description": "Gallery of 3D and landing page prompts with previews, plus a paid skill and prompt packs for rebuilding them.",
+      "url": "https://recordmee.com",
+      "type": "gallery",
+      "formats": "gallery · prompts · paid skill",
+      "topics": [
+        "inspiration",
+        "3d-and-shaders",
+        "landing-pages",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Browsing is free. The site says showcased work belongs to the original creators and is shown for inspiration only; its own prompts and skills are copyrighted and sold as paid products. The design section showed a $49 offer at review.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "godly",
+        "awwwards",
+        "land-book",
+        "motionsites"
       ]
     },
     {
@@ -22370,6 +22738,34 @@
       ]
     },
     {
+      "slug": "shotreel",
+      "path": "sites/shotreel.md",
+      "title": "Shotreel",
+      "description": "Browser studio that turns still images into looping showcase videos with 174 templates; free 720p tier, Pro $9/mo or $149 once.",
+      "url": "https://shotreel.app",
+      "type": "tool",
+      "formats": "video template studio · browser editor · llms.txt",
+      "topics": [
+        "motion",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "freemium",
+      "licence": "Projects stay local unless saved. Free exports are for personal and non-commercial use, up to 20 templates at 720p; Pro adds a commercial licence, all 174 templates and up to 4K. Templates cannot be resold or shared as templates at review.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "launchvideos-gallery",
+        "motionvideo",
+        "motion-canvas",
+        "animata"
+      ]
+    },
+    {
       "slug": "shots",
       "path": "sites/shots.md",
       "title": "Shots",
@@ -22799,6 +23195,35 @@
         "saas-landing-page",
         "best-website-templates",
         "landing-gallery"
+      ]
+    },
+    {
+      "slug": "slidshift",
+      "path": "sites/slidshift.md",
+      "title": "Slidshift",
+      "description": "Library of 1,180 designed presentation slides in 45 categories, copyable to Figma or as HTML for AI chats; 135 free.",
+      "url": "https://slidshift.com",
+      "type": "template-library",
+      "formats": "slide library · Figma paste · editable PowerPoint and Keynote · MCP (beta) · llms.txt",
+      "topics": [
+        "assets",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp",
+        "prompts"
+      ],
+      "pricing": "freemium",
+      "licence": "A free account unlocks 135 slides (3 in every category) and up to 20 different slides copied or downloaded per day. Pro is $12 a month or $96 a year at review and opens all 1,180 slides, 50 per day and the MCP beta. Check the site terms for the licence granted per slide before redistributing one.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "slidebean",
+        "djectstudio",
+        "craftwork"
       ]
     },
     {
@@ -23434,6 +23859,30 @@
       ]
     },
     {
+      "slug": "squoosh",
+      "path": "sites/squoosh.md",
+      "title": "Squoosh",
+      "description": "Chrome Labs browser image compressor with a split before-and-after preview; images stay on the device and the code is Apache-2.0.",
+      "url": "https://squoosh.app",
+      "type": "tool",
+      "formats": "browser image compressor · installable web app",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free. The source code on GitHub (GoogleChromeLabs/squoosh, about 26k stars at review) is Apache-2.0. Images are processed locally in the browser and are not uploaded.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "imageory",
+        "fffuel",
+        "svgrepo"
+      ]
+    },
+    {
       "slug": "srbh-site",
       "path": "sites/srbh-site.md",
       "title": "Saurabh Sharma",
@@ -23629,6 +24078,31 @@
         "kite",
         "brilliant",
         "croqui"
+      ]
+    },
+    {
+      "slug": "storyset",
+      "path": "sites/storyset.md",
+      "title": "Storyset",
+      "description": "Freepik illustration library with editable colours, layers and simple animations; free with attribution, premium removes the credit.",
+      "url": "https://storyset.com",
+      "type": "asset-library",
+      "formats": "illustration library · online editor · SVG and PNG downloads",
+      "topics": [
+        "assets",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free use requires crediting Storyset and respecting editorial-use flags; a Flaticon Premium subscription removes the attribution requirement. Its terms forbid reselling, redistributing or including the illustrations in a stock or template library, and restrict use in logos and trademarks. Storyset is a Freepik Company site.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "craftwork",
+        "fffuel",
+        "haikei"
       ]
     },
     {
@@ -26324,6 +26798,36 @@
         "closeit-fast",
         "ai-ux-playground",
         "shape-of-ai"
+      ]
+    },
+    {
+      "slug": "unstill",
+      "path": "sites/unstill.md",
+      "title": "unstill",
+      "description": "Copy-paste React components, motion pieces, shaders and complete sites; free core, Pro prompts, Studio adds source and MCP.",
+      "url": "https://unstill.dev",
+      "type": "component-registry",
+      "formats": "component library · complete sites · prompts · shadcn registry (planned) · MCP (planned)",
+      "topics": [
+        "components",
+        "landing-pages",
+        "motion",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "prompts"
+      ],
+      "pricing": "freemium",
+      "licence": "A free account covers 54 core components, 24 motion components and 3 of 15 sites. Core components are described as MIT with the repo on GitHub soon at review. Pro opens every prompt; Studio adds source code and an MCP server. Checkout was not open yet at review.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "21st-dev",
+        "aceternity-ui",
+        "magic-ui",
+        "shadcn-ui"
       ]
     },
     {
