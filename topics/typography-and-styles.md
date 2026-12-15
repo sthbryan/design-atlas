@@ -62,6 +62,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Chronicle](../sites/chronicle.md) — AI deck builder on a freeform canvas, sold on brand rules and designer-made templates rather than on generating slides from nothing.
 - [CIRKA®](../sites/cirka.md) — Singapore creative portfolio pairing extreme condensed display type and compact project metadata with a cream canvas and full case studies.
 - [Coca-Cola Visual System](../sites/coca-cola-visual-system.md) — Coca-Cola’s 2026 identity announcement and embedded film show how its signature assets extend across packaging, retail and digital work.
+- [Collletttivo](../sites/collletttivo.md) — Independent open-source type foundry with 16 OFL typefaces, specimens and downloads, free for personal and commercial work.
 - [Color.review](../sites/color-review.md) — WCAG 2.1 contrast checker with pass/fail lines on the picker and shareable pair links.
 - [Control](../sites/control.md) — A site that uses neo-brutalism with a control-panel aesthetic and bold, technical styling.
 - [Craft](../sites/craft-gustavo-fior.md) — Short design-engineering notes pair practical interface principles with small live demos and before-and-after comparisons.
