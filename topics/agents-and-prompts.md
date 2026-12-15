@@ -113,6 +113,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Laws of UX](../sites/laws-of-ux.md) — 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
 - [Libraries.dev](../sites/libraries-dev.md) — Nine MIT effect libraries and three on-device models for AI interfaces, with agent skill, llms.txt and copy-ready prompts.
 - [Libraries.dev: Thinking orbs](../sites/libraries-dev-orbs.md) — MIT React loading orbs with nine AI "thinking" states, copy-prompt buttons and an installable agent skill.
+- [Limora](../sites/limora.md) — AI asset studio that turns a brand kit into on-brand illustrations, mockups, icon sets and video, with MCP access for coding agents.
 - [LocalMode UI](../sites/localmode-ui.md) — MIT shadcn registry of local-first AI components and runnable browser demos for chat, RAG, vision, audio and privacy flows.
 - [Lottie](../sites/lottiefiles.md) — Huge Lottie library, Creator editor with an MIT MCP, and dotLottie players; its licence and terms conflict.
 - [Lounchpad](../sites/lounchpad.md) — Site selling reusable AI skills and prompt templates that claim to cut token costs; sparse landing with no public catalogue.

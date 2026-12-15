@@ -93,6 +93,7 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 - [Reverse UI](../sites/reverse-ui.md) — 68 animated React feature illustrations and shader effects for SaaS pages; 19 free, the rest a one-time paid licence. MUI and Emotion.
 - [Scorn](../sites/scorn.md) — Ebb Software's biomechanical horror site with Giger-esque organic architecture and fleshy growth imagery.
 - [Scroll Shaders](../sites/scrollshaders.md) — Paid library of 117 looping WebGL backgrounds, shader components and 6K stills, sold as paste-in code or as MP4 for tools that take no code.
+- [Shader Gradient](../sites/shader-gradient.md) — Web editor, Figma and Framer plugins and an MIT React component for looping 3D shader gradients.
 - [shadercn](../sites/shadercn.md) — WebGPU ports of the Orbkit orbs in shadcn registry format; the orb files are non-commercial despite the MIT repo.
 - [Shaderfrog](../sites/shaderfrog.md) — Graph editor that splices GLSL shaders into Three.js, Babylon and PlayCanvas materials, with a community gallery.
 - [Shaders](../sites/shaders.md) — MIT WebGPU component library with 200 shader effects for React, Vue, Svelte and Solid, plus a paid pro library, visual editor and MCP server.

@@ -14956,6 +14956,34 @@
       ]
     },
     {
+      "slug": "limora",
+      "path": "sites/limora.md",
+      "title": "Limora",
+      "description": "AI asset studio that turns a brand kit into on-brand illustrations, mockups, icon sets and video, with MCP access for coding agents.",
+      "url": "https://limora.ai",
+      "type": "tool",
+      "formats": "AI visual studio · brand kit · image, vector, video and 3D generation · canvas · MCP server and API",
+      "topics": [
+        "assets",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Proprietary service run by Logiaweb Pte. Ltd. A free plan needs no card, and paid Starter and Pro tiers use credits. The terms dated 29 October 2026 assign generated outputs to the user, allow commercial use unless a plan says otherwise, and say user content is not used to train AI models.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "ideogram",
+        "sceneries",
+        "backgrounds-supply"
+      ]
+    },
+    {
       "slug": "linden-hill",
       "path": "sites/linden-hill.md",
       "title": "Linden Hill",
@@ -23345,6 +23373,36 @@
         "particles-ui",
         "tokens-studio",
         "shadcn-ui"
+      ]
+    },
+    {
+      "slug": "shader-gradient",
+      "path": "sites/shader-gradient.md",
+      "title": "Shader Gradient",
+      "description": "Web editor, Figma and Framer plugins and an MIT React component for looping 3D shader gradients.",
+      "url": "https://shadergradient.co",
+      "type": "tool",
+      "formats": "gradient editor · Figma plugin · Framer component · React package",
+      "topics": [
+        "3d-and-shaders",
+        "motion",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "The React packages are MIT, as stated in the repository README and on npm for `@shadergradient/react` at review. The hosted editor and plugins are a proprietary product: the Figma plugin lists a free Basic tier and a Pro plan at $2 a month with all controls and GIF or WebM export.",
+      "licence_class": "mixed",
+      "licences": {
+        "code": "open-source-permissive"
+      },
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "unicorn-studio",
+        "haikei",
+        "shaders",
+        "paper-shaders"
       ]
     },
     {
