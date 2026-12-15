@@ -28,6 +28,7 @@ Skills are instruction files (a `SKILL.md`, often with references and scripts) t
 - [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
 - [Diagram Design](../sites/diagram-design.md) — Agent skill that draws 45 editorial diagram types as self-contained HTML and SVG, brand-matched to your site, installed in one command.
 - [Emil Kowalski's skills](../sites/emil-kowalski-skills.md) — Emil Kowalski's 19 motion-first skills: when to animate, exact curves and durations, springs, gestures, audits and mobile fixes.
+- [Estilo Mongarde](../sites/estilo-mongarde.md) — MIT agent skill that applies Matheus Mongarde's ZapFlow OS dashboard style, with light and dark CSS, React components, icons and examples.
 - [FasalZein Design Skills](../sites/fasalzein-design-skills.md) — Choose UX principles by the decision at hand, then check the resulting flow in source and in a running browser.
 - [Frontend Design](../sites/anthropic-frontend-design.md) — Anthropic's Apache-2.0 agent skill that pushes generated UI toward a deliberate visual identity instead of defaults.
 - [Hallmark](../sites/hallmark.md) — MIT anti-slop skill from Together AI: picks the page structure first, then runs 57 slop-test gates.
