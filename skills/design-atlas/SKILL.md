@@ -3,7 +3,7 @@ name: design-atlas
 description: Studies real designs and exported DESIGN.md styles in the Design Atlas and turns three to five of them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use. Return research to the active builder, execute-design or design-atlas-ui.
 license: MIT
 metadata:
-  version: "3.1.0"
+  version: "3.2.0"
 ---
 
 # Design Atlas
@@ -140,12 +140,13 @@ For a request about how something should look or behave, look at the shortlisted
 node "$SKILL_DIR/scripts/shot.mjs" https://example.com
 node "$SKILL_DIR/scripts/shot.mjs" https://example.com --mobile
 node "$SKILL_DIR/scripts/shot.mjs" https://example.com --both --out /tmp/refs
-node "$SKILL_DIR/scripts/shot.mjs" https://example.com --height 1800
+node "$SKILL_DIR/scripts/shot.mjs" https://example.com --full
+node "$SKILL_DIR/scripts/shot.mjs" https://example.com --wait-for "main h1" --wait 3000
 ```
 
-`shot.mjs` detects Chrome, Chromium, Edge or Brave in standard locations plus Playwright and Puppeteer browser caches, refuses local and private hosts, and prints JSON with the PNG paths. By default the files go to the OS temp folder, outside the repository. Pass `--browser PATH` or set `CHROME_PATH` when detection misses your browser; `--help` lists the options. Each capture shows one viewport, so use `--height` or `--both` to see lower content and the phone layout. If no browser is found or the capture fails, use the host's browser tools instead and say which method you used. Read the PNG before describing the page.
+`shot.mjs` detects Chrome, Chromium, Edge or Brave in standard locations plus Playwright and Puppeteer browser caches, refuses local and private hosts, and prints JSON with the PNG paths. By default the files go to the OS temp folder, outside the repository. Pass `--browser PATH` or set `CHROME_PATH` when detection misses your browser; `--help` lists the options. After the load event it waits for network requests to go quiet, for web fonts, for an optional `--wait-for` selector and then for `--wait` milliseconds of real time. Use `--full` for the whole scrollable page (capped at 20000 px tall), or `--height` and `--both` for another viewport size or the phone layout. `--full`, `--wait-for` and the network wait need Node.js 22 or newer; older Node falls back to a viewport capture with virtual time. If no browser is found or the capture fails, use the host's browser tools instead and say which method you used. Read the PNG before describing the page.
 
-Allow at least a second for rendering; if the capture shows a loader or an empty shell, raise `--wait` and capture again before judging. Look at desktop and narrow widths when the host supports it.
+If the capture shows a loader or an empty shell, wait for a selector with `--wait-for`, raise `--wait`, or use `--full`, then capture again before judging. Look at desktop and narrow widths when the host supports it.
 
 Record what is actually visible: composition, hierarchy, spacing, colour roles, imagery, motion. Distinguish what you saw from what the atlas says. A gallery card or an atlas description is not proof of the current site.
 
@@ -198,7 +199,7 @@ This section applies only to code, assets or fonts the user will paste into a pr
 - Counts, prices and licences hold as of each page's `reviewed` date.
 - An agent channel is not an open door: many MCP servers need an account, key or paid plan.
 - A Vercel-style security checkpoint blocks scripted requests but not a real browser; open the site before calling it dead.
-- A headless capture shows one viewport and whatever rendered within `--wait`. A loader, cookie wall or blank area in the PNG is a reason to capture again with `--wait`, `--height` or the host browser, not proof that the page is broken.
+- A viewport capture shows only the first screen. `--full` captures the scrollable page (capped at 20000 px), and `--wait-for` or a larger `--wait` gives late JavaScript more time. A loader, cookie wall or blank area in the PNG is a reason to capture again with those options or the host browser, not proof that the page is broken.
 - `verdict_after_use: let-down` means the site failed after review; prefer one that held up.
 - Rows with `status` `stale` or `broken` stay in the index: flag them and prefer an active alternative.
 - The catalogue repeats brands and includes generic "home" pages; check the source before trusting a name.

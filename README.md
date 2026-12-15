@@ -59,7 +59,7 @@ See [AGENTS.md](AGENTS.md) for the full reading workflow.
 
 Three installable skills in the open Agent Skills format:
 
-- [`design-atlas`](skills/design-atlas/SKILL.md) (3.1.0) studies real designs and exported style files and turns three to five of them into one visual direction: query the index, read hubs, inspect live examples (in a browser or with its headless `shot.mjs` capture), pull the style files for the shortlist, write a brief with a five-line direction. Licence is a footnote, not a gate.
+- [`design-atlas`](skills/design-atlas/SKILL.md) (3.2.0) studies real designs and exported style files and turns three to five of them into one visual direction: query the index, read hubs, inspect live examples (in a browser or with its headless `shot.mjs` capture, including full-page shots), pull the style files for the shortlist, write a brief with a five-line direction. Licence is a footnote, not a gate.
 - [`design-atlas-ui`](skills/design-atlas-ui/SKILL.md) (0.4.4) implements Atlas briefs and checks rendered UI against project tokens. It includes the validator for the strict fifteen-section Atlas `DESIGN.md` format.
 - [`execute-design`](skills/execute-design/SKILL.md) (1.0.0) explores UI alternatives, shows mockups and waits for a choice on open briefs. It generates and tests colour roles locally, builds the chosen direction and checks accessibility and performance. It works independently with optional Atlas research.
 
