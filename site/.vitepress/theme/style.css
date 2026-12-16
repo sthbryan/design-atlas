@@ -300,8 +300,8 @@ body {
 }
 
 :root .VPLocalSearchBox .search-bar:focus-within {
-  outline: var(--ring-width) solid var(--color-focus);
-  outline-offset: var(--ring-offset);
+  border-color: var(--color-focus);
+  outline: none;
 }
 
 :root .VPLocalSearchBox .search-input:focus-visible {
@@ -1151,8 +1151,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 }
 
 .atlas-search:focus-within {
-  outline: var(--ring-width) solid var(--color-focus);
-  outline-offset: var(--ring-offset);
+  border-color: var(--color-focus);
 }
 
 .atlas-search-glyph {
