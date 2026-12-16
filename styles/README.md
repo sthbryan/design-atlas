@@ -4,7 +4,7 @@ Exported DESIGN.md files from real brands, kept so an agent can read how a look 
 
 ## What is in git, and what is not
 
-- `styles/<slug>-<uuid>.md`: a **curated subset** of 72 exports, chosen for completeness of the format (components, surfaces, elevation, type substitutes) and brand coverage. About 1.8 MB.
+- `styles/<slug>-<uuid>.md`: a **curated subset** of 96 exports, chosen for completeness of the format (components, surfaces, elevation, type substitutes) and brand coverage: software, editorial, retail, hardware and consumer apps. About 2.3 MB.
 - `styles/index.json`: one record per committed file, for lookups by name, path and source.
 - The full catalogue is **1,343 exports, about 30 MB**. It is not in git: it would be permanent history for text that never changes, and most of it repeats the same structure. Its complete index ships with the skill as `skills/design-atlas/references/styles-index.json`, so an agent can still see every brand and its source URL, and open the live site when the file is not here.
 

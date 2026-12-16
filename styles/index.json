@@ -1,8 +1,33 @@
 [
  {
+  "name": "A24",
+  "path": "styles/a24-6afa22a6.md",
+  "source": "https://styles.refero.design/style/6afa22a6-bec8-47c3-b5ee-5d11d64902cb"
+ },
+ {
+  "name": "Ableton",
+  "path": "styles/ableton-e5081033.md",
+  "source": "https://styles.refero.design/style/e5081033-bd79-479a-aef6-8b002df6086a"
+ },
+ {
   "name": "Airbnb",
   "path": "styles/airbnb-c2325884.md",
   "source": "https://styles.refero.design/style/c2325884-4391-4688-85cd-e143f5107517"
+ },
+ {
+  "name": "Airtable",
+  "path": "styles/airtable-f4ef80f4.md",
+  "source": "https://styles.refero.design/style/f4ef80f4-f6e5-4aea-8045-f99efaf208b8"
+ },
+ {
+  "name": "Allbirds",
+  "path": "styles/allbirds-79d83fce.md",
+  "source": "https://styles.refero.design/style/79d83fce-84bf-4e12-8039-5d283c98917c"
+ },
+ {
+  "name": "Anthropic",
+  "path": "styles/anthropic-d469cba4.md",
+  "source": "https://styles.refero.design/style/d469cba4-c448-4a43-a033-883f8bfcdc42"
  },
  {
   "name": "Apple (España)",
@@ -85,6 +110,11 @@
   "source": "https://styles.refero.design/style/b458ca1a-70f0-4f85-b745-f879a4d08457"
  },
  {
+  "name": "Discord",
+  "path": "styles/discord-faec4b0c.md",
+  "source": "https://styles.refero.design/style/faec4b0c-cf93-4150-97de-0a8e7eed1840"
+ },
+ {
   "name": "Dribbble",
   "path": "styles/dribbble-b8ce0a90.md",
   "source": "https://styles.refero.design/style/b8ce0a90-40c6-4518-940c-8c97ccf9c1a0"
@@ -95,9 +125,19 @@
   "source": "https://styles.refero.design/style/2b41e7c4-1e8c-4ea2-a87f-51e24c57886e"
  },
  {
+  "name": "Duolingo",
+  "path": "styles/duolingo-95b472c5.md",
+  "source": "https://styles.refero.design/style/95b472c5-fc07-46a8-a11f-c5432e290fcd"
+ },
+ {
   "name": "Empower",
   "path": "styles/empower-8d3dc65e.md",
   "source": "https://styles.refero.design/style/8d3dc65e-4443-4bb3-b1a9-b0fc98381db9"
+ },
+ {
+  "name": "Everlane",
+  "path": "styles/everlane-34b4856c.md",
+  "source": "https://styles.refero.design/style/34b4856c-cc2b-4164-ab90-1b87cf8e0213"
  },
  {
   "name": "Figma",
@@ -125,9 +165,19 @@
   "source": "https://styles.refero.design/style/10a77cbd-7847-4e1b-a09e-447ebad0f7c6"
  },
  {
+  "name": "Ghost",
+  "path": "styles/ghost-532b3211.md",
+  "source": "https://styles.refero.design/style/532b3211-cca9-4207-a11c-812cfabc1a73"
+ },
+ {
   "name": "GitHub",
   "path": "styles/github-c3ceca5c.md",
   "source": "https://styles.refero.design/style/c3ceca5c-d329-4559-b947-016172941ba2"
+ },
+ {
+  "name": "Glossier",
+  "path": "styles/glossier-efd8dda0.md",
+  "source": "https://styles.refero.design/style/efd8dda0-b7dc-4b0b-b65f-348849d2cd65"
  },
  {
   "name": "Gocardless",
@@ -135,9 +185,19 @@
   "source": "https://styles.refero.design/style/48ae4f04-21cb-4ab3-8752-33b626a48c95"
  },
  {
+  "name": "Headspace",
+  "path": "styles/headspace-035a098b.md",
+  "source": "https://styles.refero.design/style/035a098b-5a27-48a3-8a3a-c68a698e3eab"
+ },
+ {
   "name": "Hex",
   "path": "styles/hex-3e32db74.md",
   "source": "https://styles.refero.design/style/3e32db74-a61d-4e72-93b8-1fb949af2c00"
+ },
+ {
+  "name": "Kinfolk",
+  "path": "styles/kinfolk-ac9b040e.md",
+  "source": "https://styles.refero.design/style/ac9b040e-36aa-4881-ada5-72d4744947a4"
  },
  {
   "name": "LaunchDarkly",
@@ -165,6 +225,11 @@
   "source": "https://styles.refero.design/style/51a9246f-9238-47dd-b254-48983b8713a2"
  },
  {
+  "name": "Mailchimp",
+  "path": "styles/mailchimp-24929007.md",
+  "source": "https://styles.refero.design/style/24929007-7e62-4c96-a940-7de65438a578"
+ },
+ {
   "name": "Marco",
   "path": "styles/marco-88e9d606.md",
   "source": "https://styles.refero.design/style/88e9d606-7e8f-479c-9508-1b081e254ed9"
@@ -173,6 +238,11 @@
   "name": "Maze",
   "path": "styles/maze-966a03d5.md",
   "source": "https://styles.refero.design/style/966a03d5-13e9-48d8-9b01-28e6ae3f3967"
+ },
+ {
+  "name": "Medium",
+  "path": "styles/medium-9c92c3d1.md",
+  "source": "https://styles.refero.design/style/9c92c3d1-a2fe-4a27-a324-826b19501774"
  },
  {
   "name": "Mercury",
@@ -198,6 +268,11 @@
   "name": "OLIPOP",
   "path": "styles/olipop-c6ec55c7.md",
   "source": "https://styles.refero.design/style/c6ec55c7-0bd9-47c5-a4d2-669b7790c9cc"
+ },
+ {
+  "name": "OpenAI",
+  "path": "styles/openai-dc541737.md",
+  "source": "https://styles.refero.design/style/dc541737-8bf2-4b31-b729-0352f696e82f"
  },
  {
   "name": "Outseta",
@@ -245,6 +320,11 @@
   "source": "https://styles.refero.design/style/3b6a17f0-3bdf-418c-a95e-0b89e5a8b2f8"
  },
  {
+  "name": "Readymag",
+  "path": "styles/readymag-1287abc9.md",
+  "source": "https://styles.refero.design/style/1287abc9-da90-410d-a997-96b8b11ad646"
+ },
+ {
   "name": "Relate dot App",
   "path": "styles/relate-dot-app-6bc9448b.md",
   "source": "https://styles.refero.design/style/6bc9448b-5d39-4aba-9007-25c7a2aedbad"
@@ -263,6 +343,11 @@
   "name": "Revolut",
   "path": "styles/revolut-a3161c3c.md",
   "source": "https://styles.refero.design/style/a3161c3c-26d4-425b-aaa3-4fc3f06b77ee"
+ },
+ {
+  "name": "Rivian",
+  "path": "styles/rivian-a5dc5626.md",
+  "source": "https://styles.refero.design/style/a5dc5626-1103-42e3-9edb-a6d52fb9a210"
  },
  {
   "name": "Sanity.io",
@@ -290,9 +375,19 @@
   "source": "https://styles.refero.design/style/e26cb9b0-f876-41ff-9f24-fd67a6b9776c"
  },
  {
+  "name": "Sonos",
+  "path": "styles/sonos-8d315332.md",
+  "source": "https://styles.refero.design/style/8d315332-6267-4dc0-a14c-e8b49c26b0e1"
+ },
+ {
   "name": "Spotify",
   "path": "styles/spotify-cc59e195.md",
   "source": "https://styles.refero.design/style/cc59e195-fed0-4928-96d1-303752786073"
+ },
+ {
+  "name": "Strava",
+  "path": "styles/strava-efdd6d8f.md",
+  "source": "https://styles.refero.design/style/efdd6d8f-4488-4312-86a7-4ee8e016c83a"
  },
  {
   "name": "Stripe",
@@ -303,6 +398,11 @@
   "name": "Studio Few",
   "path": "styles/studio-few-d5931dff.md",
   "source": "https://styles.refero.design/style/d5931dff-2ae3-44c7-b76f-9e5936f90611"
+ },
+ {
+  "name": "Substack",
+  "path": "styles/substack-14e563d8.md",
+  "source": "https://styles.refero.design/style/14e563d8-a35a-4867-b4bf-15d1620ddae7"
  },
  {
   "name": "Supabase",
@@ -325,9 +425,29 @@
   "source": "https://styles.refero.design/style/0231caf5-0347-4f2d-ba20-5bab8fcaf2ce"
  },
  {
+  "name": "Tesla",
+  "path": "styles/tesla-7266b546.md",
+  "source": "https://styles.refero.design/style/7266b546-2fb0-465c-acd6-79001c39829a"
+ },
+ {
+  "name": "Things",
+  "path": "styles/things-ec0f5bca.md",
+  "source": "https://styles.refero.design/style/ec0f5bca-8367-49e7-b8aa-73b3fa09a4a0"
+ },
+ {
+  "name": "Todoist",
+  "path": "styles/todoist-729ba7a8.md",
+  "source": "https://styles.refero.design/style/729ba7a8-35d5-44f3-abc0-1078ff6a3467"
+ },
+ {
   "name": "Toggl Track",
   "path": "styles/toggl-track-813be405.md",
   "source": "https://styles.refero.design/style/813be405-c2b9-41be-9864-7b53d66483dc"
+ },
+ {
+  "name": "Typeform",
+  "path": "styles/typeform-a0d54731.md",
+  "source": "https://styles.refero.design/style/a0d54731-58dc-448b-a6b0-ed543f397ab1"
  },
  {
   "name": "Vanta",
