@@ -292,7 +292,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 | Link | `link`, underline offset 0.15em | `link-hover`; focus ring; external links open in a new tab, no icon |
 | Nav | `nav`; title in heading-3; Topics, Sites, Skills, DESIGN.md; GitHub icon, appearance switch and local search | Current: 2px `{colors.accent}` bar under the label; hover underline |
 | Sidebar | `{colors.surface}` | Current: accent indicator inside the highlighted row; one named disclosure per group with `aria-expanded` |
-| Search field | `search-field`, `border-control` edge, magnifier, visible label | Filters live; 2px `focus` ring on `:focus-within`; Clear with a value; query in `?q=`; empty state names the query and offers to clear |
+| Search field | `search-field`, `border-control` edge, magnifier, visible label | Filters live; on `:focus-within` the edge turns `focus` instead of drawing a ring; Clear with a value; query in `?q=`; empty state names the query and offers to clear |
 | Result count | body-sm, `role="status"`, under the field | "Showing N of M sites" or "Showing N of M matches" |
 | Button | `button`, `border-control` edge | `button-hover`; press `--scale-press`; 44px high on coarse pointers |
 | Home paths | `button-primary` accent link and outlined secondary link, 48px high | `button-primary-hover`; wrap and stretch on narrow screens |
@@ -339,7 +339,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 
 - Contrast: WCAG 2.2 AA in both themes, every declared pair recomputed by the repository check.
 - Targets: 24px floor, row name and facts links included; buttons per L2.
-- Focus ring: 2px solid `focus`, 2px offset; `Highlight` under forced colours.
+- Focus ring: 2px solid `focus`, 2px offset; `Highlight` under forced colours. Text fields skip the ring: their edge turns `focus` while the caret is in them.
 - Structure: VitePress skip link, `lang="en"`, one `h1`, site sections as `h2` in fixed order. Badges pair a glyph with a word.
 - Disclosure: each sidebar group has one keyboard control, named for its section, exposing `aria-expanded` and `aria-controls`; a redundant caret is removed from the tab order.
 - Exceptions: none.
