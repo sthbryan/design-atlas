@@ -4,16 +4,18 @@ const skills = [
   {
     id: 'studio',
     name: 'Design Atlas Studio',
+    slug: 'design-atlas-studio',
     short: 'Studio',
-    role: 'Designs the whole job',
-    when: 'You have a brief, a screen or a flow to design, redesign, polish or review.',
-    gives: 'Two mockups with the trade-offs, the build you choose, and rendered checks in both themes.',
-    ask: 'Redesign our checkout. Show me two options first.',
+    role: 'Designs the whole job, in any project',
+    when: 'You have a brief, a screen or a flow to design, redesign, polish or review. No setup: it can pull Atlas references and write a DESIGN.md if you want one.',
+    gives: 'As many mockups as you ask for, with their trade-offs, then the one you choose built and checked in both themes.',
+    ask: 'Redesign our checkout. Show me five directions first.',
   },
   {
     id: 'atlas',
-    name: 'design-atlas',
-    short: 'atlas',
+    name: 'Design Atlas Research',
+    slug: 'design-atlas',
+    short: 'Research',
     role: 'Finds the references',
     when: 'You need examples, a library, an icon set or a font, or want to know what a licence allows.',
     gives: 'A short brief: the atlas page, the live example, what to borrow, its licence and review date.',
@@ -21,10 +23,11 @@ const skills = [
   },
   {
     id: 'ui',
-    name: 'design-atlas-ui',
-    short: 'ui',
-    role: 'Keeps an Atlas DESIGN.md honest',
-    when: 'Your project records its system in the strict Atlas DESIGN.md format.',
+    name: 'Design Atlas UI',
+    slug: 'design-atlas-ui',
+    short: 'UI',
+    role: 'Builds from a DESIGN.md you already have',
+    when: 'Your project keeps its design system in the strict Atlas DESIGN.md format and every change must follow it.',
     gives: 'A validated DESIGN.md, UI built from its tokens only, and a ranked review.',
     ask: 'Add a dark theme and validate DESIGN.md.',
   },
@@ -49,6 +52,7 @@ const label = ['Not covered', 'Helps', 'Leads'];
     <article v-for="s in skills" :key="s.id" :class="['skill-card', `skill-card--${s.id}`]">
       <p class="skill-role">{{ s.role }}</p>
       <h3>{{ s.name }}</h3>
+      <p class="skill-slug"><code>{{ s.slug }}</code></p>
       <dl>
         <dt>Use it when</dt>
         <dd>{{ s.when }}</dd>
@@ -86,7 +90,7 @@ const label = ['Not covered', 'Helps', 'Leads'];
       <span class="mark mark--2" aria-hidden="true" /> Leads the step
       <span class="mark mark--1" aria-hidden="true" /> Helps
       <span class="mark mark--0" aria-hidden="true" /> Not covered.
-      Research first with design-atlas, then design with Studio. Reach for design-atlas-ui only when the project keeps an Atlas DESIGN.md.
+      Studio decides what to build; UI enforces a system that is already written down. Research feeds either one.
     </figcaption>
   </figure>
 </template>
@@ -120,10 +124,15 @@ const label = ['Not covered', 'Helps', 'Leads'];
 }
 
 .skill-card h3 {
-  margin: 0.25rem 0 0.75rem;
+  margin: 0.25rem 0 0.25rem;
   padding: 0;
   border: 0;
   font-size: 1.125rem;
+}
+
+.skill-slug {
+  margin: 0 0 0.75rem;
+  font-size: 0.8125rem;
 }
 
 .skill-card dl {

@@ -10,13 +10,13 @@ import AtlasPalette from "./.vitepress/theme/components/AtlasPalette.vue"
 import SkillMap from "./.vitepress/theme/components/SkillMap.vue"
 </script>
 
-[**Design Atlas Studio**](#design-atlas-studio) is our standalone UI design skill at Design Atlas. It turns a rough brief into mockups, waits for your choice and builds the selected interface. It works offline with your project. Atlas research is optional.
+[**Design Atlas Studio**](#design-atlas-studio) is our standalone UI design skill at Design Atlas. It turns a rough brief into as many mockups as you want to compare, waits for your choice and builds the selected interface. It works offline with your project. Atlas research is optional.
 
 We combined lessons from design, UX and accessibility reviews into one workflow. [Read the skill](../skills/design-atlas-studio/SKILL.md) or [see what shaped it](../skills/design-atlas-studio/CREDITS.md). Looking for more? See the [skills we recommend alongside the atlas](#skills-that-pair-well).
 
 ## The three skills
 
-Each skill owns one job, so you can install only what you need. Most work starts with Studio; add design-atlas when you want real references, and design-atlas-ui when the project keeps an Atlas `DESIGN.md`.
+Each skill owns one job, so you can install only what you need. Studio decides what to build and builds it, in any project. Research finds real references for it. UI is narrower: it enforces a design system that is already written down in the strict Atlas `DESIGN.md` format. Most work starts with Studio.
 
 <SkillMap />
 
@@ -41,7 +41,7 @@ Claude Code can install the atlas as a plugin, which also bundles the pages:
 
 Installers copy the selected skill folder only, so each skill works outside a clone. `design-atlas` reads a local clone or its bundled catalog, `design-atlas-ui` carries its own references and `DESIGN.md` validator, and `design-atlas-studio` carries its full reference set with no atlas dependency.
 
-## Design Atlas Studio (1.2.0) {#design-atlas-studio}
+## Design Atlas Studio (1.3.0) {#design-atlas-studio}
 
 Try a brief with an unresolved decision.
 
@@ -49,7 +49,7 @@ Try a brief with an unresolved decision.
 
 ### Start with the job
 
-A mechanic wants a job they can start. A receptionist needs to know whose pickup is at risk. Which decision matters most on this shared screen? Design Atlas Studio explores both with the same illustrative records.
+A mechanic wants a job they can start. A receptionist needs to know whose pickup is at risk. Which decision matters most on this shared screen? Here Design Atlas Studio explores two with the same illustrative records; ask for one or for ten and it makes that many.
 
 **Option A · Pickup order**
 
@@ -100,18 +100,18 @@ After approval the queue uses the chosen order and project tokens. When a mechan
 
 Report the observed failure, its impact and the smallest fix. Repeat the same test after the change. Mark missing evidence **Not verified**.
 
-## design-atlas (3.1.0)
+## Design Atlas Research (3.1.0) {#design-atlas}
 
-Finds sources, then studies real examples.
+Installed as `design-atlas`. Finds sources, then studies real examples.
 
 - Queries the index instead of the pages. `query.mjs` filters by topic, type, licence class, agent channel, price, freshness and how a source held up after use, and searches free text offline with synonyms and typo correction.
 - Reads at most two hubs and five site pages per brief, and says which location it used: a local clone or the bundled snapshot.
 - For visual work, looks at a few shortlisted sites, in a browser tab or with the bundled `shot.mjs` headless capture when a local Chromium-based browser is present, and records what it sees while keeping a source's own interface separate from the examples it lists.
 - Returns a brief with the atlas page, the live example, the observed design move, the licence class and the review date, and marks anything it could not check.
 
-## design-atlas-ui (0.5.0)
+## Design Atlas UI (0.5.0) {#design-atlas-ui}
 
-Use this when your project follows the Atlas DESIGN.md format. For example, an existing site can add a dark theme, validate its colour pairs and check the rendered result against the recorded tokens. Design Atlas Studio works independently for general UI work.
+Installed as `design-atlas-ui`. Use this when your project follows the Atlas DESIGN.md format. For example, an existing site can add a dark theme, validate its colour pairs and check the rendered result against the recorded tokens. Design Atlas Studio works independently for general UI work.
 
 - Reads `DESIGN.md`, `PRODUCT.md` and the stack before choosing anything, then names a five-line direction: audience, subject world, signature element, what it will not do, and references.
 - Shows the direction before implementation. Validates the strict fifteen-section format with the bundled validator when that format applies.

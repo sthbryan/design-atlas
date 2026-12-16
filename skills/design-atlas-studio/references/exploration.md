@@ -59,7 +59,7 @@ When the question is about feel (density, motion, an interaction model), static 
 - Switching is instant: number keys and arrows, with the current variant in the URL so a link reproduces it. Add a replay key when a variant moves.
 - The switcher is small, neutral and fixed; move it to the top if a variant uses the bottom edge.
 - Capture each variant headlessly for the comparison: `node scripts/shot.mjs <preview-url>?v=2 --local --widths 390,1280`.
-- If two variants converge, drop one. After a choice, offer one short round of refinements around the winner.
+- Make as many variants as the user asked for. If two converge, replace one instead of keeping a near-duplicate. After a choice, offer one short round of refinements around the winner.
 - Delete the prototype once the winner moves into production, and check nothing imports from it.
 
 ## Evaluate before building
