@@ -3,7 +3,7 @@ name: design-atlas
 description: Finds real designs and exported DESIGN.md styles in the Design Atlas, studies three to five of them and turns them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use. Return the research to the active builder, design-atlas-studio or design-atlas-ui.
 license: MIT
 metadata:
-  version: "3.4.0"
+  version: "3.5.0"
 ---
 
 # Design Atlas
