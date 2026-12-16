@@ -3,7 +3,7 @@ name: design-atlas-ui
 description: Build or review UI from an Atlas brief, apply the project's Atlas DESIGN.md or validate its strict fifteen-section format. Use for Atlas-specific token and rendered UI checks. For standalone design from mockups through implementation use design-atlas-studio. For research alone use design-atlas.
 license: MIT
 metadata:
-  version: "0.5.1"
+  version: "1.0.0"
 ---
 
 # Design Atlas UI
