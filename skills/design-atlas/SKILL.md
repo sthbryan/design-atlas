@@ -27,7 +27,7 @@ Defaults:
 - **Index**: `sites.json`, `llms.txt` or the bundled `references/catalog.json`, one record per reviewed site.
 - **Hub**: `topics/<slug>.md`, a curated entry point with "Start here", "Patterns worth reusing" and "Pitfalls".
 - **Site page**: `sites/<slug>.md`, one reviewed reference with frontmatter and seven fixed sections.
-- **Style file**: an exported DESIGN.md from a real brand: mood line, colour tokens with roles, type scale with weights and a free substitute, spacing, radius, components, surfaces, elevation and a do's and don'ts list. This skill's `references/styles-index.json` indexes all 1,343. A clone has a curated subset in `styles/` with `styles/index.json`. Use the index to find brands, and open the files only for your shortlist.
+- **Style file**: an exported DESIGN.md from a real brand: mood line, colour tokens with roles, type scale with weights and a free substitute, spacing, radius, components, surfaces, elevation and a do's and don'ts list. This skill's `references/styles-index.json` indexes many more brands. A clone has a curated set in `styles/` with `styles/index.json`. Use the index to find brands, and open the files only for your shortlist.
 - **Brief**: what this skill returns.
 
 Style files are reconstructions. Their measurements are normalised, their roles are interpreted and their HTML is rebuilt instead of taken from the source site. Use them as an accurate description of a look. They are not the brand's own assets.
@@ -106,7 +106,7 @@ Without Node, filter `llms.txt` or the catalog with grep or jq. `references/quer
 jq -r '.[] | select(.name | test("linear|vercel|stripe"; "i")) | "\(.name)\t\(.source)"' "$SKILL_DIR/references/styles-index.json"
 ```
 
-The output lists the brands that have an exported style and the URL of each source. For each brand, open `styles/<slug>-<uuid>.md` in the clone if the file exists. If it does not, open the live site and study the look there. Do not stop when the folder is missing. The index alone is enough to name the brand and its URL; you only lose detail.
+The output lists the brands that have an exported style and the URL of each source. For each brand, look it up in `styles/index.json` in the clone and open its file if there is one. If it does not, open the live site and study the look there. Do not stop when the folder is missing. The index alone is enough to name the brand and its URL; you only lose detail.
 
 ### 3. Read the hubs
 

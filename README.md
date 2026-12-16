@@ -30,7 +30,7 @@ The agent gets back a shortlist, not a screenshot. Inspiration is the normal cas
 
 * **Reviewed sources.** Every site page carries a verdict, licence class, agent channels and review date, in its frontmatter and in the indexes.
 * **Topic hubs.** Curated entry points for inspiration, landing pages, components, motion, icons, colour, dashboards and agent workflows.
-* **Exported styles.** A curated corpus of `DESIGN.md` files with source URLs under `styles/`, indexed by `styles/index.json`. The full catalogue of 1,343 styles is indexed inside the `design-atlas` skill.
+* **Exported styles.** A curated corpus of `DESIGN.md` files with source URLs under `styles/`, indexed by `styles/index.json`. More brands are indexed inside the `design-atlas` skill.
 * **Machine-readable indexes.** `llms.txt` and `sites.json` carry the same metadata for filtering, and `query.mjs` filters by topic, licence, agent channel, verdict and freshness.
 * **Three agent skills.** `design-atlas` turns three to five references into one visual direction. `design-atlas-ui` builds and reviews UI from that direction with rendered evidence. `design-atlas-studio` is a standalone all-in-one design skill covering direction, UX, tokens, build, polish and review.
 * **System theme website.** The VitePress site follows the reader's OS light or dark preference automatically, with no switch.
