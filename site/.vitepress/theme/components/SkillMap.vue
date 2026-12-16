@@ -5,7 +5,7 @@ const skills = [
     id: 'studio',
     name: 'Design Atlas Studio',
     slug: 'design-atlas-studio',
-    version: '1.3.1',
+    version: '1.4.0',
     short: 'Studio',
     role: 'Design and build',
     when: 'You don’t know yet what the screen should look like, or what you have looks like every other app.',
