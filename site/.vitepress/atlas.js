@@ -13,6 +13,7 @@ export const ROUTES = {
   'site/DESIGN.md': 'design.md',
   'site/home.md': 'index.md',
   'site/skills.md': 'skills.md',
+  'site/recommended-skills.md': 'skills/recommended.md',
   'site/sites.md': 'sites/index.md',
   'site/topics.md': 'topics/index.md',
 };

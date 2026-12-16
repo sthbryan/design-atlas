@@ -6,42 +6,42 @@ const skills = [
     name: 'Design Atlas Studio',
     slug: 'design-atlas-studio',
     short: 'Studio',
-    role: 'Designs the whole job, in any project',
-    when: 'You have a brief, a screen or a flow to design, redesign, polish or review. No setup: it can pull Atlas references and write a DESIGN.md if you want one.',
-    gives: 'As many mockups as you ask for, with their trade-offs, then the one you choose built and checked in both themes.',
-    ask: 'Redesign our checkout. Show me five directions first.',
+    role: 'Design and build',
+    when: 'You don’t know yet what the screen should look like, or what you have looks like every other app.',
+    gives: 'Versions side by side, as many as you ask for, each with what it does well and badly. Once you pick, it builds that one and tries it on a phone, in dark mode and with only a keyboard.',
+    ask: 'Our checkout feels generic. Show me five ways it could look.',
   },
   {
     id: 'atlas',
     name: 'Design Atlas Research',
     slug: 'design-atlas',
     short: 'Research',
-    role: 'Finds the references',
-    when: 'You need examples, a library, an icon set or a font, or want to know what a licence allows.',
-    gives: 'A short brief: the atlas page, the live example, what to borrow, its licence and review date.',
-    ask: 'Find three pricing pages that handle annual plans well.',
+    role: 'Look it up',
+    when: 'You want to see how other people solved the same problem before you start.',
+    gives: 'A few real sites from the atlas, what to take from each one and when we last looked at it.',
+    ask: 'Find pricing pages that make annual plans easy to compare.',
   },
   {
     id: 'ui',
     name: 'Design Atlas UI',
     slug: 'design-atlas-ui',
     short: 'UI',
-    role: 'Builds from a DESIGN.md you already have',
-    when: 'Your project keeps its design system in the strict Atlas DESIGN.md format and every change must follow it.',
-    gives: 'A validated DESIGN.md, UI built from its tokens only, and a ranked review.',
-    ask: 'Add a dark theme and validate DESIGN.md.',
+    role: 'Stick to the plan',
+    when: 'The design is already decided and written down in a DESIGN.md, and nothing should drift from it.',
+    gives: 'Screens built only from the colours, fonts and spacing in that file, and a list of anything that breaks it.',
+    ask: 'Add a dark theme without leaving DESIGN.md.',
   },
 ];
 
 const steps = [
-  ['Find references and check licences', { atlas: 2, studio: 1, ui: 0 }],
-  ['Frame the job and the decision', { atlas: 0, studio: 2, ui: 1 }],
-  ['Mock up options, wait for a choice', { atlas: 0, studio: 2, ui: 1 }],
-  ['Palette and contrast', { atlas: 0, studio: 2, ui: 1 }],
-  ['Write or validate DESIGN.md', { atlas: 0, studio: 1, ui: 2 }],
-  ['Build with the project’s tokens', { atlas: 0, studio: 2, ui: 2 }],
-  ['Test widths, themes and keyboard', { atlas: 0, studio: 2, ui: 2 }],
-  ['Review: Blocking, Important, Polish', { atlas: 0, studio: 2, ui: 2 }],
+  ['Find examples', { atlas: 2, studio: 1, ui: 0 }],
+  ['Work out who the screen is for', { atlas: 0, studio: 2, ui: 1 }],
+  ['Sketch versions, wait for your pick', { atlas: 0, studio: 2, ui: 1 }],
+  ['Choose readable colours', { atlas: 0, studio: 2, ui: 1 }],
+  ['Write or check DESIGN.md', { atlas: 0, studio: 1, ui: 2 }],
+  ['Build with your project’s styles', { atlas: 0, studio: 2, ui: 2 }],
+  ['Try it on phone, desktop, keyboard', { atlas: 0, studio: 2, ui: 2 }],
+  ['Review a finished screen', { atlas: 0, studio: 2, ui: 2 }],
 ];
 
 const label = ['Not covered', 'Helps', 'Leads'];
@@ -89,8 +89,7 @@ const label = ['Not covered', 'Helps', 'Leads'];
     <figcaption>
       <span class="mark mark--2" aria-hidden="true" /> Leads the step
       <span class="mark mark--1" aria-hidden="true" /> Helps
-      <span class="mark mark--0" aria-hidden="true" /> Not covered.
-      Studio decides what to build; UI enforces a system that is already written down. Research feeds either one.
+      <span class="mark mark--0" aria-hidden="true" /> Not covered
     </figcaption>
   </figure>
 </template>
