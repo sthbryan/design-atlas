@@ -6609,6 +6609,33 @@
       ]
     },
     {
+      "slug": "definitive-ux-laws-of-ux",
+      "path": "sites/definitive-ux-laws-of-ux.md",
+      "title": "Definitive UX Laws of UX",
+      "description": "Agent skill that turns the 30 Laws of UX into quick answers, reviews and build rules with current thresholds, loading one decision area at a time.",
+      "url": "https://www.skills.sh/sergioribera/definitive-ux/laws-of-ux",
+      "type": "agent-skill",
+      "formats": "agent skill · quick answers · UX review · build rules · part of the definitive-ux pack",
+      "topics": [
+        "agent-skills",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Free. The repository LICENSE is MIT (2026, Sergio Ribera) with an added attribution note for the work it adapts, which is why GitHub labels it unrecognised. The skill was last changed on 2026-11-26; the repo had 1 star and skills.sh listed 3 installs for this skill at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "laws-of-ux",
+        "laws-of-ux-lou",
+        "fasalzein-design-skills"
+      ]
+    },
+    {
       "slug": "dembrandt",
       "path": "sites/dembrandt.md",
       "title": "Dembrandt",
@@ -9098,12 +9125,14 @@
         "cli"
       ],
       "pricing": "free",
-      "licence": "Free at review. The project README declares MIT. A separate repository licence file was not present at review.",
+      "licence": "Free at review. The project README declares MIT. A separate repository licence file was not present at review. The older standalone fasalzein/laws-of-ux repository carries an MIT LICENSE file.",
       "licence_class": "open-source-permissive",
       "reviewed": "2026-12-15",
       "status": "active",
       "related": [
         "laws-of-ux",
+        "definitive-ux-laws-of-ux",
+        "laws-of-ux-lou",
         "interface-design",
         "superfuture-design-review"
       ]
@@ -15032,6 +15061,33 @@
       ]
     },
     {
+      "slug": "laws-of-ux-lou",
+      "path": "sites/laws-of-ux-lou.md",
+      "title": "laws-of-ux-lou",
+      "description": "Agent skill that critiques a mockup, screen or flow through two to four Laws of UX, one reference file per law, and validates the written critique.",
+      "url": "https://www.skills.sh/mylesmcook/mcook-skills/laws-of-ux-lou",
+      "type": "agent-skill",
+      "formats": "agent skill · UX critique · output validator script",
+      "topics": [
+        "agent-skills",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Free. MIT for the repository (2026, Myles Cook) and a separate MIT LICENSE.txt plus a NOTICE.md in the skill folder, which keep the lawsofux.com content and its CC BY-NC-ND terms out of the skill. Last changed 2026-04-29; skills.sh listed 10 installs at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "related": [
+        "laws-of-ux",
+        "definitive-ux-laws-of-ux",
+        "fasalzein-design-skills"
+      ]
+    },
+    {
       "slug": "laws-of-ux",
       "path": "sites/laws-of-ux.md",
       "title": "Laws of UX",
@@ -15057,7 +15113,9 @@
         "user-interface-wiki",
         "good-ui",
         "ui-playbook",
-        "component-gallery"
+        "component-gallery",
+        "definitive-ux-laws-of-ux",
+        "laws-of-ux-lou"
       ]
     },
     {

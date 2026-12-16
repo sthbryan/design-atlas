@@ -12,7 +12,7 @@ licence: "Free to read. The Info page puts all site content, including the free 
 licence_class: cc-noncommercial
 reviewed: 2026-12-15
 status: active
-related: [user-interface-wiki, good-ui, ui-playbook, component-gallery]
+related: [user-interface-wiki, good-ui, ui-playbook, component-gallery, definitive-ux-laws-of-ux, laws-of-ux-lou]
 ---
 [← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [documentation](../topics/documentation.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
@@ -38,7 +38,7 @@ Laws of UX is Jon Yablonski's collection of psychology principles, heuristics an
 
 ## Using it with agents
 
-The site is unusually agent-friendly. `/llms.txt` lists all 30 laws with one-line summaries and tells agents when to cite them. Every page URL also returns clean markdown when requested with `Accept: text/markdown`. `/index.md` gives the homepage as markdown. You can point an agent at llms.txt and ask it to name the law behind each suggestion in a UX review. There is no MCP or API.
+The site is unusually agent-friendly. `/llms.txt` lists all 30 laws with one-line summaries and tells agents when to cite them. Every page URL also returns clean markdown when requested with `Accept: text/markdown`. `/index.md` gives the homepage as markdown. You can point an agent at llms.txt and ask it to name the law behind each suggestion in a UX review. There is no MCP or API. Several agent skills summarise the laws in their own words instead of fetching the site: [Definitive UX Laws of UX](definitive-ux-laws-of-ux.md) for answers, audits and build rules, [laws-of-ux-lou](laws-of-ux-lou.md) for critiques, and the two versions in [FasalZein Design Skills](fasalzein-design-skills.md).
 
 ## Watch out for
 
@@ -55,4 +55,4 @@ The site is unusually agent-friendly. `/llms.txt` lists all 30 laws with one-lin
 
 ## Related
 
-[User Interface Wiki](user-interface-wiki.md), [Good UI](good-ui.md), [UI Playbook](ui-playbook.md), [The Component Gallery](component-gallery.md)
+[User Interface Wiki](user-interface-wiki.md), [Good UI](good-ui.md), [UI Playbook](ui-playbook.md), [The Component Gallery](component-gallery.md), [Definitive UX Laws of UX](definitive-ux-laws-of-ux.md), [laws-of-ux-lou](laws-of-ux-lou.md)
