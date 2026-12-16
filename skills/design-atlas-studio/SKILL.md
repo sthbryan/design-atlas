@@ -3,7 +3,7 @@ name: design-atlas-studio
 description: Brainstorm, mock up, design, implement and critique web or product UI. Use for generic-looking screens, redesigns, flows, palettes, DESIGN.md, accessibility and web performance reviews. Works independently. Optional design-atlas research and existing design-atlas-ui records are supported.
 license: MIT
 metadata:
-  version: "1.4.0"
+  version: "3.5.0"
 ---
 
 # Design Atlas Studio
