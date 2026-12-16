@@ -1,6 +1,6 @@
 ---
 title: Design Atlas
-description: Reviewed design references for building websites and interfaces, organized around the work you need to do.
+description: Websites, tools and agent skills for interface design, reviewed and sorted by topic.
 pageClass: atlas-home
 aside: false
 sidebar: false
@@ -29,7 +29,7 @@ sidebar: false
   <a href="/skills#install">Setup guide →</a>
 </div>
 
-Install the skills to search the catalog, turn references into a working interface and apply a standalone design playbook with your coding agent.
+Three sets of instructions for Claude Code, Codex, Cursor and similar agents. Studio sketches and builds UI. Research looks things up in this atlas. UI makes sure a project sticks to its DESIGN.md.
 
 ```sh
 npx skills add sthbryan/design-atlas
