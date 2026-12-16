@@ -9,7 +9,7 @@ const skills = [
     short: 'Studio',
     role: 'Design and build',
     when: 'You don’t know yet what the screen should look like, or what you have looks like every other app.',
-    gives: 'As many versions as you ask for, side by side, each with its strong and weak points. Once you pick, it builds that one and tries it on a phone, in dark mode and with only a keyboard.',
+    gives: 'A mockup of each idea and the one it would pick. It builds nothing until you choose.',
     ask: 'Our checkout feels generic. Show me five ways it could look.',
   },
   {
@@ -20,7 +20,7 @@ const skills = [
     short: 'Research',
     role: 'Look it up',
     when: 'You want to see how other people solved the same problem before you start.',
-    gives: 'A few real sites from the atlas, what to take from each one and when we last looked at it.',
+    gives: 'Real sites from the atlas and what to copy from each.',
     ask: 'Find pricing pages that make annual plans easy to compare.',
   },
   {
@@ -31,7 +31,7 @@ const skills = [
     short: 'UI',
     role: 'Stick to the plan',
     when: 'The design is already written down in a DESIGN.md and you want every screen to match it.',
-    gives: 'Screens built only from the colours, fonts and spacing in that file, plus a list of anything that doesn’t match.',
+    gives: 'Screens that only use what the file allows. Anything else gets flagged.',
     ask: 'Add a dark theme without leaving DESIGN.md.',
   },
 ];
