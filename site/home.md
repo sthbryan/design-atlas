@@ -29,7 +29,7 @@ sidebar: false
   <a href="/skills#install">Setup guide →</a>
 </div>
 
-Three skills for your coding agent. Studio designs and builds UI, Research searches this atlas, and UI keeps a project to its DESIGN.md.
+Three sets of instructions for Claude Code, Codex, Cursor and similar agents. Studio sketches and builds UI. Research looks things up in this atlas. UI makes sure a project sticks to its DESIGN.md.
 
 ```sh
 npx skills add sthbryan/design-atlas

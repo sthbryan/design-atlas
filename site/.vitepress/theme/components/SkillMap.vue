@@ -8,7 +8,7 @@ const skills = [
     short: 'Studio',
     role: 'Design and build',
     when: 'You don’t know yet what the screen should look like, or what you have looks like every other app.',
-    gives: 'Versions side by side, as many as you ask for, each with what it does well and badly. Once you pick, it builds that one and tries it on a phone, in dark mode and with only a keyboard.',
+    gives: 'As many versions as you ask for, side by side, each with its strong and weak points. Once you pick, it builds that one and tries it on a phone, in dark mode and with only a keyboard.',
     ask: 'Our checkout feels generic. Show me five ways it could look.',
   },
   {
@@ -27,8 +27,8 @@ const skills = [
     slug: 'design-atlas-ui',
     short: 'UI',
     role: 'Stick to the plan',
-    when: 'The design is already decided and written down in a DESIGN.md, and nothing should drift from it.',
-    gives: 'Screens built only from the colours, fonts and spacing in that file, and a list of anything that breaks it.',
+    when: 'The design is already written down in a DESIGN.md and you want every screen to match it.',
+    gives: 'Screens built only from the colours, fonts and spacing in that file, plus a list of anything that doesn’t match.',
     ask: 'Add a dark theme without leaving DESIGN.md.',
   },
 ];
@@ -40,7 +40,7 @@ const steps = [
   ['Choose readable colours', { atlas: 0, studio: 2, ui: 1 }],
   ['Write or check DESIGN.md', { atlas: 0, studio: 1, ui: 2 }],
   ['Build with your project’s styles', { atlas: 0, studio: 2, ui: 2 }],
-  ['Try it on phone, desktop, keyboard', { atlas: 0, studio: 2, ui: 2 }],
+  ['Test on phone, desktop and keyboard', { atlas: 0, studio: 2, ui: 2 }],
   ['Review a finished screen', { atlas: 0, studio: 2, ui: 2 }],
 ];
 
@@ -67,7 +67,7 @@ const label = ['Not covered', 'Helps', 'Leads'];
   <figure class="skill-map">
     <div class="skill-map-scroll">
       <table>
-        <caption>Which skill covers each step of a design job</caption>
+        <caption>Which skill does what, step by step</caption>
         <thead>
           <tr>
             <th scope="col">Step</th>

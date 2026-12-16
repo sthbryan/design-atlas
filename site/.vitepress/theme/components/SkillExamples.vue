@@ -1,0 +1,463 @@
+<script setup>
+// One shortened session per Design Atlas skill, drawn as a chat and switched with tabs.
+import { ref } from 'vue';
+
+const tabs = [
+  { id: 'studio', label: 'Studio', scene: 'A bike repair shop keeps missing the pickup times it promised customers.' },
+  { id: 'research', label: 'Research', scene: 'A team wants a better 404 page than the default “Not found”.' },
+  { id: 'ui', label: 'UI', scene: 'A project that keeps its design in DESIGN.md needs a dark theme.' },
+];
+const active = ref('studio');
+
+function onKey(event, index) {
+  const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+  let next = step === undefined ? null : (index + step + tabs.length) % tabs.length;
+  if (event.key === 'Home') next = 0;
+  if (event.key === 'End') next = tabs.length - 1;
+  if (next === null) return;
+  event.preventDefault();
+  active.value = tabs[next].id;
+  document.getElementById(`skill-example-tab-${tabs[next].id}`)?.focus();
+}
+
+const versionA = [
+  { time: '14:00', job: 'Brake', state: 'waiting for cable', action: 'At risk', risk: true },
+  { time: '14:30', job: 'Wheel', state: 'ready', action: 'Start' },
+  { time: '16:00', job: 'Chain', state: 'in progress', action: 'Resume' },
+];
+const versionB = [
+  { time: '16:00', job: 'Chain', state: 'in progress', action: 'Resume' },
+  { time: '14:00', job: 'Brake', state: 'waiting', action: 'Blocked' },
+];
+const studioChecks = [
+  'On a phone, a tablet and a desktop',
+  'In light and dark mode',
+  'With only a keyboard',
+  'When the stock check fails: the job stays where it was and a Retry button appears',
+];
+const finds = [
+  { name: '404 Gallery', href: '/sites/404-gallery', take: 'Ninety 404s grouped by industry. Each joke is about what that company sells.', date: '30 Oct 2026' },
+  { name: '404s', href: '/sites/404s', take: 'Filter by style and by what the page lets you do. A few are small games.', date: '15 Dec 2026' },
+  { name: 'Checklist Design', href: '/sites/checklist-design', take: 'The minimum a 404 needs: your logo, a title, what went wrong and a way back.', date: '30 Oct 2026' },
+];
+const tokens = [
+  { name: '--color-bg', value: '#121212', note: 'page' },
+  { name: '--color-text', value: '#F5F6FA', note: '17.3:1 on page' },
+  { name: '--color-text-muted', value: '#A8AFBF', note: '8.5:1 on page' },
+];
+</script>
+
+<template>
+  <div class="skill-examples">
+    <div class="tabs" role="tablist" aria-label="Examples">
+      <button
+        v-for="(tab, i) in tabs"
+        :id="`skill-example-tab-${tab.id}`"
+        :key="tab.id"
+        type="button"
+        role="tab"
+        :aria-selected="active === tab.id"
+        :aria-controls="`skill-example-${tab.id}`"
+        :tabindex="active === tab.id ? 0 : -1"
+        @click="active = tab.id"
+        @keydown="onKey($event, i)"
+      >{{ tab.label }}</button>
+    </div>
+
+    <section
+      v-for="tab in tabs"
+      v-show="active === tab.id"
+      :id="`skill-example-${tab.id}`"
+      :key="tab.id"
+      role="tabpanel"
+      :aria-labelledby="`skill-example-tab-${tab.id}`"
+      tabindex="0"
+      class="panel"
+    >
+      <p class="scene"><span class="tag">Example</span>{{ tab.scene }}</p>
+
+      <ol v-if="tab.id === 'studio'" class="chat">
+        <li class="msg msg--you">
+          <p class="who">You</p>
+          <p>Mechanics and the front desk share one tablet, and we keep missing pickup times. Redesign the repair queue. Show me two versions first.</p>
+        </li>
+        <li class="msg msg--skill">
+          <p class="who">Studio</p>
+          <p>Two people read this screen for different reasons. The mechanic wants the next job. The front desk wants to know which customer is about to be let down. Each version puts one of them first.</p>
+          <div class="versions">
+            <div class="screen" role="img" aria-label="Version A: jobs sorted by pickup time, with the 14:00 brake job marked at risk at the top">
+              <p class="screen-title">A · By pickup time <span>front desk first</span></p>
+              <p v-for="r in versionA" :key="r.time" :class="['row', { 'row--risk': r.risk }]">
+                <span class="time">{{ r.time }}</span><span>{{ r.job }} · {{ r.state }}</span><span class="pill">{{ r.action }}</span>
+              </p>
+            </div>
+            <div class="screen" role="img" aria-label="Version B: the next ready job, a wheel due 14:30, shown large with a Start button; the 14:00 brake job is last">
+              <p class="screen-title">B · By what's ready <span>mechanic first</span></p>
+              <div class="next"><span class="next-label">Next job</span><strong>Wheel · due 14:30</strong><span class="fake-button">Start job</span></div>
+              <p v-for="r in versionB" :key="r.time" class="row">
+                <span class="time">{{ r.time }}</span><span>{{ r.job }} · {{ r.state }}</span><span class="pill">{{ r.action }}</span>
+              </p>
+            </div>
+          </div>
+          <p><strong>A</strong> makes the 14:00 brake job impossible to miss. <strong>B</strong> gets mechanics working sooner, but that brake job sinks to the bottom.</p>
+          <p>You said the problem is missed pickups, so I'd go with <strong>A</strong>. Which one do you want?</p>
+        </li>
+        <li class="msg msg--you msg--short"><p class="who">You</p><p>A.</p></li>
+        <li class="msg msg--skill">
+          <p class="who">Studio</p>
+          <p>Built version A with your app's own components, then tried it:</p>
+          <ul class="checks"><li v-for="c in studioChecks" :key="c">{{ c }}</li></ul>
+        </li>
+      </ol>
+
+      <ol v-else-if="tab.id === 'research'" class="chat">
+        <li class="msg msg--you">
+          <p class="who">You</p>
+          <p>Our 404 page just says “Not found”. Show me a few that actually help people.</p>
+        </li>
+        <li class="msg msg--skill">
+          <p class="who">Research</p>
+          <p>I searched the atlas's error pages topic and opened each site to check it still matches the review. Start with these three:</p>
+          <ul class="finds">
+            <li v-for="f in finds" :key="f.name">
+              <a :href="f.href">{{ f.name }}</a>
+              <span>{{ f.take }}</span>
+              <small>Reviewed {{ f.date }}</small>
+            </li>
+          </ul>
+          <p>If you want, Studio can sketch your own 404 from these.</p>
+        </li>
+      </ol>
+
+      <ol v-else class="chat">
+        <li class="msg msg--you">
+          <p class="who">You</p>
+          <p>Add a dark theme. Don't use anything that isn't in DESIGN.md.</p>
+        </li>
+        <li class="msg msg--skill">
+          <p class="who">UI</p>
+          <p>DESIGN.md has no dark colours yet, so I added them there first and checked each one against the page colour:</p>
+          <table class="tokens">
+            <tbody>
+              <tr v-for="t in tokens" :key="t.name">
+                <td><span class="swatch" :style="{ background: t.value }" /><code>{{ t.name }}</code></td>
+                <td><code>{{ t.value }}</code></td>
+                <td>{{ t.note }}</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>Then I built the theme with those values and compared the screen with the file. One thing didn't match:</p>
+          <p class="finding"><span class="severity">Important</span> The search box uses <code>#333</code>, which isn't in DESIGN.md. It should use <code>--color-surface-raised</code>.</p>
+          <p>Want me to fix it?</p>
+        </li>
+      </ol>
+    </section>
+  </div>
+</template>
+
+<style scoped>
+.skill-examples {
+  margin: 1.5rem 0 2rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tabs button {
+  margin-bottom: -1px;
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+.tabs button:hover {
+  color: var(--color-text);
+}
+
+.tabs button[aria-selected='true'] {
+  border-bottom-color: var(--color-text);
+  color: var(--color-text);
+}
+
+.tabs button:focus-visible,
+.panel:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.panel {
+  padding-top: 1.25rem;
+}
+
+.scene {
+  margin: 0 0 1.25rem;
+  color: var(--color-text-muted);
+}
+
+.tag {
+  display: inline-block;
+  margin-right: 0.5rem;
+  padding: 0.125rem 0.5rem;
+  border: 1px solid var(--color-border-control);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.chat {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chat > li + li {
+  margin-top: 0;
+}
+
+.msg {
+  max-width: 85%;
+  padding: 0.875rem 1rem;
+  border-radius: 1rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+.msg p {
+  margin: 0.5rem 0 0;
+}
+
+.msg .who {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.msg--you {
+  justify-self: end;
+  border-bottom-right-radius: 0.25rem;
+  background: var(--color-accent-soft);
+}
+
+.msg--short {
+  max-width: none;
+}
+
+.msg--skill {
+  justify-self: start;
+  max-width: 100%;
+  border: 1px solid var(--color-border);
+  border-bottom-left-radius: 0.25rem;
+  background: var(--color-surface);
+}
+
+.versions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 0.75rem;
+  margin: 0.875rem 0;
+}
+
+.screen {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: var(--color-bg);
+  font-size: 0.8125rem;
+}
+
+.msg .screen-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+  font-weight: 600;
+}
+
+.screen-title span {
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.msg .row {
+  display: grid;
+  grid-template-columns: 3rem 1fr auto;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0;
+  padding: 0.45rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.msg .row:last-child {
+  border-bottom: 0;
+}
+
+.time {
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+}
+
+.pill {
+  padding: 0.0625rem 0.45rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 0.6875rem;
+  color: var(--color-text-muted);
+}
+
+.row--risk {
+  background: var(--color-warning-soft);
+}
+
+.row--risk .time,
+.row--risk .pill {
+  font-weight: 600;
+  color: var(--color-warning);
+}
+
+.row--risk .pill {
+  border-color: var(--color-warning);
+}
+
+.next {
+  display: grid;
+  justify-items: start;
+  gap: 0.125rem;
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.next-label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.next strong {
+  font-size: 0.9375rem;
+}
+
+.fake-button {
+  margin-top: 0.375rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 0.375rem;
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.checks,
+.finds {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.checks li {
+  position: relative;
+  margin: 0.25rem 0 0;
+  padding-left: 1.375rem;
+}
+
+.checks li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+  color: var(--color-success);
+}
+
+.finds li {
+  display: grid;
+  gap: 0.125rem;
+  margin: 0.625rem 0 0;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background: var(--color-bg);
+}
+
+.finds a {
+  font-weight: 600;
+}
+
+.finds small {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.tokens {
+  display: table;
+  width: 100%;
+  margin: 0.75rem 0;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.tokens tr {
+  background: none;
+}
+
+.finding code {
+  white-space: nowrap;
+}
+
+.tokens td {
+  padding: 0.375rem 0.5rem;
+  border: 0;
+  border-bottom: 1px solid var(--color-border);
+  background: none;
+}
+
+.tokens tr:last-child td {
+  border-bottom: 0;
+}
+
+.swatch {
+  display: inline-block;
+  width: 0.875rem;
+  height: 0.875rem;
+  margin-right: 0.5rem;
+  border: 1px solid var(--color-border-control);
+  border-radius: 0.25rem;
+  vertical-align: -0.125rem;
+}
+
+.finding {
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background: var(--color-bg);
+}
+
+.severity {
+  display: inline-block;
+  margin-right: 0.375rem;
+  padding: 0 0.4rem;
+  border-radius: 0.25rem;
+  background: var(--color-warning-soft);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-warning);
+}
+
+@media (max-width: 40rem) {
+  .msg {
+    max-width: 92%;
+  }
+}
+</style>

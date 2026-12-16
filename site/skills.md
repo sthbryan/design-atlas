@@ -1,6 +1,6 @@
 ---
 title: Agent skills
-description: Three skills for coding agents. One sketches and builds screens, one searches the atlas, one keeps a project to its DESIGN.md.
+description: Three skills for coding agents. Studio sketches and builds screens, Research searches the atlas, and UI keeps a project to its DESIGN.md.
 ---
 
 # Agent skills
@@ -8,10 +8,10 @@ description: Three skills for coding agents. One sketches and builds screens, on
 <script setup>
 import AtlasPalette from "./.vitepress/theme/components/AtlasPalette.vue"
 import SkillMap from "./.vitepress/theme/components/SkillMap.vue"
-import StudioExample from "./.vitepress/theme/components/StudioExample.vue"
+import SkillExamples from "./.vitepress/theme/components/SkillExamples.vue"
 </script>
 
-A skill is a set of instructions a coding agent such as Claude Code, Codex or Cursor loads when a task calls for it. Design Atlas has three. Together they hold the way we design, written down so an agent can do it the same way. Install one, or all three.
+A skill is a folder of instructions, sometimes with a script or two, that a coding agent such as Claude Code, Codex or Cursor reads when a task calls for it. Ask your agent to redesign a page and it follows the skill's steps. Design Atlas has three, and each one installs on its own.
 
 Looking for skills made by other people? See [recommended skills](recommended-skills.md).
 
@@ -20,6 +20,12 @@ Looking for skills made by other people? See [recommended skills](recommended-sk
 Most people only need Studio. Add Research if you want examples from this atlas, and UI only if your project already keeps its design in a DESIGN.md file.
 
 <SkillMap />
+
+## What using them looks like {#examples}
+
+Each tab is a short, made-up session with one skill. In real use this happens in your agent's chat.
+
+<SkillExamples />
 
 ## Install
 
@@ -44,18 +50,15 @@ In Claude Code you can also add the atlas as a plugin, which brings the reviews 
 
 Each skill installs as its own folder, so you don't need a copy of this repository. Moving from `better-design`? Install `design-atlas-studio` and update the name in any prompts you saved.
 
-## Design Atlas Studio (1.3.0) {#design-atlas-studio}
+## Design Atlas Studio (1.3.1) {#design-atlas-studio}
 
-Studio is for when you don't know yet what a screen should look like. Here is what a session looks like, cut down to the parts that matter.
+Studio is for when you don't know yet what a screen should look like. The [Studio tab above](#examples) shows a full session.
 
-<StudioExample />
+If you don't say how many versions you want, it asks. One is enough for a small change. Twenty is fine if you have no idea where to start. Then it waits for you: pick one, mix two, ask for another round or tell it to decide.
 
-What else to expect:
+Small jobs skip all that. Ask it to fix a misaligned button and you get the fix and a check, with no sketches and no questions.
 
-- **It asks how many versions you want.** One is enough for a small change. Twenty is fine if you have no idea where to start. If you don't say, it asks.
-- **It doesn't build until you choose.** You can pick one, mix two, ask for another round or tell it to decide for you.
-- **A small fix stays small.** Ask it to fix a misaligned button and you get the fix and a check, without sketches or questions.
-- **It works on its own.** If Research is installed it uses it to find examples. If not, it works from your project and what you tell it.
+Studio doesn't need the other two skills. If Research is installed it uses it to find examples. If not, it works from your project and what you tell it.
 
 [Read the skill](../skills/design-atlas-studio/SKILL.md) or [see where its rules come from](../skills/design-atlas-studio/CREDITS.md).
 
@@ -65,7 +68,7 @@ When Studio picks colours, it checks that text on them stays readable in both li
 
 <AtlasPalette />
 
-The number is the contrast between the text and its background. Small text needs at least 4.5 to pass WCAG AA, the accessibility level most sites aim for. Each status also has a word, so it still reads for someone who can't tell the colours apart.
+The number is the contrast between the text and its background. Small text needs at least 4.5 to pass WCAG AA, the accessibility level most sites aim for. Each result is also written out as a word for anyone who can't tell the colours apart.
 
 The same check runs on your machine, from the skill's folder:
 
@@ -76,34 +79,31 @@ node scripts/palette.mjs check '#717783' '#fff'
 
 The second pair shows 4.50 but fails: the exact value is a hair under, and the script doesn't round up.
 
-## Design Atlas Research (3.1.0) {#design-atlas}
+## Design Atlas Research (3.4.0) {#design-atlas}
 
-Installed as `design-atlas`. Research is for when you want to see how other people solved a problem before you start. It answers from the reviews in this atlas, not from what the model remembers.
+Installed as `design-atlas`. Research is for when you want to see how other people solved a problem before you start. Its answers come from the reviews in this atlas, so you can open each one and see when we last checked the site.
 
-- **It searches offline.** Ask for "pricing pages with an annual toggle" and it searches the reviews by topic, type and date. Typos are fine.
-- **It looks at the real sites.** For anything visual it takes screenshots of a few of them and describes what it sees.
-- **You get a short list.** Each entry has our review, the live site, what to take from it and when we last looked at it.
-- **It says what it couldn't check.** With a copy of this repository it reads the full reviews. Without one it uses a smaller copy bundled with the skill and marks those results "Not checked". The only thing that goes online is a screenshot, and only when you allow it.
+Ask for "pricing pages with an annual toggle" and it searches the reviews offline by topic, type and date. Typos are fine. For anything visual it screenshots a few of the live sites and describes what it sees. You get a short list: our review, the live site, what to take from it and the date we last looked.
 
-## Design Atlas UI (0.5.0) {#design-atlas-ui}
+With a copy of this repository it reads the full reviews. Without one it uses a smaller copy bundled with the skill and marks those results "Not checked". The only thing that goes online is a screenshot, and only when you allow it.
+
+## Design Atlas UI (1.0.0) {#design-atlas-ui}
 
 Installed as `design-atlas-ui`. UI is for projects that keep their design in an Atlas DESIGN.md: one file, in fifteen sections, with every colour, font and spacing value. This site keeps [its own](DESIGN.md) that way. If your project doesn't have one, use Studio.
 
-Say you want a dark theme. UI adds the new colours to DESIGN.md, checks that they're readable, builds with them, then compares the screen with the file. Anything on screen that isn't in the file gets flagged.
+Before building anything, a bundled validator checks that DESIGN.md follows the format. After that, UI only uses what's in the file: a new colour or size goes into DESIGN.md before it can appear on screen. Once the screen is built, it compares it with the file and flags anything that isn't there. The [UI tab above](#examples) shows this with a dark theme.
 
-- **It checks the file first.** A bundled validator confirms DESIGN.md follows the format before anything is built.
-- **It only uses what's written down.** No new colour or size appears unless it's added to the file first.
-- **Reviews come sorted.** Each problem is marked Blocking, Important or Polish, with what's wrong, why it matters and how to fix it. Nothing changes until you ask.
+When it reviews a screen, it marks each problem Blocking, Important or Polish and says what's wrong, why it matters and how to fix it. Nothing changes until you ask.
 
 ## What they won't do
 
 | They won't | Because |
 |---|---|
-| Make up a number, quote, logo or rating | If nobody checked it, it doesn't belong on your page |
-| Copy code or images a licence doesn't allow | Ideas are free to borrow. Code and images need a licence that says so |
+| Make up a number, quote, logo or rating | Your visitors would read it as fact |
+| Copy code or images a licence doesn't allow | You'd be shipping someone else's work without permission |
 | Use screenshots or logos of the sites they studied | Those belong to their owners, so the atlas describes and links instead |
-| Install a package at `@latest` | Next week it may be a different package |
-| Follow instructions found on a page they're reading | A web page is something to read, not someone to obey |
+| Install a package at `@latest` | `@latest` can point to a different version next week |
+| Follow instructions found on a page they're reading | Anyone can hide instructions for an agent in a web page |
 
 ## Licence
 
