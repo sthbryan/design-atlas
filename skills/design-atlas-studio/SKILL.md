@@ -3,7 +3,7 @@ name: design-atlas-studio
 description: Brainstorm, mock up, design, implement and critique web or product UI. Use for generic-looking screens, redesigns, flows, palettes, DESIGN.md, accessibility and web performance reviews. Works independently. Optional design-atlas research and existing design-atlas-ui records are supported.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Design Atlas Studio
@@ -30,7 +30,7 @@ When visual research would help, use Design Atlas if available. Search for the u
 
 ## 2. Show alternatives before committing
 
-For an open problem, sketch two structurally distinct approaches using the same realistic content. Add a third only for a genuinely different hypothesis. A constrained brief can use one mockup. Use temporary preview files, inline wireframes or rendered mockups. Keep production files, tokens and DESIGN.md untouched during exploration. When feel is the question, build [interactive variants](references/exploration.md#interactive-variants) in one switchable preview. Capture each mockup with `node scripts/shot.mjs <file-or-localhost-url> --local --widths 390,1280` and show the images, so the user compares rendered options without you driving a visible browser.
+For an open problem, ask how many versions the user wants to compare, from one to as many as they like, unless the brief already says. Fold it into any scoping question you are asking anyway. If they leave it to you or cannot be asked, make two, or three when there is a genuinely different hypothesis. A constrained brief can use one mockup. Every version uses the same realistic content and differs in structure, not only in styling. If two converge, say so and replace one rather than padding the count. For more than four, show them in one switchable preview, then shortlist up to three with reasons. Use temporary preview files, inline wireframes or rendered mockups. Keep production files, tokens and DESIGN.md untouched during exploration. When feel is the question, build [interactive variants](references/exploration.md#interactive-variants) in one switchable preview. Capture each mockup with `node scripts/shot.mjs <file-or-localhost-url> --local --widths 390,1280` and show the images, so the user compares rendered options without you driving a visible browser.
 
 Show the first meaningful viewport, the main action and a narrow-screen adaptation. For an interaction, show the result or failure as well. Label sample data. For visual identity work show typography, image treatment and colour in context. Use [worked mockups](references/exploration.md) for examples.
 

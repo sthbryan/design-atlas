@@ -1,17 +1,24 @@
 ---
 title: Agent skills
-description: Three installable agent skills. design-atlas finds and inspects references, design-atlas-ui builds and reviews UI from a DESIGN.md, and design-atlas-studio is a standalone all-in-one design playbook.
+description: Three installable agent skills, what each one does and when to use it, plus the outside skills we recommend pairing with the atlas.
 ---
 
 # Agent skills
 
 <script setup>
 import AtlasPalette from "./.vitepress/theme/components/AtlasPalette.vue"
+import SkillMap from "./.vitepress/theme/components/SkillMap.vue"
 </script>
 
-[**Design Atlas Studio**](#design-atlas-studio) is our standalone UI design skill at Design Atlas. It turns a rough brief into mockups, waits for your choice and builds the selected interface. It works offline with your project. Atlas research is optional.
+[**Design Atlas Studio**](#design-atlas-studio) is our standalone UI design skill at Design Atlas. It turns a rough brief into as many mockups as you want to compare, waits for your choice and builds the selected interface. It works offline with your project. Atlas research is optional.
 
-We combined lessons from design, UX and accessibility reviews into one workflow. [Read the skill](../skills/design-atlas-studio/SKILL.md) or [see what shaped it](../skills/design-atlas-studio/CREDITS.md).
+We combined lessons from design, UX and accessibility reviews into one workflow. [Read the skill](../skills/design-atlas-studio/SKILL.md) or [see what shaped it](../skills/design-atlas-studio/CREDITS.md). Looking for more? See the [skills we recommend alongside the atlas](#skills-that-pair-well).
+
+## The three skills
+
+Each skill owns one job, so you can install only what you need. Studio decides what to build and builds it, in any project. Research finds real references for it. UI is narrower: it enforces a design system that is already written down in the strict Atlas `DESIGN.md` format. Most work starts with Studio.
+
+<SkillMap />
 
 ## Install
 
@@ -34,7 +41,7 @@ Claude Code can install the atlas as a plugin, which also bundles the pages:
 
 Installers copy the selected skill folder only, so each skill works outside a clone. `design-atlas` reads a local clone or its bundled catalog, `design-atlas-ui` carries its own references and `DESIGN.md` validator, and `design-atlas-studio` carries its full reference set with no atlas dependency.
 
-## Design Atlas Studio (1.2.0) {#design-atlas-studio}
+## Design Atlas Studio (1.3.0) {#design-atlas-studio}
 
 Try a brief with an unresolved decision.
 
@@ -42,7 +49,7 @@ Try a brief with an unresolved decision.
 
 ### Start with the job
 
-A mechanic wants a job they can start. A receptionist needs to know whose pickup is at risk. Which decision matters most on this shared screen? Design Atlas Studio explores both with the same illustrative records.
+A mechanic wants a job they can start. A receptionist needs to know whose pickup is at risk. Which decision matters most on this shared screen? Here Design Atlas Studio explores two with the same illustrative records; ask for one or for ten and it makes that many.
 
 **Option A · Pickup order**
 
@@ -93,23 +100,73 @@ After approval the queue uses the chosen order and project tokens. When a mechan
 
 Report the observed failure, its impact and the smallest fix. Repeat the same test after the change. Mark missing evidence **Not verified**.
 
-## design-atlas (3.1.0)
+## Design Atlas Research (3.1.0) {#design-atlas}
 
-Finds sources, then studies real examples.
+Installed as `design-atlas`. Finds sources, then studies real examples.
 
 - Queries the index instead of the pages. `query.mjs` filters by topic, type, licence class, agent channel, price, freshness and how a source held up after use, and searches free text offline with synonyms and typo correction.
 - Reads at most two hubs and five site pages per brief, and says which location it used: a local clone or the bundled snapshot.
 - For visual work, looks at a few shortlisted sites, in a browser tab or with the bundled `shot.mjs` headless capture when a local Chromium-based browser is present, and records what it sees while keeping a source's own interface separate from the examples it lists.
 - Returns a brief with the atlas page, the live example, the observed design move, the licence class and the review date, and marks anything it could not check.
 
-## design-atlas-ui (0.5.0)
+## Design Atlas UI (0.5.0) {#design-atlas-ui}
 
-Use this when your project follows the Atlas DESIGN.md format. For example, an existing site can add a dark theme, validate its colour pairs and check the rendered result against the recorded tokens. Design Atlas Studio works independently for general UI work.
+Installed as `design-atlas-ui`. Use this when your project follows the Atlas DESIGN.md format. For example, an existing site can add a dark theme, validate its colour pairs and check the rendered result against the recorded tokens. Design Atlas Studio works independently for general UI work.
 
 - Reads `DESIGN.md`, `PRODUCT.md` and the stack before choosing anything, then names a five-line direction: audience, subject world, signature element, what it will not do, and references.
 - Shows the direction before implementation. Validates the strict fifteen-section format with the bundled validator when that format applies.
 - Builds with the project's tokens only, then verifies with rendered evidence: test widths, every shipped theme, keyboard order and measured contrast.
 - Reviews in What, Why and Fix, ranked Blocking, Important and Polish. A review edits nothing until the user asks for fixes.
+
+## Skills that pair well with Design Atlas {#skills-that-pair-well}
+
+These are outside skills, not part of the atlas. We reviewed each one in the atlas; the first link opens our review, the second the source, so you install the real thing. They install with the [skills CLI](https://github.com/vercel-labs/skills) and run in Claude Code, Codex, Cursor and other agents. Check each licence and pin a version before relying on one.
+
+### Remove the AI look
+
+| Skill | Use it for | Install |
+|---|---|---|
+| [Impeccable](../sites/impeccable.md) · [source](https://github.com/pbakaus/impeccable) | The broadest design skill: 24 commands (critique, audit, polish, typeset, animate, harden) and a slop detector you can run in CI. Apache-2.0. | `npx skills add pbakaus/impeccable` |
+| [Hallmark](../sites/hallmark.md) · [source](https://github.com/nutlope/hallmark) | Picks the page structure first, then runs 57 slop-test gates. MIT. | `npx skills add nutlope/hallmark` |
+| [Taste Skill](../sites/taste-skill.md) · [source](https://github.com/Leonxlnx/taste-skill) | Exact bans, three design dials and a pre-flight checklist for landing pages. MIT. | `npx skills add Leonxlnx/taste-skill` |
+| [antislop-ui](../sites/antislop-ui.md) · [source](https://github.com/miqdadbadjuber/anti-slop) | Purpose-gated rules and an evidence-backed delivery gate, including dashboard tells. MIT. | `npx skills add miqdadbadjuber/anti-slop` |
+| [unslop](../sites/unslop.md) · [source](https://github.com/heydamir/unslop) | Audits the tells, sets a direction from the product, then fixes in passes from spacing to motion. CC BY 4.0. | `npx skills add https://github.com/heydamir/unslop --skill unslop` |
+| [Molveau anti-slop](../sites/molveau-skills.md) · [source](https://github.com/molveau/skills) | A source scanner for 20 tells and a direction exercise, with separate contrast, motion and copy checks. MIT. | `npx skills add molveau/skills -s anti-slop` |
+
+### Review a finished screen
+
+| Skill | Use it for | Install |
+|---|---|---|
+| [Vercel web design guidelines](../sites/vercel-agent-skills.md) · [source](https://github.com/vercel-labs/agent-skills) | Checks implemented UI against 100+ interface rules and reports `file:line` findings. It fetches its rules on each run. | `npx skills add vercel-labs/agent-skills --skill web-design-guidelines` |
+| [Superfuture Design Review](../sites/superfuture-design-review.md) · [source](https://github.com/Superfuture/design-review) | Ten-area critique ranked by severity with exact fixes. It sends a hidden usage ping. | `npx skills add https://github.com/Superfuture/design-review --skill design-review` |
+| [Jakub Krehel's skills](../sites/jakubkrehel-skills.md) · [source](https://github.com/jakubkrehel/skills) | Small review-and-polish skills for interface, type, colour, layout, accessibility and writing. MIT. | `npx skills add jakubkrehel/skills` |
+
+### Direction, systems and DESIGN.md
+
+| Skill | Use it for | Install |
+|---|---|---|
+| [OpenDesign](../sites/open-design.md) · [source](https://github.com/nexu-io/open-design) | A local design engine with 151 forkable DESIGN.md packages and a large skill catalogue. Apache-2.0. | See [our review](../sites/open-design.md) |
+| [Interface Design](../sites/interface-design.md) · [source](https://github.com/Dammyjay93/interface-design) | Dashboards and SaaS UI that keep their decisions in `system.md` across sessions. MIT. | `npx skills add https://github.com/dammyjay93/interface-design --skill interface-design` |
+| [Frontend Design](../sites/anthropic-frontend-design.md) · [source](https://github.com/anthropics/skills) | Anthropic's skill that pushes generated UI toward a deliberate visual identity. Apache-2.0. | See [our review](../sites/anthropic-frontend-design.md) |
+| [Superdesign](../sites/superdesign.md) · [source](https://github.com/superdesigndev/superdesign-skill) | Explores directions on a design canvas before code. It uploads source files to superdesign.dev. | See [our review](../sites/superdesign.md) |
+| [UI Skills](../sites/ui-skills.md) · [source](https://github.com/ibelick/ui-skills) | 306 design-engineering skills behind one router skill, with a CLI and an MCP server. | `npx skills add https://github.com/ibelick/ui-skills --skill baseline-ui` |
+
+### Motion, UX laws and accessibility
+
+| Skill | Use it for | Install |
+|---|---|---|
+| [Emil Kowalski's skills](../sites/emil-kowalski-skills.md) · [source](https://github.com/emilkowalski/skills) | 19 motion skills: when to animate, exact curves and durations, springs, gestures and audits. MIT. | `npx skills add emilkowalski/skills` |
+| [FasalZein Design Skills](../sites/fasalzein-design-skills.md) · [source](https://github.com/FasalZein/design-skills) | The 30 Laws of UX as constraints grouped by decision, plus browser QA gates. | `npx skills add FasalZein/design-skills -g -s laws-of-ux` |
+| [AccessLint](../sites/accesslint-skills.md) · [source](https://github.com/AccessLint/skills) | Five WCAG 2.2 skills: scan, inspect, audit, fix and diff, with evidence for each finding. | `npx skills add AccessLint/skills` |
+| [Diagram Design](../sites/diagram-design.md) · [source](https://github.com/cathrynlavery/diagram-design) | 45 editorial diagram types as self-contained HTML and SVG, matched to your site. MIT. | `npx skills add cathrynlavery/diagram-design` |
+
+Give each rule one owner. Skills disagree on details such as press scale or exit easing, so pick one skill per concern (motion, type and colour, the review gate) and write the chosen values into your project rules. The [agent skills topic](../topics/agent-skills.md) lists every reviewed skill and more of these conflicts.
+
+### Where to browse more
+
+- [skills.sh](https://skills.sh/): Vercel's directory of agent skills, with install counts and source links.
+- [UI Skills](https://www.ui-skills.com/): a design-skills directory with a CLI and an MCP server.
+- [Agent skills in the atlas](../topics/agent-skills.md): every skill we reviewed, with patterns worth reusing and pitfalls.
 
 ## What they will not do
 
