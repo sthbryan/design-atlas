@@ -5,6 +5,7 @@ const skills = [
     id: 'studio',
     name: 'Design Atlas Studio',
     slug: 'design-atlas-studio',
+    version: '1.3.1',
     short: 'Studio',
     role: 'Design and build',
     when: 'You don’t know yet what the screen should look like, or what you have looks like every other app.',
@@ -15,6 +16,7 @@ const skills = [
     id: 'atlas',
     name: 'Design Atlas Research',
     slug: 'design-atlas',
+    version: '3.4.0',
     short: 'Research',
     role: 'Look it up',
     when: 'You want to see how other people solved the same problem before you start.',
@@ -25,6 +27,7 @@ const skills = [
     id: 'ui',
     name: 'Design Atlas UI',
     slug: 'design-atlas-ui',
+    version: '1.0.0',
     short: 'UI',
     role: 'Stick to the plan',
     when: 'The design is already written down in a DESIGN.md and you want every screen to match it.',
@@ -44,15 +47,17 @@ const steps = [
   ['Review a finished screen', { atlas: 0, studio: 2, ui: 2 }],
 ];
 
+const source = (slug) => `https://github.com/sthbryan/design-atlas/blob/main/skills/${slug}/SKILL.md`;
+
 const label = ['Not covered', 'Helps', 'Leads'];
 </script>
 
 <template>
   <div class="skill-cards">
-    <article v-for="s in skills" :key="s.id" :class="['skill-card', `skill-card--${s.id}`]">
+    <article v-for="s in skills" :id="s.slug" :key="s.id" :class="['skill-card', `skill-card--${s.id}`]">
       <p class="skill-role">{{ s.role }}</p>
       <h3>{{ s.name }}</h3>
-      <p class="skill-slug"><code>{{ s.slug }}</code></p>
+      <p class="skill-slug"><code>{{ s.slug }}</code> · {{ s.version }}</p>
       <dl>
         <dt>Use it when</dt>
         <dd>{{ s.when }}</dd>
@@ -61,6 +66,7 @@ const label = ['Not covered', 'Helps', 'Leads'];
         <dt>Try</dt>
         <dd class="skill-ask">“{{ s.ask }}”</dd>
       </dl>
+      <p class="skill-source"><a :href="source(s.slug)">Read the skill</a></p>
     </article>
   </div>
 
@@ -148,6 +154,11 @@ const label = ['Not covered', 'Helps', 'Leads'];
 .skill-card dd {
   margin: 0.125rem 0 0;
   color: var(--color-text-muted);
+}
+
+.skill-source {
+  margin: 0.875rem 0 0;
+  font-size: 0.875rem;
 }
 
 .skill-card .skill-ask {

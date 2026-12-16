@@ -1,6 +1,6 @@
 <script setup>
 // One shortened session per Design Atlas skill, drawn as a chat and switched with tabs.
-import { ref } from 'vue';
+import { nextTick, onMounted, ref, watch } from 'vue';
 
 const tabs = [
   { id: 'studio', label: 'Studio', scene: 'A bike repair shop keeps missing the pickup times it promised customers.' },
@@ -8,6 +8,20 @@ const tabs = [
   { id: 'ui', label: 'UI', scene: 'A project that keeps its design in DESIGN.md needs a dark theme.' },
 ];
 const active = ref('studio');
+const tablist = ref(null);
+const indicator = ref(null);
+
+// Slide the underline to the selected tab. Until this runs (before hydration) the selected tab keeps its own border.
+function moveIndicator() {
+  const button = tablist.value?.querySelector('[aria-selected="true"]');
+  if (!button) return;
+  indicator.value = { transform: `translateX(${button.offsetLeft}px)`, width: `${button.offsetWidth}px` };
+}
+onMounted(() => {
+  moveIndicator();
+  document.fonts?.ready.then(moveIndicator);
+});
+watch(active, () => nextTick(moveIndicator));
 
 function onKey(event, index) {
   const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
@@ -49,7 +63,8 @@ const tokens = [
 
 <template>
   <div class="skill-examples">
-    <div class="tabs" role="tablist" aria-label="Examples">
+    <div ref="tablist" :class="['tabs', { 'tabs--measured': indicator }]" role="tablist" aria-label="Examples">
+      <span class="tab-indicator" :style="indicator" aria-hidden="true" />
       <button
         v-for="(tab, i) in tabs"
         :id="`skill-example-tab-${tab.id}`"
@@ -161,6 +176,7 @@ const tokens = [
 }
 
 .tabs {
+  position: relative;
   display: flex;
   gap: 0.25rem;
   border-bottom: 1px solid var(--color-border);
@@ -196,6 +212,40 @@ const tokens = [
 
 .panel {
   padding-top: 1.25rem;
+}
+
+.tab-indicator {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--color-text);
+}
+
+.tabs--measured button[aria-selected='true'] {
+  border-bottom-color: transparent;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tab-indicator {
+    transition: transform 240ms var(--ease-out), width 240ms var(--ease-out);
+  }
+
+  .tabs button {
+    transition: color 150ms ease;
+  }
+
+  .panel {
+    animation: panel-in 220ms var(--ease-out);
+  }
+}
+
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.375rem);
+  }
 }
 
 .scene {
