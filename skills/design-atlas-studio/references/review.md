@@ -23,7 +23,7 @@ A review is evidence-based and read-only until the user asks for fixes. A build 
 
 1. **Read the ask and context.** Identify the mode: quick critique, full audit, pre-ship check, polish pass or design-system review. Read DESIGN.md, PRODUCT.md, tokens, the stack and the files under review. If none of the changed files were read, do not give a verdict on them.
 2. **Render when possible.** Run the app or open the page at desktop and narrow widths, in each shipped theme. Look at the first screen and one lower section. Capture screenshots with reduced motion on first, then inspect motion separately. Keep screenshots in a temp folder outside the repo.
-3. **Run mechanical checks.** Search for the code patterns at the end of this file, run the linter or type checker if relevant, run an automated accessibility scan. Record results; mechanical findings are inputs, not the whole review.
+3. **Run mechanical checks.** Run `node scripts/check-ui.mjs <dir>` on the changed files, and `scripts/shot.mjs --probe` on the rendered page (add `--click-log` for a local preview). Run the linter or type checker if relevant, and an automated accessibility scan. Record results; mechanical findings are inputs, not the whole review.
 4. **Walk the floor.** Accessibility, contrast, keyboard, targets, forms, error and empty states, honesty, broken layout, dead controls.
 5. **Walk the craft.** Direction, hierarchy, typography, colour roles, spacing, surfaces, motion, copy, responsiveness, performance, consistency with DESIGN.md.
 6. **Collect evidence.** For every finding, know whether it is measured, rendered, read from source or not verified. Drop opinions that cannot be tied to a requirement, a principle or a visible defect.
@@ -34,6 +34,8 @@ For a quick review of a small change, keep the report short: one screen or a few
 When several findings share a cause, lead with the first change that removes the most friction. If both a summary card and a detail panel disagree about a deadline, reconcile their data before adjusting emphasis. Report the single cause, the affected views and how to reproduce it. Keep cosmetic refinements separate.
 
 For a comparison, name the task and success condition first. Match data, permissions, viewport, theme and interaction state on both sides. If one screenshot shows a full list and the other shows an empty state, compare only shared elements and state what remains unknown. Classify regressions separately from inherited defects. A missing baseline leaves attribution open.
+
+When reviewing a diff, label each finding **Introduced** (new in this change), **Regression** (worked before, broken now) or **Existing** (already there). Read the removed lines too: a deleted `focus-visible` rule or label is a regression even though no added line looks wrong.
 
 For a change to a shared primitive, inspect a consumer outside the edited route. A new button minimum width may improve a form and push the final action off a narrow table. Report both contexts. Keep unresolved automated flags separate from confirmed failures and list which interactions still need assistive technology testing.
 
@@ -80,7 +82,7 @@ Rules:
 
 | Evidence | Meaning | Example |
 |---|---|---|
-| Measured | A calculated or runtime-measured value | Contrast ratio 4.62:1, computed line-height 1.5, target box 24×24px, CLS 0.04 |
+| Measured | A calculated or runtime-measured value | Contrast ratio 4.62:1, computed line-height 1.5, target box 24×24px, CLS 0.04, any field from `shot.mjs --probe` |
 | Rendered | Directly observed in the running UI or a screenshot | Button overlaps the footer at 320px; focus ring visible on the tab; empty state is blank |
 | Source-read | Found in code or tokens, not yet verified in render | `outline: none` with no focus-visible rule; missing alt text; hard-coded colour literal |
 | Not verified | Could not run or inspect | Screen reader announcement, real device touch feel, dark theme if not rendered |
@@ -140,7 +142,7 @@ Use this as a binary gate before calling work done. Each row is `Pass`, `Fail`, 
 
 Run these before the verdict on new screens and redesigns:
 
-- **Fresh eyes.** When the host supports subagents, give a reviewer the brief, the direction and the screenshots, without the build conversation, and ask what it would change first. For a full jury, score critic, brand, accessibility and copy separately and weight the critic most (0.4, then 0.2 each). The author's own score counts for nothing.
+- **Fresh eyes.** When the host supports subagents, use the [reviewer brief](reviewer.md): give a reviewer the brief, the direction and the screenshots, without the build conversation, and ask what it would change first. Ask it for findings in the What, Why, Fix format, not a score. The author's own opinion of the work counts for nothing.
 - **Captures you looked at.** Settle entrance motion (`--reduced-motion` in `scripts/shot.mjs`) before capturing, then open each PNG and confirm it is not blank, half-loaded or the wrong section. Include the width the user actually works at.
 - **Every reachable state.** Open, closed, hover, focus, error, empty and overlong content, with the worst-case fixture from [stress testing](stress-test.md).
 - **Memory test.** Describe the first viewport as someone would an hour later. If the description is only a mood ("clean, modern"), the screen has no idea yet.
@@ -231,7 +233,7 @@ A build task also ends with this report. If nothing is wrong, say so and stop.
 
 ## Fast code patterns to search
 
-Use the project's search tooling. This list is a starting point, not a substitute for reading the code and rendering it.
+`scripts/check-ui.mjs` checks most of these and lists its rules with `--help`; [tells](tells.md) maps each tell to its rule id. Use the project's search tooling for the rest. This list is a starting point, not a substitute for reading the code and rendering it.
 
 | Pattern | Why it matters |
 |---|---|

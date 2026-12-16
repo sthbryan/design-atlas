@@ -26,6 +26,10 @@ const FOLLOW_IDLE_MS = 4000;
 const FONT_WAIT_MS = 3000;
 const DEVTOOLS_START_MS = 15000;
 const MOBILE_UA = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36';
+const CLICK_WAIT_MS = 300;
+const MAX_CLICKS = 30;
+const MAX_CONSOLE_ERRORS = 20;
+const PROBE_MIN_MS = 5000;
 const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 
 const HELP = `Usage: node scripts/shot.mjs <url> [options]
@@ -68,6 +72,17 @@ Options:
   --wait-for SELECTOR  wait until a CSS selector matches in the page before the
                        settle time; useful for apps that render after load
   --timeout MS         maximum time per capture (default ${DEFAULT_TIMEOUT}, ${MIN_TIMEOUT}-${MAX_TIMEOUT})
+  --probe              measure the rendered page after it settles and add a probe
+                       object to each screenshot: elements wider than the
+                       viewport, console errors, broken images, text under
+                       12px, tight line height, long lines, skipped heading
+                       levels, click targets under 24x24 px, text covered by
+                       other elements, and text contrast
+  --click-log          only with --local: after load, click each visible button,
+                       summary, role=button element and in-page link (up to
+                       ${MAX_CLICKS}), wait ${CLICK_WAIT_MS} ms, and record what changed. Adds clicks
+                       to each screenshot. A click that changes nothing is
+                       marked dead
   --browser PATH       browser binary to use; overrides CHROME_PATH and detection
   --help               show this text
 
@@ -86,8 +101,32 @@ Output JSON:
   or newer each screenshot also has overflow_x, true when the document is wider
   than the viewport (horizontal scrolling, a reflow failure at narrow widths).
 
-Full-page capture, --wait-for, --theme, --reduced-motion, overflow_x and
-network settling need Node.js 22 or newer, which provides the built-in
+  With --probe each screenshot also has probe, with these keys:
+    overflow_elements   up to 10 {selector, right, width} past the right edge
+    console_errors      up to ${MAX_CONSOLE_ERRORS} console errors and uncaught exceptions
+    broken_images       {src, selector} for images that failed to load
+    small_text          {count, samples} for visible text under 12px
+    tight_line_height   {count, samples} for multi-line p and li with line
+                        height under 1.3 times the font size
+    long_lines          {count, samples} for text blocks wider than about 80
+                        characters per line
+    heading_skips       {from, to, selector} where a heading level jumps by
+                        more than one; h1_count counts h1 elements
+    small_targets       {count, under_44, samples} for controls under 24x24 px;
+                        under_44 counts controls under 44x44 px
+    covered_text        {count, samples} for text whose centre is covered by
+                        another element
+    contrast            {measured, unknown, failures_count, failures} where
+                        each failure has selector, ratio, fg, bg; text over
+                        images or gradients counts as unknown
+  With --click-log each screenshot also has clicks, a list of {selector, text,
+  dom_changed, navigated, requests, dead, fake_success}. dead is true when
+  the click changed nothing, did not navigate and sent no request.
+  fake_success is true when it showed text such as saved or thank you
+  without sending a request. The page is reloaded after a click navigates.
+
+Full-page capture, --wait-for, --theme, --reduced-motion, --probe,
+--click-log, overflow_x and network settling need Node.js 22 or newer, which provides the built-in
 WebSocket client. Older Node falls back to a viewport capture with virtual
 time.
 
@@ -124,8 +163,10 @@ function parseArgs(argv) {
     local: false,
     theme: null,
     'reduced-motion': false,
+    probe: false,
+    'click-log': false,
   };
-  const flags = new Set(['help', 'mobile', 'both', 'full', 'local', 'reduced-motion']);
+  const flags = new Set(['help', 'mobile', 'both', 'full', 'local', 'reduced-motion', 'probe', 'click-log']);
   const valued = new Set(['out', 'width', 'height', 'wait', 'wait-for', 'timeout', 'browser', 'widths', 'theme']);
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -171,8 +212,13 @@ function parseArgs(argv) {
   }
   opts.reducedMotion = opts['reduced-motion'];
   delete opts['reduced-motion'];
+  opts.clickLog = opts['click-log'];
+  delete opts['click-log'];
   if (opts.help) return opts;
   if (!opts.url) die(2, 'a URL is required. Run --help for usage.');
+  if (opts.clickLog && !opts.local) {
+    die(2, '--click-log clicks every button on the page, so it only runs on your own preview. Add --local and point it at localhost or a file.');
+  }
   if (opts.widths && (opts.both || opts.mobile || opts.width !== null)) {
     die(2, '--widths sets the viewports; do not combine it with --both, --mobile or --width.');
   }
@@ -619,6 +665,445 @@ async function scrollThroughPage(cdp, viewHeight, remaining, check) {
   await sleep(200);
 }
 
+function cssPath(el) {
+  if (!(el instanceof Element)) return '';
+  const esc = (value) => (window.CSS && CSS.escape ? CSS.escape(value) : String(value).replace(/[^a-zA-Z0-9_-]/g, '\\$&'));
+  const parts = [];
+  let node = el;
+  while (node && node.nodeType === 1 && parts.length < 4) {
+    if (node.id && document.querySelectorAll(`#${esc(node.id)}`).length === 1) {
+      parts.unshift(`#${esc(node.id)}`);
+      break;
+    }
+    let part = node.localName;
+    const classes = [...node.classList].filter((name) => /^[a-zA-Z_-][\w-]*$/.test(name) && name.length < 40).slice(0, 2);
+    if (classes.length) part += `.${classes.join('.')}`;
+    const parent = node.parentElement;
+    if (parent) {
+      const same = [...parent.children].filter((child) => child.localName === node.localName);
+      if (same.length > 1) part += `:nth-of-type(${same.indexOf(node) + 1})`;
+    }
+    parts.unshift(part);
+    if (node.localName === 'body' || node.localName === 'html') break;
+    node = parent;
+  }
+  return parts.join(' > ');
+}
+
+function pageProbe(cssPath) {
+  const started = performance.now();
+  const budget = 4000;
+  const outOfTime = () => performance.now() - started > budget;
+  const SAMPLES = 10;
+  const viewW = document.documentElement.clientWidth || window.innerWidth;
+  const viewH = window.innerHeight;
+  const clip = (text, n = 60) => {
+    const flat = String(text || '').replace(/\s+/g, ' ').trim();
+    return flat.length > n ? `${flat.slice(0, n - 1)}…` : flat;
+  };
+  const round = (n) => Math.round(n * 100) / 100;
+  const visible = (el, style) => {
+    const s = style || getComputedStyle(el);
+    if (s.display === 'none' || s.visibility === 'hidden' || s.visibility === 'collapse' || Number(s.opacity) === 0) return false;
+    if (el.checkVisibility && !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) return false;
+    const r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0;
+  };
+
+  const overflow = [];
+  const all = document.body ? document.body.getElementsByTagName('*') : [];
+  const scanLimit = Math.min(all.length, 6000);
+  const clipsX = (el) => {
+    for (let node = el.parentElement; node && node !== document.body; node = node.parentElement) {
+      const ox = getComputedStyle(node).overflowX;
+      if (ox !== 'visible') return true;
+    }
+    return false;
+  };
+  for (let i = 0; i < scanLimit && overflow.length < SAMPLES; i += 1) {
+    const el = all[i];
+    const r = el.getBoundingClientRect();
+    if (r.width === 0 || r.right <= viewW + 1) continue;
+    const parent = el.parentElement;
+    if (parent && parent !== document.body && parent.getBoundingClientRect().right > viewW + 1) continue;
+    const style = getComputedStyle(el);
+    if (style.position === 'fixed' || !visible(el, style) || clipsX(el)) continue;
+    overflow.push({ selector: cssPath(el), right: Math.round(r.right), width: Math.round(r.width) });
+  }
+
+  const brokenImages = [];
+  for (const img of document.images) {
+    if (brokenImages.length >= 20) break;
+    const src = img.currentSrc || img.getAttribute('src') || '';
+    if (img.complete && img.naturalWidth === 0 && src) brokenImages.push({ src: clip(src, 200), selector: cssPath(img) });
+  }
+
+  const textEls = [];
+  const seen = new Set();
+  if (document.body) {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let scanned = 0;
+    while (walker.nextNode() && scanned < 20000 && textEls.length < 1500) {
+      scanned += 1;
+      const node = walker.currentNode;
+      if (!node.data.trim()) continue;
+      const el = node.parentElement;
+      if (!el || seen.has(el)) continue;
+      seen.add(el);
+      if (/^(script|style|noscript|template|option|title)$/.test(el.localName)) continue;
+      const style = getComputedStyle(el);
+      if (!visible(el, style)) continue;
+      textEls.push({ el, style });
+    }
+  }
+
+  const small = { count: 0, samples: [] };
+  for (const { el, style } of textEls) {
+    const fs = parseFloat(style.fontSize);
+    if (fs < 12) {
+      small.count += 1;
+      if (small.samples.length < SAMPLES) small.samples.push({ selector: cssPath(el), font_size: round(fs), text: clip(el.textContent) });
+    }
+  }
+
+  const tight = { count: 0, samples: [] };
+  const long = { count: 0, samples: [] };
+  const blocks = document.querySelectorAll('p, li, blockquote, dd, figcaption');
+  for (let i = 0; i < blocks.length && i < 2000 && !outOfTime(); i += 1) {
+    const el = blocks[i];
+    const style = getComputedStyle(el);
+    if (!visible(el, style)) continue;
+    const fs = parseFloat(style.fontSize);
+    if (!fs) continue;
+    const r = el.getBoundingClientRect();
+    const text = el.textContent.trim();
+    if (!text) continue;
+    if (el.localName === 'p' || el.localName === 'li') {
+      const normal = style.lineHeight === 'normal';
+      const lh = normal ? fs * 1.2 : parseFloat(style.lineHeight);
+      const lines = Math.round(r.height / lh);
+      if (lh && lines > 1 && lh / fs < 1.3) {
+        tight.count += 1;
+        if (tight.samples.length < SAMPLES) tight.samples.push({ selector: cssPath(el), ratio: round(lh / fs), line_height: normal ? 'normal' : round(lh), font_size: round(fs), lines });
+      }
+    }
+    const width = r.width - (parseFloat(style.paddingLeft) || 0) - (parseFloat(style.paddingRight) || 0);
+    const chars = Math.round(width / (0.5 * fs));
+    if (chars > 80 && text.length > 80) {
+      long.count += 1;
+      if (long.samples.length < SAMPLES) long.samples.push({ selector: cssPath(el), chars_per_line: chars, width: Math.round(width), font_size: round(fs), text: clip(text) });
+    }
+  }
+
+  const headings = [...document.querySelectorAll('h1, h2, h3, h4, h5, h6')].filter((el) => {
+    const style = getComputedStyle(el);
+    return style.display !== 'none' && style.visibility !== 'hidden';
+  });
+  const skips = [];
+  let previous = 0;
+  for (const el of headings) {
+    const level = Number(el.localName[1]);
+    if (previous && level - previous > 1 && skips.length < SAMPLES) skips.push({ from: `h${previous}`, to: `h${level}`, selector: cssPath(el), text: clip(el.textContent) });
+    previous = level;
+  }
+  const h1Count = headings.filter((el) => el.localName === 'h1').length;
+
+  const targets = { count: 0, under_44: 0, samples: [] };
+  const controls = document.querySelectorAll('a[href], button, [role="button"], input:not([type="hidden"]), select, textarea, summary');
+  for (let i = 0; i < controls.length && i < 3000; i += 1) {
+    const el = controls[i];
+    const style = getComputedStyle(el);
+    if (!visible(el, style)) continue;
+    if (el.localName === 'a' && style.display === 'inline' && el.parentElement) {
+      const inText = [...el.parentElement.childNodes].some((node) => node.nodeType === 3 && node.data.trim());
+      if (inText) continue;
+    }
+    const r = el.getBoundingClientRect();
+    if (r.width < 44 || r.height < 44) targets.under_44 += 1;
+    if (r.width < 24 || r.height < 24) {
+      targets.count += 1;
+      if (targets.samples.length < SAMPLES) targets.samples.push({ selector: cssPath(el), width: round(r.width), height: round(r.height), text: clip(el.textContent || el.getAttribute('aria-label') || el.getAttribute('value') || '', 40) });
+    }
+  }
+
+  const covered = { count: 0, samples: [] };
+  for (const { el } of textEls) {
+    if (outOfTime()) break;
+    const r = el.getBoundingClientRect();
+    const x = r.left + r.width / 2;
+    const y = r.top + r.height / 2;
+    if (x < 0 || y < 0 || x >= viewW || y >= viewH) continue;
+    const hit = document.elementFromPoint(x, y);
+    if (!hit || hit === el || el.contains(hit) || hit.contains(el)) continue;
+    covered.count += 1;
+    if (covered.samples.length < SAMPLES) covered.samples.push({ selector: cssPath(el), covered_by: cssPath(hit), text: clip(el.textContent) });
+  }
+
+  let canvasCtx = null;
+  const parseColor = (value) => {
+    const m = /^rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:\s*[,/]\s*([\d.]+%?))?\s*\)$/.exec(value);
+    if (m) {
+      let a = m[4] === undefined ? 1 : m[4].endsWith('%') ? parseFloat(m[4]) / 100 : parseFloat(m[4]);
+      return [Number(m[1]), Number(m[2]), Number(m[3]), a];
+    }
+    if (value === 'transparent') return [0, 0, 0, 0];
+    try {
+      if (!canvasCtx) {
+        const canvas = document.createElement('canvas');
+        canvas.width = 1;
+        canvas.height = 1;
+        canvasCtx = canvas.getContext('2d', { willReadFrequently: true });
+      }
+      canvasCtx.clearRect(0, 0, 1, 1);
+      canvasCtx.fillStyle = 'rgba(0,0,0,0)';
+      canvasCtx.fillStyle = value;
+      canvasCtx.fillRect(0, 0, 1, 1);
+      const d = canvasCtx.getImageData(0, 0, 1, 1).data;
+      return [d[0], d[1], d[2], d[3] / 255];
+    } catch {
+      return null;
+    }
+  };
+  const over = (top, bottom) => {
+    const a = top[3] + bottom[3] * (1 - top[3]);
+    if (a === 0) return [0, 0, 0, 0];
+    return [0, 1, 2].map((i) => (top[i] * top[3] + bottom[i] * bottom[3] * (1 - top[3])) / a).concat(a);
+  };
+  const luminance = (c) => {
+    const ch = c.slice(0, 3).map((v) => {
+      const x = v / 255;
+      return x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4;
+    });
+    return 0.2126 * ch[0] + 0.7152 * ch[1] + 0.0722 * ch[2];
+  };
+  const hex = (c) => `#${c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
+  const media = /^(img|video|canvas|picture|svg|iframe|object|embed)$/;
+  const contrast = { measured: 0, unknown: 0, failures_count: 0, failures: [], unknown_samples: [] };
+  for (const { el, style } of textEls.slice(0, 200)) {
+    if (outOfTime()) break;
+    const fg = parseColor(style.color);
+    let reason = null;
+    const layers = [];
+    for (let node = el; node && node.nodeType === 1; node = node.parentElement) {
+      const s = node === el ? style : getComputedStyle(node);
+      if (s.backgroundImage && s.backgroundImage !== 'none') {
+        reason = 'background image or gradient';
+        break;
+      }
+      const bg = parseColor(s.backgroundColor);
+      if (!bg) {
+        reason = 'unreadable background colour';
+        break;
+      }
+      if (bg[3] > 0) layers.push(bg);
+      if (bg[3] >= 1) break;
+    }
+    if (!reason && !fg) reason = 'unreadable text colour';
+    if (!reason) {
+      const r = el.getBoundingClientRect();
+      const x = r.left + r.width / 2;
+      const y = r.top + r.height / 2;
+      if (x >= 0 && y >= 0 && x < viewW && y < viewH && document.elementsFromPoint) {
+        const stack = document.elementsFromPoint(x, y);
+        if (stack.some((node) => media.test(node.localName) && !el.contains(node) && !node.contains(el))) reason = 'over an image or media element';
+      }
+    }
+    if (reason) {
+      contrast.unknown += 1;
+      if (contrast.unknown_samples.length < 5) contrast.unknown_samples.push({ selector: cssPath(el), ratio: 'unknown', reason });
+      continue;
+    }
+    let bg = [255, 255, 255, 1];
+    for (let i = layers.length - 1; i >= 0; i -= 1) bg = over(layers[i], bg);
+    const fgSolid = over(fg, bg);
+    const l1 = luminance(fgSolid);
+    const l2 = luminance(bg);
+    const ratio = (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+    contrast.measured += 1;
+    const fs = parseFloat(style.fontSize);
+    const bold = Number(style.fontWeight) >= 700 || style.fontWeight === 'bold';
+    const large = fs >= 24 || (fs >= 18.66 && bold);
+    const min = large ? 3 : 4.5;
+    if (ratio < min) {
+      contrast.failures_count += 1;
+      if (contrast.failures.length < 20) contrast.failures.push({ selector: cssPath(el), ratio: round(ratio), fg: hex(fgSolid), bg: hex(bg), font_size: round(fs), large, required: min, text: clip(el.textContent, 40) });
+    }
+  }
+  if (!contrast.unknown_samples.length) delete contrast.unknown_samples;
+
+  return {
+    overflow_elements: overflow,
+    broken_images: brokenImages,
+    small_text: small,
+    tight_line_height: tight,
+    long_lines: long,
+    heading_skips: skips,
+    h1_count: h1Count,
+    small_targets: targets,
+    covered_text: covered,
+    contrast,
+    text_elements_scanned: textEls.length,
+    truncated: outOfTime(),
+  };
+}
+
+function pageClickCollect(cssPath, max) {
+  const found = [];
+  const els = document.querySelectorAll('button, [role="button"], a[href^="#"], a:not([href]), summary');
+  for (const el of els) {
+    if (found.length >= max) break;
+    if (el.disabled || el.getAttribute('aria-disabled') === 'true') continue;
+    const style = getComputedStyle(el);
+    if (style.display === 'none' || style.visibility === 'hidden' || style.pointerEvents === 'none') continue;
+    if (el.checkVisibility && !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
+    const r = el.getBoundingClientRect();
+    if (r.width === 0 || r.height === 0) continue;
+    found.push(el);
+  }
+  window.__designAtlasClicks = { targets: found };
+  return found.map((el) => ({
+    selector: cssPath(el),
+    text: String(el.textContent || el.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim().slice(0, 60),
+  }));
+}
+
+function pageClickStart(index) {
+  const state = window.__designAtlasClicks;
+  const el = state && state.targets[index];
+  if (!el || !el.isConnected) return { ok: false };
+  state.mutations = 0;
+  state.added = [];
+  state.href = location.href;
+  if (state.observer) state.observer.disconnect();
+  state.observer = new MutationObserver((records) => {
+    for (const record of records) {
+      state.mutations += 1;
+      if (state.added.length > 50) continue;
+      if (record.type === 'childList') {
+        for (const node of record.addedNodes) state.added.push(String(node.textContent || '').slice(0, 300));
+      } else if (record.type === 'characterData') {
+        state.added.push(String(record.target.data || '').slice(0, 300));
+      } else if (record.type === 'attributes' && record.target.nodeType === 1) {
+        const text = record.target.innerText || '';
+        if (text.length < 300) state.added.push(text);
+      }
+    }
+  });
+  state.observer.observe(document.documentElement, { subtree: true, childList: true, attributes: true, characterData: true });
+  try {
+    el.click();
+  } catch {}
+  return { ok: true };
+}
+
+function pageClickEnd() {
+  const state = window.__designAtlasClicks;
+  if (!state || !state.observer) return { lost: true };
+  state.observer.takeRecords().forEach(() => { state.mutations += 1; });
+  state.observer.disconnect();
+  state.observer = null;
+  return { lost: false, mutations: state.mutations, added: state.added.join(' '), href_changed: location.href !== state.href };
+}
+
+const pageCall = (fn, ...args) => `(${fn.toString()})(${args.map((arg) => (typeof arg === 'function' ? arg.toString() : JSON.stringify(arg))).join(', ')})`;
+
+async function evaluateValue(cdp, expression, budget) {
+  let timer;
+  const result = await Promise.race([
+    cdp.send('Runtime.evaluate', { expression, returnByValue: true }),
+    new Promise((resolve, reject) => {
+      timer = setTimeout(() => reject(new Error('page script timed out')), budget);
+    }),
+  ]).finally(() => clearTimeout(timer));
+  if (result.exceptionDetails) {
+    const detail = result.exceptionDetails.exception?.description || result.exceptionDetails.text || 'error';
+    throw new Error(`page script failed: ${String(detail).split('\n')[0]}`);
+  }
+  return result.result?.value;
+}
+
+async function loadPage(cdp, url, budget) {
+  let off = () => {};
+  let timer;
+  const loaded = new Promise((resolve, reject) => {
+    timer = setTimeout(() => reject(new Error(`page reload did not finish within ${budget} ms`)), Math.max(1, budget));
+    off = cdp.on('Page.loadEventFired', resolve);
+  });
+  loaded.catch(() => {});
+  try {
+    const navigation = await cdp.send('Page.navigate', { url });
+    if (navigation.errorText) throw new Error(`could not load ${url}: ${navigation.errorText}`);
+    if (navigation.loaderId) await loaded;
+  } finally {
+    clearTimeout(timer);
+    off();
+  }
+}
+
+async function runClickLog(cdp, url, state, remaining) {
+  const clicks = [];
+  let targets = await evaluateValue(cdp, pageCall(pageClickCollect, cssPath, MAX_CLICKS), Math.max(1000, remaining()));
+  if (!Array.isArray(targets)) return { clicks };
+  let skipped = 0;
+  let mainNavigations = 0;
+  const offs = [
+    cdp.on('Page.frameNavigated', (params) => {
+      if (params.frame && !params.frame.parentId) mainNavigations += 1;
+    }),
+    cdp.on('Page.navigatedWithinDocument', () => {
+      mainNavigations += 1;
+    }),
+    cdp.on('Page.javascriptDialogOpening', () => {
+      cdp.send('Page.handleJavaScriptDialog', { accept: false }).catch(() => {});
+    }),
+  ];
+  try {
+    for (let i = 0; i < targets.length; i += 1) {
+      if (remaining() < CLICK_WAIT_MS + 1500) {
+        skipped = targets.length - i;
+        break;
+      }
+      const target = targets[i];
+      const navBefore = mainNavigations;
+      const requestsBefore = state.requests;
+      const started = await evaluateValue(cdp, pageCall(pageClickStart, i), 3000).catch(() => null);
+      if (!started || !started.ok) {
+        clicks.push({ selector: target.selector, text: target.text, error: 'element was gone before the click' });
+        continue;
+      }
+      await sleep(CLICK_WAIT_MS);
+      const ended = await evaluateValue(cdp, pageCall(pageClickEnd), 3000).catch(() => ({ lost: true }));
+      const requests = state.requests - requestsBefore;
+      const navigated = Boolean(ended.lost || ended.href_changed || mainNavigations > navBefore);
+      const domChanged = !ended.lost && ended.mutations > 0;
+      const entry = {
+        selector: target.selector,
+        text: target.text,
+        dom_changed: domChanged,
+        navigated,
+        requests,
+        dead: !domChanged && !navigated && requests === 0,
+        fake_success: domChanged && requests === 0 && /sent|saved|success|thank you|done/i.test(ended.added || ''),
+      };
+      clicks.push(entry);
+      if (navigated && i < targets.length - 1) {
+        await loadPage(cdp, url, Math.max(1000, remaining()));
+        state.lastActivity = Date.now();
+        await networkQuiet(state, Math.min(2000, Math.max(0, remaining())));
+        const again = await evaluateValue(cdp, pageCall(pageClickCollect, cssPath, MAX_CLICKS), Math.max(1000, remaining())).catch(() => null);
+        if (!Array.isArray(again)) {
+          skipped = targets.length - i - 1;
+          break;
+        }
+        targets = again;
+      }
+    }
+  } finally {
+    for (const off of offs) off();
+  }
+  return { clicks, skipped };
+}
+
 async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
   const start = Date.now();
   const remaining = () => opts.timeout - (Date.now() - start);
@@ -626,11 +1111,29 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
   const check = () => {
     if (remaining() <= 0) throw new Error(timeoutMessage());
   };
-  const state = { pending: new Set(), lastActivity: Date.now() };
+  const state = { pending: new Set(), lastActivity: Date.now(), requests: 0 };
+  const consoleErrors = [];
+  const noteError = (text) => {
+    const line = String(text || '').split('\n')[0].trim().slice(0, 300);
+    if (line && consoleErrors.length < MAX_CONSOLE_ERRORS && !consoleErrors.includes(line)) consoleErrors.push(line);
+  };
   const offs = [
     cdp.on('Network.requestWillBeSent', (params) => {
       if (params.requestId) state.pending.add(params.requestId);
+      state.requests += 1;
       state.lastActivity = Date.now();
+    }),
+    cdp.on('Runtime.consoleAPICalled', (params) => {
+      if (params.type !== 'error' && params.type !== 'assert') return;
+      noteError((params.args ?? []).map((arg) => (arg.value !== undefined ? String(arg.value) : arg.description ?? '')).join(' '));
+    }),
+    cdp.on('Runtime.exceptionThrown', (params) => {
+      const details = params.exceptionDetails ?? {};
+      noteError(`Uncaught ${details.exception?.description ?? details.text ?? 'exception'}`);
+    }),
+    cdp.on('Log.entryAdded', (params) => {
+      const entry = params.entry ?? {};
+      if (entry.level === 'error') noteError(`${entry.text ?? ''}${entry.url ? ` (${entry.url})` : ''}`);
     }),
     cdp.on('Network.loadingFinished', (params) => {
       if (params.requestId) state.pending.delete(params.requestId);
@@ -654,6 +1157,7 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
     if (opts.reducedMotion) features.push({ name: 'prefers-reduced-motion', value: 'reduce' });
     if (features.length) await cdp.send('Emulation.setEmulatedMedia', { features });
     check();
+    consoleErrors.length = 0;
     const loaded = cdp.once('Page.loadEventFired', Math.max(1, remaining()));
     const navigation = await cdp.send('Page.navigate', { url });
     if (navigation.errorText) throw new Error(`could not load ${url}: ${navigation.errorText}`);
@@ -738,6 +1242,30 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
       result.page_height = pageHeight;
       result.truncated = truncated;
     }
+    if (opts.probe) {
+      let measured;
+      try {
+        measured = await evaluateValue(cdp, pageCall(pageProbe, cssPath), Math.max(PROBE_MIN_MS, remaining()));
+      } catch (error) {
+        measured = { error: error.message };
+      }
+      const { overflow_elements: overflowElements = [], ...rest } = measured ?? {};
+      result.probe = {
+        overflow_elements: overflowPx > 0 || overflowElements.length ? overflowElements : [],
+        console_errors: consoleErrors.slice(),
+        ...rest,
+      };
+    }
+    if (opts.clickLog) {
+      try {
+        const { clicks, skipped } = await runClickLog(cdp, url, state, remaining);
+        result.clicks = clicks;
+        if (skipped) result.clicks_skipped = skipped;
+      } catch (error) {
+        result.clicks = [];
+        result.clicks_error = error.message;
+      }
+    }
     return result;
   } finally {
     for (const off of offs) off();
@@ -799,6 +1327,9 @@ if (opts.help) {
   process.exit(0);
 }
 const url = checkUrl(opts.url, opts.local);
+if (opts.clickLog && new URL(url).protocol !== 'file:' && !isLoopbackHost(new URL(url).hostname)) {
+  die(2, '--click-log only runs on your own preview: localhost, 127.0.0.1, ::1 or a file. It refuses public websites.');
+}
 const views = opts.widths
   ? opts.widths.map((width) => ({
       name: `w${width}`,
@@ -827,8 +1358,8 @@ try {
 const browser = findBrowser(opts);
 const now = new Date();
 const hasCdp = typeof WebSocket === 'function';
-if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion)) {
-  const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : '--reduced-motion';
+if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion || opts.probe || opts.clickLog)) {
+  const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : opts.reducedMotion ? '--reduced-motion' : opts.probe ? '--probe' : '--click-log';
   die(4, `${flag} needs Node.js 22 or newer, which provides the built-in WebSocket client. Update Node or capture without ${flag}.`);
 }
 let launched = null;
@@ -855,6 +1386,7 @@ try {
     await cdp.send('Page.enable');
     await cdp.send('Network.enable');
     await cdp.send('Runtime.enable');
+    if (opts.probe) await cdp.send('Log.enable').catch(() => {});
     const uaResult = await cdp.send('Runtime.evaluate', { expression: 'navigator.userAgent', returnByValue: true });
     const desktopUa = String(uaResult.result?.value ?? '');
     for (const view of views) {

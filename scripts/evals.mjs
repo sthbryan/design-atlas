@@ -137,10 +137,11 @@ function smokeWithSkill(name) {
       '.title { background-clip: text }',
     ].join('\n'));
     const res = spawnSync(process.execPath, [entry, 'sample.html'], { cwd: dir, encoding: 'utf8' });
-    const hits = res.status === 0 ? JSON.parse(res.stdout).candidates : [];
+    let hits = [];
+    if (res.status === 0 || res.status === 1) try { hits = JSON.parse(res.stdout).candidates; } catch {}
     const actual = hits.map(h => h.line + '/' + h.rule).sort();
     const expected = ['3/generic-claim', '3/placeholder-link', '4/focus-reset', '4/transition-all', '5/gradient-text'];
-    const ok = text.startsWith('---\n') && text.includes(`\nname: ${name}\n`) &&
+    const ok = res.status === 1 && text.startsWith('---\n') && text.includes(`\nname: ${name}\n`) &&
       hits.every(h => h.file === 'sample.html') && JSON.stringify(actual) === JSON.stringify(expected);
     return { command: 'standalone check-ui.mjs sample.html', exit: res.status, actual, ok };
   } finally {
