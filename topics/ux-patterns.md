@@ -42,6 +42,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [closeit.fast](../sites/closeit-fast.md) — An e-signature product page with a clickable four-screen walkthrough and a step-by-step document lifecycle.
 - [Compresto](../sites/compresto.md) — A media-compression product page with clear before-and-after demos and measured output changes for each format.
 - [coss ui](../sites/coss-ui.md) — Cal.com's Base UI design system with composed particles and agent skills; mixed MIT/AGPL repo.
+- [Definitive UX Laws of UX](../sites/definitive-ux-laws-of-ux.md) — Agent skill that turns the 30 Laws of UX into quick answers, reviews and build rules with current thresholds, loading one decision area at a time.
 - [DesEngs](../sites/desengs.md) — Dated feed of about 106 design-engineering links (tools, libraries, essays, jobs) plus site, minimal-site and designer galleries; MIT source.
 - [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
 - [Design System Checklist](../sites/design-system-checklist.md) — 230 items across language, foundations, 29 components and maintenance, with shareable progress links.
@@ -82,6 +83,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [interior.dev](../sites/interior-dev.md) — 54 carefully finished React micro-interactions with headless hooks, shadcn registry and llms-full.txt.
 - [Kando](../sites/kando.md) — Cross-platform pie menu whose page argues for radial selection, gesture memory and a dedicated menu per application.
 - [Laws of UX](../sites/laws-of-ux.md) — 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
+- [laws-of-ux-lou](../sites/laws-of-ux-lou.md) — Agent skill that critiques a mockup, screen or flow through two to four Laws of UX, one reference file per law, and validates the written critique.
 - [Layers](../sites/layers.md) — Community where designers post product and web work, with profiles, teams and a job board; Plus from $6/month.
 - [Luma Events](../sites/luma-events.md) — Event platform with a Spanish-language landing page built around floating invitation cards, a centered headline and a clear create-event path.
 - [Metabase](../sites/metabase.md) — Open source BI with explorable dashboards: a free AGPL edition with unlimited users and cloud plans that start as a trial.

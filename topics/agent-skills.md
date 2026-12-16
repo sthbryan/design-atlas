@@ -25,6 +25,7 @@ Skills are instruction files (a `SKILL.md`, often with references and scripts) t
 - [before.click](../sites/before-click.md) — 361 App Store screenshot strips, paywalls and onboarding flows, plus an MIT ASO agent skill.
 - [BoardUI](../sites/boardui.md) — React and Tailwind design system for dashboards and agentic interfaces, with 103 components, 19 charts and an MCP server that installs source.
 - [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
+- [Definitive UX Laws of UX](../sites/definitive-ux-laws-of-ux.md) — Agent skill that turns the 30 Laws of UX into quick answers, reviews and build rules with current thresholds, loading one decision area at a time.
 - [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
 - [design.how](../sites/design-how.md) — Free design systems for agents: four installable systems, nine skills, 75 visuals, Markdown docs and MIT source.
 - [Diagram Design](../sites/diagram-design.md) — Agent skill that draws 45 editorial diagram types as self-contained HTML and SVG, brand-matched to your site, installed in one command.
@@ -37,6 +38,7 @@ Skills are instruction files (a `SKILL.md`, often with references and scripts) t
 - [Impeccable](../sites/impeccable.md) — Apache-2.0 design skill with 24 commands, a deterministic slop detector for CI, and PRODUCT.md/DESIGN.md context.
 - [Interface Design](../sites/interface-design.md) — Craft skill for dashboards and SaaS UI that saves design decisions to system.md across sessions.
 - [Jakub Krehel Skills](../sites/jakubkrehel-skills.md) — MIT skill collection for reviewing and building product UI across accessibility, layout, motion, type, colour and copy.
+- [laws-of-ux-lou](../sites/laws-of-ux-lou.md) — Agent skill that critiques a mockup, screen or flow through two to four Laws of UX, one reference file per law, and validates the written critique.
 - [Layro](../sites/layro.md) — React component marketplace that coding agents search and install from over MCP, with every component reviewed and runnable in a sandbox first.
 - [Lounchpad](../sites/lounchpad.md) — Site selling reusable AI skills and prompt templates that claim to cut token costs; sparse landing with no public catalogue.
 - [Molveau Skills](../sites/molveau-skills.md) — Review a generic interface with a source scanner, a direction exercise and separate checks for contrast, motion and copy.
