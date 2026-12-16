@@ -1,14 +1,15 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const OWNER = join(ROOT, 'skills', 'design-atlas', 'scripts', 'shot.mjs');
 const COPIES = ['design-atlas-ui', 'design-atlas-studio'].map((name) => join(ROOT, 'skills', name, 'scripts', 'shot.mjs'));
 
-const run = (...args) => spawnSync(process.execPath, [OWNER, ...args], { encoding: 'utf8' });
+const run = (...args) => spawnSync(process.execPath, [OWNER, ...args], { encoding: 'utf8', timeout: 110000 });
 
 test('bundled copies match the design-atlas helper byte for byte', () => {
   const owner = readFileSync(OWNER);
@@ -27,4 +28,68 @@ test('rejects bad viewport, theme and combination arguments', () => {
   assert.equal(run('https://example.com', '--widths', '320,390,480,768,1024,1280,1440').status, 2);
   assert.equal(run('https://example.com', '--widths', '320', '--both').status, 2);
   assert.equal(run('https://example.com', '--theme', 'sepia').status, 2);
+});
+
+test('--help lists --probe and --click-log', () => {
+  const res = run('--help');
+  assert.equal(res.status, 0);
+  assert.match(res.stdout, /--probe\s/);
+  assert.match(res.stdout, /--click-log\s/);
+  assert.doesNotMatch(res.stdout, /—/);
+});
+
+test('--click-log refuses targets that are not --local', () => {
+  const plain = run('https://example.com', '--click-log');
+  assert.notEqual(plain.status, 0);
+  assert.match(plain.stderr, /--click-log/);
+  assert.notEqual(run('https://example.com', '--click-log', '--local').status, 0);
+});
+
+const FIXTURE = `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>probe fixture</title>
+<style>body { margin: 0; font: 16px/1.5 sans-serif; background: #fff; color: #111; }</style>
+</head><body>
+<h1>Fixture</h1>
+<h2>Section</h2>
+<h4 id="skipped">Skipped level</h4>
+<div id="wide" style="width: 3000px; height: 20px">wide</div>
+<p id="tiny" style="font-size: 10px">Tiny text here</p>
+<p id="faint" style="color: #bbbbbb">Low contrast grey text</p>
+<button id="small" style="width: 16px; height: 16px; padding: 0; border: 0">x</button>
+<img id="broken" src="missing-image.png" alt="missing">
+<button id="fake" onclick="document.getElementById('msg').textContent = 'Saved!'">Save</button><span id="msg"></span>
+<script>console.error('planted console error')</script>
+</body></html>`;
+
+test('--probe and --click-log find planted problems in a local page', { timeout: 120000 }, (t) => {
+  const dir = mkdtempSync(join(tmpdir(), 'design-atlas-shot-test-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const page = join(dir, 'fixture.html');
+  writeFileSync(page, FIXTURE);
+  const res = run(page, '--local', '--probe', '--click-log', '--wait', '0', '--timeout', '90000', '--out', join(dir, 'shots'));
+  if (res.status === 3) {
+    t.skip('no Chromium-based browser detected');
+    return;
+  }
+  assert.equal(res.status, 0, res.stderr);
+  const shot = JSON.parse(res.stdout).screenshots[0];
+  const { probe, clicks } = shot;
+  assert.equal(shot.overflow_x, true);
+  assert.ok(probe.overflow_elements.some((item) => item.selector === '#wide'), JSON.stringify(probe.overflow_elements));
+  assert.ok(probe.heading_skips.some((item) => item.from === 'h2' && item.to === 'h4'), JSON.stringify(probe.heading_skips));
+  assert.equal(probe.h1_count, 1);
+  assert.ok(probe.small_text.samples.some((item) => item.selector === '#tiny' && item.font_size === 10), JSON.stringify(probe.small_text));
+  const faint = probe.contrast.failures.find((item) => item.selector === '#faint');
+  assert.ok(faint, JSON.stringify(probe.contrast));
+  assert.ok(faint.ratio < 4.5);
+  assert.equal(faint.bg, '#ffffff');
+  assert.ok(probe.small_targets.samples.some((item) => item.selector === '#small' && item.width === 16 && item.height === 16), JSON.stringify(probe.small_targets));
+  assert.ok(probe.small_targets.under_44 >= probe.small_targets.count);
+  assert.ok(probe.broken_images.some((item) => item.selector === '#broken'), JSON.stringify(probe.broken_images));
+  assert.ok(probe.console_errors.some((line) => line.includes('planted console error')), JSON.stringify(probe.console_errors));
+  const small = clicks.find((item) => item.selector === '#small');
+  assert.equal(small?.dead, true, JSON.stringify(clicks));
+  const fake = clicks.find((item) => item.selector === '#fake');
+  assert.equal(fake?.dom_changed, true, JSON.stringify(clicks));
+  assert.equal(fake?.fake_success, true, JSON.stringify(clicks));
 });

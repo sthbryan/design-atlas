@@ -4,53 +4,90 @@ Search the changed files and the rendered screen. Treat visual patterns as quest
 
 Look for a cluster across unrelated views. The same promotional headline, three equal cards and status pills on a dashboard, a settings form and a receipt suggest the template is deciding the hierarchy. Repeated navigation or the same status treatment for the same state can improve recognition. In copy, preserve distinctive local terms and the author’s rhythm. One punctuation mark is weak evidence.
 
-| Detect | Replace |
-|---|---|
-| Purple, violet or indigo to blue or pink gradients; glowing orbs; gradient text | Intentional surfaces, one accent, emphasis by size or weight |
-| Glass blur on static cards; halo shadows; grain over gradients | Opaque surfaces, soft offset shadows only where elevation means something |
-| Emoji as icons or labels, sparkle badges, "New ✨" | One icon set, plain labels, real status |
-| A pill or eyebrow above the headline repeating the heading | Let the heading stand; move context into the body |
-| Three identical icon, heading, text cards; hero metric with three stat cards | A content-shaped layout built from real data |
-| Three pricing cards with a "Most popular" badge, copied verbatim | A pricing layout shaped by this product's actual plans |
-| Fake logos, "Trusted by 10,000+", invented testimonials, names, avatars, ratings | Real content, or a labelled placeholder |
-| Browser bars, terminal frames or phone bezels drawn in markup | A real screenshot from the product, or nothing |
-| Indigo/violet accent by default, fonts picked by category reflex | Values chosen from the dials and subject world |
-| Serif italic accent words in headings; Space Grotesk with Instrument Serif by reflex | Emphasis by weight or colour; type chosen for this product |
-| Monospace as a technical costume outside code, data or measurement | The body face, or monospace with a real job |
-| Light weights below 18px; grey body text on coloured surfaces | Weight 400 or more, secondary colour tinted toward its surface |
-| Fade-up on every section; hover lift or zoom on every card; cursor-following glow | One purposeful entrance; hover feedback on the thing itself |
-| Infinite pulsing dot, badge or glow that marks no live state | Static or real live indicator |
-| Carousel that auto-advances without pause; marquee of logos | User-controlled carousel; real proof or none |
-| `transition: all`, `scale(0)` entrances, `ease-in` on UI | Named properties, scale 0.95 to 0.97 with opacity, `ease-out` |
-| `href="#"`, dead buttons, placeholder-only links, toggles that save nothing | A real destination or handler, or remove it |
-| `outline: none` without replacement; clickable `div`; unlabeled icon button | Focus-visible ring, native `button`, accessible name |
-| Placeholder as the only label; submit disabled until validation | Visible label, enabled submit, inline errors on submit |
-| `hover:scale-*` entertainment on every control; missing `:active` feedback | Subtle press state on pressable controls only |
-| One-sided colour stripe on cards or alerts | Full border, soft tint, icon and label, or nothing |
-| Nested cards and every block boxed in a rounded container | Spacing and alignment first; reserve containers for real grouping |
-| 100vh mobile sections; fixed heights that clip; horizontal scroll at 320px | `100svh` or min-height for page sections (`dvh` only for app shells and overlays), fluid layout |
-| Justified body text, lines beyond 75 characters, missing measure cap | Start-aligned text with a max width |
-| Redundant toasts for visible results; confirmations for reversible actions | Let the screen show the result; undo instead of confirm where faster |
-| Buzzword copy: seamless, elevate, unlock, supercharge, next-level, revolutionise, effortless | Plain words that name the task and the object |
-| "It's not just X, it's Y", stacked exclamation marks, ALL CAPS shouting | One direct claim, sentence case, punctuation that stays calm |
-| Greeting headline on a work screen ("Welcome back, Sam 👋") | The work itself: what changed, what needs attention |
-| A change with no base ("+12%"), mixed number formats on one screen | Name the period and comparison; one number format per kind of value |
-| A sparkline or mini chart on every stat card; equal cards each holding the same chart | One chart where a trend matters; plain values elsewhere |
-| Meta strings joined by middle dots, "WORD — fragment" labels, an arrow on every link | Plain labels; an arrow only where it signals moving on |
-| 01 / 02 / 03 numbering on content that is not a sequence | Numbers only for real steps or ranks |
-| One word of a headline singled out (italic, colour, underline, highlight) by reflex | A headline that reads well without the trick |
-| Cream ground with a clay or terracotta accent; near-black #0B0B0B or #111 as a house style | A palette derived from the product's own material |
-| The same soft `rgba(0,0,0,.1)` shadow on every card; a 1px border under a wide soft shadow ("ghost card") | Elevation only where something floats; one border or one shadow, not both |
-| Hard zero-blur offset shadows outside a deliberate neobrutalist direction | Shadows that match the light the rest of the page implies |
-| Headings at weight 800 to 900 by default; several near-identical greys for text | Two or three text weights and two text colours with distinct roles |
-| Logo as a gradient tile with a sparkle; robots, brains or circuits for "AI" | The product's real mark; show what the AI produces |
-| Three or more hero actions; chips and avatars stacked under the buttons | One primary action and at most one secondary |
-| A visual in every section; text baked into images; grain or `feTurbulence` noise; grid or stripe backgrounds with no map behind them | Images where they explain something, live text, plain surfaces |
-| Spacing values off the scale (13px, 27px); trailing periods on short labels; "Search anything…" | Scale steps only; bare labels; a placeholder that names what can be found |
-| A modal for a task that needs no interruption | Inline editing, a side panel or a new page |
-| Charts that redraw from zero on every mount; numbers that count up on load; spinners on work under 300ms | Charts that update in place; final numbers at once; no indicator for instant work |
-| After a cleanup: grey #161616, Inter and the old brand colour on a single button; or the next trend (glass, bento, grain) replacing the removed one | A direction chosen for this product, not the absence of the last one |
-| Light or dark mode chosen by category ("dev tools are dark") | The theme that fits where and when people use it |
-| A solid or tinted block painted behind an image or canvas so a blend mode can colour it; on a slow load it shows as an empty square | Nothing behind media until its first frame: reserve the box, fade the media in when it has drawn, keep any plate colour part of the design in every state |
-| Copy laid over a busy picture, rescued with a dark scrim or a blur | A quiet zone in the artwork itself: crop, place or fade the picture where the copy sits |
-| Generated "classical" or stock art with no source; a dither effect on any image | A real, credited work with a known licence, chosen because its subject says something about the product |
+This table is the single list of tells. The other references point here.
+
+- **Rule** names the `scripts/check-ui.mjs` rule id when the script searches for the tell. `render` means only a rendered page can show it: run `scripts/shot.mjs --probe` or look at the screenshots. `judgement` means a person has to decide.
+- **Waivable** says whether a hit can stay. `never`: accessibility and honesty rules; the script refuses an ignore comment for them. `with reason`: keep it only when the brief or DESIGN.md asks for it, and write `design-atlas-ignore <rule>: <reason>` in a comment on that line or the line above (the reason needs at least 10 characters). `polish`: a small craft note; fix it when it is cheap, or ignore it with a reason.
+- A script hit is a candidate, not a verdict. Confirm it in the code and on the screen before you report it.
+
+| Detect | Replace | Rule | Waivable |
+|---|---|---|---|
+| Purple, violet, indigo or fuchsia gradient stops (`from-violet-*`, `via-fuchsia-*`); glowing orbs | Intentional surfaces, one accent | `stock-gradient` | with reason |
+| Gradient text (`background-clip: text`, `bg-clip-text`) | Solid ink, emphasis by size or weight | `gradient-text` | with reason |
+| Tailwind stock indigo or violet (`bg-indigo-600`, `#6366F1`) used as the brand accent | An accent chosen from the product direction, named as a role token | `stock-indigo` | with reason |
+| Glass blur on static cards; halo shadows; grain over gradients | Opaque surfaces, soft offset shadows only where elevation means something | judgement | with reason |
+| Glass or glow on more than two elements of one page | Keep it for the one or two surfaces that really float | `glass-glow-cap` | polish |
+| `backdrop-filter` without its `-webkit-` twin or an opaque fallback | Both declarations, plus a solid fallback under `@supports` and `prefers-reduced-transparency` | `backdrop-no-webkit` | with reason |
+| Emoji as icons, bullets or labels, sparkle badges, "New ✨" | One icon set, plain labels, real status | `emoji-icon` | with reason |
+| Icons from two libraries on one surface | The project's icon set only | `mixed-icon-sets` | with reason |
+| More than one eyebrow label on a page | At most one; let headings carry the rest | `eyebrow-overuse` | polish |
+| A pill or eyebrow above the headline repeating the heading | Let the heading stand; move context into the body | judgement | with reason |
+| Three identical icon, heading, text cards; hero metric with three stat cards | A content-shaped layout built from real data | judgement | with reason |
+| Three pricing cards with a "Most popular" badge, copied verbatim | A pricing layout shaped by this product's actual plans | judgement | with reason |
+| Fake logos, "Trusted by 10,000+", "4.9 stars", invented testimonials, names, avatars | Real content with a source, or a labelled placeholder | `unsourced-proof` | never |
+| Lorem ipsum, "John Doe" and other stock placeholder copy | Real content, or a placeholder that says it is one | `placeholder-copy` | never |
+| The same fact repeated in four or more sections of one page | Say it once where it decides something; cut the echoes | judgement | with reason |
+| Browser bars, terminal frames or phone bezels drawn in markup | A real screenshot from the product, or nothing | judgement | with reason |
+| Fonts picked by category reflex | Values chosen from the dials and subject world | judgement | with reason |
+| Colour literals or font families that DESIGN.md does not declare | A role token, or add the value to the system on purpose | `off-system-colour`, `off-system-font` | with reason |
+| Hex, rgb, hsl or oklch literals inside components | Role tokens | `colour-literal` | polish |
+| Serif italic accent words in headings; Space Grotesk with Instrument Serif by reflex | Emphasis by weight or colour; type chosen for this product | judgement | with reason |
+| Monospace as a technical costume outside code, data or measurement | The body face, or monospace with a real job | judgement | with reason |
+| Light weights (100 to 300) below 18px | Weight 400 or more at small sizes | `light-small-text` | with reason |
+| Grey body text on coloured surfaces | Secondary colour tinted toward its surface | render | never |
+| Fade-up on every section; hover lift on every card; cursor-following glow | One purposeful entrance; hover feedback on the thing itself | judgement | with reason |
+| `hover:scale-*` or hover zoom on more than one kind of element | Scale only the primary action, or nothing | `hover-scale` | polish |
+| Missing `:active` or pressed feedback on pressable controls | A subtle press state | render | polish |
+| Infinite pulse, ping or glow that marks no live state | Static, or a real live indicator | `infinite-animation` | with reason |
+| Keyframe motion with no reduced-motion path anywhere | A `prefers-reduced-motion` or `motion-safe:` variant | `motion-no-reduced` | with reason |
+| Carousel that auto-advances without pause; marquee of logos | User-controlled carousel; real proof or none | judgement | with reason |
+| `transition: all` or `transition-all` | Named properties | `transition-all` | with reason |
+| Entrances from `scale(0)` or `scale-0` | Scale 0.95 to 0.97 with opacity | `scale-zero-entrance` | with reason |
+| `cubic-bezier` with a value above 1 or below 0 (overshoot) | An ease-out curve, or a spring with no bounce | `overshoot-easing` | with reason |
+| `ease-in` on UI transitions | `ease-out` | `ease-in` | polish |
+| `href="#"`, `javascript:void(0)` links | A real destination, or a button for an action | `placeholder-link` | never |
+| Empty click or submit handlers; toggles that save nothing | The real handler, or remove the control and report the gap | `dead-handler` | never |
+| `outline: none` or `outline-none` without a focus-visible ring | A visible focus-visible ring | `focus-reset` | never |
+| Clickable `div` or `span` | Native `button`, or `a href` for navigation | `clickable-div` | never |
+| Unlabeled icon button | An accessible name | render | never |
+| `<img>` with no `alt` | Alt text, or `alt=""` for decoration | `img-alt` | never |
+| Viewport meta that blocks zoom (`user-scalable=no`, `maximum-scale=1`) | Let people zoom | `zoom-blocked` | never |
+| Placeholder as the only label | A visible, associated label | `placeholder-only-label` | never |
+| Submit disabled until validation passes | Enabled submit, inline errors on submit | `disabled-submit` | with reason |
+| `aria-live="assertive"` on routine updates | `polite`, keep assertive for urgent errors | `assertive-live` | with reason |
+| Browser-default controls left unstyled (selects, checkboxes, date inputs) next to styled ones | Style them with the system, or use the system's component | render | with reason |
+| One-sided colour stripe on cards or alerts (`border-l-4`, `border-left: 4px solid`) | Full border, soft tint, icon and label, or nothing | `side-stripe` | with reason |
+| Nested cards and every block boxed in a rounded container | Spacing and alignment first; reserve containers for real grouping | judgement | with reason |
+| `100vh` or `h-screen` on mobile sections | `100svh` or min-height for page sections (`dvh` only for app shells and overlays) | `viewport-height` | with reason |
+| Fixed heights that clip; horizontal scroll at 320px | Fluid layout | render | never |
+| Justified body text | Start-aligned text | `text-justify` | polish |
+| Lines beyond 75 characters, missing measure cap | A max width on text | render | polish |
+| Redundant toasts for visible results; confirmations for reversible actions | Let the screen show the result; undo instead of confirm where faster | judgement | with reason |
+| Buzzword copy: seamless, elevate, unlock, supercharge, next-level, revolutionise, effortless; "It's not just X, it's Y" | Plain words that name the task and the object | `generic-claim` | with reason |
+| "X. No Y." slogan copy ("One price. No surprises.") | One sentence that says the actual benefit | `staccato-copy` | polish |
+| Stacked exclamation marks, ALL CAPS shouting | Sentence case, punctuation that stays calm | judgement | polish |
+| Em dash (U+2014) in UI copy | A comma, a colon, parentheses or two sentences | `em-dash-copy` | polish |
+| Greeting headline on a work screen ("Welcome back, Sam 👋") | The work itself: what changed, what needs attention | judgement | with reason |
+| A change with no base ("+12%"), mixed number formats on one screen | Name the period and comparison; one number format per kind of value | judgement | with reason |
+| A sparkline or mini chart on every stat card; equal cards each holding the same chart | One chart where a trend matters; plain values elsewhere | judgement | with reason |
+| A chart whose title asks no question ("Revenue", "Usage over time") | A title that states what the chart answers or shows | judgement | polish |
+| A table with the stock Name, Status, Date and Actions columns | Columns named after this data and the decision people make from it | `generic-table-headers` | polish |
+| Meta strings joined by middle dots, a capitalised word then a dash then a fragment as a label, an arrow on every link | Plain labels; an arrow only where it signals moving on | judgement | polish |
+| 01 / 02 / 03 numbering on content that is not a sequence | Numbers only for real steps or ranks | judgement | polish |
+| One word of a headline singled out (italic, colour, underline, highlight) by reflex | A headline that reads well without the trick | judgement | with reason |
+| Cream ground with a clay or terracotta accent; near-black #0B0B0B or #111 as a house style | A palette derived from the product's own material | judgement | with reason |
+| The same soft `rgba(0,0,0,.1)` shadow on every card; a 1px border under a wide soft shadow ("ghost card") | Elevation only where something floats; one border or one shadow, not both | judgement | polish |
+| Hard zero-blur offset shadows outside a deliberate neobrutalist direction | Shadows that match the light the rest of the page implies | judgement | with reason |
+| Headings at weight 800 to 900 by default; several near-identical greys for text | Two or three text weights and two text colours with distinct roles | judgement | polish |
+| Logo as a gradient tile with a sparkle; robots, brains or circuits for "AI" | The product's real mark; show what the AI produces | judgement | with reason |
+| Three or more hero actions; chips and avatars stacked under the buttons | One primary action and at most one secondary | judgement | with reason |
+| A visual in every section; text baked into images; grain or `feTurbulence` noise; grid or stripe backgrounds with no map behind them | Images where they explain something, live text, plain surfaces | judgement | with reason |
+| Spacing values off the scale (13px, 27px); trailing periods on short labels; "Search anything…" | Scale steps only; bare labels; a placeholder that names what can be found | judgement | polish |
+| `console.log`, `console.debug` or `debugger` left in the diff | Remove it | `debug-leftover` | polish |
+| A modal for a task that needs no interruption | Inline editing, a side panel or a new page | judgement | with reason |
+| Charts that redraw from zero on every mount; numbers that count up on load; spinners on work under 300ms | Charts that update in place; final numbers at once; no indicator for instant work | render | with reason |
+| After a cleanup: grey #161616, Inter and the old brand colour on a single button; or the next trend (glass, bento, grain) replacing the removed one | A direction chosen for this product, not the absence of the last one | judgement | with reason |
+| Light or dark mode chosen by category ("dev tools are dark") | The theme that fits where and when people use it | judgement | with reason |
+| A solid or tinted block painted behind an image or canvas so a blend mode can colour it; on a slow load it shows as an empty square | Nothing behind media until its first frame: reserve the box, fade the media in when it has drawn, keep any plate colour part of the design in every state | render | with reason |
+| Copy laid over a busy picture, rescued with a dark scrim or a blur | A quiet zone in the artwork itself: crop, place or fade the picture where the copy sits | render | with reason |
+| Generated "classical" or stock art with no source; a dither effect on any image | A real, credited work with a known licence, chosen because its subject says something about the product | judgement | never |

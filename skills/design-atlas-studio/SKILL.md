@@ -3,7 +3,7 @@ name: design-atlas-studio
 description: Brainstorm, mock up, design, implement and critique web or product UI. Use for generic-looking screens, redesigns, flows, palettes, DESIGN.md, accessibility and web performance reviews. Works independently. Optional design-atlas research and existing design-atlas-ui records are supported.
 license: MIT
 metadata:
-  version: "1.3.1"
+  version: "1.4.0"
 ---
 
 # Design Atlas Studio
@@ -74,7 +74,7 @@ Use [motion](references/motion.md) to show cause and effect. A panel opens from 
 
 ## 6. Test and fix
 
-If the UI looks generic, compare it with the [common tells](references/tells.md). You can also run `node scripts/check-ui.mjs <file> [...files]` from this folder with absolute paths. Confirm each hit on the real screen before fixing it. Fix the order of importance and the flow before surface details. Remove feedback that repeats itself before adding another effect.
+Run `node scripts/check-ui.mjs <file-or-folder>` from this folder with absolute paths. It prints JSON and exits 1 when it finds something. Each rule maps to a row in the [common tells](references/tells.md); `--help` lists them. If a hit is intended, add `design-atlas-ignore <rule>: <reason>` in a comment on that line; accessibility and honesty rules can't be ignored. On a project with existing debt, save counts once with `--write-baseline` and check later runs with `--baseline` so the numbers only go down. `--design DESIGN.md` also flags colours and fonts the design system doesn't declare. Confirm each hit on the real screen before fixing it. Fix the order of importance and the flow before surface details. Remove feedback that repeats itself before adding another effect.
 
 Render the widths and themes you changed. For a full screen that means 320px plus a phone, a tablet and a desktop. If the host has no browser tools, capture the preview once per theme and open every PNG:
 
@@ -82,9 +82,9 @@ Render the widths and themes you changed. For a full screen that means 320px plu
 node scripts/shot.mjs http://127.0.0.1:5173/ --local --widths 320,390,768,1280 --full --theme light --reduced-motion
 ```
 
-A capture with `overflow_x: true` means the page scrolls sideways, which is a failure. [Stress the build](references/stress-test.md) with worst-case data, check for layout shift after load and after interaction, and apply the phone checklist. Check zoom, long content, keyboard, touch, contrast and reduced motion. Make one thing fail and try the retry. For [web audits](references/web-audit.md), keep Lighthouse lab results apart from PageSpeed data from real visits. After a fix, run the same check again.
+Add `--probe` to measure the rendered page: which elements cause sideways scroll, console errors, broken images, text under 12px, tight line height, long lines, skipped heading levels, small targets, text covered by other elements and contrast against the real background. On a local preview, `--click-log` clicks each control and flags ones that do nothing or show success without sending a request. A capture with `overflow_x: true` means the page scrolls sideways, which is a failure. [Stress the build](references/stress-test.md) with worst-case data, check for layout shift after load and after interaction, and apply the phone checklist. Check zoom, long content, keyboard, touch, contrast and reduced motion. Make one thing fail and try the retry. For [web audits](references/web-audit.md), keep Lighthouse lab results apart from PageSpeed data from real visits. After a fix, run the same check again.
 
-Finish with the [finish pass](references/review.md#finish-pass): a reviewer with fresh context when the host allows one, the memory test on the first screen, a walk through as each type of user, and removing one decorative element. Use the [review matrix](references/review.md) for a full audit. Sort findings into Blocking, Important and Polish. Give each one What, Why and Fix, with where you saw it. Back visual claims with a measurement, and mark anything you could not check `Not verified`. Report what you decided, what changed and what risks remain. Keep it short for small edits.
+Finish with the [finish pass](references/review.md#finish-pass): a reviewer with fresh context when the host allows one ([reviewer brief](references/reviewer.md)), the memory test on the first screen, a walk through as each type of user, and removing one decorative element. Use the [review matrix](references/review.md) for a full audit. Sort findings into Blocking, Important and Polish. Give each one What, Why and Fix, with where you saw it. Back visual claims with a measurement, and mark anything you could not check `Not verified`. Report what you decided, what changed and what risks remain. Keep it short for small edits.
 
 ## 7. Remember what the user taught you
 
