@@ -544,8 +544,10 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   color: var(--plate-ink);
 }
 
-.atlas-home .vp-doc .atlas-plate h1 {
+.atlas-home .vp-doc .atlas-plate-title {
+  max-width: none;
   margin: 0;
+  font-optical-sizing: auto;
   font-family: var(--font-editorial);
   font-size: clamp(2.75rem, min(7.2vw, 12svh), 7.75rem);
   font-weight: var(--weight-regular);
@@ -556,11 +558,11 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   color: var(--plate-ink);
 }
 
-.atlas-plate h1 em {
+.atlas-plate-title em {
   font-style: italic;
 }
 
-.atlas-home .vp-doc .atlas-plate--band h1 {
+.atlas-home .vp-doc .atlas-plate--band .atlas-plate-title {
   font-family: var(--font-heading);
   font-size: clamp(2.75rem, min(6.6vw, 11svh), 7rem);
   font-weight: var(--weight-strong);
@@ -568,7 +570,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   letter-spacing: -0.05em;
 }
 
-.atlas-plate--band h1 em {
+.atlas-plate--band .atlas-plate-title em {
   display: block;
   font-family: var(--font-editorial);
   font-size: 1.04em;
@@ -676,7 +678,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   }
 }
 
-@media (max-width: 47.999rem) {
+@media (max-width: 59.999rem) {
   .atlas-plate {
     padding-top: calc(var(--vp-nav-height) + var(--space-2xl));
   }
@@ -691,10 +693,25 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
     --caption-room: 5.5rem;
   }
 
+  /* On narrow screens the figure joins the flow below the buttons, so it can never run under them. */
+  .atlas-plate--side {
+    grid-template-rows: auto minmax(16rem, 1fr) auto;
+    gap: var(--space-lg);
+  }
+
   .atlas-plate--side canvas {
-    inset: auto 0 var(--caption-room);
+    position: relative;
+    inset: auto;
     width: 100%;
-    height: calc(48% - var(--caption-room) / 2);
+    height: 100%;
+  }
+
+  .atlas-plate--side .atlas-plate-copy {
+    grid-row: 1;
+  }
+
+  .atlas-plate--side canvas {
+    grid-row: 2;
   }
 
   .atlas-plate--band canvas {
