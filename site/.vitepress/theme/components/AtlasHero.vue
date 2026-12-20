@@ -1,7 +1,9 @@
 <script setup>
 import { onBeforeUnmount, onMounted, ref } from 'vue';
 
-// Every plate renders on the server; the head script in config.js picks one per browser
+// Every plate renders on the server, but only the first holds a real <h1>: the others carry
+// role="heading", which is exposed only while their plate is displayed. The head script
+// picks one plate in config.js per browser
 // session before first paint and /plate.js (public/) draws it before hydration. After
 // client-side navigation the module is already loaded, so mount again here. To add a plate,
 // list it here, in the head script in config.js and in the visibility rules in style.css.
@@ -13,6 +15,7 @@ const plates = [
     art: {
       src: '/apollo-goltzius.webp',
       focus: '0.3 0.3',
+      'focus-narrow': '0.22 0',
       gamma: '0.8',
       contrast: '2.2',
       'tone-light': 'lines',
@@ -113,7 +116,7 @@ onBeforeUnmount(() => {
 
 <template>
   <section
-    v-for="plate in plates"
+    v-for="(plate, i) in plates"
     :key="plate.name"
     :class="['atlas-plate', `atlas-plate--${plate.layout}`, `atlas-plate--${plate.name}`]"
     :data-plate-name="plate.name"
@@ -127,7 +130,8 @@ onBeforeUnmount(() => {
     />
     <div class="atlas-plate-copy">
       <p class="atlas-plate-welcome">Welcome to</p>
-      <h1 :id="`atlas-plate-${plate.name}`">The library of <em>design</em></h1>
+      <h1 v-if="i === 0" :id="`atlas-plate-${plate.name}`" class="atlas-plate-title">The library of <em>design</em></h1>
+      <p v-else :id="`atlas-plate-${plate.name}`" class="atlas-plate-title" role="heading" aria-level="1">The library of <em>design</em></p>
       <p class="atlas-plate-lede">Websites, interface patterns, tools and agent skills, each reviewed for what works, where it falls short and what you can reuse.</p>
       <div class="atlas-plate-ways">
         <a href="/sites/">Explore sites <span aria-hidden="true">→</span></a>

@@ -2,7 +2,7 @@
 // in one ink. Loaded as a module from the page head, so it draws before Vue hydrates; the
 // AtlasHero component calls window.atlasPlate.mount() again after client-side navigation.
 //
-// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"), style, cell (CSS px,
+// Canvas data attributes: src, crop ("x y w h" fractions), focus ("x y"; focus-narrow below 60rem), style, cell (CSS px,
 // or "device" for one dot per physical pixel; optional cell-light and cell-dark), sharpen (local contrast, 0–3), gamma,
 // contrast, tone-light and tone-dark (lit | lines | shadow), fade ("top bottom left right" as
 // fractions of the canvas, dithered rather than masked), dither (atkinson | bayer), reveal (ms)
@@ -116,7 +116,8 @@ function mountCanvas(canvas) {
     off.height = h;
     const o = off.getContext('2d', { willReadFrequently: true });
     const [cx, cy, cw, ch] = (d.crop || '0 0 1 1').split(' ').map(Number);
-    const [fx, fy] = (d.focus || '0.5 0.5').split(' ').map(Number);
+    const narrow = d.focusNarrow && matchMedia('(max-width: 59.999rem)').matches;
+    const [fx, fy] = ((narrow ? d.focusNarrow : d.focus) || '0.5 0.5').split(' ').map(Number);
     const sw = cw * img.naturalWidth;
     const sh = ch * img.naturalHeight;
     const scale = Math.max(w / sw, h / sh);
