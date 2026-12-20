@@ -1,0 +1,371 @@
+{
+  "version": "2026-12-21",
+  "scale": {
+    "points_to_score": "score = round(100 * (1 - exp(-points / 16)))",
+    "bands": [
+      {
+        "min": 0,
+        "max": 19,
+        "name": "Hand-made",
+        "meaning": "Decisions are visible everywhere; nothing reads as a default."
+      },
+      {
+        "min": 20,
+        "max": 39,
+        "name": "Considered",
+        "meaning": "A few stock moves, but a person clearly chose the important ones."
+      },
+      {
+        "min": 40,
+        "max": 59,
+        "name": "Shows a little",
+        "meaning": "A clear identity sits on top of a template; the seams show."
+      },
+      {
+        "min": 60,
+        "max": 79,
+        "name": "Vibe-coded",
+        "meaning": "Mostly defaults; the brand could be swapped without changing the page."
+      },
+      {
+        "min": 80,
+        "max": 100,
+        "name": "Pure slop",
+        "meaning": "Reads as one prompt and no review."
+      }
+    ]
+  },
+  "signals": [
+    {
+      "id": "default-font",
+      "category": "typography",
+      "severity": 3,
+      "title": "A stock sans carries both headings and body",
+      "fix": "Pick a display face for headings that comes from the subject, keep a readable body face, and build hierarchy with weight and spacing."
+    },
+    {
+      "id": "gradient-text",
+      "category": "typography",
+      "severity": 2,
+      "title": "Gradient fill on headline or numbers",
+      "fix": "Use solid text in the brand colour; let one image or object carry the colour instead."
+    },
+    {
+      "id": "editorial-default-pairing",
+      "category": "typography",
+      "severity": 2,
+      "title": "The new stock pairing: a trendy display serif over a grotesk, often with mono labels",
+      "fix": "Choose type from the subject (signage, packaging, print you can point to) and justify each family; drop the mono unless it sets data."
+    },
+    {
+      "id": "violet-blue-gradient",
+      "category": "colour",
+      "severity": 3,
+      "title": "Violet to blue (or pink) gradient",
+      "fix": "Take colour from the product, its material or photography; if a gradient stays, make it serve a specific object."
+    },
+    {
+      "id": "stock-accent",
+      "category": "colour",
+      "severity": 2,
+      "title": "Framework default indigo or violet as the brand accent",
+      "fix": "Derive the accent from a brand constraint and check it on a button, a link and a selected row."
+    },
+    {
+      "id": "neon-on-dark",
+      "category": "colour",
+      "severity": 2,
+      "title": "Neon cyan or lime accents on near black",
+      "fix": "Use tinted dark neutrals and one accent with a role; drop glows that do not carry state."
+    },
+    {
+      "id": "warm-editorial-palette",
+      "category": "colour",
+      "severity": 2,
+      "title": "Cream page with a terracotta or rust accent, the warm default",
+      "fix": "Take colour from the product or the place itself and test it on a real photo; keep cream only if it has a reason."
+    },
+    {
+      "id": "centred-hero-two-ctas",
+      "category": "layout",
+      "severity": 1,
+      "title": "Centred hero with two equal calls to action",
+      "fix": "Lead with the product or the one decision a visitor makes; keep one primary action and demote the rest."
+    },
+    {
+      "id": "pill-above-h1",
+      "category": "layout",
+      "severity": 2,
+      "title": "Pill badge above the headline",
+      "fix": "Remove it, or replace it with a fact a visitor needs (a date, a price, a version)."
+    },
+    {
+      "id": "equal-icon-cards",
+      "category": "layout",
+      "severity": 2,
+      "title": "Row of equal cards with an icon, a title and a line",
+      "fix": "Show the real thing (screens, numbers, examples) or vary the treatment by importance; cards only where an item acts as a unit."
+    },
+    {
+      "id": "stock-sections",
+      "category": "layout",
+      "severity": 1,
+      "title": "Template section run: numbered steps, three price tiers, a \"ready to\" banner",
+      "fix": "Cut or merge sections that only exist because templates have them; lead with what the visitor decides."
+    },
+    {
+      "id": "rounded-everything",
+      "category": "components",
+      "severity": 1,
+      "title": "Large radius on almost every container",
+      "fix": "Choose a radius scale tied to size and role; square some surfaces to create contrast."
+    },
+    {
+      "id": "shadow-everywhere",
+      "category": "components",
+      "severity": 1,
+      "title": "Soft shadow on most containers",
+      "fix": "Separate with space and alignment first; keep elevation for things that float."
+    },
+    {
+      "id": "glass-everywhere",
+      "category": "components",
+      "severity": 1,
+      "title": "Frosted glass on several surfaces",
+      "fix": "Keep blur for one overlay that sits on moving content, if any."
+    },
+    {
+      "id": "em-dash-density",
+      "category": "copy",
+      "severity": 2,
+      "title": "Em dashes all over the copy",
+      "fix": "Rewrite with commas, colons, parentheses or two sentences."
+    },
+    {
+      "id": "title-case-headings",
+      "category": "copy",
+      "severity": 1,
+      "title": "Headlines in Title Case Throughout",
+      "fix": "Use sentence case unless the brand has a reason; it reads as a person talking."
+    },
+    {
+      "id": "buzzwords",
+      "category": "copy",
+      "severity": 2,
+      "title": "Generator vocabulary (unlock, seamless, elevate, next level)",
+      "fix": "Name the object, the action and the result; replace every abstract verb with what the product does."
+    },
+    {
+      "id": "generic-cta",
+      "category": "copy",
+      "severity": 1,
+      "title": "Calls to action that say nothing (Get started, Learn more)",
+      "fix": "Use a verb and an object: Book a tasting, Compare plans, Read the API."
+    },
+    {
+      "id": "staccato",
+      "category": "copy",
+      "severity": 2,
+      "title": "Staccato triads and slogans (Fast. Simple. Secure.)",
+      "fix": "Write one concrete sentence with a number or a fact instead."
+    },
+    {
+      "id": "not-x-but-y",
+      "category": "copy",
+      "severity": 1,
+      "title": "Negative parallelism (It is not X. It is Y.)",
+      "fix": "State the claim directly and back it with evidence."
+    },
+    {
+      "id": "round-stats",
+      "category": "copy",
+      "severity": 1,
+      "title": "Round numbers nobody measured (10,000+, 99.9%)",
+      "fix": "Use the measured value with its source and date, or remove it."
+    },
+    {
+      "id": "leftovers",
+      "category": "copy",
+      "severity": 3,
+      "title": "Template or generator leftovers",
+      "fix": "Remove builder badges, placeholder names and lorem ipsum before publishing."
+    },
+    {
+      "id": "emoji-icons",
+      "category": "icons",
+      "severity": 2,
+      "title": "Emoji used as interface icons",
+      "fix": "Use one icon set drawn at one stroke and size, or no icon at all."
+    },
+    {
+      "id": "stock-icon-set",
+      "category": "icons",
+      "severity": 1,
+      "title": "Default line icon set straight from the library, above every heading",
+      "fix": "Keep icons where they help recognition; drop the decorative ones above headings."
+    },
+    {
+      "id": "transition-all",
+      "category": "motion",
+      "severity": 1,
+      "title": "transition: all on many elements",
+      "fix": "Name the animated properties (transform, opacity, colour)."
+    },
+    {
+      "id": "infinite-motion",
+      "category": "motion",
+      "severity": 1,
+      "title": "Several endless animations",
+      "fix": "Stop decorative loops; animate changes of state instead."
+    }
+  ],
+  "lists": {
+    "default_fonts": [
+      "inter",
+      "inter variable",
+      "inter tight",
+      "roboto",
+      "arial",
+      "helvetica",
+      "helvetica neue",
+      "open sans",
+      "geist",
+      "geist sans",
+      "poppins",
+      "plus jakarta sans",
+      "space grotesk",
+      "dm sans",
+      "manrope",
+      "montserrat",
+      "lato",
+      "system-ui",
+      "-apple-system",
+      "segoe ui",
+      "ui-sans-serif"
+    ],
+    "stock_accents": [
+      "#4f46e5",
+      "#6366f1",
+      "#7c3aed",
+      "#8b5cf6",
+      "#a855f7",
+      "#3b82f6",
+      "#2563eb",
+      "#9333ea"
+    ],
+    "buzzwords": [
+      "unlock",
+      "unleash",
+      "seamless",
+      "seamlessly",
+      "elevate",
+      "empower",
+      "supercharge",
+      "revolutionize",
+      "revolutionise",
+      "game-changer",
+      "game changer",
+      "next level",
+      "cutting-edge",
+      "cutting edge",
+      "leverage",
+      "delve",
+      "robust",
+      "effortless",
+      "effortlessly",
+      "frictionless",
+      "all-in-one",
+      "reimagine",
+      "transform your",
+      "take your",
+      "the future of",
+      "built for the future",
+      "at scale",
+      "powerful",
+      "lightning-fast",
+      "blazing fast",
+      "desbloquea",
+      "potencia",
+      "siguiente nivel",
+      "sin fricción",
+      "sin esfuerzo",
+      "revoluciona",
+      "el futuro de",
+      "todo en uno",
+      "impulsa",
+      "ai-powered",
+      "ai-driven",
+      "supercharged",
+      "streamline",
+      "turn ideas into"
+    ],
+    "generic_ctas": [
+      "get started",
+      "learn more",
+      "start now",
+      "try it free",
+      "sign up",
+      "click here",
+      "submit",
+      "empezar",
+      "comenzar",
+      "saber más",
+      "más información",
+      "comienza ahora",
+      "pruébalo gratis"
+    ],
+    "leftovers": [
+      "edit with lovable",
+      "made with v0",
+      "built with bolt",
+      "lorem ipsum",
+      "your company name",
+      "acme inc",
+      "john doe",
+      "jane doe"
+    ],
+    "display_defaults": [
+      "fraunces",
+      "instrument serif",
+      "playfair display",
+      "dm serif display",
+      "dm serif text",
+      "young serif",
+      "cormorant",
+      "cormorant garamond",
+      "newsreader",
+      "libre caslon text",
+      "gloock",
+      "bricolage grotesque",
+      "syne",
+      "clash display",
+      "cabinet grotesk",
+      "general sans",
+      "satoshi"
+    ],
+    "body_defaults": [
+      "schibsted grotesk",
+      "inter",
+      "inter tight",
+      "dm sans",
+      "manrope",
+      "geist",
+      "space grotesk",
+      "plus jakarta sans",
+      "work sans",
+      "ibm plex sans",
+      "outfit",
+      "figtree",
+      "onest"
+    ],
+    "mono_defaults": [
+      "dm mono",
+      "jetbrains mono",
+      "ibm plex mono",
+      "space mono",
+      "geist mono",
+      "fira code",
+      "roboto mono"
+    ]
+  }
+}

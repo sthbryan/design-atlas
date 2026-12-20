@@ -1,0 +1,70 @@
+---
+name: design-atlas-slop
+description: Scores how generic, templated or AI-generated a web page looks, from 0 (hand-made) to 100 (pure slop), and says what to change first. Use when the user asks how sloppy, generic, vibe-coded or AI-looking a site or screen is, wants a slop score or ranking, or wants a blind second opinion on a page's taste before fixing it.
+license: MIT
+metadata:
+  version: "3.5.0"
+---
+
+# Design Atlas Slop
+
+Measure how much a page looks like defaults nobody chose, then hand back the few changes that would lower the score most. The skill runs in any host: it calls no model or service itself. The host decides who the jurors are.
+
+Generic is not ugly. A plain checkout that follows convention on purpose is fine; a landing page that could carry any logo is not. Judge clusters of signals, never one move.
+
+## 1. Set the target
+
+Get the URL, or the local preview with `--local`. Ask one question only if the answer changes the verdict: what the page is for and who visits it ("internal admin table", "launch page for a coffee subscription"). Keep that sentence as the purpose.
+
+Run every command from this skill folder. The scripts need Node 22 or newer and a local Chromium-based browser; they download and install nothing.
+
+## 2. Layer one: mechanical scan
+
+```sh
+node scripts/slop.mjs https://example.com --out <dir> > scan.json
+```
+
+After a fix, `--compare scan.json` on the new run reports the score change and which signals were fixed, added or remain.
+
+It captures desktop and phone, reads the rendered page (fonts by share of text, colours, gradients, radii, hero, card rows, icons, copy) and scores the signals in [signals.json](references/signals.json). Each hit carries evidence and a fix. `--md` prints a readable table. Treat this layer as cheap and coarse: it finds tells, it cannot see taste.
+
+## 3. Layer two: blind jury
+
+```sh
+node scripts/jury.mjs prepare scan.json --purpose "<purpose>" --out <packet>
+```
+
+The packet holds the screenshots and `JUROR.md`, nothing else: no code, no scan results, no catalogue. That keeps jurors from being anchored on layer one or on the brand.
+
+Check the saved preference with `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors to use and what their host can run, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'`. Default to three.
+
+Run each juror with the least context the host allows:
+
+- A fresh agent, subagent or session per juror, started with only this instruction: "Read JUROR.md in <packet> and follow it. Look at the images there. Write your answer to <packet>/verdict-<n>.json." Nothing about the user, the project or layer one.
+- When the host offers different models or tools, spread jurors across them; disagreement between them is information. When it offers one, run the same one several times; independent runs still catch different things.
+- Never act as a juror yourself after reading the scan, and never edit a verdict.
+
+If the host cannot start a fresh context at all, skip the jury and say the score is mechanical only.
+
+## 4. Combine and report
+
+```sh
+node scripts/jury.mjs combine <packet> scan.json
+```
+
+The final score is 40% mechanical and 60% the jury median. Report:
+
+1. **Score and band**, with the jury spread. Spread over 30 points means the jurors disagree: show both readings instead of averaging the argument away.
+2. **What reads as generic**, merging the mechanical evidence and the jurors' points that agree. Name the element and what you saw.
+3. **What to keep**, from the jurors' keep lists. Fixing slop must not remove the parts that already show taste.
+4. **Three fixes, most impact first.** Each names the element, the change and the signal it removes. Prefer changes of decision (a typeface from the subject, a hero that shows the product, one primary action) over surface polish.
+
+Mark anything not run as `Not verified`. Do not publish the score as a fact about the company; it describes one page at one date.
+
+## 5. Fix, then measure again
+
+Fixing is a separate job. When the user wants it, hand the findings to the design skill in use (design-atlas-studio if installed), then run both layers again on the same URL and widths and report the before and after.
+
+## Keeping the catalogue current
+
+Tells go stale as tools change their defaults. The signals, lists and bands live in `references/signals.json` with a version date; change them there, never in this file, and keep each new signal mechanical, with evidence and a fix. Re-run the method in [calibration](references/calibration.md) after a change: keep it only if it widens the gap between designed sites and builder output.

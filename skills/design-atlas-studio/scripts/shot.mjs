@@ -78,6 +78,13 @@ Options:
                        12px, tight line height, long lines, skipped heading
                        levels, click targets under 24x24 px, text covered by
                        other elements, and text contrast
+  --facts              record design facts from the rendered page and add a facts
+                       object to each screenshot: fonts by share of text, text and
+                       background colours, gradients, gradient text, corner radii,
+                       shadows, blur, transitions, the hero (h1, alignment, calls
+                       to action, pill above), rows of equal icon cards, emoji
+                       icons, icon sets, generator leftovers, em dashes and the
+                       visible headings, buttons and paragraphs
   --click-log          only with --local: after load, click each visible button,
                        summary, role=button element and in-page link (up to
                        ${MAX_CLICKS}), wait ${CLICK_WAIT_MS} ms, and record what changed. Adds clicks
@@ -125,7 +132,7 @@ Output JSON:
   fake_success is true when it showed text such as saved or thank you
   without sending a request. The page is reloaded after a click navigates.
 
-Full-page capture, --wait-for, --theme, --reduced-motion, --probe,
+Full-page capture, --wait-for, --theme, --reduced-motion, --probe, --facts,
 --click-log, overflow_x and network settling need Node.js 22 or newer, which provides the built-in
 WebSocket client. Older Node falls back to a viewport capture with virtual
 time.
@@ -164,9 +171,10 @@ function parseArgs(argv) {
     theme: null,
     'reduced-motion': false,
     probe: false,
+    facts: false,
     'click-log': false,
   };
-  const flags = new Set(['help', 'mobile', 'both', 'full', 'local', 'reduced-motion', 'probe', 'click-log']);
+  const flags = new Set(['help', 'mobile', 'both', 'full', 'local', 'reduced-motion', 'probe', 'facts', 'click-log']);
   const valued = new Set(['out', 'width', 'height', 'wait', 'wait-for', 'timeout', 'browser', 'widths', 'theme']);
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -947,6 +955,200 @@ function pageProbe(cssPath) {
   };
 }
 
+function pageFacts(cssPath) {
+  const started = performance.now();
+  const budget = 5000;
+  const outOfTime = () => performance.now() - started > budget;
+  const viewW = document.documentElement.clientWidth || window.innerWidth;
+  const viewH = window.innerHeight;
+  const scrollY = window.scrollY || 0;
+  const clip = (text, n = 120) => {
+    const flat = String(text || '').replace(/\s+/g, ' ').trim();
+    return flat.length > n ? `${flat.slice(0, n - 1)}…` : flat;
+  };
+  const visible = (el, s) => {
+    if (s.display === 'none' || s.visibility === 'hidden' || Number(s.opacity) === 0) return false;
+    const r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0;
+  };
+  const top = (el) => el.getBoundingClientRect().top + scrollY;
+  const firstFamily = (stack) => String(stack || '').split(',')[0].replace(/["']/g, '').trim();
+  const bump = (map, key, n = 1) => { if (key) map.set(key, (map.get(key) || 0) + n); };
+  const ranked = (map, limit = 12) => [...map.entries()].sort((a, b) => b[1] - a[1]).slice(0, limit);
+  const clear = (c) => !c || c === 'transparent' || /rgba?\([^)]*[,/]\s*0\)$/.test(c);
+  const EMOJI = /^(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}|\uFE0F|\u200D|\s)+$/u;
+
+  const fontChars = new Map();
+  const headingFonts = new Map();
+  const textColours = new Map();
+  const emojiIcons = [];
+  let visibleChars = 0;
+  let emDashes = 0;
+  const seen = new Set();
+  if (document.body) {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let scanned = 0;
+    while (walker.nextNode() && scanned < 30000 && !outOfTime()) {
+      scanned += 1;
+      const node = walker.currentNode;
+      const text = node.data.trim();
+      if (!text) continue;
+      const el = node.parentElement;
+      if (!el || /^(script|style|noscript|template|code|pre|kbd|samp)$/.test(el.localName)) continue;
+      const s = getComputedStyle(el);
+      if (!visible(el, s)) continue;
+      visibleChars += text.length;
+      emDashes += (text.match(/\u2014/g) || []).length;
+      bump(fontChars, firstFamily(s.fontFamily), text.length);
+      bump(textColours, s.color, text.length);
+      if (/^h[1-3]$/.test(el.localName) || el.closest('h1,h2,h3')) bump(headingFonts, firstFamily(s.fontFamily), text.length);
+      if (!seen.has(el) && EMOJI.test(text) && text.length <= 4 && emojiIcons.length < 20) {
+        seen.add(el);
+        emojiIcons.push({ selector: cssPath(el), text });
+      }
+    }
+  }
+
+  const textOf = (sel, limit, n = 160) => [...document.querySelectorAll(sel)]
+    .filter((el) => visible(el, getComputedStyle(el)))
+    .slice(0, limit)
+    .map((el) => clip(el.innerText || el.textContent, n))
+    .filter(Boolean);
+  const headings = textOf('h1, h2, h3', 40);
+  const h1 = textOf('h1', 3);
+  const buttons = textOf('button, a[role="button"], [class*="btn"], [class*="button"], input[type="submit"]', 40, 60);
+  const paragraphs = textOf('p, li', 60, 220);
+
+  const bgColours = new Map();
+  const gradients = [];
+  const gradientText = [];
+  const radii = new Map();
+  let boxes = 0;
+  let shadows = 0;
+  let blur = 0;
+  let transitionAll = 0;
+  let infinite = 0;
+  const all = document.body ? document.body.getElementsByTagName('*') : [];
+  const limit = Math.min(all.length, 8000);
+  for (let i = 0; i < limit && !outOfTime(); i += 1) {
+    const el = all[i];
+    const s = getComputedStyle(el);
+    if (!visible(el, s)) continue;
+    const r = el.getBoundingClientRect();
+    const area = Math.round(r.width * r.height);
+    if (s.backgroundColor && !clear(s.backgroundColor)) bump(bgColours, s.backgroundColor, area);
+    if (/gradient\(/.test(s.backgroundImage)) {
+      const clipText = /text/.test(s.webkitBackgroundClip || s.backgroundClip || '');
+      const entry = { selector: cssPath(el), value: clip(s.backgroundImage, 220), area };
+      if (clipText) { if (gradientText.length < 10) gradientText.push(entry); }
+      else if (gradients.length < 15) gradients.push(entry);
+    }
+    const hasBox = !clear(s.backgroundColor) || parseFloat(s.borderTopWidth) > 0 || s.boxShadow !== 'none';
+    if (hasBox && r.width >= 40 && r.height >= 24) {
+      boxes += 1;
+      const rad = parseFloat(s.borderTopLeftRadius) || 0;
+      const bucket = rad >= Math.min(r.width, r.height) / 2 - 1 ? 'pill' : rad >= 20 ? '20+' : rad >= 12 ? '12-19' : rad >= 6 ? '6-11' : rad > 0 ? '1-5' : '0';
+      bump(radii, bucket);
+      if (s.boxShadow !== 'none') shadows += 1;
+    }
+    if (s.backdropFilter && s.backdropFilter !== 'none') blur += 1;
+    if (/(^|,\s*)all\b/.test(s.transitionProperty) && parseFloat(s.transitionDuration) > 0) transitionAll += 1;
+    if (s.animationIterationCount === 'infinite' && s.animationName !== 'none') infinite += 1;
+  }
+
+  const ctaLike = (el) => {
+    const s = getComputedStyle(el);
+    const r = el.getBoundingClientRect();
+    const filled = !clear(s.backgroundColor) || /gradient/.test(s.backgroundImage) || parseFloat(s.borderTopWidth) > 0;
+    return filled && r.height >= 28 && r.width >= 60 && visible(el, s);
+  };
+  let hero = null;
+  const firstH1 = [...document.querySelectorAll('h1')].find((el) => visible(el, getComputedStyle(el)));
+  if (firstH1) {
+    let section = firstH1;
+    while (section.parentElement && section.parentElement !== document.body && section.parentElement.getBoundingClientRect().height < viewH * 1.4) section = section.parentElement;
+    const hs = getComputedStyle(firstH1);
+    const hr = firstH1.getBoundingClientRect();
+    const centred = hs.textAlign === 'center' || Math.abs(hr.left + hr.width / 2 - viewW / 2) < viewW * 0.05;
+    const ctas = [...section.querySelectorAll('a, button')].filter((el) => top(el) > top(firstH1) && top(el) - top(firstH1) < viewH && ctaLike(el));
+    const before = [...section.querySelectorAll('span, div, a, p')].filter((el) => {
+      const r = el.getBoundingClientRect();
+      if (top(el) >= top(firstH1) || top(firstH1) - top(el) > 160 || r.height > 44 || r.width > viewW * 0.6) return false;
+      const s = getComputedStyle(el);
+      return parseFloat(s.borderTopLeftRadius) >= r.height / 2 - 1 && (!clear(s.backgroundColor) || parseFloat(s.borderTopWidth) > 0) && el.innerText.trim().length > 0;
+    });
+    hero = {
+      h1: clip(firstH1.innerText, 160),
+      h1_font_size: parseFloat(hs.fontSize),
+      h1_font: firstFamily(hs.fontFamily),
+      centred,
+      in_first_viewport: top(firstH1) < viewH,
+      cta_count: ctas.length,
+      ctas: ctas.slice(0, 4).map((el) => clip(el.innerText, 40)),
+      pill_above: before.slice(0, 1).map((el) => clip(el.innerText, 60))[0] || null,
+    };
+  }
+
+  const cardRows = [];
+  const parents = new Set();
+  for (const icon of document.querySelectorAll('svg, img, i, span')) {
+    if (outOfTime() || cardRows.length >= 8) break;
+    const card = icon.closest('div, li, article, a');
+    const row = card && card.parentElement;
+    if (!row || parents.has(row)) continue;
+    const kids = [...row.children].filter((k) => visible(k, getComputedStyle(k)));
+    if (kids.length < 3 || kids.length > 6) continue;
+    parents.add(row);
+    const rects = kids.map((k) => k.getBoundingClientRect());
+    const sameRow = rects.every((r) => Math.abs(r.top - rects[0].top) < 8);
+    const sameSize = rects.every((r) => Math.abs(r.width - rects[0].width) < 6);
+    const shaped = kids.every((k) => k.querySelector('h2, h3, h4, strong, [class*="title"]') && k.querySelector('svg, img, [class*="icon"]') && (k.innerText || '').length < 400);
+    if (sameRow && sameSize && shaped) cardRows.push({ selector: cssPath(row), count: kids.length, titles: kids.map((k) => clip((k.querySelector('h2, h3, h4, strong, [class*="title"]') || k).innerText, 50)) });
+  }
+
+  const html = document.documentElement.outerHTML;
+  const iconSets = [];
+  for (const [name, re] of [['lucide', /lucide/], ['heroicons', /heroicon/], ['tabler', /tabler-icon|ti ti-/], ['font-awesome', /\bfa-(solid|regular|brands)|\bfas fa-/], ['material', /material-(icons|symbols)/], ['phosphor', /\bph-|phosphor/]]) {
+    if (re.test(html)) iconSets.push(name);
+  }
+  const generator = document.querySelector('meta[name="generator"]')?.content || null;
+  const leftovers = [];
+  for (const re of [/Edit with Lovable/i, /Made with (Framer|Webflow|v0|Bolt|Lovable)/i, /Built with (v0|Bolt|Lovable)/i, /lorem ipsum/i, /Your (Company|Brand) Name/i]) {
+    const m = document.body && document.body.innerText.match(re);
+    if (m) leftovers.push(m[0]);
+  }
+
+  return {
+    title: clip(document.title, 120),
+    lang: document.documentElement.lang || null,
+    generator,
+    visible_chars: visibleChars,
+    em_dashes: emDashes,
+    fonts: ranked(fontChars).map(([family, chars]) => ({ family, share: visibleChars ? Math.round((chars / visibleChars) * 100) / 100 : 0 })),
+    heading_fonts: ranked(headingFonts, 4).map(([family]) => family),
+    text_colours: ranked(textColours, 8).map(([colour]) => colour),
+    background_colours: ranked(bgColours, 10).map(([colour, area]) => ({ colour, area })),
+    gradients,
+    gradient_text: gradientText,
+    radii: Object.fromEntries(radii),
+    boxes,
+    shadowed_boxes: shadows,
+    backdrop_blur: blur,
+    transition_all: transitionAll,
+    infinite_animations: infinite,
+    hero,
+    card_rows: cardRows,
+    emoji_icons: emojiIcons,
+    icon_sets: iconSets,
+    leftovers,
+    headings,
+    h1,
+    buttons,
+    paragraphs,
+    truncated: outOfTime(),
+  };
+}
+
 function pageClickCollect(cssPath, max) {
   const found = [];
   const els = document.querySelectorAll('button, [role="button"], a[href^="#"], a:not([href]), summary');
@@ -1256,6 +1458,13 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
         ...rest,
       };
     }
+    if (opts.facts) {
+      try {
+        result.facts = await evaluateValue(cdp, pageCall(pageFacts, cssPath), Math.max(PROBE_MIN_MS, remaining()));
+      } catch (error) {
+        result.facts = { error: error.message };
+      }
+    }
     if (opts.clickLog) {
       try {
         const { clicks, skipped } = await runClickLog(cdp, url, state, remaining);
@@ -1358,8 +1567,8 @@ try {
 const browser = findBrowser(opts);
 const now = new Date();
 const hasCdp = typeof WebSocket === 'function';
-if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion || opts.probe || opts.clickLog)) {
-  const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : opts.reducedMotion ? '--reduced-motion' : opts.probe ? '--probe' : '--click-log';
+if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion || opts.probe || opts.facts || opts.clickLog)) {
+  const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : opts.reducedMotion ? '--reduced-motion' : opts.probe ? '--probe' : opts.facts ? '--facts' : '--click-log';
   die(4, `${flag} needs Node.js 22 or newer, which provides the built-in WebSocket client. Update Node or capture without ${flag}.`);
 }
 let launched = null;

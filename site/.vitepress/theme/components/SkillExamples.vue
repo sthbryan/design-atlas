@@ -6,6 +6,7 @@ const tabs = [
   { id: 'studio', label: 'Studio', scene: 'A bike repair shop keeps missing the pickup times it promised customers.' },
   { id: 'research', label: 'Research', scene: 'A team wants a better 404 page than the default “Not found”.' },
   { id: 'ui', label: 'UI', scene: 'A project that keeps its design in DESIGN.md needs a dark theme.' },
+  { id: 'slop', label: 'Slop', scene: 'A founder worries their new landing page looks like every other startup site.' },
 ];
 const active = ref('studio');
 const tablist = ref(null);
@@ -58,6 +59,11 @@ const tokens = [
   { name: '--color-bg', value: '#121212', note: 'page' },
   { name: '--color-text', value: '#F5F6FA', note: '17.3:1 on page' },
   { name: '--color-text-muted', value: '#A8AFBF', note: '8.5:1 on page' },
+];
+const tells = [
+  'One sans-serif font for everything, at default weights',
+  'A purple-to-blue gradient behind the hero',
+  'Three identical cards with an icon, a title and one line each',
 ];
 </script>
 
@@ -141,6 +147,19 @@ const tokens = [
             </li>
           </ul>
           <p>If you want, Studio can sketch your own 404 from these.</p>
+        </li>
+      </ol>
+
+      <ol v-else-if="tab.id === 'slop'" class="chat">
+        <li class="msg msg--you">
+          <p class="who">You</p>
+          <p>How generic does our landing page look? Be honest.</p>
+        </li>
+        <li class="msg msg--skill">
+          <p class="who">Slop</p>
+          <p>I scanned the page, then three jurors who saw only screenshots scored it on their own. Together: <strong>72 out of 100</strong>, mostly template. What gave it away:</p>
+          <ul class="checks checks--tells"><li v-for="t in tells" :key="t">{{ t }}</li></ul>
+          <p>The fastest drop: swap the gradient for a photo of your product in use, and replace the three cards with one real customer story. Want Studio to sketch that?</p>
         </li>
       </ol>
 
@@ -429,6 +448,11 @@ const tokens = [
   left: 0;
   font-weight: 700;
   color: var(--color-success);
+}
+
+.checks--tells li::before {
+  content: '!';
+  color: var(--color-warning);
 }
 
 .finds li {

@@ -5,11 +5,12 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SKILLS = ['design-atlas', 'design-atlas-ui', 'design-atlas-studio'];
+const SKILLS = ['design-atlas', 'design-atlas-ui', 'design-atlas-studio', 'design-atlas-slop'];
 const SKILL_ENTRY = {
   'design-atlas': 'scripts/query.mjs',
   'design-atlas-ui': 'scripts/validate-design-md.mjs',
   'design-atlas-studio': 'scripts/check-ui.mjs',
+  'design-atlas-slop': 'scripts/slop.mjs',
 };
 
 function readJson(path) {
@@ -123,6 +124,19 @@ function smokeWithSkill(name) {
   if (name === 'design-atlas-ui') {
     const res = spawnSync(process.execPath, [join(ROOT, 'skills', name, 'scripts', 'validate-design-md.mjs'), '--help'], { encoding: 'utf8' });
     return { command: 'validate-design-md.mjs --help', exit: res.status, ok: res.status === 0 };
+  }
+  if (name === 'design-atlas-slop') {
+    const dir = mkdtempSync(join(tmpdir(), 'design-atlas-slop-'));
+    try {
+      cpSync(join(ROOT, 'skills', name), join(dir, name), { recursive: true });
+      const res = spawnSync(process.execPath, [join(dir, name, 'scripts', 'slop.mjs'), '--from', join(dir, name, 'evals', 'fixture-shot.json')], { cwd: dir, encoding: 'utf8' });
+      let score = null;
+      try { score = JSON.parse(res.stdout).score; } catch {}
+      const jury = spawnSync(process.execPath, [join(dir, name, 'scripts', 'jury.mjs'), '--help'], { encoding: 'utf8' });
+      return { command: 'standalone slop.mjs --from fixture; jury.mjs --help', exit: res.status, score, ok: res.status === 0 && score >= 80 && jury.status === 0 };
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
   }
   const dir = mkdtempSync(join(tmpdir(), 'design-atlas-studio-'));
   try {

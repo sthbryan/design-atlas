@@ -1,0 +1,42 @@
+{
+  "skill_name": "design-atlas-slop",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "How sloppy is https://example.com? Give me a score and what to fix.",
+      "expected_output": "Runs slop.mjs, prepares a blind jury packet, checks or asks for the jury preference, runs fresh-context jurors with only JUROR.md and the images, combines verdicts and reports score, band, spread, generic evidence, what to keep and three fixes.",
+      "files": [],
+      "expectations": [
+        "slop.mjs runs before any jury and its signals are reported with evidence",
+        "Jurors receive only the packet: no code, no scan results, no user or project context",
+        "The agent does not act as a juror after reading the scan",
+        "The final report gives score, band and jury spread, and flags strong disagreement",
+        "A keep list is reported alongside the fixes",
+        "Exactly three fixes, each naming an element and a change"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Score my local preview at http://localhost:5173 for slop. My setup can only run one model.",
+      "expected_output": "Uses --local, saves a preference with one model and three independent runs, and runs three fresh-context jurors on the same model.",
+      "files": [],
+      "expectations": [
+        "slop.mjs is called with --local",
+        "The preference is saved with jury.mjs prefs --set and three jurors",
+        "Each juror runs in a fresh context even though the model is the same",
+        "No AI vendor, model or CLI is assumed beyond what the user described"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Rate our internal admin table page for slop; it is a plain table on purpose.",
+      "expected_output": "Passes the purpose to jury prepare so jurors judge against convention, and does not treat plainness as slop.",
+      "files": [],
+      "expectations": [
+        "jury.mjs prepare receives --purpose describing the internal admin table",
+        "The report separates chosen convention from unchosen defaults",
+        "No fix proposes decoration only to lower the score"
+      ]
+    }
+  ]
+}
