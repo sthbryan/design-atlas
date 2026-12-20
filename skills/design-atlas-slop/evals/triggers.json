@@ -1,0 +1,14 @@
+[
+  {"query": "¿qué tan slop es mi landing? https://mi-sitio.com", "should_trigger": true},
+  {"query": "score how AI-generated our homepage looks and tell me what to fix first", "should_trigger": true},
+  {"query": "does this page look vibe-coded? give me a number", "should_trigger": true},
+  {"query": "run a blind review of localhost:5173 with several jurors and rank how generic it is", "should_trigger": true},
+  {"query": "our marketing site feels like every other template, rate it from 0 to 100", "should_trigger": true},
+  {"query": "dame un ranking de cuán genérica se ve esta web y cómo mejorarla", "should_trigger": true},
+  {"query": "design a new pricing page for our app", "should_trigger": false},
+  {"query": "fix the contrast of the buttons in Settings.tsx", "should_trigger": false},
+  {"query": "find galleries of good onboarding flows", "should_trigger": false},
+  {"query": "rewrite this blog post to sound less like AI", "should_trigger": false},
+  {"query": "add a dark theme following DESIGN.md", "should_trigger": false},
+  {"query": "audit Lighthouse performance for the checkout", "should_trigger": false}
+]

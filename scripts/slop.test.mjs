@@ -1,0 +1,74 @@
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join, resolve } from 'node:path';
+import { test } from 'node:test';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const SKILL = join(ROOT, 'skills/design-atlas-slop');
+const FIXTURE = join(SKILL, 'evals/fixture-shot.json');
+const node = (script, args, env = {}) => spawnSync(process.execPath, [join(SKILL, 'scripts', script), ...args], { encoding: 'utf8', env: { ...process.env, ...env } });
+
+test('every catalogue signal has a detector, a fix and a severity from 1 to 3', () => {
+  const catalogue = JSON.parse(readFileSync(join(SKILL, 'references/signals.json'), 'utf8'));
+  const source = readFileSync(join(SKILL, 'scripts/slop.mjs'), 'utf8');
+  for (const s of catalogue.signals) {
+    assert.ok(source.includes(`'${s.id}'`) || source.includes(`  ${s.id}:`), `no detector for ${s.id}`);
+    assert.ok(s.fix && s.title && [1, 2, 3].includes(s.severity), `incomplete signal ${s.id}`);
+  }
+});
+
+test('the templated fixture scores as pure slop with evidence for each signal', () => {
+  const res = node('slop.mjs', ['--from', FIXTURE]);
+  assert.equal(res.status, 0, res.stderr);
+  const r = JSON.parse(res.stdout);
+  assert.ok(r.score >= 80, `score ${r.score}`);
+  assert.equal(r.band, 'Pure slop');
+  const ids = r.signals.map((s) => s.id);
+  for (const id of ['default-font', 'violet-blue-gradient', 'centred-hero-two-ctas', 'pill-above-h1', 'equal-icon-cards', 'emoji-icons', 'buzzwords', 'staccato']) assert.ok(ids.includes(id), `missing ${id}`);
+  assert.ok(r.signals.every((s) => s.evidence && s.fix));
+});
+
+test('a page with no facts scores zero instead of failing', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'slop-'));
+  const file = join(dir, 'empty.json');
+  writeFileSync(file, JSON.stringify({ url: 'https://example.test/', screenshots: [{ name: 'desktop', facts: { visible_chars: 0, fonts: [], boxes: 0 } }] }));
+  const r = JSON.parse(node('slop.mjs', ['--from', file]).stdout);
+  assert.equal(r.score, 0);
+  assert.equal(r.band, 'Hand-made');
+});
+
+test('jury prepare writes a blind packet and combine weights the jury median', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'slop-jury-'));
+  const png = join(dir, 'desktop.png');
+  writeFileSync(png, Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]));
+  const scan = join(dir, 'scan.json');
+  writeFileSync(scan, JSON.stringify({ url: 'https://example.test/', score: 50, band: 'Shows a little', signals: [], screenshots: [{ name: 'desktop', file: png }] }));
+  const packet = join(dir, 'packet');
+  const prep = node('jury.mjs', ['prepare', scan, '--purpose', 'internal admin table', '--out', packet]);
+  assert.equal(prep.status, 0, prep.stderr);
+  const brief = readFileSync(join(packet, 'JUROR.md'), 'utf8');
+  assert.match(brief, /internal admin table/);
+  assert.doesNotMatch(brief, /PURPOSE_LINE/);
+  writeFileSync(join(packet, 'verdict-1.json'), '{"score": 70, "axes": {"colour": 80}}');
+  writeFileSync(join(packet, 'verdict-2.json'), 'Here you go:\n{"score": 60, "axes": {"colour": 60}}');
+  writeFileSync(join(packet, 'verdict-3.json'), '{"score": 140}');
+  const res = node('jury.mjs', ['combine', packet, scan]);
+  assert.equal(res.status, 0, res.stderr);
+  const r = JSON.parse(res.stdout);
+  assert.equal(r.jurors, 2);
+  assert.equal(r.rejected.length, 1);
+  assert.equal(r.jury.median, 65);
+  assert.equal(r.score, Math.round(0.4 * 50 + 0.6 * 65));
+  assert.equal(r.jury.axes.colour, 70);
+});
+
+test('prefs saves a juror count under the config folder and rejects bad values', () => {
+  const home = mkdtempSync(join(tmpdir(), 'slop-prefs-'));
+  assert.equal(node('jury.mjs', ['prefs', '--set', '{"jurors": 0}'], { XDG_CONFIG_HOME: home }).status, 2);
+  assert.equal(node('jury.mjs', ['prefs', '--set', '{"jurors": 3, "panel": ["fresh subagent"]}'], { XDG_CONFIG_HOME: home }).status, 0);
+  const r = JSON.parse(node('jury.mjs', ['prefs'], { XDG_CONFIG_HOME: home }).stdout);
+  assert.equal(r.prefs.jurors, 3);
+});

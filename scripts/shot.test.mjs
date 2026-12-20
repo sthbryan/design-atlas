@@ -7,7 +7,7 @@ import { join } from 'node:path';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const OWNER = join(ROOT, 'skills', 'design-atlas', 'scripts', 'shot.mjs');
-const COPIES = ['design-atlas-ui', 'design-atlas-studio'].map((name) => join(ROOT, 'skills', name, 'scripts', 'shot.mjs'));
+const COPIES = ['design-atlas-ui', 'design-atlas-studio', 'design-atlas-slop'].map((name) => join(ROOT, 'skills', name, 'scripts', 'shot.mjs'));
 
 const run = (...args) => spawnSync(process.execPath, [OWNER, ...args], { encoding: 'utf8', timeout: 110000 });
 

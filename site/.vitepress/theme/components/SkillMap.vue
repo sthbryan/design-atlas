@@ -34,17 +34,29 @@ const skills = [
     gives: 'Screens that only use what the file allows. Anything else gets flagged.',
     ask: 'Add a dark theme without leaving DESIGN.md.',
   },
+  {
+    id: 'slop',
+    name: 'Design Atlas Slop',
+    slug: 'design-atlas-slop',
+    version: '3.5.0',
+    short: 'Slop',
+    role: 'Check for slop',
+    when: 'You suspect your site looks like every other template, or like an AI made it.',
+    gives: 'A score from 0 to 100, what gave it away and the few changes that would help most.',
+    ask: 'How generic does our landing page look?',
+  },
 ];
 
 const steps = [
-  ['Find examples', { atlas: 2, studio: 1, ui: 0 }],
-  ['Work out who the screen is for', { atlas: 0, studio: 2, ui: 1 }],
-  ['Sketch versions, wait for your pick', { atlas: 0, studio: 2, ui: 1 }],
-  ['Choose readable colours', { atlas: 0, studio: 2, ui: 1 }],
-  ['Write or check DESIGN.md', { atlas: 0, studio: 1, ui: 2 }],
-  ['Build with your project’s styles', { atlas: 0, studio: 2, ui: 2 }],
-  ['Test on phone, desktop and keyboard', { atlas: 0, studio: 2, ui: 2 }],
-  ['Review a finished screen', { atlas: 0, studio: 2, ui: 2 }],
+  ['Find examples', { atlas: 2, studio: 1, ui: 0, slop: 0 }],
+  ['Work out who the screen is for', { atlas: 0, studio: 2, ui: 1, slop: 0 }],
+  ['Sketch versions, wait for your pick', { atlas: 0, studio: 2, ui: 1, slop: 0 }],
+  ['Choose readable colours', { atlas: 0, studio: 2, ui: 1, slop: 0 }],
+  ['Write or check DESIGN.md', { atlas: 0, studio: 1, ui: 2, slop: 0 }],
+  ['Build with your project’s styles', { atlas: 0, studio: 2, ui: 2, slop: 0 }],
+  ['Test on phone, desktop and keyboard', { atlas: 0, studio: 2, ui: 2, slop: 0 }],
+  ['Review a finished screen', { atlas: 0, studio: 2, ui: 2, slop: 1 }],
+  ['Score how generic it looks', { atlas: 0, studio: 1, ui: 0, slop: 2 }],
 ];
 
 const source = (slug) => `https://github.com/sthbryan/design-atlas/blob/main/skills/${slug}/SKILL.md`;

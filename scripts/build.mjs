@@ -315,6 +315,7 @@ outputs.set('llms.txt', [
   '- [design-atlas skill](skills/design-atlas/SKILL.md): an agent skill that queries this atlas and writes a cited, licence-checked brief',
   '- [design-atlas-ui skill](skills/design-atlas-ui/SKILL.md): an agent skill that builds and reviews UI from a DESIGN.md, using this atlas for references',
   '- [design-atlas-studio skill](skills/design-atlas-studio/SKILL.md): a standalone all-in-one design skill for direction, UX, tokens, build, polish and evidence-based review',
+  '- [design-atlas-slop skill](skills/design-atlas-slop/SKILL.md): an agent skill that scores how generic or AI-looking a page is, from 0 to 100, with a headless scan and a blind jury',
   '',
 ].join('\n'));
 

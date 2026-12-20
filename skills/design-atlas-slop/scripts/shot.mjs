@@ -1,0 +1,1629 @@
+#!/usr/bin/env node
+import { spawn, spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { homedir, tmpdir } from 'node:os';
+import { basename, delimiter, join, resolve } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+const DEFAULT_WIDTH = 1280;
+const DEFAULT_HEIGHT = 800;
+const MOBILE_WIDTH = 390;
+const MOBILE_HEIGHT = 844;
+const DEFAULT_WAIT = 2500;
+const DEFAULT_TIMEOUT = 45000;
+const MIN_EDGE = 240;
+const MAX_EDGE = 3840;
+const MIN_WAIT = 0;
+const MAX_WAIT = 15000;
+const MIN_TIMEOUT = 5000;
+const MAX_TIMEOUT = 120000;
+const MAX_FULL_HEIGHT = 20000;
+const MAX_WIDTHS = 6;
+const NARROW_MAX = 480;
+const NETWORK_IDLE_MS = 8000;
+const NETWORK_QUIET_MS = 600;
+const FOLLOW_IDLE_MS = 4000;
+const FONT_WAIT_MS = 3000;
+const DEVTOOLS_START_MS = 15000;
+const MOBILE_UA = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36';
+const CLICK_WAIT_MS = 300;
+const MAX_CLICKS = 30;
+const MAX_CONSOLE_ERRORS = 20;
+const PROBE_MIN_MS = 5000;
+const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
+
+const HELP = `Usage: node scripts/shot.mjs <url> [options]
+
+Captures a web page with a local Chromium-based browser in headless mode and
+prints JSON with the PNG paths. No browser window opens, nothing is installed
+or downloaded, and no third-party service is called. Use it for shortlisted
+reference sites, and with --local for your own preview, so an agent can look
+at rendered UI without driving a visible browser.
+
+Defaults to one desktop capture at ${DEFAULT_WIDTH}x${DEFAULT_HEIGHT}, saved in the OS temp folder
+under design-atlas-shots/. Only public http and https URLs are accepted;
+localhost, private networks and single-label hosts are refused unless --local
+is given, which also allows loopback (localhost, 127.0.0.1, ::1) and file://
+URLs. Private network addresses stay blocked.
+
+After the load event, the script waits for network requests to go quiet (up to
+${NETWORK_IDLE_MS} ms), then for web fonts, then for --wait-for when given, and
+then for --wait. This gives pages that draw after load time to finish before
+the capture.
+
+Options:
+  --out DIR            save screenshots in DIR instead of the temp folder
+  --width N            viewport width in px (default ${DEFAULT_WIDTH}, ${MIN_EDGE}-${MAX_EDGE})
+  --height N           viewport height in px (default ${DEFAULT_HEIGHT}, ${MIN_EDGE}-${MAX_EDGE})
+  --mobile             phone capture with a mobile user agent (default ${MOBILE_WIDTH}x${MOBILE_HEIGHT};
+                       --width and --height may override the size)
+  --both               desktop ${DEFAULT_WIDTH}x${DEFAULT_HEIGHT} plus mobile ${MOBILE_WIDTH}x${MOBILE_HEIGHT}
+  --widths LIST        comma-separated viewport widths, e.g. 320,390,768,1280 (up
+                       to ${MAX_WIDTHS}). Widths up to ${NARROW_MAX} use the phone user agent and
+                       height ${MOBILE_HEIGHT}; wider ones use ${DEFAULT_HEIGHT}. --height overrides both
+  --local              also allow localhost, 127.0.0.1, ::1 and file:// URLs, for
+                       checking your own preview
+  --theme light|dark   emulate prefers-color-scheme for the capture
+  --reduced-motion     emulate prefers-reduced-motion: reduce so animations settle
+  --full               capture the whole scrollable page, not only the viewport.
+                       The page is scrolled once first so lazy content can load.
+                       Height is capped at ${MAX_FULL_HEIGHT} px
+  --wait MS            settle time in real milliseconds after load (default ${DEFAULT_WAIT}, ${MIN_WAIT}-${MAX_WAIT})
+  --wait-for SELECTOR  wait until a CSS selector matches in the page before the
+                       settle time; useful for apps that render after load
+  --timeout MS         maximum time per capture (default ${DEFAULT_TIMEOUT}, ${MIN_TIMEOUT}-${MAX_TIMEOUT})
+  --probe              measure the rendered page after it settles and add a probe
+                       object to each screenshot: elements wider than the
+                       viewport, console errors, broken images, text under
+                       12px, tight line height, long lines, skipped heading
+                       levels, click targets under 24x24 px, text covered by
+                       other elements, and text contrast
+  --facts              record design facts from the rendered page and add a facts
+                       object to each screenshot: fonts by share of text, text and
+                       background colours, gradients, gradient text, corner radii,
+                       shadows, blur, transitions, the hero (h1, alignment, calls
+                       to action, pill above), rows of equal icon cards, emoji
+                       icons, icon sets, generator leftovers, em dashes and the
+                       visible headings, buttons and paragraphs
+  --click-log          only with --local: after load, click each visible button,
+                       summary, role=button element and in-page link (up to
+                       ${MAX_CLICKS}), wait ${CLICK_WAIT_MS} ms, and record what changed. Adds clicks
+                       to each screenshot. A click that changes nothing is
+                       marked dead
+  --browser PATH       browser binary to use; overrides CHROME_PATH and detection
+  --help               show this text
+
+Browser detection checks the CHROME_PATH environment variable, Playwright and
+Puppeteer browser caches, then installed Chrome, Chromium, Edge and Brave in
+standard locations. Detection runs in that order. Some desktop builds ignore
+headless flags and stall; the built-in timeout gives up and reports this, and
+--browser can point at another binary.
+
+Output JSON:
+  ok, url, captured_at, directory, wait_ms, full_page, wait_for, browser,
+  browser_mode, theme, reduced_motion, screenshots
+  Each screenshot has name, width, height, file, bytes and full_page. With
+  --full it also has page_height and truncated, true when the page exceeds the
+  capture limit. Width and height are read from the PNG header. On Node.js 22
+  or newer each screenshot also has overflow_x, true when the document is wider
+  than the viewport (horizontal scrolling, a reflow failure at narrow widths).
+
+  With --probe each screenshot also has probe, with these keys:
+    overflow_elements   up to 10 {selector, right, width} past the right edge
+    console_errors      up to ${MAX_CONSOLE_ERRORS} console errors and uncaught exceptions
+    broken_images       {src, selector} for images that failed to load
+    small_text          {count, samples} for visible text under 12px
+    tight_line_height   {count, samples} for multi-line p and li with line
+                        height under 1.3 times the font size
+    long_lines          {count, samples} for text blocks wider than about 80
+                        characters per line
+    heading_skips       {from, to, selector} where a heading level jumps by
+                        more than one; h1_count counts h1 elements
+    small_targets       {count, under_44, samples} for controls under 24x24 px;
+                        under_44 counts controls under 44x44 px
+    covered_text        {count, samples} for text whose centre is covered by
+                        another element
+    contrast            {measured, unknown, failures_count, failures} where
+                        each failure has selector, ratio, fg, bg; text over
+                        images or gradients counts as unknown
+  With --click-log each screenshot also has clicks, a list of {selector, text,
+  dom_changed, navigated, requests, dead, fake_success}. dead is true when
+  the click changed nothing, did not navigate and sent no request.
+  fake_success is true when it showed text such as saved or thank you
+  without sending a request. The page is reloaded after a click navigates.
+
+Full-page capture, --wait-for, --theme, --reduced-motion, --probe, --facts,
+--click-log, overflow_x and network settling need Node.js 22 or newer, which provides the built-in
+WebSocket client. Older Node falls back to a viewport capture with virtual
+time.
+
+Exit codes: 0 captured, 2 bad arguments or URL, 3 no browser found,
+4 capture failed. Errors go to stderr.`;
+
+function die(code, message) {
+  process.stderr.write(`${message}\n`);
+  process.exit(code);
+}
+
+function parseInteger(key, raw, min, max) {
+  if (!/^\d+$/.test(String(raw))) die(2, `--${key} needs a whole number, got "${raw}".`);
+  const value = Number(raw);
+  if (value < min || value > max) die(2, `--${key} must be between ${min} and ${max}, got ${value}.`);
+  return value;
+}
+
+function parseArgs(argv) {
+  const opts = {
+    help: false,
+    url: null,
+    out: null,
+    width: null,
+    height: null,
+    mobile: false,
+    both: false,
+    full: false,
+    wait: DEFAULT_WAIT,
+    waitFor: null,
+    timeout: DEFAULT_TIMEOUT,
+    browser: null,
+    widths: null,
+    local: false,
+    theme: null,
+    'reduced-motion': false,
+    probe: false,
+    facts: false,
+    'click-log': false,
+  };
+  const flags = new Set(['help', 'mobile', 'both', 'full', 'local', 'reduced-motion', 'probe', 'facts', 'click-log']);
+  const valued = new Set(['out', 'width', 'height', 'wait', 'wait-for', 'timeout', 'browser', 'widths', 'theme']);
+  for (let i = 0; i < argv.length; i += 1) {
+    const arg = argv[i];
+    if (!arg.startsWith('--')) {
+      if (arg.startsWith('-') && arg !== '-') die(2, `unexpected argument "${arg}"; options start with --. Run --help.`);
+      if (opts.url) die(2, `only one URL can be captured per run, got "${opts.url}" and "${arg}".`);
+      opts.url = arg;
+      continue;
+    }
+    const [key, inline] = arg.slice(2).split(/=(.*)/s, 2);
+    if (flags.has(key)) {
+      if (inline !== undefined) die(2, `--${key} does not take a value.`);
+      opts[key] = true;
+      continue;
+    }
+    if (!valued.has(key)) die(2, `unknown option --${key}. Run --help.`);
+    let value = inline;
+    if (value === undefined) {
+      i += 1;
+      value = argv[i];
+      if (value === undefined) die(2, `--${key} needs a value. Run --help.`);
+    }
+    if (key === 'out') opts.out = value;
+    if (key === 'browser') opts.browser = value;
+    if (key === 'wait-for') {
+      if (!value.trim()) die(2, '--wait-for needs a CSS selector.');
+      opts.waitFor = value;
+    }
+    if (key === 'width') opts.width = parseInteger(key, value, MIN_EDGE, MAX_EDGE);
+    if (key === 'height') opts.height = parseInteger(key, value, MIN_EDGE, MAX_EDGE);
+    if (key === 'wait') opts.wait = parseInteger(key, value, MIN_WAIT, MAX_WAIT);
+    if (key === 'timeout') opts.timeout = parseInteger(key, value, MIN_TIMEOUT, MAX_TIMEOUT);
+    if (key === 'theme') {
+      if (value !== 'light' && value !== 'dark') die(2, `--theme must be light or dark, got "${value}".`);
+      opts.theme = value;
+    }
+    if (key === 'widths') {
+      const list = value.split(',').map((part) => part.trim()).filter(Boolean);
+      if (list.length === 0) die(2, '--widths needs at least one width, such as 320,1280.');
+      if (list.length > MAX_WIDTHS) die(2, `--widths takes at most ${MAX_WIDTHS} widths, got ${list.length}.`);
+      opts.widths = [...new Set(list.map((part) => parseInteger('widths', part, MIN_EDGE, MAX_EDGE)))];
+    }
+  }
+  opts.reducedMotion = opts['reduced-motion'];
+  delete opts['reduced-motion'];
+  opts.clickLog = opts['click-log'];
+  delete opts['click-log'];
+  if (opts.help) return opts;
+  if (!opts.url) die(2, 'a URL is required. Run --help for usage.');
+  if (opts.clickLog && !opts.local) {
+    die(2, '--click-log clicks every button on the page, so it only runs on your own preview. Add --local and point it at localhost or a file.');
+  }
+  if (opts.widths && (opts.both || opts.mobile || opts.width !== null)) {
+    die(2, '--widths sets the viewports; do not combine it with --both, --mobile or --width.');
+  }
+  if (opts.both && (opts.mobile || opts.width !== null || opts.height !== null)) {
+    die(2, '--both sets both viewports; do not combine it with --mobile, --width or --height.');
+  }
+  if (opts.wait >= opts.timeout) {
+    die(2, `--wait (${opts.wait} ms) must be less than --timeout (${opts.timeout} ms).`);
+  }
+  return opts;
+}
+
+function isPublicHost(hostname) {
+  const host = hostname.replace(/^\[|\]$/g, '').toLowerCase().replace(/\.$/, '');
+  if (!host) return false;
+  if (host === 'localhost' || host.endsWith('.localhost')) return false;
+  if (/\.(local|internal|home\.arpa|lan)$/.test(host)) return false;
+  if (host.includes(':')) {
+    if (host === '::' || host === '::1') return false;
+    if (/^(fe[89ab][0-9a-f]?:)/.test(host)) return false;
+    if (/^f[cd][0-9a-f]{2}:/.test(host)) return false;
+    if (/^::ffff:/.test(host)) return false;
+    return true;
+  }
+  const parts = host.split('.');
+  if (parts.some((part) => part === '')) return false;
+  if (parts.every((part) => /^(0x[0-9a-f]+|\d+)$/i.test(part))) {
+    if (parts.length !== 4 || parts.some((part) => !/^\d+$/.test(part))) return false;
+    const nums = parts.map(Number);
+    if (nums.some((n) => n > 255)) return false;
+    const [a, b, c] = nums;
+    if (a === 0 || a === 10 || a === 127) return false;
+    if (a === 100 && b >= 64 && b <= 127) return false;
+    if (a === 169 && b === 254) return false;
+    if (a === 172 && b >= 16 && b <= 31) return false;
+    if (a === 192 && b === 168) return false;
+    if (a === 192 && b === 0 && c === 2) return false;
+    if (a === 198 && (b === 18 || b === 19)) return false;
+    if (a === 198 && b === 51 && c === 100) return false;
+    if (a === 203 && b === 0 && c === 113) return false;
+    if (a >= 224) return false;
+    return true;
+  }
+  return parts.length >= 2;
+}
+
+function isLoopbackHost(hostname) {
+  const host = hostname.replace(/^\[|\]$/g, '').toLowerCase().replace(/\.$/, '');
+  return host === 'localhost' || host.endsWith('.localhost') || host === '::1' || /^127\.\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(host);
+}
+
+function checkUrl(raw, local) {
+  let url;
+  try {
+    url = new URL(raw);
+  } catch {
+    if (local && existsSync(resolve(raw))) return pathToFileURL(resolve(raw)).href;
+    die(2, `"${raw}" is not a valid URL. Use a full address such as https://example.com.`);
+  }
+  if (url.protocol === 'file:') {
+    if (!local) die(2, 'file:// URLs need --local.');
+    if (!existsSync(fileURLToPath(url))) die(2, `file not found: ${fileURLToPath(url)}`);
+    return url.href;
+  }
+  if (url.protocol !== 'http:' && url.protocol !== 'https:') {
+    die(2, `only http and https URLs can be captured, got ${url.protocol}`);
+  }
+  if (url.username || url.password) die(2, 'URLs with credentials are not allowed.');
+  if (local && isLoopbackHost(url.hostname)) return url.href;
+  if (!isPublicHost(url.hostname)) {
+    die(2, local
+      ? `refusing ${url.hostname}: --local allows loopback and file:// only. Private network addresses stay blocked.`
+      : `refusing ${url.hostname}: only public websites can be captured. Localhost, private networks and single-label hosts are blocked. Pass --local for your own preview on localhost or a file.`);
+  }
+  return url.href;
+}
+
+function urlSlug(href) {
+  const url = new URL(href);
+  if (url.protocol === 'file:') {
+    return slugHost(basename(fileURLToPath(url)).replace(/\.[a-z0-9]+$/i, '')) || 'file';
+  }
+  return slugHost(url.hostname);
+}
+
+function readDir(path) {
+  try {
+    return readdirSync(path);
+  } catch {
+    return [];
+  }
+}
+
+function versionOf(name) {
+  const match = name.match(/-(\d+)$/);
+  return match ? Number(match[1]) : 0;
+}
+
+function playwrightPaths() {
+  const root = process.env.PLAYWRIGHT_BROWSERS_PATH && process.env.PLAYWRIGHT_BROWSERS_PATH !== '0'
+    ? process.env.PLAYWRIGHT_BROWSERS_PATH
+    : process.platform === 'darwin'
+      ? join(homedir(), 'Library', 'Caches', 'ms-playwright')
+      : process.platform === 'win32'
+        ? join(process.env.LOCALAPPDATA ?? homedir(), 'ms-playwright')
+        : join(homedir(), '.cache', 'ms-playwright');
+  const names = readDir(root);
+  const shells = names.filter((n) => n.startsWith('chromium_headless_shell-')).sort((a, b) => versionOf(b) - versionOf(a));
+  const chromium = names.filter((n) => n.startsWith('chromium-')).sort((a, b) => versionOf(b) - versionOf(a));
+  const out = [];
+  for (const name of shells) {
+    const base = join(root, name);
+    if (process.platform === 'darwin') {
+      for (const arch of ['arm64', 'x64']) out.push(join(base, `chrome-headless-shell-mac-${arch}`, 'chrome-headless-shell'));
+    } else if (process.platform === 'win32') {
+      for (const arch of ['win64', 'win']) out.push(join(base, `chrome-headless-shell-${arch}`, 'chrome-headless-shell.exe'));
+    } else {
+      for (const dir of ['chrome-headless-shell-linux64', 'chrome-linux']) {
+        for (const bin of ['chrome-headless-shell', 'headless_shell']) out.push(join(base, dir, bin));
+      }
+    }
+  }
+  for (const name of chromium) {
+    const base = join(root, name);
+    if (process.platform === 'darwin') {
+      for (const arch of ['arm64', 'x64']) {
+        out.push(join(base, `chrome-mac-${arch}`, 'Google Chrome for Testing.app', 'Contents', 'MacOS', 'Google Chrome for Testing'));
+        out.push(join(base, `chrome-mac-${arch}`, 'Chromium.app', 'Contents', 'MacOS', 'Chromium'));
+      }
+    } else if (process.platform === 'win32') {
+      for (const arch of ['win64', 'win']) out.push(join(base, `chrome-${arch}`, 'chrome.exe'));
+    } else {
+      for (const dir of ['chrome-linux64', 'chrome-linux']) out.push(join(base, dir, 'chrome'));
+    }
+  }
+  return out;
+}
+
+function puppeteerPaths() {
+  const root = process.env.PUPPETEER_CACHE_DIR
+    ? resolve(process.env.PUPPETEER_CACHE_DIR)
+    : process.platform === 'win32'
+      ? join(process.env.LOCALAPPDATA ?? homedir(), 'puppeteer', 'chrome')
+      : join(homedir(), '.cache', 'puppeteer', 'chrome');
+  const out = [];
+  for (const name of readDir(root).sort((a, b) => versionOf(b) - versionOf(a))) {
+    const base = join(root, name);
+    if (process.platform === 'darwin') {
+      for (const arch of ['arm64', 'x64']) out.push(join(base, `chrome-mac-${arch}`, 'Google Chrome for Testing.app', 'Contents', 'MacOS', 'Google Chrome for Testing'));
+      out.push(join(base, 'chrome-mac', 'Chromium.app', 'Contents', 'MacOS', 'Chromium'));
+    } else if (process.platform === 'win32') {
+      for (const arch of ['win64', 'win']) out.push(join(base, `chrome-${arch}`, 'chrome.exe'));
+    } else {
+      for (const dir of ['chrome-linux64', 'chrome-linux']) out.push(join(base, dir, 'chrome'));
+    }
+  }
+  return out;
+}
+
+function installedPaths() {
+  const out = [];
+  if (process.platform === 'darwin') {
+    for (const dir of ['/Applications', join(homedir(), 'Applications')]) {
+      out.push(
+        join(dir, 'Google Chrome.app', 'Contents', 'MacOS', 'Google Chrome'),
+        join(dir, 'Chromium.app', 'Contents', 'MacOS', 'Chromium'),
+        join(dir, 'Microsoft Edge.app', 'Contents', 'MacOS', 'Microsoft Edge'),
+        join(dir, 'Brave Browser.app', 'Contents', 'MacOS', 'Brave Browser'),
+      );
+    }
+    return out;
+  }
+  if (process.platform === 'win32') {
+    const roots = [process.env.PROGRAMFILES, process.env['PROGRAMFILES(X86)'], process.env.LOCALAPPDATA].filter(Boolean);
+    for (const root of roots) {
+      out.push(
+        join(root, 'Google', 'Chrome', 'Application', 'chrome.exe'),
+        join(root, 'Chromium', 'Application', 'chrome.exe'),
+        join(root, 'Microsoft', 'Edge', 'Application', 'msedge.exe'),
+        join(root, 'BraveSoftware', 'Brave-Browser', 'Application', 'brave.exe'),
+      );
+    }
+    return out;
+  }
+  const names = ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser', 'microsoft-edge', 'microsoft-edge-stable', 'brave-browser'];
+  const dirs = ['/usr/bin', '/usr/local/bin', '/snap/bin', '/var/lib/flatpak/exports/bin', ...(process.env.PATH ?? '').split(delimiter)];
+  for (const dir of new Set(dirs.filter(Boolean))) {
+    for (const name of names) out.push(join(dir, name));
+  }
+  return out;
+}
+
+function browserMode(path) {
+  return /headless[-_]shell/i.test(basename(path)) ? 'headless' : 'headless=new';
+}
+
+function findBrowser(opts) {
+  const explicit = opts.browser ?? process.env.CHROME_PATH ?? null;
+  if (explicit) {
+    const path = resolve(explicit);
+    if (!existsSync(path)) die(3, `browser binary not found: ${path}. Check --browser or CHROME_PATH.`);
+    return { path, mode: browserMode(path) };
+  }
+  const candidates = [...playwrightPaths(), ...puppeteerPaths(), ...installedPaths()];
+  const seen = new Set();
+  for (const path of candidates) {
+    if (seen.has(path)) continue;
+    seen.add(path);
+    if (existsSync(path)) return { path, mode: browserMode(path) };
+  }
+  die(3, 'no local Chromium-based browser was found. Install Chrome, Chromium, Edge or Brave, or pass --browser PATH (CHROME_PATH also works). This script does not download a browser.');
+}
+
+function slugHost(hostname) {
+  const clean = hostname.replace(/^\[|\]$/g, '').replace(/^www\./, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  return clean || 'site';
+}
+
+function stamp(date) {
+  const pad = (n) => String(n).padStart(2, '0');
+  return `${date.getUTCFullYear()}${pad(date.getUTCMonth() + 1)}${pad(date.getUTCDate())}-${pad(date.getUTCHours())}${pad(date.getUTCMinutes())}${pad(date.getUTCSeconds())}`;
+}
+
+function uniqueFile(dir, base) {
+  let file = join(dir, `${base}.png`);
+  let n = 2;
+  while (existsSync(file)) {
+    file = join(dir, `${base}-${n}.png`);
+    n += 1;
+  }
+  return file;
+}
+
+function pngSize(buf) {
+  if (buf.length < 24 || !buf.subarray(0, 8).equals(PNG_SIGNATURE) || buf.subarray(12, 16).toString('ascii') !== 'IHDR') {
+    throw new Error('the browser wrote a file that is not a PNG');
+  }
+  return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+}
+
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+class Cdp {
+  constructor(socket) {
+    this.socket = socket;
+    this.nextId = 0;
+    this.pending = new Map();
+    this.listeners = new Map();
+    socket.addEventListener('message', (event) => this.receive(event.data));
+    socket.addEventListener('close', () => this.closeAll(new Error('the browser debugging connection closed')));
+    socket.addEventListener('error', () => this.closeAll(new Error('the browser debugging connection failed')));
+  }
+
+  receive(raw) {
+    let message;
+    try {
+      message = JSON.parse(typeof raw === 'string' ? raw : String(raw));
+    } catch {
+      return;
+    }
+    if (message.id && this.pending.has(message.id)) {
+      const { resolve, reject } = this.pending.get(message.id);
+      this.pending.delete(message.id);
+      if (message.error) reject(new Error(message.error.message || 'browser protocol error'));
+      else resolve(message.result);
+      return;
+    }
+    if (message.method) {
+      for (const listener of this.listeners.get(message.method) ?? []) listener(message.params ?? {});
+    }
+  }
+
+  send(method, params = {}) {
+    return new Promise((resolve, reject) => {
+      const id = this.nextId + 1;
+      this.nextId = id;
+      this.pending.set(id, { resolve, reject });
+      try {
+        this.socket.send(JSON.stringify({ id, method, params }));
+      } catch (error) {
+        this.pending.delete(id);
+        reject(error);
+      }
+    });
+  }
+
+  on(method, listener) {
+    const list = this.listeners.get(method) ?? [];
+    list.push(listener);
+    this.listeners.set(method, list);
+    return () => {
+      this.listeners.set(method, (this.listeners.get(method) ?? []).filter((item) => item !== listener));
+    };
+  }
+
+  once(method, timeout) {
+    return new Promise((resolve, reject) => {
+      let off = () => {};
+      const timer = setTimeout(() => {
+        off();
+        reject(new Error(`timed out waiting for ${method}`));
+      }, timeout);
+      off = this.on(method, (params) => {
+        clearTimeout(timer);
+        off();
+        resolve(params);
+      });
+    });
+  }
+
+  close() {
+    try {
+      this.socket.close();
+    } catch {}
+  }
+
+  closeAll(error) {
+    for (const { reject } of this.pending.values()) reject(error);
+    this.pending.clear();
+  }
+}
+
+function launchBrowser(browser, timeout) {
+  return new Promise((resolve, reject) => {
+    const profile = mkdtempSync(join(tmpdir(), 'design-atlas-profile-'));
+    const args = [
+      browser.mode === 'headless' ? '--headless' : '--headless=new',
+      '--disable-gpu',
+      '--hide-scrollbars',
+      '--no-first-run',
+      '--no-default-browser-check',
+      '--disable-extensions',
+      '--disable-sync',
+      '--disable-translate',
+      '--mute-audio',
+      `--user-data-dir=${profile}`,
+      '--remote-debugging-port=0',
+      `--window-size=${DEFAULT_WIDTH},${DEFAULT_HEIGHT}`,
+      'about:blank',
+    ];
+    const proc = spawn(browser.path, args, { stdio: ['ignore', 'ignore', 'pipe'] });
+    let err = '';
+    let settled = false;
+    let timer;
+    const finish = (fn, value) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      fn(value);
+    };
+    timer = setTimeout(() => {
+      try {
+        proc.kill();
+      } catch {}
+      finish(reject, new Error(`browser did not open its debugging port within ${timeout} ms. Some desktop browser builds stall in headless mode; try --browser with another Chromium-based binary, or raise --timeout.`));
+    }, timeout);
+    proc.stderr.setEncoding('utf8');
+    proc.stderr.on('data', (chunk) => {
+      err += chunk;
+      const match = err.match(/DevTools listening on (ws:\/\/\S+)/);
+      if (match) finish(resolve, { proc, profile, wsUrl: match[1] });
+    });
+    proc.on('error', (error) => finish(reject, new Error(`could not start ${browser.path}: ${error.message}`)));
+    proc.on('exit', (code, signal) => {
+      const detail = err.split('\n').map((line) => line.trim()).filter(Boolean).slice(-2).join(' | ');
+      finish(reject, new Error(`browser exited before capture (exit ${code ?? `signal ${signal}`})${detail ? `: ${detail}` : ''}. Try --browser with another Chromium-based binary.`));
+    });
+  });
+}
+
+async function stopBrowser(launched) {
+  if (!launched) return;
+  const { proc, profile } = launched;
+  if (proc.exitCode === null && proc.signalCode === null) {
+    await new Promise((resolve) => {
+      let done = false;
+      const finish = () => {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        resolve();
+      };
+      const timer = setTimeout(() => {
+        try {
+          proc.kill('SIGKILL');
+        } catch {}
+        finish();
+      }, 2000);
+      proc.once('exit', finish);
+      try {
+        proc.kill();
+      } catch {
+        finish();
+      }
+    });
+  }
+  try {
+    rmSync(profile, { recursive: true, force: true });
+  } catch {}
+}
+
+async function pageSocketUrl(browserWsUrl, timeout) {
+  const port = new URL(browserWsUrl).port;
+  const deadline = Date.now() + timeout;
+  let lastError = null;
+  while (Date.now() < deadline) {
+    try {
+      const response = await fetch(`http://127.0.0.1:${port}/json/list`);
+      const targets = await response.json();
+      const page = targets.find((target) => target.type === 'page' && target.webSocketDebuggerUrl);
+      if (page) return page.webSocketDebuggerUrl;
+    } catch (error) {
+      lastError = error;
+    }
+    await sleep(100);
+  }
+  throw new Error(`could not reach the browser debugging port${lastError ? `: ${lastError.message}` : ''}`);
+}
+
+async function networkQuiet(state, budget) {
+  const start = Date.now();
+  while (Date.now() - start < budget) {
+    if (state.pending.size === 0 && Date.now() - state.lastActivity >= NETWORK_QUIET_MS) return;
+    await sleep(100);
+  }
+}
+
+async function scrollThroughPage(cdp, viewHeight, remaining, check) {
+  const totalResult = await cdp.send('Runtime.evaluate', {
+    expression: 'Math.max(document.documentElement ? document.documentElement.scrollHeight : 0, document.body ? document.body.scrollHeight : 0)',
+    returnByValue: true,
+  });
+  const total = Number(totalResult.result?.value) || 0;
+  if (total <= viewHeight) return;
+  const steps = Math.min(60, Math.ceil(total / viewHeight));
+  const step = Math.ceil(total / steps);
+  for (let y = step; y < total; y += step) {
+    check();
+    await cdp.send('Runtime.evaluate', { expression: `window.scrollTo({ top: ${y}, left: 0, behavior: 'instant' })` });
+    await sleep(150);
+  }
+  check();
+  await cdp.send('Runtime.evaluate', { expression: "window.scrollTo({ top: 0, left: 0, behavior: 'instant' })" });
+  await sleep(200);
+}
+
+function cssPath(el) {
+  if (!(el instanceof Element)) return '';
+  const esc = (value) => (window.CSS && CSS.escape ? CSS.escape(value) : String(value).replace(/[^a-zA-Z0-9_-]/g, '\\$&'));
+  const parts = [];
+  let node = el;
+  while (node && node.nodeType === 1 && parts.length < 4) {
+    if (node.id && document.querySelectorAll(`#${esc(node.id)}`).length === 1) {
+      parts.unshift(`#${esc(node.id)}`);
+      break;
+    }
+    let part = node.localName;
+    const classes = [...node.classList].filter((name) => /^[a-zA-Z_-][\w-]*$/.test(name) && name.length < 40).slice(0, 2);
+    if (classes.length) part += `.${classes.join('.')}`;
+    const parent = node.parentElement;
+    if (parent) {
+      const same = [...parent.children].filter((child) => child.localName === node.localName);
+      if (same.length > 1) part += `:nth-of-type(${same.indexOf(node) + 1})`;
+    }
+    parts.unshift(part);
+    if (node.localName === 'body' || node.localName === 'html') break;
+    node = parent;
+  }
+  return parts.join(' > ');
+}
+
+function pageProbe(cssPath) {
+  const started = performance.now();
+  const budget = 4000;
+  const outOfTime = () => performance.now() - started > budget;
+  const SAMPLES = 10;
+  const viewW = document.documentElement.clientWidth || window.innerWidth;
+  const viewH = window.innerHeight;
+  const clip = (text, n = 60) => {
+    const flat = String(text || '').replace(/\s+/g, ' ').trim();
+    return flat.length > n ? `${flat.slice(0, n - 1)}…` : flat;
+  };
+  const round = (n) => Math.round(n * 100) / 100;
+  const visible = (el, style) => {
+    const s = style || getComputedStyle(el);
+    if (s.display === 'none' || s.visibility === 'hidden' || s.visibility === 'collapse' || Number(s.opacity) === 0) return false;
+    if (el.checkVisibility && !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) return false;
+    const r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0;
+  };
+
+  const overflow = [];
+  const all = document.body ? document.body.getElementsByTagName('*') : [];
+  const scanLimit = Math.min(all.length, 6000);
+  const clipsX = (el) => {
+    for (let node = el.parentElement; node && node !== document.body; node = node.parentElement) {
+      const ox = getComputedStyle(node).overflowX;
+      if (ox !== 'visible') return true;
+    }
+    return false;
+  };
+  for (let i = 0; i < scanLimit && overflow.length < SAMPLES; i += 1) {
+    const el = all[i];
+    const r = el.getBoundingClientRect();
+    if (r.width === 0 || r.right <= viewW + 1) continue;
+    const parent = el.parentElement;
+    if (parent && parent !== document.body && parent.getBoundingClientRect().right > viewW + 1) continue;
+    const style = getComputedStyle(el);
+    if (style.position === 'fixed' || !visible(el, style) || clipsX(el)) continue;
+    overflow.push({ selector: cssPath(el), right: Math.round(r.right), width: Math.round(r.width) });
+  }
+
+  const brokenImages = [];
+  for (const img of document.images) {
+    if (brokenImages.length >= 20) break;
+    const src = img.currentSrc || img.getAttribute('src') || '';
+    if (img.complete && img.naturalWidth === 0 && src) brokenImages.push({ src: clip(src, 200), selector: cssPath(img) });
+  }
+
+  const textEls = [];
+  const seen = new Set();
+  if (document.body) {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let scanned = 0;
+    while (walker.nextNode() && scanned < 20000 && textEls.length < 1500) {
+      scanned += 1;
+      const node = walker.currentNode;
+      if (!node.data.trim()) continue;
+      const el = node.parentElement;
+      if (!el || seen.has(el)) continue;
+      seen.add(el);
+      if (/^(script|style|noscript|template|option|title)$/.test(el.localName)) continue;
+      const style = getComputedStyle(el);
+      if (!visible(el, style)) continue;
+      textEls.push({ el, style });
+    }
+  }
+
+  const small = { count: 0, samples: [] };
+  for (const { el, style } of textEls) {
+    const fs = parseFloat(style.fontSize);
+    if (fs < 12) {
+      small.count += 1;
+      if (small.samples.length < SAMPLES) small.samples.push({ selector: cssPath(el), font_size: round(fs), text: clip(el.textContent) });
+    }
+  }
+
+  const tight = { count: 0, samples: [] };
+  const long = { count: 0, samples: [] };
+  const blocks = document.querySelectorAll('p, li, blockquote, dd, figcaption');
+  for (let i = 0; i < blocks.length && i < 2000 && !outOfTime(); i += 1) {
+    const el = blocks[i];
+    const style = getComputedStyle(el);
+    if (!visible(el, style)) continue;
+    const fs = parseFloat(style.fontSize);
+    if (!fs) continue;
+    const r = el.getBoundingClientRect();
+    const text = el.textContent.trim();
+    if (!text) continue;
+    if (el.localName === 'p' || el.localName === 'li') {
+      const normal = style.lineHeight === 'normal';
+      const lh = normal ? fs * 1.2 : parseFloat(style.lineHeight);
+      const lines = Math.round(r.height / lh);
+      if (lh && lines > 1 && lh / fs < 1.3) {
+        tight.count += 1;
+        if (tight.samples.length < SAMPLES) tight.samples.push({ selector: cssPath(el), ratio: round(lh / fs), line_height: normal ? 'normal' : round(lh), font_size: round(fs), lines });
+      }
+    }
+    const width = r.width - (parseFloat(style.paddingLeft) || 0) - (parseFloat(style.paddingRight) || 0);
+    const chars = Math.round(width / (0.5 * fs));
+    if (chars > 80 && text.length > 80) {
+      long.count += 1;
+      if (long.samples.length < SAMPLES) long.samples.push({ selector: cssPath(el), chars_per_line: chars, width: Math.round(width), font_size: round(fs), text: clip(text) });
+    }
+  }
+
+  const headings = [...document.querySelectorAll('h1, h2, h3, h4, h5, h6')].filter((el) => {
+    const style = getComputedStyle(el);
+    return style.display !== 'none' && style.visibility !== 'hidden';
+  });
+  const skips = [];
+  let previous = 0;
+  for (const el of headings) {
+    const level = Number(el.localName[1]);
+    if (previous && level - previous > 1 && skips.length < SAMPLES) skips.push({ from: `h${previous}`, to: `h${level}`, selector: cssPath(el), text: clip(el.textContent) });
+    previous = level;
+  }
+  const h1Count = headings.filter((el) => el.localName === 'h1').length;
+
+  const targets = { count: 0, under_44: 0, samples: [] };
+  const controls = document.querySelectorAll('a[href], button, [role="button"], input:not([type="hidden"]), select, textarea, summary');
+  for (let i = 0; i < controls.length && i < 3000; i += 1) {
+    const el = controls[i];
+    const style = getComputedStyle(el);
+    if (!visible(el, style)) continue;
+    if (el.localName === 'a' && style.display === 'inline' && el.parentElement) {
+      const inText = [...el.parentElement.childNodes].some((node) => node.nodeType === 3 && node.data.trim());
+      if (inText) continue;
+    }
+    const r = el.getBoundingClientRect();
+    if (r.width < 44 || r.height < 44) targets.under_44 += 1;
+    if (r.width < 24 || r.height < 24) {
+      targets.count += 1;
+      if (targets.samples.length < SAMPLES) targets.samples.push({ selector: cssPath(el), width: round(r.width), height: round(r.height), text: clip(el.textContent || el.getAttribute('aria-label') || el.getAttribute('value') || '', 40) });
+    }
+  }
+
+  const covered = { count: 0, samples: [] };
+  for (const { el } of textEls) {
+    if (outOfTime()) break;
+    const r = el.getBoundingClientRect();
+    const x = r.left + r.width / 2;
+    const y = r.top + r.height / 2;
+    if (x < 0 || y < 0 || x >= viewW || y >= viewH) continue;
+    const hit = document.elementFromPoint(x, y);
+    if (!hit || hit === el || el.contains(hit) || hit.contains(el)) continue;
+    covered.count += 1;
+    if (covered.samples.length < SAMPLES) covered.samples.push({ selector: cssPath(el), covered_by: cssPath(hit), text: clip(el.textContent) });
+  }
+
+  let canvasCtx = null;
+  const parseColor = (value) => {
+    const m = /^rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:\s*[,/]\s*([\d.]+%?))?\s*\)$/.exec(value);
+    if (m) {
+      let a = m[4] === undefined ? 1 : m[4].endsWith('%') ? parseFloat(m[4]) / 100 : parseFloat(m[4]);
+      return [Number(m[1]), Number(m[2]), Number(m[3]), a];
+    }
+    if (value === 'transparent') return [0, 0, 0, 0];
+    try {
+      if (!canvasCtx) {
+        const canvas = document.createElement('canvas');
+        canvas.width = 1;
+        canvas.height = 1;
+        canvasCtx = canvas.getContext('2d', { willReadFrequently: true });
+      }
+      canvasCtx.clearRect(0, 0, 1, 1);
+      canvasCtx.fillStyle = 'rgba(0,0,0,0)';
+      canvasCtx.fillStyle = value;
+      canvasCtx.fillRect(0, 0, 1, 1);
+      const d = canvasCtx.getImageData(0, 0, 1, 1).data;
+      return [d[0], d[1], d[2], d[3] / 255];
+    } catch {
+      return null;
+    }
+  };
+  const over = (top, bottom) => {
+    const a = top[3] + bottom[3] * (1 - top[3]);
+    if (a === 0) return [0, 0, 0, 0];
+    return [0, 1, 2].map((i) => (top[i] * top[3] + bottom[i] * bottom[3] * (1 - top[3])) / a).concat(a);
+  };
+  const luminance = (c) => {
+    const ch = c.slice(0, 3).map((v) => {
+      const x = v / 255;
+      return x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4;
+    });
+    return 0.2126 * ch[0] + 0.7152 * ch[1] + 0.0722 * ch[2];
+  };
+  const hex = (c) => `#${c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
+  const media = /^(img|video|canvas|picture|svg|iframe|object|embed)$/;
+  const contrast = { measured: 0, unknown: 0, failures_count: 0, failures: [], unknown_samples: [] };
+  for (const { el, style } of textEls.slice(0, 200)) {
+    if (outOfTime()) break;
+    const fg = parseColor(style.color);
+    let reason = null;
+    const layers = [];
+    for (let node = el; node && node.nodeType === 1; node = node.parentElement) {
+      const s = node === el ? style : getComputedStyle(node);
+      if (s.backgroundImage && s.backgroundImage !== 'none') {
+        reason = 'background image or gradient';
+        break;
+      }
+      const bg = parseColor(s.backgroundColor);
+      if (!bg) {
+        reason = 'unreadable background colour';
+        break;
+      }
+      if (bg[3] > 0) layers.push(bg);
+      if (bg[3] >= 1) break;
+    }
+    if (!reason && !fg) reason = 'unreadable text colour';
+    if (!reason) {
+      const r = el.getBoundingClientRect();
+      const x = r.left + r.width / 2;
+      const y = r.top + r.height / 2;
+      if (x >= 0 && y >= 0 && x < viewW && y < viewH && document.elementsFromPoint) {
+        const stack = document.elementsFromPoint(x, y);
+        if (stack.some((node) => media.test(node.localName) && !el.contains(node) && !node.contains(el))) reason = 'over an image or media element';
+      }
+    }
+    if (reason) {
+      contrast.unknown += 1;
+      if (contrast.unknown_samples.length < 5) contrast.unknown_samples.push({ selector: cssPath(el), ratio: 'unknown', reason });
+      continue;
+    }
+    let bg = [255, 255, 255, 1];
+    for (let i = layers.length - 1; i >= 0; i -= 1) bg = over(layers[i], bg);
+    const fgSolid = over(fg, bg);
+    const l1 = luminance(fgSolid);
+    const l2 = luminance(bg);
+    const ratio = (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+    contrast.measured += 1;
+    const fs = parseFloat(style.fontSize);
+    const bold = Number(style.fontWeight) >= 700 || style.fontWeight === 'bold';
+    const large = fs >= 24 || (fs >= 18.66 && bold);
+    const min = large ? 3 : 4.5;
+    if (ratio < min) {
+      contrast.failures_count += 1;
+      if (contrast.failures.length < 20) contrast.failures.push({ selector: cssPath(el), ratio: round(ratio), fg: hex(fgSolid), bg: hex(bg), font_size: round(fs), large, required: min, text: clip(el.textContent, 40) });
+    }
+  }
+  if (!contrast.unknown_samples.length) delete contrast.unknown_samples;
+
+  return {
+    overflow_elements: overflow,
+    broken_images: brokenImages,
+    small_text: small,
+    tight_line_height: tight,
+    long_lines: long,
+    heading_skips: skips,
+    h1_count: h1Count,
+    small_targets: targets,
+    covered_text: covered,
+    contrast,
+    text_elements_scanned: textEls.length,
+    truncated: outOfTime(),
+  };
+}
+
+function pageFacts(cssPath) {
+  const started = performance.now();
+  const budget = 5000;
+  const outOfTime = () => performance.now() - started > budget;
+  const viewW = document.documentElement.clientWidth || window.innerWidth;
+  const viewH = window.innerHeight;
+  const scrollY = window.scrollY || 0;
+  const clip = (text, n = 120) => {
+    const flat = String(text || '').replace(/\s+/g, ' ').trim();
+    return flat.length > n ? `${flat.slice(0, n - 1)}…` : flat;
+  };
+  const visible = (el, s) => {
+    if (s.display === 'none' || s.visibility === 'hidden' || Number(s.opacity) === 0) return false;
+    const r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0;
+  };
+  const top = (el) => el.getBoundingClientRect().top + scrollY;
+  const firstFamily = (stack) => String(stack || '').split(',')[0].replace(/["']/g, '').trim();
+  const bump = (map, key, n = 1) => { if (key) map.set(key, (map.get(key) || 0) + n); };
+  const ranked = (map, limit = 12) => [...map.entries()].sort((a, b) => b[1] - a[1]).slice(0, limit);
+  const clear = (c) => !c || c === 'transparent' || /rgba?\([^)]*[,/]\s*0\)$/.test(c);
+  const EMOJI = /^(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}|\uFE0F|\u200D|\s)+$/u;
+
+  const fontChars = new Map();
+  const headingFonts = new Map();
+  const textColours = new Map();
+  const emojiIcons = [];
+  let visibleChars = 0;
+  let emDashes = 0;
+  const seen = new Set();
+  if (document.body) {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let scanned = 0;
+    while (walker.nextNode() && scanned < 30000 && !outOfTime()) {
+      scanned += 1;
+      const node = walker.currentNode;
+      const text = node.data.trim();
+      if (!text) continue;
+      const el = node.parentElement;
+      if (!el || /^(script|style|noscript|template|code|pre|kbd|samp)$/.test(el.localName)) continue;
+      const s = getComputedStyle(el);
+      if (!visible(el, s)) continue;
+      visibleChars += text.length;
+      emDashes += (text.match(/\u2014/g) || []).length;
+      bump(fontChars, firstFamily(s.fontFamily), text.length);
+      bump(textColours, s.color, text.length);
+      if (/^h[1-3]$/.test(el.localName) || el.closest('h1,h2,h3')) bump(headingFonts, firstFamily(s.fontFamily), text.length);
+      if (!seen.has(el) && EMOJI.test(text) && text.length <= 4 && emojiIcons.length < 20) {
+        seen.add(el);
+        emojiIcons.push({ selector: cssPath(el), text });
+      }
+    }
+  }
+
+  const textOf = (sel, limit, n = 160) => [...document.querySelectorAll(sel)]
+    .filter((el) => visible(el, getComputedStyle(el)))
+    .slice(0, limit)
+    .map((el) => clip(el.innerText || el.textContent, n))
+    .filter(Boolean);
+  const headings = textOf('h1, h2, h3', 40);
+  const h1 = textOf('h1', 3);
+  const buttons = textOf('button, a[role="button"], [class*="btn"], [class*="button"], input[type="submit"]', 40, 60);
+  const paragraphs = textOf('p, li', 60, 220);
+
+  const bgColours = new Map();
+  const gradients = [];
+  const gradientText = [];
+  const radii = new Map();
+  let boxes = 0;
+  let shadows = 0;
+  let blur = 0;
+  let transitionAll = 0;
+  let infinite = 0;
+  const all = document.body ? document.body.getElementsByTagName('*') : [];
+  const limit = Math.min(all.length, 8000);
+  for (let i = 0; i < limit && !outOfTime(); i += 1) {
+    const el = all[i];
+    const s = getComputedStyle(el);
+    if (!visible(el, s)) continue;
+    const r = el.getBoundingClientRect();
+    const area = Math.round(r.width * r.height);
+    if (s.backgroundColor && !clear(s.backgroundColor)) bump(bgColours, s.backgroundColor, area);
+    if (/gradient\(/.test(s.backgroundImage)) {
+      const clipText = /text/.test(s.webkitBackgroundClip || s.backgroundClip || '');
+      const entry = { selector: cssPath(el), value: clip(s.backgroundImage, 220), area };
+      if (clipText) { if (gradientText.length < 10) gradientText.push(entry); }
+      else if (gradients.length < 15) gradients.push(entry);
+    }
+    const hasBox = !clear(s.backgroundColor) || parseFloat(s.borderTopWidth) > 0 || s.boxShadow !== 'none';
+    if (hasBox && r.width >= 40 && r.height >= 24) {
+      boxes += 1;
+      const rad = parseFloat(s.borderTopLeftRadius) || 0;
+      const bucket = rad >= Math.min(r.width, r.height) / 2 - 1 ? 'pill' : rad >= 20 ? '20+' : rad >= 12 ? '12-19' : rad >= 6 ? '6-11' : rad > 0 ? '1-5' : '0';
+      bump(radii, bucket);
+      if (s.boxShadow !== 'none') shadows += 1;
+    }
+    if (s.backdropFilter && s.backdropFilter !== 'none') blur += 1;
+    if (/(^|,\s*)all\b/.test(s.transitionProperty) && parseFloat(s.transitionDuration) > 0) transitionAll += 1;
+    if (s.animationIterationCount === 'infinite' && s.animationName !== 'none') infinite += 1;
+  }
+
+  const ctaLike = (el) => {
+    const s = getComputedStyle(el);
+    const r = el.getBoundingClientRect();
+    const filled = !clear(s.backgroundColor) || /gradient/.test(s.backgroundImage) || parseFloat(s.borderTopWidth) > 0;
+    return filled && r.height >= 28 && r.width >= 60 && visible(el, s);
+  };
+  let hero = null;
+  const firstH1 = [...document.querySelectorAll('h1')].find((el) => visible(el, getComputedStyle(el)));
+  if (firstH1) {
+    let section = firstH1;
+    while (section.parentElement && section.parentElement !== document.body && section.parentElement.getBoundingClientRect().height < viewH * 1.4) section = section.parentElement;
+    const hs = getComputedStyle(firstH1);
+    const hr = firstH1.getBoundingClientRect();
+    const centred = hs.textAlign === 'center' || Math.abs(hr.left + hr.width / 2 - viewW / 2) < viewW * 0.05;
+    const ctas = [...section.querySelectorAll('a, button')].filter((el) => top(el) > top(firstH1) && top(el) - top(firstH1) < viewH && ctaLike(el));
+    const before = [...section.querySelectorAll('span, div, a, p')].filter((el) => {
+      const r = el.getBoundingClientRect();
+      if (top(el) >= top(firstH1) || top(firstH1) - top(el) > 160 || r.height > 44 || r.width > viewW * 0.6) return false;
+      const s = getComputedStyle(el);
+      return parseFloat(s.borderTopLeftRadius) >= r.height / 2 - 1 && (!clear(s.backgroundColor) || parseFloat(s.borderTopWidth) > 0) && el.innerText.trim().length > 0;
+    });
+    hero = {
+      h1: clip(firstH1.innerText, 160),
+      h1_font_size: parseFloat(hs.fontSize),
+      h1_font: firstFamily(hs.fontFamily),
+      centred,
+      in_first_viewport: top(firstH1) < viewH,
+      cta_count: ctas.length,
+      ctas: ctas.slice(0, 4).map((el) => clip(el.innerText, 40)),
+      pill_above: before.slice(0, 1).map((el) => clip(el.innerText, 60))[0] || null,
+    };
+  }
+
+  const cardRows = [];
+  const parents = new Set();
+  for (const icon of document.querySelectorAll('svg, img, i, span')) {
+    if (outOfTime() || cardRows.length >= 8) break;
+    const card = icon.closest('div, li, article, a');
+    const row = card && card.parentElement;
+    if (!row || parents.has(row)) continue;
+    const kids = [...row.children].filter((k) => visible(k, getComputedStyle(k)));
+    if (kids.length < 3 || kids.length > 6) continue;
+    parents.add(row);
+    const rects = kids.map((k) => k.getBoundingClientRect());
+    const sameRow = rects.every((r) => Math.abs(r.top - rects[0].top) < 8);
+    const sameSize = rects.every((r) => Math.abs(r.width - rects[0].width) < 6);
+    const shaped = kids.every((k) => k.querySelector('h2, h3, h4, strong, [class*="title"]') && k.querySelector('svg, img, [class*="icon"]') && (k.innerText || '').length < 400);
+    if (sameRow && sameSize && shaped) cardRows.push({ selector: cssPath(row), count: kids.length, titles: kids.map((k) => clip((k.querySelector('h2, h3, h4, strong, [class*="title"]') || k).innerText, 50)) });
+  }
+
+  const html = document.documentElement.outerHTML;
+  const iconSets = [];
+  for (const [name, re] of [['lucide', /lucide/], ['heroicons', /heroicon/], ['tabler', /tabler-icon|ti ti-/], ['font-awesome', /\bfa-(solid|regular|brands)|\bfas fa-/], ['material', /material-(icons|symbols)/], ['phosphor', /\bph-|phosphor/]]) {
+    if (re.test(html)) iconSets.push(name);
+  }
+  const generator = document.querySelector('meta[name="generator"]')?.content || null;
+  const leftovers = [];
+  for (const re of [/Edit with Lovable/i, /Made with (Framer|Webflow|v0|Bolt|Lovable)/i, /Built with (v0|Bolt|Lovable)/i, /lorem ipsum/i, /Your (Company|Brand) Name/i]) {
+    const m = document.body && document.body.innerText.match(re);
+    if (m) leftovers.push(m[0]);
+  }
+
+  return {
+    title: clip(document.title, 120),
+    lang: document.documentElement.lang || null,
+    generator,
+    visible_chars: visibleChars,
+    em_dashes: emDashes,
+    fonts: ranked(fontChars).map(([family, chars]) => ({ family, share: visibleChars ? Math.round((chars / visibleChars) * 100) / 100 : 0 })),
+    heading_fonts: ranked(headingFonts, 4).map(([family]) => family),
+    text_colours: ranked(textColours, 8).map(([colour]) => colour),
+    background_colours: ranked(bgColours, 10).map(([colour, area]) => ({ colour, area })),
+    gradients,
+    gradient_text: gradientText,
+    radii: Object.fromEntries(radii),
+    boxes,
+    shadowed_boxes: shadows,
+    backdrop_blur: blur,
+    transition_all: transitionAll,
+    infinite_animations: infinite,
+    hero,
+    card_rows: cardRows,
+    emoji_icons: emojiIcons,
+    icon_sets: iconSets,
+    leftovers,
+    headings,
+    h1,
+    buttons,
+    paragraphs,
+    truncated: outOfTime(),
+  };
+}
+
+function pageClickCollect(cssPath, max) {
+  const found = [];
+  const els = document.querySelectorAll('button, [role="button"], a[href^="#"], a:not([href]), summary');
+  for (const el of els) {
+    if (found.length >= max) break;
+    if (el.disabled || el.getAttribute('aria-disabled') === 'true') continue;
+    const style = getComputedStyle(el);
+    if (style.display === 'none' || style.visibility === 'hidden' || style.pointerEvents === 'none') continue;
+    if (el.checkVisibility && !el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
+    const r = el.getBoundingClientRect();
+    if (r.width === 0 || r.height === 0) continue;
+    found.push(el);
+  }
+  window.__designAtlasClicks = { targets: found };
+  return found.map((el) => ({
+    selector: cssPath(el),
+    text: String(el.textContent || el.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim().slice(0, 60),
+  }));
+}
+
+function pageClickStart(index) {
+  const state = window.__designAtlasClicks;
+  const el = state && state.targets[index];
+  if (!el || !el.isConnected) return { ok: false };
+  state.mutations = 0;
+  state.added = [];
+  state.href = location.href;
+  if (state.observer) state.observer.disconnect();
+  state.observer = new MutationObserver((records) => {
+    for (const record of records) {
+      state.mutations += 1;
+      if (state.added.length > 50) continue;
+      if (record.type === 'childList') {
+        for (const node of record.addedNodes) state.added.push(String(node.textContent || '').slice(0, 300));
+      } else if (record.type === 'characterData') {
+        state.added.push(String(record.target.data || '').slice(0, 300));
+      } else if (record.type === 'attributes' && record.target.nodeType === 1) {
+        const text = record.target.innerText || '';
+        if (text.length < 300) state.added.push(text);
+      }
+    }
+  });
+  state.observer.observe(document.documentElement, { subtree: true, childList: true, attributes: true, characterData: true });
+  try {
+    el.click();
+  } catch {}
+  return { ok: true };
+}
+
+function pageClickEnd() {
+  const state = window.__designAtlasClicks;
+  if (!state || !state.observer) return { lost: true };
+  state.observer.takeRecords().forEach(() => { state.mutations += 1; });
+  state.observer.disconnect();
+  state.observer = null;
+  return { lost: false, mutations: state.mutations, added: state.added.join(' '), href_changed: location.href !== state.href };
+}
+
+const pageCall = (fn, ...args) => `(${fn.toString()})(${args.map((arg) => (typeof arg === 'function' ? arg.toString() : JSON.stringify(arg))).join(', ')})`;
+
+async function evaluateValue(cdp, expression, budget) {
+  let timer;
+  const result = await Promise.race([
+    cdp.send('Runtime.evaluate', { expression, returnByValue: true }),
+    new Promise((resolve, reject) => {
+      timer = setTimeout(() => reject(new Error('page script timed out')), budget);
+    }),
+  ]).finally(() => clearTimeout(timer));
+  if (result.exceptionDetails) {
+    const detail = result.exceptionDetails.exception?.description || result.exceptionDetails.text || 'error';
+    throw new Error(`page script failed: ${String(detail).split('\n')[0]}`);
+  }
+  return result.result?.value;
+}
+
+async function loadPage(cdp, url, budget) {
+  let off = () => {};
+  let timer;
+  const loaded = new Promise((resolve, reject) => {
+    timer = setTimeout(() => reject(new Error(`page reload did not finish within ${budget} ms`)), Math.max(1, budget));
+    off = cdp.on('Page.loadEventFired', resolve);
+  });
+  loaded.catch(() => {});
+  try {
+    const navigation = await cdp.send('Page.navigate', { url });
+    if (navigation.errorText) throw new Error(`could not load ${url}: ${navigation.errorText}`);
+    if (navigation.loaderId) await loaded;
+  } finally {
+    clearTimeout(timer);
+    off();
+  }
+}
+
+async function runClickLog(cdp, url, state, remaining) {
+  const clicks = [];
+  let targets = await evaluateValue(cdp, pageCall(pageClickCollect, cssPath, MAX_CLICKS), Math.max(1000, remaining()));
+  if (!Array.isArray(targets)) return { clicks };
+  let skipped = 0;
+  let mainNavigations = 0;
+  const offs = [
+    cdp.on('Page.frameNavigated', (params) => {
+      if (params.frame && !params.frame.parentId) mainNavigations += 1;
+    }),
+    cdp.on('Page.navigatedWithinDocument', () => {
+      mainNavigations += 1;
+    }),
+    cdp.on('Page.javascriptDialogOpening', () => {
+      cdp.send('Page.handleJavaScriptDialog', { accept: false }).catch(() => {});
+    }),
+  ];
+  try {
+    for (let i = 0; i < targets.length; i += 1) {
+      if (remaining() < CLICK_WAIT_MS + 1500) {
+        skipped = targets.length - i;
+        break;
+      }
+      const target = targets[i];
+      const navBefore = mainNavigations;
+      const requestsBefore = state.requests;
+      const started = await evaluateValue(cdp, pageCall(pageClickStart, i), 3000).catch(() => null);
+      if (!started || !started.ok) {
+        clicks.push({ selector: target.selector, text: target.text, error: 'element was gone before the click' });
+        continue;
+      }
+      await sleep(CLICK_WAIT_MS);
+      const ended = await evaluateValue(cdp, pageCall(pageClickEnd), 3000).catch(() => ({ lost: true }));
+      const requests = state.requests - requestsBefore;
+      const navigated = Boolean(ended.lost || ended.href_changed || mainNavigations > navBefore);
+      const domChanged = !ended.lost && ended.mutations > 0;
+      const entry = {
+        selector: target.selector,
+        text: target.text,
+        dom_changed: domChanged,
+        navigated,
+        requests,
+        dead: !domChanged && !navigated && requests === 0,
+        fake_success: domChanged && requests === 0 && /sent|saved|success|thank you|done/i.test(ended.added || ''),
+      };
+      clicks.push(entry);
+      if (navigated && i < targets.length - 1) {
+        await loadPage(cdp, url, Math.max(1000, remaining()));
+        state.lastActivity = Date.now();
+        await networkQuiet(state, Math.min(2000, Math.max(0, remaining())));
+        const again = await evaluateValue(cdp, pageCall(pageClickCollect, cssPath, MAX_CLICKS), Math.max(1000, remaining())).catch(() => null);
+        if (!Array.isArray(again)) {
+          skipped = targets.length - i - 1;
+          break;
+        }
+        targets = again;
+      }
+    }
+  } finally {
+    for (const off of offs) off();
+  }
+  return { clicks, skipped };
+}
+
+async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
+  const start = Date.now();
+  const remaining = () => opts.timeout - (Date.now() - start);
+  const timeoutMessage = () => `capture timed out after ${opts.timeout} ms. Some desktop browser builds stall in headless mode; try --browser with another Chromium-based binary, raise --timeout, or lower --wait.`;
+  const check = () => {
+    if (remaining() <= 0) throw new Error(timeoutMessage());
+  };
+  const state = { pending: new Set(), lastActivity: Date.now(), requests: 0 };
+  const consoleErrors = [];
+  const noteError = (text) => {
+    const line = String(text || '').split('\n')[0].trim().slice(0, 300);
+    if (line && consoleErrors.length < MAX_CONSOLE_ERRORS && !consoleErrors.includes(line)) consoleErrors.push(line);
+  };
+  const offs = [
+    cdp.on('Network.requestWillBeSent', (params) => {
+      if (params.requestId) state.pending.add(params.requestId);
+      state.requests += 1;
+      state.lastActivity = Date.now();
+    }),
+    cdp.on('Runtime.consoleAPICalled', (params) => {
+      if (params.type !== 'error' && params.type !== 'assert') return;
+      noteError((params.args ?? []).map((arg) => (arg.value !== undefined ? String(arg.value) : arg.description ?? '')).join(' '));
+    }),
+    cdp.on('Runtime.exceptionThrown', (params) => {
+      const details = params.exceptionDetails ?? {};
+      noteError(`Uncaught ${details.exception?.description ?? details.text ?? 'exception'}`);
+    }),
+    cdp.on('Log.entryAdded', (params) => {
+      const entry = params.entry ?? {};
+      if (entry.level === 'error') noteError(`${entry.text ?? ''}${entry.url ? ` (${entry.url})` : ''}`);
+    }),
+    cdp.on('Network.loadingFinished', (params) => {
+      if (params.requestId) state.pending.delete(params.requestId);
+      state.lastActivity = Date.now();
+    }),
+    cdp.on('Network.loadingFailed', (params) => {
+      if (params.requestId) state.pending.delete(params.requestId);
+      state.lastActivity = Date.now();
+    }),
+  ];
+  try {
+    await cdp.send('Emulation.setDeviceMetricsOverride', {
+      width: view.width,
+      height: view.height,
+      deviceScaleFactor: 1,
+      mobile: false,
+    });
+    await cdp.send('Emulation.setUserAgentOverride', { userAgent: view.mobile ? MOBILE_UA : desktopUa });
+    const features = [];
+    if (opts.theme) features.push({ name: 'prefers-color-scheme', value: opts.theme });
+    if (opts.reducedMotion) features.push({ name: 'prefers-reduced-motion', value: 'reduce' });
+    if (features.length) await cdp.send('Emulation.setEmulatedMedia', { features });
+    check();
+    consoleErrors.length = 0;
+    const loaded = cdp.once('Page.loadEventFired', Math.max(1, remaining()));
+    const navigation = await cdp.send('Page.navigate', { url });
+    if (navigation.errorText) throw new Error(`could not load ${url}: ${navigation.errorText}`);
+    try {
+      await loaded;
+    } catch {
+      throw new Error(`page load did not finish within ${opts.timeout} ms. Raise --timeout or check the URL.`);
+    }
+    state.lastActivity = Date.now();
+    await networkQuiet(state, Math.min(NETWORK_IDLE_MS, Math.max(0, remaining())));
+    check();
+    await Promise.race([
+      cdp.send('Runtime.evaluate', {
+        expression: 'document.fonts && document.fonts.ready ? document.fonts.ready.then(() => true) : true',
+        awaitPromise: true,
+        returnByValue: true,
+      }).catch(() => null),
+      sleep(Math.min(FONT_WAIT_MS, Math.max(0, remaining()))),
+    ]);
+    if (opts.waitFor) {
+      const waitForMessage = `--wait-for "${opts.waitFor}" did not match within ${opts.timeout} ms. Check the selector or raise --timeout.`;
+      for (;;) {
+        if (remaining() <= 0) throw new Error(waitForMessage);
+        const found = await cdp.send('Runtime.evaluate', {
+          expression: `Boolean(document.querySelector(${JSON.stringify(opts.waitFor)}))`,
+          returnByValue: true,
+        });
+        if (found.exceptionDetails) throw new Error(`--wait-for "${opts.waitFor}" is not a valid CSS selector.`);
+        if (found.result?.value === true) break;
+        await sleep(100);
+      }
+    }
+    if (opts.full) {
+      await scrollThroughPage(cdp, view.height, remaining, check);
+      state.lastActivity = Date.now();
+      await networkQuiet(state, Math.min(FOLLOW_IDLE_MS, Math.max(0, remaining())));
+    }
+    check();
+    if (opts.wait > remaining()) throw new Error(timeoutMessage());
+    await sleep(opts.wait);
+    check();
+    let clip = null;
+    let pageHeight = null;
+    let truncated = false;
+    if (opts.full) {
+      const metrics = await cdp.send('Page.getLayoutMetrics');
+      const size = metrics.cssContentSize ?? metrics.contentSize ?? {};
+      const pageWidth = Math.max(view.width, Math.ceil(Number(size.width) || view.width));
+      pageHeight = Math.max(view.height, Math.ceil(Number(size.height) || view.height));
+      const width = Math.min(pageWidth, MAX_EDGE);
+      const height = Math.min(pageHeight, MAX_FULL_HEIGHT);
+      truncated = pageWidth > width || pageHeight > height;
+      clip = { x: 0, y: 0, width, height, scale: 1 };
+    }
+    const params = { format: 'png', fromSurface: true };
+    if (clip) {
+      params.captureBeyondViewport = true;
+      params.clip = clip;
+    }
+    const probe = await cdp.send('Runtime.evaluate', {
+      expression: 'document.documentElement ? document.documentElement.scrollWidth - window.innerWidth : 0',
+      returnByValue: true,
+    }).catch(() => null);
+    const overflowPx = Number(probe?.result?.value) || 0;
+    const shot = await cdp.send('Page.captureScreenshot', params);
+    const buf = Buffer.from(shot.data, 'base64');
+    const size = pngSize(buf);
+    const suffix = [opts.theme, opts.reducedMotion ? 'reduced' : null].filter(Boolean).join('-');
+    const file = uniqueFile(dir, `${urlSlug(url)}-${view.name}${suffix ? `-${suffix}` : ''}-${size.width}x${size.height}-${stamp(now)}`);
+    writeFileSync(file, buf);
+    const result = {
+      name: view.name,
+      width: size.width,
+      height: size.height,
+      file,
+      bytes: buf.length,
+      full_page: Boolean(opts.full),
+      overflow_x: overflowPx > 0,
+    };
+    if (overflowPx > 0) result.overflow_px = overflowPx;
+    if (clip) {
+      result.page_height = pageHeight;
+      result.truncated = truncated;
+    }
+    if (opts.probe) {
+      let measured;
+      try {
+        measured = await evaluateValue(cdp, pageCall(pageProbe, cssPath), Math.max(PROBE_MIN_MS, remaining()));
+      } catch (error) {
+        measured = { error: error.message };
+      }
+      const { overflow_elements: overflowElements = [], ...rest } = measured ?? {};
+      result.probe = {
+        overflow_elements: overflowPx > 0 || overflowElements.length ? overflowElements : [],
+        console_errors: consoleErrors.slice(),
+        ...rest,
+      };
+    }
+    if (opts.facts) {
+      try {
+        result.facts = await evaluateValue(cdp, pageCall(pageFacts, cssPath), Math.max(PROBE_MIN_MS, remaining()));
+      } catch (error) {
+        result.facts = { error: error.message };
+      }
+    }
+    if (opts.clickLog) {
+      try {
+        const { clicks, skipped } = await runClickLog(cdp, url, state, remaining);
+        result.clicks = clicks;
+        if (skipped) result.clicks_skipped = skipped;
+      } catch (error) {
+        result.clicks = [];
+        result.clicks_error = error.message;
+      }
+    }
+    return result;
+  } finally {
+    for (const off of offs) off();
+  }
+}
+
+function captureCli(browser, view, url, opts, dir, now) {
+  const profile = mkdtempSync(join(tmpdir(), 'design-atlas-profile-'));
+  const host = urlSlug(url);
+  const file = uniqueFile(dir, `${host}-${view.name}-${view.width}x${view.height}-${stamp(now)}`);
+  const args = [
+    browser.mode === 'headless' ? '--headless' : '--headless=new',
+    '--disable-gpu',
+    '--hide-scrollbars',
+    '--no-first-run',
+    '--no-default-browser-check',
+    '--disable-extensions',
+    '--disable-sync',
+    '--disable-translate',
+    '--mute-audio',
+    `--user-data-dir=${profile}`,
+    `--window-size=${view.width},${view.height}`,
+    '--force-device-scale-factor=1',
+  ];
+  if (opts.wait > 0) args.push(`--virtual-time-budget=${opts.wait}`);
+  if (view.mobile) args.push(`--user-agent=${MOBILE_UA}`);
+  args.push(`--screenshot=${file}`, url);
+  try {
+    const res = spawnSync(browser.path, args, { encoding: 'utf8', timeout: opts.timeout, maxBuffer: 8 * 1024 * 1024 });
+    if (res.error) {
+      if (res.error.code === 'ETIMEDOUT') {
+        throw new Error(`capture timed out after ${opts.timeout} ms. Some desktop browser builds stall in headless mode; try --browser with another Chromium-based binary, or raise --timeout.`);
+      }
+      throw new Error(`could not start ${browser.path}: ${res.error.message}`);
+    }
+    if (!existsSync(file) || statSync(file).size === 0) {
+      const detail = (res.stderr ?? '').split('\n').map((line) => line.trim()).filter(Boolean).slice(-2).join(' | ');
+      throw new Error(`no screenshot was written (exit ${res.status ?? `signal ${res.signal}`})${detail ? `: ${detail}` : ''}. Try --browser with another Chromium-based binary.`);
+    }
+    const buf = readFileSync(file);
+    let size;
+    try {
+      size = pngSize(buf);
+    } catch (error) {
+      rmSync(file, { force: true });
+      throw error;
+    }
+    return { name: view.name, width: size.width, height: size.height, file, bytes: buf.length, full_page: false };
+  } finally {
+    try {
+      rmSync(profile, { recursive: true, force: true });
+    } catch {}
+  }
+}
+
+const opts = parseArgs(process.argv.slice(2));
+if (opts.help) {
+  process.stdout.write(`${HELP}\n`);
+  process.exit(0);
+}
+const url = checkUrl(opts.url, opts.local);
+if (opts.clickLog && new URL(url).protocol !== 'file:' && !isLoopbackHost(new URL(url).hostname)) {
+  die(2, '--click-log only runs on your own preview: localhost, 127.0.0.1, ::1 or a file. It refuses public websites.');
+}
+const views = opts.widths
+  ? opts.widths.map((width) => ({
+      name: `w${width}`,
+      width,
+      height: opts.height ?? (width <= NARROW_MAX ? MOBILE_HEIGHT : DEFAULT_HEIGHT),
+      mobile: width <= NARROW_MAX,
+    }))
+  : opts.both
+  ? [
+      { name: 'desktop', width: DEFAULT_WIDTH, height: DEFAULT_HEIGHT, mobile: false },
+      { name: 'mobile', width: MOBILE_WIDTH, height: MOBILE_HEIGHT, mobile: true },
+    ]
+  : [
+      opts.mobile
+        ? { name: 'mobile', width: opts.width ?? MOBILE_WIDTH, height: opts.height ?? MOBILE_HEIGHT, mobile: true }
+        : { name: 'desktop', width: opts.width ?? DEFAULT_WIDTH, height: opts.height ?? DEFAULT_HEIGHT, mobile: false },
+    ];
+const directory = opts.out ? resolve(opts.out) : join(tmpdir(), 'design-atlas-shots');
+try {
+  mkdirSync(directory, { recursive: true });
+  if (!statSync(directory).isDirectory()) die(2, `${directory} is not a directory.`);
+} catch (error) {
+  if (error.code === 'EEXIST') die(2, `${directory} exists and is not a directory.`);
+  die(2, `could not create ${directory}: ${error.message}`);
+}
+const browser = findBrowser(opts);
+const now = new Date();
+const hasCdp = typeof WebSocket === 'function';
+if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion || opts.probe || opts.facts || opts.clickLog)) {
+  const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : opts.reducedMotion ? '--reduced-motion' : opts.probe ? '--probe' : opts.facts ? '--facts' : '--click-log';
+  die(4, `${flag} needs Node.js 22 or newer, which provides the built-in WebSocket client. Update Node or capture without ${flag}.`);
+}
+let launched = null;
+let failure = null;
+const screenshots = [];
+try {
+  if (hasCdp) {
+    const startBudget = Math.min(DEVTOOLS_START_MS, opts.timeout);
+    launched = await launchBrowser(browser, startBudget);
+    const pageWsUrl = await pageSocketUrl(launched.wsUrl, startBudget);
+    const socket = new WebSocket(pageWsUrl);
+    await new Promise((resolve, reject) => {
+      const timer = setTimeout(() => reject(new Error('the browser debugging connection timed out')), startBudget);
+      socket.addEventListener('open', () => {
+        clearTimeout(timer);
+        resolve();
+      }, { once: true });
+      socket.addEventListener('error', () => {
+        clearTimeout(timer);
+        reject(new Error('could not connect to the browser debugging socket'));
+      }, { once: true });
+    });
+    const cdp = new Cdp(socket);
+    await cdp.send('Page.enable');
+    await cdp.send('Network.enable');
+    await cdp.send('Runtime.enable');
+    if (opts.probe) await cdp.send('Log.enable').catch(() => {});
+    const uaResult = await cdp.send('Runtime.evaluate', { expression: 'navigator.userAgent', returnByValue: true });
+    const desktopUa = String(uaResult.result?.value ?? '');
+    for (const view of views) {
+      screenshots.push(await captureCdp(cdp, desktopUa, view, url, opts, directory, now));
+    }
+    cdp.close();
+  } else {
+    for (const view of views) {
+      screenshots.push(captureCli(browser, view, url, opts, directory, now));
+    }
+  }
+} catch (error) {
+  failure = error;
+} finally {
+  if (launched) await stopBrowser(launched);
+}
+if (failure) die(4, failure.message);
+process.stdout.write(`${JSON.stringify({
+  ok: true,
+  url,
+  captured_at: now.toISOString(),
+  directory,
+  wait_ms: opts.wait,
+  full_page: Boolean(opts.full),
+  wait_for: opts.waitFor,
+  browser: browser.path,
+  browser_mode: browser.mode,
+  theme: opts.theme,
+  reduced_motion: opts.reducedMotion,
+  screenshots,
+}, null, 2)}\n`);
