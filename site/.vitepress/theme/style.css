@@ -751,8 +751,22 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 }
 
 .vp-doc .atlas-section a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
   font-weight: var(--weight-strong);
   text-decoration: none;
+}
+
+/* The theme switch keeps its drawn size; the hit area grows to 44 px around it. */
+.VPSwitchAppearance {
+  position: relative;
+}
+
+.VPSwitchAppearance::after {
+  content: "";
+  position: absolute;
+  inset: -0.6875rem -0.125rem;
 }
 
 .atlas-footer {
