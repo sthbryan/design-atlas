@@ -2,6 +2,12 @@
 
 The brief is the deliverable: what the user builds from. Keep it under about 50 lines.
 
+## Contents
+
+- [Template](#template)
+- [Worked example, inspiration](#worked-example-inspiration)
+- [Worked example, copying](#worked-example-copying)
+
 ## Template
 
 ```markdown
