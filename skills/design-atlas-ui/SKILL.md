@@ -1,6 +1,6 @@
 ---
 name: design-atlas-ui
-description: Builds or reviews UI from an Atlas brief, applies the project's Atlas DESIGN.md and validates its strict fifteen-section format. Use for Atlas-specific token and rendered UI checks. For standalone design from mockups through implementation use design-atlas-studio. For research alone use design-atlas.
+description: Builds or reviews UI from an Atlas brief, applies the project's Atlas DESIGN.md and validates its strict fifteen-section format. Use when the user brings an Atlas brief to build, or the project has or needs an Atlas DESIGN.md. Standalone design and critique go to design-atlas-studio, research to design-atlas, slop scoring to design-atlas-slop.
 license: MIT
 compatibility: Node.js 20 or newer for the validator; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:
@@ -11,7 +11,7 @@ metadata:
 
 This skill turns a UI request into a chosen direction, a DESIGN.md that records it, working code and a checked report. The Design Atlas supplies references. The project's DESIGN.md supplies every value.
 
-Use the values in DESIGN.md and [references/resolved-conflicts.md](references/resolved-conflicts.md) exactly. The accessibility floor, honest content and working controls always block. Taste never blocks. Keep the report short and honest.
+Use the values in DESIGN.md and [references/resolved-conflicts.md](references/resolved-conflicts.md) exactly. The accessibility floor, honest content and working controls always block. Taste never blocks.
 
 ## When sources disagree
 
@@ -57,7 +57,7 @@ Record these facts in a few lines before any design decision:
 - Supported viewports, themes and locales, and the command that runs a preview.
 - What a redesign must keep, from the Redesigns preserve list in [references/layout.md](references/layout.md).
 
-Use the project's styling system. Do not add a second component or animation library.
+Use the project's styling system. Build with the project's existing component and animation libraries.
 
 ### 2. Choose a direction from references
 
@@ -83,7 +83,7 @@ Show the decision before production edits. For an open brief, sketch two differe
 
 Write or update DESIGN.md before you build, using the short seven-section template in [references/design-md-lite.md](references/design-md-lite.md). Edit the existing file and keep one DESIGN.md per project. Put measured values in tokens. Put anything uncertain in prose and mark it `inferred`.
 
-Use the strict fifteen-section format in [references/design-md-format.md](references/design-md-format.md) and its validator only when the project needs an auditable system: a design system with several consumers, a site that many people edit, or the atlas's own site. Then run the validator in this skill's `scripts/` folder and fix every error until it exits 0.
+Use the strict fifteen-section format in [references/design-md-format.md](references/design-md-format.md) and its validator only when the project needs an auditable system: a design system with several consumers, a site that many people edit, or the atlas's own site. Then run `node scripts/validate-design-md.mjs <path>/DESIGN.md` from this skill folder, fix every error it prints and rerun until it exits 0.
 
 If the user left the direction to you and has not reviewed it, label the report `Direction not reviewed`.
 
@@ -140,7 +140,7 @@ A request to review, critique or check readiness edits nothing. Run steps 1, 6 a
 
 ## Before you finish: the ban list
 
-Search the changed files for each pattern. Each count should be zero unless the brief or DESIGN.md asked for it.
+Search the changed files for each pattern, or run design-atlas-studio's `scripts/check-ui.mjs` when it is installed. Done when every count is zero or the brief or DESIGN.md asked for the pattern.
 
 | Detect | Fix |
 |---|---|
