@@ -24,6 +24,8 @@ Run every command from this skill folder. The scripts need Node 22 or newer and 
 node scripts/slop.mjs https://example.com --out <dir> > scan.json
 ```
 
+After a fix, `--compare scan.json` on the new run reports the score change and which signals were fixed, added or remain.
+
 It captures desktop and phone, reads the rendered page (fonts by share of text, colours, gradients, radii, hero, card rows, icons, copy) and scores the signals in [signals.json](references/signals.json). Each hit carries evidence and a fix. `--md` prints a readable table. Treat this layer as cheap and coarse: it finds tells, it cannot see taste.
 
 ## 3. Layer two: blind jury
@@ -65,4 +67,4 @@ Fixing is a separate job. When the user wants it, hand the findings to the desig
 
 ## Keeping the catalogue current
 
-Tells go stale as tools change their defaults. The signals, lists and bands live in `references/signals.json` with a version date; change them there, never in this file, and keep each new signal mechanical, with evidence and a fix.
+Tells go stale as tools change their defaults. The signals, lists and bands live in `references/signals.json` with a version date; change them there, never in this file, and keep each new signal mechanical, with evidence and a fix. Re-run the method in [calibration](references/calibration.md) after a change: keep it only if it widens the gap between designed sites and builder output.

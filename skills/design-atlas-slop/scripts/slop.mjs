@@ -21,11 +21,14 @@ Options:
   --out DIR          keep the screenshots in DIR
   --md               print a Markdown report instead of JSON
   --from FILE        score a saved shot.mjs --facts JSON instead of opening a page
+  --compare FILE     compare with an earlier slop.mjs JSON of the same page and
+                     add a delta: score change, signals fixed, new and remaining
   --help             show this text
 
 Output JSON: url, score (0 to 100, higher is more generic), band, points,
 signals [{id, category, severity, title, evidence, fix}], categories,
-screenshots [{name, file}], summary.
+screenshots [{name, file}], summary. With --compare also delta
+{before, after, change, fixed, added, remaining}.
 
 Exit codes: 0 scored, 2 bad arguments, 3 to 4 capture failed (from shot.mjs).`;
 
@@ -35,13 +38,13 @@ function die(code, message) {
 }
 
 function parseArgs(argv) {
-  const opts = { url: null, local: false, wait: '2500', out: null, md: false, from: null, help: false };
+  const opts = { url: null, local: false, wait: '2500', out: null, md: false, from: null, compare: null, help: false };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--help') opts.help = true;
     else if (arg === '--local') opts.local = true;
     else if (arg === '--md') opts.md = true;
-    else if (arg === '--wait' || arg === '--out' || arg === '--from') {
+    else if (arg === '--wait' || arg === '--out' || arg === '--from' || arg === '--compare') {
       const value = argv[i + 1];
       if (value === undefined) die(2, `${arg} needs a value.`);
       opts[arg.slice(2)] = value;
@@ -64,10 +67,29 @@ function capture(opts) {
   return JSON.parse(res.stdout);
 }
 
+function oklabToRgb(L, a, b) {
+  const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3;
+  const m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3;
+  const k = (L - 0.0894841775 * a - 1.291485548 * b) ** 3;
+  const lin = [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * k, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * k, -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * k];
+  return lin.map((v) => {
+    const c = v <= 0.0031308 ? 12.92 * v : 1.055 * Math.max(v, 0) ** (1 / 2.4) - 0.055;
+    return Math.round(Math.min(1, Math.max(0, c)) * 255);
+  });
+}
+
 function rgb(value) {
-  const m = /rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)/.exec(value || '');
+  const text = String(value || '');
+  const m = /rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)/.exec(text);
   if (m) return [Number(m[1]), Number(m[2]), Number(m[3])];
-  const h = /^#?([0-9a-f]{6})$/i.exec(value || '');
+  const lab = /oklab\(\s*([\d.]+)(%?)\s+(-?[\d.]+)\s+(-?[\d.]+)/.exec(text);
+  if (lab) return oklabToRgb(Number(lab[1]) / (lab[2] ? 100 : 1), Number(lab[3]), Number(lab[4]));
+  const lch = /oklch\(\s*([\d.]+)(%?)\s+([\d.]+)\s+(-?[\d.]+)/.exec(text);
+  if (lch) {
+    const h = (Number(lch[4]) * Math.PI) / 180;
+    return oklabToRgb(Number(lch[1]) / (lch[2] ? 100 : 1), Number(lch[3]) * Math.cos(h), Number(lch[3]) * Math.sin(h));
+  }
+  const h = /^#?([0-9a-f]{6})$/i.exec(text);
   if (h) return [0, 2, 4].map((i) => parseInt(h[1].slice(i, i + 2), 16));
   return null;
 }
@@ -87,7 +109,7 @@ function hsl([r, g, b]) {
 }
 
 const near = (a, b) => a && b && Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) < 18;
-const coloursIn = (text) => (String(text).match(/rgba?\([^)]+\)|#[0-9a-f]{6}\b/gi) || []).map(rgb).filter(Boolean);
+const coloursIn = (text) => (String(text).match(/(?:rgba?|oklch|oklab)\([^)]+\)|#[0-9a-f]{6}\b/gi) || []).map(rgb).filter(Boolean);
 const lower = (list) => list.map((s) => String(s).toLowerCase());
 
 function count(texts, words) {
@@ -109,6 +131,14 @@ const DETECTORS = {
     return `${body.family} sets ${Math.round(body.share * 100)}% of the text and the headings use ${f.heading_fonts?.[0] || body.family}`;
   },
   'gradient-text': (f) => (f.gradient_text?.length ? `${f.gradient_text.length} element(s) with gradient text, e.g. ${f.gradient_text[0].selector}` : null),
+  'editorial-default-pairing': (f) => {
+    const fams = (f.fonts || []).map((x) => ({ fam: x.family.toLowerCase(), share: x.share }));
+    const display = (f.heading_fonts || []).map((x) => x.toLowerCase()).find((x) => LISTS.display_defaults.includes(x));
+    const body = fams.find((x) => x.share >= 0.4 && (LISTS.body_defaults.includes(x.fam) || LISTS.default_fonts.includes(x.fam)));
+    const mono = fams.find((x) => LISTS.mono_defaults.includes(x.fam) && x.share >= 0.03 && x.share <= 0.3);
+    if (!display || !body) return null;
+    return display + ' headings over ' + body.fam + (mono ? ' with ' + mono.fam + ' labels' : '');
+  },
   'violet-blue-gradient': (f) => {
     for (const g of [...(f.gradients || []), ...(f.gradient_text || [])]) {
       const hues = coloursIn(g.value).map(hsl).filter((c) => c.s > 0.35 && c.l > 0.2 && c.l < 0.85).map((c) => c.h);
@@ -130,9 +160,25 @@ const DETECTORS = {
     const neon = (f.text_colours || []).map(rgb).filter(Boolean).map(hsl).filter((c) => c.s > 0.6 && c.l > 0.45 && ((c.h >= 170 && c.h <= 200) || (c.h >= 70 && c.h <= 100)));
     return neon.length ? 'near-black page with cyan or lime text accents' : null;
   },
+  'warm-editorial-palette': (f) => {
+    const cols = [...(f.background_colours || []).map((b) => b.colour), ...(f.text_colours || [])].map(rgb).filter(Boolean).map(hsl);
+    const cream = cols.some((c) => c.h >= 25 && c.h <= 55 && c.s >= 0.15 && c.s <= 0.7 && c.l >= 0.8 && c.l <= 0.96);
+    const rust = cols.some((c) => c.h >= 8 && c.h <= 28 && c.s >= 0.45 && c.l >= 0.3 && c.l <= 0.55);
+    return cream && rust ? 'cream surfaces with a terracotta or rust accent' : null;
+  },
   'centred-hero-two-ctas': (f) => (f.hero?.centred && f.hero.cta_count >= 2 ? `centred h1 "${f.hero.h1.slice(0, 60)}" with ${f.hero.cta_count} buttons: ${f.hero.ctas.join(' / ')}` : null),
   'pill-above-h1': (f) => (f.hero?.pill_above ? `pill "${f.hero.pill_above}" above the h1` : null),
   'equal-icon-cards': (f) => (f.card_rows?.length ? `${f.card_rows.length} row(s) of equal icon cards, e.g. ${f.card_rows[0].titles.slice(0, 3).join(' / ')}` : null),
+  'stock-sections': (f) => {
+    const heads = (f.headings || []).map((h) => h.toLowerCase());
+    const buttons = lower(f.buttons || []);
+    const parts = [];
+    if (heads.some((h) => /\b(in|en) (three|four|five|3|4|5|tres|cuatro|cinco) (simple |easy |sencillos |simples )?(steps|pasos)\b|how it works|cómo funciona/.test(h))) parts.push('numbered steps');
+    const tiers = buttons.filter((b) => /^(choose|select|pick|get|elige|escoge)\b/.test(b));
+    if (tiers.length >= 3) parts.push(tiers.length + ' price tiers');
+    if (/ready to|¿listo|listo para/.test(heads.join(' '))) parts.push('a "ready to" closing banner');
+    return parts.length >= 2 ? parts.join(', ') : null;
+  },
   'rounded-everything': (f) => {
     const r = f.radii || {};
     const round = (r['12-19'] || 0) + (r['20+'] || 0) + (r.pill || 0);
@@ -145,8 +191,19 @@ const DETECTORS = {
     const per = (f.em_dashes / f.visible_chars) * 1000;
     return f.em_dashes >= 3 && per >= 0.5 ? `${f.em_dashes} em dashes in ${f.visible_chars} characters (${per.toFixed(1)} per 1000)` : null;
   },
+  'title-case-headings': (f) => {
+    const small = new Set(['a', 'an', 'the', 'and', 'or', 'but', 'of', 'to', 'in', 'on', 'for', 'with', 'at', 'by', 'from', 'as', 'is', 'vs']);
+    const tc = (f.headings || []).filter((h) => {
+      const words = h.replace(/[^\p{L}\s'-]/gu, ' ').split(/\s+/).filter((w) => w.length > 1);
+      const content = words.filter((w, i) => i > 0 && !small.has(w.toLowerCase()));
+      return content.length >= 3 && content.every((w) => /^\p{Lu}/u.test(w)) && !words.every((w) => w === w.toUpperCase());
+    });
+    return tc.length >= 3 ? tc.length + ' headings in Title Case, e.g. "' + tc[0].slice(0, 60) + '"' : null;
+  },
   buzzwords: (f) => {
     const hits = count([...(f.headings || []), ...(f.paragraphs || []), ...(f.buttons || [])], LISTS.buzzwords);
+    const formula = [...(f.headings || [])].find((h) => /\bwhere\b.{2,40}\bmeets\b|\bdonde\b.{2,40}\bse encuentra/i.test(h));
+    if (formula) hits.push({ word: '"where X meets Y"', text: formula });
     const words = [...new Set(hits.map((h) => h.word))];
     return words.length >= 2 ? `${words.length} generator words: ${words.slice(0, 6).join(', ')}` : null;
   },
@@ -229,6 +286,7 @@ function markdown(r) {
     lines.push('| Severity | Signal | Evidence | Fix |', '|---|---|---|---|');
     for (const s of r.signals) lines.push(`| ${s.severity} | ${s.title} | ${s.evidence.replace(/\|/g, '/')} | ${s.fix} |`);
   }
+  if (r.delta) lines.push('', `Before ${r.delta.before}, after ${r.delta.after} (${r.delta.change >= 0 ? '+' : ''}${r.delta.change}). Fixed: ${r.delta.fixed.join(', ') || 'none'}. New: ${r.delta.added.join(', ') || 'none'}.`);
   lines.push('', 'Screenshots:', ...r.screenshots.map((s) => `- ${s.name}: ${s.file}`));
   return `${lines.join('\n')}\n`;
 }
@@ -240,5 +298,19 @@ if (process.argv[1] && realpathSync(fileURLToPath(import.meta.url)) === realpath
     process.exit(0);
   }
   const result = scoreShots(capture(opts));
+  if (opts.compare) {
+    let before;
+    try { before = JSON.parse(readFileSync(opts.compare, 'utf8')); } catch (error) { die(2, `cannot read ${opts.compare}: ${error.message}`); }
+    const was = new Set((before.signals ?? []).map((s) => s.id));
+    const now = new Set(result.signals.map((s) => s.id));
+    result.delta = {
+      before: before.score,
+      after: result.score,
+      change: result.score - (before.score ?? 0),
+      fixed: [...was].filter((id) => !now.has(id)),
+      added: [...now].filter((id) => !was.has(id)),
+      remaining: [...now].filter((id) => was.has(id)),
+    };
+  }
   process.stdout.write(opts.md ? markdown(result) : `${JSON.stringify(result, null, 2)}\n`);
 }

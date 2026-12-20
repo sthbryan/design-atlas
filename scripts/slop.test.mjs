@@ -72,3 +72,29 @@ test('prefs saves a juror count under the config folder and rejects bad values',
   const r = JSON.parse(node('jury.mjs', ['prefs'], { XDG_CONFIG_HOME: home }).stdout);
   assert.equal(r.prefs.jurors, 3);
 });
+
+test('oklch colours from modern CSS are read, and Title Case headlines are caught', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'slop-oklch-'));
+  const file = join(dir, 'oklch.json');
+  writeFileSync(file, JSON.stringify({ url: 'https://example.test/', screenshots: [{ name: 'desktop', facts: {
+    visible_chars: 900, fonts: [{ family: 'Inter', share: 0.9 }], heading_fonts: ['Inter'], boxes: 0, text_colours: [], background_colours: [],
+    gradients: [{ selector: 'section', value: 'linear-gradient(90deg, oklch(0.606 0.25 292.7), oklch(0.623 0.214 259.8))', area: 500000 }],
+    headings: ['Where Creativity Meets Profitability With AI', 'AI-Powered Scheduling For Busy Teams', 'Automated Planning That Just Works'],
+  } }] }));
+  const r = JSON.parse(node('slop.mjs', ['--from', file]).stdout);
+  const ids = r.signals.map((s) => s.id);
+  assert.ok(ids.includes('violet-blue-gradient'), ids.join(','));
+  assert.ok(ids.includes('title-case-headings'), ids.join(','));
+  assert.ok(ids.includes('buzzwords'), ids.join(','));
+});
+
+test('--compare reports fixed, added and remaining signals', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'slop-cmp-'));
+  const before = join(dir, 'before.json');
+  writeFileSync(before, JSON.stringify({ score: 90, signals: [{ id: 'default-font' }, { id: 'neon-on-dark' }] }));
+  const r = JSON.parse(node('slop.mjs', ['--from', FIXTURE, '--compare', before]).stdout);
+  assert.equal(r.delta.before, 90);
+  assert.ok(r.delta.fixed.includes('neon-on-dark'));
+  assert.ok(r.delta.remaining.includes('default-font'));
+  assert.ok(r.delta.added.includes('violet-blue-gradient'));
+});

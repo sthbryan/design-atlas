@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20",
+  "version": "2026-12-21",
   "scale": {
     "points_to_score": "score = round(100 * (1 - exp(-points / 16)))",
     "bands": [
@@ -51,6 +51,13 @@
       "fix": "Use solid text in the brand colour; let one image or object carry the colour instead."
     },
     {
+      "id": "editorial-default-pairing",
+      "category": "typography",
+      "severity": 2,
+      "title": "The new stock pairing: a trendy display serif over a grotesk, often with mono labels",
+      "fix": "Choose type from the subject (signage, packaging, print you can point to) and justify each family; drop the mono unless it sets data."
+    },
+    {
       "id": "violet-blue-gradient",
       "category": "colour",
       "severity": 3,
@@ -72,9 +79,16 @@
       "fix": "Use tinted dark neutrals and one accent with a role; drop glows that do not carry state."
     },
     {
+      "id": "warm-editorial-palette",
+      "category": "colour",
+      "severity": 2,
+      "title": "Cream page with a terracotta or rust accent, the warm default",
+      "fix": "Take colour from the product or the place itself and test it on a real photo; keep cream only if it has a reason."
+    },
+    {
       "id": "centred-hero-two-ctas",
       "category": "layout",
-      "severity": 2,
+      "severity": 1,
       "title": "Centred hero with two equal calls to action",
       "fix": "Lead with the product or the one decision a visitor makes; keep one primary action and demote the rest."
     },
@@ -91,6 +105,13 @@
       "severity": 2,
       "title": "Row of equal cards with an icon, a title and a line",
       "fix": "Show the real thing (screens, numbers, examples) or vary the treatment by importance; cards only where an item acts as a unit."
+    },
+    {
+      "id": "stock-sections",
+      "category": "layout",
+      "severity": 1,
+      "title": "Template section run: numbered steps, three price tiers, a \"ready to\" banner",
+      "fix": "Cut or merge sections that only exist because templates have them; lead with what the visitor decides."
     },
     {
       "id": "rounded-everything",
@@ -119,6 +140,13 @@
       "severity": 2,
       "title": "Em dashes all over the copy",
       "fix": "Rewrite with commas, colons, parentheses or two sentences."
+    },
+    {
+      "id": "title-case-headings",
+      "category": "copy",
+      "severity": 1,
+      "title": "Headlines in Title Case Throughout",
+      "fix": "Use sentence case unless the brand has a reason; it reads as a person talking."
     },
     {
       "id": "buzzwords",
@@ -264,7 +292,12 @@
       "revoluciona",
       "el futuro de",
       "todo en uno",
-      "impulsa"
+      "impulsa",
+      "ai-powered",
+      "ai-driven",
+      "supercharged",
+      "streamline",
+      "turn ideas into"
     ],
     "generic_ctas": [
       "get started",
@@ -290,6 +323,49 @@
       "acme inc",
       "john doe",
       "jane doe"
+    ],
+    "display_defaults": [
+      "fraunces",
+      "instrument serif",
+      "playfair display",
+      "dm serif display",
+      "dm serif text",
+      "young serif",
+      "cormorant",
+      "cormorant garamond",
+      "newsreader",
+      "libre caslon text",
+      "gloock",
+      "bricolage grotesque",
+      "syne",
+      "clash display",
+      "cabinet grotesk",
+      "general sans",
+      "satoshi"
+    ],
+    "body_defaults": [
+      "schibsted grotesk",
+      "inter",
+      "inter tight",
+      "dm sans",
+      "manrope",
+      "geist",
+      "space grotesk",
+      "plus jakarta sans",
+      "work sans",
+      "ibm plex sans",
+      "outfit",
+      "figtree",
+      "onest"
+    ],
+    "mono_defaults": [
+      "dm mono",
+      "jetbrains mono",
+      "ibm plex mono",
+      "space mono",
+      "geist mono",
+      "fira code",
+      "roboto mono"
     ]
   }
 }

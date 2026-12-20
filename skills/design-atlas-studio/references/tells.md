@@ -27,6 +27,9 @@ This table is the single list of tells. The other references point here.
 | Fake logos, "Trusted by 10,000+", "4.9 stars", invented testimonials, names, avatars | Real content with a source, or a labelled placeholder | `unsourced-proof` | never |
 | Lorem ipsum, "John Doe" and other stock placeholder copy | Real content, or a placeholder that says it is one | `placeholder-copy` | never |
 | The same fact repeated in four or more sections of one page | Say it once where it decides something; cut the echoes | judgement | with reason |
+| Every section opens with the same header: big heading on one side, a short grey paragraph on the other | Let each section's content set its opening; vary scale and placement by importance | render | with reason |
+| The template run in template order: hero, logo strip or ticker, numbered steps, three cards, three price tiers, testimonials, FAQ, closing banner | Only the sections this visitor needs, in the order they decide; merge or cut the rest | judgement | with reason |
+| A product or place page with no picture of the real product, people or place; diagrams and illustration standing in for it | Real photographs, or a labelled slot for them, where seeing the thing decides the purchase | judgement | with reason |
 | Browser bars, terminal frames or phone bezels drawn in markup | A real screenshot from the product, or nothing | judgement | with reason |
 | Fonts picked by category reflex | Values chosen from the dials and subject world | judgement | with reason |
 | Colour literals or font families that DESIGN.md does not declare | A role token, or add the value to the system on purpose | `off-system-colour`, `off-system-font` | with reason |
