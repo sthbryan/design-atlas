@@ -2,6 +2,7 @@
 name: design-atlas
 description: Finds real designs and exported DESIGN.md styles in the Design Atlas, studies three to five of them and turns them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use. Return the research to the active builder, design-atlas-studio or design-atlas-ui.
 license: MIT
+compatibility: Node.js 20 or newer for the query scripts; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:
   version: "3.5.0"
 ---

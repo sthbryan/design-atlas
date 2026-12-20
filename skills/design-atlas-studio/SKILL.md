@@ -2,6 +2,7 @@
 name: design-atlas-studio
 description: Brainstorms, mocks up, designs, implements and critiques web or product UI. Use for generic-looking screens, redesigns, flows, palettes, DESIGN.md, accessibility and web performance reviews. Works independently. Optional design-atlas research and existing design-atlas-ui records are supported.
 license: MIT
+compatibility: Node.js 20 or newer for the scripts; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:
   version: "3.5.0"
 ---
