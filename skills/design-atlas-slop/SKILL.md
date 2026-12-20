@@ -2,6 +2,7 @@
 name: design-atlas-slop
 description: Scores how generic, templated or AI-generated a web page looks, from 0 (hand-made) to 100 (pure slop), and says what to change first. Use when the user asks how sloppy, generic, vibe-coded or AI-looking a site or screen is, wants a slop score or ranking, or wants a blind second opinion on a page's taste before fixing it.
 license: MIT
+compatibility: Node.js 22 or newer and a local Chromium-based browser. Jurors need a host that can start fresh-context agents or sessions.
 metadata:
   version: "3.5.0"
 ---
