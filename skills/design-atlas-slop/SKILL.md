@@ -35,7 +35,7 @@ It captures desktop and phone, reads the rendered page (fonts by share of text, 
 node scripts/jury.mjs prepare scan.json --purpose "<purpose>" --out <packet>
 ```
 
-The packet holds the screenshots and `JUROR.md`, nothing else: no code, no scan results, no catalogue. That keeps jurors from being anchored on layer one or on the brand.
+The packet holds the screenshots and `JUROR.md` (a copy of [juror.md](references/juror.md) with the purpose filled in), nothing else: no code, no scan results, no catalogue. That keeps jurors from being anchored on layer one or on the brand.
 
 Check the saved preference with `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors to use and what their host can run, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'`. Default to three.
 
