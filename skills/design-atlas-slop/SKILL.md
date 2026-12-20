@@ -1,6 +1,6 @@
 ---
 name: design-atlas-slop
-description: Scores how generic, templated or AI-generated a web page looks, from 0 (hand-made) to 100 (pure slop), and says what to change first. Use when the user asks how sloppy, generic, vibe-coded or AI-looking a site or screen is, wants a slop score or ranking, or wants a blind second opinion on a page's taste before fixing it.
+description: Scores how generic, templated or AI-generated a web page looks, from 0 (hand-made) to 100 (pure slop), and says what to change first. Use when the user asks how generic or AI-looking a page is, wants a slop score, or wants a blind multi-juror opinion on its taste. Fixing goes to design-atlas-studio.
 license: MIT
 compatibility: Node.js 22 or newer and a local Chromium-based browser. Jurors need a host that can start fresh-context agents or sessions.
 metadata:
@@ -22,22 +22,22 @@ Run every command from this skill folder. The scripts need Node 22 or newer and 
 ## 2. Layer one: mechanical scan
 
 ```sh
-node scripts/slop.mjs https://example.com --out <dir> > scan.json
+node scripts/slop.mjs <url> --out <dir> > <dir>/scan.json
 ```
 
-After a fix, `--compare scan.json` on the new run reports the score change and which signals were fixed, added or remain.
+Add `--local` for localhost or file previews.
 
 It captures desktop and phone, reads the rendered page (fonts by share of text, colours, gradients, radii, hero, card rows, icons, copy) and scores the signals in [signals.json](references/signals.json). Each hit carries evidence and a fix. `--md` prints a readable table. Treat this layer as cheap and coarse: it finds tells, it cannot see taste.
 
 ## 3. Layer two: blind jury
 
 ```sh
-node scripts/jury.mjs prepare scan.json --purpose "<purpose>" --out <packet>
+node scripts/jury.mjs prepare <dir>/scan.json --purpose "<purpose>" --out <packet>
 ```
 
 The packet holds the screenshots and `JUROR.md` (a copy of [juror.md](references/juror.md) with the purpose filled in), nothing else: no code, no scan results, no catalogue. That keeps jurors from being anchored on layer one or on the brand.
 
-Check the saved preference with `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors to use and what their host can run, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'`. Default to three.
+Check the saved preference with `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors to use and which agents, models or sessions their host can start, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'`. Default to three.
 
 Run each juror with the least context the host allows:
 
@@ -50,21 +50,21 @@ If the host cannot start a fresh context at all, skip the jury and say the score
 ## 4. Combine and report
 
 ```sh
-node scripts/jury.mjs combine <packet> scan.json
+node scripts/jury.mjs combine <packet> <dir>/scan.json
 ```
 
-The final score is 40% mechanical and 60% the jury median. Report:
+It prints the combined result as JSON. Done when every juror's `verdict-<n>.json` exists, or the report says how many are missing. The final score is 40% mechanical and 60% the jury median. Report:
 
 1. **Score and band**, with the jury spread. Spread over 30 points means the jurors disagree: show both readings instead of averaging the argument away.
 2. **What reads as generic**, merging the mechanical evidence and the jurors' points that agree. Name the element and what you saw.
 3. **What to keep**, from the jurors' keep lists. Fixing slop must not remove the parts that already show taste.
 4. **Three fixes, most impact first.** Each names the element, the change and the signal it removes. Prefer changes of decision (a typeface from the subject, a hero that shows the product, one primary action) over surface polish.
 
-Mark anything not run as `Not verified`. Do not publish the score as a fact about the company; it describes one page at one date.
+Mark anything not run as `Not verified`. Present the score as describing one page at one date, never the company.
 
 ## 5. Fix, then measure again
 
-Fixing is a separate job. When the user wants it, hand the findings to the design skill in use (design-atlas-studio if installed), then run both layers again on the same URL and widths and report the before and after.
+Fixing is a separate job. When the user wants it, hand the findings to the design skill in use (design-atlas-studio if installed), then run both layers again on the same URL and widths: `node scripts/slop.mjs <url> --out <dir2> --compare <dir>/scan.json` prints the score change and which signals were fixed, added or remain. Done when the report shows both scores and the signals that changed.
 
 ## Keeping the catalogue current
 
