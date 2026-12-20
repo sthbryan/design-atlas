@@ -128,7 +128,6 @@ const label = ['Not covered', 'Helps', 'Leads'];
 }
 
 .skill-card--studio {
-  grid-column: 1 / -1;
   border-color: var(--color-text);
 }
 
@@ -187,19 +186,11 @@ const label = ['Not covered', 'Helps', 'Leads'];
   overflow-x: auto;
 }
 
-.skill-map .short {
+.skill-map .long {
   display: none;
 }
 
 @media (max-width: 40rem) {
-  .skill-map .long {
-    display: none;
-  }
-
-  .skill-map .short {
-    display: inline;
-  }
-
   .skill-map th,
   .skill-map td {
     padding: 0.5rem 0.375rem;
