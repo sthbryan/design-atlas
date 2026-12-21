@@ -292,19 +292,26 @@ export function styleCoverage(plan, corpus) {
   return { level: exact < MIN_STYLE_SITES ? 'limited' : 'ok', exact, styles };
 }
 
+const round2 = (n) => Math.round(n * 100) / 100;
+
 export function rank(sites, plan, corpus) {
   const idf = (term) => {
     const df = corpus.df.get(term) ?? 0;
     return Math.log(1 + (corpus.n - df + 0.5) / (df + 0.5));
   };
+  const queryTerms = new Set(plan.terms.keys());
+  const typoTerms = new Set(plan.corrected.map((c) => c.split('\u2192')[1]));
+  const viaOf = (term) => (typoTerms.has(term) ? 'typo' : queryTerms.has(term) ? 'query' : 'synonym');
   const out = [];
   for (const site of sites) {
     const doc = corpus.docs.get(site.slug);
     if (!doc) continue;
     let score = 0;
     const match = {};
+    const terms = [];
     for (const group of plan.groups) {
       let best = 0;
+      let winner = null;
       for (const [term, weight] of group) {
         let tf = 0;
         const fields = [];
@@ -315,19 +322,37 @@ export function rank(sites, plan, corpus) {
           fields.push(field);
         }
         if (!tf) continue;
-        best = Math.max(best, (weight * idf(term) * tf) / (K1 + tf));
+        const termScore = (weight * idf(term) * tf) / (K1 + tf);
         match[term] = fields;
+        terms.push({ term, via: viaOf(term), weight: round2(weight), fields, score: round2(termScore), counted: false });
+        if (termScore > best) {
+          best = termScore;
+          winner = terms.length - 1;
+        }
       }
+      if (winner !== null) terms[winner].counted = true;
       score += best;
     }
     if (score > 0) {
       const isStyleGallery = site.type === 'gallery' && site.topics?.includes('typography-and-styles');
+      const statusFactor = STATUS_FACTOR[site.status] ?? 1;
       const styleFactor = plan.visualStyle
         ? (isStyleGallery ? 1.6 : 1) * (site.topics?.includes('typography-and-styles') ? 1.6 : 1)
         : 1;
       const typeFactor = plan.typeIntents?.has(site.type) ? 1.6 : 1;
       const mcpFactor = plan.mcpIntent && site.agent?.includes('mcp') ? 1.6 : 1;
-      out.push({ site, score: score * (STATUS_FACTOR[site.status] ?? 1) * styleFactor * typeFactor * mcpFactor, match });
+      const boosts = {};
+      if (statusFactor !== 1) boosts.status = statusFactor;
+      if (plan.visualStyle && isStyleGallery) boosts.style_gallery = 1.6;
+      if (plan.visualStyle && site.topics?.includes('typography-and-styles')) boosts.style_topic = 1.6;
+      if (typeFactor !== 1) boosts.type = typeFactor;
+      if (mcpFactor !== 1) boosts.mcp = mcpFactor;
+      out.push({
+        site,
+        score: score * statusFactor * styleFactor * typeFactor * mcpFactor,
+        match,
+        explain: { base: round2(score), boosts, terms },
+      });
     }
   }
   const best = Math.max(0, ...out.map((r) => r.score));

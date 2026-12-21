@@ -327,6 +327,43 @@ test('page-section synonyms point at page-sections instead of removed hubs', () 
   }
 });
 
+test('--explain shows base score, terms, synonyms, auto filters and boosts', () => {
+  const plain = run('--search', 'free icons');
+  assert.equal(plain.code, 0);
+  for (const row of plain.out.sites) assert.equal(row.explain, undefined);
+
+  const free = run('--search', 'free icons', '--explain', '--limit', '5');
+  assert.equal(free.code, 0);
+  for (const row of free.out.sites) {
+    const { base, boosts, terms, auto_filters: auto } = row.explain;
+    assert.deepEqual(auto, ['--pricing free,freemium']);
+    assert.ok(terms.length > 0, row.slug);
+    assert.ok(terms.some((t) => t.counted), row.slug);
+    for (const t of terms) {
+      assert.ok(['query', 'synonym', 'typo'].includes(t.via), `${row.slug}: ${t.term} via ${t.via}`);
+      assert.ok(t.fields.length > 0, `${row.slug}: ${t.term} has no fields`);
+      assert.ok(t.weight > 0 && t.score > 0, `${row.slug}: ${JSON.stringify(t)}`);
+    }
+    assert.ok(terms.some((t) => t.via === 'query'), row.slug);
+    assert.ok(terms.some((t) => t.via === 'synonym'), row.slug);
+    const factor = Object.values(boosts).reduce((a, b) => a * b, 1);
+    assert.ok(Math.abs(base * factor - row.score) < 0.05, `${row.slug}: ${base} * ${factor} != ${row.score}`);
+    assert.equal(boosts.type, 1.6, row.slug);
+  }
+  const off = run('--search', 'free icons', '--explain', '--no-auto-filter', '--limit', '3');
+  assert.equal(off.code, 0);
+  for (const row of off.out.sites) assert.equal(row.explain.auto_filters, undefined);
+
+  const mcp = run('--search', 'design system mcp', '--explain', '--limit', '3');
+  assert.equal(mcp.code, 0);
+  for (const row of mcp.out.sites) assert.equal(row.explain.boosts.mcp, 1.6, row.slug);
+
+  const typo = run('--search', 'shdcn charts', '--explain', '--limit', '3');
+  assert.equal(typo.code, 0);
+  assert.ok(typo.out.sites[0].explain.terms.some((t) => t.term === 'shadcn' && t.via === 'typo'),
+    JSON.stringify(typo.out.sites[0].explain.terms));
+});
+
 test('the default limit still applies', () => {
   const { out, stderr } = run('--search', 'components');
   assert.equal(out.shown, 12);
