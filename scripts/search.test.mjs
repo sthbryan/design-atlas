@@ -223,6 +223,54 @@ test('licence and price words in a search apply their filter unless told not to'
   for (const row of explicit.out.sites) assert.equal(row.pricing, 'paid', row.slug);
 });
 
+test('frequent Spanish queries expand to atlas terms and are never corrected', () => {
+  const cases = [
+    ['fuentes', ['font', 'typefac']],
+    ['iconos', ['icon', 'svg']],
+    ['animaciones', ['animat', 'transition']],
+    ['cargadores', ['loader', 'load', 'spinner']],
+    ['bordes', ['border', 'radius', 'outlin']],
+    ['sombras', ['shadow', 'depth', 'elevat']],
+    ['botones', ['button']],
+    ['tarjetas', ['card']],
+    ['formularios', ['form', 'input', 'field', 'validat']],
+    ['graficos', ['chart', 'data', 'viz', 'graph']],
+    ['maquetas', ['mockup', 'templat']],
+    ['revistas', ['magazin', 'editorial', 'print']],
+    ['pegatinas', ['sticker', 'icon']],
+    ['presentaciones', ['presentat', 'slid', 'deck']],
+    ['correo', ['email', 'newsletter', 'mail']],
+    ['musica', ['music', 'sound', 'audio']],
+    ['paletas', ['palett', 'color']],
+    ['degradados', ['gradient', 'background', 'color']],
+    ['accesibilidad', ['accessibility', 'a11y', 'wcag', 'aria']],
+    ['navegacion', ['navigat', 'menu', 'nav']],
+    ['pie de pagina', ['footer', 'navigat']],
+    ['modo oscuro', ['them', 'dark', 'mode']],
+    ['colores de marca', ['palett', 'logo', 'identity']],
+    ['iconos animados', ['icon', 'svg', 'animat']],
+    ['codigo abierto', ['ship']],
+    ['inicio de sesion', ['login', 'auth', 'session', 'form']],
+    ['sistema de diseno', ['system', 'graphic', 'token', 'guidelin']],
+    ['galeria de inspiracion', ['showcas']],
+    ['tarjetas de precios', ['card', 'pric', 'plan', 'tier']],
+    ['pagina de inicio', ['hero', 'homepag']],
+  ];
+  for (const [query, terms] of cases) {
+    const { code, out } = run('--search', query);
+    assert.equal(code, 0, query);
+    assert.deepEqual(out.search.corrected, [], `${query}: ${out.search.corrected.join(', ')}`);
+    assert.deepEqual(out.search.unmatched, [], `${query}: ${out.search.unmatched.join(', ')}`);
+    for (const term of terms) assert.ok(out.search.expanded.includes(term), `${query}: expected ${term} in expanded: ${out.search.expanded.join(', ')}`);
+  }
+  for (const [query, corrected] of [['diseño minimalista', 'minimal'], ['estilo brutalista', 'brutalism'], ['paginas web', null]]) {
+    const { code, out } = run('--search', query);
+    assert.equal(code, 0, query);
+    assert.deepEqual(out.search.corrected, [], query);
+    if (corrected) assert.ok(out.search.expanded.includes(corrected), `${query}: ${out.search.expanded.join(', ')}`);
+  }
+});
+
 test('the default limit still applies', () => {
   const { out, stderr } = run('--search', 'components');
   assert.equal(out.shown, 12);
