@@ -308,6 +308,21 @@ body {
   max-width: var(--measure);
 }
 
+.atlas-site .vp-doc p,
+.atlas-site .vp-doc li,
+.atlas-hub .vp-doc p,
+.atlas-hub .vp-doc li {
+  max-width: none;
+}
+
+:root .atlas-hub .VPDoc:not(.has-aside) .content-container {
+  max-width: 56rem;
+}
+
+:root .atlas-site .VPDoc .aside-curtain {
+  display: none;
+}
+
 .vp-doc h1,
 .vp-doc h2,
 .vp-doc h3 {
