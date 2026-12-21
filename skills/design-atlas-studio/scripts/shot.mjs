@@ -49,7 +49,8 @@ Defaults to one desktop capture at ${DEFAULT_WIDTH}x${DEFAULT_HEIGHT}, saved in 
 under design-atlas-shots/. Only public http and https URLs are accepted;
 localhost, private networks and single-label hosts are refused unless --local
 is given, which also allows loopback (localhost, 127.0.0.1, ::1) and file://
-URLs. Private network addresses stay blocked.
+URLs. Private network addresses stay blocked, also when a redirect, a frame or
+a public name leads to one. JavaScript dialogs are dismissed.
 
 After the load event, the script waits for network requests to go quiet (up to
 ${NETWORK_IDLE_MS} ms), then for web fonts, then for --wait-for when given, and
@@ -76,7 +77,9 @@ Options:
   --wait MS            settle time in real milliseconds after load (default ${DEFAULT_WAIT}, ${MIN_WAIT}-${MAX_WAIT})
   --wait-for SELECTOR  wait until a CSS selector matches in the page before the
                        settle time; useful for apps that render after load
-  --timeout MS         maximum time per capture (default ${DEFAULT_TIMEOUT}, ${MIN_TIMEOUT}-${MAX_TIMEOUT})
+  --timeout MS         hard limit per capture, measurements included; a page that
+                       hangs ends with an error, or with an error in the
+                       measurement that was cut short (default ${DEFAULT_TIMEOUT}, ${MIN_TIMEOUT}-${MAX_TIMEOUT})
   --probe              measure the rendered page after it settles and add a probe
                        object to each screenshot: elements wider than the
                        viewport, console errors, broken images, text under
@@ -84,8 +87,9 @@ Options:
                        levels, click targets under 24x24 px, text covered by
                        other elements, and text contrast
   --facts              record design facts from the rendered page and add a facts
-                       object to each screenshot: fonts by share of text, text and
-                       background colours, gradients, gradient text, corner radii,
+                       object to each screenshot: fonts by share of text, the page
+                       background, text and background colours (all as sRGB hex,
+                       alpha blended with what is behind), gradients, gradient text, corner radii,
                        shadows, blur, transitions, the hero (h1, alignment, calls
                        to action, pill above), rows of equal icon cards, emoji
                        icons, icon sets, generator leftovers, metadata, dead links, proof
@@ -304,6 +308,15 @@ function isPublicHost(hostname) {
   return parts.length >= 2;
 }
 
+function isAllowedUrl(href, local) {
+  const url = new URL(href);
+  if (url.protocol === 'file:') return local;
+  if (url.protocol !== 'http:' && url.protocol !== 'https:') return true;
+  return (local && isLoopbackHost(url.hostname)) || isPublicHost(url.hostname);
+}
+
+const refusal = (href, ip) => `refusing ${new URL(href).host}${ip ? ` at ${ip}` : ''}: the page led to a private or local address. A local proxy or DNS filter can also cause this.`;
+
 function isLoopbackHost(hostname) {
   const host = hostname.replace(/^\[|\]$/g, '').toLowerCase().replace(/\.$/, '');
   return host === 'localhost' || host.endsWith('.localhost') || host === '::1' || /^127\.\d{1,3}\.\d{1,3}\.\d{1,3}$/.test(host);
@@ -501,8 +514,9 @@ function pngSize(buf) {
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 class Cdp {
-  constructor(socket) {
+  constructor(socket, deadline) {
     this.socket = socket;
+    this.deadline = deadline;
     this.nextId = 0;
     this.pending = new Map();
     this.listeners = new Map();
@@ -530,16 +544,27 @@ class Cdp {
     }
   }
 
-  send(method, params = {}) {
+  send(method, params = {}, budget = Infinity) {
+    const ms = Math.min(budget, this.deadline - Date.now());
+    const late = () => new Error(`${method} got no answer from the page before the time limit; it may be busy in a script. Raise --timeout or check the page.`);
+    if (ms <= 0) return Promise.reject(late());
     return new Promise((resolve, reject) => {
       const id = this.nextId + 1;
       this.nextId = id;
-      this.pending.set(id, { resolve, reject });
+      const timer = setTimeout(() => {
+        this.pending.delete(id);
+        reject(late());
+      }, ms);
+      const settle = (fn) => (value) => {
+        clearTimeout(timer);
+        fn(value);
+      };
+      this.pending.set(id, { resolve: settle(resolve), reject: settle(reject) });
       try {
         this.socket.send(JSON.stringify({ id, method, params }));
       } catch (error) {
         this.pending.delete(id);
-        reject(error);
+        settle(reject)(error);
       }
     });
   }
@@ -553,21 +578,6 @@ class Cdp {
     };
   }
 
-  once(method, timeout) {
-    return new Promise((resolve, reject) => {
-      let off = () => {};
-      const timer = setTimeout(() => {
-        off();
-        reject(new Error(`timed out waiting for ${method}`));
-      }, timeout);
-      off = this.on(method, (params) => {
-        clearTimeout(timer);
-        off();
-        resolve(params);
-      });
-    });
-  }
-
   close() {
     try {
       this.socket.close();
@@ -579,6 +589,8 @@ class Cdp {
     this.pending.clear();
   }
 }
+
+let running = null;
 
 function launchBrowser(browser, timeout) {
   return new Promise((resolve, reject) => {
@@ -598,7 +610,8 @@ function launchBrowser(browser, timeout) {
       `--window-size=${DEFAULT_WIDTH},${DEFAULT_HEIGHT}`,
       'about:blank',
     ];
-    const proc = spawn(browser.path, args, { stdio: ['ignore', 'ignore', 'pipe'] });
+    const proc = spawn(browser.path, args, { stdio: ['ignore', 'ignore', 'pipe'], detached: process.platform !== 'win32' });
+    running = { proc, profile };
     let err = '';
     let settled = false;
     let timer;
@@ -609,16 +622,13 @@ function launchBrowser(browser, timeout) {
       fn(value);
     };
     timer = setTimeout(() => {
-      try {
-        proc.kill();
-      } catch {}
       finish(reject, new Error(`browser did not open its debugging port within ${timeout} ms. Some desktop browser builds stall in headless mode; try --browser with another Chromium-based binary, or raise --timeout.`));
     }, timeout);
     proc.stderr.setEncoding('utf8');
     proc.stderr.on('data', (chunk) => {
       err += chunk;
       const match = err.match(/DevTools listening on (ws:\/\/\S+)/);
-      if (match) finish(resolve, { proc, profile, wsUrl: match[1] });
+      if (match) finish(resolve, match[1]);
     });
     proc.on('error', (error) => finish(reject, new Error(`could not start ${browser.path}: ${error.message}`)));
     proc.on('exit', (code, signal) => {
@@ -628,10 +638,33 @@ function launchBrowser(browser, timeout) {
   });
 }
 
-async function stopBrowser(launched) {
-  if (!launched) return;
-  const { proc, profile } = launched;
-  if (proc.exitCode === null && proc.signalCode === null) {
+function killBrowser(proc, signal) {
+  try {
+    if (process.platform === 'win32') proc.kill(signal);
+    else process.kill(-proc.pid, signal);
+  } catch {}
+}
+
+function removeProfile(profile) {
+  try {
+    rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
+  } catch {}
+}
+
+function stopOnSignal(signal, code) {
+  process.on(signal, () => {
+    if (running) {
+      killBrowser(running.proc, 'SIGKILL');
+      removeProfile(running.profile);
+    }
+    process.exit(code);
+  });
+}
+
+async function stopBrowser() {
+  if (!running) return;
+  const { proc, profile } = running;
+  if (proc.pid && proc.exitCode === null && proc.signalCode === null) {
     await new Promise((resolve) => {
       let done = false;
       const finish = () => {
@@ -641,22 +674,15 @@ async function stopBrowser(launched) {
         resolve();
       };
       const timer = setTimeout(() => {
-        try {
-          proc.kill('SIGKILL');
-        } catch {}
         finish();
       }, 2000);
       proc.once('exit', finish);
-      try {
-        proc.kill();
-      } catch {
-        finish();
-      }
+      killBrowser(proc, 'SIGTERM');
     });
   }
-  try {
-    rmSync(profile, { recursive: true, force: true });
-  } catch {}
+  if (proc.pid) killBrowser(proc, 'SIGKILL');
+  removeProfile(profile);
+  running = null;
 }
 
 async function pageSocketUrl(browserWsUrl, timeout) {
@@ -1382,13 +1408,7 @@ function pageClickEnd() {
 const pageCall = (fn, ...args) => `(${fn.toString()})(${args.map((arg) => (typeof arg === 'function' ? arg.toString() : JSON.stringify(arg))).join(', ')})`;
 
 async function evaluateValue(cdp, expression, budget) {
-  let timer;
-  const result = await Promise.race([
-    cdp.send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true }),
-    new Promise((resolve, reject) => {
-      timer = setTimeout(() => reject(new Error('page script timed out')), budget);
-    }),
-  ]).finally(() => clearTimeout(timer));
+  const result = await cdp.send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true }, budget);
   if (result.exceptionDetails) {
     const detail = result.exceptionDetails.exception?.description || result.exceptionDetails.text || 'error';
     throw new Error(`page script failed: ${String(detail).split('\n')[0]}`);
@@ -1396,22 +1416,27 @@ async function evaluateValue(cdp, expression, budget) {
   return result.result?.value;
 }
 
-async function loadPage(cdp, url, budget) {
+async function navigate(cdp, url) {
   let off = () => {};
   let timer;
   const loaded = new Promise((resolve, reject) => {
-    timer = setTimeout(() => reject(new Error(`page reload did not finish within ${budget} ms`)), Math.max(1, budget));
+    timer = setTimeout(() => reject(new Error(`page load did not finish in time for ${url}. Raise --timeout or check the URL.`)), Math.max(1, cdp.deadline - Date.now()));
     off = cdp.on('Page.loadEventFired', resolve);
   });
   loaded.catch(() => {});
   try {
     const navigation = await cdp.send('Page.navigate', { url });
     if (navigation.errorText) throw new Error(`could not load ${url}: ${navigation.errorText}`);
-    if (navigation.loaderId) await loaded;
+    await loaded;
   } finally {
     clearTimeout(timer);
     off();
   }
+}
+
+async function loadPage(cdp, url) {
+  await navigate(cdp, 'about:blank');
+  await navigate(cdp, url);
 }
 
 async function runClickLog(cdp, url, state, remaining) {
@@ -1426,9 +1451,6 @@ async function runClickLog(cdp, url, state, remaining) {
     }),
     cdp.on('Page.navigatedWithinDocument', () => {
       mainNavigations += 1;
-    }),
-    cdp.on('Page.javascriptDialogOpening', () => {
-      cdp.send('Page.handleJavaScriptDialog', { accept: false }).catch(() => {});
     }),
   ];
   try {
@@ -1461,7 +1483,7 @@ async function runClickLog(cdp, url, state, remaining) {
       };
       clicks.push(entry);
       if (navigated && i < targets.length - 1) {
-        await loadPage(cdp, url, Math.max(1000, remaining()));
+        await loadPage(cdp, url);
         state.lastActivity = Date.now();
         await networkQuiet(state, Math.min(2000, Math.max(0, remaining())));
         const again = await evaluateValue(cdp, pageCall(pageClickCollect, cssPath, MAX_CLICKS), Math.max(1000, remaining())).catch(() => null);
@@ -1707,14 +1729,16 @@ function pageMotion(cssPath, max, scrollMs, idleMs) {
   });
 }
 
-async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
+async function captureCdp(cdp, mainFrame, desktopUa, view, url, opts, dir, now) {
   const start = Date.now();
   const remaining = () => opts.timeout - (Date.now() - start);
+  cdp.deadline = start + opts.timeout;
   const timeoutMessage = () => `capture timed out after ${opts.timeout} ms. Some desktop browser builds stall in headless mode; try --browser with another Chromium-based binary, raise --timeout, or lower --wait.`;
   const check = () => {
+    if (state.refused) throw new Error(state.refused);
     if (remaining() <= 0) throw new Error(timeoutMessage());
   };
-  const state = { pending: new Set(), lastActivity: Date.now(), requests: 0 };
+  const state = { pending: new Set(), lastActivity: Date.now(), requests: 0, refused: null };
   const consoleErrors = [];
   const noteError = (text) => {
     const line = String(text || '').split('\n')[0].trim().slice(0, 300);
@@ -1725,6 +1749,20 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
       if (params.requestId) state.pending.add(params.requestId);
       state.requests += 1;
       state.lastActivity = Date.now();
+    }),
+    cdp.on('Fetch.requestPaused', ({ requestId, request, frameId }) => {
+      const allowed = isAllowedUrl(request.url, opts.local);
+      if (!allowed && frameId === mainFrame) state.refused = refusal(request.url);
+      cdp.send(allowed ? 'Fetch.continueRequest' : 'Fetch.failRequest', allowed ? { requestId } : { requestId, errorReason: 'BlockedByClient' }).catch(() => {});
+    }),
+    cdp.on('Network.responseReceived', ({ type, response }) => {
+      const ip = response?.remoteIPAddress;
+      if (type !== 'Document' || !ip || !/^https?:/.test(response.url) || /^198\.1[89]\./.test(ip)) return;
+      if (isPublicHost(ip) || (opts.local && isLoopbackHost(new URL(response.url).hostname) && isLoopbackHost(ip))) return;
+      state.refused = refusal(response.url, ip);
+    }),
+    cdp.on('Page.javascriptDialogOpening', ({ type }) => {
+      cdp.send('Page.handleJavaScriptDialog', { accept: type === 'beforeunload' }).catch(() => {});
     }),
     cdp.on('Runtime.consoleAPICalled', (params) => {
       if (params.type !== 'error' && params.type !== 'assert') return;
@@ -1760,15 +1798,15 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
     if (opts.reducedMotion) features.push({ name: 'prefers-reduced-motion', value: 'reduce' });
     if (features.length) await cdp.send('Emulation.setEmulatedMedia', { features });
     check();
+    await navigate(cdp, 'about:blank');
+    state.pending.clear();
     consoleErrors.length = 0;
-    const loaded = cdp.once('Page.loadEventFired', Math.max(1, remaining()));
-    const navigation = await cdp.send('Page.navigate', { url });
-    if (navigation.errorText) throw new Error(`could not load ${url}: ${navigation.errorText}`);
     try {
-      await loaded;
-    } catch {
-      throw new Error(`page load did not finish within ${opts.timeout} ms. Raise --timeout or check the URL.`);
+      await navigate(cdp, url);
+    } catch (error) {
+      throw state.refused ? new Error(state.refused) : error;
     }
+    check();
     state.lastActivity = Date.now();
     await networkQuiet(state, Math.min(NETWORK_IDLE_MS, Math.max(0, remaining())));
     check();
@@ -1826,6 +1864,7 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
     }).catch(() => null);
     const overflowPx = Number(probe?.result?.value) || 0;
     const shot = await cdp.send('Page.captureScreenshot', params);
+    check();
     const buf = Buffer.from(shot.data, 'base64');
     const size = pngSize(buf);
     const suffix = [opts.theme, opts.reducedMotion ? 'reduced' : null].filter(Boolean).join('-');
@@ -1983,14 +2022,15 @@ if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion ||
   const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : opts.reducedMotion ? '--reduced-motion' : opts.probe ? '--probe' : opts.facts ? '--facts' : opts.motion ? '--motion' : '--click-log';
   die(4, `${flag} needs Node.js 22 or newer, which provides the built-in WebSocket client. Update Node or capture without ${flag}.`);
 }
-let launched = null;
+stopOnSignal('SIGINT', 130);
+stopOnSignal('SIGTERM', 143);
 let failure = null;
 const screenshots = [];
 try {
   if (hasCdp) {
     const startBudget = Math.min(DEVTOOLS_START_MS, opts.timeout);
-    launched = await launchBrowser(browser, startBudget);
-    const pageWsUrl = await pageSocketUrl(launched.wsUrl, startBudget);
+    const wsUrl = await launchBrowser(browser, startBudget);
+    const pageWsUrl = await pageSocketUrl(wsUrl, startBudget);
     const socket = new WebSocket(pageWsUrl);
     await new Promise((resolve, reject) => {
       const timer = setTimeout(() => reject(new Error('the browser debugging connection timed out')), startBudget);
@@ -2003,15 +2043,17 @@ try {
         reject(new Error('could not connect to the browser debugging socket'));
       }, { once: true });
     });
-    const cdp = new Cdp(socket);
+    const cdp = new Cdp(socket, Date.now() + startBudget);
     await cdp.send('Page.enable');
     await cdp.send('Network.enable');
+    await cdp.send('Fetch.enable', { patterns: [{ urlPattern: '*', resourceType: 'Document' }] });
+    const { frameTree } = await cdp.send('Page.getFrameTree');
     await cdp.send('Runtime.enable');
     if (opts.probe) await cdp.send('Log.enable').catch(() => {});
     const uaResult = await cdp.send('Runtime.evaluate', { expression: 'navigator.userAgent', returnByValue: true });
     const desktopUa = String(uaResult.result?.value ?? '');
     for (const view of views) {
-      screenshots.push(await captureCdp(cdp, desktopUa, view, url, opts, directory, now));
+      screenshots.push(await captureCdp(cdp, frameTree.frame.id, desktopUa, view, url, opts, directory, now));
     }
     cdp.close();
   } else {
@@ -2022,7 +2064,7 @@ try {
 } catch (error) {
   failure = error;
 } finally {
-  if (launched) await stopBrowser(launched);
+  await stopBrowser();
 }
 if (failure) die(4, failure.message);
 process.stdout.write(`${JSON.stringify({
@@ -2038,4 +2080,4 @@ process.stdout.write(`${JSON.stringify({
   theme: opts.theme,
   reduced_motion: opts.reducedMotion,
   screenshots,
-}, null, 2)}\n`);
+}, null, 2)}\n`, () => process.exit(0));

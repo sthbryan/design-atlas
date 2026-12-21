@@ -1,7 +1,8 @@
-import { test } from 'node:test';
+import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { spawnSync } from 'node:child_process';
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { spawn, spawnSync } from 'node:child_process';
+import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -134,6 +135,106 @@ test('--probe measures text over gradients from pixels', { timeout: 120000 }, (t
   assert.ok(light.ratio < 4.5, JSON.stringify(light));
   assert.equal(dark.pass, true, JSON.stringify(dark));
   assert.ok(contrast.failures_count >= 1);
+});
+
+function start(args, tmp) {
+  const child = spawn(process.execPath, [OWNER, ...args], { env: { ...process.env, TMPDIR: tmp, TMP: tmp, TEMP: tmp } });
+  let stdout = '';
+  let stderr = '';
+  child.stdout.on('data', (d) => { stdout += d; });
+  child.stderr.on('data', (d) => { stderr += d; });
+  return { child, done: new Promise((resolve) => child.on('close', (status) => resolve({ status, stdout, stderr }))) };
+}
+
+function workspace(t) {
+  const dir = mkdtempSync(join(tmpdir(), 'design-atlas-shot-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 }));
+  const tmp = join(dir, 'tmp');
+  mkdirSync(tmp);
+  const profiles = () => readdirSync(tmp).filter((name) => name.startsWith('design-atlas-profile-'));
+  const launch = (html, ...args) => {
+    const file = join(dir, 'page.html');
+    writeFileSync(file, `<!doctype html><html lang="en"><meta charset="utf-8"><title>fixture</title>${html}`);
+    const at = args[0]?.startsWith('#') ? `file://${file}${args.shift()}` : file;
+    return start([at, '--local', '--wait', '100', '--timeout', '60000', '--out', join(dir, 'shots'), ...args], tmp);
+  };
+  const capture = async (html, ...args) => {
+    const res = await launch(html, ...args).done;
+    if (res.status === 3) return null;
+    assert.equal(res.status, 0, res.stderr);
+    return JSON.parse(res.stdout).screenshots;
+  };
+  return { dir, tmp, profiles, launch, capture };
+}
+
+describe('rendered measurements', { concurrency: 4 }, () => {
+test('a URL with a fragment is captured in every viewport', { timeout: 90000 }, async (t) => {
+  const shots = await workspace(t).capture('<h1 id="x">x</h1>', '#x', '--widths', '390,1280');
+  if (!shots) return t.skip('no Chromium-based browser detected');
+  assert.deepEqual(shots.map((shot) => shot.width), [390, 1280]);
+});
+
+test('a dialog does not block a capture and a busy page stops at --timeout', { timeout: 90000 }, async (t) => {
+  const { capture, launch, profiles } = workspace(t);
+  const shots = await capture("<h1>x</h1><script>addEventListener('load', () => setTimeout(() => alert(1), 50))</script>", '--facts');
+  if (!shots) return t.skip('no Chromium-based browser detected');
+  assert.deepEqual(shots[0].facts.h1, ['x']);
+  const begin = Date.now();
+  const res = await launch("<h1>x</h1><script>addEventListener('load', () => setTimeout(() => { while (true) {} }, 50))</script>", '--timeout', '6000').done;
+  assert.equal(res.status, 4);
+  assert.match(res.stderr, /--timeout/);
+  assert.ok(Date.now() - begin < 20000);
+  assert.deepEqual(profiles(), []);
+});
+});
+
+test('the script exits after its output although a browser helper keeps the pipe open', { timeout: 90000, skip: process.platform === 'win32' }, async (t) => {
+  const { dir, tmp, launch, profiles } = workspace(t);
+  const first = await launch('<h1>x</h1>').done;
+  if (first.status === 3) return t.skip('no Chromium-based browser detected');
+  const wrapper = join(dir, 'browser.sh');
+  writeFileSync(wrapper, `#!/bin/sh\n${JSON.stringify(process.execPath)} -e "require('child_process').spawn('sleep', ['60'], { detached: true, stdio: ['ignore', 'ignore', 'inherit'] }).unref()"\nexec ${JSON.stringify(JSON.parse(first.stdout).browser)} "$@"\n`, { mode: 0o755 });
+  const begin = Date.now();
+  const res = await launch('<h1>x</h1>', '--browser', wrapper).done;
+  assert.equal(res.status, 0, res.stderr);
+  assert.equal(JSON.parse(res.stdout).ok, true);
+  assert.ok(Date.now() - begin < 40000);
+  assert.deepEqual(profiles(), []);
+  assert.equal(spawnSync('pgrep', ['-f', tmp], { encoding: 'utf8' }).stdout, '');
+});
+
+for (const [signal, code] of [['SIGTERM', 143], ['SIGINT', 130]]) {
+  test(`${signal} stops the browser and removes its profile`, { timeout: 90000, skip: process.platform === 'win32' }, async (t) => {
+    const { launch, profiles, tmp } = workspace(t);
+    const { child, done } = launch('<h1>x</h1>', '--wait', '15000');
+    const ended = done.then((res) => res.status);
+    while (child.exitCode === null && !profiles().length) await new Promise((resolve) => setTimeout(resolve, 50));
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+    if (child.exitCode === 3) return t.skip('no Chromium-based browser detected');
+    child.kill(signal);
+    assert.equal(await ended, code);
+    await new Promise((resolve) => setTimeout(resolve, 500));
+    assert.deepEqual(profiles(), []);
+    assert.equal(spawnSync('pgrep', ['-f', tmp], { encoding: 'utf8' }).stdout, '');
+  });
+}
+
+test('a redirect to a private address is refused and a loopback server still works', { timeout: 90000 }, async (t) => {
+  const { dir, tmp } = workspace(t);
+  const server = createServer((req, res) => {
+    if (req.url === '/away') res.writeHead(302, { location: 'http://10.255.255.1/' });
+    res.end('<title>local</title><h1>local</h1>');
+  });
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  t.after(() => server.close());
+  const go = (path) => start([`http://localhost:${server.address().port}${path}`, '--local', '--facts', '--wait', '0', '--out', join(dir, 'shots')], tmp).done;
+  const fine = await go('/');
+  if (fine.status === 3) return t.skip('no Chromium-based browser detected');
+  assert.equal(fine.status, 0, fine.stderr);
+  assert.equal(JSON.parse(fine.stdout).screenshots[0].facts.title, 'local');
+  const away = await go('/away');
+  assert.equal(away.status, 4);
+  assert.match(away.stderr, /refusing 10\.255\.255\.1/);
 });
 
 const MOTION_FIXTURE = `<!doctype html>
