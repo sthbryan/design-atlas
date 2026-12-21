@@ -10,6 +10,7 @@ Direction is the set of choices that makes a screen belong to this product inste
 - [The direction record](#the-direction-record)
 - [Quiet chrome, one bright element](#quiet-chrome-one-bright-element)
 - [The anti-default check](#the-anti-default-check)
+- [Rules, not a house style](#rules-not-a-house-style)
 - [Surface defaults to beat](#surface-defaults-to-beat)
 - [Named styles and their stock versions](#named-styles-and-their-stock-versions)
 - [Studying references](#studying-references)
@@ -98,6 +99,24 @@ An agent with no context produces a predictable plan for every surface. This che
 5. State in one line what changed, then update the direction record for implementation work only.
 
 Matching one axis is normal. Matching two is acceptable when the product genuinely fits the convention and the other axes carry the identity.
+
+**Strip test.** A distinctive palette and typeface can hide a stock layout. Render the chosen version in greys and one system font (or sketch its boxes) and set it beside the default plan from step 1. If the two wireframes are the same, the structure is still the default, whatever the surface says.
+
+## Rules, not a house style
+
+Every number in these references (sizes, radii, durations, spacing steps) is a starting point for when the project has none. The project's DESIGN.md, its tokens, its brand and the references chosen for this brief come first. A 4px radius, a single serif or an all-mono page is fine when the brief or the references lead there; say why in the direction record.
+
+The tells are the same: a listed pattern is a problem when it arrives by reflex, not when someone chose it for this product. Ask of each choice "would I have made this for a different product?" If yes, it's a reflex. If the brief earns it, keep it and write the reason down.
+
+Anti-slop advice makes its own stock look. Once a ban list spreads, the replacement becomes the next default. Treat these as defaults as well, with the same anti-default check:
+
+- cream or bone ground, serif display, one italic or terracotta word in the headline
+- near-black with a single acid green, orange or vermilion accent
+- broadsheet layout with hairline rules, zero radius and mono labels everywhere
+- the fashionable replacement fonts of the moment (Fraunces, Instrument Serif, Space Grotesk, Geist) picked because they aren't Inter
+- the product's own tools worn as a costume: a terminal look for a developer product, a lab look for science
+
+Variety comes from the brief and the references, not from avoiding a list. If two projects in different sectors end up looking alike, the references weren't doing their job: go back and pick different ones.
 
 ## Surface defaults to beat
 
