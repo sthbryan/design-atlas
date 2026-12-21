@@ -100,7 +100,11 @@ export default defineConfig({
     if (reviewed instanceof Date) pageData.frontmatter.reviewed = reviewed.toISOString().slice(0, 10);
     const index = path === 'sites/index.md' || path === 'topics/index.md';
     if (path === 'site/home.md') pageData.frontmatter.pageClass = 'atlas-home';
-    else if (path.startsWith('sites/') && !index) pageData.frontmatter.pageClass = 'atlas-site';
+    else if (path.startsWith('sites/') && !index) {
+      pageData.frontmatter.pageClass = 'atlas-site';
+      pageData.frontmatter.aside = true;
+      pageData.frontmatter.outline = { level: 2, label: 'On this page' };
+    }
     else if (path.startsWith('topics/') || index) pageData.frontmatter.pageClass = 'atlas-hub';
   },
   themeConfig: {
