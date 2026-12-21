@@ -22,7 +22,7 @@ Looking for skills made by other people? See [recommended skills](recommended-sk
 
 ## The five skills
 
-Most people only need Studio. Studio decides what the design should be and builds it; UI does the building when that decision is already written down in a DESIGN.md. Add Research for examples from this atlas, Voice for the words, and Slop for an honest score of how generic the page looks.
+Most people only need Studio. Studio helps you choose a design and builds the version you pick. Use UI when you have an Atlas brief to build from or a project DESIGN.md to follow. Add Research for examples from this atlas, Voice for the words, and Slop for an honest score of how generic the page looks.
 
 <SkillMap />
 
