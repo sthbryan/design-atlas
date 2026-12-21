@@ -11,253 +11,253 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 
 ## Start here
 
-- [shadcn/ui](../sites/shadcn-ui.md) — `llms.txt` plus an MCP registry; the ecosystem's agent-integration standard.
-- [Kage](../sites/kage.md) — an MCP server that turns real interfaces into structured design briefs and prompts.
-- [DESIGN.md](../sites/designmd.md) — an MCP server and CLI for downloading whole design systems into a project.
-- [Laws of UX](../sites/laws-of-ux.md) — a model of a reference site agents can read: an `llms.txt` that says when to cite each law, and Markdown for every page through `Accept: text/markdown`.
-- [Craftwork](../sites/craftwork.md) — an asset store built for agents: OAuth MCP, a one-command setup wizard, a published `SKILL.md` and a `.well-known` API catalogue.
+- [shadcn/ui](../sites/shadcn-ui.md): `llms.txt` plus an MCP registry; the ecosystem's agent-integration standard.
+- [Kage](../sites/kage.md): an MCP server that turns real interfaces into structured design briefs and prompts.
+- [DESIGN.md](../sites/designmd.md): an MCP server and CLI for downloading whole design systems into a project.
+- [Laws of UX](../sites/laws-of-ux.md): a model of a reference site agents can read: an `llms.txt` that says when to cite each law, and Markdown for every page through `Accept: text/markdown`.
+- [Craftwork](../sites/craftwork.md): an asset store built for agents: OAuth MCP, a one-command setup wizard, a published `SKILL.md` and a `.well-known` API catalogue.
 
 ## All sources
 
 <!-- atlas:sources:start -->
-- [@web-kits/audio](../sites/web-kits-audio.md) — Declarative Web Audio synthesis with JSON sound patches, a CLI, llms.txt and a create-sound agent skill.
-- [21st.dev](../sites/21st-dev.md) — Community registry of 12,000+ React and Tailwind components, templates and themes, with many variants per pattern, CLI, MCP and llms.txt.
-- [3D Valley](../sites/3d-valley.md) — Free library of CC0 3D models, textures, HDRIs, skyboxes, sprites, animations, sounds and music, with MCP and REST API.
-- [60fps](../sites/60fps.md) — 2,000+ real iOS interaction recordings with storyboards, a glossary, llms.txt and a paid MCP that returns motion breakdowns.
-- [A1](../sites/a1-gallery.md) — A curated gallery of live websites, full pages and individual sections, with visual filters and measured design details.
-- [affectUI](../sites/affectui.md) — 307 agent-ready React UI items for AI products: 75 free MIT items, Pro one-time, with shadcn registry, MCP and llms.txt.
-- [Agent UI Atlas](../sites/agent-ui-atlas.md) — CC-BY catalogue of 734 UI design languages, 36 image-layer and 18 motion-layer styles with visual cues and agent resources.
-- [Agentation](../sites/agentation.md) — React toolbar that turns click-to-annotate feedback into selectors and file paths agents can act on over MCP.
-- [agentcn](../sites/agentcn.md) — Backend agent recipes in shadcn format (19 recipes × 4 frameworks), including one that extracts a DESIGN.md; no UI.
-- [AI Canvas](../sites/aicanvas.md) — Complete React design systems and 98 standalone components for AI coding agents, installed with one command.
-- [Amicro](../sites/amicro.md) — 170+ MIT React micro-interactions on a shadcn registry, with short stated easings, reduced-motion respected and an llms.txt.
-- [Anim8](../sites/anim8.md) — Browser editor that traces video into editable animated SVG and Lottie; MCP and CLI on Pro.
-- [Anima](../sites/anima.md) — UX design agent that turns Figma files, URLs or prompts into production-ready front-end code with brand context.
-- [Annnimate](../sites/annnimate.md) — 105 GSAP components in React, Vue and HTML from a studio, with an MCP for paid subscribers.
-- [Ansphare](../sites/ansphare.md) — Free gallery that pairs a design with its prompt, its DESIGN.md or a skill file you can drop into Claude or Cursor.
-- [Appinspo](../sites/appinspo.md) — A curated feed of about 760 app shots by device, plus a tool that turns a screenshot into an AI style brief.
-- [Arche Directory](../sites/arche-directory.md) — Hand-picked sites, 11,219 sections and web-app flows and UI elements, free to browse; Arche MCP and web apps in Pro at $7/month.
-- [Are.na](../sites/are-na.md) — Independent research-style bookmarking in connected channels, with a v3 REST API, llms.txt, official OAuth MCP server and CLI.
-- [Ark UI](../sites/ark-ui.md) — Headless library of 45+ accessible components for React, Solid, Vue and Svelte, built on state machines; MIT, with MCP and llms.txt.
-- [ASCII Magic](../sites/ascii-magic.md) — Browser image and video studio for ASCII, dithering, mosaics and visual effects, with an MCP server for agents.
-- [Aura](../sites/aura.md) — AI landing-page builder with templates, components, assets, a ~725-file DESIGN.md library and a remote MCP.
-- [Awesmos](../sites/awesmos.md) — One-time paid library of 150 animated React components, 42 heroes and 20 templates, each with source and an AI prompt; MCP in the top plan.
-- [Banani](../sites/banani.md) — Public UI-screen references and an AI editor for turning prompts or screenshots into editable prototypes.
-- [Base CN](../sites/base-cn.md) — Community port of the shadcn/ui components to Base UI, installed through a namespaced registry.
-- [Base UI](../sites/base-ui.md) — Unstyled, accessible React primitives from the Radix, Floating UI and MUI teams, now shadcn's default.
-- [Bearnie](../sites/bearnie.md) — MIT shadcn-style registry for Astro: about 60 accessible components copied in by CLI or MCP server, no framework runtime, llms-full.txt.
-- [BestAIBuilder](../sites/bestaibuilder.md) — Ranked index of 101 AI website builders scored on craft, speed, control and value, with a radar comparison and a publisher disclosure on every entry.
-- [Better Design](../sites/better-design.md) — MCP that gives coding agents complete design systems, UI and UX guides and review rules, with a free tier of 300 tool calls a month.
-- [Bits UI](../sites/bits-ui.md) — Headless, unstyled, accessible components for Svelte 5, with per-component llms.txt docs and complete Markdown documentation.
-- [Blender](../sites/blender.md) — Free GPL 3D suite for making and baking web assets, with glTF export and an official MCP server.
-- [blocks.so](../sites/blocks-so.md) — Free MIT shadcn app blocks (dialogs, auth, onboarding, stats, sidebars) from the @blocks-so registry.
-- [Bluma](../sites/bluma.md) — Describe a component and Bluma writes it, builds it in a real browser and tests it, in React or SwiftUI.
-- [Boxicons](../sites/boxicons.md) — Rounded UI icons with a free core, paid Pro packs and weights, framework packages, an MCP server and a SKILL.md for agents.
-- [Brilliant](../sites/brilliant.md) — Figma-class vector canvas where agents edit the same file, with a free MCP server and a $0 plan.
-- [Carbon Design System](../sites/carbon-design-system.md) — IBM's Apache-2.0 system: about 50 components, 2,788 icons and 1,584 pictograms at review, llms.txt, and an IBMid-gated MCP.
-- [Chrono Skin](../sites/chrono-skin.md) — Generates era-based web style packs with a .design folder, tokens and rules that coding agents follow for every screen.
-- [coss ui](../sites/coss-ui.md) — Cal.com's Base UI design system with composed particles and agent skills; mixed MIT/AGPL repo.
-- [Craftwork](../sites/craftwork.md) — 40,000+ illustrations, mockups, fonts and templates; the Pro plan adds an OAuth MCP server and an agent setup wizard.
-- [Creatica](../sites/creatica.md) — Open source generator with 59 SVG and PNG background styles, deterministic seeds, CLI, MCP and Figma or code export.
-- [Creatsly](../sites/creatsly.md) — Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.
-- [Croqui](../sites/croqui.md) — Design canvas for coding agents where every frame is a real React file, reviewed and approved in place.
-- [CSS Crème](../sites/css-creme.md) — Gallery that decodes real web interfaces into measured tokens, DESIGN.md files and installable design systems, with a free MCP server.
-- [Cuelume](../sites/cuelume.md) — Seventeen synthesised interaction cues wired by data attributes and bind(), with a full agents.md guide.
-- [daisyUI](../sites/daisyui.md) — MIT Tailwind plugin of semantic component classes and themes; llms.txt doubles as a skill, paid Blueprint MCP.
-- [Deck.Gallery](../sites/deck-gallery.md) — Curated gallery of 240+ real presentation decks and 14,000+ slides, with an MCP connector and llms.txt for agents.
-- [Design -isms](../sites/design-isms.md) — Visual reference board of 49 design movements with effects, colour, typography, layout and motion references plus implementation guides.
-- [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
-- [design.dev](../sites/design-dev.md) — Free generators for DESIGN.md, AGENTS.md, CLAUDE.md and more, plus component prompts and style packs; strict terms.
-- [DESIGN.md](../sites/designmd.md) — Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
-- [DesignAgent](../sites/designagent.md) — Figma plugin and Claude Code bridge that lets Claude read, build and restyle real frames, components and variables on your canvas.
-- [DesignBookmark Motion](../sites/design-bookmark-motion.md) — Library of animated UI components with free live previews, code and prompts for Claude and Codex, plus a paid Pro tier.
-- [Designed.org](../sites/designed.md) — Nonprofit design learning community with learning paths, videos, exercises, mentors and an MCP server for assistants.
-- [DesignMD (designmd.co)](../sites/designmd-co.md) — Catalog of brand DESIGN.md files with an MCP server, so agents can search real design systems and pull blocks and motion per brand.
-- [DesignMD (designmd.me)](../sites/designmd-me.md) — Credit-based URL-to-DESIGN.md generator with CLI, agent skill, Figma import and a free Discover gallery.
-- [DesignMD.cc](../sites/designmd-cc.md) — Free URL-to-DESIGN.md generator measuring live CSS, with an MIT CLI and a benchmark library.
-- [designmd.supply](../sites/designmd-supply.md) — Free open-source domain-to-DESIGN.md generator; copy as markdown, Tailwind v4 theme or CSS variables.
-- [Detail (detail.design)](../sites/detail-design.md) — About 130 curated interface details (interaction, copy, accessibility, motion) with an installable agent skill for polish.
-- [Details](../sites/details.md) — About 3,784 hand-tagged captures at review of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.
-- [Devault](../sites/devault.md) — Library of 2,383 DESIGN.md systems free to copy, each exportable to nine formats, alongside a paid reference collection and an MCP server.
-- [devl](../sites/devl.md) — Sean Brydon's 158 SaaS screens and blocks built on coss-ui, each installable from a shadcn registry.
-- [Diagram Design](../sites/diagram-design.md) — Agent skill that draws 45 editorial diagram types as self-contained HTML and SVG, brand-matched to your site, installed in one command.
-- [DialKit](../sites/dialkit.md) — MIT live control panel for tuning springs, easing, layout and timelines in React, Vue, Svelte, Solid and plain JS.
-- [draw.io](../sites/drawio.md) — Free diagramming editor for flowcharts, architecture and wireframes, with an MCP server, agent skill and llms.txt.
-- [Duply](../sites/duply.md) — Library of 311 real product design systems as ready-to-use DESIGN.md files, with previews, copy buttons and raw Markdown endpoints.
-- [Eased UI](../sites/eased.md) — Motion-first React components for shadcn: 75 free MIT components, 60 Pro pieces, tuned springs, MCP server, agent skill and llms.txt.
-- [Easing Wizard](../sites/easing-wizard.md) — Visual CSS easing editor (Bézier, spring, bounce) with a free REST API, MCP server and Claude Code plugin.
-- [Efecto](../sites/efecto.md) — Browser canvas your agent drives through MCP tools, plus an FX engine for dither, ASCII and halftone posters.
-- [Evil Charts](../sites/evil-charts.md) — Animated shadcn chart components on Recharts or ECharts, with llms.txt, a skill and an MCP server.
-- [Figma](../sites/figma.md) — The default design canvas, with Dev Mode, Code Connect and a remote MCP server that reads designs and writes back to the canvas.
-- [Flowbite](../sites/flowbite.md) — Large MIT Tailwind library with data-attribute JS, React/Svelte/Vue ports, Figma kit, open-source MCP and paid Pro blocks.
-- [Flowstep](../sites/flowstep.md) — Agent-ready design canvas that imports live components from code, lets agents propose real screens and ships kept changes as a PR.
-- [Fluenticons](../sites/fluenticons.md) — Free MCP server, HTTP API and CLI for Microsoft Fluent UI icons; no API key, with llms.txt.
-- [FlyonUI](../sites/flyonui.md) — Semantic Tailwind classes plus bundled Preline JS plugins; MIT with Preline Fair Use terms inherited, paid Pro blocks and MCP builder.
-- [Fragiola](../sites/fragiola.md) — Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
-- [Framer](../sites/framer.md) — Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.
-- [Frontify](../sites/frontify.md) — Brand management platform for guidelines, assets and templates, with an MCP server and API for brand-aware agents.
-- [GAIA UI](../sites/gaia-ui.md) — MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
-- [getdesign.md](../sites/getdesign-md.md) — ~73 free MIT brand-analysis DESIGN.md files with previews and a one-command CLI install.
-- [GetIllustrations](../sites/getillustrations.md) — Library of 130,000+ vector illustrations and icons in many styles, with free assets, paid licences, MCP and a REST API.
-- [GetLayers](../sites/getlayers.md) — Paid library of WebGL scenes, gradients and cinematic templates, each copied as one prompt; MCP needs the top tier.
-- [Google Stitch](../sites/stitch.md) — Google's AI interface design tool with a canvas, design-to-code output, an MCP server and an Apache-licensed skills repo.
-- [GradientDeck UI](../sites/gradientdeck.md) — Free library of 1,295 DESIGN.md files extracted from real websites, with Markdown pages, JSON index and llms.txt for agents.
-- [GSAP](../sites/gsap.md) — Timeline animation engine, now free with every plugin under Webflow; llms.txt plus official agent skills.
-- [Halaska UI](../sites/halaska-ui.md) — MIT React kit for AI products, pairing live sample screens with reusable interaction patterns and components.
-- [HeroUI](../sites/heroui.md) — Apache 2.0 React and React Native library (formerly NextUI) on React Aria and Tailwind v4, with free MCP, skills and llms.txt.
-- [Hugeicons](../sites/hugeicons.md) — 60k+ icons in 10 styles; MIT free tier, paid per-seat Pro, official MCP and agent skill.
-- [Hyperbrowser DESIGNMD](../sites/hyperbrowser-design-md.md) — Paste a domain, get a basic Google-style DESIGN.md via Hyperbrowser's branding API (bring your own key).
-- [Iconify](../sites/iconify.md) — One naming scheme, API and toolchain over 296 open icon sets and 300,000+ icons at review.
-- [IconMCP](../sites/iconmcp.md) — 6,248 original outline icons with an MCP server your coding agent can search by meaning, MIT licensed.
-- [IconMind](../sites/iconmind.md) — 5,287 open-source icons for AI-era software, in outline and duotone across three weights.
-- [icons0 (broken)](../sites/icons0.md) — Hybrid search over roughly 200k Iconify icons with a licence filter, a shadcn registry and a token-gated MCP.
-- [Icons8 MCP](../sites/icons8-mcp.md) — Icons8's MCP server for AI agents: icon and illustration search with one style per project, PNG free (at review).
-- [Iconsax](../sites/iconsax.md) — Vuesax's six-style icon library with 40k+ icons, a free no-auth MCP server, a web component and a Pro sync CLI.
-- [IconScout](../sites/iconscout.md) — Marketplace of 15M+ icons, Lottie animations, illustrations and 3D assets, with AI generators, API and MCP for agent workflows.
-- [Ideogram](../sites/ideogram.md) — AI image, vector and video platform with a lavender editorial hero, plan cards, open weights, API, MCP and CLI access.
-- [Illos](../sites/illos.md) — Animated SVG illustrations that stay on-style, generated through skills for Claude Code, Cursor and Codex.
-- [Imageory](../sites/imageory.md) — Small personal gallery of 125 AI-generated backgrounds and textures, each with its full prompt ready to copy; no licence stated.
-- [IndexStyle](../sites/indexstyle.md) — Sourced dictionary of 776 design styles with eras, comparisons, web and app style guides, JSON API and a read-only MCP server.
-- [Inspicado](../sites/inspicado.md) — Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
-- [Inspo](../sites/inspo.md) — Searchable archive of production-site screens with live-source links, extracted design profiles and a free hosted MCP.
-- [Interface Lineage](../sites/interface-lineage.md) — Library of 500+ interface dissections, patterns and principles with demos, a lineage graph, Markdown pages and a paid MCP.
-- [interior.dev](../sites/interior-dev.md) — 54 carefully finished React micro-interactions with headless hooks, shadcn registry and llms-full.txt.
-- [Internet Aesthetics](../sites/internet-aesthetics.md) — Reference for 168 named visual styles with origins, palettes, type, visual markers, real examples, DESIGN.md files and MCP access.
-- [isthereanytool](../sites/isthereanytool.md) — About 1,700 design, craft and AI tools in 19 categories, each with pricing, a why-notable note and a confidence rating; full catalogue in llms-full.txt.
-- [Jiro](../sites/jiro.md) — Prompt library of 1,454 landing pages and sections, each previewable live and copyable as one prompt for Bolt, Lovable, v0 or Cursor.
-- [Kage](../sites/kage.md) — Real product pages and components tagged by style, with screenshot-backed design prompts and a public MCP server.
-- [Keyframery](../sites/keyframery.md) — MIT-licensed library of 99 UI SDK components for React, Vue and Svelte, animated in plain CSS with five switchable motion styles and agent skill.
-- [Kibo UI](../sites/kibo-ui.md) — Free MIT shadcn companion with 41 functional components (Gantt, Kanban, editor), 28 marketing blocks and an MCP server.
-- [Kite](../sites/kite.md) — Shared design canvas where Claude, ChatGPT, Cursor or Codex draw editable layers through a hosted MCP server, next to your team.
-- [Kobra](../sites/kobra.md) — Proprietary component system for AI and agent product interfaces, with an llms.txt index and a markdown API per component.
-- [Kombai](../sites/kombai.md) — Credit-based frontend coding agent with an MCP server, plus a free 20,000-design gallery that copies designs as prompts.
-- [Lafys](../sites/lafys.md) — Paid library of long website prompts for Claude, Lovable and v0, each with a video of the result; conflicting licence terms.
-- [Landing.Gallery](../sites/landing-gallery.md) — A landing page library with filters for page type, site builder and framework, plus desktop, mobile and OG image previews.
-- [Landingfolio](../sites/landingfolio.md) — Landing page and section galleries with an MCP that returns screenshots, categories and source links to coding agents.
-- [Laws of UX](../sites/laws-of-ux.md) — 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
-- [Libraries.dev](../sites/libraries-dev.md) — Nine MIT effect libraries and three on-device models for AI interfaces, with agent skill, llms.txt and copy-ready prompts.
-- [Libraries.dev: Thinking orbs](../sites/libraries-dev-orbs.md) — MIT React loading orbs with nine AI "thinking" states, copy-prompt buttons and an installable agent skill.
-- [Limora](../sites/limora.md) — AI asset studio that turns a brand kit into on-brand illustrations, mockups, icon sets and video, with MCP access for coding agents.
-- [LocalMode UI](../sites/localmode-ui.md) — MIT shadcn registry of local-first AI components and runnable browser demos for chat, RAG, vision, audio and privacy flows.
-- [Longlist](../sites/longlist.md) — Curated directory of 1,009 studios, 291 designers and 157 foundries in 66 countries, with llms.txt, an API and an MCP server.
-- [Lottie](../sites/lottiefiles.md) — Huge Lottie library, Creator editor with an MIT MCP, and dotLottie players; its licence and terms conflict.
-- [Lounchpad](../sites/lounchpad.md) — Site selling reusable AI skills and prompt templates that claim to cut token costs; sparse landing with no public catalogue.
-- [Lovable Prompts](../sites/lovable-prompts.md) — 122 free copy-paste prompts for Lovable, each naming the states the builder skips, with the credit cost of four builds measured and published.
-- [Lucide Animated](../sites/lucide-animated.md) — 469 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
-- [Lyssna](../sites/lyssna.md) — User research platform for usability tests, card sorts, surveys and interviews, with an MCP server on every plan including Free.
-- [MADR](../sites/madr.md) — Lightweight Markdown template for architectural decision records, useful for documenting design system and token decisions in git.
-- [MagicPath](../sites/magicpath.md) — Design interactive interfaces on a shared canvas, then browse live prototypes and bring selected designs into code with supported agents.
-- [make.design](../sites/make-design.md) — Paid solo-made generator turning one prompt into landing page, app or marketing mockups as images; public showcase gallery.
-- [mapcn](../sites/mapcn.md) — Map components distributed as a shadcn/ui registry, with a "copy prompt for your agent" button.
-- [MapTiler](../sites/maptiler.md) — Mapping platform with ready map styles, tiles, SDKs and APIs for web maps, plus an MCP server, llms.txt and CLI tools.
-- [marked.dev](../sites/marked.md) — Save interfaces, interactions and motion from the web into collections your coding agent can read over MCP.
-- [Mascofast](../sites/mascofast.md) — Paid AI tool that turns text or photos into mascots, exported as transparent GIF, WebM or Lottie.
-- [Maze](../sites/maze.md) — User and market research platform for testing prototypes, live sites and mobile apps, with AI analysis and an MCP server.
-- [mcpcn](../sites/mcpcn.md) — Young MIT registry of 30 MCP App widget blocks (commerce, events, forms) with an optional ChatGPT Apps SDK theme.
-- [Mermaid](../sites/mermaid.md) — Text based diagramming with Mermaid.js and an AI editor, plus an MCP server, llms.txt, API and agent skill for diagrams in docs.
-- [Mintlify](../sites/mintlify.md) — Hosted documentation platform built for agents: MCP server, llms.txt, API playground and Git-based markdown.
-- [Mobbin](../sites/mobbin.md) — The biggest library of real app screens and flows, searchable by agents through its own MCP server; strict terms.
-- [Motificons](../sites/motificons.md) — Search 337,122 open-source icons from 239 sets and restyle them into one consistent look, with an MCP server.
-- [Motion](../sites/motion-dev.md) — Former Framer Motion for React, JS and Vue: MIT core, free docs MCP and skill, paid Motion+ extras.
-- [MotionSites AI](../sites/motionsites.md) — Prompt library of illustrated website concepts, with category filters, copyable prompts and an authenticated MCP.
-- [MotionVideo](../sites/motionvideo.md) — Gallery of motion videos made by coding agents, each shown with the prompt that produced it, plus named moves and a free MCP catalogue.
-- [MotionWiki](../sites/motionwiki.md) — Browse creative systems and free skill previews, or study its own editorial catalog and live project previews for web and brand inspiration.
-- [Mozaika](../sites/mozaika.md) — 588 real products decoded into measured design systems, screens and sections, queryable over MCP with DESIGN.md and token export.
-- [NameThatUI](../sites/name-that-ui.md) — A visual dictionary of UI elements that turns a bad description into the right name, the API symbol and an agent prompt.
-- [Neat Icons](../sites/neaticons.md) — 8,600+ icons in six styles on a 24px grid with SVG, React, Figma and MCP; 201 free, $49 one-time paid.
-- [Neuform](../sites/neuform.md) — Remixable AI-generated landing pages with per-template design breakdowns and 71 copyable prompt skills.
-- [Nicelydone](../sites/nicelydone.md) — Library of real SaaS screens, flows and components from 500+ apps, searchable by the words on screen.
-- [No AI Slop Manifesto](../sites/slop-manifesto.md) — The No AI Slop manifesto from the AIE Code Summit, a short set of principles for shipping designed interfaces.
-- [Nuxt UI](../sites/nuxt-ui.md) — Free Vue UI library of 125+ accessible components on Reka UI and Tailwind CSS, with MCP, agent skill and an llms.txt family.
-- [Octopus.do](../sites/octopus.md) — Visual sitemap builder for website structure and wireframes, with MCP, API and ChatGPT and Claude integrations.
-- [One Design](../sites/one-design.md) — Browser studio for bento grids, App Store screenshots, device frames, backdrops and social sizes, with an MCP server.
-- [One Page Love](../sites/one-page-love.md) — One-page sites and section examples; filter by style and page type, or query its free MCP for screenshots and live references.
-- [OpenDesign](../sites/open-design.md) — Apache-2.0 local design engine for coding agents, with 151 forkable DESIGN.md packages, a large skill catalogue and MCP.
-- [OpenMotion](../sites/openmotion.md) — Free closed desktop app that drives your Claude Code or Codex CLI to turn a brief into editable launch videos; nothing for your own agent to call.
-- [OrbUI](../sites/orbui.md) — 113 animated React components for AI interfaces with design tokens, five motion personalities and a free tier of 20.
-- [Outclass](../sites/outclass.md) — AI app designer that turns prompts, screenshots or recordings into mobile screens, editable Figma layers and MCP output.
-- [PanelUI](../sites/panelui.md) — MIT React Native component library for Expo, with Tailwind styling, live examples and agent resources.
-- [PANO](../sites/pano.md) — Searchable design reference library of 70,000+ described and tagged examples, with a Figma moodboard plugin and hosted MCP server.
-- [Pattterns](../sites/pattterns.md) — Animated seamless background generator with 23 patterns, 160+ styles, cursor reactions, code exports and an MCP server on Pro.
-- [Penpot](../sites/penpot.md) — MPL-2.0, self-hostable Figma alternative with CSS Flex/Grid layout, W3C-format design tokens and an official MCP server.
-- [posts.design](../sites/posts-design.md) — Real company social posts, headers and OG images by post purpose, with a public JSON search API.
-- [Preline UI](../sites/preline.md) — Tailwind components with headless JS plugins under MIT plus Fair Use terms; agent skills, block prompts, paid hosted MCP.
-- [Premotio](../sites/premotio.md) — Browser motion editor that turns still designs into looping videos with presets, plus a remote MCP server for Pro users.
-- [Prestige UI](../sites/prestige-ui.md) — Animated React components and page blocks for Tailwind and Motion, installed as source with the shadcn CLI; 48 free, rest paid.
-- [Prompt Kit](../sites/prompt-kit.md) — MIT shadcn components for chat UIs: prompt input, auto-scrolling conversation, reasoning, tool-call and citation views.
-- [Proper UI](../sites/properui.md) — MIT web-app design references an agent can search and install: 233 full pages, 13 flows, 446 sections, MCP, CLI, skill and llms.txt.
-- [Rainbrand Brand Guidelines](../sites/rainbrand.md) — Library of 200 brand guideline pages covering logos, colours, fonts and voice, each with a downloadable Brand Skill for agents.
-- [Ramps](../sites/ramps.md) — One brand hex becomes OKLCH ramps and light/dark semantic tokens with enforced AA/AAA, via llms.txt and a JSON API.
-- [Re UI](../sites/re-ui.md) — KeenThemes' shadcn registry with data grid, Gantt and calendar primitives, paid blocks and an MCP server.
-- [React Bits](../sites/reactbits.md) — Large catalogue of animated React components and WebGL backgrounds (GSAP, three.js, Framer Motion) with an llms.txt index.
-- [Recent](../sites/recent-design.md) — Curated visual feeds for websites and other design work, with source links, style tags and a directory of third-party agent skills.
-- [Recordmee](../sites/recordmee.md) — Gallery of 3D and landing page prompts with previews, plus a paid skill and prompt packs for rebuilding them.
-- [Refero](../sites/refero.md) — Search real web and app screens by page type, UX pattern, element, flow, company, colour or font.
-- [Refero Styles](../sites/refero-styles.md) — 2,000+ real brand styles extracted into agent-readable DESIGN.md files, searchable by mood, with an MCP connection.
-- [Refs](../sites/refs-video.md) — Motion design video archive with 615 films, filters by shape and length, shot breakdowns and an MCP server for agents.
-- [Refs.Gallery](../sites/refs-gallery.md) — Dark 16:9 screenshot grid of 2,163 sites set entirely in a system stack, with display type tracked in at minus 0.06em.
-- [registry.directory](../sites/registry-directory.md) — Discovery layer for shadcn/ui registries: browse, search and compare 163 public registries with JSON index, Markdown and OpenAPI.
-- [Reicon](../sites/reicon.md) — 2,630 MIT UI icons in Outline and Filled, with framework packages, llms files and an MCP server.
-- [Remocn](../sites/remocn.md) — 308 Remotion video components plus an agent skill that composes launch and demo videos from them.
-- [Retro Design System](../sites/retro-design-system.md) — Fifty-three retro HTML and CSS themes for agents, from Windows 95 and CRT to vaporwave, GeoCities, Risograph and Bauhaus.
-- [Rive](../sites/rive.md) — Agent-native 2D and 3D engine with an RML-based CLI, MIT runtimes and a paid editor; free exports play a splash screen.
-- [SakaniUI](../sites/sakaniui.md) — Token-driven React design system with a Liquid Glass surface layer, 130+ components, 42 blocks and Figma parity.
-- [Sceneries](../sites/sceneries.md) — Art-directed AI image library with the prompt, palette and mood behind each visual; free browsing and licensed stock via Plus.
-- [Screenshot to Code](../sites/screenshot-to-code.md) — MIT tool turning screenshots, recordings or text into HTML/Tailwind/React/Vue code; hosted or self-hosted.
-- [Scrolltide](../sites/scrolltide.md) — Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.
-- [Shadcn Labs](../sites/shadcn-labs.md) — Index of the independent Shadcn Labs registries: termcn, pdfcn, emailcn, ogimagecn, shadercn and more.
-- [Shadcn Studio](../sites/shadcn-studio.md) — ThemeSelection's shadcn suite: blocks, templates, theme generator, Figma kit and an MCP; strict site licence.
-- [shadcn-cssinjs](../sites/shadcn-cssinjs.md) — MIT port of the full shadcn/ui set to StyleX on Base UI, with the same CSS variables, Markdown docs mirrors and a site skill.
-- [shadcn/ui](../sites/shadcn-ui.md) — Accessible React components copied into your repo and edited freely, with llms.txt, a CLI and an MCP registry.
-- [shadcnblocks](../sites/shadcnblocks.md) — 4,000+ paid shadcn marketing and app blocks and templates at review, in Radix, Base UI and React Aria builds, via CLI or MCP.
-- [Shaders](../sites/shaders.md) — MIT WebGPU component library with 200 shader effects for React, Vue, Svelte and Solid, plus a paid pro library, visual editor and MCP server.
-- [shieldcn](../sites/shieldcn.md) — shadcn-styled README badges, charts and headers from 45+ providers, with a README builder and agent skill.
-- [Shoogle](../sites/shoogle.md) — Searches items across all shadcn registries from the web, the CLI or a remote MCP server.
-- [Site of Sites](../sites/site-of-sites.md) — Wix gallery of about 600 sites with a pure-blue serif display on white, 16:9 screenshot tiles and four crossable tag axes.
-- [Siteinspire](../sites/siteinspire.md) — A curated website gallery with filters for visual style, site type, subject and platform, plus screenshots and links to the live work.
-- [SkySend](../sites/skysend.md) — Minimal encrypted file-sharing landing page that explains its security model through a centered hero, terminal install example and concise proof points.
-- [Slidshift](../sites/slidshift.md) — Library of 1,180 designed presentation slides in 45 categories, copyable to Figma or as HTML for AI chats; 135 free.
-- [Smooth UI](../sites/smooth-ui.md) — 198 MIT animated components with a large AI-interface set, llms.txt, JSON catalog and a no-auth REST API.
-- [Snapicon](../sites/snapicon.md) — 1,671 animated SVG icons for React and Next.js: 250 free, one-time Pro licences, shadcn registry, Figma, MCP server and llms.txt.
-- [Spline](../sites/spline.md) — Browser and desktop 3D tool with an event system, code and glTF export, and an MCP server in the desktop app.
-- [squig](../sites/squig.md) — A wireframing canvas where real UI components render as hand-drawn sketches, with an agent bridge into the open tab.
-- [SRCL](../sites/srcl.md) — Terminal-aesthetic React kit plus matching CLI framework, with llms.txt, AGENTS.md catalogue and porting skills.
-- [startercn](../sites/startercn.md) — MIT Next.js template for publishing your own shadcn registry, with Fumadocs docs, llms.txt and skill discovery.
-- [Streamline](../sites/streamline.md) — Icon, illustration and element library with coordinated styles, free tier with credit, paid plans, MCP and API access.
-- [Stripe](../sites/stripe.md) — Payment platform API reference: language-switchable code samples, a clear endpoint catalog and an embedded API explorer.
-- [StyleKit](../sites/stylekit.md) — Library of 154 visual UI styles with tokens, component recipes, Tailwind constraints, prompts, MCP server, skill and CLI.
-- [StyleMoth](../sites/stylemoth.md) — Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.
-- [Supabase](../sites/supabase.md) — Open source Postgres platform docs: guide and reference paths organized by product, client libraries in many languages, MCP and llms.txt.
-- [Tabbied](../sites/tabbied.md) — 338 seeded geometric patterns as an MIT npm/React package, with a CLI and a hosted MCP.
-- [termcn](../sites/termcn.md) — Ink and OpenTUI terminal components via shadcn CLI, including agent chat, tool-approval and diff-review widgets.
-- [theSVG](../sites/thesvg.md) — 7,400+ brand and cloud icons with light, dark and wordmark variants, MCP, skill and CLI; licences vary per file.
-- [ThinkUI](../sites/thinkui.md) — Hosted MCP server giving coding agents screens, flows, components, animated icons and typefaces from shipped products.
-- [Transitions.dev](../sites/transitions-dev.md) — Curated product-UI transitions as portable CSS, with an agent skill, CLI and live Refine timeline.
-- [Twentyfirst UI](../sites/twentyfirst-ui.md) — Two MIT-licensed React UI kits, Halo and Pro, sharing one component API so a product can swap its look without changing code.
-- [TypeUI](../sites/typeui.md) — Style-named design skills (SKILL.md + DESIGN.md) via an MIT CLI/registry and a paid hosted MCP.
-- [uberdesigner](../sites/uberdesigner.md) — 200+ AI website templates and UI components, each a prompt for Claude, Codex or Cursor plus a Vite and React project.
-- [UI Discovery](../sites/ui-discovery.md) — Search real website, app and section captures by product, industry, style or query, with palettes, type and an MCP/API for agents.
-- [UI SFX](../sites/uisfx.md) — 78 semantic UI sound cues in 12 swappable packs; MIT runtime, CC0 audio, llms.txt and agent guide.
-- [UI Style Guide](../sites/ui-style-guide.md) — Free reference of 67 UI design styles in 10 categories, each with a live demo, palette, CSS notes and a prompt for coding agents.
-- [ui taste (uitaste.dev)](../sites/uitaste-dev.md) — Library of 1,350 measured web pages, captured on desktop and mobile with fonts, colours, spacing and an agent skill for Claude Code.
-- [UIAble](../sites/uiable.md) — 790+ components, 390+ blocks and templates built on shadcn/ui and Base UI, with command-palette-searchable docs.
-- [Uiuno](../sites/uiuno.md) — Early shadcn workspace where a bot collects motion and shader effects into registries; credit to originals is lost.
-- [Uizze](../sites/uizze.md) — Searchable library of real web and iOS screens and user flows, built to give coding agents design taste.
-- [unstill](../sites/unstill.md) — Copy-paste React components, motion pieces, shaders and complete sites; free core, Pro prompts, Studio adds source and MCP.
-- [User Interface Wiki](../sites/user-interface-wiki.md) — Raphael Salaja's nine demo-rich articles on motion, sound and type, installable as a 152-rule agent skill.
-- [UX Metrics](../sites/uxmetrics.md) — Research platform for card sorts, tree tests, first-click tests and prototypes, with MCP, REST API and CLI access.
-- [UX Patterns for Developers](../sites/ux-patterns-for-developers.md) — 92+ UI patterns, 10 decision guides and a glossary for front-end devs, with an MCP server, WCAG checks and a free MIT licence.
-- [v0](../sites/v0.md) — Vercel's prompt-to-app builder on Next.js and shadcn/ui, with an OAuth MCP server, a Platform API and full docs as llms.txt.
-- [Venust Backgrounds](../sites/venust-backgrounds.md) — CC0 AI hero backgrounds sorted by page slot, each with its prompt; llms.txt and Markdown for agents.
-- [Vessa](../sites/vessa.md) — Paid hosted brand guidelines with motion tokens, a public brand.json and llms.txt per brand, and an OAuth MCP.
-- [VibePrompts](../sites/vibeprompts.md) — Library of prompts organised by page section (pricing, hero, forms) to paste into any AI assistant.
-- [VibeUI](../sites/vibeui.md) — 92 copyable layout-only prompts in 15 section types, each paired with a style screenshot.
-- [VividSites](../sites/vividsites.md) — A prompt library of cinematic website examples, with filters, free previews, source videos and an MCP search route.
-- [Website Designs by Chris Lemke](../sites/chris-lemke-website-designs.md) — Collection of 314 web design aesthetics, each with a design guide and a standalone HTML and CSS example page, plus an agent skill.
-- [What Ships](../sites/what-ships.md) — About 2,220 startup launch videos from X, with llms.txt, an OpenAPI description and a JSON index.
-- [WunderUI](../sites/wunderui.md) — Agentic React and Figma design system with 194 components, 285 screens, 181 motion effects, MCP, skills and DESIGN.md.
-- [Zeplin](../sites/zeplin.md) — Design delivery workspace for specs, annotations, flows and design system cataloguing, with MCP, API and CLI access.
-- [zeroheight](../sites/zeroheight.md) — Design system management platform: connect Figma, Storybook and code, publish docs, manage tokens and give agents context over MCP.
+- [@web-kits/audio](../sites/web-kits-audio.md): Declarative Web Audio synthesis with JSON sound patches, a CLI, llms.txt and a create-sound agent skill.
+- [21st.dev](../sites/21st-dev.md): Community registry of 12,000+ React and Tailwind components, templates and themes, with many variants per pattern, CLI, MCP and llms.txt.
+- [3D Valley](../sites/3d-valley.md): Free library of CC0 3D models, textures, HDRIs, skyboxes, sprites, animations, sounds and music, with MCP and REST API.
+- [60fps](../sites/60fps.md): 2,000+ real iOS interaction recordings with storyboards, a glossary, llms.txt and a paid MCP that returns motion breakdowns.
+- [A1](../sites/a1-gallery.md): A curated gallery of live websites, full pages and individual sections, with visual filters and measured design details.
+- [affectUI](../sites/affectui.md): 307 agent-ready React UI items for AI products: 75 free MIT items, Pro one-time, with shadcn registry, MCP and llms.txt.
+- [Agent UI Atlas](../sites/agent-ui-atlas.md): CC-BY catalogue of 734 UI design languages, 36 image-layer and 18 motion-layer styles with visual cues and agent resources.
+- [Agentation](../sites/agentation.md): React toolbar that turns click-to-annotate feedback into selectors and file paths agents can act on over MCP.
+- [agentcn](../sites/agentcn.md): Backend agent recipes in shadcn format (19 recipes × 4 frameworks), including one that extracts a DESIGN.md; no UI.
+- [AI Canvas](../sites/aicanvas.md): Complete React design systems and 98 standalone components for AI coding agents, installed with one command.
+- [Amicro](../sites/amicro.md): 170+ MIT React micro-interactions on a shadcn registry, with short stated easings, reduced-motion respected and an llms.txt.
+- [Anim8](../sites/anim8.md): Browser editor that traces video into editable animated SVG and Lottie; MCP and CLI on Pro.
+- [Anima](../sites/anima.md): UX design agent that turns Figma files, URLs or prompts into production-ready front-end code with brand context.
+- [Annnimate](../sites/annnimate.md): 105 GSAP components in React, Vue and HTML from a studio, with an MCP for paid subscribers.
+- [Ansphare](../sites/ansphare.md): Free gallery that pairs a design with its prompt, its DESIGN.md or a skill file you can drop into Claude or Cursor.
+- [Appinspo](../sites/appinspo.md): A curated feed of about 760 app shots by device, plus a tool that turns a screenshot into an AI style brief.
+- [Arche Directory](../sites/arche-directory.md): Hand-picked sites, 11,219 sections and web-app flows and UI elements, free to browse; Arche MCP and web apps in Pro at $7/month.
+- [Are.na](../sites/are-na.md): Independent research-style bookmarking in connected channels, with a v3 REST API, llms.txt, official OAuth MCP server and CLI.
+- [Ark UI](../sites/ark-ui.md): Headless library of 45+ accessible components for React, Solid, Vue and Svelte, built on state machines; MIT, with MCP and llms.txt.
+- [ASCII Magic](../sites/ascii-magic.md): Browser image and video studio for ASCII, dithering, mosaics and visual effects, with an MCP server for agents.
+- [Aura](../sites/aura.md): AI landing-page builder with templates, components, assets, a ~725-file DESIGN.md library and a remote MCP.
+- [Awesmos](../sites/awesmos.md): One-time paid library of 150 animated React components, 42 heroes and 20 templates, each with source and an AI prompt; MCP in the top plan.
+- [Banani](../sites/banani.md): Public UI-screen references and an AI editor for turning prompts or screenshots into editable prototypes.
+- [Base CN](../sites/base-cn.md): Community port of the shadcn/ui components to Base UI, installed through a namespaced registry.
+- [Base UI](../sites/base-ui.md): Unstyled, accessible React primitives from the Radix, Floating UI and MUI teams, now shadcn's default.
+- [Bearnie](../sites/bearnie.md): MIT shadcn-style registry for Astro: about 60 accessible components copied in by CLI or MCP server, no framework runtime, llms-full.txt.
+- [BestAIBuilder](../sites/bestaibuilder.md): Ranked index of 101 AI website builders scored on craft, speed, control and value, with a radar comparison and a publisher disclosure on every entry.
+- [Better Design](../sites/better-design.md): MCP that gives coding agents complete design systems, UI and UX guides and review rules, with a free tier of 300 tool calls a month.
+- [Bits UI](../sites/bits-ui.md): Headless, unstyled, accessible components for Svelte 5, with per-component llms.txt docs and complete Markdown documentation.
+- [Blender](../sites/blender.md): Free GPL 3D suite for making and baking web assets, with glTF export and an official MCP server.
+- [blocks.so](../sites/blocks-so.md): Free MIT shadcn app blocks (dialogs, auth, onboarding, stats, sidebars) from the @blocks-so registry.
+- [Bluma](../sites/bluma.md): Describe a component and Bluma writes it, builds it in a real browser and tests it, in React or SwiftUI.
+- [Boxicons](../sites/boxicons.md): Rounded UI icons with a free core, paid Pro packs and weights, framework packages, an MCP server and a SKILL.md for agents.
+- [Brilliant](../sites/brilliant.md): Figma-class vector canvas where agents edit the same file, with a free MCP server and a $0 plan.
+- [Carbon Design System](../sites/carbon-design-system.md): IBM's Apache-2.0 system: about 50 components, 2,788 icons and 1,584 pictograms at review, llms.txt, and an IBMid-gated MCP.
+- [Chrono Skin](../sites/chrono-skin.md): Generates era-based web style packs with a .design folder, tokens and rules that coding agents follow for every screen.
+- [coss ui](../sites/coss-ui.md): Cal.com's Base UI design system with composed particles and agent skills; mixed MIT/AGPL repo.
+- [Craftwork](../sites/craftwork.md): 40,000+ illustrations, mockups, fonts and templates; the Pro plan adds an OAuth MCP server and an agent setup wizard.
+- [Creatica](../sites/creatica.md): Open source generator with 59 SVG and PNG background styles, deterministic seeds, CLI, MCP and Figma or code export.
+- [Creatsly](../sites/creatsly.md): Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.
+- [Croqui](../sites/croqui.md): Design canvas for coding agents where every frame is a real React file, reviewed and approved in place.
+- [CSS Crème](../sites/css-creme.md): Gallery that decodes real web interfaces into measured tokens, DESIGN.md files and installable design systems, with a free MCP server.
+- [Cuelume](../sites/cuelume.md): Seventeen synthesised interaction cues wired by data attributes and bind(), with a full agents.md guide.
+- [daisyUI](../sites/daisyui.md): MIT Tailwind plugin of semantic component classes and themes; llms.txt doubles as a skill, paid Blueprint MCP.
+- [Deck.Gallery](../sites/deck-gallery.md): Curated gallery of 240+ real presentation decks and 14,000+ slides, with an MCP connector and llms.txt for agents.
+- [Design -isms](../sites/design-isms.md): Visual reference board of 49 design movements with effects, colour, typography, layout and motion references plus implementation guides.
+- [Design Lounge](../sites/designlounge.md): Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
+- [design.dev](../sites/design-dev.md): Free generators for DESIGN.md, AGENTS.md, CLAUDE.md and more, plus component prompts and style packs; strict terms.
+- [DESIGN.md](../sites/designmd.md): Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
+- [DesignAgent](../sites/designagent.md): Figma plugin and Claude Code bridge that lets Claude read, build and restyle real frames, components and variables on your canvas.
+- [DesignBookmark Motion](../sites/design-bookmark-motion.md): Library of animated UI components with free live previews, code and prompts for Claude and Codex, plus a paid Pro tier.
+- [Designed.org](../sites/designed.md): Nonprofit design learning community with learning paths, videos, exercises, mentors and an MCP server for assistants.
+- [DesignMD (designmd.co)](../sites/designmd-co.md): Catalog of brand DESIGN.md files with an MCP server, so agents can search real design systems and pull blocks and motion per brand.
+- [DesignMD (designmd.me)](../sites/designmd-me.md): Credit-based URL-to-DESIGN.md generator with CLI, agent skill, Figma import and a free Discover gallery.
+- [DesignMD.cc](../sites/designmd-cc.md): Free URL-to-DESIGN.md generator measuring live CSS, with an MIT CLI and a benchmark library.
+- [designmd.supply](../sites/designmd-supply.md): Free open-source domain-to-DESIGN.md generator; copy as markdown, Tailwind v4 theme or CSS variables.
+- [Detail (detail.design)](../sites/detail-design.md): About 130 curated interface details (interaction, copy, accessibility, motion) with an installable agent skill for polish.
+- [Details](../sites/details.md): About 3,784 hand-tagged captures at review of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.
+- [Devault](../sites/devault.md): Library of 2,383 DESIGN.md systems free to copy, each exportable to nine formats, alongside a paid reference collection and an MCP server.
+- [devl](../sites/devl.md): Sean Brydon's 158 SaaS screens and blocks built on coss-ui, each installable from a shadcn registry.
+- [Diagram Design](../sites/diagram-design.md): Agent skill that draws 45 editorial diagram types as self-contained HTML and SVG, brand-matched to your site, installed in one command.
+- [DialKit](../sites/dialkit.md): MIT live control panel for tuning springs, easing, layout and timelines in React, Vue, Svelte, Solid and plain JS.
+- [draw.io](../sites/drawio.md): Free diagramming editor for flowcharts, architecture and wireframes, with an MCP server, agent skill and llms.txt.
+- [Duply](../sites/duply.md): Library of 311 real product design systems as ready-to-use DESIGN.md files, with previews, copy buttons and raw Markdown endpoints.
+- [Eased UI](../sites/eased.md): Motion-first React components for shadcn: 75 free MIT components, 60 Pro pieces, tuned springs, MCP server, agent skill and llms.txt.
+- [Easing Wizard](../sites/easing-wizard.md): Visual CSS easing editor (Bézier, spring, bounce) with a free REST API, MCP server and Claude Code plugin.
+- [Efecto](../sites/efecto.md): Browser canvas your agent drives through MCP tools, plus an FX engine for dither, ASCII and halftone posters.
+- [Evil Charts](../sites/evil-charts.md): Animated shadcn chart components on Recharts or ECharts, with llms.txt, a skill and an MCP server.
+- [Figma](../sites/figma.md): The default design canvas, with Dev Mode, Code Connect and a remote MCP server that reads designs and writes back to the canvas.
+- [Flowbite](../sites/flowbite.md): Large MIT Tailwind library with data-attribute JS, React/Svelte/Vue ports, Figma kit, open-source MCP and paid Pro blocks.
+- [Flowstep](../sites/flowstep.md): Agent-ready design canvas that imports live components from code, lets agents propose real screens and ships kept changes as a PR.
+- [Fluenticons](../sites/fluenticons.md): Free MCP server, HTTP API and CLI for Microsoft Fluent UI icons; no API key, with llms.txt.
+- [FlyonUI](../sites/flyonui.md): Semantic Tailwind classes plus bundled Preline JS plugins; MIT with Preline Fair Use terms inherited, paid Pro blocks and MCP builder.
+- [Fragiola](../sites/fragiola.md): Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
+- [Framer](../sites/framer.md): Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.
+- [Frontify](../sites/frontify.md): Brand management platform for guidelines, assets and templates, with an MCP server and API for brand-aware agents.
+- [GAIA UI](../sites/gaia-ui.md): MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
+- [getdesign.md](../sites/getdesign-md.md): ~73 free MIT brand-analysis DESIGN.md files with previews and a one-command CLI install.
+- [GetIllustrations](../sites/getillustrations.md): Library of 130,000+ vector illustrations and icons in many styles, with free assets, paid licences, MCP and a REST API.
+- [GetLayers](../sites/getlayers.md): Paid library of WebGL scenes, gradients and cinematic templates, each copied as one prompt; MCP needs the top tier.
+- [Google Stitch](../sites/stitch.md): Google's AI interface design tool with a canvas, design-to-code output, an MCP server and an Apache-licensed skills repo.
+- [GradientDeck UI](../sites/gradientdeck.md): Free library of 1,295 DESIGN.md files extracted from real websites, with Markdown pages, JSON index and llms.txt for agents.
+- [GSAP](../sites/gsap.md): Timeline animation engine, now free with every plugin under Webflow; llms.txt plus official agent skills.
+- [Halaska UI](../sites/halaska-ui.md): MIT React kit for AI products, pairing live sample screens with reusable interaction patterns and components.
+- [HeroUI](../sites/heroui.md): Apache 2.0 React and React Native library (formerly NextUI) on React Aria and Tailwind v4, with free MCP, skills and llms.txt.
+- [Hugeicons](../sites/hugeicons.md): 60k+ icons in 10 styles; MIT free tier, paid per-seat Pro, official MCP and agent skill.
+- [Hyperbrowser DESIGNMD](../sites/hyperbrowser-design-md.md): Paste a domain, get a basic Google-style DESIGN.md via Hyperbrowser's branding API (bring your own key).
+- [Iconify](../sites/iconify.md): One naming scheme, API and toolchain over 296 open icon sets and 300,000+ icons at review.
+- [IconMCP](../sites/iconmcp.md): 6,248 original outline icons with an MCP server your coding agent can search by meaning, MIT licensed.
+- [IconMind](../sites/iconmind.md): 5,287 open-source icons for AI-era software, in outline and duotone across three weights.
+- [icons0 (broken)](../sites/icons0.md): Hybrid search over roughly 200k Iconify icons with a licence filter, a shadcn registry and a token-gated MCP.
+- [Icons8 MCP](../sites/icons8-mcp.md): Icons8's MCP server for AI agents: icon and illustration search with one style per project, PNG free (at review).
+- [Iconsax](../sites/iconsax.md): Vuesax's six-style icon library with 40k+ icons, a free no-auth MCP server, a web component and a Pro sync CLI.
+- [IconScout](../sites/iconscout.md): Marketplace of 15M+ icons, Lottie animations, illustrations and 3D assets, with AI generators, API and MCP for agent workflows.
+- [Ideogram](../sites/ideogram.md): AI image, vector and video platform with a lavender editorial hero, plan cards, open weights, API, MCP and CLI access.
+- [Illos](../sites/illos.md): Animated SVG illustrations that stay on-style, generated through skills for Claude Code, Cursor and Codex.
+- [Imageory](../sites/imageory.md): Small personal gallery of 125 AI-generated backgrounds and textures, each with its full prompt ready to copy; no licence stated.
+- [IndexStyle](../sites/indexstyle.md): Sourced dictionary of 776 design styles with eras, comparisons, web and app style guides, JSON API and a read-only MCP server.
+- [Inspicado](../sites/inspicado.md): Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
+- [Inspo](../sites/inspo.md): Searchable archive of production-site screens with live-source links, extracted design profiles and a free hosted MCP.
+- [Interface Lineage](../sites/interface-lineage.md): Library of 500+ interface dissections, patterns and principles with demos, a lineage graph, Markdown pages and a paid MCP.
+- [interior.dev](../sites/interior-dev.md): 54 carefully finished React micro-interactions with headless hooks, shadcn registry and llms-full.txt.
+- [Internet Aesthetics](../sites/internet-aesthetics.md): Reference for 168 named visual styles with origins, palettes, type, visual markers, real examples, DESIGN.md files and MCP access.
+- [isthereanytool](../sites/isthereanytool.md): About 1,700 design, craft and AI tools in 19 categories, each with pricing, a why-notable note and a confidence rating; full catalogue in llms-full.txt.
+- [Jiro](../sites/jiro.md): Prompt library of 1,454 landing pages and sections, each previewable live and copyable as one prompt for Bolt, Lovable, v0 or Cursor.
+- [Kage](../sites/kage.md): Real product pages and components tagged by style, with screenshot-backed design prompts and a public MCP server.
+- [Keyframery](../sites/keyframery.md): MIT-licensed library of 99 UI SDK components for React, Vue and Svelte, animated in plain CSS with five switchable motion styles and agent skill.
+- [Kibo UI](../sites/kibo-ui.md): Free MIT shadcn companion with 41 functional components (Gantt, Kanban, editor), 28 marketing blocks and an MCP server.
+- [Kite](../sites/kite.md): Shared design canvas where Claude, ChatGPT, Cursor or Codex draw editable layers through a hosted MCP server, next to your team.
+- [Kobra](../sites/kobra.md): Proprietary component system for AI and agent product interfaces, with an llms.txt index and a markdown API per component.
+- [Kombai](../sites/kombai.md): Credit-based frontend coding agent with an MCP server, plus a free 20,000-design gallery that copies designs as prompts.
+- [Lafys](../sites/lafys.md): Paid library of long website prompts for Claude, Lovable and v0, each with a video of the result; conflicting licence terms.
+- [Landing.Gallery](../sites/landing-gallery.md): A landing page library with filters for page type, site builder and framework, plus desktop, mobile and OG image previews.
+- [Landingfolio](../sites/landingfolio.md): Landing page and section galleries with an MCP that returns screenshots, categories and source links to coding agents.
+- [Laws of UX](../sites/laws-of-ux.md): 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
+- [Libraries.dev](../sites/libraries-dev.md): Nine MIT effect libraries and three on-device models for AI interfaces, with agent skill, llms.txt and copy-ready prompts.
+- [Libraries.dev: Thinking orbs](../sites/libraries-dev-orbs.md): MIT React loading orbs with nine AI "thinking" states, copy-prompt buttons and an installable agent skill.
+- [Limora](../sites/limora.md): AI asset studio that turns a brand kit into on-brand illustrations, mockups, icon sets and video, with MCP access for coding agents.
+- [LocalMode UI](../sites/localmode-ui.md): MIT shadcn registry of local-first AI components and runnable browser demos for chat, RAG, vision, audio and privacy flows.
+- [Longlist](../sites/longlist.md): Curated directory of 1,009 studios, 291 designers and 157 foundries in 66 countries, with llms.txt, an API and an MCP server.
+- [Lottie](../sites/lottiefiles.md): Huge Lottie library, Creator editor with an MIT MCP, and dotLottie players; its licence and terms conflict.
+- [Lounchpad](../sites/lounchpad.md): Site selling reusable AI skills and prompt templates that claim to cut token costs; sparse landing with no public catalogue.
+- [Lovable Prompts](../sites/lovable-prompts.md): 122 free copy-paste prompts for Lovable, each naming the states the builder skips, with the credit cost of four builds measured and published.
+- [Lucide Animated](../sites/lucide-animated.md): 469 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
+- [Lyssna](../sites/lyssna.md): User research platform for usability tests, card sorts, surveys and interviews, with an MCP server on every plan including Free.
+- [MADR](../sites/madr.md): Lightweight Markdown template for architectural decision records, useful for documenting design system and token decisions in git.
+- [MagicPath](../sites/magicpath.md): Design interactive interfaces on a shared canvas, then browse live prototypes and bring selected designs into code with supported agents.
+- [make.design](../sites/make-design.md): Paid solo-made generator turning one prompt into landing page, app or marketing mockups as images; public showcase gallery.
+- [mapcn](../sites/mapcn.md): Map components distributed as a shadcn/ui registry, with a "copy prompt for your agent" button.
+- [MapTiler](../sites/maptiler.md): Mapping platform with ready map styles, tiles, SDKs and APIs for web maps, plus an MCP server, llms.txt and CLI tools.
+- [marked.dev](../sites/marked.md): Save interfaces, interactions and motion from the web into collections your coding agent can read over MCP.
+- [Mascofast](../sites/mascofast.md): Paid AI tool that turns text or photos into mascots, exported as transparent GIF, WebM or Lottie.
+- [Maze](../sites/maze.md): User and market research platform for testing prototypes, live sites and mobile apps, with AI analysis and an MCP server.
+- [mcpcn](../sites/mcpcn.md): Young MIT registry of 30 MCP App widget blocks (commerce, events, forms) with an optional ChatGPT Apps SDK theme.
+- [Mermaid](../sites/mermaid.md): Text based diagramming with Mermaid.js and an AI editor, plus an MCP server, llms.txt, API and agent skill for diagrams in docs.
+- [Mintlify](../sites/mintlify.md): Hosted documentation platform built for agents: MCP server, llms.txt, API playground and Git-based markdown.
+- [Mobbin](../sites/mobbin.md): The biggest library of real app screens and flows, searchable by agents through its own MCP server; strict terms.
+- [Motificons](../sites/motificons.md): Search 337,122 open-source icons from 239 sets and restyle them into one consistent look, with an MCP server.
+- [Motion](../sites/motion-dev.md): Former Framer Motion for React, JS and Vue: MIT core, free docs MCP and skill, paid Motion+ extras.
+- [MotionSites AI](../sites/motionsites.md): Prompt library of illustrated website concepts, with category filters, copyable prompts and an authenticated MCP.
+- [MotionVideo](../sites/motionvideo.md): Gallery of motion videos made by coding agents, each shown with the prompt that produced it, plus named moves and a free MCP catalogue.
+- [MotionWiki](../sites/motionwiki.md): Browse creative systems and free skill previews, or study its own editorial catalog and live project previews for web and brand inspiration.
+- [Mozaika](../sites/mozaika.md): 588 real products decoded into measured design systems, screens and sections, queryable over MCP with DESIGN.md and token export.
+- [NameThatUI](../sites/name-that-ui.md): A visual dictionary of UI elements that turns a bad description into the right name, the API symbol and an agent prompt.
+- [Neat Icons](../sites/neaticons.md): 8,600+ icons in six styles on a 24px grid with SVG, React, Figma and MCP; 201 free, $49 one-time paid.
+- [Neuform](../sites/neuform.md): Remixable AI-generated landing pages with per-template design breakdowns and 71 copyable prompt skills.
+- [Nicelydone](../sites/nicelydone.md): Library of real SaaS screens, flows and components from 500+ apps, searchable by the words on screen.
+- [No AI Slop Manifesto](../sites/slop-manifesto.md): The No AI Slop manifesto from the AIE Code Summit, a short set of principles for shipping designed interfaces.
+- [Nuxt UI](../sites/nuxt-ui.md): Free Vue UI library of 125+ accessible components on Reka UI and Tailwind CSS, with MCP, agent skill and an llms.txt family.
+- [Octopus.do](../sites/octopus.md): Visual sitemap builder for website structure and wireframes, with MCP, API and ChatGPT and Claude integrations.
+- [One Design](../sites/one-design.md): Browser studio for bento grids, App Store screenshots, device frames, backdrops and social sizes, with an MCP server.
+- [One Page Love](../sites/one-page-love.md): One-page sites and section examples; filter by style and page type, or query its free MCP for screenshots and live references.
+- [OpenDesign](../sites/open-design.md): Apache-2.0 local design engine for coding agents, with 151 forkable DESIGN.md packages, a large skill catalogue and MCP.
+- [OpenMotion](../sites/openmotion.md): Free closed desktop app that drives your Claude Code or Codex CLI to turn a brief into editable launch videos; nothing for your own agent to call.
+- [OrbUI](../sites/orbui.md): 113 animated React components for AI interfaces with design tokens, five motion personalities and a free tier of 20.
+- [Outclass](../sites/outclass.md): AI app designer that turns prompts, screenshots or recordings into mobile screens, editable Figma layers and MCP output.
+- [PanelUI](../sites/panelui.md): MIT React Native component library for Expo, with Tailwind styling, live examples and agent resources.
+- [PANO](../sites/pano.md): Searchable design reference library of 70,000+ described and tagged examples, with a Figma moodboard plugin and hosted MCP server.
+- [Pattterns](../sites/pattterns.md): Animated seamless background generator with 23 patterns, 160+ styles, cursor reactions, code exports and an MCP server on Pro.
+- [Penpot](../sites/penpot.md): MPL-2.0, self-hostable Figma alternative with CSS Flex/Grid layout, W3C-format design tokens and an official MCP server.
+- [posts.design](../sites/posts-design.md): Real company social posts, headers and OG images by post purpose, with a public JSON search API.
+- [Preline UI](../sites/preline.md): Tailwind components with headless JS plugins under MIT plus Fair Use terms; agent skills, block prompts, paid hosted MCP.
+- [Premotio](../sites/premotio.md): Browser motion editor that turns still designs into looping videos with presets, plus a remote MCP server for Pro users.
+- [Prestige UI](../sites/prestige-ui.md): Animated React components and page blocks for Tailwind and Motion, installed as source with the shadcn CLI; 48 free, rest paid.
+- [Prompt Kit](../sites/prompt-kit.md): MIT shadcn components for chat UIs: prompt input, auto-scrolling conversation, reasoning, tool-call and citation views.
+- [Proper UI](../sites/properui.md): MIT web-app design references an agent can search and install: 233 full pages, 13 flows, 446 sections, MCP, CLI, skill and llms.txt.
+- [Rainbrand Brand Guidelines](../sites/rainbrand.md): Library of 200 brand guideline pages covering logos, colours, fonts and voice, each with a downloadable Brand Skill for agents.
+- [Ramps](../sites/ramps.md): One brand hex becomes OKLCH ramps and light/dark semantic tokens with enforced AA/AAA, via llms.txt and a JSON API.
+- [Re UI](../sites/re-ui.md): KeenThemes' shadcn registry with data grid, Gantt and calendar primitives, paid blocks and an MCP server.
+- [React Bits](../sites/reactbits.md): Large catalogue of animated React components and WebGL backgrounds (GSAP, three.js, Framer Motion) with an llms.txt index.
+- [Recent](../sites/recent-design.md): Curated visual feeds for websites and other design work, with source links, style tags and a directory of third-party agent skills.
+- [Recordmee](../sites/recordmee.md): Gallery of 3D and landing page prompts with previews, plus a paid skill and prompt packs for rebuilding them.
+- [Refero](../sites/refero.md): Search real web and app screens by page type, UX pattern, element, flow, company, colour or font.
+- [Refero Styles](../sites/refero-styles.md): 2,000+ real brand styles extracted into agent-readable DESIGN.md files, searchable by mood, with an MCP connection.
+- [Refs](../sites/refs-video.md): Motion design video archive with 615 films, filters by shape and length, shot breakdowns and an MCP server for agents.
+- [Refs.Gallery](../sites/refs-gallery.md): Dark 16:9 screenshot grid of 2,163 sites set entirely in a system stack, with display type tracked in at minus 0.06em.
+- [registry.directory](../sites/registry-directory.md): Discovery layer for shadcn/ui registries: browse, search and compare 163 public registries with JSON index, Markdown and OpenAPI.
+- [Reicon](../sites/reicon.md): 2,630 MIT UI icons in Outline and Filled, with framework packages, llms files and an MCP server.
+- [Remocn](../sites/remocn.md): 308 Remotion video components plus an agent skill that composes launch and demo videos from them.
+- [Retro Design System](../sites/retro-design-system.md): Fifty-three retro HTML and CSS themes for agents, from Windows 95 and CRT to vaporwave, GeoCities, Risograph and Bauhaus.
+- [Rive](../sites/rive.md): Agent-native 2D and 3D engine with an RML-based CLI, MIT runtimes and a paid editor; free exports play a splash screen.
+- [SakaniUI](../sites/sakaniui.md): Token-driven React design system with a Liquid Glass surface layer, 130+ components, 42 blocks and Figma parity.
+- [Sceneries](../sites/sceneries.md): Art-directed AI image library with the prompt, palette and mood behind each visual; free browsing and licensed stock via Plus.
+- [Screenshot to Code](../sites/screenshot-to-code.md): MIT tool turning screenshots, recordings or text into HTML/Tailwind/React/Vue code; hosted or self-hosted.
+- [Scrolltide](../sites/scrolltide.md): Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.
+- [Shadcn Labs](../sites/shadcn-labs.md): Index of the independent Shadcn Labs registries: termcn, pdfcn, emailcn, ogimagecn, shadercn and more.
+- [Shadcn Studio](../sites/shadcn-studio.md): ThemeSelection's shadcn suite: blocks, templates, theme generator, Figma kit and an MCP; strict site licence.
+- [shadcn-cssinjs](../sites/shadcn-cssinjs.md): MIT port of the full shadcn/ui set to StyleX on Base UI, with the same CSS variables, Markdown docs mirrors and a site skill.
+- [shadcn/ui](../sites/shadcn-ui.md): Accessible React components copied into your repo and edited freely, with llms.txt, a CLI and an MCP registry.
+- [shadcnblocks](../sites/shadcnblocks.md): 4,000+ paid shadcn marketing and app blocks and templates at review, in Radix, Base UI and React Aria builds, via CLI or MCP.
+- [Shaders](../sites/shaders.md): MIT WebGPU component library with 200 shader effects for React, Vue, Svelte and Solid, plus a paid pro library, visual editor and MCP server.
+- [shieldcn](../sites/shieldcn.md): shadcn-styled README badges, charts and headers from 45+ providers, with a README builder and agent skill.
+- [Shoogle](../sites/shoogle.md): Searches items across all shadcn registries from the web, the CLI or a remote MCP server.
+- [Site of Sites](../sites/site-of-sites.md): Wix gallery of about 600 sites with a pure-blue serif display on white, 16:9 screenshot tiles and four crossable tag axes.
+- [Siteinspire](../sites/siteinspire.md): A curated website gallery with filters for visual style, site type, subject and platform, plus screenshots and links to the live work.
+- [SkySend](../sites/skysend.md): Minimal encrypted file-sharing landing page that explains its security model through a centered hero, terminal install example and concise proof points.
+- [Slidshift](../sites/slidshift.md): Library of 1,180 designed presentation slides in 45 categories, copyable to Figma or as HTML for AI chats; 135 free.
+- [Smooth UI](../sites/smooth-ui.md): 198 MIT animated components with a large AI-interface set, llms.txt, JSON catalog and a no-auth REST API.
+- [Snapicon](../sites/snapicon.md): 1,671 animated SVG icons for React and Next.js: 250 free, one-time Pro licences, shadcn registry, Figma, MCP server and llms.txt.
+- [Spline](../sites/spline.md): Browser and desktop 3D tool with an event system, code and glTF export, and an MCP server in the desktop app.
+- [squig](../sites/squig.md): A wireframing canvas where real UI components render as hand-drawn sketches, with an agent bridge into the open tab.
+- [SRCL](../sites/srcl.md): Terminal-aesthetic React kit plus matching CLI framework, with llms.txt, AGENTS.md catalogue and porting skills.
+- [startercn](../sites/startercn.md): MIT Next.js template for publishing your own shadcn registry, with Fumadocs docs, llms.txt and skill discovery.
+- [Streamline](../sites/streamline.md): Icon, illustration and element library with coordinated styles, free tier with credit, paid plans, MCP and API access.
+- [Stripe](../sites/stripe.md): Payment platform API reference: language-switchable code samples, a clear endpoint catalog and an embedded API explorer.
+- [StyleKit](../sites/stylekit.md): Library of 154 visual UI styles with tokens, component recipes, Tailwind constraints, prompts, MCP server, skill and CLI.
+- [StyleMoth](../sites/stylemoth.md): Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.
+- [Supabase](../sites/supabase.md): Open source Postgres platform docs: guide and reference paths organized by product, client libraries in many languages, MCP and llms.txt.
+- [Tabbied](../sites/tabbied.md): 338 seeded geometric patterns as an MIT npm/React package, with a CLI and a hosted MCP.
+- [termcn](../sites/termcn.md): Ink and OpenTUI terminal components via shadcn CLI, including agent chat, tool-approval and diff-review widgets.
+- [theSVG](../sites/thesvg.md): 7,400+ brand and cloud icons with light, dark and wordmark variants, MCP, skill and CLI; licences vary per file.
+- [ThinkUI](../sites/thinkui.md): Hosted MCP server giving coding agents screens, flows, components, animated icons and typefaces from shipped products.
+- [Transitions.dev](../sites/transitions-dev.md): Curated product-UI transitions as portable CSS, with an agent skill, CLI and live Refine timeline.
+- [Twentyfirst UI](../sites/twentyfirst-ui.md): Two MIT-licensed React UI kits, Halo and Pro, sharing one component API so a product can swap its look without changing code.
+- [TypeUI](../sites/typeui.md): Style-named design skills (SKILL.md + DESIGN.md) via an MIT CLI/registry and a paid hosted MCP.
+- [uberdesigner](../sites/uberdesigner.md): 200+ AI website templates and UI components, each a prompt for Claude, Codex or Cursor plus a Vite and React project.
+- [UI Discovery](../sites/ui-discovery.md): Search real website, app and section captures by product, industry, style or query, with palettes, type and an MCP/API for agents.
+- [UI SFX](../sites/uisfx.md): 78 semantic UI sound cues in 12 swappable packs; MIT runtime, CC0 audio, llms.txt and agent guide.
+- [UI Style Guide](../sites/ui-style-guide.md): Free reference of 67 UI design styles in 10 categories, each with a live demo, palette, CSS notes and a prompt for coding agents.
+- [ui taste (uitaste.dev)](../sites/uitaste-dev.md): Library of 1,350 measured web pages, captured on desktop and mobile with fonts, colours, spacing and an agent skill for Claude Code.
+- [UIAble](../sites/uiable.md): 790+ components, 390+ blocks and templates built on shadcn/ui and Base UI, with command-palette-searchable docs.
+- [Uiuno](../sites/uiuno.md): Early shadcn workspace where a bot collects motion and shader effects into registries; credit to originals is lost.
+- [Uizze](../sites/uizze.md): Searchable library of real web and iOS screens and user flows, built to give coding agents design taste.
+- [unstill](../sites/unstill.md): Copy-paste React components, motion pieces, shaders and complete sites; free core, Pro prompts, Studio adds source and MCP.
+- [User Interface Wiki](../sites/user-interface-wiki.md): Raphael Salaja's nine demo-rich articles on motion, sound and type, installable as a 152-rule agent skill.
+- [UX Metrics](../sites/uxmetrics.md): Research platform for card sorts, tree tests, first-click tests and prototypes, with MCP, REST API and CLI access.
+- [UX Patterns for Developers](../sites/ux-patterns-for-developers.md): 92+ UI patterns, 10 decision guides and a glossary for front-end devs, with an MCP server, WCAG checks and a free MIT licence.
+- [v0](../sites/v0.md): Vercel's prompt-to-app builder on Next.js and shadcn/ui, with an OAuth MCP server, a Platform API and full docs as llms.txt.
+- [Venust Backgrounds](../sites/venust-backgrounds.md): CC0 AI hero backgrounds sorted by page slot, each with its prompt; llms.txt and Markdown for agents.
+- [Vessa](../sites/vessa.md): Paid hosted brand guidelines with motion tokens, a public brand.json and llms.txt per brand, and an OAuth MCP.
+- [VibePrompts](../sites/vibeprompts.md): Library of prompts organised by page section (pricing, hero, forms) to paste into any AI assistant.
+- [VibeUI](../sites/vibeui.md): 92 copyable layout-only prompts in 15 section types, each paired with a style screenshot.
+- [VividSites](../sites/vividsites.md): A prompt library of cinematic website examples, with filters, free previews, source videos and an MCP search route.
+- [Website Designs by Chris Lemke](../sites/chris-lemke-website-designs.md): Collection of 314 web design aesthetics, each with a design guide and a standalone HTML and CSS example page, plus an agent skill.
+- [What Ships](../sites/what-ships.md): About 2,220 startup launch videos from X, with llms.txt, an OpenAPI description and a JSON index.
+- [WunderUI](../sites/wunderui.md): Agentic React and Figma design system with 194 components, 285 screens, 181 motion effects, MCP, skills and DESIGN.md.
+- [Zeplin](../sites/zeplin.md): Design delivery workspace for specs, annotations, flows and design system cataloguing, with MCP, API and CLI access.
+- [zeroheight](../sites/zeroheight.md): Design system management platform: connect Figma, Storybook and code, publish docs, manage tokens and give agents context over MCP.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing

@@ -20,324 +20,324 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 ## All sources
 
 <!-- atlas:sources:start -->
-- [1000 Posters 1000 Trends](../sites/1000-posters-1000-trends.md) — Analyses about 1,000 film posters from 100 Films 100 Posters by graphic technique, showing technique usage and logo placement by year.
-- [10xShivam](../sites/10xshivam.md) — Dark developer portfolio using dashed outlines, serif headings and expandable work entries to structure a long page.
-- [81-web](../sites/81-web.md) — A Japanese web design archive with filters for type, category, color, font, tags, studio and date, plus desktop/mobile and cover/masonry views.
-- [8bitcn](../sites/8bitcn.md) — Retro 8-bit shadcn/ui skin: 101 components, 63 blocks, game UI pieces and themes.
-- [a-fresh](../sites/a-fresh.md) — A categorized website and component archive with previews, desktop and mobile views, and filters for design traits.
-- [A1](../sites/a1-gallery.md) — A curated gallery of live websites, full pages and individual sections, with visual filters and measured design details.
-- [AAL Poster Archive](../sites/aal-poster-archive.md) — Digitized collection of 4,000+ posters from the Art Academy of Latvia, printed between 1899 and 1989, with search and an Explore Lab.
-- [Aditya Logs](../sites/adityalogs.md) — Monospace portfolio with inline emphasis, an activity sidebar and a compact, terminal-like visual language.
-- [Aesthetics Wiki](../sites/aesthetics-wiki.md) — Community wiki listing hundreds of named aesthetics across internet culture, fashion, eras and subcultures, with visual indexes and comparisons.
-- [Agent UI Atlas](../sites/agent-ui-atlas.md) — CC-BY catalogue of 734 UI design languages, 36 image-layer and 18 motion-layer styles with visual cues and agent resources.
-- [AIGA Design Archives](../sites/aiga-design-archives.md) — AIGA archive of 20,000+ communication design selections since 1924, browsable by colour, year, format and keyword.
-- [AKU](../sites/aku.md) — Tallinn studio portfolio with spacious project listings, expressive typography and colorful visual identity case pages.
-- [Alicia Mersy](../sites/alicia-mersy.md) — A personal brutalist site with a raw, experimental layout and bold typography.
-- [Animesh Thakur](../sites/animesh-thakur.md) — A grid-based portfolio with offset display lettering, diagonal section dividers, project cards and a compact music player.
-- [Anjil](../sites/anjil-ink.md) — A restrained developer portfolio pairing a dithered travel photograph with a serif headline, concise biography and compact work timeline.
-- [Anzal Abidi](../sites/anzal-abidi.md) — A personal portfolio that frames a professional story with classical paintings, editorial type and a chaptered timeline.
-- [Apex Legends](../sites/apex-legends.md) — A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
-- [Arabic Design Archive](../sites/arabic-design-archive.md) — Documentary archive of Arabic design and visual culture, filterable by material and creator, with high-resolution requests and donations.
-- [Archives Design](../sites/archives-design.md) — Deep archive of historic design books, type specimens, brand manuals and ephemera, filtered by period, language and topic.
-- [Armin Unruh](../sites/armin-unruh.md) — An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
-- [Art of the Title](../sites/art-of-the-title.md) — Archive and editorial site about title sequences, with films, interviews, designer and studio credits and an RSS feed.
-- [ArtCenter Spring 2025 Grad Show](../sites/artcenter-grad-show-spring-2025.md) — A clean, searchable graduate portfolio catalogue with department routes, term filters and individual project pages.
-- [Ashutosh Tiwari](../sites/ashutosh-tiwari.md) — A long-form developer portfolio framed by a wide illustrated hero, dashed grid rules, project cards and a command palette.
-- [Athrix](../sites/athrix.md) — Developer portfolio with an editorial serif headline, dotted page grid and pale botanical accents.
-- [Atmos](../sites/atmos.md) — OKLCH palette workspace with shade, gamut and contrast tools for building UI color systems.
-- [Axis-Praxis](../sites/axis-praxis.md) — Browser playground for variable fonts, with sliders for axes, fit-to-width and layout demos for testing real fonts.
-- [Basement Studio](../sites/basement-studio.md) — A neo-brutalist studio site with hard edges, dark mode and bold motion, tagged across several style labels at once.
-- [Bauhaus-Archiv / Museum für Gestaltung](../sites/bauhaus-archiv.md) — Museum and research site for the world's largest Bauhaus collection, with one million objects, exhibitions, stories and a podcast.
-- [Behance](../sites/behance.md) — Adobe's portfolio network of long-form case studies for branding, type and UI; blocks AI crawlers and scripted access.
-- [Best Designs on X](../sites/bestdesignsonx.md) — Hourly feed of 9,400+ credited design posts from X, plus Instagram, Dribbble, Behance, fonts, app icons and OG images; Panda Network, sponsor-funded.
-- [Best Free Fonts](../sites/best-free-fonts.md) — A searchable font catalog with live specimens, variable-font details and license information on each font page.
-- [Bethesda](../sites/bethesda.md) — A game studio hub with a dark theme, rounded cards, a franchise grid and a hidden navigation.
-- [Billy Ireland Cartoon Library & Museum](../sites/billy-ireland.md) — Ohio State museum and library holding the world's largest collection of cartoon and comics material, with digital collections and exhibits.
-- [Blizzard](../sites/blizzard.md) — A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
-- [Book Cover Archive](../sites/book-cover-archive.md) — Curated archive of book cover design, browsable by genre and designer, with an RSS feed and cover credits.
-- [Bounshy](../sites/bounshy.md) — A live Framer specimen for glitching text, particle trails and configurable colour treatments on hover.
-- [BP&O](../sites/bpando.md) — Independent reviews of brand identity and packaging projects, with a searchable archive, guides and a paid Plus membership.
-- [Brand New](../sites/brand-new.md) — Daily publication of logo and identity reviews by UnderConsideration, with an archive of more than 7,000 posts.
-- [British Cartoon Archive](../sites/british-cartoon-archive.md) — University of Kent archive of 200,000+ British editorial, political and pocket cartoons from the 19th century to today.
-- [Browse.cool](../sites/browse-cool.md) — A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
-- [BRRRANDING](../sites/brrranding.md) — Human curated identity projects with filters for industry, colour, typography, medium and year, linked to original case studies.
-- [Bruno Tome](../sites/bruno-tome.md) — A brutalist site with decorative typography, hover animation and a raw, editorial feel.
-- [Brutal Web](../sites/brutalweb.md) — A curated gallery of neo-brutalist websites with raw concrete aesthetics and functional design.
-- [Brutalist Garden](../sites/brutalist-garden.md) — A curated gallery of brutalist website inspiration with utilitarian simplicity and raw aesthetics.
-- [Brutalist Websites](../sites/brutalist-websites.md) — Gallery of brutalist sites, with the style defined up front as a reaction against comfortable, polished web design.
-- [Bungie](../sites/bungie.md) — A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
-- [Business Cards on the Web — STstudio](../sites/business-cards-on-the-web.md) — A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
-- [Butterick's Practical Typography](../sites/practical-typography.md) — Online book of opinionated practical typography rules, with a ten-minute summary, key rules and advice on text, layout and page composition.
-- [CARI](../sites/cari.md) — The Consumer Aesthetics Research Institute: dated, credited pages on consumer-era looks such as Y2K, Neo-Y2K and Frutiger Aero, each with a gallery.
-- [Case Study Club](../sites/case-study-club.md) — A weekly design publication with a restrained, print-like layout for long-form notes, portfolios and design links.
-- [CD Projekt Red](../sites/cd-projekt-red.md) — A studio site with a giant centered wordmark, a manifesto statement and a culture block.
-- [Cerebrium](../sites/cerebrium.md) — An AI infrastructure site with a polished, technical design and an Awwwards Site of the Day award.
-- [Chloé Maillot](../sites/chloe-maillot.md) — A quiet design-engineer portfolio combining short editorial notes, a small component catalogue and a handmade image grid.
-- [Chornobyl Exclusion Zone — Banda](../sites/chornobyl-exclusion-zone.md) — Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
-- [Chrissie Abbott](../sites/chrissie-abbott.md) — A brutalist gallery site with bold colour, collage-like composition and a playful, raw feel.
-- [Chronicle](../sites/chronicle.md) — AI deck builder on a freeform canvas, sold on brand rules and designer-made templates rather than on generating slides from nothing.
-- [CIRKA®](../sites/cirka.md) — Singapore creative portfolio pairing extreme condensed display type and compact project metadata with a cream canvas and full case studies.
-- [Coca-Cola Visual System](../sites/coca-cola-visual-system.md) — Coca-Cola’s 2026 identity announcement and embedded film show how its signature assets extend across packaging, retail and digital work.
-- [Collletttivo](../sites/collletttivo.md) — Independent open-source type foundry with 16 OFL typefaces, specimens and downloads, free for personal and commercial work.
-- [Color.review](../sites/color-review.md) — WCAG 2.1 contrast checker with pass/fail lines on the picker and shareable pair links.
-- [Control](../sites/control.md) — A site that uses neo-brutalism with a control-panel aesthetic and bold, technical styling.
-- [Covering Photography](../sites/covering-photography.md) — Archive and resource on the relationship between photography history and book cover design, browsable by photographer, author, publisher and genre.
-- [coverjunkie](../sites/coverjunkie.md) — Magazine cover archive celebrating creative covers and their designers since 2010, with categories, title search and llms.txt.
-- [Craft](../sites/craft-gustavo-fior.md) — Short design-engineering notes pair practical interface principles with small live demos and before-and-after comparisons.
-- [Craftwork](../sites/craftwork.md) — 40,000+ illustrations, mockups, fonts and templates; the Pro plan adds an OAuth MCP server and an agent setup wizard.
-- [CSS Text Effects](../sites/css-text-effects.md) — 90 copy-ready animated text effects in pure CSS, with custom-property colour tokens.
-- [CSSline](../sites/cssline.md) — A long-running web design gallery with tagged site previews, a tag browser and direct links to current sites.
-- [Curated](../sites/curated-design.md) — Live-site gallery of 2,946 websites filtered by industry and style, with a section library for comparing page blocks.
-- [CyberBrokers](../sites/cyberbrokers.md) — A sci-fi IP site built as a fictional futuristic OS, with holographic interfaces and glitchy components.
-- [Cyberpunk 2077](../sites/cyberpunk-2077.md) — The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.
-- [daisyUI](../sites/daisyui.md) — MIT Tailwind plugin of semantic component classes and themes; llms.txt doubles as a skill, paid Blueprint MCP.
-- [Daniel White](../sites/daniel-white.md) — A portfolio presented as an illustrated book, with warm paper tones, editorial serif typography and chapter-like project navigation.
-- [Dark Mode Design](../sites/dark-mode-design.md) — About 380 dark-by-default websites, hand-picked since 2020; plain paginated grid, no filters.
-- [Dead Simple Sites](../sites/dead-simple-sites.md) — A screenshot-led archive of minimal websites, with creator names and direct visit links in a sparse grid.
-- [Death of Typography](../sites/death-of-typography.md) — Singapore type collective whose home page is a cropped 380px marquee in its own face, plus a specimen tester with 27 sliders.
-- [Departure Mono](../sites/departure-mono.md) — Free OFL pixel monospace font by Helena Zhang with box drawing, Cyrillic and Greek.
-- [Design -isms](../sites/design-isms.md) — Visual reference board of 49 design movements with effects, colour, typography, layout and motion references plus implementation guides.
-- [Design Academy Eindhoven Graduation Show 2025](../sites/design-academy-eindhoven-graduation-show-2025.md) — DAE's 2025 graduate exhibition page links its visual show presentation to a filterable archive of individual BA and MA projects.
-- [Design Minis](../sites/design-minis.md) — Directory of small design tools filtered by category and price, including effects, backgrounds, motion, type and image editors.
-- [Design Reviewed](../sites/design-reviewed.md) — Independent graphic design archive of 11,000+ artefacts, filterable by format, designer, date and movement, with occasional paid articles.
-- [DESIGN.md](../sites/designmd.md) — Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
-- [Design.md Store](../sites/designmd-store.md) — 51 free brand-inspired DESIGN.md packs plus clear docs on the Google DESIGN.md format; strict reuse terms.
-- [DesignMD (designmd.me)](../sites/designmd-me.md) — Credit-based URL-to-DESIGN.md generator with CLI, agent skill, Figma import and a free Discover gallery.
-- [DesignMD.cc](../sites/designmd-cc.md) — Free URL-to-DESIGN.md generator measuring live CSS, with an MIT CLI and a benchmark library.
-- [designmd.supply](../sites/designmd-supply.md) — Free open-source domain-to-DESIGN.md generator; copy as markdown, Tailwind v4 theme or CSS variables.
-- [DesignSorcery](../sites/design-sorcery.md) — Website gallery with scroll-video previews, screenshot modes, and filters for visual style, framework, color and industry.
-- [Destiny](../sites/destiny.md) — Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.
-- [Devault](../sites/devault.md) — Library of 2,383 DESIGN.md systems free to copy, each exportable to nine formats, alongside a paid reference collection and an MCP server.
-- [Dhruv Deora](../sites/dhruv-deora.md) — A playful portfolio pairing editorial typography and colorful project tiles with small pixel-art interactions.
-- [Dhruv Jaradi](../sites/dhruv-jaradi.md) — A portfolio framed by a dotted banner, hairline grid, hatched section breaks and small interactive profile details.
-- [DIA Studio](../sites/dia-studio.md) — A design studio archive with a dense monochrome work mosaic, compact filters and individual project overlays.
-- [Diseño Nacional](../sites/diseno-nacional.md) — Free graphic design archive of Chile with about 5,000 images from 1840 to 2000 across posters, editorial, advertising, brands and illustration.
-- [Dither Kit](../sites/dither-kit.md) — Dithered canvas charts (area, bar, pie, radar) with a Recharts-style API and a single Markdown docs file.
-- [Ditther](../sites/ditther.md) — A browser editor and effect gallery for pixel, dither, ASCII and print-like treatments across still images and motion.
-- [DNP Foundation Collection Database](../sites/dnp-collection-database.md) — Japanese collection database with the DNP Graphic Design Archive, Ikko Tanaka Archive and Tyler Graphics Archive, searchable in English and Japanese.
-- [DotForge](../sites/dotforge.md) — Browser tool with 51 animated effects, dither patterns and post-FX; exports PNG, video or an HTML embed.
-- [Dune: Spice Wars](../sites/dune-spice-wars.md) — A strategy game site with a sci-fi theme, scrollytelling and large fonts on a dark base.
-- [Duolingo Art Style](../sites/duolingo-art-style.md) — Duolingo’s illustrated guide to readable vector shapes, expressive characters, negative space and playful visual storytelling.
-- [Edinburgh College of Art Graduate Show 2025](../sites/eca-graduate-show-2025.md) — Edinburgh's cross-school 2025 graduate archive, searchable by discipline and theme, with student portfolios and curated collections.
-- [EISAKA DESIGN](../sites/eisaka-design.md) — Riga designer portfolio with spacious project cards for visual identity, packaging and print work.
-- [El Futuro Que Fue](../sites/el-futuro-que-fue.md) — A brutalist site with a raw layout and bold, experimental typography.
-- [Elden Ring](../sites/elden-ring.md) — A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.
-- [Estilo Mongarde](../sites/estilo-mongarde.md) — MIT agent skill that applies Matheus Mongarde's ZapFlow OS dashboard style, with light and dark CSS, React components, icons and examples.
-- [everywhere.tools](../sites/everywhere-tools.md) — Small hand-picked set of 20 experimental type tools, open-source foundries, generative image tools and portfolio builders for designers.
-- [Experimental Jetset](../sites/experimental-jetset.md) — Amsterdam graphic design studio archive with category filters, alphabetical and chronological sorting, and image-led project records.
-- [Fancy Components](../sites/fancy-components.md) — Playful MIT React effects: text swaps, variable-font play, Matter.js gravity, with llms.txt and shadcn registry.
-- [Feastables](../sites/feastables.md) — MrBeast's snack brand uses neo-brutalism with bold chunky buttons and sticker-like graphics for a high-energy, tactile feel.
-- [FES Brand Library](../sites/fes-brand-library.md) — Public brand library with rules, examples and downloadable templates for logo, colour, type, imagery, print and event media.
-- [FigChallenge](../sites/figchallenge.md) — A community platform that uses neo-brutalism with raw UI elements, colour blocking and playful typography.
-- [Figma](../sites/figma.md) — The default design canvas, with Dev Mode, Code Connect and a remote MCP server that reads designs and writes back to the canvas.
-- [Final Fantasy XIV](../sites/final-fantasy-xiv.md) — A fantasy MMO site with a rich, colourful palette, large character art and a dense, information-heavy layout.
-- [Fiorucci](../sites/fiorucci.md) — A shop site with a brutalist style, bold imagery and a raw, editorial feel.
-- [Firewatch](../sites/firewatch.md) — A launching-soon game page that uses a forest parallax effect, minimal layout and a newsletter signup to build anticipation.
-- [Fluid Type Scale Calculator](../sites/fluid-type-scale.md) — Calculator that generates fluid font size variables with CSS clamp, with preview, container units and rem output.
-- [FlyonUI](../sites/flyonui.md) — Semantic Tailwind classes plus bundled Preline JS plugins; MIT with Preline Fair Use terms inherited, paid Pro blocks and MCP builder.
-- [Folios.Gallery](../sites/folios-gallery.md) — 23 hand-picked, expressive designer and studio portfolio sites, split into Individual and Studio, from the curator of Browse.cool.
-- [Font In Logo](../sites/fontinlogo.md) — Searchable database of the typefaces behind famous brand, film and game logos, with verified, based-on, modified and community labels.
-- [Font Library](../sites/font-library.md) — Community font catalogue with 1,420 fonts at review, licence filters, specimen pages and an Atom feed.
-- [Font Squirrel](../sites/font-squirrel.md) — Hand-picked library of free commercial-use fonts with a webfont generator and a font identifier.
-- [FontFridge](../sites/fontfridge.md) — Google Fonts browser that filters by what type does — OpenType features, variable axes, writing systems, colour — with JSON catalogs for agents.
-- [Fontjoy](../sites/fontjoy.md) — Tool that generates balanced font pairings with one click, from a curated Google Fonts list, using deep learning.
-- [Fontpair](../sites/fontpair.md) — Browser for 3,000+ curated Google Fonts pairings, with live previews using your own content and saved favourites.
-- [Fonts In Use](../sites/fonts-in-use.md) — Archive of real typography across web, print, identity and packaging, searchable by typeface, format, topic and visual tag.
-- [Fontshare](../sites/fontshare.md) — 100 free families from Indian Type Foundry with a CSS/JSON API; 64 are proprietary with strict no-modify terms.
-- [Fontsource](../sites/fontsource.md) — 2,381 open fonts at review packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.
-- [Framio](../sites/framio.md) — Full-page desktop and mobile captures of curated websites, with extracted palettes and filters for industry, style, colour and typeface.
-- [From Form](../sites/from-form.md) — A studio site with neo-brutalist styling, bold composition and an editorial feel.
-- [Frontend Design](../sites/anthropic-frontend-design.md) — Anthropic's Apache-2.0 agent skill that pushes generated UI toward a deliberate visual identity instead of defaults.
-- [Frutiger Aero Archive](../sites/frutiger-aero-archive.md) — Digital museum of Frutiger Aero and 2000s styles, with wallpapers, icons, resources, music, videos, history pages and a forum.
-- [Fusion Pixel Font](../sites/fusion-pixel-font.md) — Open pixel family in 8, 10 and 12px with pan-Latin and CJK coverage, built from six sources and shipped in eleven file formats.
-- [Gallereee](../sites/gallereee.md) — A portfolio gallery filterable by visual style, with individual records that link to the published sites.
-- [Galmuri](../sites/galmuri.md) — Pixel font family in six cuts covering all 11,172 Hangul syllables, installed via npm or one CSS link and licensed under the OFL.
-- [getdesign.md](../sites/getdesign-md.md) — ~73 free MIT brand-analysis DESIGN.md files with previews and a one-command CLI install.
-- [Ghostty](../sites/ghostty.md) — Terminal emulator homepage that puts one large ASCII ghost inside a minimal window frame on a near-black canvas.
-- [God of War](../sites/god-of-war.md) — A cinematic game site with a dark, atmospheric base, large-scale imagery and a strong typographic hierarchy.
-- [Good Measure](../sites/good-measure.md) — A site that uses neo-brutalism with structured chaos, balancing nostalgia and modernity.
-- [Google Evolving Identity](../sites/google-evolving-identity.md) — Google's 2015 identity story, with visual studies of its logotype, animated dots, compact G, color and product applications.
-- [Gradient Buttons](../sites/gradient-buttons.md) — Gallery of copy-paste CSS gradient buttons.
-- [GT Maru](../sites/gt-maru.md) — A neo-brutalist site that uses animation clearly and meaningfully, with bold type and thick borders.
-- [Gurafiku](../sites/gurafiku.md) — Archive of Japanese graphic design covering posters, album covers, illustrations and influential designers.
-- [Hallmark](../sites/hallmark.md) — MIT anti-slop skill from Together AI: picks the page structure first, then runs 57 slop-test gates.
-- [Halo Waypoint](../sites/halo-waypoint.md) — The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.
-- [Harshit Raghuwanshi](../sites/harshit-raghuwanshi.md) — A developer portfolio mixing a pixel-art workstation banner, modular project cards and a compact command palette.
-- [HAWRAF (broken)](../sites/hawraf.md) — A studio site with a brutalist layout, bold typography and an experimental, raw feel.
-- [Hellboy Web of Wyrd](../sites/hellboy-web-of-wyrd.md) — A single-page game launch site that turns Mike Mignola's comic art into the interface, with large areas of negative space and a controlled, occult palette.
-- [Heydays](../sites/heydays.md) — Historical Oslo studio portfolio with a warm editorial home page and archived branding cases.
-- [History of Advertising Trust](../sites/history-of-advertising-trust.md) — UK archive of British advertising heritage with commercials, print ads, brand archaeology and research services.
-- [HK Grotesk Wide](../sites/hk-grotesk-wide.md) — A wide display family presented with bold green poster layouts and an editable preview across every weight.
-- [Httpster](../sites/httpster.md) — A large gallery of website captures with separate filters for visual styles and site types, linking each reference to its live source.
-- [Huetone (stale)](../sites/huetone.md) — LCH/OKLCH palette editor that lines up tone steps across hues, with WCAG and APCA readouts.
-- [Hyperbrowser DESIGNMD](../sites/hyperbrowser-design-md.md) — Paste a domain, get a basic Google-style DESIGN.md via Hyperbrowser's branding API (bring your own key).
-- [Ichiban Motorcycle](../sites/ichiban-bike.md) — A single-site visual reference for restrained product storytelling with oversized color, a centered object and tightly ordered labels.
-- [Identity Designed](../sites/identity-designed.md) — Index of brand identity projects with the studios credited, presented as case studies rather than screenshots.
-- [IndexStyle](../sites/indexstyle.md) — Sourced dictionary of 776 design styles with eras, comparisons, web and app style guides, JSON API and a read-only MCP server.
-- [India Street Lettering](../sites/india-street-lettering.md) — Visual archive and book on Indian street lettering, with collections by script, city, lettering style and type of establishment.
-- [Inspiration Grid](../sites/inspiration-grid.md) — Daily art, illustration, branding and typography magazine since 2011; broad moodboard fuel, little interface content.
-- [Inspora](../sites/inspora.md) — Small, fresh archive of recent design work tagged by industry, color and style.
-- [Interface Design](../sites/interface-design.md) — Craft skill for dashboards and SaaS UI that saves design decisions to system.md across sessions.
-- [Interfaces](../sites/interfaces.md) — Design-engineering magazine whose issues pair writing on type, motion and colour with interactive demos, source code and agent skills.
-- [Internet Aesthetics](../sites/internet-aesthetics.md) — Reference for 168 named visual styles with origins, palettes, type, visual markers, real examples, DESIGN.md files and MCP access.
-- [iPhone](../sites/iphone.md) — Apple’s current iPhone lineup page shows product storytelling through large photography, spacious type, horizontal navigation and feature cards.
-- [Japan Web Design Gallery](../sites/japan-web-design.md) — An English-language gallery of Japanese websites with visual mood filters and short editorial commentary on individual picks.
-- [Juliette](../sites/juliette.md) — A designer’s portfolio pairing restrained editorial typography with a playful, layered collage of personal and project imagery.
-- [Klim Type Foundry](../sites/klim.md) — Premium New Zealand foundry (Söhne, Tiempos) with reference-grade essays and use-based licensing from USD 60.
-- [Konfekt](../sites/konfekt.md) — Helsinki studio portfolio pairing quiet editorial framing with vivid packaging and identity work.
-- [Kosinov](../sites/kosinov.md) — A masterclass in whitespace, with nav pinned to viewport edges and a flush three-column project archive.
-- [Kristi Digital](../sites/kristi-digital.md) — A simple, straightforward portfolio that uses neo-brutalism with easy navigation and a neatly organised layout.
-- [Lab01](../sites/lab01.md) — Sebastiano Guerriero's 12 live web-app UI experiments, each with its icons, fonts and palette listed.
-- [Lando Norris](../sites/lando-norris.md) — An Awwwards Site of the Year and Users' Choice winner with a polished, motorsport-driven design.
-- [Letterform Archive](../sites/letterform-archive.md) — Special collections library of handmade letters, calligraphy, lettering and type history, with a free Online Archive and exhibitions.
-- [Linden Hill](../sites/linden-hill.md) — Serif font specimen with Regular and Italic switching, a detailed glyph map and visual examples of OpenType features.
-- [loadmo.re](../sites/loadmore.md) — Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
-- [Loewe Brutalist (broken)](../sites/loewe-brutalist.md) — A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
-- [Luzhniki identity — Art. Lebedev Studio](../sites/luzhniki-identity.md) — A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
-- [M+ Collection Online](../sites/m-plus-collection.md) — Online collection of Hong Kong's M+ museum for 20th and 21st century visual culture, with design, architecture and moving image works.
-- [Manixh](../sites/manixh.md) — A dark developer portfolio with outlined social panels, scrolling skill marquees, project cards and a dense technical profile.
-- [Marathon](../sites/marathonthegame.md) — Bungie's game launch site pairs cinematic footage with acid-lime typography and a dense, game-like navigation rail.
-- [Material Symbols](../sites/material-symbols.md) — Google's Apache 2.0 variable icon font: about 3,900 symbols in three styles with fill, weight, grade and optical size axes.
-- [McCafé Visual Identity Refresh](../sites/mccafe-visual-identity.md) — McCafé’s 2026 refresh in packaging and storefront signage, pairing a script wordmark with gold, coffee-cherry tones and colorful drink photography.
-- [MDN OpenType Font Features](../sites/mdn-opentype-features.md) — MDN reference on using OpenType features in CSS, with live examples for kerning, ligatures, small caps, numerals and alternates.
-- [Memorables](../sites/memorables.md) — Curated archive of web, interface, motion, 3D, branding and typography work, searchable by tool, style and colour, with an MCP for Pro.
-- [Memphis Milano](../sites/memphis-milano.md) — Official site of the Memphis Milano design movement and brand, with products, authors, history and exhibitions rooted in 1980s postmodernism.
-- [Metro Exodus](../sites/metro-exodus.md) — A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.
-- [Microsoft Flight Simulator](../sites/microsoft-flight-simulator.md) — A majestic, cinematic launch site with a full-bleed header video, large navigation and a dark, premium tone built around flight.
-- [Minimal Gallery](../sites/minimal-gallery.md) — Minimalist sites and templates collected since 2013, filterable by type and platform.
-- [Minimalny](../sites/minimalny.md) — A minimal web design archive with category filters, search and compact records for each featured designer or studio.
-- [Modern CSS Solutions](../sites/modern-css.md) — Practical CSS references with rendered examples for responsive layouts, components, typography and interaction states.
-- [Modular Scale](../sites/modularscale.md) — Calculator for modular scales in typography, with ratios, target sizes, plugins and reference results.
-- [Monash MADA Now 2025](../sites/monash-mada-now-2025.md) — Monash MADA's graduate archive groups featured projects and student work by Fine Art, Design and Architecture.
-- [monogram](../sites/monogram.md) — CC0 monospace bitmap font five pixels wide, shipped as TTF, bitmap PNG and JSON, and a PICO-8 font, with an extended family.
-- [Montagu Slab](../sites/montagu-slab.md) — Variable slab serif with a live tester that exposes weight, optical size, spacing and leading across several scripts.
-- [Motion Primitives](../sites/motion-primitives.md) — Isolated, installable motion and text-effect components grouped by technique, quality over quantity.
-- [Movulab](../sites/movulab.md) — Browser editor for looping animated type, with effect presets, typography controls and export options.
-- [MUUUUU.ORG](../sites/muuuuu.md) — A Japanese design award gallery that highlights a daily site and tags work by composition, typography, color, motion and visual technique.
-- [Muzli](../sites/muzli.md) — Image-led design collections and a personalized inspiration feed, with project shots grouped by page type, style and theme.
-- [Nacelle](../sites/nacelle.md) — Japanese type specimen pairing a quiet split layout and oversized word sample with named styles and an OFL licence.
-- [Naughty Dog](../sites/naughty-dog.md) — A game studio site with polished key art up front, news cards and press coverage.
-- [Nendo](../sites/nendo.md) — A Tokyo studio site that is nearly all white, with a lowercase wordmark and one clean product image above a concise label.
-- [Neocities](../sites/neocities.md) — Web hosting community of independent personal sites, with a tag browser where retro, 90s, Y2K and personal styles are easy to find.
-- [Neverhack](../sites/neverhack.md) — A cybersecurity group with a restrained cyber aesthetic, grey and black with one pulsing neon accent.
-- [Nike Why Do It?](../sites/nike-why-do-it.md) — A 2025 Nike campaign page documents its film, athlete photography and cinematic newsroom presentation as a dated brand example.
-- [Nikhil Rajpurohit](../sites/nikhil-rajpurohit.md) — A quiet editorial portfolio with a narrow text column, understated theme switch, compact project links and expandable experience.
-- [Nogood Studio](../sites/nogood-studio.md) — A studio site with neo-brutalist styling, bold typography and a playful, energetic feel.
-- [NumberFlow](../sites/number-flow.md) — The standard animated-number component: Intl formatting, digit spins, grouping, React/Vue/Svelte/vanilla.
-- [OGANNA®](../sites/oganna.md) — Taipei design studio portfolio spanning identity, illustration, web and motion work, with category-tagged projects and multilingual navigation.
-- [OKLCH](../sites/oklch.md) — Evil Martians' OKLCH picker and converter with P3/Rec. 2020 gamut views and sRGB fallbacks.
-- [Oldschool PC Font Pack](../sites/oldschool-pc-fonts.md) — The classic PC bitmap and text-mode typefaces, packaged as modern font files with a font index, readme and showcase.
-- [One Terabyte of Kilobyte Age Photo Op](../sites/one-terabyte-of-kilobyte-age.md) — Tumblr archive of screenshots generated from rescued GeoCities home pages, with original URLs, archive dates and RSS feed.
-- [Open Foundry](../sites/open-foundry.md) — A long-running curated catalogue of open source typefaces, with a specimen per face and the licence stated on the font page.
-- [Open Props](../sites/open-props.md) — Sub-atomic CSS custom properties for colour, type, spacing, shadows and easing, importable from a CDN as plain CSS.
-- [OpenDesign](../sites/open-design.md) — Apache-2.0 local design engine for coding agents, with 151 forkable DESIGN.md packages, a large skill catalogue and MCP.
-- [Overtone](../sites/overtone.md) — Aarhus design studio site pairing a large pale gradient headline with a compact floating navigation and image-led project pages.
-- [Overwatch](../sites/overwatch.md) — Blizzard's team-based shooter site pairs a bright, optimistic hero roster with a full-screen video and a global nav.
-- [ozzyx](../sites/ozzyx.md) — Design engineer portfolio that turns an oversized, mixed-weight text introduction into the main visual composition.
-- [pdfcn](../sites/pdfcn.md) — React PDF primitives and 20 invoice/report/label templates for Takumi or Forme, installed via shadcn CLI.
-- [Penpot](../sites/penpot.md) — MPL-2.0, self-hostable Figma alternative with CSS Flex/Grid layout, W3C-format design tokens and an official MCP server.
-- [Pentagram](../sites/pentagram.md) — A design studio site with editorial restraint, a fixed white header and a work grid that alternates image sizes.
-- [People's Graphic Design Archive](../sites/peoples-graphic-design-archive.md) — Crowd-sourced archive of graphic design at least ten years old, from posters and magazines to game covers, browsable by type, tag and date.
-- [Pepsi visual identity 2023](../sites/pepsi-visual-identity-2023.md) — A 2023 Pepsi identity announcement pairs a bold wordmark and electric blue pulse with can, fleet and digital applications.
-- [Pimp My Type](../sites/pimp-my-type.md) — Typography advice for product and UX designers, with a free type check, font reviews, Font Friday picks and guides on pairing and design systems.
-- [Pinterest](../sites/pinterest.md) — The mass-market mood-board network, with visual search and AI-image labels; API v5 needs review, official MCP not yet public.
-- [Pixel Perfect UI](../sites/pixel-perfect.md) — A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
-- [Playdead](../sites/playdead.md) — Game studio site with a spare dark layout, narrow uppercase typography and cinematic LIMBO and INSIDE project pages.
-- [Plnty](../sites/plnty.md) — An app site that uses neo-brutalism with bold colour and chunky components for a playful feel.
-- [Plomb Type](../sites/plomb-type.md) — Lyon type foundry with expressive specimen pages, live text controls, extensive glyph maps and real identity examples.
-- [Pointilliser](../sites/pointilliser.md) — Two browser tools turn text or images into neo-pointillist graphics made from clustered circles or 3D spheres.
-- [Poster House Online Collection](../sites/poster-house.md) — Online collection of 15,000+ posters from Poster House, searchable by keyword, time period, country of origin and designer.
-- [Problem Studio](../sites/problem-studio.md) — A studio site with complex distortion effects, oversized typography and a purposefully broken grid.
-- [PsudoKit](../sites/psudokit.md) — Dark portfolio with a restrained monospace system, thin orbital lines and a split profile and activity layout.
-- [Ramps](../sites/ramps.md) — One brand hex becomes OKLCH ramps and light/dark semantic tokens with enforced AA/AAA, via llms.txt and a JSON API.
-- [Rave Preservation Project](../sites/rave-preservation-project.md) — Archive of about 40,000 scanned rave flyers, posters and tickets from the mid-1980s to the early 2000s, grouped by country, region and city.
-- [Readymag](../sites/readymag.md) — Design-first website builder with a freeform canvas, scroll effects and templates, shown on a collage-led homepage with an orange CTA.
-- [Realtime Colors](../sites/realtime-colors.md) — Color and type visualizer that applies palette choices to a full responsive website-like sample.
-- [Rebrand Gallery](../sites/rebrand-gallery.md) — Brand identity launches with reveal videos, bento boards and applied shots, tagged by typeface and style.
-- [Refactoring UI](../sites/refactoring-ui.md) — Practical interface design book by the Tailwind CSS creators, with two free chapters and tactic-led advice for developers.
-- [Refero Styles](../sites/refero-styles.md) — 2,000+ real brand styles extracted into agent-readable DESIGN.md files, searchable by mood, with an MCP connection.
-- [Refs.Gallery](../sites/refs-gallery.md) — Dark 16:9 screenshot grid of 2,163 sites set entirely in a system stack, with display type tracked in at minus 0.06em.
-- [Riot Games](../sites/riot-games.md) — A studio site with a dark editorial grid where game-cover photography carries the colour and crimson acts as a text-and-border accent.
-- [Rockstar Games](../sites/rockstar-games.md) — A cinematic studio site with a full-viewport marquee, thumbnail grids and minimal chrome.
-- [Rolling Number](../sites/rolling-number.md) — Interruptible rolling digits and split-flap text for DOM, React and Solid, with llms.txt and Markdown docs.
-- [ROOM 1707](../sites/room-1707.md) — Shanghai branding studio portfolio with oversized type, sparse layouts and long-form case pages showing campaign assets in sequence.
-- [Roze Bunker](../sites/roze-bunker.md) — A Dutch syrup brand uses art-journal aesthetics, broken grids and animations for a DIY neo-brutalist feel.
-- [SaaS Landing Page](../sites/saas-landing-page.md) — Long-running gallery of about 840 SaaS landing pages with fonts, palette hex codes and build stack noted for each, plus page-type and template lists.
-- [Samiran De](../sites/samiran-de.md) — A dark portfolio with a pixel-art waterfall banner and vivid project cards arranged in a strict grid.
-- [Saved](../sites/saved.md) — Daily design gallery with filters for web, interfaces, branding, motion, 3D, illustration, typography and posters.
-- [Scritto](../sites/scritto.md) — MIT web component that animates only the characters that change in any string.
-- [SEESAW](../sites/seesaw.md) — About 860 hand-picked live sites, each tagged with its typefaces, plus a 630-font index.
-- [Siddz](../sites/siddz.md) — Minimal portfolio with a faint graph-paper grid, compact uppercase labels and paired project previews.
-- [Siiimple](../sites/siiimple.md) — Minimalist gallery running since 2008, with a full-page screenshot and a short composition note per entry, sorted into narrow categories.
-- [Silkscreen](../sites/silkscreen.md) — Jason Kottke's 1999 pixel typeface for small web graphics, in four cuts plus an expanded variant, uppercase only, under the OFL.
-- [Site of Sites](../sites/site-of-sites.md) — Wix gallery of about 600 sites with a pure-blue serif display on white, 16:9 screenshot tiles and four crossable tag axes.
-- [Siteinspire](../sites/siteinspire.md) — A curated website gallery with filters for visual style, site type, subject and platform, plus screenshots and links to the live work.
-- [SiteThis](../sites/sitethis.md) — A visual archive of websites with category and style browsing, full-page previews and palette notes.
-- [Sleeve](../sites/sleeve.md) — Desktop music accessory for Mac that exposes artwork, type, layout and backdrop as separate customisable layers, with shareable themes.
-- [slot-text](../sites/textmotion.md) — Tiny slot-machine text roll for buttons, statuses and counters; copy-ready usage doc for agents.
-- [SNASK](../sites/snask.md) — Stockholm creative agency portfolio with a dramatic video hero, oversized rounded type and a stream of image-led case pages.
-- [Specimen](../sites/specimen.md) — Archive of 1,290 design systems measured from live product sites, with DESIGN.md, CSS variables, Tailwind themes and JSON exports.
-- [Spell UI](../sites/spell-ui.md) — Small, refined MIT set strong on text reveal animations, playful buttons and light-ray backgrounds.
-- [Spotify Design History](../sites/spotify-design-history.md) — Spotify’s 20-year retrospective pairs archived app screens and logos with current identity details such as green, dark interfaces and Spotify Mix.
-- [SRCL](../sites/srcl.md) — Terminal-aesthetic React kit plus matching CLI framework, with llms.txt, AGENTS.md catalogue and porting skills.
-- [Studio Brot](../sites/studio-brot.md) — A German creative agency site that combines bare-bones construction with motion and cursor effects for a quirky, personal feel.
-- [Studio Dumbar](../sites/studio-dumbar.md) — Rotterdam studio portfolio for bold visual identities, motion systems and expressive typography.
-- [Studio Job](../sites/studio-job.md) — A studio site with unusual search and a brutalist layout that breaks conventional navigation.
-- [Studio Yukiko](../sites/studio-yukiko.md) — Berlin studio portfolio pairing a condensed display face with a varied project grid, category filters and editorial case studies.
-- [StyleKit](../sites/stylekit.md) — Library of 154 visual UI styles with tokens, component recipes, Tailwind constraints, prompts, MCP server, skill and CLI.
-- [StyleX](../sites/stylex.md) — Meta's open-source styling compiler for JavaScript apps: typed styles in code, compiled to small atomic CSS files.
-- [Taste Skill](../sites/taste-skill.md) — Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
-- [Thaipography Archive](../sites/thaipography-archive.md) — Public visual archive of Thai letterforms with categories, timeline, contributor pages and a Thai script extension reference.
-- [The Anatomy of Type](../sites/type-anatomy.md) — Online companion to Stephen Coles's book, with excerpts, type tests and short phrases that reveal the distinguishing features of a typeface.
-- [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
-- [The Geocities Gallery](../sites/geocities-gallery.md) — Restored visual gallery of archived GeoCities sites sorted by neighborhood, with embedded sound flags and original page structure.
-- [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
-- [The Neon Museum](../sites/neon-museum.md) — Las Vegas museum preserving iconic neon signs, with a collection, exhibitions and visits centred on sign design and typography.
-- [The Outline](../sites/the-outline.md) — A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
-- [Tiger Dingsun](../sites/tiger-dingsun.md) — A brutalist portfolio with experimental layout and bold, raw typography.
-- [Tilda](../sites/tilda.md) — Website builder built on a library of 550+ pre-designed blocks, with a free canvas editor and typography handled block by block.
-- [Tinloof](../sites/tinloof.md) — A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.
-- [Toggl Timesheets Magazine](../sites/toggl-timesheets.md) — A magazine-style site with brutalist design, mini-games and a playful, raw feel.
-- [Tokyo TDC](../sites/tokyo-tdc.md) — Tokyo Type Directors Club award archive from 1990 to today, with winning works, exhibitions and annual awards.
-- [Too Much Type](../sites/too-much-type.md) — Experimental type foundry and specimen lab with interactive variable fonts, browser controls and downloadable font projects.
-- [Tooooools](../sites/tooooools.md) — Free lo-fi effects for photos and video: dithering, stippling, halftone, CRT, ASCII, with SVG export.
-- [Torph](../sites/torph.md) — Dependency-free text morphing for changing labels, with place-value number rolls and springs.
-- [Totally Type Lessons](../sites/totally-type.md) — Structured typography course in 17 lessons covering classification, anatomy, spacing, pairing, layout and accessibility.
-- [Toteme](../sites/toteme.md) — A fashion site built on a strict grid, where product imagery does all the work and text stays minimal.
-- [Trend List](../sites/trendlist.md) — Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
-- [Type Network Licensing Guide](../sites/type-network-licensing.md) — Plain guide to font licensing by use case: desktop, web, app, server, ebooks, video and agency work.
-- [Type Specimens](../sites/type-specimens.md) — Research and design project collecting curated type specimens with commentary, a weekly digest and a specimen builder tool.
-- [Typeface.fyi](../sites/typeface-fyi.md) — Chrome extension that identifies any web font, its metrics, where it's served from and its foundry.
-- [TypeSafe](../sites/typesafe.md) — An AI product site that uses neo-brutalism with thick borders and bold type for a confident, technical feel.
-- [Typescale](../sites/typescale.md) — Typography tool for building responsive type scales with classic ratios, live preview and CSS export.
-- [TypeUI](../sites/typeui.md) — Style-named design skills (SKILL.md + DESIGN.md) via an MIT CLI/registry and a paid hosted MCP.
-- [Typewolf](../sites/typewolf.md) — Typography reference for the web, pairing real site screenshots with named fonts, alternatives, free picks and usage notes.
-- [typo/graphic posters](../sites/typographic-posters.md) — An international archive of print posters with filters for composition, colour, print process and other visual qualities.
-- [Typographer](../sites/typographer.md) — Font discovery, testing and syncing tool with 10,000+ typefaces and a licence that covers small sites.
-- [UI Coach (broken)](../sites/ui-coach.md) — Explore a large award-winning website gallery with filters and individual captures for studying layout, motion, type and colour.
-- [UI Style Guide](../sites/ui-style-guide.md) — Free reference of 67 UI design styles in 10 categories, each with a live demo, palette, CSS notes and a prompt for coding agents.
-- [UIC School of Design Year End Show 2025](../sites/uic-year-end-show-2025.md) — UIC's student exhibition splits work into undergraduate and graduate cohorts, with discipline filters and individual thesis excerpts.
-- [Unscii](../sites/unscii.md) — Bitmapped Unicode fonts in 8×8 and 8×16 cells, built for character-cell art, terminals and programming at fixed sizes.
-- [UNSW Art & Design Annual 2025](../sites/unsw-art-design-annual-2025.md) — UNSW's graduate showcase pairs a media-led exhibition home page with filters for degree, discipline and student name.
-- [Upperquad](../sites/upperquad.md) — The pure-typography extreme, with a corner wordmark and one all-caps line over a vast white field.
-- [Utopia](../sites/utopia.md) — Free calculators that turn two type and spacing scales into fluid CSS clamp() tokens, with npm packages.
-- [Utopia Tokyo](../sites/utopia-tokyo.md) — A Tokyo-based studio site with neo-brutalist styling, bold typography and a dark, atmospheric base.
-- [V-Fonts](../sites/v-fonts.md) — Searchable variable-font catalogue with live specimens, adjustable axes, metadata and per-family licensing links.
-- [V&A Illustration](../sites/v-and-a-illustration.md) — V&A collection area for illustration from the 15th century to today, covering botanical art, book illustration, prints and digital art.
-- [Valorant](../sites/valorant.md) — A tactical shooter site with a dark base, neon accents and sharp, angular UI elements.
-- [Velvetyne (broken)](../sites/velvetyne.md) — French libre collective with 41 experimental display faces, mostly OFL; credit requested, don't crawl it.
-- [Vessa](../sites/vessa.md) — Paid hosted brand guidelines with motion tokens, a public brand.json and llms.txt per brand, and an OAuth MCP.
-- [vocab.design](../sites/vocab-design.md) — Visual dictionary of 1,124 design and UI terms with aliases, tags and a demo on every page, plus llms.txt and JSON endpoints.
-- [Wakamai Fondue](../sites/wakamai-fondue.md) — Drop in a font to see its OpenType features, variable axes and glyphs, then get ready-made CSS, all in-browser.
-- [Wall of Portfolios](../sites/wall-of-portfolios.md) — Curated product-designer portfolios filterable by company, role, experience and country, plus case studies and monthly picks.
-- [Web Design Clip](../sites/web-design-clip.md) — A Japanese website gallery with separate Japan, world, landing-page and smartphone collections plus color, layout, category and technology filters.
-- [Web Design Museum](../sites/webdesign-museum.md) — Archive of screenshots and videos of sites, apps, software and Flash games from the 1990s to the late 2000s, grouped by year and exhibition.
-- [Web Typography](../sites/web-typography.md) — Practical guide that applies classic typographic principles to CSS and web pages, from choosing typefaces to responsive text and layout.
-- [Website Designs by Chris Lemke](../sites/chris-lemke-website-designs.md) — Collection of 314 web design aesthetics, each with a design guide and a standalone HTML and CSS example page, plus an agent skill.
-- [Websites on Display](../sites/on-display.md) — A searchable web design archive with filters for style, type, typeface, color, technology and performance.
-- [Wuchang: Fallen Feathers](../sites/wuchang-fallen-feathers.md) — An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.
-- [YouTube Rewind](../sites/youtube-rewind.md) — A mosaic grid of memories with neo-brutalist styling, letting users explore the past through a collection of clips.
-- [Zian Lu](../sites/zian-lu.md) — Shanghai designer's portfolio spanning brand identity, typography and motion experiments, with concise credits and project context.
+- [1000 Posters 1000 Trends](../sites/1000-posters-1000-trends.md): Analyses about 1,000 film posters from 100 Films 100 Posters by graphic technique, showing technique usage and logo placement by year.
+- [10xShivam](../sites/10xshivam.md): Dark developer portfolio using dashed outlines, serif headings and expandable work entries to structure a long page.
+- [81-web](../sites/81-web.md): A Japanese web design archive with filters for type, category, color, font, tags, studio and date, plus desktop/mobile and cover/masonry views.
+- [8bitcn](../sites/8bitcn.md): Retro 8-bit shadcn/ui skin: 101 components, 63 blocks, game UI pieces and themes.
+- [a-fresh](../sites/a-fresh.md): A categorized website and component archive with previews, desktop and mobile views, and filters for design traits.
+- [A1](../sites/a1-gallery.md): A curated gallery of live websites, full pages and individual sections, with visual filters and measured design details.
+- [AAL Poster Archive](../sites/aal-poster-archive.md): Digitized collection of 4,000+ posters from the Art Academy of Latvia, printed between 1899 and 1989, with search and an Explore Lab.
+- [Aditya Logs](../sites/adityalogs.md): Monospace portfolio with inline emphasis, an activity sidebar and a compact, terminal-like visual language.
+- [Aesthetics Wiki](../sites/aesthetics-wiki.md): Community wiki listing hundreds of named aesthetics across internet culture, fashion, eras and subcultures, with visual indexes and comparisons.
+- [Agent UI Atlas](../sites/agent-ui-atlas.md): CC-BY catalogue of 734 UI design languages, 36 image-layer and 18 motion-layer styles with visual cues and agent resources.
+- [AIGA Design Archives](../sites/aiga-design-archives.md): AIGA archive of 20,000+ communication design selections since 1924, browsable by colour, year, format and keyword.
+- [AKU](../sites/aku.md): Tallinn studio portfolio with spacious project listings, expressive typography and colorful visual identity case pages.
+- [Alicia Mersy](../sites/alicia-mersy.md): A personal brutalist site with a raw, experimental layout and bold typography.
+- [Animesh Thakur](../sites/animesh-thakur.md): A grid-based portfolio with offset display lettering, diagonal section dividers, project cards and a compact music player.
+- [Anjil](../sites/anjil-ink.md): A restrained developer portfolio pairing a dithered travel photograph with a serif headline, concise biography and compact work timeline.
+- [Anzal Abidi](../sites/anzal-abidi.md): A personal portfolio that frames a professional story with classical paintings, editorial type and a chaptered timeline.
+- [Apex Legends](../sites/apex-legends.md): A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
+- [Arabic Design Archive](../sites/arabic-design-archive.md): Documentary archive of Arabic design and visual culture, filterable by material and creator, with high-resolution requests and donations.
+- [Archives Design](../sites/archives-design.md): Deep archive of historic design books, type specimens, brand manuals and ephemera, filtered by period, language and topic.
+- [Armin Unruh](../sites/armin-unruh.md): An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
+- [Art of the Title](../sites/art-of-the-title.md): Archive and editorial site about title sequences, with films, interviews, designer and studio credits and an RSS feed.
+- [ArtCenter Spring 2025 Grad Show](../sites/artcenter-grad-show-spring-2025.md): A clean, searchable graduate portfolio catalogue with department routes, term filters and individual project pages.
+- [Ashutosh Tiwari](../sites/ashutosh-tiwari.md): A long-form developer portfolio framed by a wide illustrated hero, dashed grid rules, project cards and a command palette.
+- [Athrix](../sites/athrix.md): Developer portfolio with an editorial serif headline, dotted page grid and pale botanical accents.
+- [Atmos](../sites/atmos.md): OKLCH palette workspace with shade, gamut and contrast tools for building UI color systems.
+- [Axis-Praxis](../sites/axis-praxis.md): Browser playground for variable fonts, with sliders for axes, fit-to-width and layout demos for testing real fonts.
+- [Basement Studio](../sites/basement-studio.md): A neo-brutalist studio site with hard edges, dark mode and bold motion, tagged across several style labels at once.
+- [Bauhaus-Archiv / Museum für Gestaltung](../sites/bauhaus-archiv.md): Museum and research site for the world's largest Bauhaus collection, with one million objects, exhibitions, stories and a podcast.
+- [Behance](../sites/behance.md): Adobe's portfolio network of long-form case studies for branding, type and UI; blocks AI crawlers and scripted access.
+- [Best Designs on X](../sites/bestdesignsonx.md): Hourly feed of 9,400+ credited design posts from X, plus Instagram, Dribbble, Behance, fonts, app icons and OG images; Panda Network, sponsor-funded.
+- [Best Free Fonts](../sites/best-free-fonts.md): A searchable font catalog with live specimens, variable-font details and license information on each font page.
+- [Bethesda](../sites/bethesda.md): A game studio hub with a dark theme, rounded cards, a franchise grid and a hidden navigation.
+- [Billy Ireland Cartoon Library & Museum](../sites/billy-ireland.md): Ohio State museum and library holding the world's largest collection of cartoon and comics material, with digital collections and exhibits.
+- [Blizzard](../sites/blizzard.md): A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
+- [Book Cover Archive](../sites/book-cover-archive.md): Curated archive of book cover design, browsable by genre and designer, with an RSS feed and cover credits.
+- [Bounshy](../sites/bounshy.md): A live Framer specimen for glitching text, particle trails and configurable colour treatments on hover.
+- [BP&O](../sites/bpando.md): Independent reviews of brand identity and packaging projects, with a searchable archive, guides and a paid Plus membership.
+- [Brand New](../sites/brand-new.md): Daily publication of logo and identity reviews by UnderConsideration, with an archive of more than 7,000 posts.
+- [British Cartoon Archive](../sites/british-cartoon-archive.md): University of Kent archive of 200,000+ British editorial, political and pocket cartoons from the 19th century to today.
+- [Browse.cool](../sites/browse-cool.md): A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
+- [BRRRANDING](../sites/brrranding.md): Human curated identity projects with filters for industry, colour, typography, medium and year, linked to original case studies.
+- [Bruno Tome](../sites/bruno-tome.md): A brutalist site with decorative typography, hover animation and a raw, editorial feel.
+- [Brutal Web](../sites/brutalweb.md): A curated gallery of neo-brutalist websites with raw concrete aesthetics and functional design.
+- [Brutalist Garden](../sites/brutalist-garden.md): A curated gallery of brutalist website inspiration with utilitarian simplicity and raw aesthetics.
+- [Brutalist Websites](../sites/brutalist-websites.md): Gallery of brutalist sites, with the style defined up front as a reaction against comfortable, polished web design.
+- [Bungie](../sites/bungie.md): A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
+- [Business Cards on the Web — STstudio](../sites/business-cards-on-the-web.md): A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
+- [Butterick's Practical Typography](../sites/practical-typography.md): Online book of opinionated practical typography rules, with a ten-minute summary, key rules and advice on text, layout and page composition.
+- [CARI](../sites/cari.md): The Consumer Aesthetics Research Institute: dated, credited pages on consumer-era looks such as Y2K, Neo-Y2K and Frutiger Aero, each with a gallery.
+- [Case Study Club](../sites/case-study-club.md): A weekly design publication with a restrained, print-like layout for long-form notes, portfolios and design links.
+- [CD Projekt Red](../sites/cd-projekt-red.md): A studio site with a giant centered wordmark, a manifesto statement and a culture block.
+- [Cerebrium](../sites/cerebrium.md): An AI infrastructure site with a polished, technical design and an Awwwards Site of the Day award.
+- [Chloé Maillot](../sites/chloe-maillot.md): A quiet design-engineer portfolio combining short editorial notes, a small component catalogue and a handmade image grid.
+- [Chornobyl Exclusion Zone — Banda](../sites/chornobyl-exclusion-zone.md): Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
+- [Chrissie Abbott](../sites/chrissie-abbott.md): A brutalist gallery site with bold colour, collage-like composition and a playful, raw feel.
+- [Chronicle](../sites/chronicle.md): AI deck builder on a freeform canvas, sold on brand rules and designer-made templates rather than on generating slides from nothing.
+- [CIRKA®](../sites/cirka.md): Singapore creative portfolio pairing extreme condensed display type and compact project metadata with a cream canvas and full case studies.
+- [Coca-Cola Visual System](../sites/coca-cola-visual-system.md): Coca-Cola’s 2026 identity announcement and embedded film show how its signature assets extend across packaging, retail and digital work.
+- [Collletttivo](../sites/collletttivo.md): Independent open-source type foundry with 16 OFL typefaces, specimens and downloads, free for personal and commercial work.
+- [Color.review](../sites/color-review.md): WCAG 2.1 contrast checker with pass/fail lines on the picker and shareable pair links.
+- [Control](../sites/control.md): A site that uses neo-brutalism with a control-panel aesthetic and bold, technical styling.
+- [Covering Photography](../sites/covering-photography.md): Archive and resource on the relationship between photography history and book cover design, browsable by photographer, author, publisher and genre.
+- [coverjunkie](../sites/coverjunkie.md): Magazine cover archive celebrating creative covers and their designers since 2010, with categories, title search and llms.txt.
+- [Craft](../sites/craft-gustavo-fior.md): Short design-engineering notes pair practical interface principles with small live demos and before-and-after comparisons.
+- [Craftwork](../sites/craftwork.md): 40,000+ illustrations, mockups, fonts and templates; the Pro plan adds an OAuth MCP server and an agent setup wizard.
+- [CSS Text Effects](../sites/css-text-effects.md): 90 copy-ready animated text effects in pure CSS, with custom-property colour tokens.
+- [CSSline](../sites/cssline.md): A long-running web design gallery with tagged site previews, a tag browser and direct links to current sites.
+- [Curated](../sites/curated-design.md): Live-site gallery of 2,946 websites filtered by industry and style, with a section library for comparing page blocks.
+- [CyberBrokers](../sites/cyberbrokers.md): A sci-fi IP site built as a fictional futuristic OS, with holographic interfaces and glitchy components.
+- [Cyberpunk 2077](../sites/cyberpunk-2077.md): The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.
+- [daisyUI](../sites/daisyui.md): MIT Tailwind plugin of semantic component classes and themes; llms.txt doubles as a skill, paid Blueprint MCP.
+- [Daniel White](../sites/daniel-white.md): A portfolio presented as an illustrated book, with warm paper tones, editorial serif typography and chapter-like project navigation.
+- [Dark Mode Design](../sites/dark-mode-design.md): About 380 dark-by-default websites, hand-picked since 2020; plain paginated grid, no filters.
+- [Dead Simple Sites](../sites/dead-simple-sites.md): A screenshot-led archive of minimal websites, with creator names and direct visit links in a sparse grid.
+- [Death of Typography](../sites/death-of-typography.md): Singapore type collective whose home page is a cropped 380px marquee in its own face, plus a specimen tester with 27 sliders.
+- [Departure Mono](../sites/departure-mono.md): Free OFL pixel monospace font by Helena Zhang with box drawing, Cyrillic and Greek.
+- [Design -isms](../sites/design-isms.md): Visual reference board of 49 design movements with effects, colour, typography, layout and motion references plus implementation guides.
+- [Design Academy Eindhoven Graduation Show 2025](../sites/design-academy-eindhoven-graduation-show-2025.md): DAE's 2025 graduate exhibition page links its visual show presentation to a filterable archive of individual BA and MA projects.
+- [Design Minis](../sites/design-minis.md): Directory of small design tools filtered by category and price, including effects, backgrounds, motion, type and image editors.
+- [Design Reviewed](../sites/design-reviewed.md): Independent graphic design archive of 11,000+ artefacts, filterable by format, designer, date and movement, with occasional paid articles.
+- [DESIGN.md](../sites/designmd.md): Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
+- [Design.md Store](../sites/designmd-store.md): 51 free brand-inspired DESIGN.md packs plus clear docs on the Google DESIGN.md format; strict reuse terms.
+- [DesignMD (designmd.me)](../sites/designmd-me.md): Credit-based URL-to-DESIGN.md generator with CLI, agent skill, Figma import and a free Discover gallery.
+- [DesignMD.cc](../sites/designmd-cc.md): Free URL-to-DESIGN.md generator measuring live CSS, with an MIT CLI and a benchmark library.
+- [designmd.supply](../sites/designmd-supply.md): Free open-source domain-to-DESIGN.md generator; copy as markdown, Tailwind v4 theme or CSS variables.
+- [DesignSorcery](../sites/design-sorcery.md): Website gallery with scroll-video previews, screenshot modes, and filters for visual style, framework, color and industry.
+- [Destiny](../sites/destiny.md): Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.
+- [Devault](../sites/devault.md): Library of 2,383 DESIGN.md systems free to copy, each exportable to nine formats, alongside a paid reference collection and an MCP server.
+- [Dhruv Deora](../sites/dhruv-deora.md): A playful portfolio pairing editorial typography and colorful project tiles with small pixel-art interactions.
+- [Dhruv Jaradi](../sites/dhruv-jaradi.md): A portfolio framed by a dotted banner, hairline grid, hatched section breaks and small interactive profile details.
+- [DIA Studio](../sites/dia-studio.md): A design studio archive with a dense monochrome work mosaic, compact filters and individual project overlays.
+- [Diseño Nacional](../sites/diseno-nacional.md): Free graphic design archive of Chile with about 5,000 images from 1840 to 2000 across posters, editorial, advertising, brands and illustration.
+- [Dither Kit](../sites/dither-kit.md): Dithered canvas charts (area, bar, pie, radar) with a Recharts-style API and a single Markdown docs file.
+- [Ditther](../sites/ditther.md): A browser editor and effect gallery for pixel, dither, ASCII and print-like treatments across still images and motion.
+- [DNP Foundation Collection Database](../sites/dnp-collection-database.md): Japanese collection database with the DNP Graphic Design Archive, Ikko Tanaka Archive and Tyler Graphics Archive, searchable in English and Japanese.
+- [DotForge](../sites/dotforge.md): Browser tool with 51 animated effects, dither patterns and post-FX; exports PNG, video or an HTML embed.
+- [Dune: Spice Wars](../sites/dune-spice-wars.md): A strategy game site with a sci-fi theme, scrollytelling and large fonts on a dark base.
+- [Duolingo Art Style](../sites/duolingo-art-style.md): Duolingo’s illustrated guide to readable vector shapes, expressive characters, negative space and playful visual storytelling.
+- [Edinburgh College of Art Graduate Show 2025](../sites/eca-graduate-show-2025.md): Edinburgh's cross-school 2025 graduate archive, searchable by discipline and theme, with student portfolios and curated collections.
+- [EISAKA DESIGN](../sites/eisaka-design.md): Riga designer portfolio with spacious project cards for visual identity, packaging and print work.
+- [El Futuro Que Fue](../sites/el-futuro-que-fue.md): A brutalist site with a raw layout and bold, experimental typography.
+- [Elden Ring](../sites/elden-ring.md): A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.
+- [Estilo Mongarde](../sites/estilo-mongarde.md): MIT agent skill that applies Matheus Mongarde's ZapFlow OS dashboard style, with light and dark CSS, React components, icons and examples.
+- [everywhere.tools](../sites/everywhere-tools.md): Small hand-picked set of 20 experimental type tools, open-source foundries, generative image tools and portfolio builders for designers.
+- [Experimental Jetset](../sites/experimental-jetset.md): Amsterdam graphic design studio archive with category filters, alphabetical and chronological sorting, and image-led project records.
+- [Fancy Components](../sites/fancy-components.md): Playful MIT React effects: text swaps, variable-font play, Matter.js gravity, with llms.txt and shadcn registry.
+- [Feastables](../sites/feastables.md): MrBeast's snack brand uses neo-brutalism with bold chunky buttons and sticker-like graphics for a high-energy, tactile feel.
+- [FES Brand Library](../sites/fes-brand-library.md): Public brand library with rules, examples and downloadable templates for logo, colour, type, imagery, print and event media.
+- [FigChallenge](../sites/figchallenge.md): A community platform that uses neo-brutalism with raw UI elements, colour blocking and playful typography.
+- [Figma](../sites/figma.md): The default design canvas, with Dev Mode, Code Connect and a remote MCP server that reads designs and writes back to the canvas.
+- [Final Fantasy XIV](../sites/final-fantasy-xiv.md): A fantasy MMO site with a rich, colourful palette, large character art and a dense, information-heavy layout.
+- [Fiorucci](../sites/fiorucci.md): A shop site with a brutalist style, bold imagery and a raw, editorial feel.
+- [Firewatch](../sites/firewatch.md): A launching-soon game page that uses a forest parallax effect, minimal layout and a newsletter signup to build anticipation.
+- [Fluid Type Scale Calculator](../sites/fluid-type-scale.md): Calculator that generates fluid font size variables with CSS clamp, with preview, container units and rem output.
+- [FlyonUI](../sites/flyonui.md): Semantic Tailwind classes plus bundled Preline JS plugins; MIT with Preline Fair Use terms inherited, paid Pro blocks and MCP builder.
+- [Folios.Gallery](../sites/folios-gallery.md): 23 hand-picked, expressive designer and studio portfolio sites, split into Individual and Studio, from the curator of Browse.cool.
+- [Font In Logo](../sites/fontinlogo.md): Searchable database of the typefaces behind famous brand, film and game logos, with verified, based-on, modified and community labels.
+- [Font Library](../sites/font-library.md): Community font catalogue with 1,420 fonts at review, licence filters, specimen pages and an Atom feed.
+- [Font Squirrel](../sites/font-squirrel.md): Hand-picked library of free commercial-use fonts with a webfont generator and a font identifier.
+- [FontFridge](../sites/fontfridge.md): Google Fonts browser that filters by what type does — OpenType features, variable axes, writing systems, colour — with JSON catalogs for agents.
+- [Fontjoy](../sites/fontjoy.md): Tool that generates balanced font pairings with one click, from a curated Google Fonts list, using deep learning.
+- [Fontpair](../sites/fontpair.md): Browser for 3,000+ curated Google Fonts pairings, with live previews using your own content and saved favourites.
+- [Fonts In Use](../sites/fonts-in-use.md): Archive of real typography across web, print, identity and packaging, searchable by typeface, format, topic and visual tag.
+- [Fontshare](../sites/fontshare.md): 100 free families from Indian Type Foundry with a CSS/JSON API; 64 are proprietary with strict no-modify terms.
+- [Fontsource](../sites/fontsource.md): 2,381 open fonts at review packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.
+- [Framio](../sites/framio.md): Full-page desktop and mobile captures of curated websites, with extracted palettes and filters for industry, style, colour and typeface.
+- [From Form](../sites/from-form.md): A studio site with neo-brutalist styling, bold composition and an editorial feel.
+- [Frontend Design](../sites/anthropic-frontend-design.md): Anthropic's Apache-2.0 agent skill that pushes generated UI toward a deliberate visual identity instead of defaults.
+- [Frutiger Aero Archive](../sites/frutiger-aero-archive.md): Digital museum of Frutiger Aero and 2000s styles, with wallpapers, icons, resources, music, videos, history pages and a forum.
+- [Fusion Pixel Font](../sites/fusion-pixel-font.md): Open pixel family in 8, 10 and 12px with pan-Latin and CJK coverage, built from six sources and shipped in eleven file formats.
+- [Gallereee](../sites/gallereee.md): A portfolio gallery filterable by visual style, with individual records that link to the published sites.
+- [Galmuri](../sites/galmuri.md): Pixel font family in six cuts covering all 11,172 Hangul syllables, installed via npm or one CSS link and licensed under the OFL.
+- [getdesign.md](../sites/getdesign-md.md): ~73 free MIT brand-analysis DESIGN.md files with previews and a one-command CLI install.
+- [Ghostty](../sites/ghostty.md): Terminal emulator homepage that puts one large ASCII ghost inside a minimal window frame on a near-black canvas.
+- [God of War](../sites/god-of-war.md): A cinematic game site with a dark, atmospheric base, large-scale imagery and a strong typographic hierarchy.
+- [Good Measure](../sites/good-measure.md): A site that uses neo-brutalism with structured chaos, balancing nostalgia and modernity.
+- [Google Evolving Identity](../sites/google-evolving-identity.md): Google's 2015 identity story, with visual studies of its logotype, animated dots, compact G, color and product applications.
+- [Gradient Buttons](../sites/gradient-buttons.md): Gallery of copy-paste CSS gradient buttons.
+- [GT Maru](../sites/gt-maru.md): A neo-brutalist site that uses animation clearly and meaningfully, with bold type and thick borders.
+- [Gurafiku](../sites/gurafiku.md): Archive of Japanese graphic design covering posters, album covers, illustrations and influential designers.
+- [Hallmark](../sites/hallmark.md): MIT anti-slop skill from Together AI: picks the page structure first, then runs 57 slop-test gates.
+- [Halo Waypoint](../sites/halo-waypoint.md): The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.
+- [Harshit Raghuwanshi](../sites/harshit-raghuwanshi.md): A developer portfolio mixing a pixel-art workstation banner, modular project cards and a compact command palette.
+- [HAWRAF (broken)](../sites/hawraf.md): A studio site with a brutalist layout, bold typography and an experimental, raw feel.
+- [Hellboy Web of Wyrd](../sites/hellboy-web-of-wyrd.md): A single-page game launch site that turns Mike Mignola's comic art into the interface, with large areas of negative space and a controlled, occult palette.
+- [Heydays](../sites/heydays.md): Historical Oslo studio portfolio with a warm editorial home page and archived branding cases.
+- [History of Advertising Trust](../sites/history-of-advertising-trust.md): UK archive of British advertising heritage with commercials, print ads, brand archaeology and research services.
+- [HK Grotesk Wide](../sites/hk-grotesk-wide.md): A wide display family presented with bold green poster layouts and an editable preview across every weight.
+- [Httpster](../sites/httpster.md): A large gallery of website captures with separate filters for visual styles and site types, linking each reference to its live source.
+- [Huetone (stale)](../sites/huetone.md): LCH/OKLCH palette editor that lines up tone steps across hues, with WCAG and APCA readouts.
+- [Hyperbrowser DESIGNMD](../sites/hyperbrowser-design-md.md): Paste a domain, get a basic Google-style DESIGN.md via Hyperbrowser's branding API (bring your own key).
+- [Ichiban Motorcycle](../sites/ichiban-bike.md): A single-site visual reference for restrained product storytelling with oversized color, a centered object and tightly ordered labels.
+- [Identity Designed](../sites/identity-designed.md): Index of brand identity projects with the studios credited, presented as case studies rather than screenshots.
+- [IndexStyle](../sites/indexstyle.md): Sourced dictionary of 776 design styles with eras, comparisons, web and app style guides, JSON API and a read-only MCP server.
+- [India Street Lettering](../sites/india-street-lettering.md): Visual archive and book on Indian street lettering, with collections by script, city, lettering style and type of establishment.
+- [Inspiration Grid](../sites/inspiration-grid.md): Daily art, illustration, branding and typography magazine since 2011; broad moodboard fuel, little interface content.
+- [Inspora](../sites/inspora.md): Small, fresh archive of recent design work tagged by industry, color and style.
+- [Interface Design](../sites/interface-design.md): Craft skill for dashboards and SaaS UI that saves design decisions to system.md across sessions.
+- [Interfaces](../sites/interfaces.md): Design-engineering magazine whose issues pair writing on type, motion and colour with interactive demos, source code and agent skills.
+- [Internet Aesthetics](../sites/internet-aesthetics.md): Reference for 168 named visual styles with origins, palettes, type, visual markers, real examples, DESIGN.md files and MCP access.
+- [iPhone](../sites/iphone.md): Apple’s current iPhone lineup page shows product storytelling through large photography, spacious type, horizontal navigation and feature cards.
+- [Japan Web Design Gallery](../sites/japan-web-design.md): An English-language gallery of Japanese websites with visual mood filters and short editorial commentary on individual picks.
+- [Juliette](../sites/juliette.md): A designer’s portfolio pairing restrained editorial typography with a playful, layered collage of personal and project imagery.
+- [Klim Type Foundry](../sites/klim.md): Premium New Zealand foundry (Söhne, Tiempos) with reference-grade essays and use-based licensing from USD 60.
+- [Konfekt](../sites/konfekt.md): Helsinki studio portfolio pairing quiet editorial framing with vivid packaging and identity work.
+- [Kosinov](../sites/kosinov.md): A masterclass in whitespace, with nav pinned to viewport edges and a flush three-column project archive.
+- [Kristi Digital](../sites/kristi-digital.md): A simple, straightforward portfolio that uses neo-brutalism with easy navigation and a neatly organised layout.
+- [Lab01](../sites/lab01.md): Sebastiano Guerriero's 12 live web-app UI experiments, each with its icons, fonts and palette listed.
+- [Lando Norris](../sites/lando-norris.md): An Awwwards Site of the Year and Users' Choice winner with a polished, motorsport-driven design.
+- [Letterform Archive](../sites/letterform-archive.md): Special collections library of handmade letters, calligraphy, lettering and type history, with a free Online Archive and exhibitions.
+- [Linden Hill](../sites/linden-hill.md): Serif font specimen with Regular and Italic switching, a detailed glyph map and visual examples of OpenType features.
+- [loadmo.re](../sites/loadmore.md): Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
+- [Loewe Brutalist (broken)](../sites/loewe-brutalist.md): A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
+- [Luzhniki identity — Art. Lebedev Studio](../sites/luzhniki-identity.md): A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
+- [M+ Collection Online](../sites/m-plus-collection.md): Online collection of Hong Kong's M+ museum for 20th and 21st century visual culture, with design, architecture and moving image works.
+- [Manixh](../sites/manixh.md): A dark developer portfolio with outlined social panels, scrolling skill marquees, project cards and a dense technical profile.
+- [Marathon](../sites/marathonthegame.md): Bungie's game launch site pairs cinematic footage with acid-lime typography and a dense, game-like navigation rail.
+- [Material Symbols](../sites/material-symbols.md): Google's Apache 2.0 variable icon font: about 3,900 symbols in three styles with fill, weight, grade and optical size axes.
+- [McCafé Visual Identity Refresh](../sites/mccafe-visual-identity.md): McCafé’s 2026 refresh in packaging and storefront signage, pairing a script wordmark with gold, coffee-cherry tones and colorful drink photography.
+- [MDN OpenType Font Features](../sites/mdn-opentype-features.md): MDN reference on using OpenType features in CSS, with live examples for kerning, ligatures, small caps, numerals and alternates.
+- [Memorables](../sites/memorables.md): Curated archive of web, interface, motion, 3D, branding and typography work, searchable by tool, style and colour, with an MCP for Pro.
+- [Memphis Milano](../sites/memphis-milano.md): Official site of the Memphis Milano design movement and brand, with products, authors, history and exhibitions rooted in 1980s postmodernism.
+- [Metro Exodus](../sites/metro-exodus.md): A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.
+- [Microsoft Flight Simulator](../sites/microsoft-flight-simulator.md): A majestic, cinematic launch site with a full-bleed header video, large navigation and a dark, premium tone built around flight.
+- [Minimal Gallery](../sites/minimal-gallery.md): Minimalist sites and templates collected since 2013, filterable by type and platform.
+- [Minimalny](../sites/minimalny.md): A minimal web design archive with category filters, search and compact records for each featured designer or studio.
+- [Modern CSS Solutions](../sites/modern-css.md): Practical CSS references with rendered examples for responsive layouts, components, typography and interaction states.
+- [Modular Scale](../sites/modularscale.md): Calculator for modular scales in typography, with ratios, target sizes, plugins and reference results.
+- [Monash MADA Now 2025](../sites/monash-mada-now-2025.md): Monash MADA's graduate archive groups featured projects and student work by Fine Art, Design and Architecture.
+- [monogram](../sites/monogram.md): CC0 monospace bitmap font five pixels wide, shipped as TTF, bitmap PNG and JSON, and a PICO-8 font, with an extended family.
+- [Montagu Slab](../sites/montagu-slab.md): Variable slab serif with a live tester that exposes weight, optical size, spacing and leading across several scripts.
+- [Motion Primitives](../sites/motion-primitives.md): Isolated, installable motion and text-effect components grouped by technique, quality over quantity.
+- [Movulab](../sites/movulab.md): Browser editor for looping animated type, with effect presets, typography controls and export options.
+- [MUUUUU.ORG](../sites/muuuuu.md): A Japanese design award gallery that highlights a daily site and tags work by composition, typography, color, motion and visual technique.
+- [Muzli](../sites/muzli.md): Image-led design collections and a personalized inspiration feed, with project shots grouped by page type, style and theme.
+- [Nacelle](../sites/nacelle.md): Japanese type specimen pairing a quiet split layout and oversized word sample with named styles and an OFL licence.
+- [Naughty Dog](../sites/naughty-dog.md): A game studio site with polished key art up front, news cards and press coverage.
+- [Nendo](../sites/nendo.md): A Tokyo studio site that is nearly all white, with a lowercase wordmark and one clean product image above a concise label.
+- [Neocities](../sites/neocities.md): Web hosting community of independent personal sites, with a tag browser where retro, 90s, Y2K and personal styles are easy to find.
+- [Neverhack](../sites/neverhack.md): A cybersecurity group with a restrained cyber aesthetic, grey and black with one pulsing neon accent.
+- [Nike Why Do It?](../sites/nike-why-do-it.md): A 2025 Nike campaign page documents its film, athlete photography and cinematic newsroom presentation as a dated brand example.
+- [Nikhil Rajpurohit](../sites/nikhil-rajpurohit.md): A quiet editorial portfolio with a narrow text column, understated theme switch, compact project links and expandable experience.
+- [Nogood Studio](../sites/nogood-studio.md): A studio site with neo-brutalist styling, bold typography and a playful, energetic feel.
+- [NumberFlow](../sites/number-flow.md): The standard animated-number component: Intl formatting, digit spins, grouping, React/Vue/Svelte/vanilla.
+- [OGANNA®](../sites/oganna.md): Taipei design studio portfolio spanning identity, illustration, web and motion work, with category-tagged projects and multilingual navigation.
+- [OKLCH](../sites/oklch.md): Evil Martians' OKLCH picker and converter with P3/Rec. 2020 gamut views and sRGB fallbacks.
+- [Oldschool PC Font Pack](../sites/oldschool-pc-fonts.md): The classic PC bitmap and text-mode typefaces, packaged as modern font files with a font index, readme and showcase.
+- [One Terabyte of Kilobyte Age Photo Op](../sites/one-terabyte-of-kilobyte-age.md): Tumblr archive of screenshots generated from rescued GeoCities home pages, with original URLs, archive dates and RSS feed.
+- [Open Foundry](../sites/open-foundry.md): A long-running curated catalogue of open source typefaces, with a specimen per face and the licence stated on the font page.
+- [Open Props](../sites/open-props.md): Sub-atomic CSS custom properties for colour, type, spacing, shadows and easing, importable from a CDN as plain CSS.
+- [OpenDesign](../sites/open-design.md): Apache-2.0 local design engine for coding agents, with 151 forkable DESIGN.md packages, a large skill catalogue and MCP.
+- [Overtone](../sites/overtone.md): Aarhus design studio site pairing a large pale gradient headline with a compact floating navigation and image-led project pages.
+- [Overwatch](../sites/overwatch.md): Blizzard's team-based shooter site pairs a bright, optimistic hero roster with a full-screen video and a global nav.
+- [ozzyx](../sites/ozzyx.md): Design engineer portfolio that turns an oversized, mixed-weight text introduction into the main visual composition.
+- [pdfcn](../sites/pdfcn.md): React PDF primitives and 20 invoice/report/label templates for Takumi or Forme, installed via shadcn CLI.
+- [Penpot](../sites/penpot.md): MPL-2.0, self-hostable Figma alternative with CSS Flex/Grid layout, W3C-format design tokens and an official MCP server.
+- [Pentagram](../sites/pentagram.md): A design studio site with editorial restraint, a fixed white header and a work grid that alternates image sizes.
+- [People's Graphic Design Archive](../sites/peoples-graphic-design-archive.md): Crowd-sourced archive of graphic design at least ten years old, from posters and magazines to game covers, browsable by type, tag and date.
+- [Pepsi visual identity 2023](../sites/pepsi-visual-identity-2023.md): A 2023 Pepsi identity announcement pairs a bold wordmark and electric blue pulse with can, fleet and digital applications.
+- [Pimp My Type](../sites/pimp-my-type.md): Typography advice for product and UX designers, with a free type check, font reviews, Font Friday picks and guides on pairing and design systems.
+- [Pinterest](../sites/pinterest.md): The mass-market mood-board network, with visual search and AI-image labels; API v5 needs review, official MCP not yet public.
+- [Pixel Perfect UI](../sites/pixel-perfect.md): A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
+- [Playdead](../sites/playdead.md): Game studio site with a spare dark layout, narrow uppercase typography and cinematic LIMBO and INSIDE project pages.
+- [Plnty](../sites/plnty.md): An app site that uses neo-brutalism with bold colour and chunky components for a playful feel.
+- [Plomb Type](../sites/plomb-type.md): Lyon type foundry with expressive specimen pages, live text controls, extensive glyph maps and real identity examples.
+- [Pointilliser](../sites/pointilliser.md): Two browser tools turn text or images into neo-pointillist graphics made from clustered circles or 3D spheres.
+- [Poster House Online Collection](../sites/poster-house.md): Online collection of 15,000+ posters from Poster House, searchable by keyword, time period, country of origin and designer.
+- [Problem Studio](../sites/problem-studio.md): A studio site with complex distortion effects, oversized typography and a purposefully broken grid.
+- [PsudoKit](../sites/psudokit.md): Dark portfolio with a restrained monospace system, thin orbital lines and a split profile and activity layout.
+- [Ramps](../sites/ramps.md): One brand hex becomes OKLCH ramps and light/dark semantic tokens with enforced AA/AAA, via llms.txt and a JSON API.
+- [Rave Preservation Project](../sites/rave-preservation-project.md): Archive of about 40,000 scanned rave flyers, posters and tickets from the mid-1980s to the early 2000s, grouped by country, region and city.
+- [Readymag](../sites/readymag.md): Design-first website builder with a freeform canvas, scroll effects and templates, shown on a collage-led homepage with an orange CTA.
+- [Realtime Colors](../sites/realtime-colors.md): Color and type visualizer that applies palette choices to a full responsive website-like sample.
+- [Rebrand Gallery](../sites/rebrand-gallery.md): Brand identity launches with reveal videos, bento boards and applied shots, tagged by typeface and style.
+- [Refactoring UI](../sites/refactoring-ui.md): Practical interface design book by the Tailwind CSS creators, with two free chapters and tactic-led advice for developers.
+- [Refero Styles](../sites/refero-styles.md): 2,000+ real brand styles extracted into agent-readable DESIGN.md files, searchable by mood, with an MCP connection.
+- [Refs.Gallery](../sites/refs-gallery.md): Dark 16:9 screenshot grid of 2,163 sites set entirely in a system stack, with display type tracked in at minus 0.06em.
+- [Riot Games](../sites/riot-games.md): A studio site with a dark editorial grid where game-cover photography carries the colour and crimson acts as a text-and-border accent.
+- [Rockstar Games](../sites/rockstar-games.md): A cinematic studio site with a full-viewport marquee, thumbnail grids and minimal chrome.
+- [Rolling Number](../sites/rolling-number.md): Interruptible rolling digits and split-flap text for DOM, React and Solid, with llms.txt and Markdown docs.
+- [ROOM 1707](../sites/room-1707.md): Shanghai branding studio portfolio with oversized type, sparse layouts and long-form case pages showing campaign assets in sequence.
+- [Roze Bunker](../sites/roze-bunker.md): A Dutch syrup brand uses art-journal aesthetics, broken grids and animations for a DIY neo-brutalist feel.
+- [SaaS Landing Page](../sites/saas-landing-page.md): Long-running gallery of about 840 SaaS landing pages with fonts, palette hex codes and build stack noted for each, plus page-type and template lists.
+- [Samiran De](../sites/samiran-de.md): A dark portfolio with a pixel-art waterfall banner and vivid project cards arranged in a strict grid.
+- [Saved](../sites/saved.md): Daily design gallery with filters for web, interfaces, branding, motion, 3D, illustration, typography and posters.
+- [Scritto](../sites/scritto.md): MIT web component that animates only the characters that change in any string.
+- [SEESAW](../sites/seesaw.md): About 860 hand-picked live sites, each tagged with its typefaces, plus a 630-font index.
+- [Siddz](../sites/siddz.md): Minimal portfolio with a faint graph-paper grid, compact uppercase labels and paired project previews.
+- [Siiimple](../sites/siiimple.md): Minimalist gallery running since 2008, with a full-page screenshot and a short composition note per entry, sorted into narrow categories.
+- [Silkscreen](../sites/silkscreen.md): Jason Kottke's 1999 pixel typeface for small web graphics, in four cuts plus an expanded variant, uppercase only, under the OFL.
+- [Site of Sites](../sites/site-of-sites.md): Wix gallery of about 600 sites with a pure-blue serif display on white, 16:9 screenshot tiles and four crossable tag axes.
+- [Siteinspire](../sites/siteinspire.md): A curated website gallery with filters for visual style, site type, subject and platform, plus screenshots and links to the live work.
+- [SiteThis](../sites/sitethis.md): A visual archive of websites with category and style browsing, full-page previews and palette notes.
+- [Sleeve](../sites/sleeve.md): Desktop music accessory for Mac that exposes artwork, type, layout and backdrop as separate customisable layers, with shareable themes.
+- [slot-text](../sites/textmotion.md): Tiny slot-machine text roll for buttons, statuses and counters; copy-ready usage doc for agents.
+- [SNASK](../sites/snask.md): Stockholm creative agency portfolio with a dramatic video hero, oversized rounded type and a stream of image-led case pages.
+- [Specimen](../sites/specimen.md): Archive of 1,290 design systems measured from live product sites, with DESIGN.md, CSS variables, Tailwind themes and JSON exports.
+- [Spell UI](../sites/spell-ui.md): Small, refined MIT set strong on text reveal animations, playful buttons and light-ray backgrounds.
+- [Spotify Design History](../sites/spotify-design-history.md): Spotify’s 20-year retrospective pairs archived app screens and logos with current identity details such as green, dark interfaces and Spotify Mix.
+- [SRCL](../sites/srcl.md): Terminal-aesthetic React kit plus matching CLI framework, with llms.txt, AGENTS.md catalogue and porting skills.
+- [Studio Brot](../sites/studio-brot.md): A German creative agency site that combines bare-bones construction with motion and cursor effects for a quirky, personal feel.
+- [Studio Dumbar](../sites/studio-dumbar.md): Rotterdam studio portfolio for bold visual identities, motion systems and expressive typography.
+- [Studio Job](../sites/studio-job.md): A studio site with unusual search and a brutalist layout that breaks conventional navigation.
+- [Studio Yukiko](../sites/studio-yukiko.md): Berlin studio portfolio pairing a condensed display face with a varied project grid, category filters and editorial case studies.
+- [StyleKit](../sites/stylekit.md): Library of 154 visual UI styles with tokens, component recipes, Tailwind constraints, prompts, MCP server, skill and CLI.
+- [StyleX](../sites/stylex.md): Meta's open-source styling compiler for JavaScript apps: typed styles in code, compiled to small atomic CSS files.
+- [Taste Skill](../sites/taste-skill.md): Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
+- [Thaipography Archive](../sites/thaipography-archive.md): Public visual archive of Thai letterforms with categories, timeline, contributor pages and a Thai script extension reference.
+- [The Anatomy of Type](../sites/type-anatomy.md): Online companion to Stephen Coles's book, with excerpts, type tests and short phrases that reveal the distinguishing features of a typeface.
+- [The Brand Identity](../sites/the-brand-identity.md): Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
+- [The Geocities Gallery](../sites/geocities-gallery.md): Restored visual gallery of archived GeoCities sites sorted by neighborhood, with embedded sound flags and original page structure.
+- [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md): Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
+- [The Neon Museum](../sites/neon-museum.md): Las Vegas museum preserving iconic neon signs, with a collection, exhibitions and visits centred on sign design and typography.
+- [The Outline](../sites/the-outline.md): A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
+- [Tiger Dingsun](../sites/tiger-dingsun.md): A brutalist portfolio with experimental layout and bold, raw typography.
+- [Tilda](../sites/tilda.md): Website builder built on a library of 550+ pre-designed blocks, with a free canvas editor and typography handled block by block.
+- [Tinloof](../sites/tinloof.md): A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.
+- [Toggl Timesheets Magazine](../sites/toggl-timesheets.md): A magazine-style site with brutalist design, mini-games and a playful, raw feel.
+- [Tokyo TDC](../sites/tokyo-tdc.md): Tokyo Type Directors Club award archive from 1990 to today, with winning works, exhibitions and annual awards.
+- [Too Much Type](../sites/too-much-type.md): Experimental type foundry and specimen lab with interactive variable fonts, browser controls and downloadable font projects.
+- [Tooooools](../sites/tooooools.md): Free lo-fi effects for photos and video: dithering, stippling, halftone, CRT, ASCII, with SVG export.
+- [Torph](../sites/torph.md): Dependency-free text morphing for changing labels, with place-value number rolls and springs.
+- [Totally Type Lessons](../sites/totally-type.md): Structured typography course in 17 lessons covering classification, anatomy, spacing, pairing, layout and accessibility.
+- [Toteme](../sites/toteme.md): A fashion site built on a strict grid, where product imagery does all the work and text stays minimal.
+- [Trend List](../sites/trendlist.md): Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
+- [Type Network Licensing Guide](../sites/type-network-licensing.md): Plain guide to font licensing by use case: desktop, web, app, server, ebooks, video and agency work.
+- [Type Specimens](../sites/type-specimens.md): Research and design project collecting curated type specimens with commentary, a weekly digest and a specimen builder tool.
+- [Typeface.fyi](../sites/typeface-fyi.md): Chrome extension that identifies any web font, its metrics, where it's served from and its foundry.
+- [TypeSafe](../sites/typesafe.md): An AI product site that uses neo-brutalism with thick borders and bold type for a confident, technical feel.
+- [Typescale](../sites/typescale.md): Typography tool for building responsive type scales with classic ratios, live preview and CSS export.
+- [TypeUI](../sites/typeui.md): Style-named design skills (SKILL.md + DESIGN.md) via an MIT CLI/registry and a paid hosted MCP.
+- [Typewolf](../sites/typewolf.md): Typography reference for the web, pairing real site screenshots with named fonts, alternatives, free picks and usage notes.
+- [typo/graphic posters](../sites/typographic-posters.md): An international archive of print posters with filters for composition, colour, print process and other visual qualities.
+- [Typographer](../sites/typographer.md): Font discovery, testing and syncing tool with 10,000+ typefaces and a licence that covers small sites.
+- [UI Coach (broken)](../sites/ui-coach.md): Explore a large award-winning website gallery with filters and individual captures for studying layout, motion, type and colour.
+- [UI Style Guide](../sites/ui-style-guide.md): Free reference of 67 UI design styles in 10 categories, each with a live demo, palette, CSS notes and a prompt for coding agents.
+- [UIC School of Design Year End Show 2025](../sites/uic-year-end-show-2025.md): UIC's student exhibition splits work into undergraduate and graduate cohorts, with discipline filters and individual thesis excerpts.
+- [Unscii](../sites/unscii.md): Bitmapped Unicode fonts in 8×8 and 8×16 cells, built for character-cell art, terminals and programming at fixed sizes.
+- [UNSW Art & Design Annual 2025](../sites/unsw-art-design-annual-2025.md): UNSW's graduate showcase pairs a media-led exhibition home page with filters for degree, discipline and student name.
+- [Upperquad](../sites/upperquad.md): The pure-typography extreme, with a corner wordmark and one all-caps line over a vast white field.
+- [Utopia](../sites/utopia.md): Free calculators that turn two type and spacing scales into fluid CSS clamp() tokens, with npm packages.
+- [Utopia Tokyo](../sites/utopia-tokyo.md): A Tokyo-based studio site with neo-brutalist styling, bold typography and a dark, atmospheric base.
+- [V-Fonts](../sites/v-fonts.md): Searchable variable-font catalogue with live specimens, adjustable axes, metadata and per-family licensing links.
+- [V&A Illustration](../sites/v-and-a-illustration.md): V&A collection area for illustration from the 15th century to today, covering botanical art, book illustration, prints and digital art.
+- [Valorant](../sites/valorant.md): A tactical shooter site with a dark base, neon accents and sharp, angular UI elements.
+- [Velvetyne (broken)](../sites/velvetyne.md): French libre collective with 41 experimental display faces, mostly OFL; credit requested, don't crawl it.
+- [Vessa](../sites/vessa.md): Paid hosted brand guidelines with motion tokens, a public brand.json and llms.txt per brand, and an OAuth MCP.
+- [vocab.design](../sites/vocab-design.md): Visual dictionary of 1,124 design and UI terms with aliases, tags and a demo on every page, plus llms.txt and JSON endpoints.
+- [Wakamai Fondue](../sites/wakamai-fondue.md): Drop in a font to see its OpenType features, variable axes and glyphs, then get ready-made CSS, all in-browser.
+- [Wall of Portfolios](../sites/wall-of-portfolios.md): Curated product-designer portfolios filterable by company, role, experience and country, plus case studies and monthly picks.
+- [Web Design Clip](../sites/web-design-clip.md): A Japanese website gallery with separate Japan, world, landing-page and smartphone collections plus color, layout, category and technology filters.
+- [Web Design Museum](../sites/webdesign-museum.md): Archive of screenshots and videos of sites, apps, software and Flash games from the 1990s to the late 2000s, grouped by year and exhibition.
+- [Web Typography](../sites/web-typography.md): Practical guide that applies classic typographic principles to CSS and web pages, from choosing typefaces to responsive text and layout.
+- [Website Designs by Chris Lemke](../sites/chris-lemke-website-designs.md): Collection of 314 web design aesthetics, each with a design guide and a standalone HTML and CSS example page, plus an agent skill.
+- [Websites on Display](../sites/on-display.md): A searchable web design archive with filters for style, type, typeface, color, technology and performance.
+- [Wuchang: Fallen Feathers](../sites/wuchang-fallen-feathers.md): An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.
+- [YouTube Rewind](../sites/youtube-rewind.md): A mosaic grid of memories with neo-brutalist styling, letting users explore the past through a collection of clips.
+- [Zian Lu](../sites/zian-lu.md): Shanghai designer's portfolio spanning brand identity, typography and motion experiments, with concise credits and project context.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing
