@@ -80,18 +80,17 @@ const label = ['Not covered', 'Helps', 'Leads'];
 <template>
   <div class="skill-cards">
     <article v-for="s in skills" :id="s.slug" :key="s.id" :class="['skill-card', `skill-card--${s.id}`]">
-      <p class="skill-role">{{ s.role }}</p>
-      <h3>{{ s.name }}</h3>
-      <p class="skill-slug"><code>{{ s.slug }}</code> · {{ s.version }}</p>
+      <div>
+        <p class="skill-role">{{ s.role }}</p>
+        <h3>{{ s.name }}</h3>
+        <p class="skill-slug"><code>{{ s.slug }}</code> · {{ s.version }}</p>
+        <p class="skill-source"><a :href="source(s.slug)">Read the skill</a></p>
+      </div>
       <dl>
-        <dt>Use it when</dt>
-        <dd>{{ s.when }}</dd>
-        <dt>You get</dt>
-        <dd>{{ s.gives }}</dd>
-        <dt>Try</dt>
-        <dd class="skill-ask">“{{ s.ask }}”</dd>
+        <div><dt>Use it when</dt><dd>{{ s.when }}</dd></div>
+        <div><dt>You get</dt><dd>{{ s.gives }}</dd></div>
+        <div><dt>Try</dt><dd class="skill-ask">“{{ s.ask }}”</dd></div>
       </dl>
-      <p class="skill-source"><a :href="source(s.slug)">Read the skill</a></p>
     </article>
   </div>
 
@@ -127,21 +126,17 @@ const label = ['Not covered', 'Helps', 'Leads'];
 
 <style scoped>
 .skill-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-  gap: 0.75rem;
   margin: 1.5rem 0;
+  border-top: 1px solid var(--color-border);
 }
 
 .skill-card {
-  padding: 1.25rem;
-  border: 1px solid var(--color-border);
-  border-radius: 0.5rem;
-  background: var(--color-surface);
-}
-
-.skill-card--studio {
-  border-color: var(--color-text);
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) minmax(0, 2.4fr);
+  gap: 0.5rem 2rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--color-border);
+  scroll-margin-top: calc(var(--vp-nav-height) + 1rem);
 }
 
 .skill-role {
@@ -153,25 +148,32 @@ const label = ['Not covered', 'Helps', 'Leads'];
 }
 
 .skill-card h3 {
-  margin: 0.25rem 0 0.25rem;
+  margin: 0.25rem 0;
   padding: 0;
   border: 0;
-  font-size: 1.125rem;
+  font-size: 1.25rem;
 }
 
 .skill-slug {
-  margin: 0 0 0.75rem;
+  margin: 0;
   font-size: 0.8125rem;
 }
 
 .skill-card dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 1.5rem;
   margin: 0;
   font-size: 0.875rem;
   line-height: 1.5;
 }
 
+.skill-card dl > div {
+  margin: 0;
+}
+
 .skill-card dt {
-  margin-top: 0.75rem;
+  margin: 0;
   font-weight: 600;
 }
 
@@ -181,13 +183,24 @@ const label = ['Not covered', 'Helps', 'Leads'];
 }
 
 .skill-source {
-  margin: 0.875rem 0 0;
+  margin: 0.75rem 0 0;
   font-size: 0.875rem;
 }
 
 .skill-card .skill-ask {
   font-style: italic;
   color: var(--color-text);
+}
+
+@media (max-width: 47.999rem) {
+  .skill-card {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card dl {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
 }
 
 .skill-map {
