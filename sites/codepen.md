@@ -4,7 +4,7 @@ description: Public interactive Pens and monthly challenges make it easy to stud
 url: https://codepen.io
 type: gallery
 formats: interactive front-end demos · challenge prompts · public collections
-topics: [inspiration, motion, data-viz]
+topics: [galleries, motion, data-viz]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [flourish, uiuno]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [data-viz](../topics/data-viz.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [data-viz](../topics/data-viz.md)
 
 # CodePen
 

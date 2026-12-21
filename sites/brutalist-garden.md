@@ -4,7 +4,7 @@ description: A curated gallery of brutalist website inspiration with utilitarian
 url: https://brutalist-garden.webflow.io/
 type: gallery
 formats: gallery · brutalism · inspiration
-topics: [inspiration, typography-and-styles, landing-pages]
+topics: [galleries, typography-and-styles, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-14
 status: active
 related: [brutalist-websites, curated-design, loadmore]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
 
 
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)

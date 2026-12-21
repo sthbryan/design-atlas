@@ -4,7 +4,7 @@ description: Browse creative systems and free skill previews, or study its own e
 url: https://www.motionwiki.com/
 type: directory
 formats: Creative systems · codebases · prompt stacks · skills · assets · workflow instructions
-topics: [agents-and-prompts, agent-skills, inspiration]
+topics: [agents-and-prompts, agent-skills, galleries]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-30
 status: active
 related: [v0, 21st-dev, framer]
 ---
-[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [agent-skills](../topics/agent-skills.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [agent-skills](../topics/agent-skills.md), [galleries](../topics/galleries.md)
 
 # MotionWiki
 

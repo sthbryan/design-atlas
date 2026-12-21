@@ -4,7 +4,7 @@ description: Paid gallery of SaaS app UI and UX examples, organized by pages suc
 url: https://saasinterface.com/
 type: gallery
 formats: SaaS app UI gallery · pages · patterns · pricing plans
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: []
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [saas-landing-page, nicelydone, mobbin, screensdesign]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # SaaS Interface
 

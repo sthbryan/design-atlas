@@ -4,7 +4,7 @@ description: A stream of interface and motion references selected from X, Dribbb
 url: https://kombai.com/selects/
 type: gallery
 formats: curated interface and motion references · X · Dribbble · Behance
-topics: [inspiration]
+topics: [galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [kombai, designspiration, best-website-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 # Kombai Selects
 

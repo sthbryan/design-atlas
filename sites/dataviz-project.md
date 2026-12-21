@@ -4,7 +4,7 @@ description: A visual index of chart forms with small examples and filters for c
 url: https://datavizproject.com/
 type: gallery
 formats: data visualization taxonomy · illustrated examples · one-dataset study
-topics: [data-viz, inspiration]
+topics: [data-viz, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [flourish, evil-charts]
 ---
-[← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [galleries](../topics/galleries.md)
 
 # Data Viz Project
 

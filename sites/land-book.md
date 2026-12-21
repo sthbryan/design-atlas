@@ -4,7 +4,7 @@ description: Veteran human-curated website gallery with 20,000+ sites and 200,00
 url: https://land-book.com
 type: gallery
 formats: inspiration gallery (screenshots, motion, sections, OG images) · template marketplace · experts directory · llms.txt
-topics: [landing-pages, inspiration]
+topics: [landing-pages, galleries]
 verdict: useful
 agent: [llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [lapa-ninja, landingfolio, landdding, landing-love, sections-wtf]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [galleries](../topics/galleries.md)
 
 # Landbook
 

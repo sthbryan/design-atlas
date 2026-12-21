@@ -4,7 +4,7 @@ description: A searchable software directory that helps designers discover compa
 url: https://alternativeto.site/
 type: directory
 formats: software directory · categories · comparisons · community-submitted listings
-topics: [inspiration, ai-interfaces]
+topics: [galleries, ai-interfaces]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-30
 status: active
 related: [everywhere-tools, isthereanytool]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ai-interfaces](../topics/ai-interfaces.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ai-interfaces](../topics/ai-interfaces.md)
 
 # AlternativeTo
 

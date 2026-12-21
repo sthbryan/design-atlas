@@ -4,7 +4,7 @@ description: 127 paid website designs in three fixed-price packages, sold as Fig
 url: https://wonderlist.design
 type: template-library
 formats: paid Figma website designs · 1,137 page designs · single-payment packages · font pack
-topics: [inspiration, landing-pages]
+topics: [galleries, landing-pages]
 verdict: niche
 agent: []
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-11-02
 status: active
 related: [best-website-templates, made-in-webflow, best-website-gallery, figma]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 
 # Wonderlist

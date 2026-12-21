@@ -4,7 +4,7 @@ description: Dated feed of about 106 design-engineering links (tools, libraries,
 url: https://desengs.com
 type: directory
 formats: directory · resource feed · website gallery · open-source Astro site
-topics: [inspiration, components, ux-patterns]
+topics: [galleries, components, ux-patterns]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [designeer, design-spells, minimal-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [components](../topics/components.md), [ux-patterns](../topics/ux-patterns.md)
 
 # DesEngs
 

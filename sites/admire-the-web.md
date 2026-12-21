@@ -4,7 +4,7 @@ description: Long-running web design gallery with counted categories, a colour f
 url: https://admiretheweb.com
 type: gallery
 formats: 27 categories with counts · colour tags · interactions section · site of the day · saved list with an account · RSS feed and weekly newsletter · submission form
-topics: [inspiration]
+topics: [galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-11
 status: active
 related: [awwwards, siteinspire, lookup-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 # Admire The Web
 

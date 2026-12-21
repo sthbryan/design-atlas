@@ -4,7 +4,7 @@ description: Screenshot-backed reviews of browser 3D configurators, virtual tour
 url: https://www.interact.gallery
 type: gallery
 formats: interactive 3D and 2D web experiences · configurators · scored reviews · feature and technology filters
-topics: [inspiration, 3d-and-shaders]
+topics: [galleries, 3d-and-shaders]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [threejs, react-three-fiber, 100000-stars, awwwards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [3d-and-shaders](../topics/3d-and-shaders.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [3d-and-shaders](../topics/3d-and-shaders.md)
 
 # Interact Gallery
 

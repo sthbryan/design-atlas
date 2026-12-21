@@ -4,7 +4,7 @@ description: Screen-by-screen flows from 1,835 Android apps, covering onboarding
 url: https://uilane.com
 type: gallery
 formats: app flow gallery · screenshots · patterns · glossary · MCP server
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: [mcp]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [mobbin, gummble, patttterns, arche-directory]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # UI Lane
 

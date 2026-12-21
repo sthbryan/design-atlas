@@ -4,7 +4,7 @@ description: Visual reference board of 49 design movements with effects, colour,
 url: https://lidge-jun.github.io/design-isms/
 type: directory
 formats: 49 design -isms · visual reference board · implementation briefs · search · API · MCP server · skill · CLI
-topics: [inspiration, typography-and-styles, agents-and-prompts]
+topics: [galleries, typography-and-styles, agents-and-prompts]
 verdict: useful
 agent: [mcp, api, skill]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [indexstyle, stylekit, ui-style-guide, internet-aesthetics]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Design -isms
 

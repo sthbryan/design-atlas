@@ -4,7 +4,7 @@ description: A Japanese design award gallery that highlights a daily site and ta
 url: https://muuuuu.org
 type: gallery
 formats: Japanese web design gallery · daily site award · visual and industry categories · studio credits
-topics: [inspiration, typography-and-styles, motion]
+topics: [galleries, typography-and-styles, motion]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [siteinspire, a1-gallery, minimal-gallery, awwwards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
 
 # MUUUUU.ORG
 

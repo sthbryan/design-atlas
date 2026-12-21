@@ -4,7 +4,7 @@ description: Public visual archive of Thai letterforms with categories, timeline
 url: https://www.thaipography-archive.com/
 type: gallery
 formats: Thai lettering archive · categories · timeline · contributors · Thai script extension · blog
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [typographic-posters, arabic-design-archive, design-reviewed, type-specimens]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Thaipography Archive
 

@@ -4,7 +4,7 @@ description: Search real web and app screens by page type, UX pattern, element, 
 url: https://refero.design
 type: gallery
 formats: web and iOS screen gallery · user flows · Figma plugin · MCP · agent skill
-topics: [inspiration, ux-patterns, agents-and-prompts]
+topics: [galleries, ux-patterns, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, skill]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [mobbin, appinspo, refero-styles]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Refero
 

@@ -4,7 +4,7 @@ description: Pitch-deck tool whose page splits an AI builder from a human design
 url: https://slidebean.com
 type: tool
 formats: AI pitch deck builder · deck templates · financial modelling service · design agency
-topics: [landing-pages, cta]
+topics: [landing-pages, page-sections]
 verdict: niche
 agent: []
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-11-02
 status: active
 related: [saas-landing-page, best-website-templates, landing-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [cta](../topics/cta.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [page-sections](../topics/page-sections.md)
 
 
 # Slidebean

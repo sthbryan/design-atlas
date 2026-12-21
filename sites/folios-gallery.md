@@ -4,7 +4,7 @@ description: 23 hand-picked, expressive designer and studio portfolio sites, spl
 url: https://folios.gallery
 type: gallery
 formats: inspiration gallery of designer and studio portfolio sites
-topics: [inspiration, typography-and-styles, motion]
+topics: [galleries, typography-and-styles, motion]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [browse-cool, wwwtf, sections-wtf, wall-of-portfolios, minimal-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
 
 # Folios.Gallery
 

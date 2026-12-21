@@ -4,7 +4,7 @@ description: A large gallery of website captures with separate filters for visua
 url: https://httpster.net/
 type: gallery
 formats: website gallery · style and type filters · linked live examples
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [siteinspire, a1-gallery, minimal-gallery, curations-supply]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Httpster
 

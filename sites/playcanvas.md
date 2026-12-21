@@ -4,7 +4,7 @@ description: A WebGL and WebGPU engine whose Explore catalog links to live games
 url: https://playcanvas.com/explore
 type: gallery
 formats: interactive project gallery · games · product configurators · WebGL/WebGPU demos
-topics: [inspiration, 3d-and-shaders]
+topics: [galleries, 3d-and-shaders]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [threejs, spline]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [3d-and-shaders](../topics/3d-and-shaders.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [3d-and-shaders](../topics/3d-and-shaders.md)
 
 # PlayCanvas
 

@@ -4,7 +4,7 @@ description: A beta gallery of 25 high-craft, type-led sites and 194 screenshots
 url: https://browse.cool
 type: gallery
 formats: inspiration gallery of sites and screenshots, beta
-topics: [inspiration, typography-and-styles, motion]
+topics: [galleries, typography-and-styles, motion]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [wwwtf, sections-wtf, minimal-gallery, curated-design, hover-states]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
 
 # Browse.cool
 

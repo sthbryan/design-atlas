@@ -4,7 +4,7 @@ description: Editorial motion-template shop with After Effects, Figma and Jitter
 url: https://marketplace.savee.com/
 type: template-library
 formats: After Effects · Figma · Jitter motion templates
-topics: [motion, inspiration]
+topics: [motion, galleries]
 verdict: useful
 agent: [mcp]
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [lottiefiles, dribbble, godly]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md)
 
 # Savee
 

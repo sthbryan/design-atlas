@@ -4,7 +4,7 @@ description: Framer-built archive of about 600 links for designers (tools, asset
 url: https://greatstuff.fyi
 type: directory
 formats: directory · link cards · collections in progress
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [designeer, design-minis, everywhere-tools, drawably, ramps]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # GreatStuff
 

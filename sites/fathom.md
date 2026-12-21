@@ -4,7 +4,7 @@ description: "Privacy-focused analytics with a pageview slider that drives the p
 url: https://usefathom.com/pricing
 type: website
 formats: product · analytics · usage-based pricing
-topics: [ux-patterns, cta]
+topics: [ux-patterns, page-sections]
 verdict: useful
 agent: []
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-11-26
 status: active
 related: [plausible, posthog]
 ---
-[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [cta](../topics/cta.md)
+[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [page-sections](../topics/page-sections.md)
 
 # Fathom Analytics
 

@@ -4,7 +4,7 @@ description: Searches items across all shadcn registries from the web, the CLI o
 url: https://shoogle.dev
 type: directory
 formats: search engine and directory for shadcn registries · MCP server · agent skill
-topics: [components, agents-and-prompts, inspiration]
+topics: [components, agents-and-prompts, galleries]
 verdict: useful
 agent: [mcp, registry, skill]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [shadcn-ui, shadcnblocks, blocks-so, uiuno, 21st-dev]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md), [galleries](../topics/galleries.md)
 
 # Shoogle
 

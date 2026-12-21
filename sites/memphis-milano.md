@@ -4,7 +4,7 @@ description: Official site of the Memphis Milano design movement and brand, with
 url: https://www.memphis-milano.com/
 type: gallery
 formats: product catalogue · designers · history · exhibitions
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [design-isms, design-reviewed, bauhaus-archiv, el-futuro-que-fue]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Memphis Milano
 

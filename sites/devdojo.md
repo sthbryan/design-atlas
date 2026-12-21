@@ -4,7 +4,7 @@ description: Inspiration library of 3,960 real website sections with a public JS
 url: https://devdojo.com/inspiration
 type: gallery
 formats: section gallery · JSON API · font and style inspiration
-topics: [footers, navigation, inspiration]
+topics: [page-sections, navigation, galleries]
 verdict: very-useful
 agent: [api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-30
 status: active
 related: [uisections, sectionmaster, best-saas-web-designs, footer-design]
 ---
-[← Atlas](../site/home.md) · Topics: [footers](../topics/footers.md), [navigation](../topics/navigation.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [navigation](../topics/navigation.md), [galleries](../topics/galleries.md)
 
 # DevDojo
 

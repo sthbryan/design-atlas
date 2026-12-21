@@ -4,7 +4,7 @@ description: About 860 hand-picked live sites, each tagged with its typefaces, p
 url: https://www.seesaw.website
 type: gallery
 formats: inspiration gallery
-topics: [inspiration, landing-pages, typography-and-styles]
+topics: [galleries, landing-pages, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [recent-design, minimal-gallery, supahero, typeface-fyi, curated-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # SEESAW
 

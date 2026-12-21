@@ -4,7 +4,7 @@ description: Daily feed of UI shots and motion clips, 150+ element categories wi
 url: https://collectui.com
 type: gallery
 formats: inspiration gallery
-topics: [inspiration, components, motion]
+topics: [galleries, components, motion]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [inspora, recent-design, uiverse, minimal-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [components](../topics/components.md), [motion](../topics/motion.md)
 
 # Collect UI
 

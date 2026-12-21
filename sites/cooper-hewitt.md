@@ -4,7 +4,7 @@ description: Smithsonian Design Museum collection of 215,000+ objects across 30 
 url: https://www.cooperhewitt.org/collections/
 type: gallery
 formats: collection search · 215,000+ object records · images · advanced search · API
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: very-useful
 agent: [api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [met-open-access, cleveland-open-access, design-museum-gent, historic-new-england-wallpaper]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # Cooper Hewitt Collection
 

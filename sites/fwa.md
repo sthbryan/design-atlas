@@ -4,7 +4,7 @@ description: Digital design awards showcase and archive of standout websites, ap
 url: https://thefwa.com
 type: gallery
 formats: awards archive · winners · jury judging · editorial
-topics: [inspiration]
+topics: [galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [awwwards, httpster]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 # FWA
 

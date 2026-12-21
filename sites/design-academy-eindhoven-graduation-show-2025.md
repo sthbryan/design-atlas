@@ -4,7 +4,7 @@ description: DAE's 2025 graduate exhibition page links its visual show presentat
 url: https://www.designacademy.nl/page/8471/graduation-show-2025
 type: gallery
 formats: graduate exhibition · BA and MA project archive · year and department filters
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [folios-gallery, wall-of-portfolios]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Design Academy Eindhoven Graduation Show 2025
 

@@ -4,7 +4,7 @@ description: Hand-picked list of 70 inspiration sites, designer portfolios and t
 url: https://www.insposite.com
 type: directory
 formats: small curated directory of portfolios, inspiration sites and tools · open-source site
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [designeer, minimal-gallery, seesaw, appinspo]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # Insposite
 

@@ -4,7 +4,7 @@ description: "Free gallery of 857 startup profiles, pairing X and LinkedIn banne
 url: https://profiles.gallery
 type: gallery
 formats: profile and brand asset gallery · X and LinkedIn profiles, banners, logos, launch videos, OG images and websites · filters · llms.txt
-topics: [inspiration, landing-pages, assets]
+topics: [galleries, landing-pages, assets]
 verdict: useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [refero, appinspo, launchvideos-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [assets](../topics/assets.md)
 
 # Profiles Gallery
 

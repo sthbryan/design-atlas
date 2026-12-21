@@ -4,7 +4,7 @@ description: Hourly feed of 9,400+ credited design posts from X, plus Instagram,
 url: https://bestdesignsonx.com
 type: gallery
 formats: inspiration feed of design posts from X, Instagram, Dribbble and Behance
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [collect-ui, curations-supply, appinspo, recent-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Best Designs on X
 

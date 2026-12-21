@@ -4,7 +4,7 @@ description: Collection of historic wallpapers at Historic New England, document
 url: https://www.historicnewengland.org/explore/collections-access/wallpaper/
 type: gallery
 formats: wallpaper collection · historic patterns · collection access pages
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [cooper-hewitt, met-open-access, design-reviewed, textile-hive]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # Historic New England Wallpaper
 

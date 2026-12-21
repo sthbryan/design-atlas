@@ -4,7 +4,7 @@ description: One-page list of about 128 apps and sites a web design engineer use
 url: https://designengineer.tools
 type: directory
 formats: directory · single-page link list
-topics: [inspiration, 3d-and-shaders, motion]
+topics: [galleries, 3d-and-shaders, motion]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [designeng-tools, desengs, designeer, spline, theatrejs]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [3d-and-shaders](../topics/3d-and-shaders.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [3d-and-shaders](../topics/3d-and-shaders.md), [motion](../topics/motion.md)
 
 # Design Engineer Tools
 

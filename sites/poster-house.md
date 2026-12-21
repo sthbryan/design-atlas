@@ -4,7 +4,7 @@ description: Online collection of 15,000+ posters from Poster House, searchable 
 url: https://collection.posterhouse.org
 type: gallery
 formats: poster collection · keyword search · filters by period, country and designer
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [design-reviewed, aiga-design-archives, typographic-posters, aal-poster-archive]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Poster House Online Collection
 

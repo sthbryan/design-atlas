@@ -4,7 +4,7 @@ description: Archive and editorial site about title sequences, with films, inter
 url: https://www.artofthetitle.com/titles
 type: gallery
 formats: title sequence archive · interviews · credits by designer and studio · RSS feed
-topics: [motion, inspiration, typography-and-styles]
+topics: [motion, galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [refs-video, bbc-motion-graphics-archive, huds-and-guis, eyecannndy]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Art of the Title
 

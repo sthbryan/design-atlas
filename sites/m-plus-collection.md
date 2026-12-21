@@ -4,7 +4,7 @@ description: Online collection of Hong Kong's M+ museum for 20th and 21st centur
 url: https://www.mplus.org.hk/en/collection/
 type: gallery
 formats: collection online · object records · makers index · collection highlights
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [cooper-hewitt, design-museum-gent, design-reviewed, dnp-collection-database]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # M+ Collection Online
 

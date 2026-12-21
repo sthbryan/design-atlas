@@ -4,7 +4,7 @@ description: Real examples of every major navbar pattern (sticky, mega menu, sid
 url: https://navbar.gallery
 type: gallery
 formats: inspiration gallery
-topics: [navigation, inspiration]
+topics: [navigation, galleries]
 verdict: niche
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [footer-design, cta-gallery, minimal-gallery, designeer]
 ---
-[← Atlas](../site/home.md) · Topics: [navigation](../topics/navigation.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [navigation](../topics/navigation.md), [galleries](../topics/galleries.md)
 
 # Navbar Gallery
 

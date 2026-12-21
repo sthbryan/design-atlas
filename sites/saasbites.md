@@ -4,7 +4,7 @@ description: 116 real SaaS UI components tagged by goal, section and style, each
 url: https://www.saasbites.com
 type: pattern-library
 formats: SaaS component gallery · conversion patterns · design breakdowns
-topics: [cta, landing-pages, ux-patterns]
+topics: [page-sections, landing-pages, ux-patterns]
 verdict: useful
 agent: []
 pricing: not-stated
@@ -14,7 +14,7 @@ reviewed: 2026-12-06
 status: active
 related: [cta-gallery, evil-buttons, saaspo, landingfolio]
 ---
-[← Atlas](../site/home.md) · Topics: [cta](../topics/cta.md), [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md)
 
 # SaasBites
 

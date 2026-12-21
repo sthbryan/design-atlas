@@ -4,7 +4,7 @@ description: A visual archive of websites with category and style browsing, full
 url: https://sitethis.com/
 type: gallery
 formats: curated website gallery · category and style tags · palette strips · detail pages
-topics: [inspiration, typography-and-styles, landing-pages]
+topics: [galleries, typography-and-styles, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [siteinspire, minimal-gallery, godly]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
 
 # SiteThis
 

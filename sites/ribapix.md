@@ -4,7 +4,7 @@ description: Architectural image library from the Royal Institute of British Arc
 url: https://www.ribapix.com/
 type: gallery
 formats: image library · featured collections · architect and photographer sets · paid image orders
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [design-reviewed, v-and-a-illustration, segd, brand-center-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # RIBApix
 

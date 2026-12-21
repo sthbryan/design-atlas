@@ -4,7 +4,7 @@ description: Free gallery of SaaS marketing pages you can filter by page type, i
 url: https://saaspo.com
 type: gallery
 formats: inspiration gallery (screenshots)
-topics: [landing-pages, inspiration, cta]
+topics: [landing-pages, galleries, page-sections]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [saasframe, best-saas-web-designs, saas-landing-page, supahero, landing-love]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [cta](../topics/cta.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [galleries](../topics/galleries.md), [page-sections](../topics/page-sections.md)
 
 # Saaspo
 

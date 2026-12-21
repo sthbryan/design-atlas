@@ -4,7 +4,7 @@ description: A curated gallery of live websites, full pages and individual secti
 url: https://www.a1.gallery
 type: gallery
 formats: curated website gallery · section and page library · font index · MCP server · Chrome extension
-topics: [inspiration, typography-and-styles, agents-and-prompts, navigation]
+topics: [galleries, typography-and-styles, agents-and-prompts, navigation]
 verdict: very-useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [curated-design, sections-wtf, typeface-fyi, mobbin, one-page-love]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md), [navigation](../topics/navigation.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md), [navigation](../topics/navigation.md)
 
 # A1
 

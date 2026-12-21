@@ -4,7 +4,7 @@ description: Archive of real typography across web, print, identity and packagin
 url: https://fontsinuse.com
 type: directory
 formats: typography archive · real-world web and print examples
-topics: [typography-and-styles, inspiration]
+topics: [typography-and-styles, galleries]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [typewolf, typeface-fyi, inspiration-grid, fontshare]
 ---
-[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [galleries](../topics/galleries.md)
 
 # Fonts In Use
 

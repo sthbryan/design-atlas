@@ -4,7 +4,7 @@ description: Paid-entry web design awards with jury-scored winners, interaction 
 url: https://www.awwwards.com
 type: gallery
 formats: web design awards and gallery · interaction clip library · llms.txt · read-only awards API
-topics: [inspiration, motion, landing-pages, error-pages]
+topics: [galleries, motion, landing-pages, page-sections]
 verdict: useful
 agent: [llms-txt, api]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [landing-love, scrolltide, minimal-gallery, siteinspire, best-website-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md), [error-pages](../topics/error-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md), [page-sections](../topics/page-sections.md)
 
 # Awwwards
 

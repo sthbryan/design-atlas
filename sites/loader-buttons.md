@@ -4,7 +4,7 @@ description: 25 experimental loading-state buttons in WebGL, SVG, Canvas and CSS
 url: https://loader-buttons.appllama.io
 type: gallery
 formats: gallery
-topics: [components, cta, motion, 3d-and-shaders]
+topics: [components, page-sections, motion, 3d-and-shaders]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [evil-buttons, gradient-buttons, loading-dev, paper-shaders]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [cta](../topics/cta.md), [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [page-sections](../topics/page-sections.md), [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md)
 
 # Loader Buttons
 

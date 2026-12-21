@@ -4,7 +4,7 @@ description: "Open source publishing platform with a creator-discount pricing pa
 url: https://ghost.org
 type: website
 formats: product · publishing CMS · open source
-topics: [cta, ux-patterns]
+topics: [page-sections, ux-patterns]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-26
 status: active
 related: [gumroad, framer]
 ---
-[← Atlas](../site/home.md) · Topics: [cta](../topics/cta.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Ghost
 

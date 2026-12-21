@@ -4,7 +4,7 @@ description: 218 call-to-action sections captured from live sites and credited t
 url: https://save.design/elements/call-to-action
 type: gallery
 formats: element gallery · website analyzer · saved boards · llms.txt · MCP
-topics: [cta, landing-pages]
+topics: [page-sections, landing-pages]
 verdict: useful
 agent: [llms-txt, mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-30
 status: active
 related: [cta-gallery, saaspo, unsection, one-page-love]
 ---
-[← Atlas](../site/home.md) · Topics: [cta](../topics/cta.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [landing-pages](../topics/landing-pages.md)
 
 # save.design
 

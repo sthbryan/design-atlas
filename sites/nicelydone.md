@@ -4,7 +4,7 @@ description: Library of real SaaS screens, flows and components from 500+ apps, 
 url: https://nicelydone.club
 type: gallery
 formats: screen library · user flows · UI components · MCP server · Figma export
-topics: [inspiration, ux-patterns, agents-and-prompts, error-pages]
+topics: [galleries, ux-patterns, agents-and-prompts, page-sections]
 verdict: very-useful
 agent: [mcp, llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [mobbin, refero]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md), [error-pages](../topics/error-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md), [page-sections](../topics/page-sections.md)
 
 # Nicelydone
 

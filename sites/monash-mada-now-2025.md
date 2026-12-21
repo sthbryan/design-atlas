@@ -4,7 +4,7 @@ description: Monash MADA's graduate archive groups featured projects and student
 url: https://www.monash.edu/mada/student-work/mada-now-2025
 type: gallery
 formats: graduate exhibition archive · student, course and award indexes
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [folios-gallery, wall-of-portfolios]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Monash MADA Now 2025
 

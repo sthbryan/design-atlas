@@ -4,7 +4,7 @@ description: 92 copyable layout-only prompts in 15 section types, each paired wi
 url: https://vibeui.online
 type: prompt-library
 formats: prompt library
-topics: [agents-and-prompts, components, cta, landing-pages]
+topics: [agents-and-prompts, components, page-sections, landing-pages]
 verdict: useful
 agent: [prompts]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [vibeprompts, kage, scrolltide, supahero, cta-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [components](../topics/components.md), [cta](../topics/cta.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [components](../topics/components.md), [page-sections](../topics/page-sections.md), [landing-pages](../topics/landing-pages.md)
 
 # VibeUI
 

@@ -4,7 +4,7 @@ description: Community gallery of copy-paste CSS and Tailwind UI snippets.
 url: https://uiverse.io
 type: gallery
 formats: community gallery of UI snippets (CSS/Tailwind)
-topics: [components, inspiration]
+topics: [components, galleries]
 verdict: useful
 agent: []
 pricing: not-stated
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [css-text-effects, circle-loaders, gradient-buttons, component-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [galleries](../topics/galleries.md)
 
 # Uiverse
 

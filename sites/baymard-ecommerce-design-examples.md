@@ -4,7 +4,7 @@ description: Ecommerce page gallery with desktop, mobile and app captures annota
 url: https://baymard.com/ecommerce-design-examples
 type: gallery
 formats: ecommerce screenshot library · 74 page types · UX annotations · desktop, mobile web and app
-topics: [ux-patterns, inspiration, landing-pages]
+topics: [ux-patterns, galleries, landing-pages]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [good-ui, goodcart, mobbin]
 ---
-[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 # Baymard Ecommerce Design Examples
 

@@ -4,7 +4,7 @@ description: Search real website, app and section captures by product, industry,
 url: https://uidiscovery.com/
 type: gallery
 formats: website and app reference library · searchable sections · MCP · REST API
-topics: [inspiration, agents-and-prompts, ux-patterns]
+topics: [galleries, agents-and-prompts, ux-patterns]
 verdict: very-useful
 agent: [mcp, api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-30
 status: active
 related: [mobbin, siteinspire, ui-patterns]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md), [ux-patterns](../topics/ux-patterns.md)
 
 # UI Discovery
 

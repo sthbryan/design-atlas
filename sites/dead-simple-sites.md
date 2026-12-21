@@ -4,7 +4,7 @@ description: A screenshot-led archive of minimal websites, with creator names an
 url: https://deadsimplesites.com/
 type: gallery
 formats: minimal website archive · screenshot grid · creator credits · live-site links
-topics: [inspiration, typography-and-styles, landing-pages]
+topics: [galleries, typography-and-styles, landing-pages]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [minimalny, minimal-gallery, siteinspire]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
 
 # Dead Simple Sites
 

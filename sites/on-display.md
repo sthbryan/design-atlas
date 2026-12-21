@@ -4,7 +4,7 @@ description: A searchable web design archive with filters for style, type, typef
 url: https://ondisplay.website
 type: gallery
 formats: website archive · filters for industry, design style, page type, typeface, color, technology, performance and author
-topics: [inspiration, typography-and-styles, landing-pages]
+topics: [galleries, typography-and-styles, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [siteinspire, godly, minimal-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
 
 # Websites on Display
 

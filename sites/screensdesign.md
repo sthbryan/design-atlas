@@ -4,7 +4,7 @@ description: Study real app onboarding, paywalls and product flows through searc
 url: https://screensdesign.com/library
 type: gallery
 formats: app screenshots · recorded flows · paywalls · onboarding · MCP
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [gummble, appllama, page-flows]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # ScreensDesign
 

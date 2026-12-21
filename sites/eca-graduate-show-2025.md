@@ -4,7 +4,7 @@ description: Edinburgh's cross-school 2025 graduate archive, searchable by disci
 url: https://www.2025.graduateshow.eca.ed.ac.uk/
 type: gallery
 formats: university graduate show · student portfolios · topic search · curated collections
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [folios-gallery, wall-of-portfolios]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Edinburgh College of Art Graduate Show 2025
 

@@ -4,7 +4,7 @@ description: Curated archive of web, interface, motion, 3D, branding and typogra
 url: https://memorabl.es
 type: gallery
 formats: design archive · motion gallery · 3D and branding references
-topics: [inspiration, motion, typography-and-styles]
+topics: [galleries, motion, typography-and-styles]
 verdict: useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-06
 status: active
 related: [awwwards, mobbin, godly, minimal-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Memorables
 

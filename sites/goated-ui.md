@@ -4,7 +4,7 @@ description: Free gallery of live websites and Open Graph cards, with category p
 url: https://goatedui.dev/
 type: gallery
 formats: website gallery · UI gallery · Open Graph gallery
-topics: [inspiration, landing-pages, assets]
+topics: [galleries, landing-pages, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-30
 status: active
 related: [curated-design, appinspo, best-saas-web-designs]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [assets](../topics/assets.md)
 
 # GOATED UI
 

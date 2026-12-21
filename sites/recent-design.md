@@ -4,7 +4,7 @@ description: Curated visual feeds for websites and other design work, with sourc
 url: https://recent.design
 type: gallery
 formats: inspiration gallery · skills directory
-topics: [inspiration, assets, agents-and-prompts]
+topics: [galleries, assets, agents-and-prompts]
 verdict: very-useful
 agent: [skill]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [collect-ui, inspora, posts-design, appshot-gallery, minimal-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Recent
 

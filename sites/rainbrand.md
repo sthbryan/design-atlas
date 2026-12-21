@@ -4,7 +4,7 @@ description: Library of 200 brand guideline pages covering logos, colours, fonts
 url: https://www.rainbrand.com/brand-guidelines/
 type: directory
 formats: brand guideline library · brand skills for agents
-topics: [inspiration, agents-and-prompts, design-tokens]
+topics: [galleries, agents-and-prompts, design-tokens]
 verdict: useful
 agent: [skill]
 pricing: not-stated
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [brandmd, fes-brand-library, brand-center-gallery, design-tokens-community-group]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md), [design-tokens](../topics/design-tokens.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md), [design-tokens](../topics/design-tokens.md)
 
 # Rainbrand Brand Guidelines
 

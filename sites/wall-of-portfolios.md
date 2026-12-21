@@ -4,7 +4,7 @@ description: Curated product-designer portfolios filterable by company, role, ex
 url: https://www.wallofportfolios.in
 type: directory
 formats: curated directory of product, UX and visual designer portfolios, with case studies and a job tracker
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [folios-gallery, layers, minimal-gallery, dark-mode-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Wall of Portfolios
 

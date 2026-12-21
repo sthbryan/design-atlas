@@ -4,7 +4,7 @@ description: Interactive content tool whose template gallery is a taxonomy lesso
 url: https://genially.com
 type: template-library
 formats: interactive templates · presentations, infographics, quizzes and games · branching scenarios · microsites
-topics: [inspiration, components]
+topics: [galleries, components]
 verdict: niche
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-02
 status: active
 related: [visme, prezi, slidebean]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [components](../topics/components.md)
 
 
 # Genially

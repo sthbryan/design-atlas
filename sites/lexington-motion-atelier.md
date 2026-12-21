@@ -4,7 +4,7 @@ description: A paid Remotion template collection for fashion reels, with named m
 url: https://lexingtonthemes.com/remotion/atelier-reel-templates
 type: template-library
 formats: Remotion templates · vertical reels · template gallery · Lexington MCP available separately
-topics: [motion, inspiration, landing-pages]
+topics: [motion, galleries, landing-pages]
 verdict: useful
 agent: [mcp]
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-09-30
 status: active
 related: [motion-primitives, motionwiki]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 # Lexington Motion — Atelier Reels
 

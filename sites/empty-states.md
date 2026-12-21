@@ -4,7 +4,7 @@ description: About sixty shipped empty states, captioned by app and platform, on
 url: https://emptystat.es
 type: gallery
 formats: single-page screenshot gallery · static build
-topics: [error-pages, ux-patterns]
+topics: [page-sections, ux-patterns]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-10-30
 status: active
 related: [404s, checklist-design, mobbin, 404-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [error-pages](../topics/error-pages.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [ux-patterns](../topics/ux-patterns.md)
 
 
 # Empty States

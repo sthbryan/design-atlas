@@ -4,7 +4,7 @@ description: Save interfaces, interactions and motion from the web into collecti
 url: https://marked.dev
 type: gallery
 formats: reference library · collections · MCP server
-topics: [agents-and-prompts, inspiration, motion]
+topics: [agents-and-prompts, galleries, motion]
 verdict: useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-26
 status: active
 related: [thinkui, uizze, mobbin]
 ---
-[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [galleries](../topics/galleries.md), [motion](../topics/motion.md)
 
 # marked.dev
 

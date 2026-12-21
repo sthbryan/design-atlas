@@ -4,7 +4,7 @@ description: UIC's student exhibition splits work into undergraduate and graduat
 url: https://2025.yes.design.uic.edu/
 type: gallery
 formats: school exhibition archive · undergraduate and graduate project catalogues · special projects
-topics: [inspiration, typography-and-styles, motion]
+topics: [galleries, typography-and-styles, motion]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [folios-gallery, wall-of-portfolios]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
 
 # UIC School of Design Year End Show 2025
 

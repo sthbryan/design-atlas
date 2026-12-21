@@ -4,7 +4,7 @@ description: Library of prompts organised by page section (pricing, hero, forms)
 url: https://vibeprompts.dev
 type: prompt-library
 formats: library of layout prompts for "vibe coding"
-topics: [agents-and-prompts, components, cta]
+topics: [agents-and-prompts, components, page-sections]
 verdict: useful
 agent: [prompts]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [designmd, 21st-dev, cta-gallery, navbar-gallery, footer-design]
 ---
-[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [components](../topics/components.md), [cta](../topics/cta.md)
+[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [components](../topics/components.md), [page-sections](../topics/page-sections.md)
 
 # VibePrompts
 

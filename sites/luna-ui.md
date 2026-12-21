@@ -4,7 +4,7 @@ description: Framer startup templates and case studies with cinematic imagery, o
 url: https://lunaui.co/
 type: template-library
 formats: Framer website templates · design studio portfolio
-topics: [landing-pages, inspiration, motion]
+topics: [landing-pages, galleries, motion]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [framer, landing-love, saas-landing-page]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [galleries](../topics/galleries.md), [motion](../topics/motion.md)
 
 # Luna UI
 

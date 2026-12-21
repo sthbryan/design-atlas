@@ -4,7 +4,7 @@ description: Website gallery with scroll-video previews, screenshot modes, and f
 url: https://designsorcery.com/
 type: gallery
 formats: website screenshot gallery · scroll-video previews · DESIGN.md downloads
-topics: [inspiration, landing-pages, typography-and-styles]
+topics: [galleries, landing-pages, typography-and-styles]
 verdict: useful
 agent: [llms-txt]
 pricing: not-stated
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [a1-gallery, siteinspire, best-saas-web-designs]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # DesignSorcery
 

@@ -4,7 +4,7 @@ description: Curated library of websites, sections and launch videos that turns 
 url: https://vibrant.design
 type: gallery
 formats: curated websites, sections, launch videos and UI shots · moodboards · "surprise me" · build notes and DESIGN.md per design · MCP server · llms.txt
-topics: [inspiration, design-md]
+topics: [galleries, design-md]
 verdict: useful
 agent: [llms-txt, mcp]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-11
 status: active
 related: [collected, devault, refero-styles]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [design-md](../topics/design-md.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [design-md](../topics/design-md.md)
 
 # Vibrant Design
 

@@ -4,7 +4,7 @@ description: Hand-curated library of 231 footer section designs among 10,000 sec
 url: https://maxibestof.one/websites/design/sections/footer
 type: gallery
 formats: section gallery · website gallery · llms.txt · MCP server on the paid plan
-topics: [footers, inspiration]
+topics: [page-sections, galleries]
 verdict: useful
 agent: [llms-txt, mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-30
 status: active
 related: [footer-design, sectionmaster, lapa-ninja, saaspo]
 ---
-[← Atlas](../site/home.md) · Topics: [footers](../topics/footers.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 # MaxiBestOf
 

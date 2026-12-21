@@ -4,7 +4,7 @@ description: A dark, masonry-style gallery for websites, app screens, logos and 
 url: https://godly.design
 type: gallery
 formats: curated web and app references · website records · section and asset galleries
-topics: [inspiration, landing-pages, motion]
+topics: [galleries, landing-pages, motion]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [siteinspire, a1-gallery, minimal-gallery, awwwards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [motion](../topics/motion.md)
 
 # Godly
 

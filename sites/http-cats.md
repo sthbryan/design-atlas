@@ -4,7 +4,7 @@ description: An image per HTTP status code plus JSON with MDN's description; MIT
 url: https://http.cat
 type: asset-library
 formats: image API · JSON per status code · one HTML page per status
-topics: [error-pages, assets]
+topics: [page-sections, assets]
 verdict: niche
 agent: [api]
 pricing: free
@@ -17,7 +17,7 @@ reviewed: 2026-10-30
 status: active
 related: [404s, 404-gallery, empty-states]
 ---
-[← Atlas](../site/home.md) · Topics: [error-pages](../topics/error-pages.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [assets](../topics/assets.md)
 
 
 # HTTP Cats

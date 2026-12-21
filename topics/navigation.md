@@ -1,7 +1,7 @@
 ---
 title: Navigation
 description: navbars, menus and wayfinding patterns.
-order: 3
+order: 4
 ---
 [← Atlas](../README.md)
 
@@ -69,8 +69,7 @@ Navbars, menus and wayfinding patterns — how to structure the thing every page
 ## Related topics
 
 - [Inspiration](inspiration.md)
-- [Footers](footers.md)
-- [CTA](cta.md)
+- [Page sections](page-sections.md)
 - [Components](components.md)
 - [Motion](motion.md)
 - [Landing pages](landing-pages.md)

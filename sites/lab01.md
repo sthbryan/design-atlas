@@ -4,7 +4,7 @@ description: Sebastiano Guerriero's 12 live web-app UI experiments, each with it
 url: https://lab01.dev
 type: gallery
 formats: designer portfolio of live product-UI experiments
-topics: [inspiration, components, typography-and-styles]
+topics: [galleries, components, typography-and-styles]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [uilabs, devl, interior-dev, details]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [components](../topics/components.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Lab01
 

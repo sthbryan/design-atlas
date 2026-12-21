@@ -4,7 +4,7 @@ description: E-commerce gallery of real desktop and mobile home, collection and 
 url: https://www.goodcart.design/
 type: gallery
 formats: full-page ecommerce screenshots · desktop and mobile · industry, style and UX-pattern filters
-topics: [inspiration, ux-patterns, landing-pages]
+topics: [galleries, ux-patterns, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [good-ui, mobbin, a1-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [landing-pages](../topics/landing-pages.md)
 
 # GoodCart
 

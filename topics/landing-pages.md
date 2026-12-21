@@ -1,7 +1,7 @@
 ---
 title: Landing pages
 description: galleries, section libraries, templates and skills for marketing and launch pages.
-order: 2
+order: 3
 ---
 [← Atlas](../README.md)
 
@@ -385,8 +385,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 ## Related topics
 
 - [Inspiration](inspiration.md)
-- [CTA](cta.md)
-- [Footers](footers.md)
+- [Page sections](page-sections.md)
 - [Navigation](navigation.md)
 - [Motion](motion.md)
 - [3D and shaders](3d-and-shaders.md)

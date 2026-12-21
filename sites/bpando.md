@@ -4,7 +4,7 @@ description: Independent reviews of brand identity and packaging projects, with 
 url: https://bpando.org
 type: gallery
 formats: brand identity reviews · packaging reviews · archive · guides · Plus membership
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [the-brand-identity, brand-center-gallery, fes-brand-library, brandmd]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # BP&O
 

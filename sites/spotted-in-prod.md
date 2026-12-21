@@ -4,7 +4,7 @@ description: Clips and stills of the best iOS app design in production, with lea
 url: https://www.spottedinprod.com/
 type: gallery
 formats: iOS design gallery · video clips · leaderboards
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-26
 status: active
 related: [mobbin, appshot-gallery, goodest]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Spotted in Prod
 

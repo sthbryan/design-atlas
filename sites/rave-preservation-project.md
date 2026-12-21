@@ -4,7 +4,7 @@ description: Archive of about 40,000 scanned rave flyers, posters and tickets fr
 url: https://www.ravepreservationproject.com/
 type: gallery
 formats: flyer and poster archive · galleries by place · free sign-in for galleries
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [typographic-posters, peoples-graphic-design-archive, cari]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Rave Preservation Project
 

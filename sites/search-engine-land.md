@@ -4,7 +4,7 @@ description: An editorial article comparing 51 real 404 pages from brands, group
 url: https://searchengineland.com/404-pages-best-practices-examples-436618
 type: gallery
 formats: editorial article · 51 real 404 examples · grouped by tone (funny, formal) and vertical (SaaS, ecommerce) · best-practice notes
-topics: [error-pages, inspiration]
+topics: [page-sections, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-29
 status: active
 related: [404s, 404-gallery, checklist-design, empty-states]
 ---
-[← Atlas](../site/home.md) · Topics: [error-pages](../topics/error-pages.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 # Search Engine Land
 

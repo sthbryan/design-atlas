@@ -4,7 +4,7 @@ description: A searchable showcase of community websites, with category filters,
 url: https://webflow.com/made-in-webflow/showcase
 type: gallery
 formats: Webflow community showcase · live sites · cloneable projects
-topics: [inspiration, motion, landing-pages]
+topics: [galleries, motion, landing-pages]
 verdict: very-useful
 agent: [mcp]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [css-nectar, best-website-gallery, awwwards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md)
 
 # Made in Webflow
 

@@ -4,7 +4,7 @@ description: "Annotated 404 examples from real companies: minigames, quizzes and
 url: https://builtformars.com/design-examples/404-pages
 type: gallery
 formats: annotated 404 examples · UX pattern library · newsletter
-topics: [error-pages, ux-patterns]
+topics: [page-sections, ux-patterns]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-06
 status: active
 related: [404s, http-cats, cta-gallery, laws-of-ux]
 ---
-[← Atlas](../site/home.md) · Topics: [error-pages](../topics/error-pages.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Built for Mars
 

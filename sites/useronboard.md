@@ -4,7 +4,7 @@ description: Annotated onboarding teardowns presented as navigable screen sequen
 url: https://www.useronboard.com/
 type: gallery
 formats: annotated onboarding teardowns · UX pattern articles
-topics: [ux-patterns, inspiration]
+topics: [ux-patterns, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [laws-of-ux, good-ui]
 ---
-[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [galleries](../topics/galleries.md)
 
 # UserOnboard
 

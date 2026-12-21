@@ -4,7 +4,7 @@ description: Free library of 1,295 DESIGN.md files extracted from real websites,
 url: https://ui.gradientdeck.com
 type: directory
 formats: DESIGN.md library · Markdown files · JSON index · llms.txt
-topics: [design-md, inspiration, agents-and-prompts]
+topics: [design-md, galleries, agents-and-prompts]
 verdict: very-useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [css-creme, refero-styles, pano, designmd]
 ---
-[← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # GradientDeck UI
 

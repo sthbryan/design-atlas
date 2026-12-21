@@ -4,7 +4,7 @@ description: Daily feed of about 2,400 landing pages in 40 categories, with tag,
 url: https://landdding.com
 type: gallery
 formats: inspiration gallery (screenshots) · template listings · llms.txt
-topics: [landing-pages, inspiration]
+topics: [landing-pages, galleries]
 verdict: niche
 agent: [llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [land-book, lapa-ninja, landing-love, minimal-gallery, saaspo]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [galleries](../topics/galleries.md)
 
 # Landdding
 

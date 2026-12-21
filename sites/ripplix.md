@@ -4,7 +4,7 @@ description: Real-app UI microinteractions and motion clips, searchable by produ
 url: https://www.ripplix.com/
 type: gallery
 formats: UI motion video references · platform and interaction categories · Figma plugin
-topics: [motion, inspiration]
+topics: [motion, galleries]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [animista, motion-primitives]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md)
 
 # Ripplix
 

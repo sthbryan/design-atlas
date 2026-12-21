@@ -4,7 +4,7 @@ description: Korean directory of live Korean sites, one screenshot and a date pe
 url: https://koreawebdesign.com
 type: gallery
 formats: directory · screenshot grid with a date per entry · saved list · category tabs for websites, mobile sites, blogs and reference links · llms.txt
-topics: [inspiration, landing-pages]
+topics: [galleries, landing-pages]
 verdict: useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-10
 status: active
 related: [best-website-gallery, landing-gallery, siiimple]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 
 # Korea Web Design

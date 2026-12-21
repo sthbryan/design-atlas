@@ -4,7 +4,7 @@ description: Free MIT Tailwind snippets (about 228) with left-to-right and right
 url: https://merakiui.com
 type: component-library
 formats: copy-paste Tailwind CSS component collection with a few free and paid templates
-topics: [components, error-pages, cta, navigation]
+topics: [components, page-sections, navigation]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [hyperui, flowbite, preline, uiverse, headless-ui]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [error-pages](../topics/error-pages.md), [cta](../topics/cta.md), [navigation](../topics/navigation.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [page-sections](../topics/page-sections.md), [navigation](../topics/navigation.md)
 
 # Meraki UI
 

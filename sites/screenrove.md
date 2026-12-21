@@ -4,7 +4,7 @@ description: Screens, flows and written design guides for 223 SaaS products, fre
 url: https://screenrove.com
 type: gallery
 formats: screenshot gallery · user flows · written design guides · MCP server
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: [mcp]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [mobbin, saas-boat, arche-directory, nicelydone]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Screenrove
 

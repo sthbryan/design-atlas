@@ -4,7 +4,7 @@ description: Reference for 168 named visual styles with origins, palettes, type,
 url: https://internetaesthetics.com
 type: directory
 formats: style dictionary · palettes and type cues · DESIGN.md files · public domain images · prompts · JSON API · MCP
-topics: [inspiration, typography-and-styles, color, agents-and-prompts]
+topics: [galleries, typography-and-styles, color, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, llms-txt, api, skill]
 pricing: free
@@ -17,7 +17,7 @@ reviewed: 2026-12-21
 status: active
 related: [indexstyle, aesthetics-wiki, vocab-design, gradientdeck]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [color](../topics/color.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [color](../topics/color.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Internet Aesthetics
 

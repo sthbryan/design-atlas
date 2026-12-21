@@ -4,7 +4,7 @@ description: A daily web-awards archive with jury ratings and links to featured 
 url: https://www.cssdesignawards.com
 type: gallery
 formats: web design awards · Website of the Day archive · nominee gallery
-topics: [inspiration, motion, landing-pages]
+topics: [galleries, motion, landing-pages]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [awwwards, siteinspire, a1-gallery, best-website-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md)
 
 # CSS Design Awards
 

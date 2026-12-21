@@ -4,7 +4,7 @@ description: Restored visual gallery of archived GeoCities sites sorted by neigh
 url: https://geocities.restorativland.org
 type: gallery
 formats: restored site archive · neighborhoods · embedded audio flags · changelog
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [one-terabyte-of-kilobyte-age, gifcities, neocities, frutiger-aero-archive]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # The Geocities Gallery
 

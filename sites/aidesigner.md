@@ -4,7 +4,7 @@ description: 368 footer references from live websites, tagged by 17 industries a
 url: https://www.aidesigner.ai/references/websites/footer-examples
 type: gallery
 formats: footer gallery · CTA gallery · section references
-topics: [footers, cta, inspiration]
+topics: [page-sections, galleries]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-06
 status: active
 related: [footer-design, details, unsection, cta-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [footers](../topics/footers.md), [cta](../topics/cta.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 # AIDesigner
 

@@ -4,7 +4,7 @@ description: Research and design project collecting curated type specimens with 
 url: https://typespecimens.xyz
 type: gallery
 formats: curated specimens · commentary · journal · newsletter · specimen builder · RSS feed
-topics: [typography-and-styles, inspiration]
+topics: [typography-and-styles, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [type-anatomy, totally-type, fontshare, typewolf]
 ---
-[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [galleries](../topics/galleries.md)
 
 # Type Specimens
 

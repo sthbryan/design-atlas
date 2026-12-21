@@ -4,7 +4,7 @@ description: Curated archive of 433 credited projects and 1,529 screenshots, wit
 url: https://selectedscreens.com
 type: gallery
 formats: curated design archive · editorial notes · structured JSON and CSV dataset
-topics: [inspiration, components, assets]
+topics: [galleries, components, assets]
 verdict: very-useful
 agent: [api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [saasframe, viewport-ui, recent-design, minimal-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [components](../topics/components.md), [assets](../topics/assets.md)
 
 # Selected Screens
 

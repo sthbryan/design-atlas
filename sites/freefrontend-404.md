@@ -4,7 +4,7 @@ description: Coded 404 page examples with demos and source links, useful for int
 url: https://freefrontend.com/html-404-templates/
 type: gallery
 formats: coded 404 examples · demos · source links · browser support notes
-topics: [error-pages, motion]
+topics: [page-sections, motion]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-07
 status: active
 related: [uicookies-error-templates, 404-gallery, http-cats]
 ---
-[← Atlas](../site/home.md) · Topics: [error-pages](../topics/error-pages.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [motion](../topics/motion.md)
 
 # FreeFrontend 404 Templates
 

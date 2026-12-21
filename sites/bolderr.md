@@ -4,7 +4,7 @@ description: Mobile app library of 31 real flows with screens, design systems, t
 url: https://www.bolderr.design
 type: gallery
 formats: app flow library · design systems · tokens · design.md specs · Figma plugin
-topics: [inspiration, ux-patterns, design-tokens]
+topics: [galleries, ux-patterns, design-tokens]
 verdict: useful
 agent: [skill]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [mobileappdesign, before-click, tokens-studio, figma]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [design-tokens](../topics/design-tokens.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [design-tokens](../topics/design-tokens.md)
 
 # Bolderr
 

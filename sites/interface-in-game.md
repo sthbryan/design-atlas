@@ -4,7 +4,7 @@ description: Collection of video game interface screenshots and videos, filterab
 url: https://interfaceingame.com/
 type: gallery
 formats: game UI screenshots · videos · genres · game pages
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: []
 pricing: not-stated
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [game-ui-database, huds-and-guis, refs-video, ux-patterns-for-developers]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Interface In Game
 

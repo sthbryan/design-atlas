@@ -25,12 +25,12 @@ Start with a topic hub, then open the site pages it lists. `agent: none` means n
 
 | Looking for | Start with |
 |---|---|
-| Inspiration | [Inspiration](topics/inspiration.md), [Typography and styles](topics/typography-and-styles.md) |
-| Marketing pages | [Landing pages](topics/landing-pages.md), [CTA](topics/cta.md) |
+| Inspiration | [Inspiration](topics/inspiration.md), [Galleries](topics/galleries.md), [Typography and styles](topics/typography-and-styles.md) |
+| Marketing pages | [Landing pages](topics/landing-pages.md), [Page sections](topics/page-sections.md) |
 | Components and docs | [Components](topics/components.md), [Documentation](topics/documentation.md) |
 | Motion and 3D | [Motion](topics/motion.md), [3D and shaders](topics/3d-and-shaders.md) |
 | Icons, type, illustration, sound | [Icons](topics/icons.md), [Assets](topics/assets.md), [Sound](topics/sound.md) |
-| UX patterns | [UX patterns](topics/ux-patterns.md), [AI interfaces](topics/ai-interfaces.md), [Navigation](topics/navigation.md), [Footers](topics/footers.md), [Error pages](topics/error-pages.md) |
+| UX patterns | [UX patterns](topics/ux-patterns.md), [AI interfaces](topics/ai-interfaces.md), [Navigation](topics/navigation.md) |
 | Colour and tokens | [Color](topics/color.md), [DESIGN.md files](topics/design-md.md) |
 | Charts and dashboards | [Data viz](topics/data-viz.md) |
 | Agent workflows | [Agent skills](topics/agent-skills.md), [Agents and prompts](topics/agents-and-prompts.md) |

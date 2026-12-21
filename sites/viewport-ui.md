@@ -4,7 +4,7 @@ description: A visual gallery of web, mobile and motion references, with categor
 url: https://viewportui.com/
 type: gallery
 formats: visual reference gallery · web, desktop, mobile, watch, icon and motion categories
-topics: [inspiration, components, motion]
+topics: [galleries, components, motion]
 verdict: useful
 agent: []
 pricing: free
@@ -15,7 +15,7 @@ status: active
 note: Moved from viewport-ui.design to viewportui.com; the old domain redirects to the new one.
 related: [curated-design, site-of-sites, godly]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [components](../topics/components.md), [motion](../topics/motion.md)
 
 # Viewport UI
 

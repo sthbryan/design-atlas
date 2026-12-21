@@ -4,7 +4,7 @@ description: "Gallery of 3D and landing page prompts with previews, plus a paid 
 url: https://recordmee.com
 type: gallery
 formats: gallery · prompts · paid skill
-topics: [inspiration, 3d-and-shaders, landing-pages, agents-and-prompts]
+topics: [galleries, 3d-and-shaders, landing-pages, agents-and-prompts]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [godly, awwwards, land-book, motionsites]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [3d-and-shaders](../topics/3d-and-shaders.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [3d-and-shaders](../topics/3d-and-shaders.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Recordmee
 

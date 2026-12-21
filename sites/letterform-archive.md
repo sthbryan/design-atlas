@@ -4,7 +4,7 @@ description: Special collections library of handmade letters, calligraphy, lette
 url: https://letterformarchive.org
 type: gallery
 formats: special collections library · Online Archive · collection guides · virtual exhibitions · shop
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [archives-design, typewolf, fontshare, typeface-fyi]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Letterform Archive
 

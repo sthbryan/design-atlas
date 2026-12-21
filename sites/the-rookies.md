@@ -4,7 +4,7 @@ description: Community and competition for emerging digital artists, with portfo
 url: https://www.therookies.co/
 type: gallery
 formats: student and emerging artist portfolios · competition entries · blogs · challenges
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [behance, dribbble, save-design, illustrationx]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # The Rookies
 

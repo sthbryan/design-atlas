@@ -4,7 +4,7 @@ description: A collaborative painting built as a seamless infinite zoom, useful 
 url: https://zoomquilt.org
 type: gallery
 formats: continuous zoom artwork · keyboard-controlled navigation
-topics: [motion, inspiration]
+topics: [motion, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [inspiration-grid]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md)
 
 # Zoomquilt
 

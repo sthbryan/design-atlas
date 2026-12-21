@@ -4,7 +4,7 @@ description: Visual essays that turn data and reported stories into distinctive,
 url: https://pudding.cool/
 type: gallery
 formats: visual journalism · interactive essays · data storytelling
-topics: [data-viz, inspiration, motion]
+topics: [data-viz, galleries, motion]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [dataviz-project, flourish, awwwards]
 ---
-[← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [galleries](../topics/galleries.md), [motion](../topics/motion.md)
 
 # The Pudding
 

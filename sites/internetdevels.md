@@ -4,7 +4,7 @@ description: "Compact roundup of 10 creative 404 pages: animation, illustration,
 url: https://internetdevels.com/blog/creative-404-error-pages
 type: gallery
 formats: 404 roundup · editorial collection
-topics: [error-pages, inspiration]
+topics: [page-sections, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-06
 status: active
 related: [404s, colorlib, design4users, theplusaddons]
 ---
-[← Atlas](../site/home.md) · Topics: [error-pages](../topics/error-pages.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 # InternetDevels
 

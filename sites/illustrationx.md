@@ -4,7 +4,7 @@ description: Global illustration agency representing 200+ illustrators and anima
 url: https://www.illustrationx.com/
 type: directory
 formats: illustrator portfolios · styles · sectors such as advertising, editorial and children's books
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [world-illustration-awards, directory-of-illustration, ai-ap, society-of-illustrators]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # IllustrationX
 

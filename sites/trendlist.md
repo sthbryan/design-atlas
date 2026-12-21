@@ -4,7 +4,7 @@ description: Archive of graphic-design tendencies since 2011, sorted by named fo
 url: https://trendlist.org
 type: gallery
 formats: 12,721 images at review · 58 named trends with counts · tag, country and year filters · 128 pages of thumbnails · adjustable thumbnail height · light and dark themes · credited source per entry
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-11
 status: active
 related: [fonts-in-use, typewolf, collected]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Trend List
 

@@ -4,7 +4,7 @@ description: A hand-picked archive of 245 crafted iOS app icons with copyable pa
 url: https://icon.museum
 type: gallery
 formats: app icon gallery
-topics: [icons, inspiration, color]
+topics: [icons, galleries, color]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [appshot-gallery, recent-design, 3dicons, great-apps]
 ---
-[← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [inspiration](../topics/inspiration.md), [color](../topics/color.md)
+[← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [galleries](../topics/galleries.md), [color](../topics/color.md)
 
 # Icon Museum
 

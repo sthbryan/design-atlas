@@ -4,7 +4,7 @@ description: "Free UI inspiration gallery of designs from X and Pinterest, with 
 url: https://theinternetdesigns.com
 type: gallery
 formats: curated UI design gallery · masonry feed from X and Pinterest · categories, search and colour filter · public Next.js source
-topics: [inspiration, landing-pages, ux-patterns]
+topics: [galleries, landing-pages, ux-patterns]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [refero, appinspo, profiles-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md)
 
 # The Internet Designs
 

@@ -4,7 +4,7 @@ description: Searchable design reference library of 70,000+ described and tagged
 url: https://inspiration.vasa.works
 type: gallery
 formats: described design references · structured filters · Figma moodboard plugin · MCP server
-topics: [inspiration, agents-and-prompts]
+topics: [galleries, agents-and-prompts]
 verdict: useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [memorables, refero-styles, uitaste-dev, gradientdeck]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # PANO
 

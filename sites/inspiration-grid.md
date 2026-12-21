@@ -4,7 +4,7 @@ description: Daily art, illustration, branding and typography magazine since 201
 url: https://theinspirationgrid.com
 type: gallery
 formats: online design and art magazine · RSS
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [designeer, inspora, recent-design, behance, dribbble]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Inspiration Grid
 

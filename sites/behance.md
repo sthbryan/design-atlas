@@ -4,7 +4,7 @@ description: Adobe's portfolio network of long-form case studies for branding, t
 url: https://www.behance.net
 type: gallery
 formats: creative portfolio network · case studies · freelance marketplace · asset store
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [dribbble, inspiration-grid, typeface-fyi, designeer, inspora]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Behance
 

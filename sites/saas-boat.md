@@ -4,7 +4,7 @@ description: SaaS UX library of 4,728 screenshots, 1,490 heuristic audits and 57
 url: https://saasboat.com
 type: gallery
 formats: screenshot gallery · heuristic audits · user flow diagrams · Figma plugin
-topics: [ux-patterns, inspiration]
+topics: [ux-patterns, galleries]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [mobbin, screenrove, arche-directory, nicelydone]
 ---
-[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [galleries](../topics/galleries.md)
 
 # SaaS Boat
 

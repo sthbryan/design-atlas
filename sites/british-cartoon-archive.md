@@ -4,7 +4,7 @@ description: University of Kent archive of 200,000+ British editorial, political
 url: https://cartoons.ac.uk/
 type: gallery
 formats: cartoon archive · editorial and political cartoons · comic strips · newspaper cuttings · books and magazines
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [billy-ireland, v-and-a-illustration, design-reviewed, society-of-illustrators]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # British Cartoon Archive
 

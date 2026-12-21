@@ -4,7 +4,7 @@ description: Curated index of A/B tests from real apps, each card naming the cha
 url: https://abtest.design
 type: gallery
 formats: curated test results · category filters · per-test write-ups with a results table and source
-topics: [ux-patterns, inspiration]
+topics: [ux-patterns, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-10-29
 status: active
 related: [good-ui, page-flows, mobbin]
 ---
-[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [galleries](../topics/galleries.md)
 
 # abtest.design
 

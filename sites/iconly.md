@@ -4,7 +4,7 @@ description: Inspiration library of 2,400+ app, game and web app icons, searchab
 url: https://iconly.design
 type: gallery
 formats: curated app icon gallery · category, style and colour filters · saves and collections
-topics: [icons, inspiration]
+topics: [icons, galleries]
 verdict: niche
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-02
 status: active
 related: [icon-museum, iconography-encyclopedia, icons-download, icon-foundry]
 ---
-[← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [galleries](../topics/galleries.md)
 
 
 # Iconly

@@ -4,7 +4,7 @@ description: Searchable archive of production-site screens with live-source link
 url: https://inspomcp.dev/
 type: gallery
 formats: website and screen archive · design profiles · MCP
-topics: [inspiration, agents-and-prompts, design-md]
+topics: [galleries, agents-and-prompts, design-md]
 verdict: very-useful
 agent: [mcp]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-30
 status: active
 related: [curated-design, a1-gallery, appinspo]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md), [design-md](../topics/design-md.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md), [design-md](../topics/design-md.md)
 
 # Inspo
 

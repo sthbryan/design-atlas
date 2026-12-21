@@ -4,7 +4,7 @@ description: Paid library of Webflow and Framer templates plus standalone creati
 url: https://supply.madebyoversight.com/
 type: template-library
 formats: Webflow and Framer templates · standalone sections · prompt handoff
-topics: [landing-pages, inspiration, ux-patterns]
+topics: [landing-pages, galleries, ux-patterns]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-29
 status: active
 related: [tailark, framer, made-in-webflow]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Oversight Supply
 

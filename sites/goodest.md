@@ -4,7 +4,7 @@ description: Curated design inspiration gallery with 1,097 items across apps, we
 url: https://goodest.design
 type: gallery
 formats: inspiration gallery · curated collections
-topics: [inspiration, landing-pages, motion]
+topics: [galleries, landing-pages, motion]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-26
 status: active
 related: [awwwards, land-book, spotted-in-prod]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [motion](../topics/motion.md)
 
 # Goodest
 

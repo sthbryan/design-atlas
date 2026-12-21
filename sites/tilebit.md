@@ -4,7 +4,7 @@ description: Footer examples from named real sites, each with platform labels an
 url: https://www.tilebit.io/inspiration/footer
 type: gallery
 formats: real-site footer references · platform labels · copy to wireframe · Figma, Framer and Webflow templates
-topics: [footers, landing-pages]
+topics: [page-sections, landing-pages]
 verdict: niche
 agent: []
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-12-07
 status: active
 related: [footer-design, sectionmaster, unsection]
 ---
-[← Atlas](../site/home.md) · Topics: [footers](../topics/footers.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [landing-pages](../topics/landing-pages.md)
 
 # Tilebit Footer Inspiration
 

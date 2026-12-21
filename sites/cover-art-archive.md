@@ -4,7 +4,7 @@ description: Internet Archive and MusicBrainz project with a large community-cur
 url: https://coverartarchive.org
 type: gallery
 formats: cover art archive · MusicBrainz API · client libraries · community review
-topics: [inspiration, documentation]
+topics: [galleries, documentation]
 verdict: niche
 agent: [api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [design-reviewed, type-specimens, fonts-in-use, archives-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [documentation](../topics/documentation.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [documentation](../topics/documentation.md)
 
 # Cover Art Archive
 

@@ -4,7 +4,7 @@ description: Digital textile archive and library with fabric collections, materi
 url: https://www.textilehive.com/
 type: gallery
 formats: textile design collections · material culture · fashion · video archive · library · membership
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [cooper-hewitt, historic-new-england-wallpaper, met-open-access, design-reviewed]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # Textile Hive
 

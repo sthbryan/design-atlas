@@ -4,7 +4,7 @@ description: An alphabetized catalog of public design systems, style guides and 
 url: https://designsystemsrepo.com/
 type: directory
 formats: curated directory of design systems · style guides · pattern libraries
-topics: [components, inspiration]
+topics: [components, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [component-gallery, carbon-design-system]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [galleries](../topics/galleries.md)
 
 # Design Systems Repo
 

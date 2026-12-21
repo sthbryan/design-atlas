@@ -4,7 +4,7 @@ description: Free MIT copy-paste Tailwind v4 snippets checked for keyboard, RTL 
 url: https://www.hyperui.dev
 type: component-library
 formats: copy-paste Tailwind CSS snippet collection with MCP server and small browser tools
-topics: [components, landing-pages, footers, cta]
+topics: [components, landing-pages, page-sections]
 verdict: useful
 agent: [llms-txt, mcp]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [meraki-ui, uiverse, flowbite, preline]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [footers](../topics/footers.md), [cta](../topics/cta.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [page-sections](../topics/page-sections.md)
 
 # HyperUI
 

@@ -4,7 +4,7 @@ description: One-page sites and section examples; filter by style and page type,
 url: https://onepagelove.com
 type: gallery
 formats: one-page website gallery · section archive · template directory · public MCP server · llms.txt
-topics: [inspiration, agents-and-prompts, footers, navigation]
+topics: [galleries, agents-and-prompts, page-sections, navigation]
 verdict: very-useful
 agent: [mcp, llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [minimal-gallery, landing-love, sections-wtf, supahero, a1-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md), [footers](../topics/footers.md), [navigation](../topics/navigation.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md), [page-sections](../topics/page-sections.md), [navigation](../topics/navigation.md)
 
 # One Page Love
 

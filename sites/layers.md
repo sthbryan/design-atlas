@@ -4,7 +4,7 @@ description: Community where designers post product and web work, with profiles,
 url: https://layers.to
 type: gallery
 formats: community platform where designers post work, with portfolios, teams and a job board
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [wall-of-portfolios, collect-ui, inspora, appinspo]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Layers
 

@@ -4,7 +4,7 @@ description: Human-edited directory of independent websites and vintage HTML pag
 url: https://indieseek.xyz
 type: directory
 formats: human-edited web directory · blog · webring · site submission guide
-topics: [inspiration]
+topics: [galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [neocities, recent-design, minimal-gallery, call-to-inspiration]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 # Indieseek
 

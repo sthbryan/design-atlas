@@ -4,7 +4,7 @@ description: Open GitHub dataset of 1,796 iOS subscription app paywalls and onbo
 url: https://github.com/paywallpro/paywall-gallery
 type: gallery
 formats: open dataset · Markdown files with structured front matter · paywall pattern indexes
-topics: [ux-patterns, inspiration]
+topics: [ux-patterns, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [mobileappdesign, bolderr, saasframe, before-click]
 ---
-[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [galleries](../topics/galleries.md)
 
 # Open Paywall Gallery
 

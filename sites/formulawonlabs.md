@@ -4,7 +4,7 @@ description: "155 free MIT blocks shipped on real client sites: CTAs, pricing, f
 url: https://www.formulawonlabs.com/blocks
 type: component-library
 formats: free blocks · copyable code · usage guidance
-topics: [cta, components, landing-pages]
+topics: [page-sections, components, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-06
 status: active
 related: [shadcn-ui, hyperui, cta-gallery, evil-buttons]
 ---
-[← Atlas](../site/home.md) · Topics: [cta](../topics/cta.md), [components](../topics/components.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [components](../topics/components.md), [landing-pages](../topics/landing-pages.md)
 
 # Formula Won Labs
 

@@ -4,7 +4,7 @@ description: Metropolitan Museum collection of 534,000+ works with Open Access i
 url: https://www.metmuseum.org/art/collection
 type: gallery
 formats: collection search · Open Access images · public API · datasets
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: very-useful
 agent: [api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [cleveland-open-access, cooper-hewitt, v-and-a-illustration, design-reviewed]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # The Met Collection
 

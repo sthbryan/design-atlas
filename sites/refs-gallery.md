@@ -4,7 +4,7 @@ description: Dark 16:9 screenshot grid of 2,163 sites set entirely in a system s
 url: https://refs.gallery
 type: gallery
 formats: curated website gallery · tag and stack filters · collections · editorial articles (Margins) · weekly newsletter · sponsorship slots · llm.txt
-topics: [inspiration, typography-and-styles, agents-and-prompts]
+topics: [galleries, typography-and-styles, agents-and-prompts]
 verdict: useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [siteinspire, best-website-gallery, minimal-gallery, awwwards, a1-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Refs.Gallery
 

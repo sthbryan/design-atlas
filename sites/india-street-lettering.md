@@ -4,7 +4,7 @@ description: Visual archive and book on Indian street lettering, with collection
 url: https://www.indiastreetlettering.com/
 type: gallery
 formats: street lettering archive · collections by script, style, city and function · book
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [thaipography-archive, arabic-design-archive, type-specimens, v-and-a-illustration]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # India Street Lettering
 

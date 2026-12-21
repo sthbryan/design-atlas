@@ -4,7 +4,7 @@ description: Deep archive of historic design books, type specimens, brand manual
 url: https://archives.design
 type: gallery
 formats: design archive · collection pages · digital lending
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: very-useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [identity-designed, typewolf, fontshare, designspiration]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Archives Design
 

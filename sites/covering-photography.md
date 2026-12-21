@@ -4,7 +4,7 @@ description: Archive and resource on the relationship between photography histor
 url: https://coveringphotography.com
 type: gallery
 formats: book cover archive · filters by photographer, author, publisher, designer, genre and year
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [book-cover-archive, coverjunkie, design-reviewed, fonts-in-use]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Covering Photography
 

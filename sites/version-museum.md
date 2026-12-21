@@ -4,7 +4,7 @@ description: Visual history of websites, operating systems, apps and games, with
 url: https://www.versionmuseum.com/
 type: gallery
 formats: website histories · operating system histories · application histories · game histories · discontinued products
-topics: [inspiration]
+topics: [galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [webdesign-museum, oldweb-today, internet-artifacts-neal-fun, 98-css]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 # Version Museum
 

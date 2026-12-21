@@ -4,7 +4,7 @@ description: Browse live website captures by colour, industry and palette, then 
 url: https://webzooo.com/
 type: gallery
 formats: website inspiration gallery · colour search · desktop and mobile captures
-topics: [inspiration, color]
+topics: [galleries, color]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-30
 status: active
 related: [designspiration, siteinspire, web-design-clip]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [color](../topics/color.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [color](../topics/color.md)
 
 # Webzooo
 

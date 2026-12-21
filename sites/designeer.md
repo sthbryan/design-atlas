@@ -4,7 +4,7 @@ description: Curated directory of tools, components, galleries and assets for de
 url: https://designeer.xyz
 type: directory
 formats: directory · discovery tool
-topics: [inspiration, components, assets]
+topics: [galleries, components, assets]
 verdict: useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [minimal-gallery, component-gallery, kage, scrolltide, appshot-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [components](../topics/components.md), [assets](../topics/assets.md)
 
 # Designeer
 

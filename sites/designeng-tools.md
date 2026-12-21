@@ -4,7 +4,7 @@ description: About 200 design-engineering links by category (component kits, ico
 url: https://www.designeng.tools
 type: directory
 formats: directory · categorised link cards · user profiles and saved lists
-topics: [inspiration, components, assets]
+topics: [galleries, components, assets]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [designengineer-tools, desengs, designeer, kokonut-ui, before-click]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [components](../topics/components.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [components](../topics/components.md), [assets](../topics/assets.md)
 
 # DesignEng
 

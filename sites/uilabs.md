@@ -4,7 +4,7 @@ description: Mariana Castilho's dozen live Framer Motion experiments with morphi
 url: https://www.uilabs.dev
 type: gallery
 formats: personal lab of animated interface experiments, demo-only
-topics: [motion, components, inspiration]
+topics: [motion, components, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [motion-primitives, interior-dev, transitions-dev, design-spells, uiwtf]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [components](../topics/components.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [components](../topics/components.md), [galleries](../topics/galleries.md)
 
 # UI Labs
 

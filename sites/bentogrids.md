@@ -4,7 +4,7 @@ description: A visual catalogue of tile based layouts with category and theme fi
 url: https://bentogrids.com
 type: gallery
 formats: bento layout gallery · category and theme filters · source links
-topics: [inspiration, landing-pages, components]
+topics: [galleries, landing-pages, components]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [siteinspire, design-sorcery, css-design-awards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [components](../topics/components.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [components](../topics/components.md)
 
 # BentoGrids
 

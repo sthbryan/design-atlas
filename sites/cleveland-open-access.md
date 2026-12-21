@@ -4,7 +4,7 @@ description: Open Access programme of the Cleveland Museum of Art with CC0 image
 url: https://www.clevelandart.org/open-access
 type: gallery
 formats: downloadable images · collection metadata · API · CC0 public-domain artworks
-topics: [assets, inspiration]
+topics: [assets, galleries]
 verdict: very-useful
 agent: [api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [met-open-access, cooper-hewitt, design-reviewed, v-and-a-illustration]
 ---
-[← Atlas](../site/home.md) · Topics: [assets](../topics/assets.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [assets](../topics/assets.md), [galleries](../topics/galleries.md)
 
 # Cleveland Museum of Art Open Access
 

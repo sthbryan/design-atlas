@@ -4,7 +4,7 @@ description: V&A collection area for illustration from the 15th century to today
 url: https://www.vam.ac.uk/collections/illustration
 type: gallery
 formats: collection highlights · 1.25 million searchable objects · prints, drawings and rare books · features
-topics: [inspiration, assets, typography-and-styles]
+topics: [galleries, assets, typography-and-styles]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [british-cartoon-archive, billy-ireland, met-open-access, type-specimens]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # V&A Illustration
 

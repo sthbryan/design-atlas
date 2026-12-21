@@ -4,7 +4,7 @@ description: "Curated gallery of 240+ real presentation decks and 14,000+ slides
 url: https://www.deck.gallery
 type: gallery
 formats: curated presentation deck gallery · slide search · MCP server · ChatGPT plugin · llms.txt · public catalog JSON
-topics: [inspiration, agents-and-prompts]
+topics: [galleries, agents-and-prompts]
 verdict: useful
 agent: [mcp, llms-txt, api]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [slidshift, slidebean, prezi]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Deck.Gallery
 

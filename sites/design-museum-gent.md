@@ -4,7 +4,7 @@ description: Freely searchable online collection of Design Museum Gent, with obj
 url: https://www.designmuseumgent.be/en/collection
 type: gallery
 formats: online collection · object records · stories · technical information · collection profile
-topics: [inspiration]
+topics: [galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [memphis-milano, met-open-access, cooper-hewitt, design-reviewed]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 # Design Museum Gent Collection
 

@@ -4,7 +4,7 @@ description: Community for p5.js creative coding, with a sketch gallery, browser
 url: https://openprocessing.org/
 type: gallery
 formats: p5.js sketch gallery · browser editor · forks · classes · collections
-topics: [motion, 3d-and-shaders, inspiration]
+topics: [motion, 3d-and-shaders, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [codepen, shadertoy, threejs, thesvg]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md), [galleries](../topics/galleries.md)
 
 # OpenProcessing
 

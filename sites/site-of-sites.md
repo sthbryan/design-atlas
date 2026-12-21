@@ -4,7 +4,7 @@ description: Wix gallery of about 600 sites with a pure-blue serif display on wh
 url: https://www.siteofsites.co
 type: gallery
 formats: curated website gallery · collections · agency directory · design glossary · events calendar · Wix MCP server · llms.txt
-topics: [inspiration, typography-and-styles, agents-and-prompts]
+topics: [galleries, typography-and-styles, agents-and-prompts]
 verdict: useful
 agent: [mcp, llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [best-website-gallery, minimal-gallery, awwwards, siteinspire, a1-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Site of Sites
 

@@ -49,5 +49,5 @@ Email is web design with a smaller feature set and worse clients. This hub cover
 ## Related topics
 
 - [Components](components.md)
-- [CTA](cta.md)
+- [Page sections](page-sections.md)
 - [Typography and styles](typography-and-styles.md)

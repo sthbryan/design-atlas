@@ -4,7 +4,7 @@ description: Gallery dedicated to footers, filtered by style, with an Editor's C
 url: https://footer.design
 type: gallery
 formats: inspiration gallery
-topics: [footers, inspiration]
+topics: [page-sections, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [navbar-gallery, cta-gallery, 404s]
 ---
-[← Atlas](../site/home.md) · Topics: [footers](../topics/footers.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 # Footer Design
 

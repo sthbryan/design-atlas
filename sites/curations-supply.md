@@ -4,7 +4,7 @@ description: Panda Network's directory of about 290 curated galleries, type, col
 url: https://curations.supply
 type: directory
 formats: directory of design galleries, resource sites and tools
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [bestdesignsonx, collect-ui, designeer, seesaw, navbar-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # Curations Supply
 

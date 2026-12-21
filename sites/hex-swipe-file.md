@@ -3,7 +3,7 @@ title: HEX Swipe File
 description: Agency-maintained reference wall of brand, web, motion and product work, filterable by tag and presented in varied image sizes.
 url: https://swipe.hex.inc/
 type: gallery
-topics: [inspiration, motion, landing-pages]
+topics: [galleries, motion, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -13,7 +13,7 @@ reviewed: 2026-09-29
 status: active
 related: [design-sorcery, bencho, saaspo]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md)
 
 # HEX Swipe File
 

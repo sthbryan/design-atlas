@@ -4,7 +4,7 @@ description: Neal.fun's interactive timeline of early internet objects, built as
 url: https://neal.fun/internet-artifacts/
 type: gallery
 formats: interactive timeline · illustrated digital archive
-topics: [inspiration, data-viz, motion]
+topics: [galleries, data-viz, motion]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [dataviz-project, flourish]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [data-viz](../topics/data-viz.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [data-viz](../topics/data-viz.md), [motion](../topics/motion.md)
 
 # Internet Artifacts
 

@@ -4,7 +4,7 @@ description: Image archive since 2010 with a five-colour palette on every save, 
 url: https://www.designspiration.com
 type: gallery
 formats: image and colour search engine for design inspiration, with mood-board tool
-topics: [inspiration, color]
+topics: [galleries, color]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [cosmos, are-na, pinterest, huetone]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [color](../topics/color.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [color](../topics/color.md)
 
 # Designspiration
 

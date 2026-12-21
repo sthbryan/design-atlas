@@ -4,7 +4,7 @@ description: A young gallery of 25 weird, WebGL-heavy experimental websites from
 url: https://wwwtf.site
 type: gallery
 formats: inspiration gallery of experimental websites
-topics: [inspiration, 3d-and-shaders]
+topics: [galleries, 3d-and-shaders]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [browse-cool, sections-wtf, hover-states, landing-love]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [3d-and-shaders](../topics/3d-and-shaders.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [3d-and-shaders](../topics/3d-and-shaders.md)
 
 # wwwtf.site
 

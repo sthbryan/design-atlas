@@ -4,7 +4,7 @@ description: Searchable library of 2,040 games and 80,799 screens, with categori
 url: https://www.gameuidatabase.com
 type: gallery
 formats: game screen archive · categories · search · videos · filters
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [huds-and-guis, mobileappdesign, refs-video, ux-patterns-for-developers]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Game UI Database
 

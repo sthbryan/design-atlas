@@ -4,7 +4,7 @@ description: Las Vegas museum preserving iconic neon signs, with a collection, e
 url: https://www.neonmuseum.org/
 type: gallery
 formats: neon sign collection · exhibitions · visit info · events
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: niche
 agent: []
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [history-of-advertising-trust, design-reviewed, typographic-posters, bauhaus-archiv]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # The Neon Museum
 

@@ -4,7 +4,7 @@ description: Curated gallery of real website and landing page designs, filterabl
 url: https://www.hoverstate.design
 type: gallery
 formats: website gallery · landing pages · OG images · fonts · tools · OpenAPI
-topics: [inspiration, landing-pages]
+topics: [galleries, landing-pages]
 verdict: useful
 agent: [llms-txt, api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [godly, recent-design, siteinspire]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 # Hoverstate
 

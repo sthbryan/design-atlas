@@ -4,7 +4,7 @@ description: "Free library of 465K real app screens, user flows, websites and cr
 url: https://inspicado.com
 type: gallery
 formats: design reference library · 465K screens, 118K flows, 24K creator ads, 300+ sites · MCP server · MIT agent skills
-topics: [inspiration, ux-patterns, agents-and-prompts]
+topics: [galleries, ux-patterns, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, skill]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [refero, mobbin, appinspo]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Inspicado
 

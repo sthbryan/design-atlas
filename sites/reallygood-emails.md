@@ -4,7 +4,7 @@ description: Gallery of real brand email campaigns, browsable by category, with 
 url: https://reallygoodemails.com
 type: gallery
 formats: campaign gallery · categories · saved collections · RGE Studio · MCP server
-topics: [email, inspiration]
+topics: [email, galleries]
 verdict: very-useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-07
 status: active
 related: [email-love, mailviews, mjml]
 ---
-[← Atlas](../site/home.md) · Topics: [email](../topics/email.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [email](../topics/email.md), [galleries](../topics/galleries.md)
 
 # Really Good Emails
 

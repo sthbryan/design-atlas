@@ -4,7 +4,7 @@ description: Social art gallery built on MoMA's open collection, with shared two
 url: https://gallery.jessyin.world
 type: gallery
 formats: art browsing gallery · shared curation game
-topics: [inspiration, ai-interfaces]
+topics: [galleries, ai-interfaces]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [minimal-gallery, designeer, shape-of-ai]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ai-interfaces](../topics/ai-interfaces.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ai-interfaces](../topics/ai-interfaces.md)
 
 # Jessy In's Gallery
 

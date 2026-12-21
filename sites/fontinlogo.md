@@ -4,7 +4,7 @@ description: Searchable database of the typefaces behind famous brand, film and 
 url: https://www.fontinlogo.com
 type: directory
 formats: logo font database · search · community submissions · logo text generator
-topics: [typography-and-styles, inspiration]
+topics: [typography-and-styles, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [fonts-in-use, typewolf, typeface-fyi, best-free-fonts]
 ---
-[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [galleries](../topics/galleries.md)
 
 
 # Font In Logo

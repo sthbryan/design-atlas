@@ -4,7 +4,7 @@ description: Museum and research site for the world's largest Bauhaus collection
 url: https://www.bauhaus.de/en/
 type: gallery
 formats: collection and research pages · exhibitions · stories · podcast · visitor information
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [design-reviewed, aiga-design-archives, design-isms, v-and-a-illustration]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Bauhaus-Archiv / Museum für Gestaltung
 

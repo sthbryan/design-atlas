@@ -4,7 +4,7 @@ description: "The Consumer Aesthetics Research Institute: dated, credited pages 
 url: https://cari.institute/
 type: gallery
 formats: aesthetics index · dated style pages · image galleries · glossary and articles
-topics: [typography-and-styles, inspiration]
+topics: [typography-and-styles, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [typographic-posters, peoples-graphic-design-archive, css-text-effects]
 ---
-[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [galleries](../topics/galleries.md)
 
 # CARI
 
