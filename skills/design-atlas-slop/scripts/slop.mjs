@@ -154,6 +154,14 @@ const DETECTORS = {
     const hit = used.find((c) => stock.some((s) => near(c, s)));
     return hit ? `rgb(${hit.join(', ')}) matches a framework default accent` : null;
   },
+  'mixed-greys': (f) => {
+    const cols = [...(f.background_colours || []).map((b) => b.colour), ...(f.text_colours || [])].map(rgb).filter(Boolean).map(hsl)
+      .filter((c) => c.s >= 0.06 && c.s <= 0.3 && c.l > 0.08 && c.l < 0.95);
+    const warm = cols.some((c) => c.h >= 20 && c.h <= 70);
+    const cool = cols.some((c) => c.h >= 190 && c.h <= 250);
+    return warm && cool ? 'warm and cool tinted greys used side by side' : null;
+  },
+  'eyebrow-everywhere': (f) => (f.eyebrows >= 6 ? `${f.eyebrows} small uppercase labels sit above headings` : null),
   'neon-on-dark': (f) => {
     const page = rgb(f.background_colours?.[0]?.colour);
     if (!page || hsl(page).l > 0.12) return null;
@@ -300,6 +308,8 @@ export function scoreShots(shots) {
   const categories = {};
   for (const s of signals) categories[s.category] = (categories[s.category] || 0) + s.severity;
   const b = band(score);
+  const spread = Object.keys(categories).length;
+  const confidence = signals.length >= 6 && spread >= 3 ? 'high' : signals.length >= 3 && spread >= 2 ? 'medium' : 'low';
   return {
     url: shots.url ?? null,
     layer: 'deterministic',
@@ -308,6 +318,8 @@ export function scoreShots(shots) {
     band: b.name,
     band_meaning: b.meaning,
     points,
+    confidence,
+    confidence_meaning: confidence === 'low' ? 'one or two tells, or all in one category: could be chance or a deliberate choice; confirm on screen before calling the page generic' : confidence === 'medium' ? 'a few tells across categories: likely a pattern, still confirm each on screen' : 'many tells across several categories: a clear cluster',
     signals: signals.map(({ id, category, severity, title, evidence, fix, viewport }) => ({ id, category, severity, title, evidence, fix, viewport })),
     categories,
     screenshots: (shots.screenshots ?? []).map((s) => ({ name: s.name, file: s.file, width: s.width })),
@@ -316,7 +328,7 @@ export function scoreShots(shots) {
 }
 
 function markdown(r) {
-  const lines = [`# Slop scan: ${r.url ?? 'saved capture'}`, '', `**${r.score}/100, ${r.band}.** ${r.band_meaning}`, '', `Mechanical layer, catalogue ${r.catalogue_version}. Higher means more generic.`, ''];
+  const lines = [`# Slop scan: ${r.url ?? 'saved capture'}`, '', `**${r.score}/100, ${r.band}.** ${r.band_meaning}`, '', `Mechanical layer, catalogue ${r.catalogue_version}. Higher means more generic.`, '', ...(r.confidence ? [`Confidence: ${r.confidence}, ${r.confidence_meaning}.`, ''] : [])];
   if (!r.signals.length) lines.push('No mechanical signals found. The jury decides the rest.');
   else {
     lines.push('| Severity | Signal | Evidence | Fix |', '|---|---|---|---|');

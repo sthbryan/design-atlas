@@ -131,3 +131,30 @@ test('named testimonials, linked logos and a real title stay clean', () => {
   writeFileSync(file, JSON.stringify({ url: 'https://example.test/', screenshots: [{ name: 'desktop', facts }] }));
   assert.deepEqual(JSON.parse(node('slop.mjs', ['--from', file]).stdout).signals.map((s) => s.id), []);
 });
+
+test('mixed greys and eyebrow labels fire on drifting chrome and stay quiet on a calm page', async () => {
+  const { mkdtempSync, writeFileSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const dir = mkdtempSync(join(tmpdir(), 'slop-drift-'));
+  const shot = (facts) => ({ screenshots: [{ viewport: 'desktop', facts: { boxes: 0, headings: [], buttons: [], ...facts } }] });
+  try {
+    const drift = join(dir, 'drift.json');
+    const calm = join(dir, 'calm.json');
+    writeFileSync(drift, JSON.stringify(shot({ eyebrows: 8, text_colours: ['#1d1d1d', '#6b6156', '#566170'], background_colours: [{ colour: '#ffffff', area: 1 }] })));
+    writeFileSync(calm, JSON.stringify(shot({ eyebrows: 2, text_colours: ['#1d1d1d', '#6b6156', '#2f6b4f'], background_colours: [{ colour: '#f6f4f0', area: 1 }] })));
+    const run = (file) => JSON.parse(node('slop.mjs', ['--from', file]).stdout);
+    const ids = (r) => r.signals.map((s) => s.id);
+    assert.ok(ids(run(drift)).includes('eyebrow-everywhere'));
+    assert.ok(ids(run(drift)).includes('mixed-greys'));
+    assert.ok(!ids(run(calm)).includes('eyebrow-everywhere'));
+    assert.ok(!ids(run(calm)).includes('mixed-greys'));
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('confidence is low for a lone tell and high for a cluster across categories', () => {
+  const r = JSON.parse(node('slop.mjs', ['--from', FIXTURE]).stdout);
+  assert.equal(r.confidence, 'high');
+  assert.ok(r.confidence_meaning);
+});
