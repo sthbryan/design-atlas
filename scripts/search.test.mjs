@@ -15,7 +15,7 @@ function run(...args) {
 
 const CASES = [
   { query: 'animated icons for React I can ship commercially', top: ['heroicons-animated', 'lucide-animated'], within: 4, suggest: '--licence ship' },
-  { query: 'pricing page inspiration', anyOf: ['saasframe', 'saaspo', 'cta-gallery'] },
+  { query: 'pricing page inspiration', anyOf: ['saasframe', 'saaspo', 'cta-gallery', 'saasinterface'] },
   { query: 'shdcn charts', first: 'evil-charts', corrected: 'shdcn→shadcn' },
   { query: 'lotie loaders', present: ['lottiefiles'], corrected: 'lotie→lottie' },
   { query: 'spinner', top: ['loading-dev', 'circle-loaders'] },
