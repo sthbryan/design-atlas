@@ -27,6 +27,8 @@ node scripts/slop.mjs <url> --out <dir> > <dir>/scan.json
 
 Add `--local` for localhost or file previews.
 
+**Compare with the category.** A pattern that most sites in the page's sector use is a convention there, not a reflex. When the atlas or the user can name three or more peer pages (other rental sites for a rental site), capture each with `scripts/shot.mjs <url> --both --full --facts > <peers>/<name>.json` and add `--peers <peers>` to the scan. Signals that fire on half the peers or more are marked `convention` and count half. Pick peers that are good examples of the sector, not other generic pages, or the comparison excuses the slop.
+
 It captures desktop and phone, reads the rendered page (fonts by share of text, colours, gradients, radii, hero, card rows, icons, copy, metadata, dead links, testimonials, scroll reveals, image sources) and scores the signals in [signals.json](references/signals.json). Each hit carries evidence and a fix. `--md` prints a readable table. Treat this layer as cheap and coarse: it finds tells, it cannot see taste.
 
 ## 3. Layer two: blind jury
@@ -79,4 +81,4 @@ Fixing is a separate job. When the user wants it, hand the findings to the desig
 
 ## Keeping the catalogue current
 
-Tells go stale as tools change their defaults. The signals, lists and bands live in `references/signals.json` with a version date; change them there, never in this file, and keep each new signal mechanical, with evidence and a fix. Re-run the method in [calibration](references/calibration.md) after a change: keep it only if it widens the gap between designed sites and builder output.
+Tells go stale as tools change their defaults. [Default looks over time](references/fingerprints.md) keeps the dated list of looks and which signals cover them. The signals, lists and bands live in `references/signals.json` with a version date; change them there, never in this file, and keep each new signal mechanical, with evidence and a fix. Re-run the method in [calibration](references/calibration.md) after a change, and every three months even without one: `node scripts/calibrate.mjs --out <dir>` captures the pages in `references/calibration-set.json` and prints, per signal, its hits on designed and builder pages and its precision. Keep a signal only if it widens the gap between designed sites and builder output; lower one whose precision falls under 0.5.

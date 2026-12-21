@@ -109,7 +109,7 @@
     {
       "id": "equal-icon-cards",
       "category": "layout",
-      "severity": 2,
+      "severity": 1,
       "title": "Row of equal cards with an icon, a title and a line",
       "fix": "Show the real thing (screens, numbers, examples) or vary the treatment by importance; cards only where an item acts as a unit."
     },
@@ -207,7 +207,7 @@
     {
       "id": "emoji-icons",
       "category": "icons",
-      "severity": 2,
+      "severity": 1,
       "title": "Emoji used as interface icons",
       "fix": "Use one icon set drawn at one stroke and size, or no icon at all."
     },

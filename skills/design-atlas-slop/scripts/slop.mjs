@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { spawnSync } from 'node:child_process';
-import { readFileSync, realpathSync } from 'node:fs';
+import { readFileSync, readdirSync, realpathSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -21,6 +21,10 @@ Options:
   --out DIR          keep the screenshots in DIR
   --md               print a Markdown report instead of JSON
   --from FILE        score a saved shot.mjs --facts JSON instead of opening a page
+  --peers DIR        saved shot.mjs --facts JSON files of at least three pages
+                     in the same category; a signal that fires on half of them
+                     or more is that category's convention, is marked
+                     convention: true and counts half
   --compare FILE     compare with an earlier slop.mjs JSON of the same page and
                      add a delta: score change, signals fixed, new and remaining
   --help             show this text
@@ -38,13 +42,13 @@ function die(code, message) {
 }
 
 function parseArgs(argv) {
-  const opts = { url: null, local: false, wait: '2500', out: null, md: false, from: null, compare: null, help: false };
+  const opts = { url: null, local: false, wait: '2500', out: null, md: false, from: null, compare: null, peers: null, help: false };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--help') opts.help = true;
     else if (arg === '--local') opts.local = true;
     else if (arg === '--md') opts.md = true;
-    else if (arg === '--wait' || arg === '--out' || arg === '--from' || arg === '--compare') {
+    else if (arg === '--wait' || arg === '--out' || arg === '--from' || arg === '--compare' || arg === '--peers') {
       const value = argv[i + 1];
       if (value === undefined) die(2, `${arg} needs a value.`);
       opts[arg.slice(2)] = value;
@@ -287,7 +291,10 @@ function band(score) {
   return CATALOGUE.scale.bands.find((b) => score >= b.min && score <= b.max) ?? CATALOGUE.scale.bands.at(-1);
 }
 
-export function scoreShots(shots) {
+export function scoreShots(shots, peerShots = []) {
+  const peerHits = new Map();
+  for (const peer of peerShots) for (const sig of scoreShots(peer).signals) peerHits.set(sig.id, (peerHits.get(sig.id) || 0) + 1);
+  const convention = new Set(peerShots.length >= 3 ? [...peerHits].filter(([, n]) => n * 2 >= peerShots.length).map(([id]) => id) : []);
   const found = new Map();
   for (const shot of shots.screenshots ?? []) {
     const facts = shot.facts;
@@ -302,8 +309,8 @@ export function scoreShots(shots) {
       }
     }
   }
-  const signals = [...found.values()].sort((a, b) => b.severity - a.severity);
-  const points = signals.reduce((n, s) => n + s.severity, 0);
+  const signals = [...found.values()].map((s) => (convention.has(s.id) ? { ...s, convention: true } : s)).sort((a, b) => b.severity - a.severity);
+  const points = signals.reduce((n, s) => n + (s.convention ? s.severity / 2 : s.severity), 0);
   const score = Math.round(100 * (1 - Math.exp(-points / 16)));
   const categories = {};
   for (const s of signals) categories[s.category] = (categories[s.category] || 0) + s.severity;
@@ -320,7 +327,8 @@ export function scoreShots(shots) {
     points,
     confidence,
     confidence_meaning: confidence === 'low' ? 'one or two tells, or all in one category: could be chance or a deliberate choice; confirm on screen before calling the page generic' : confidence === 'medium' ? 'a few tells across categories: likely a pattern, still confirm each on screen' : 'many tells across several categories: a clear cluster',
-    signals: signals.map(({ id, category, severity, title, evidence, fix, viewport }) => ({ id, category, severity, title, evidence, fix, viewport })),
+    signals: signals.map(({ id, category, severity, title, evidence, fix, viewport, convention: conv }) => ({ id, category, severity, title, evidence, fix, viewport, ...(conv ? { convention: true } : {}) })),
+    ...(peerShots.length ? { peers: { count: peerShots.length, convention: [...convention] } } : {}),
     categories,
     screenshots: (shots.screenshots ?? []).map((s) => ({ name: s.name, file: s.file, width: s.width })),
     summary: `${score}/100 (${b.name}) from ${signals.length} of ${CATALOGUE.signals.length} signals. Mechanical layer only: run the jury for judgement.`,
@@ -332,7 +340,7 @@ function markdown(r) {
   if (!r.signals.length) lines.push('No mechanical signals found. The jury decides the rest.');
   else {
     lines.push('| Severity | Signal | Evidence | Fix |', '|---|---|---|---|');
-    for (const s of r.signals) lines.push(`| ${s.severity} | ${s.title} | ${s.evidence.replace(/\|/g, '/')} | ${s.fix} |`);
+    for (const s of r.signals) lines.push(`| ${s.severity}${s.convention ? ' (convention, half)' : ''} | ${s.title} | ${s.evidence.replace(/\|/g, '/')} | ${s.fix} |`);
   }
   if (r.delta) lines.push('', `Before ${r.delta.before}, after ${r.delta.after} (${r.delta.change >= 0 ? '+' : ''}${r.delta.change}). Fixed: ${r.delta.fixed.join(', ') || 'none'}. New: ${r.delta.added.join(', ') || 'none'}.`);
   lines.push('', 'Screenshots:', ...r.screenshots.map((s) => `- ${s.name}: ${s.file}`));
@@ -345,7 +353,14 @@ if (process.argv[1] && realpathSync(fileURLToPath(import.meta.url)) === realpath
     process.stdout.write(`${HELP}\n`);
     process.exit(0);
   }
-  const result = scoreShots(capture(opts));
+  let peers = [];
+  if (opts.peers) {
+    let files;
+    try { files = readdirSync(opts.peers).filter((f) => f.endsWith('.json')); } catch (error) { die(2, `cannot read ${opts.peers}: ${error.message}`); }
+    peers = files.map((f) => { try { return JSON.parse(readFileSync(join(opts.peers, f), 'utf8')); } catch { return null; } }).filter((p) => p?.screenshots?.some((s) => s.facts && !s.facts.error));
+    if (peers.length < 3) die(2, `--peers needs at least three readable shot.mjs --facts captures; found ${peers.length}.`);
+  }
+  const result = scoreShots(capture(opts), peers);
   if (opts.compare) {
     let before;
     try { before = JSON.parse(readFileSync(opts.compare, 'utf8')); } catch (error) { die(2, `cannot read ${opts.compare}: ${error.message}`); }

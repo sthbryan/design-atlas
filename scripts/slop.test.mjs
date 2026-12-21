@@ -158,3 +158,46 @@ test('confidence is low for a lone tell and high for a cluster across categories
   assert.equal(r.confidence, 'high');
   assert.ok(r.confidence_meaning);
 });
+
+test('--peers marks signals shared by most of the category as convention and halves them', async () => {
+  const { mkdtempSync, copyFileSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const dir = mkdtempSync(join(tmpdir(), 'slop-peers-'));
+  try {
+    for (const n of [1, 2, 3]) copyFileSync(FIXTURE, join(dir, `peer-${n}.json`));
+    const alone = JSON.parse(node('slop.mjs', ['--from', FIXTURE]).stdout);
+    const withPeers = JSON.parse(node('slop.mjs', ['--from', FIXTURE, '--peers', dir]).stdout);
+    assert.equal(withPeers.peers.count, 3);
+    assert.ok(withPeers.signals.every((s) => s.convention));
+    assert.equal(withPeers.points, alone.points / 2);
+    assert.ok(withPeers.score < alone.score);
+    rmSync(join(dir, 'peer-3.json'));
+    assert.equal(node('slop.mjs', ['--from', FIXTURE, '--peers', dir]).status, 2);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('calibrate reuses saved captures and reports hits and precision per signal', async () => {
+  const { mkdtempSync, mkdirSync, copyFileSync, writeFileSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const dir = mkdtempSync(join(tmpdir(), 'slop-calibrate-'));
+  try {
+    const set = { sets: { good: { role: 'designed', pages: ['https://good.example'] }, made: { role: 'builder', pages: ['https://made.example'] } } };
+    writeFileSync(join(dir, 'set.json'), JSON.stringify(set));
+    mkdirSync(join(dir, 'out', 'good'), { recursive: true });
+    mkdirSync(join(dir, 'out', 'made'), { recursive: true });
+    writeFileSync(join(dir, 'out', 'good', 'good-example.json'), JSON.stringify({ screenshots: [{ name: 'desktop', facts: { boxes: 0, headings: [], buttons: [] } }] }));
+    copyFileSync(FIXTURE, join(dir, 'out', 'made', 'made-example.json'));
+    const res = node('calibrate.mjs', ['--out', join(dir, 'out'), '--set', join(dir, 'set.json')]);
+    assert.equal(res.status, 0, res.stderr);
+    const r = JSON.parse(res.stdout);
+    assert.equal(r.sets.good.captured, 1);
+    assert.equal(r.sets.made.captured, 1);
+    assert.ok(r.signals.length > 0);
+    assert.ok(r.signals.every((s) => s.builder === 1 && s.designed === 0 && s.precision === 1));
+    assert.equal(node('calibrate.mjs', []).status, 2);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
