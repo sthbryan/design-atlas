@@ -25,6 +25,8 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 - [axe-core](../sites/axe-core.md) — +
 - [Bits UI](../sites/bits-ui.md) — Headless, unstyled, accessible components for Svelte 5, with per-component llms.txt docs and complete Markdown documentation.
 - [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
+- [Edge DevTools Color Blindness Test](../sites/edge-color-blindness.md) — Microsoft Edge guide to simulating colour vision deficiencies in DevTools Rendering to check pages that rely on colour alone.
+- [Equinor Palette Generator](../sites/equinor-palette.md) — OKLCH theme builder from Equinor's design system with editable palettes, a semantic token matrix and APCA and WCAG contrast tables.
 - [Fragiola](../sites/fragiola.md) — Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
 - [GOV.UK Design System](../sites/gov-uk-design-system.md) — GOV.UK styles, components and patterns for government services, with accessibility guidance and research notes; free under OGL v3.0.
 - [Nuxt UI](../sites/nuxt-ui.md) — Free Vue UI library of 125+ accessible components on Reka UI and Tailwind CSS, with MCP, agent skill and an llms.txt family.

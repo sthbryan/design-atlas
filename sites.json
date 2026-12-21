@@ -2981,6 +2981,32 @@
       ]
     },
     {
+      "slug": "axis-praxis",
+      "path": "sites/axis-praxis.md",
+      "title": "Axis-Praxis",
+      "description": "Browser playground for variable fonts, with sliders for axes, fit-to-width and layout demos for testing real fonts.",
+      "url": "https://www.axis-praxis.org/playground",
+      "type": "tool",
+      "formats": "variable font playground · font demos · blog and resources",
+      "topics": [
+        "typography-and-styles",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use; donations are invited. Fonts shown keep their own licences, and the site asks for credit and a link when sharing screengrabs or videograbs.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "fontshare",
+        "typewolf",
+        "fontsource",
+        "fluid-type-scale"
+      ]
+    },
+    {
       "slug": "babylonjs",
       "path": "sites/babylonjs.md",
       "title": "Babylon.js",
@@ -3916,6 +3942,35 @@
         "shadcn-ui",
         "tremor",
         "hexta-ui"
+      ]
+    },
+    {
+      "slug": "bolderr",
+      "path": "sites/bolderr.md",
+      "title": "Bolderr",
+      "description": "Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.",
+      "url": "https://www.bolderr.design",
+      "type": "gallery",
+      "formats": "app flow library · design systems · tokens · design.md specs · Figma plugin",
+      "topics": [
+        "inspiration",
+        "ux-patterns",
+        "design-tokens"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "freemium",
+      "licence": "Free to browse. Editable Figma packs are $39 each; the site does not state a reuse licence for screens or token exports at review.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "mobileappdesign",
+        "before-click",
+        "tokens-studio",
+        "figma"
       ]
     },
     {
@@ -8602,6 +8657,32 @@
       ]
     },
     {
+      "slug": "edge-color-blindness",
+      "path": "sites/edge-color-blindness.md",
+      "title": "Edge DevTools Color Blindness Test",
+      "description": "Microsoft Edge guide to simulating colour vision deficiencies in DevTools Rendering to check pages that rely on colour alone.",
+      "url": "https://learn.microsoft.com/en-us/microsoft-edge/devtools/accessibility/test-color-blindness",
+      "type": "documentation",
+      "formats": "accessibility testing guide · DevTools workflow · demo page",
+      "topics": [
+        "accessibility",
+        "documentation"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read on Microsoft Learn. The page does not state a reuse licence for the guide text at review.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "webaim",
+        "apca-contrast-calculator",
+        "accessibility-insights",
+        "w3c-wai"
+      ]
+    },
+    {
       "slug": "editorcn",
       "path": "sites/editorcn.md",
       "title": "editorcn",
@@ -8880,6 +8961,33 @@
         "animista",
         "gsap",
         "motion-primitives"
+      ]
+    },
+    {
+      "slug": "equinor-palette",
+      "path": "sites/equinor-palette.md",
+      "title": "Equinor Palette Generator",
+      "description": "OKLCH theme builder from Equinor's design system with editable palettes, a semantic token matrix and APCA and WCAG contrast tables.",
+      "url": "https://color-palette-generator-eds-prod.radix.equinor.com",
+      "type": "tool",
+      "formats": "OKLCH palette generator · token matrix · APCA and WCAG contrast tables · share links",
+      "topics": [
+        "color",
+        "design-tokens",
+        "accessibility"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The tool page does not state a licence at review. Equinor's design system documentation and code are published in its public design-system repository.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "tokens-studio",
+        "oklch",
+        "apca-contrast-calculator",
+        "design-token-kit"
       ]
     },
     {
@@ -13642,6 +13750,31 @@
       ]
     },
     {
+      "slug": "indieseek",
+      "path": "sites/indieseek.md",
+      "title": "Indieseek",
+      "description": "Human-edited directory of independent websites and vintage HTML pages, with a retro web ring and indie web resources.",
+      "url": "https://indieseek.xyz",
+      "type": "directory",
+      "formats": "human-edited web directory · blog · webring · site submission guide",
+      "topics": [
+        "inspiration"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse. The site does not state a reuse licence for its directory or blog text at review; linked sites keep their own rights.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "neocities",
+        "recent-design",
+        "minimal-gallery",
+        "call-to-inspiration"
+      ]
+    },
+    {
       "slug": "ingotui",
       "path": "sites/ingotui.md",
       "title": "Ingot UI",
@@ -15482,6 +15615,32 @@
       ]
     },
     {
+      "slug": "letterform-archive",
+      "path": "sites/letterform-archive.md",
+      "title": "Letterform Archive",
+      "description": "Special collections library of handmade letters, calligraphy, lettering and type history, with a free Online Archive and exhibitions.",
+      "url": "https://letterformarchive.org",
+      "type": "gallery",
+      "formats": "special collections library · Online Archive · collection guides · virtual exhibitions · shop",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free to browse the Online Archive and guides; membership and shop items are paid. Collection images remain the Archive's or their rights holders' property; reuse terms are not stated on the guide page.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "archives-design",
+        "typewolf",
+        "fontshare",
+        "typeface-fyi"
+      ]
+    },
+    {
       "slug": "lexington-motion-atelier",
       "path": "sites/lexington-motion-atelier.md",
       "title": "Lexington Motion — Atelier Reels",
@@ -16087,6 +16246,36 @@
         "3dicons",
         "fontinlogo",
         "figma"
+      ]
+    },
+    {
+      "slug": "longlist",
+      "path": "sites/longlist.md",
+      "title": "Longlist",
+      "description": "Curated directory of 1,009 studios, 291 designers and 157 foundries in 66 countries, with llms.txt, an API and an MCP server.",
+      "url": "https://longlist.design",
+      "type": "directory",
+      "formats": "curated directory · disciplines and locations · markdown twins · llms.txt · OpenAPI · MCP server",
+      "topics": [
+        "inspiration",
+        "agents-and-prompts"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "mcp",
+        "llms-txt",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Free to browse and query. The site does not state a reuse licence for directory data or descriptions at review; each linked studio, designer and foundry keeps its own site and rights.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "awwwards",
+        "selected-screens",
+        "typewolf",
+        "saasframe"
       ]
     },
     {
@@ -17103,6 +17292,32 @@
       ]
     },
     {
+      "slug": "mdn-opentype-features",
+      "path": "sites/mdn-opentype-features.md",
+      "title": "MDN OpenType Font Features",
+      "description": "MDN reference on using OpenType features in CSS, with live examples for kerning, ligatures, small caps, numerals and alternates.",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/OpenType_fonts",
+      "type": "documentation",
+      "formats": "web reference · CSS examples · interactive playground demos",
+      "topics": [
+        "typography-and-styles",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read. MDN content is published under CC BY-SA 2.5; the fonts used in the demos keep their own free licences.",
+      "licence_class": "cc-attribution",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "fluid-type-scale",
+        "typewolf",
+        "fontshare",
+        "fontsource"
+      ]
+    },
+    {
       "slug": "mdxcn",
       "path": "sites/mdxcn.md",
       "title": "mdxcn",
@@ -17480,6 +17695,32 @@
       ]
     },
     {
+      "slug": "microsoft-writing-style-guide",
+      "path": "sites/microsoft-writing-style-guide.md",
+      "title": "Microsoft Writing Style Guide",
+      "description": "Free Microsoft guide to voice, terminology and UI writing for apps and websites, with top tips, bias-free and global communication sections.",
+      "url": "https://learn.microsoft.com/en-us/style-guide/welcome",
+      "type": "documentation",
+      "formats": "online style guide · terminology and voice guidance · bias-free and global communication pages",
+      "topics": [
+        "documentation",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read on Microsoft Learn. The page does not state a reuse licence for the guide text at review.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "ux-writing-hub",
+        "gov-uk-design-system",
+        "18f-ux-guide",
+        "w3c-wai"
+      ]
+    },
+    {
       "slug": "minimal-gallery",
       "path": "sites/minimal-gallery.md",
       "title": "Minimal Gallery",
@@ -17674,6 +17915,32 @@
         "laws-of-ux",
         "appshot-gallery",
         "appinspo"
+      ]
+    },
+    {
+      "slug": "mobileappdesign",
+      "path": "sites/mobileappdesign.md",
+      "title": "MobileAppDesign",
+      "description": "iOS screen-pattern library with 43 patterns and 50 flows drawn from 170,000+ shipped app screens, grouped by task and app state.",
+      "url": "https://www.mobileappdesign.io",
+      "type": "gallery",
+      "formats": "mobile UI pattern library · user flows · screenshot gallery",
+      "topics": [
+        "inspiration",
+        "ux-patterns"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "not-stated",
+      "licence": "The site does not state pricing or a reuse licence for the screenshots at review; screens belong to their app owners.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "before-click",
+        "screenrove",
+        "viewport-ui",
+        "call-to-inspiration"
       ]
     },
     {
@@ -18631,6 +18898,31 @@
       ]
     },
     {
+      "slug": "neocities",
+      "path": "sites/neocities.md",
+      "title": "Neocities",
+      "description": "Web hosting community of independent personal sites, with a tag browser where retro, 90s, Y2K and personal styles are easy to find.",
+      "url": "https://neocities.org",
+      "type": "gallery",
+      "formats": "web hosting community · tag browser · activity feed · site profiles",
+      "topics": [
+        "inspiration"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free hosting tier with a paid Supporter plan (price not checked at review). Each site's content belongs to its maker and carries its own rights.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "indieseek",
+        "recent-design",
+        "minimal-gallery",
+        "call-to-inspiration"
+      ]
+    },
+    {
       "slug": "neuform",
       "path": "sites/neuform.md",
       "title": "Neuform",
@@ -18934,6 +19226,33 @@
         "re-ui",
         "shadcnblocks",
         "oklch"
+      ]
+    },
+    {
+      "slug": "nitrosend-onboarding-emails",
+      "path": "sites/nitrosend-onboarding-emails.md",
+      "title": "Nitrosend Onboarding Email Examples",
+      "description": "Gallery of 205 real onboarding emails from 189 brands, with full-length views, filters, subject lines and statistics on the set.",
+      "url": "https://nitrosend.com/email-examples/stage/onboarding",
+      "type": "gallery",
+      "formats": "real email gallery · full-length email views · filters · usage statistics",
+      "topics": [
+        "email",
+        "ux-patterns",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free to browse the email examples. Nitrosend's sending platform is paid on higher tiers (free plan $0 with 5,000 emails to start, then 500 a month; Starter $16/mo, Pro $40/mo, Growth $120/mo, Scale $240/mo at review). The site does not state a reuse licence for the emails shown.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "reallygood-emails",
+        "email-love",
+        "maizzle",
+        "react-email"
       ]
     },
     {
@@ -19774,6 +20093,32 @@
         "fontshare",
         "v-fonts",
         "fonts-in-use"
+      ]
+    },
+    {
+      "slug": "open-paywall-gallery",
+      "path": "sites/open-paywall-gallery.md",
+      "title": "Open Paywall Gallery",
+      "description": "Open GitHub dataset of 1,796 iOS subscription app paywalls and onboarding flows, in machine-readable Markdown with pattern and pricing tags.",
+      "url": "https://github.com/paywallpro/paywall-gallery",
+      "type": "gallery",
+      "formats": "open dataset · Markdown files with structured front matter · paywall pattern indexes",
+      "topics": [
+        "ux-patterns",
+        "inspiration"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free with attribution for learning, research, commentary and internal product reference. Bulk copying, repackaging, resale or building a competing commercial paywall intelligence product is not allowed. Screenshots remain copyrighted by the app developers.",
+      "licence_class": "source-available",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "mobileappdesign",
+        "bolderr",
+        "saasframe",
+        "before-click"
       ]
     },
     {
@@ -26882,6 +27227,35 @@
       ]
     },
     {
+      "slug": "swipefile",
+      "path": "sites/swipefile.md",
+      "title": "Swipefile",
+      "description": "Marketing swipe file of real ads, landing pages and copy teardowns, with categories, saved swipes and notes on what works.",
+      "url": "https://swipefile.com",
+      "type": "pattern-library",
+      "formats": "swipe file database · landing-page teardowns · categories · AI prompts",
+      "topics": [
+        "landing-pages",
+        "ux-patterns",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "prompts"
+      ],
+      "pricing": "not-stated",
+      "licence": "The site does not state pricing or a reuse licence for the swipes at review; featured ads, screenshots and copy belong to their creators.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "landing-love",
+        "saasframe",
+        "call-to-inspiration",
+        "recent-design"
+      ]
+    },
+    {
       "slug": "synaptrix-labs",
       "path": "sites/synaptrix-labs.md",
       "title": "Synaptrix Labs",
@@ -28296,6 +28670,32 @@
         "konva",
         "threejs",
         "animejs"
+      ]
+    },
+    {
+      "slug": "type-network-licensing",
+      "path": "sites/type-network-licensing.md",
+      "title": "Type Network Licensing Guide",
+      "description": "Plain guide to font licensing by use case: desktop, web, app, server, ebooks, video and agency work.",
+      "url": "https://www.typenetwork.com/support/licensing/use-cases",
+      "type": "documentation",
+      "formats": "licensing guide · use-case pages · FAQ",
+      "topics": [
+        "typography-and-styles",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read on the Type Network site; the guide describes font licences sold by Type Network and partner foundries, not a licence for the page text itself.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "fontshare",
+        "fontsource",
+        "typewolf",
+        "fluid-type-scale"
       ]
     },
     {

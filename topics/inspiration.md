@@ -83,6 +83,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Bethesda](../sites/bethesda.md) — A game studio hub with a dark theme, rounded cards, a franchise grid and a hidden navigation.
 - [Blizzard](../sites/blizzard.md) — A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
 - [BlueCanvas](../sites/bluecanvas.md) — Seoul digital studio showing live motion experiments, interactive web craft and selected client projects alongside its service work.
+- [Bolderr](../sites/bolderr.md) — Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [Boring Notch (broken)](../sites/boringnotch.md) — Free Mac app that turns the MacBook notch into a hover panel for music, calendar, battery and a drag-and-drop file shelf.
 - [Browse.cool](../sites/browse-cool.md) — A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
 - [BRRRANDING](../sites/brrranding.md) — Human curated identity projects with filters for industry, colour, typography, medium and year, linked to original case studies.
@@ -240,6 +241,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Identity Designed](../sites/identity-designed.md) — Index of brand identity projects with the studios credited, presented as case studies rather than screenshots.
 - [Ideogram](../sites/ideogram.md) — AI image, vector and video platform with a lavender editorial hero, plan cards, open weights, API, MCP and CLI access.
 - [Igloo Inc](../sites/igloo.md) — An Awwwards Site of the Year winner with an immersive 3D experience and scroll-driven interaction.
+- [Indieseek](../sites/indieseek.md) — Human-edited directory of independent websites and vintage HTML pages, with a retro web ring and indie web resources.
 - [Inkword](../sites/inkword.md) — Turns one word into a small editable SVG editorial drawing in six fixed styles; private beta.
 - [Inspicado](../sites/inspicado.md) — Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
 - [Inspiration Grid](../sites/inspiration-grid.md) — Daily art, illustration, branding and typography magazine since 2011; broad moodboard fuel, little interface content.
@@ -277,12 +279,14 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Laser Drift](../sites/laser-drift.md) — A playable WebGL arcade game with a synthwave identity, neon low-poly worlds and a radio-station framing device.
 - [Launch Videos Gallery](../sites/launchvideos-gallery.md) — Daily feed of product launch videos posted on X, tagged by category and sorted by recency, with view counts showing which motion style travels.
 - [Layers](../sites/layers.md) — Community where designers post product and web work, with profiles, teams and a job board; Plus from $6/month.
+- [Letterform Archive](../sites/letterform-archive.md) — Special collections library of handmade letters, calligraphy, lettering and type history, with a free Online Archive and exhibitions.
 - [Lexington Motion — Atelier Reels](../sites/lexington-motion-atelier.md) — A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
 - [loadmo.re](../sites/loadmore.md) — Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
 - [Locomotive](../sites/locomotive.md) — Montreal studio portfolio pairing an audiovisual hero with a filterable work archive and detailed project pages.
 - [Loewe Brutalist (broken)](../sites/loewe-brutalist.md) — A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
 - [Logo To Use](../sites/logotouse.md) — Library of premium brand logos in coloured, black and white versions as SVG, PNG and editable Figma, with a commercial licence on the paid tier.
 - [LogoLounge](../sites/logo-lounge.md) — A searchable logo archive and open annual trend reports for researching identity marks, recurring forms and visual directions.
+- [Longlist](../sites/longlist.md) — Curated directory of 1,009 studios, 291 designers and 157 foundries in 66 countries, with llms.txt, an API and an MCP server.
 - [lookup.design](../sites/lookup-design.md) — Hand-indexed library of UI screenshots from named brands, searchable by component — hero, card, navigation — with a free tier and no filters by style.
 - [Lovely Package](../sites/lovely-package.md) — Packaging design archive sorted by category, from beer to cosmetics, for surface, material and print references.
 - [Luma (AI)](../sites/luma-ai.md) — Creative AI product site with a dark, editorial hero, production-focused workflow examples and pricing for multimodal creative agents.
@@ -309,6 +313,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Minimalny](../sites/minimalny.md) — A minimal web design archive with category filters, search and compact records for each featured designer or studio.
 - [MLX.fast](../sites/mlx-fast.md) — Live MLX optimization challenge with a paired performance chart, model filters and a detailed contribution leaderboard.
 - [Mobbin](../sites/mobbin.md) — The biggest library of real app screens and flows, searchable by agents through its own MCP server; strict terms.
+- [MobileAppDesign](../sites/mobileappdesign.md) — iOS screen-pattern library with 43 patterns and 50 flows drawn from 170,000+ shipped app screens, grouped by task and app state.
 - [Monash MADA Now 2025](../sites/monash-mada-now-2025.md) — Monash MADA's graduate archive groups featured projects and student work by Fine Art, Design and Architecture.
 - [Mondobruto](../sites/mondobruto.md) — A concrete-terrarium art studio site with macro photography of raw concrete invaded by plants.
 - [Motion (motionin.design)](../sites/motionin.md) — A categorized gallery of interactive web sections with live examples and detailed motion specifications.
@@ -325,6 +330,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Navbar Design](../sites/navbar-design.md) — 29 hand-picked navbars sorted by 7 types and 9 styles, each with a screenshot, a short note and a link to the live site.
 - [Navbar Gallery](../sites/navbar-gallery.md) — Real examples of every major navbar pattern (sticky, mega menu, sidebar, tabs and more), plus a blog on when to use each.
 - [Nendo](../sites/nendo.md) — A Tokyo studio site that is nearly all white, with a lowercase wordmark and one clean product image above a concise label.
+- [Neocities](../sites/neocities.md) — Web hosting community of independent personal sites, with a tag browser where retro, 90s, Y2K and personal styles are easy to find.
 - [Neuform](../sites/neuform.md) — Remixable AI-generated landing pages with per-template design breakdowns and 71 copyable prompt skills.
 - [Neverhack](../sites/neverhack.md) — A cybersecurity group with a restrained cyber aesthetic, grey and black with one pulsing neon accent.
 - [NextWell Lab](../sites/nextwell-lab.md) — A portfolio lab of browser experiments with deep-linked 3D, interaction, game, clock and Pomodoro scenes.
@@ -342,6 +348,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [on.design](../sites/on-design.md) — Design community gallery and feed with debuts, collections, jobs and a hire page for designers.
 - [One Page Love](../sites/one-page-love.md) — One-page sites and section examples; filter by style and page type, or query its free MCP for screenshots and live references.
 - [OnePromptDesign](../sites/onepromptdesign.md) — Dark editorial prompt gallery with image examples, searchable categories and editable color palettes for visual exploration.
+- [Open Paywall Gallery](../sites/open-paywall-gallery.md) — Open GitHub dataset of 1,796 iOS subscription app paywalls and onboarding flows, in machine-readable Markdown with pattern and pricing tags.
 - [Ossium](../sites/ossium.md) — Dark developer platform with a centered discovery hero, feature previews and a dashboard route for finding open-source contribution work.
 - [Oversight Supply](../sites/oversight-supply.md) — Paid library of Webflow and Framer templates plus standalone creative sections, with previews and prompt-based project handoff.
 - [Overtone](../sites/overtone.md) — Aarhus design studio site pairing a large pale gradient headline with a compact floating navigation and image-led project pages.
@@ -448,6 +455,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Supahero](../sites/supahero.md) — About 570 real website hero sections on one page, searchable by name but with no filters.
 - [Supaste](../sites/supaste.md) — A vivid product landing page that uses a simulated clipboard library to explain a native macOS utility.
 - [Supermassive Games](../sites/supermassive-games.md) — Game studio site built around cinematic title art, with a poster catalogue and dedicated pages for its narrative games.
+- [Swipefile](../sites/swipefile.md) — Marketing swipe file of real ads, landing pages and copy teardowns, with categories, saved swipes and notes on what works.
 - [Synaptrix Labs](../sites/synaptrix-labs.md) — Neural-interface research site with neural signal artwork, a centered serif headline and a four-part platform carousel.
 - [Tails Noir](../sites/tails-noir.md) — A post-noir detective game site set in dystopian Vancouver with a raccoon private eye.
 - [TakayuStudio](../sites/takayu-studio.md) — Game UI designer's studio site connecting a motion portfolio, game UI references, browser tools and a structured course path.

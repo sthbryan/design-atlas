@@ -18,12 +18,14 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 ## All sources
 
 <!-- atlas:sources:start -->
+- [Bolderr](../sites/bolderr.md) — Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [brandmd](../sites/brandmd.md) — Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
 - [Dembrandt](../sites/dembrandt.md) — Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
 - [Design Token Kit](../sites/design-token-kit.md) — Open-source toolkit that validates, converts and previews DTCG tokens, with a CLI, API and a Figma plugin.
 - [Design Tokens Community Group](../sites/design-tokens-community-group.md) — W3C community group standardising design tokens and publishing the DTCG JSON format, now at its first stable version 2025.10.
 - [design.how](../sites/design-how.md) — Free design systems for agents: four installable systems, nine skills, 75 visuals, Markdown docs and MIT source.
 - [designpull](../sites/designpull.md) — Chrome extension that combines page screenshots with CSS extraction to write a DESIGN.md, using Gemini, OpenAI, Claude or local Ollama.
+- [Equinor Palette Generator](../sites/equinor-palette.md) — OKLCH theme builder from Equinor's design system with editable palettes, a semantic token matrix and APCA and WCAG contrast tables.
 - [Flowstep](../sites/flowstep.md) — Agent-ready design canvas that imports live components from code, lets agents propose real screens and ships kept changes as a PR.
 - [Fluid Type Scale Calculator](../sites/fluid-type-scale.md) — Calculator that generates fluid font size variables with CSS clamp, with preview, container units and rem output.
 - [Google DESIGN.md](../sites/google-design-md.md) — An alpha format from Google Labs pairing design tokens with written guidance for coding agents, plus a CLI to lint it.

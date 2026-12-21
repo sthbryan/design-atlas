@@ -281,6 +281,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Supahero](../sites/supahero.md) — About 570 real website hero sections on one page, searchable by name but with no filters.
 - [Super](../sites/super.md) — Turns a Notion page into a website, sold on a themed layer — custom fonts, icons, illustrations and components over a plain document.
 - [Supermassive Games](../sites/supermassive-games.md) — Game studio site built around cinematic title art, with a poster catalogue and dedicated pages for its narrative games.
+- [Swipefile](../sites/swipefile.md) — Marketing swipe file of real ads, landing pages and copy teardowns, with categories, saved swipes and notes on what works.
 - [Synaptrix Labs](../sites/synaptrix-labs.md) — Neural-interface research site with neural signal artwork, a centered serif headline and a four-part platform carousel.
 - [Syntax UI (stale)](../sites/syntax-ui.md) — MIT copy-paste Tailwind and Framer Motion buttons, loaders, blocks and effects; mostly dormant, with some docs pages erroring at review.
 - [T3 Code](../sites/t3-code.md) — Open-source control plane for coding agents, shown on a dark grid hero with floating provider icons and agent-ready docs.
