@@ -6,6 +6,7 @@ Demo data flatters every layout. Use this guide after the chosen direction is bu
 
 - [Worst-case data](#worst-case-data)
 - [Layout shift](#layout-shift)
+- [Failing network](#failing-network)
 - [Phone baseline](#phone-baseline)
 - [Headless capture](#headless-capture)
 
@@ -69,6 +70,20 @@ Content that moves after it appears costs trust and causes mis-clicks. Measure i
 **Viewport units.** `dvh` follows the browser toolbar as it hides and shows, so a page section sized with it moves during scrolling. Size page sections and heroes with `svh` (or `min-height` plus content). Keep `dvh` for app shells and full-screen overlays that should track the visible area.
 
 Record before and after for each fix and re-measure the same route.
+
+## Failing network
+
+Worst-case data tests what the screen shows. Also test what it does when the network misbehaves. On a local preview, intercept the app's data requests (a browser devtools override, a Playwright `page.route`, or a flag in the mock server) and run each case on the main flow:
+
+| Case | How | What should happen |
+|---|---|---|
+| Slow | Hold each data request about 1 second | A loading state appears in place, at the final size, without moving what is already on screen |
+| Server error | Answer with HTTP 500 | An error next to the affected area that says what failed, keeps what the person typed and offers a retry |
+| Empty | Return empty lists for collections | The empty state for that list, with the next step, not a blank area or a spinner that never stops |
+| Double submit | Click the primary action twice quickly | One request, and the control shows it is busy |
+| Back | Submit, then press Back | The previous screen returns with its filters and scroll position, and nothing is sent again |
+
+A case passes only when you saw it on screen. Note any you could not run as `Not verified`.
 
 ## Phone baseline
 
