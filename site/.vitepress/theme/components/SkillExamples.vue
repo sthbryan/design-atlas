@@ -3,7 +3,7 @@
 import { nextTick, onMounted, ref, watch } from 'vue';
 
 const tabs = [
-  { id: 'studio', skill: 'design-atlas-studio', label: 'Studio', scene: 'A bike repair shop keeps missing the pickup times it promised customers.' },
+  { id: 'studio', skill: 'design-atlas-studio', label: 'Studio', scene: 'A pottery studio gets the same message all week: is my piece out of the kiln yet?' },
   { id: 'research', skill: 'design-atlas-research', label: 'Research', scene: 'A team wants a better 404 page than the default “Not found”.' },
   { id: 'ui', skill: 'design-atlas-ui', label: 'UI', scene: 'A project that keeps its design in DESIGN.md needs a dark theme.' },
   { id: 'slop', skill: 'design-atlas-slop', label: 'Slop', scene: 'A founder worries their new landing page looks like every other startup site.' },
@@ -36,35 +36,31 @@ function onKey(event, index) {
   document.getElementById(`skill-example-tab-${tabs[next].id}`)?.focus();
 }
 
-const versionA = [
-  { time: '14:00', job: 'Brake bleed', who: 'Ana Ruiz · no cable yet', status: 'Late by 25 min', action: 'Call Ana', risk: true },
-  { time: '14:30', job: 'Wheel true', who: 'Leo Park · Sam', status: 'Ready', action: 'Notify' },
-  { time: '15:00', job: 'Tune-up', who: 'Mia Chen · Sam', status: '40 min left' },
-  { time: '16:00', job: 'Chain swap', who: 'Tom Gil · not started', status: 'On time' },
+const stages = ['Drying', 'Bisque', 'Glaze', 'Ready'];
+const shapes = {
+  mug: 'M18 24h34v38a6 6 0 0 1-6 6H24a6 6 0 0 1-6-6z',
+  bowl: 'M8 36h64c0 18-14 30-32 30S8 54 8 36z',
+  vase: 'M34 10h12v9c0 7 14 13 14 30 0 12-8 19-20 19s-20-7-20-19c0-17 14-23 14-30z',
+  plate: 'M6 58h68l-7 8H13z',
+};
+const before = [
+  { piece: 'Mug', made: '2 Dec', status: 'In progress' },
+  { piece: 'Bowl', made: '4 Dec', status: 'In progress' },
+  { piece: 'Vase', made: '6 Dec', status: 'In progress' },
+  { piece: 'Plate', made: '10 Dec', status: 'In progress' },
 ];
-const versionB = [
-  { time: '15:00', job: 'Tune-up', who: 'Mia Chen', status: 'Next' },
-  { time: '16:00', job: 'Chain swap', who: 'Tom Gil', status: 'Queued' },
-  { time: '14:00', job: 'Brake bleed', who: 'Ana Ruiz', status: 'Waiting for cable', risk: true },
+const pieces = [
+  { name: 'Speckled mug', shape: 'mug', stage: 3, clay: 'glazed', state: 'Ready', note: 'On shelf C3 since Wed', action: 'Picked it up' },
+  { name: 'Wide bowl', shape: 'bowl', stage: 2, clay: 'kiln', state: 'In the glaze firing', note: 'Out Fri 10:00' },
+  { name: 'Bud vase', shape: 'vase', stage: 1, clay: 'bisque', state: 'Waiting for your glaze', note: 'Glaze it by Thu 18:00 to make Friday', action: 'Book a slot', due: true },
+  { name: 'Side plate', shape: 'plate', stage: 0, clay: 'raw', state: 'Drying on the rack', note: 'Bisque firing Mon' },
 ];
 const compare = ref('after');
-const before = [
-  { id: '#1182', bike: 'Trek FX 2', job: 'Chain swap', status: 'In progress' },
-  { id: '#1183', bike: 'Brompton C', job: 'Brake bleed', status: 'Waiting' },
-  { id: '#1184', bike: 'Giant Escape', job: 'Wheel true', status: 'Done' },
-  { id: '#1185', bike: 'Cannondale', job: 'Tune-up', status: 'In progress' },
-];
-const after = [
-  { time: '14:00', customer: 'Ana Ruiz', job: 'Brake bleed', bike: 'Brompton C', state: 'late', stamp: 'Late 25 min', note: 'Cable arrives 15:10', action: 'Call Ana' },
-  { time: '14:30', customer: 'Leo Park', job: 'Wheel true', bike: 'Giant Escape', state: 'ready', stamp: 'Ready', note: 'Done 13:52 · Sam', action: 'Text Leo' },
-  { time: '15:00', customer: 'Mia Chen', job: 'Tune-up', bike: 'Cannondale', state: 'work', stamp: 'On the stand', note: '40 min left · Jo' },
-  { time: '16:00', customer: 'Tom Gil', job: 'Chain swap', bike: 'Trek FX 2', state: 'wait', stamp: 'On time', note: 'Starts 15:15 · Jo' },
-];
 const studioChecks = [
   'On a phone, a tablet and a desktop',
   'In light and dark mode',
-  'With only a keyboard',
-  'When the stock check fails: the job stays where it was and a Retry button appears',
+  'With only a keyboard and a screen reader',
+  'When the kiln log is late: the date says “waiting on the kiln log” instead of guessing',
 ];
 const finds = [
   { name: '404 Gallery', href: '/sites/404-gallery', take: 'Ninety 404s grouped by industry. Each joke is about what that company sells.', date: '30 Oct 2026' },
@@ -119,73 +115,74 @@ const tells = [
       <ol v-if="tab.id === 'studio'" class="chat">
         <li class="msg msg--you">
           <p class="who">You</p>
-          <p>Mechanics and the front desk share one tablet, and we keep missing pickup times. Redesign the repair queue. Show me two versions first.</p>
+          <p>Members of our pottery studio keep messaging to ask if their pieces are out of the kiln. Redesign the My pieces page in the members app. Show me options first.</p>
         </li>
         <li class="msg msg--skill">
           <p class="who">Studio</p>
           <ul class="steps">
-            <li>Read the queue screen, <code>DESIGN.md</code> and last month's jobs: 31 of 212 pickups were missed, 24 of them waiting on a part</li>
-            <li>Looked at three dispatch boards in the atlas, at phone and desktop size</li>
-            <li>Wrote down the stock answer, a kanban of coloured cards, so neither sketch is it</li>
+            <li>Read the My pieces page, <code>DESIGN.md</code> and three weeks of member messages: 58 of 71 asked when a piece would be ready</li>
+            <li>Read the kiln log: every piece goes through a bisque firing and a glaze firing, and each one ends at a known time</li>
+            <li>Wrote down the stock answer, a grid of photo cards with status badges, so neither sketch is it</li>
           </ul>
-          <p>Your shop already has a system that works: the paper tag on every bike, with the time you promised. The screen should be that rail of tags, so a missed pickup looks like a tag hanging past “now”.</p>
-          <p>Two people read it for different reasons. The front desk wants the customer about to be let down; the mechanic wants the next job. Two sketches:</p>
+          <p>Today the page says “In progress” for a mug cooling in the kiln and for a vase nobody has glazed yet. Members can't tell which wait is theirs.</p>
+          <p>Clay already shows its own progress: raw clay is grey, bisque is pale and chalky, glaze is coloured and shiny. The page can show each piece in the colour it is now, with the one date that matters next. Two sketches:</p>
           <div class="versions">
-            <div class="screen" role="img" aria-label="Sketch A: grey tags hung on a rail in pickup order, with a now line; the 14:00 tag hangs past it, marked late, with a call button">
-              <p class="screen-title">A · Tag rail <span>front desk first</span></p>
-              <p class="screen-sub">Today · 1 pickup at risk</p>
-              <ol class="sketch-rail">
-                <li v-for="(r, n) in versionA" :key="r.time" :class="{ 'is-risk': r.risk }">
-                  <span v-if="n === 1" class="sketch-now" aria-hidden="true" />
-                  <b>{{ r.time }}</b><span>{{ r.job }}</span><small>{{ r.status }}</small><i v-if="r.action">{{ r.action }}</i>
+            <div class="screen" role="img" aria-label="Sketch A: the member's four pieces standing on a shelf, each outlined in the shade of its clay stage, with the next date under it; the vase is marked as needing glaze by Thursday">
+              <p class="screen-title">A · Your shelf <span>member first</span></p>
+              <p class="screen-sub">4 pieces · 1 needs you</p>
+              <ol class="sketch-shelf">
+                <li v-for="p in pieces" :key="p.name" :class="[`clay--${p.clay}`, { 'is-due': p.due }]">
+                  <svg viewBox="0 0 80 72" aria-hidden="true"><path :d="shapes[p.shape]" /></svg>
+                  <span>{{ p.name.split(' ')[1] }}</span><small>{{ p.note.split(' to ')[0] }}</small>
                 </li>
               </ol>
             </div>
-            <div class="screen" role="img" aria-label="Version B: Sam's next job, a wheel true for Leo Park due 14:30, shown large with a Start button; Ana Ruiz's brake bleed sits last, waiting for a cable">
-              <p class="screen-title">B · By what's ready <span>mechanic first</span></p>
-              <div class="next"><span class="next-label">Sam's next job · 20 min</span><strong>Wheel true for Leo Park</strong><small>Pickup 14:30 · rear wheel, 2 spokes</small><span class="fake-button">Start job</span></div>
-              <p v-for="r in versionB" :key="r.time" :class="['row', { 'row--risk': r.risk }]">
-                <span class="time">{{ r.time }}</span>
-                <span class="job"><strong>{{ r.job }}</strong><small>{{ r.who }}</small></span>
-                <span class="end"><span class="status">{{ r.status }}</span></span>
-              </p>
+            <div class="screen" role="img" aria-label="Sketch B: the studio's kiln schedule as three firings in a column, with the member's pieces listed under the firing they are in">
+              <p class="screen-title">B · Kiln schedule <span>studio first</span></p>
+              <p class="screen-sub">This week's firings</p>
+              <ol class="sketch-kiln">
+                <li><b>Glaze · Thu 18:00 → Fri 10:00</b><span>Bowl</span><small>kiln full</small></li>
+                <li><b>Bisque · Mon 09:00 → Tue 08:00</b><span>Plate</span></li>
+                <li class="is-out"><b>Not in a firing</b><span>Mug · on shelf C3</span><span>Vase · needs glaze</span></li>
+              </ol>
             </div>
           </div>
-          <p><strong>A</strong> hangs the 14:00 brake job past “now”, where nobody can miss it. <strong>B</strong> gets mechanics working sooner, but that brake job sinks to the bottom. You said the problem is missed pickups, so I'd go with <strong>A</strong>. Which one?</p>
+          <p><strong>A</strong> answers the message members actually send: where is my mug. <strong>B</strong> is how the studio thinks, but a member has to find their own pieces inside it, and the vase that needs them sits at the bottom. I'd go with <strong>A</strong> and take B's firing times as its dates. Which one?</p>
         </li>
         <li class="msg msg--you msg--short"><p class="who">You</p><p>A.</p></li>
         <li class="msg msg--skill">
           <p class="who">Studio</p>
-          <p>Built A with your app's own components. Here it is next to the screen you had:</p>
-          <div class="compare" role="radiogroup" aria-label="Compare the queue">
+          <p>Built A with your app's own components. Here it is next to the page you had:</p>
+          <div class="compare" role="radiogroup" aria-label="Compare the page">
             <button type="button" role="radio" :aria-checked="compare === 'before'" @click="compare = 'before'">Before</button>
             <button type="button" role="radio" :aria-checked="compare === 'after'" @click="compare = 'after'">After</button>
           </div>
-          <div v-if="compare === 'before'" class="app" role="img" aria-label="Before: a list of repair tickets by ticket number, with no pickup times and every status in the same grey">
-            <div class="app-bar"><strong>Repairs</strong><span>All tickets</span></div>
+          <div v-if="compare === 'before'" class="app" role="img" aria-label="Before: a table of four pieces by the date they were made, every one marked In progress">
+            <div class="app-bar"><strong>My pieces</strong><span>4 pieces</span></div>
             <table class="app-table">
-              <thead><tr><th>Ticket</th><th>Bike</th><th>Job</th><th>Status</th></tr></thead>
-              <tbody><tr v-for="b in before" :key="b.id"><td>{{ b.id }}</td><td>{{ b.bike }}</td><td>{{ b.job }}</td><td><span class="flat">{{ b.status }}</span></td></tr></tbody>
+              <thead><tr><th>Piece</th><th>Made</th><th>Status</th></tr></thead>
+              <tbody><tr v-for="b in before" :key="b.piece"><td>{{ b.piece }}</td><td>{{ b.made }}</td><td><span class="flat">{{ b.status }}</span></td></tr></tbody>
             </table>
           </div>
-          <div v-else class="shop" role="img" aria-label="After: a rail of paper repair tags in pickup order, with a now line at 14:25. Ana Ruiz's 14:00 brake bleed tag hangs past now, stamped Late 25 min, with the cable arriving 15:10 and a Call Ana button. Leo Park's wheel is stamped Ready with a Text Leo button.">
-            <div class="shop-head">
-              <span class="shop-day">Saturday 12 Dec</span>
-              <span class="shop-now"><small>now</small>14:25</span>
-              <span class="shop-alert">1 pickup will be missed</span>
+          <div v-else class="studio" role="img" aria-label="After: four pieces standing on a shelf, each drawn in the colour of its clay. The speckled mug is glazed green and ready on shelf C3. The wide bowl is in the glaze firing, out Friday 10:00. The bud vase is pale bisque and waiting for glaze by Thursday 18:00, with a Book a slot button. The side plate is grey raw clay, drying, bisque firing Monday.">
+            <div class="studio-head">
+              <strong>Your pieces</strong>
+              <span class="studio-kiln"><i aria-hidden="true" />Kiln: glaze firing, out Fri 10:00</span>
             </div>
-            <ol class="rail">
-              <li v-for="(a, n) in after" :key="a.time" :class="['peg', `ticket--${a.state}`]">
-                <span v-if="n === 1" class="now-line" aria-hidden="true"><span>14:25</span></span>
-                <span class="ticket">
-                <span class="ticket-hole" aria-hidden="true" />
-                <span class="ticket-time">{{ a.time }}</span>
-                <strong class="ticket-name">{{ a.customer }}</strong>
-                <span class="ticket-job">{{ a.job }} · {{ a.bike }}</span>
-                <span class="ticket-stamp">{{ a.stamp }}</span>
-                <span class="ticket-note">{{ a.note }}</span>
-                <span v-if="a.action" class="ticket-btn">{{ a.action }}</span>
-                </span>
+            <ol class="pots">
+              <li v-for="p in pieces" :key="p.name" :class="['pot', `clay--${p.clay}`, { 'is-due': p.due }]">
+                <svg class="pot-art" viewBox="0 0 80 72" aria-hidden="true">
+                  <path :d="shapes[p.shape]" />
+                  <path v-if="p.shape === 'mug'" class="pot-handle" d="M52 32h5a9 9 0 0 1 0 18h-5" />
+                  <path v-if="p.clay === 'glazed'" class="pot-shine" d="M24 30v24" />
+                </svg>
+                <span class="pot-ledge" aria-hidden="true" />
+                <strong class="pot-name">{{ p.name }}</strong>
+                <span class="pot-state">{{ p.state }}</span>
+                <span class="pot-note">{{ p.note }}</span>
+                <span class="pot-track" aria-hidden="true"><span v-for="(st, n) in stages" :key="st" :class="{ 'is-on': n <= p.stage }" /></span>
+                <span class="pot-step">{{ stages[p.stage] }} · step {{ p.stage + 1 }} of 4</span>
+                <span v-if="p.action" class="pot-btn">{{ p.action }}</span>
               </li>
             </ol>
           </div>
@@ -193,10 +190,10 @@ const tells = [
           <ul class="steps">
             <li><code>shot.mjs --widths 320,390,768,1280</code> in light and dark</li>
             <li><code>check-ui.mjs</code> on the changed files: 0 findings</li>
-            <li><code>slop.mjs --local</code>: 9 out of 100</li>
+            <li><code>slop.mjs --local</code>: 8 out of 100</li>
           </ul>
           <ul class="checks"><li v-for="c in studioChecks" :key="c">{{ c }}</li></ul>
-          <p class="finding"><span class="severity">Fixed</span> At 320px four tags in a row were too narrow to read. On phones they now hang two by two, with the late tag first.</p>
+          <p class="finding"><span class="severity">Fixed</span> The stage was only in the colour of the clay, which a colour-blind member can't read. Each piece now also names its stage and shows it as step 1 to 4.</p>
         </li>
       </ol>
 
@@ -883,288 +880,256 @@ const tells = [
   }
 }
 
-.shop {
-  overflow: hidden;
-  border-radius: 0.75rem;
-  background-color: #2b2925;
-  background-image: radial-gradient(#3b3833 1.5px, transparent 1.6px);
-  background-size: 18px 18px;
-  color: #f1ead9;
-}
 
-.shop-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.25rem 1rem;
-  padding: 0.875rem 1rem 0;
-}
-
-.shop-day {
-  color: #b9b09c;
-  font-size: 0.8125rem;
-}
-
-.shop-now {
-  font-family: var(--vp-font-family-mono);
-  font-size: 1.375rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-}
-
-.shop-now small {
-  margin-right: 0.375rem;
-  color: #b9b09c;
-  font-size: 0.6875rem;
-  font-weight: 400;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-}
-
-.shop-alert {
-  margin-left: auto;
-  color: #ff9a6b;
-  font-size: 0.8125rem;
-  font-weight: 600;
-}
-
-.rail {
-  position: relative;
+.sketch-shelf {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.75rem;
+  gap: 0.5rem;
   margin: 0;
-  padding: 2.25rem 1rem 1.25rem;
+  padding: 0.75rem 0.75rem 0.875rem;
   list-style: none;
 }
 
-.rail::before {
-  content: '';
-  position: absolute;
-  top: 1rem;
-  right: 0.5rem;
-  left: 0.5rem;
-  height: 4px;
-  border-radius: 2px;
-  background: linear-gradient(#8d8676, #5d584e);
-}
-
-.peg {
-  position: relative;
+.sketch-shelf li {
   display: grid;
-  margin: 0 !important;
-}
-
-.peg::before {
-  content: '';
-  position: absolute;
-  top: -1.25rem;
-  left: 50%;
-  width: 1px;
-  height: 1.75rem;
-  background: #cfc6b2;
-}
-
-.ticket {
-  position: relative;
-  display: grid;
-  align-content: start;
+  justify-items: center;
   gap: 0.125rem;
-  padding: 1.375rem 0.75rem 0.75rem;
-  border-radius: 0.25rem 0.25rem 0.375rem 0.375rem;
-  background: #ecdfc1;
-  color: #2a241b;
-  box-shadow: 0 6px 12px rgb(0 0 0 / 0.35);
-  clip-path: polygon(14% 0, 86% 0, 100% 10%, 100% 100%, 0 100%, 0 10%);
-}
-
-.ticket-hole {
-  position: absolute;
-  top: 0.4375rem;
-  left: 50%;
-  width: 0.5rem;
-  height: 0.5rem;
-  margin-left: -0.25rem;
-  border-radius: 50%;
-  background: #2b2925;
-}
-
-.ticket-time {
-  font-family: var(--vp-font-family-mono);
-  font-size: 1.25rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  line-height: 1.1;
-}
-
-.ticket-name {
-  margin-top: 0.25rem;
-  font-size: 0.875rem;
-}
-
-.ticket-job,
-.ticket-note {
-  color: #6a604f;
-  font-size: 0.6875rem;
-  line-height: 1.35;
-}
-
-.ticket-stamp {
-  justify-self: start;
-  margin: 0.5rem 0 0.125rem;
-  padding: 0.0625rem 0.375rem;
-  border: 1.5px solid currentColor;
-  border-radius: 0.1875rem;
-  color: #6a604f;
-  font-family: var(--vp-font-family-mono);
-  font-size: 0.625rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-}
-
-.ticket-btn {
-  justify-self: start;
-  margin-top: 0.5rem;
-  padding: 0.3125rem 0.625rem;
-  border-radius: 0.25rem;
-  background: #2a241b;
-  color: #ecdfc1;
-  font-size: 0.75rem;
-  font-weight: 600;
-}
-
-.ticket--late .ticket {
-  transform: rotate(-2.5deg) translateY(4px);
-}
-
-.ticket--late .ticket-stamp {
-  color: #b3360f;
-  transform: rotate(-4deg);
-}
-
-.ticket--late .ticket-time,
-.ticket--late .ticket-note {
-  color: #b3360f;
-}
-
-.ticket--ready .ticket-stamp {
-  color: #2f6b3a;
-}
-
-.now-line {
-  position: absolute;
-  top: -2.25rem;
-  bottom: -1.25rem;
-  left: -0.4375rem;
-  width: 2px;
-  background: #ff9a6b;
-}
-
-.now-line span {
-  position: absolute;
-  top: 0.125rem;
-  left: 0.375rem;
-  color: #ff9a6b;
-  font-family: var(--vp-font-family-mono);
-  font-size: 0.625rem;
-  font-weight: 700;
-}
-
-@media (max-width: 40rem) {
-  .rail {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 2.25rem;
-  }
-
-  .rail::before {
-    display: none;
-  }
-
-  .peg::before {
-    display: none;
-  }
-
-  .now-line {
-    display: none;
-  }
-
-  .shop-alert {
-    margin-left: 0;
-    flex-basis: 100%;
-  }
-}
-
-.sketch-rail {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.375rem;
-  margin: 0;
-  padding: 1.25rem 0.625rem 0.75rem;
-  list-style: none;
-}
-
-.sketch-rail::before {
-  content: '';
-  position: absolute;
-  top: 0.625rem;
-  right: 0.375rem;
-  left: 0.375rem;
-  height: 2px;
-  background: var(--color-border-control);
-}
-
-.sketch-rail li {
-  position: relative;
-  display: grid;
-  align-content: start;
-  gap: 0.125rem;
-  min-height: 7rem;
   margin: 0 !important;
-  padding: 0.5rem 0.375rem;
-  border: 1px dashed var(--color-border-control);
-  border-radius: 0.25rem;
   font-size: 0.6875rem;
   line-height: 1.3;
+  text-align: center;
 }
 
-.sketch-rail b {
-  font-family: var(--vp-font-family-mono);
-  font-size: 0.8125rem;
+.sketch-shelf svg {
+  width: 100%;
+  height: 4.5rem;
+  border-bottom: 2px solid var(--color-border-control);
 }
 
-.sketch-rail small {
+.sketch-shelf path {
+  fill: none;
+  stroke: var(--color-text-muted);
+  stroke-width: 2;
+  stroke-dasharray: 4 3;
+}
+
+.sketch-shelf .clay--raw path { fill: color-mix(in srgb, var(--color-text-muted) 35%, transparent); }
+.sketch-shelf .clay--bisque path { fill: color-mix(in srgb, var(--color-text-muted) 15%, transparent); }
+.sketch-shelf .clay--glazed path,
+.sketch-shelf .clay--kiln path { fill: color-mix(in srgb, var(--color-text) 55%, transparent); }
+
+.sketch-shelf span {
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.sketch-shelf small {
   color: var(--color-text-muted);
 }
 
-.sketch-rail i {
-  justify-self: start;
-  margin-top: 0.25rem;
-  padding: 0 0.25rem;
-  border: 1px solid var(--color-text);
-  border-radius: 0.1875rem;
-  font-style: normal;
-  font-size: 0.625rem;
-}
-
-.sketch-rail .is-risk {
-  border-style: solid;
-  border-color: var(--color-warning);
-  transform: rotate(-2deg);
-}
-
-.sketch-rail .is-risk b,
-.sketch-rail .is-risk small {
+.sketch-shelf .is-due small {
   color: var(--color-warning);
 }
 
-.sketch-now {
-  position: absolute;
-  top: -0.875rem;
-  bottom: -0.5rem;
-  left: -0.25rem;
-  width: 1px;
-  background: var(--color-warning);
+.sketch-kiln {
+  display: grid;
+  gap: 0.375rem;
+  margin: 0;
+  padding: 0.75rem;
+  list-style: none;
+}
+
+.sketch-kiln li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin: 0 !important;
+  padding: 0.5rem 0.625rem;
+  border: 1px dashed var(--color-border-control);
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+}
+
+.sketch-kiln b {
+  flex-basis: 100%;
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.6875rem;
+  font-weight: 600;
+}
+
+.sketch-kiln span {
+  padding: 0 0.375rem;
+  border: 1px solid var(--color-border-control);
+  border-radius: 999px;
+}
+
+.sketch-kiln small {
+  color: var(--color-text-muted);
+}
+
+.sketch-kiln .is-out {
+  opacity: 0.7;
+}
+
+/* The built page: the studio's own light plaster palette in both themes, like a real screenshot. */
+.studio {
+  --plaster: #f4efe7;
+  --ink: #2b2620;
+  --ink-soft: #6b6258;
+  --raw: #a29b91;
+  --bisque: #ead0b8;
+  --glaze: #7fae9c;
+  --kiln: #c9b8a6;
+  --due: #a2461f;
+  padding: 1.25rem 1.25rem 1.5rem;
+  border-radius: 0.75rem;
+  background: var(--plaster);
+  color: var(--ink);
+}
+
+.studio-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.studio-head strong {
+  font-size: 1.125rem;
+}
+
+.studio-kiln {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+}
+
+.studio-kiln i {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #d9792b;
+  box-shadow: 0 0 0 3px rgb(217 121 43 / 0.25);
+}
+
+.pots {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pot {
+  display: grid;
+  align-content: start;
+  gap: 0.25rem;
+  margin: 0 !important;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+
+.pot-art {
+  width: 100%;
+  height: 6.5rem;
+}
+
+.pot-art path {
+  stroke: var(--ink);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.pot-handle {
+  fill: none;
+}
+
+.clay--raw .pot-art path:first-child { fill: var(--raw); }
+.clay--bisque .pot-art path:first-child { fill: var(--bisque); }
+.clay--glazed .pot-art path:first-child { fill: var(--glaze); }
+.clay--kiln .pot-art path:first-child { fill: var(--kiln); stroke-dasharray: 3 3; }
+
+.pot-shine {
+  fill: none;
+  stroke: rgb(255 255 255 / 0.7) !important;
+  stroke-width: 3 !important;
+  stroke-linecap: round;
+}
+
+.pot-ledge {
+  height: 0.375rem;
+  margin: -0.125rem -0.5rem 0.5rem;
+  border-radius: 2px;
+  background: #cdbfae;
+}
+
+.pot-name {
+  font-size: 0.9375rem;
+}
+
+.pot-state {
+  font-weight: 600;
+}
+
+.pot-note {
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.is-due .pot-state,
+.is-due .pot-note {
+  color: var(--due);
+}
+
+.pot-track {
+  display: flex;
+  gap: 3px;
+  margin-top: 0.375rem;
+}
+
+.pot-track span {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+  background: rgb(43 38 32 / 0.15);
+}
+
+.pot-track .is-on {
+  background: var(--ink);
+}
+
+.pot-step {
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+}
+
+.pot-btn {
+  justify-self: start;
+  margin-top: 0.375rem;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.375rem;
+  background: var(--ink);
+  color: var(--plaster);
+  font-weight: 600;
+  font-size: 0.8125rem;
+  white-space: nowrap;
+}
+
+.clay--glazed .pot-btn {
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+}
+
+@media (max-width: 40rem) {
+  .pots,
+  .sketch-shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 </style>
