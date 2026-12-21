@@ -127,10 +127,12 @@ Variety comes from the brief and the references, not from avoiding a list. If tw
 1. Read the five options together and find the one idea in the subject that makes them belong to each other. A law firm dealt "words only", "a serif" and "a centred axis" can open on the sentence the client was told.
 2. Choose values from the subject and the references. The hand never names a colour, a font or a size.
 3. Check the hand against the task. Readability, honest content, the primary action in reach and the brand win over any axis: redeal it, two at most, and note why.
-4. Don't translate an option back into your usual page. "A dense list" means the list is the first screen, not a list under a hero.
+4. Don't translate an option back into your usual page. "A dense list" means the list is the first screen, not a list under a hero. Only "an object or diagram" asks for an explanatory drawing; the other openings don't need one.
 5. If you have no photograph for a photographic hand, use a labelled image area at its real size and crop, or redeal the treatment. Don't fake a photo with vector shapes.
 
 Not every page needs an interactive explainer as its signature. A sentence, a crop, a table or a form can be the thing people remember.
+
+What the test showed (December 2026, six briefs, one build each, three blind jurors per round, first screens only): average likeness between pairs fell from 6.2 to 3.8 out of 10 with the hand. Every page still used a coloured ground and a literal object from the subject, so watch for those two.
 
 ## Surface defaults to beat
 

@@ -41,7 +41,7 @@ Build mockups as temporary preview files, inline wireframes or rendered pages. D
 
 Each mockup shows the first screen people see, the main action and the phone layout. For an interaction, also show what happens on success or failure. Label sample data as sample data. For visual identity work, show type, images and colour together on a real screen. [Worked mockups](references/exploration.md) has examples.
 
-**Deal a starting point.** The same agent with the same rules reaches the same page: in a test, six unrelated briefs all came back as a flat colour ground, a heavy sans headline and an explanatory drawing. So for an open direction, draw where to start instead of choosing it:
+**Deal a starting point.** The same agent with the same rules reaches the same page: in a [test](references/direction.md#working-from-a-dealt-hand), six unrelated briefs all came back as a flat colour ground, a heavy sans headline and an explanatory drawing. So for an open direction, draw where to start instead of choosing it:
 
 ```sh
 node scripts/deal.mjs --seed "<project or sector> <date>"

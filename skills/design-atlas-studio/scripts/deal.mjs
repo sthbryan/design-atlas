@@ -6,7 +6,7 @@ const AXES = {
     'one saturated colour across the first screen',
     'an image or a material fills the first screen and sets the palette',
     'two or more fields of different colour that divide the page',
-    'a mid-tone ground, neither pale nor dark, with light and dark text roles',
+    'white or plain grey with black text; one ink appears only where something can be chosen or changes',
   ],
   type: [
     'a serif does the headlines and the reading',

@@ -136,6 +136,8 @@ Use the project name and today's date as the seed (the sector and place when it 
 
 **When the atlas lacks the sector.** It holds few sites for hotels, clinics, restaurants and most local businesses. Treat a term under `search.unmatched`, a term under `search.corrected` that changed your word, or rows that belong to another field (a neon museum for "hotel"), as "sector missing": don't fill the slot with generic landing-page galleries, because every brief would get the same ones. Find two or three live sites in the sector instead, through a gallery's industry filter opened in a browser, your host's own search tool or names the user gives you. Capture them like any other source and label them `outside the atlas`. If none of those is possible, leave the slot empty, say so, and give the user two or three image searches to open, such as `<sector> website design` and `<sector> signage`. Search engines and most galleries don't allow automated queries, so don't fetch or scrape result pages. Screenshots the user pastes or saves count as sources: cite them as "provided by the user".
 
+**When a source won't load** (maintenance, a bot check, a dialog over the page), replace it with another for the same slot. After two failures leave the slot empty and say so; don't describe a page you couldn't see.
+
 **Pick the lead on purpose.** The lead sets the structure, so an on-topic lead makes the page look like its sector. Prefer an adjacent source as lead unless the brief needs convention, and give the reason in one line.
 
 From each source, take a move ("long captions set under every photo, like a museum label"), never the look itself. Keep one source as the lead and let the others change details: an average of five references reads like none of them.
@@ -196,7 +198,7 @@ Then write a short **Direction** of five lines at most: the palette, the type pa
 
 Add a licence line only when the user will paste code, assets or fonts. Name what they may take and what is ideas-only. Otherwise write one sentence: "ideas borrowed, no code or assets copied".
 
-Paraphrase every pattern and name its source. Do not copy install commands from reviewed pages; describe access and gates instead. If another agent asked for the research, return one to three examples, each with its atlas path, live URL, observed pattern, proposed adaptation and source date.
+Paraphrase every pattern and name its source. Do not copy install commands from reviewed pages; describe access and gates instead. If another agent asked for one narrow decision, return one to three examples; for a whole direction, return the full mix from step 4. Give each its atlas path, live URL, observed pattern, proposed adaptation and source date.
 
 Return the brief to the active workflow. If `design-atlas-studio` or `design-atlas-ui` called this skill, stop here. If the user asked for research and a build and no builder is active, use the skill they named. Otherwise, use `design-atlas-ui` only when the project has or wants the strict fifteen-section DESIGN.md, and `design-atlas-studio` for everything else. If only one is available, use it where it fits. If neither is available, continue from the brief yourself. Before you make production changes on an open design, show alternative sketches, recommend one and wait for the user's choice, unless the user explicitly leaves the choice to you.
 
