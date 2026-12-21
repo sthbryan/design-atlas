@@ -22,6 +22,8 @@ Defaults:
 
 ## What is in the atlas
 
+Keep the bundled data files out of context. `references/catalog.json`, `references/search-index.json` and `references/styles-index.json` are lookup tables of hundreds of kilobytes; never open them whole. Query them with `scripts/query.mjs` or the filtered `jq` commands in `references/query-recipes.md`, so only matching rows reach the conversation.
+
 - **Index**: `sites.json`, `llms.txt` or the bundled `references/catalog.json`, one record per reviewed site.
 - **Hub**: `topics/<slug>.md`, a curated entry point with "Start here", "Patterns worth reusing" and "Pitfalls".
 - **Site page**: `sites/<slug>.md`, one reviewed reference with frontmatter and seven fixed sections.
@@ -108,7 +110,13 @@ The output lists the brands that have an exported style and the URL of each sour
 
 ### 3. Read the hubs
 
-Open the chosen hubs and read "Start here", "Patterns worth reusing" and "Pitfalls". Skip "All sources", because it repeats the index. If a hub has fewer than three matching sites, tell the user it is thin and widen to one adjacent hub, with the reason. Do not add unrelated sites to fill the list.
+Read only "Start here", "Patterns worth reusing" and "Pitfalls" from the chosen hubs. Skip "All sources", because it repeats the index and grows with every new site; the largest hub is already over 100 KB. Extract the useful sections without loading the whole file:
+
+```sh
+awk '/^## (Start here|Patterns worth reusing|Pitfalls)$/{f=1;print;next} /^## /{f=0} f' "$SKILL_DIR/topics/<hub>.md"
+```
+
+If a hub has fewer than three matching sites, tell the user it is thin and widen to one adjacent hub, with the reason. Do not add unrelated sites to fill the list.
 
 ### 4. Shortlist and read
 

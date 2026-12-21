@@ -9,6 +9,7 @@ Commands for filtering the atlas without `scripts/query.mjs`, and for reading pa
 - [grep over llms.txt](#grep-over-llmstxt)
 - [grep over the catalog](#grep-over-the-catalog)
 - [Reading a page](#reading-a-page)
+- [Reading a hub without its All sources](#reading-a-hub-without-its-all-sources)
 - [Script flags](#script-flags)
 - [Ranked search](#ranked-search)
 
@@ -104,6 +105,16 @@ Check for limits on automated access before an agent touches the live site:
 ```sh
 grep -n -i -E 'scrap|crawl|bulk|automated|redistribut|mirror' sites/animated-icons.md
 ```
+
+## Reading a hub without its All sources
+
+Hub files grow with every reviewed site. `All sources` is the long generated list and repeats the index, so leave it out of context. Print only the curated sections:
+
+```sh
+awk '/^## (Start here|Patterns worth reusing|Pitfalls)$/{f=1;print;next} /^## /{f=0} f' topics/inspiration.md
+```
+
+Use the same command with `references/hub-map.md` swapped for a hub path, or list hubs and counts with `node scripts/query.mjs --topics`.
 
 ## Script flags
 
