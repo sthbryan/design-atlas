@@ -23,7 +23,7 @@ related: [tally]
 
 A form platform, and the first thing a visitor meets is not a form: it is a banner offering to connect Claude, ChatGPT or any MCP-ready assistant to the account. Typeform MCP appears in the platform navigation marked New, beside Typeform AI (described as an AI know-pilot, a pun that tells you where the marketing effort is), Growth Flow for automated workflows and Research Flow for AI-moderated studies.
 
-What is still visible from the original product is the compositional idea that made the brand: one question at a time, a lot of empty space, a large question and a single input. Their own site keeps that register — generous vertical rhythm, big type, one idea per screen — even when the subject is enterprise automation.
+What is still visible from the original product is the compositional idea that made the brand: one question at a time, a lot of empty space, a large question and a single input. Their own site keeps that register, with generous vertical rhythm, big type and one idea per screen, even when the subject is enterprise automation.
 
 ## When to open it
 
@@ -33,7 +33,7 @@ Open it when you are designing a multi-step form or onboarding flow and want the
 
 - **One question per step**, the pattern most multi-step flows still copy badly, with the spacing and type sizes that make it work.
 - **A persistent announcement bar for the MCP integration**, which treats an agent channel as a headline feature.
-- **Product names that describe a workflow** — research, growth — rather than a feature list.
+- **Product names that describe a workflow**, such as research and growth, rather than a feature list.
 - **A navigation that separates platform, AI and integrations**, so the AI story does not swallow the product.
 
 ## Using it with agents
@@ -51,7 +51,7 @@ The strongest agent story in this batch after the design systems: Typeform publi
 
 - Put an agent integration in the top banner when it is genuinely new.
 - Keep the visual register of the product you are known for, even when selling automation.
-- Name products after the job — research, growth — instead of the technology.
+- Name products after the job (research, growth) instead of the technology.
 - One idea per screen, with space around it; the pattern survives being copied.
 
 ## Related
