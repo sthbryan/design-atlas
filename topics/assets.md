@@ -42,6 +42,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Bootstrap Icons](../sites/bootstrap-icons.md) — Bootstrap's official MIT set of 2,078 icons on a 16px grid, delivered as SVG, sprite, icon font, npm, Composer and Figma.
 - [Boxicons](../sites/boxicons.md) — Rounded UI icons with a free core, paid Pro packs and weights, framework packages, a CLI and a SKILL.md for coding agents.
 - [brandmd](../sites/brandmd.md) — Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
+- [BrowserFrame](../sites/browserframe.md) — Free web tool that wraps screenshots in browser window frames with padding, shadows, themes and backgrounds.
 - [Circle Loaders](../sites/circle-loaders.md) — 24 standalone animated SVG loading spinners.
 - [Cleveland Museum of Art Open Access](../sites/cleveland-open-access.md) — Open Access programme of the Cleveland Museum of Art with CC0 images of public-domain works and metadata for the whole collection.
 - [Collletttivo](../sites/collletttivo.md) — Independent open-source type foundry with 16 OFL typefaces, specimens and downloads, free for personal and commercial work.
@@ -60,6 +61,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Designeer](../sites/designeer.md) — Curated directory of tools, components, galleries and assets for design engineers; a directory of directories.
 - [DesignEng](../sites/designeng-tools.md) — About 200 design-engineering links by category (component kits, icons, tools, agent skills, inspiration, people) with pricing filters and saves.
 - [Devault ASCII](../sites/devault-ascii.md) — Browser generator that redraws an image or video as ASCII, braille, halftone dots or dither, with CRT-style finishing controls and a hold-to-compare toggle.
+- [Device Shots](../sites/device-shots.md) — Free browser-based editor that frames screenshots in device and browser mockups with layers and templates.
 - [Devicon](../sites/devicon.md) — MIT set of language and dev-tool logos as SVG and a font, made for tech-stack rows.
 - [Directory of Illustration](../sites/directory-of-illustration.md) — Long-running showcase of professional illustration portfolios, with artist directories, ads and resources from Workbook Creative.
 - [Diseño Nacional](../sites/diseno-nacional.md) — Free graphic design archive of Chile with about 5,000 images from 1840 to 2000 across posters, editorial, advertising, brands and illustration.
@@ -77,6 +79,8 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Fffuel](../sites/fffuel.md) — About 65 free SVG generators for grainy gradients, blobs, noise and patterns, plus simple palette tools.
 - [Filmagic](../sites/filmagic.md) — Paste a product URL and get a launch video, with free media tools for compressing, converting and resizing.
 - [Flowbase](../sites/flowbase.md) — Subscription library of 3,500+ Webflow, Figma and Framer sections, wireframes, icons and illustrations; use tied to the plan.
+- [Font Library](../sites/font-library.md) — Community font catalogue with 1,420 fonts at review, licence filters, specimen pages and an Atom feed.
+- [Font Squirrel](../sites/font-squirrel.md) — Hand-picked library of free commercial-use fonts with a webfont generator and a font identifier.
 - [FontFridge](../sites/fontfridge.md) — Google Fonts browser that filters by what type does — OpenType features, variable axes, writing systems, colour — with JSON catalogs for agents.
 - [Fontshare](../sites/fontshare.md) — 100 free families from Indian Type Foundry with a CSS/JSON API; 64 are proprietary with strict no-modify terms.
 - [Fontsource](../sites/fontsource.md) — 2,100 open fonts packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.
@@ -102,6 +106,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [HorizonX](../sites/horizonx.md) — Premium UI kits, textures, shaders and mockups for vibe coders, with React and Tailwind code, Figma and MCP.
 - [HTTP Cats](../sites/http-cats.md) — An image per HTTP status code plus JSON with MDN's description; MIT code, photographs with no separate licence.
 - [Hugeicons](../sites/hugeicons.md) — 60k+ icons in 10 styles; MIT free tier, paid per-seat Pro, official MCP and agent skill.
+- [Humaaans](../sites/humaaans.md) — CC0 mix-and-match library of vector people by Pablo Stanley, with editable hairdos, tops, pants and poses.
 - [Icon Foundry](../sites/icon-foundry.md) — Free search across about 49k icons from open sets plus logos; check each source's licence.
 - [Icônes](../sites/icones.md) — Instant offline-search icon explorer over Iconify's sets, with an icon-font packer, SVG download and copy-ready usage snippets.
 - [Iconify](../sites/iconify.md) — One naming scheme, API and toolchain over 200+ open icon sets and about 300k+ icons.
@@ -122,6 +127,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [isthereanytool](../sites/isthereanytool.md) — About 1,700 design, craft and AI tools in 19 categories, each with pricing, a why-notable note and a confidence rating; full catalogue in llms-full.txt.
 - [Itmeo](../sites/itmeo.md) — 180 free UI sounds packed as 105 clicks, 25 actions, 25 completes and 25 cancels in WAV, free for commercial use.
 - [Jitter](../sites/jitter.md) — Browser motion design editor with animation presets, Lottie and video export, and AI features for variations and bulk edits.
+- [Kaboompics](../sites/kaboompics.md) — Free stock photo library by one photographer, organised in photoshoots, with standard and editorial-only licences.
 - [Kenney](../sites/kenney.md) — Free CC0 game assets: thousands of 2D, 3D, UI, audio and texture packs, including interface sounds.
 - [Kitbitz](../sites/kitbitz.md) — 2,000+ hand-drawn illustrations with an artisanal, non-digital feel, free with no login required.
 - [Ladybug](../sites/theladybug.md) — Make wild visual effects in the browser, from ASCII and dither to halftone, with no plugins and no AI.
@@ -145,6 +151,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Meshy](../sites/meshgradient.md) — Free mesh gradient generator with four-colour palettes, presets and PNG export at custom resolution.
 - [MetalForge](../sites/metalforge.md) — Gallery and live editor for shader animations, with SwiftUI, React Native and web outputs and an MCP beta.
 - [Mixkit Sound Effects](../sites/mixkit-sound-effects.md) — Free .wav and .mp3 sound effects with no sign-up and no attribution, under Envato's Mixkit Free License.
+- [Mockup World](../sites/mockup-world.md) — Directory of more than 4,600 free PSD mockups for devices, packaging, print and apparel, updated weekly.
 - [monogram](../sites/monogram.md) — CC0 monospace bitmap font five pixels wide, shipped as TTF, bitmap PNG and JSON, and a PICO-8 font, with an extended family.
 - [Montagu Slab](../sites/montagu-slab.md) — Variable slab serif with a live tester that exposes weight, optical size, spacing and leading across several scripts.
 - [Motificons](../sites/motificons.md) — Search 337,122 open-source icons from 239 sets and restyle them into one consistent look, with an MCP server.
@@ -159,17 +166,20 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Oldschool PC Font Pack](../sites/oldschool-pc-fonts.md) — The classic PC bitmap and text-mode typefaces, packaged as modern font files with a font index, readme and showcase.
 - [One Design](../sites/one-design.md) — Browser studio for bento grids, App Store screenshots, device frames, backdrops and social sizes, with an MCP server.
 - [OnePromptDesign](../sites/onepromptdesign.md) — Dark editorial prompt gallery with image examples, searchable categories and editable color palettes for visual exploration.
+- [Open Doodles](../sites/open-doodles.md) — CC0 set of hand-drawn doodle illustrations by Pablo Stanley, free as SVG, PNG and GIF with Blush support.
 - [Open Foundry](../sites/open-foundry.md) — A long-running curated catalogue of open source typefaces, with a specimen per face and the licence stated on the font page.
 - [Open Peeps](../sites/open-peeps.md) — CC0 hand-drawn illustration library of mix-and-match people by Pablo Stanley, with SVG, PNG and GIF downloads.
 - [OpenMoji](../sites/openmoji.md) — Open source emoji family with colour and outline styles, a consistent grid, guidelines and CC BY-SA 4.0 artwork on GitHub.
 - [OpenShaderLibrary](../sites/openshader-library.md) — 117 shader effects written once and exported for React, React Native and SwiftUI, so web and native apps share the same visuals.
 - [Opensource UI](../sites/opensource-ui.md) — MIT React and Tailwind catalogue of about 190 copy-paste pieces, including device mockups and widgets, with llms.txt and an agent skill.
+- [Openverse](../sites/openverse.md) — Search engine for more than 800 million openly licensed images, photos and audio from Creative Commons sources.
 - [Outclass](../sites/outclass.md) — AI app designer that turns prompts, screenshots or recordings into mobile screens, editable Figma layers and MCP output.
 - [Pacdora](../sites/pacdora.md) — Packaging mockup and dieline template platform with AI packaging design, from boxes and bottles to pouches and cans.
 - [Painting Loaders](../sites/painterly.md) — Slow p5.brush loaders that paint Monet-style scenes; each copies out as one standalone HTML file.
 - [Paper Animation](../sites/paperanimation.md) — Browser tool that turns one image or word into paper-fold and newspaper-clipping motion clips, exported as MP4 or GIF with a green screen.
 - [PatternPad](../sites/patternpad.md) — Online editor for creating patterns for presentations, social media and branding, with random generation and export.
 - [Pattterns](../sites/pattterns.md) — Animated seamless background generator with 23 patterns, 160+ styles, cursor reactions, code exports and an MCP server on Pro.
+- [Pexels](../sites/pexels.md) — Free stock photos and videos under the Pexels licence, no attribution required, with a free API.
 - [Phosphor](../sites/phosphor.md) — MIT icon family of about 1,500 glyphs in six weights, from thin to duotone, with React, Vue, Flutter, Swift and web font packages.
 - [Piixpal](../sites/piixpal.md) — 300+ free MIT animated UI components and templates, from pixel characters that live on the page to WebGL hero sections.
 - [Playgrnd](../sites/playgrnd.md) — 52 free in-browser generative toys for backgrounds, patterns, posters and textures; no licence published.

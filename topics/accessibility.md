@@ -25,12 +25,15 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 - [Ark UI](../sites/ark-ui.md) — Headless library of 45+ accessible components for React, Solid, Vue and Svelte, built on state machines; MIT, with MCP and llms.txt.
 - [axe-core](../sites/axe-core.md) — +
 - [Bits UI](../sites/bits-ui.md) — Headless, unstyled, accessible components for Svelte 5, with per-component llms.txt docs and complete Markdown documentation.
+- [Chartability](../sites/chartability.md) — Heuristics and workbook for accessible data visualizations and data experiences, under CC BY-SA 3.0.
 - [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
 - [Edge DevTools Color Blindness Test](../sites/edge-color-blindness.md) — Microsoft Edge guide to simulating colour vision deficiencies in DevTools Rendering to check pages that rely on colour alone.
 - [Equinor Palette Generator](../sites/equinor-palette.md) — OKLCH theme builder from Equinor's design system with editable palettes, a semantic token matrix and APCA and WCAG contrast tables.
 - [Fragiola](../sites/fragiola.md) — Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
+- [Good Email Code](../sites/good-email-code.md) — Library of email code patterns and accessibility notes by Mark Robbins, with copyable HTML and CSS.
 - [GOV.UK Design System](../sites/gov-uk-design-system.md) — GOV.UK styles, components and patterns for government services, with accessibility guidance and research notes; free under OGL v3.0.
 - [Interfaces Institute](../sites/interfaces-institute.md) — Cross-referenced dictionary of 787 UI, interaction and accessibility terms tied to pattern pages, an RSS feed and CC BY 4.0 text.
+- [NHS Design System](../sites/nhs-design-system.md) — NHS styles, components and patterns for accessible health services, with code and research guidance under OGL v3.0.
 - [Nuxt UI](../sites/nuxt-ui.md) — Free Vue UI library of 125+ accessible components on Reka UI and Tailwind CSS, with MCP, agent skill and an llms.txt family.
 - [Open UX Lab](../sites/open-ux-lab.md) — Free interactive UX lessons where you pick the better interface and read why, with nine learning paths and open lesson sources.
 - [Pa11y](../sites/pa11y.md) — Open-source CLI and Node library for accessibility scans, with a CI runner and a choice of rule engines.
