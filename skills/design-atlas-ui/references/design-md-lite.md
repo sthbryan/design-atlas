@@ -21,12 +21,12 @@ version: alpha
 name: <project>
 description: <one line: surface, audience, and the look in a phrase>
 colors:
-  bg: "#F8F7F2"
-  surface: "#F1EFE7"
-  text: "#2A2618"
-  text-muted: "#625C4A"
-  accent: "#7E5E14"
-  border: "#DFDBCE"
+  bg: "<hex>"
+  surface: "<hex>"
+  text: "<hex>"
+  text-muted: "<hex>"
+  accent: "<hex>"
+  border: "<hex>"
 typography:
   display:
     fontFamily: "<display stack>"
@@ -56,8 +56,8 @@ Surface and job, the subject world the look borrows from, the signature element,
 ## 2. Colour
 | Token | Hex | OKLCH | Job |
 |---|---|---|---|
-| bg | #F8F7F2 | 0.976 0.007 97 | Page |
-| accent | #7E5E14 | 0.502 0.095 83 | Links, active state |
+| bg | <hex> | <L C H> | Page |
+| accent | <hex> | <L C H> | Links, active state |
 
 Contrast: body text on bg <ratio>:1, muted text <ratio>:1, accent on bg <ratio>:1.
 

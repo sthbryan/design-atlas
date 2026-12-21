@@ -81,7 +81,7 @@ Docs site for a developer tool: reference pages, guides, changelog. Next.js, no 
 Wildcard seed: `devtool-docs 2026-12-21`, drawn with `--topic galleries,inspiration --not-topic documentation --min-verdict useful`
 
 ## Direction
-- Palette: bone surface, ink text, one brass accent for links and current state.
+- Palette: white paper ground, graphite text, one cobalt accent for links and the current entry, taken from the catalogue labels.
 - Type: condensed display for h1 and pull quotes, system sans at 17/28 for body.
 - Spacing and shape: 8px base, generous vertical rhythm, 6px radius, 1px rules only.
 - Motion: 150ms fades on hover and on rail changes; nothing on page load.

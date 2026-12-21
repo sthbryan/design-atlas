@@ -46,8 +46,8 @@ Direction: one-line description of this product's look and its source.
 ## 2. Colour
 | Role | Token | Light | Dark | Use | Contrast pair |
 |---|---|---|---|---|---|
-| ground | --color-ground | #f7f5f2 | #161513 | Page background | with text 13.2:1 / 12.8:1 |
-| text | --color-text | #1c1b19 | #f4f1ec | Body and headings | with ground, surface |
+| ground | --color-ground | <hex> | <hex> | Page background | with text <ratio from colour.mjs> |
+| text | --color-text | <hex> | <hex> | Body and headings | with ground, surface |
 | ... | | | | | |
 
 ## 3. Typography
@@ -151,12 +151,12 @@ Direction: A hospital shift board built from the paper roster grid and whiteboar
 ## 2. Colour
 | Role | Token | Light | Dark | Use | Pair |
 |---|---|---|---|---|---|
-| ground | --color-ground | #f4f2ec | #15171a | Page | text 14.1:1 / 13.9:1 |
-| surface | --color-surface | #fffdf8 | #1f2429 | Rows, panels | text 15.2:1 / 12.2:1 |
+| ground | --color-ground | #f4f2ec | #15171a | Page | text 14.0:1 / 15.8:1 |
+| surface | --color-surface | #fffdf8 | #1f2429 | Rows, panels | text 15.4:1 / 13.8:1 |
 | text | --color-text | #1e2428 | #edf1f4 | Body | ground, surface |
-| text-muted | --color-text-muted | #56616a | #a9b4bd | Metadata | surface 6.4:1 / 6.1:1 |
-| accent | --color-accent | #155e75 | #5ec5e3 | Primary action, selected shift | on-accent 6.9:1 / dark text #0b1a20 7.8:1 |
-| danger | --color-danger | #a12a1f | #ff8a7a | Conflict and missing cover | with surface 6.4:1 / 7.2:1, always with icon and label |
+| text-muted | --color-text-muted | #56616a | #a9b4bd | Metadata | surface 6.2:1 / 7.4:1 |
+| accent | --color-accent | #155e75 | #5ec5e3 | Primary action, selected shift | on-accent #ffffff 7.3:1 / dark text #0b1a20 8.9:1 |
+| danger | --color-danger | #a12a1f | #ff8a7a | Conflict and missing cover | with surface 7.2:1 / 6.8:1, always with icon and label |
 
 ## 3. Typography
 | Role | Size / line-height | Weight | Tracking | Use |
