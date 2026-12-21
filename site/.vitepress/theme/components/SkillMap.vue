@@ -45,18 +45,31 @@ const skills = [
     gives: 'A score from 0 to 100, what gave it away and the few changes that would help most.',
     ask: 'How generic does our landing page look?',
   },
+  {
+    id: 'voice',
+    name: 'Design Atlas Voice',
+    slug: 'design-atlas-voice',
+    version: '3.6.0',
+    short: 'Voice',
+    role: 'Say it plainly',
+    when: 'Your copy sounds like an ad, a template or a chatbot, or you need the words for a button or an error.',
+    gives: 'Copy in plain words that keeps every fact, and a score when you want one.',
+    ask: 'Rewrite our launch email so it doesn’t sound like AI.',
+  },
 ];
 
 const steps = [
-  ['Find examples', { atlas: 2, studio: 1, ui: 0, slop: 0 }],
-  ['Work out who the screen is for', { atlas: 0, studio: 2, ui: 1, slop: 0 }],
-  ['Sketch versions, wait for your pick', { atlas: 0, studio: 2, ui: 1, slop: 0 }],
-  ['Choose readable colours', { atlas: 0, studio: 2, ui: 1, slop: 0 }],
-  ['Write or check DESIGN.md', { atlas: 0, studio: 1, ui: 2, slop: 0 }],
-  ['Build with your project’s styles', { atlas: 0, studio: 2, ui: 2, slop: 0 }],
-  ['Test on phone, desktop and keyboard', { atlas: 0, studio: 2, ui: 2, slop: 0 }],
-  ['Review a finished screen', { atlas: 0, studio: 2, ui: 2, slop: 1 }],
-  ['Score how generic it looks', { atlas: 0, studio: 1, ui: 0, slop: 2 }],
+  ['Find examples', { atlas: 2, studio: 1, ui: 0, slop: 0, voice: 0 }],
+  ['Work out who the screen is for', { atlas: 0, studio: 2, ui: 1, slop: 0, voice: 1 }],
+  ['Sketch versions, wait for your pick', { atlas: 0, studio: 2, ui: 1, slop: 0, voice: 0 }],
+  ['Choose readable colours', { atlas: 0, studio: 2, ui: 1, slop: 0, voice: 0 }],
+  ['Write or check DESIGN.md', { atlas: 0, studio: 1, ui: 2, slop: 0, voice: 0 }],
+  ['Write the words on the page', { atlas: 0, studio: 1, ui: 0, slop: 0, voice: 2 }],
+  ['Build with your project’s styles', { atlas: 0, studio: 2, ui: 2, slop: 0, voice: 0 }],
+  ['Test on phone, desktop and keyboard', { atlas: 0, studio: 2, ui: 2, slop: 0, voice: 0 }],
+  ['Review a finished screen', { atlas: 0, studio: 2, ui: 2, slop: 1, voice: 1 }],
+  ['Score how generic it looks', { atlas: 0, studio: 1, ui: 0, slop: 2, voice: 0 }],
+  ['Score how AI the copy sounds', { atlas: 0, studio: 0, ui: 0, slop: 1, voice: 2 }],
 ];
 
 const source = (slug) => `https://github.com/sthbryan/design-atlas/blob/main/skills/${slug}/SKILL.md`;
@@ -182,6 +195,7 @@ const label = ['Not covered', 'Helps', 'Leads'];
 }
 
 .skill-map-scroll {
+  position: relative;
   max-width: 100%;
   overflow-x: auto;
 }

@@ -7,6 +7,7 @@ const tabs = [
   { id: 'research', label: 'Research', scene: 'A team wants a better 404 page than the default “Not found”.' },
   { id: 'ui', label: 'UI', scene: 'A project that keeps its design in DESIGN.md needs a dark theme.' },
   { id: 'slop', label: 'Slop', scene: 'A founder worries their new landing page looks like every other startup site.' },
+  { id: 'voice', label: 'Voice', scene: 'An invoicing app is about to send its launch email, and the draft reads like an ad.' },
 ];
 const active = ref('studio');
 const tablist = ref(null);
@@ -163,6 +164,19 @@ const tells = [
         </li>
       </ol>
 
+      <ol v-else-if="tab.id === 'voice'" class="chat">
+        <li class="msg msg--you">
+          <p class="who">You</p>
+          <p>Our launch email says “We’re thrilled to unveil a seamless, powerful new way to get paid!” Make it sound like a person wrote it.</p>
+        </li>
+        <li class="msg msg--skill">
+          <p class="who">Voice</p>
+          <p>The draft scored <strong>89 out of 100</strong>: three hype words, the team’s excitement instead of the change, and an exclamation. Here it is with only the facts you gave me:</p>
+          <p class="voice-quote">Subject: Get paid by card from your invoices<br>Your clients can now pay any invoice by card. The money reaches your account in 2 working days.</p>
+          <p>That scores 0. I kept the 2-day payout and added nothing new. If you have a customer who tried it early, I can add one line with their name.</p>
+        </li>
+      </ol>
+
       <ol v-else class="chat">
         <li class="msg msg--you">
           <p class="who">You</p>
@@ -199,6 +213,18 @@ const tells = [
   display: flex;
   gap: 0.25rem;
   border-bottom: 1px solid var(--color-border);
+}
+
+@media (max-width: 29.999rem) {
+  .tabs {
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .tabs button {
+    padding-inline: 0.625rem;
+  }
 }
 
 .tabs button {
@@ -533,5 +559,11 @@ const tells = [
   .msg {
     max-width: 92%;
   }
+}
+.voice-quote {
+  padding: 0.75rem 1rem;
+  border-left: 2px solid var(--color-border);
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.875rem;
 }
 </style>
