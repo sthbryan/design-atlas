@@ -1,6 +1,6 @@
 ---
 name: design-atlas-ui
-description: Builds or reviews UI from an Atlas brief, applies the project's Atlas DESIGN.md and validates its strict fifteen-section format. Use when the user brings an Atlas brief to build, or the project has or needs an Atlas DESIGN.md. Standalone design and critique go to design-atlas-studio, research to design-atlas-research, slop scoring to design-atlas-slop.
+description: Writes, applies and validates the strict fifteen-section Atlas DESIGN.md, and builds or reviews UI in projects that use it. Use when the project already has that format, or the user asks for it by name or for a validated design system record. Any other design, redesign, critique or brief goes to design-atlas-studio, research to design-atlas-research, slop scoring to design-atlas-slop.
 license: GPL-3.0-only
 compatibility: Node.js 20 or newer for the validator; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:
@@ -169,6 +169,6 @@ Search the changed files for each pattern, or run design-atlas-studio's `scripts
 
 ## Hand-off
 
-- `design-atlas-research` finds references and writes briefs. This skill builds and reviews from them.
+- `design-atlas-research` finds references and writes briefs. This skill builds from a brief only when the project uses the strict format; any other brief belongs to `design-atlas-studio`.
 - `design-atlas-voice` writes and checks copy, `design-atlas-slop` scores how generic a page looks, and `design-atlas-studio` handles standalone design and critique without an Atlas DESIGN.md.
 - Deeper accessibility, motion or typography skills may run alongside this one. In this project, the resolved values here still apply unless DESIGN.md changes them.

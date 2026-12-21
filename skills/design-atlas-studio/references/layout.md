@@ -12,7 +12,6 @@ Layout turns a direction into structure: spacing rhythm, alignment, surfaces and
 - [Responsive behaviour](#responsive-behaviour)
 - [Layout stability and performance](#layout-stability-and-performance)
 - [Common layouts](#common-layouts)
-- [Checklist](#checklist)
 
 ## Spacing
 
@@ -108,17 +107,3 @@ Rules:
 - **Settings:** grouped sections by task, a clear save model (autosave with confirmation or explicit save bar), labels and help text, one save pattern across the page. Destructive settings sit apart with clear impact and confirmation.
 - **Docs and reading:** content column at a readable measure, section navigation, on-page contents where helpful, copyable code blocks, prev/next links. Keep chrome quiet and search easy to reach.
 - **Checkout or signup:** persistent order summary or progress, minimal fields per step, clear error handling, trust cues near payment, visible total updating with selections, recoverable state on refresh where possible.
-
-## Checklist
-
-- One spacing scale, consistent sibling gaps, stronger space between groups.
-- Heading spacing and proximity correct; hierarchy readable in grayscale.
-- No nested cards unless the brief asks; cards used for real items, not every section.
-- Three or four radius roles, one border and shadow language, elevation declared once.
-- Z-index scale defined; sticky elements do not cover focused targets.
-- Layout tested at 320, 390, 768, 1280 and widest width; no page-level horizontal scroll at 320px unless a contained data region.
-- Images and media reserve space; long content wraps or truncates with access to full value.
-- Two side-by-side texts or controls do not collide at intermediate widths.
-- Full-height sections use `svh` (`dvh` for app shells); safe areas respected.
-- Keyboard order matches visual order; touch targets adequate.
-- 200% zoom reflows; fonts and images load without major layout shift.

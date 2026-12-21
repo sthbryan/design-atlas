@@ -32,8 +32,8 @@ const skills = [
     version: '4.2.0',
     short: 'UI',
     role: 'Stick to the plan',
-    when: 'You have an Atlas brief ready to build or a project DESIGN.md to follow.',
-    gives: 'Screens built to your brief or your project’s design rules.',
+    when: 'Your project keeps the strict fifteen-section Atlas DESIGN.md, or wants one.',
+    gives: 'A validated DESIGN.md and screens built to its rules.',
     ask: 'Add a dark theme without leaving DESIGN.md.',
   },
   {

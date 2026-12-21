@@ -11,6 +11,8 @@ metadata:
 
 Measure how much a page looks like defaults nobody chose, then hand back the few changes that would lower the score most. The skill runs in any host: it calls no model or service itself. The host decides who the jurors are.
 
+The scan was calibrated on public landing pages only. On a product screen (settings, a table, a form behind a login) system fonts and no social image are normal, so don't report a number: list the hits that matter for that screen, or use the jury alone with its purpose.
+
 Generic is not ugly. A plain checkout that follows convention on purpose is fine; a landing page that could carry any logo is not. Judge clusters of signals, never one move.
 
 ## 1. Set the target
@@ -78,7 +80,7 @@ Confirm each signal on the screenshot before reporting it. If the user disputes 
 
 ## 5. Fix, then measure again
 
-Fixing is a separate job. When the user wants it, hand the findings to the design skill in use (design-atlas-studio if installed), then run both layers again on the same URL and widths: `node scripts/slop.mjs <url> --out <dir2> --compare <dir>/scan.json` prints the score change and which signals were fixed, added or remain. Done when the report shows both scores and the signals that changed.
+Fixing is a separate job. When the user wants it, hand the findings to the design skill in use (design-atlas-studio if installed), then measure once more on the same URL and widths. Whoever does the fixing owns this second run, so when studio already ran it, report its numbers instead of repeating it. Run the scan, and the jury too if it ran the first time: `node scripts/slop.mjs <url> --out <dir2> --compare <dir>/scan.json` prints the score change and which signals were fixed, added or remain. Done when the report shows both scores and the signals that changed, whatever the second score is. The number informs the user; it is not a target to keep optimising.
 
 ## Keeping the catalogue current
 

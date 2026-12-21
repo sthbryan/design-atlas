@@ -17,7 +17,6 @@ Words are interface. They label actions, explain states, set expectations and ca
 - [Punctuation and mechanics](#punctuation-and-mechanics)
 - [Internationalisation and RTL](#internationalisation-and-rtl)
 - [Readability targets](#readability-targets)
-- [Checklist](#checklist)
 
 ## Voice and point of view
 
@@ -147,16 +146,3 @@ Rules:
 ## Readability targets
 
 Aim for roughly a seventh-grade reading level for general audiences and about tenth grade for professional tools. Keep a small voice chart in DESIGN.md: for a few core concepts, the words to use, the words to avoid and how much to say.
-
-## Checklist
-
-- Copy is final, specific and written where the screen is designed; no lorem ipsum or placeholder names ship.
-- Buttons and links name their outcome; labels name values; one term per concept.
-- Headings say what the screen is; no eyebrow repeating the heading.
-- Errors state what happened, why if relevant and what to do next; no blame, no raw codes alone.
-- Empty, no-results, no-access and error states are distinct and each offers a next step.
-- Success is confirmed where the result is visible; toasts are not redundant.
-- Numbers, dates, units and plurals use locale-aware formatting; tabular numerals for changing values.
-- No invented proof, metrics, testimonials, logos or badges; placeholders are labelled.
-- Sentence case, calm punctuation, no em dashes in UI unless the style guide uses them, no exclamation clutter.
-- Strings can expand for translation; no concatenation; logical CSS for RTL; `lang` and `dir` set.

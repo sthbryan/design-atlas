@@ -1,8 +1,9 @@
 [
   {"query": "this dashboard looks like every other shadcn app lol. can you give app/(dash)/overview some actual character without breaking the components", "should_trigger": false},
-  {"query": "apply our DESIGN.md to the new onboarding screens in app/onboarding/*, they were built before we had it and the colours are all hardcoded", "should_trigger": true},
+  {"query": "apply our Atlas DESIGN.md (the fifteen-section one) to the new onboarding screens in app/onboarding/*, they were built before we had it and the colours are all hardcoded", "should_trigger": true},
   {"query": "critique the hero on localhost:3000, be harsh, the PM thinks it's fine and I don't", "should_trigger": false},
-  {"query": "can you write a DESIGN.md from our tailwind.config.ts and globals.css so the other agents stop inventing colours", "should_trigger": true},
+  {"query": "write our DESIGN.md in the fifteen-section Atlas format from tailwind.config.ts and globals.css, and validate it", "should_trigger": true},
+  {"query": "can you write a DESIGN.md from our tailwind.config.ts and globals.css so the other agents stop inventing colours", "should_trigger": false},
   {"query": "need a landing page for my partner's ceramics studio in Porto, plain html/css, nothing fancy but it shouldnt look like a template", "should_trigger": false},
   {"query": "the dropdowns feel janky and the modal takes forever to open in src/components/ui, fix the motion pls", "should_trigger": false},
   {"query": "add dark mode to the settings pages, our tokens live in src/styles/tokens.css and marketing wants it to follow the OS", "should_trigger": false},
@@ -20,5 +21,5 @@
   {"query": "add eslint-plugin-jsx-a11y to CI and make the build fail on errors", "should_trigger": false},
   {"query": "rewrite the pricing page email campaign copy so it sounds less like a robot", "should_trigger": false},
   {"query": "redesign this settings page in a brutalist style; look at actual websites in the browser first, then adapt what works", "should_trigger": false},
-  {"query": "Build the order history screen from the attached Atlas brief and keep its type scale and spacing.", "should_trigger": true}
+  {"query": "Build the order history screen from the attached Atlas brief and keep its type scale and spacing.", "should_trigger": false}
 ]
