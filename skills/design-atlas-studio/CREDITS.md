@@ -85,6 +85,10 @@ Version 1.1.0 added worst-case data and layout-shift testing, a phone baseline, 
 | [renderlint](https://github.com/ngocanhnckh/renderlint/tree/c7c560c) | ngocanhnckh | MIT | Rendered-page probes for leaked values, iOS input zoom and dangling ARIA references; the failing-network cases (slow, 500, empty, double submit, back) |
 | [Stageshow](https://github.com/benjitaylor/skills/tree/299140f/stageshow) | Benji Taylor | MIT (skill text and scripts; brand marks and app icons excluded) | Considered; nothing adopted yet. Its blind frame review matches the existing reviewer brief |
 | [Craft](https://pro.beui.dev/skills) (beUI Pro) | beUI | Commercial, licence not stated; only the public product page was read | Ideas only: a guide per page block, sample data that adds up, money at currency precision |
+| [frontend-design-deslop](https://github.com/samber/cc-skills/tree/e5d716e) | Samuel Berthe | MIT | The strip test (a wireframe compared with the category default); a ban list breeds the next default |
+| [no-ai-design-slop](https://github.com/MengTo/Skills/tree/e822e1e) | Meng To | MIT | Slop as a choice made by reflex; any tell is legitimate when the brief earns it |
+| [tactile-design](https://github.com/kosta4a/tactile-design/tree/30495a2) | kosta4a | MIT | Considered; its behaviour rules were already covered, and its surfaces would be a house look |
+| [Baymard checkout research](https://baymard.com/blog/current-state-of-checkout-ux) | Baymard Institute | Research summary, concepts only | Delivery dates instead of speeds, cutoffs in the buyer's time zone, account creation after the order |
 | [GOV.UK Design System validation pattern](https://design-system.service.gov.uk/patterns/validation/) | Government Digital Service | OGL v3 (docs), MIT (code) | Error title prefix, `novalidate`, forgiving input formats |
 
 Foundations cited as concepts: Every Layout (Heydon Pickering, Andy Bell), Utopia fluid type, Material 3 shape and elevation, Apple Human Interface Guidelines, Baymard Institute form research, and Maxwell Barvian's fluid type and zoom analysis.

@@ -72,6 +72,8 @@ Question: what am I paying, and is it safe to continue?
 - The order summary is visible on every step, including on a phone (collapsed with the total showing, not hidden).
 - The total matches the sum of the lines, discounts, shipping and tax shown. Compute sample totals from the sample lines; never type a total by hand.
 - One column of fields, labels above the inputs, autocomplete attributes on every field, the right keyboard on mobile (`inputmode`, `type="email"`, `autocomplete="cc-number"`).
+- Show a delivery date ("Arrives Thu 14 May"), not a speed ("2 to 4 business days"), and an order cutoff in the buyer's time zone when one exists.
+- Let people buy as a guest; offer an account after the order is confirmed.
 - The pay button repeats the amount ("Pay €48.20"). It shows progress and can't be pressed twice.
 - Errors appear next to the field, say how to fix them, and keep everything the person already typed.
 
