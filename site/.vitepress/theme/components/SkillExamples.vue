@@ -1,6 +1,7 @@
 <script setup>
 // One shortened session per Design Atlas skill, drawn as a chat and switched with tabs.
 import { nextTick, onMounted, ref, watch } from 'vue';
+import { withBase } from 'vitepress';
 
 const tabs = [
   { id: 'studio', skill: 'design-atlas-studio', label: 'Studio', scene: 'A pottery studio gets the same message all week: is my piece out of the kiln yet?' },
@@ -36,31 +37,23 @@ function onKey(event, index) {
   document.getElementById(`skill-example-tab-${tabs[next].id}`)?.focus();
 }
 
-const stages = ['Drying', 'Bisque', 'Glaze', 'Ready'];
-const shapes = {
-  mug: 'M18 24h34v38a6 6 0 0 1-6 6H24a6 6 0 0 1-6-6z',
-  bowl: 'M8 36h64c0 18-14 30-32 30S8 54 8 36z',
-  vase: 'M34 10h12v9c0 7 14 13 14 30 0 12-8 19-20 19s-20-7-20-19c0-17 14-23 14-30z',
-  plate: 'M6 58h68l-7 8H13z',
-};
 const before = [
-  { piece: 'Mug', made: '2 Dec', status: 'In progress' },
-  { piece: 'Bowl', made: '4 Dec', status: 'In progress' },
   { piece: 'Vase', made: '6 Dec', status: 'In progress' },
+  { piece: 'Tea bowl', made: '2 Dec', status: 'In progress' },
+  { piece: 'White bowl', made: '4 Dec', status: 'In progress' },
   { piece: 'Plate', made: '10 Dec', status: 'In progress' },
 ];
-const pieces = [
-  { name: 'Bud vase', shape: 'vase', stage: 1, clay: 'bisque', state: 'Waiting for your glaze', note: 'Glaze it by Thu 18:00 to make Friday', action: 'Book a slot', due: true },
-  { name: 'Speckled mug', shape: 'mug', stage: 3, clay: 'glazed', state: 'Ready', note: 'On shelf C3 since Wed', action: 'Picked it up' },
-  { name: 'Wide bowl', shape: 'bowl', stage: 2, clay: 'kiln', state: 'In the glaze firing', note: 'Out Fri 10:00' },
-  { name: 'Side plate', shape: 'plate', stage: 0, clay: 'raw', state: 'Drying on the rack', note: 'Bisque firing Mon' },
+const others = [
+  { name: 'Tea bowl', photo: 'tea-bowl', note: 'Ready to collect from shelf C3' },
+  { name: 'White bowl', photo: 'bowl', note: 'In the kiln until Friday at 10:00' },
+  { name: 'Plate', photo: 'plate', note: 'Drying. First firing on Monday' },
 ];
+const photo = (name) => withBase(`/examples/${name}.webp`);
 const compare = ref('after');
 const studioChecks = [
-  'On a phone, a tablet and a desktop',
-  'In light and dark mode',
-  'With only a keyboard and a screen reader',
-  'When the kiln log is late: the date says “waiting on the kiln log” instead of guessing',
+  'Works on a phone, a tablet and a desktop, in light and dark',
+  'Works with only a keyboard and with a screen reader',
+  'When the kiln log is late, the date says “waiting on the kiln log” instead of guessing',
 ];
 const finds = [
   { name: '404 Gallery', href: '/sites/404-gallery', take: 'Ninety 404s grouped by industry. Each joke is about what that company sells.', date: '30 Oct 2026' },
@@ -122,32 +115,27 @@ const tells = [
           <ul class="steps">
             <li>Read the My pieces page, <code>DESIGN.md</code> and three weeks of member messages: 58 of 71 asked when a piece would be ready</li>
             <li>Read the kiln log: every piece goes through a bisque firing and a glaze firing, and each one ends at a known time</li>
-            <li>Wrote down the stock answer, a grid of photo cards with status badges, so neither sketch is it</li>
           </ul>
-          <p>Today the page says “In progress” for a mug cooling in the kiln and for a vase nobody has glazed yet. Members can't tell which wait is theirs.</p>
-          <p>Clay already shows its own progress: raw clay is grey, bisque is pale and chalky, glaze is coloured and shiny. The page can show each piece in the colour it is now, with the one date that matters next. Two sketches:</p>
+          <p>Today the page says “In progress” for a bowl cooling in the kiln and for a vase nobody has glazed yet. Members can't tell which wait is theirs. Two ways to fix that:</p>
           <div class="versions">
-            <div class="screen" role="img" aria-label="Sketch A: the member's four pieces standing on a shelf, each outlined in the shade of its clay stage, with the next date under it; the vase is marked as needing glaze by Thursday">
-              <p class="screen-title">A · Your shelf <span>member first</span></p>
-              <p class="screen-sub">4 pieces · 1 needs you</p>
-              <ol class="sketch-shelf">
-                <li v-for="p in pieces" :key="p.name" :class="[`clay--${p.clay}`, { 'is-due': p.due }]">
-                  <svg viewBox="0 0 80 72" aria-hidden="true"><path :d="shapes[p.shape]" /></svg>
-                  <span>{{ p.name.split(' ')[1] }}</span><small>{{ p.note.split(' to ')[0] }}</small>
-                </li>
-              </ol>
+            <div class="screen" role="img" aria-label="Sketch A: a large photo of the vase that needs glazing by Thursday, with the member's three other pieces in a row under it">
+              <p class="screen-title">A. Your shelf</p>
+              <div class="sketch-shelf">
+                <img :src="photo('vase')" alt="" width="900" height="1220" loading="lazy" />
+                <p><b>Needs you</b>Glaze by Thursday</p>
+                <img v-for="o in others" :key="o.photo" :src="photo(o.photo)" alt="" width="720" height="560" loading="lazy" />
+              </div>
             </div>
-            <div class="screen" role="img" aria-label="Sketch B: the studio's kiln schedule as three firings in a column, with the member's pieces listed under the firing they are in">
-              <p class="screen-title">B · Kiln schedule <span>studio first</span></p>
-              <p class="screen-sub">This week's firings</p>
+            <div class="screen" role="img" aria-label="Sketch B: the studio's kiln schedule, with the member's pieces listed under the firing they are in">
+              <p class="screen-title">B. Kiln schedule</p>
               <ol class="sketch-kiln">
-                <li><b>Glaze · Thu 18:00 → Fri 10:00</b><span>Bowl</span><small>kiln full</small></li>
-                <li><b>Bisque · Mon 09:00 → Tue 08:00</b><span>Plate</span></li>
-                <li class="is-out"><b>Not in a firing</b><span>Mug · on shelf C3</span><span>Vase · needs glaze</span></li>
+                <li><b>Thursday 18:00, glaze firing</b>White bowl</li>
+                <li><b>Monday 09:00, first firing</b>Plate</li>
+                <li><b>Not in a firing</b>Tea bowl, on shelf C3<br>Vase, needs glaze</li>
               </ol>
             </div>
           </div>
-          <p><strong>A</strong> answers the message members actually send: where is my mug. <strong>B</strong> is how the studio thinks, but a member has to find their own pieces inside it, and the vase that needs them sits at the bottom. I'd go with <strong>A</strong> and take B's firing times as its dates. Which one?</p>
+          <p><strong>A</strong> answers what members ask: where is my piece, and is it waiting for me? <strong>B</strong> is how the studio thinks, and the vase that needs them ends up last. I'd go with <strong>A</strong> and use B's firing times for its dates. Which one?</p>
         </li>
         <li class="msg msg--you msg--short"><p class="who">You</p><p>A.</p></li>
         <li class="msg msg--skill">
@@ -164,36 +152,26 @@ const tells = [
               <tbody><tr v-for="b in before" :key="b.piece"><td>{{ b.piece }}</td><td>{{ b.made }}</td><td><span class="flat">{{ b.status }}</span></td></tr></tbody>
             </table>
           </div>
-          <div v-else class="studio" role="img" aria-label="After: four pieces standing on a shelf, each drawn in the colour of its clay. The speckled mug is glazed green and ready on shelf C3. The wide bowl is in the glaze firing, out Friday 10:00. The bud vase comes first, larger and marked in cobalt: it is pale bisque and waiting for glaze by Thursday 18:00, with a Book a slot button. The side plate is grey raw clay, drying, bisque firing Monday.">
-            <div class="studio-head">
-              <strong>Your pieces</strong>
-              <span class="studio-kiln"><i aria-hidden="true" />Kiln: glaze firing, out Fri 10:00</span>
+          <div v-else class="studio" role="img" aria-label="After: a large photo of the vase with the words Your vase needs glazing, by Thursday at 18:00 to be ready on Friday, and a button to book a glazing slot. Below it, three photos: the tea bowl is ready on shelf C3, the white bowl is in the kiln until Friday at 10:00, and the plate is drying until Monday.">
+            <div class="studio-lead">
+              <img :src="photo('vase')" alt="" width="900" height="1220" loading="lazy" />
+              <div>
+                <strong>Your vase needs glazing</strong>
+                <p>Do it by Thursday at 18:00 and it goes in this week's firing. You can take it home on Friday.</p>
+                <span class="studio-button">Book a glazing slot</span>
+              </div>
             </div>
-            <ol class="pots">
-              <li v-for="p in pieces" :key="p.name" :class="['pot', `clay--${p.clay}`, { 'is-due': p.due }]">
-                <svg class="pot-art" viewBox="0 0 80 72" aria-hidden="true">
-                  <path :d="shapes[p.shape]" />
-                  <path v-if="p.shape === 'mug'" class="pot-handle" d="M52 32h5a9 9 0 0 1 0 18h-5" />
-                  <path v-if="p.clay === 'glazed'" class="pot-shine" d="M24 30v24" />
-                </svg>
-                <span class="pot-ledge" aria-hidden="true" />
-                <strong class="pot-name">{{ p.name }}</strong>
-                <span class="pot-state">{{ p.state }}</span>
-                <span class="pot-note">{{ p.note }}</span>
-                <span class="pot-track" aria-hidden="true"><span v-for="(st, n) in stages" :key="st" :class="{ 'is-on': n <= p.stage }" /></span>
-                <span class="pot-step">{{ stages[p.stage] }} · step {{ p.stage + 1 }} of 4</span>
-                <span v-if="p.action" class="pot-btn">{{ p.action }}</span>
+            <ul class="studio-others">
+              <li v-for="o in others" :key="o.photo">
+                <img :src="photo(o.photo)" alt="" width="720" height="560" loading="lazy" />
+                <strong>{{ o.name }}</strong><span>{{ o.note }}</span>
               </li>
-            </ol>
+            </ul>
           </div>
-          <p>Then I checked it:</p>
-          <ul class="steps">
-            <li><code>shot.mjs --widths 320,390,768,1280</code> in light and dark</li>
-            <li><code>check-ui.mjs</code> on the changed files: 0 findings</li>
-            <li><code>slop.mjs --local</code>: 8 out of 100</li>
-          </ul>
+          <p>I checked it before handing it over:</p>
           <ul class="checks"><li v-for="c in studioChecks" :key="c">{{ c }}</li></ul>
-          <p class="finding"><span class="severity">Fixed</span> The stage was only in the colour of the clay, which a colour-blind member can't read. Each piece now also names its stage and shows it as step 1 to 4.</p>
+          <p class="finding"><span class="severity">Fixed</span> On a phone, the photo pushed the button off the first screen. The photo is now shorter there, so the button shows without scrolling.</p>
+          <p class="photo-credit">Photos: <a href="https://clevelandart.org/art/2022.196">vase</a>, <a href="https://clevelandart.org/art/1942.132">tea bowl</a>, <a href="https://clevelandart.org/art/1918.457">white bowl</a> and <a href="https://clevelandart.org/art/1983.8">plate</a>, Cleveland Museum of Art, CC0</p>
         </li>
       </ol>
 
@@ -887,274 +865,180 @@ small {
 
 .sketch-shelf {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.5rem;
-  margin: 0;
-  padding: 0.75rem 0.75rem 0.875rem;
-  list-style: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  background: #26282b;
+  color: #f2f0ec;
 }
 
-.sketch-shelf li {
-  display: grid;
-  justify-items: center;
-  gap: 0.125rem;
-  margin: 0 !important;
-  font-size: 0.75rem;
-  line-height: 1.3;
-  text-align: center;
-}
-
-.sketch-shelf svg {
+.sketch-shelf img {
   width: 100%;
-  height: 4.5rem;
-  border-bottom: 2px solid var(--color-border-control);
+  height: 5rem;
+  object-fit: cover;
 }
 
-.sketch-shelf path {
-  fill: none;
-  stroke: var(--color-text-muted);
-  stroke-width: 2;
-  stroke-dasharray: 4 3;
+.sketch-shelf img:first-child {
+  height: 8.5rem;
+  object-position: 50% 80%;
 }
 
-.sketch-shelf .clay--raw path { fill: color-mix(in srgb, var(--color-text-muted) 35%, transparent); }
-.sketch-shelf .clay--bisque path { fill: color-mix(in srgb, var(--color-text-muted) 15%, transparent); }
-.sketch-shelf .clay--glazed path,
-.sketch-shelf .clay--kiln path { fill: color-mix(in srgb, var(--color-text) 55%, transparent); }
-
-.sketch-shelf span {
-  font-weight: 600;
-  text-transform: capitalize;
+.msg .sketch-shelf p {
+  grid-column: span 2;
+  align-self: center;
+  margin: 0;
+  padding: 0.75rem;
 }
 
-.sketch-shelf small {
-  color: var(--color-text-muted);
-}
-
-.sketch-shelf .is-due small {
-  color: var(--color-warning);
+.sketch-shelf b {
+  display: block;
+  font-size: 1.125rem;
 }
 
 .sketch-kiln {
-  display: grid;
-  gap: 0.375rem;
   margin: 0;
-  padding: 0.75rem;
+  padding: 0 0.75rem;
   list-style: none;
 }
 
 .sketch-kiln li {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 0.5rem;
-  margin: 0 !important;
-  padding: 0.5rem 0.625rem;
-  border: 1px dashed var(--color-border-control);
-  border-radius: 0.25rem;
-  font-size: 0.75rem;
+  margin: 0;
+  padding: 0.75rem 0;
+}
+
+.sketch-kiln li + li {
+  border-top: 1px solid var(--color-border);
 }
 
 .sketch-kiln b {
-  flex-basis: 100%;
-  font-family: var(--vp-font-family-mono);
-  font-size: 0.75rem;
+  display: block;
+}
+
+.msg--skill:has(.studio, .app) {
+  width: 100%;
+}
+
+/* The finished page is the pottery studio's own, so it has its own colours in both themes. */
+.studio {
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background: #26282b;
+  color: #f2f0ec;
+}
+
+.studio img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.studio-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.studio-lead img {
+  height: 26rem;
+  object-position: 50% 70%;
+}
+
+.studio-lead > div {
+  align-self: end;
+  padding: 2rem;
+}
+
+.studio-lead strong {
+  display: block;
+  max-width: 9ch;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.msg .studio-lead p {
+  max-width: 34ch;
+  margin: 1rem 0 1.5rem;
+}
+
+.studio-button {
+  display: inline-block;
+  padding: 0.75rem 1.125rem;
+  border-radius: 0.25rem;
+  background: #f2f0ec;
+  color: #26282b;
   font-weight: 600;
 }
 
-.sketch-kiln span {
-  padding: 0 0.375rem;
-  border: 1px solid var(--color-border-control);
-  border-radius: 999px;
-}
-
-.sketch-kiln small {
-  color: var(--color-text-muted);
-}
-
-.sketch-kiln .is-out {
-  opacity: 0.7;
-}
-
-/* The built page: the studio's own light plaster palette in both themes, like a real screenshot. */
-.studio {
-  --plaster: #eceeeb;
-  --ink: #1f2321;
-  --ink-soft: #565d59;
-  --raw: #a29b91;
-  --bisque: #ead0b8;
-  --glaze: #7fae9c;
-  --kiln: #c9b8a6;
-  --due: #24479a;
-  padding: 1.25rem 1.25rem 1.5rem;
-  border-radius: 0.75rem;
-  background: var(--plaster);
-  color: var(--ink);
-}
-
-.studio-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.25rem 1rem;
-  margin-bottom: 1rem;
-}
-
-.studio-head strong {
-  font-size: 1.125rem;
-}
-
-.studio-kiln {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.375rem;
-  color: var(--ink-soft);
-  font-size: 0.8125rem;
-}
-
-.studio-kiln i {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  background: #d9792b;
-  box-shadow: 0 0 0 3px rgb(217 121 43 / 0.25);
-}
-
-.pots {
+.studio-others {
   display: grid;
-  grid-template-columns: minmax(0, 1.7fr) repeat(3, minmax(0, 1fr));
-  gap: 1.5rem 1rem;
-  margin: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.25rem;
+  margin: 0.25rem 0 0;
   padding: 0;
   list-style: none;
 }
 
-.pot {
-  display: grid;
-  align-content: start;
-  gap: 0.25rem;
-  margin: 0 !important;
-  font-size: 0.8125rem;
-  line-height: 1.35;
+.studio-others li {
+  margin: 0;
+  padding-bottom: 1.25rem;
 }
 
-.pot-art {
-  width: 100%;
-  height: 6.5rem;
+.studio-others img {
+  height: 11rem;
+  margin-bottom: 0.75rem;
 }
 
-.pot-art path {
-  stroke: var(--ink);
-  stroke-width: 1.5;
-  stroke-linejoin: round;
+.studio-others :is(strong, span) {
+  display: block;
+  padding-inline: 1rem;
 }
 
-.pot-handle {
-  fill: none;
+.studio-others span {
+  color: #c4c2bd;
+  font-size: 0.875rem;
 }
 
-.clay--raw .pot-art path:first-child { fill: var(--raw); }
-.clay--bisque .pot-art path:first-child { fill: var(--bisque); }
-.clay--glazed .pot-art path:first-child { fill: var(--glaze); }
-.clay--kiln .pot-art path:first-child { fill: var(--kiln); stroke-dasharray: 3 3; }
-
-.pot-shine {
-  fill: none;
-  stroke: rgb(255 255 255 / 0.7) !important;
-  stroke-width: 3 !important;
-  stroke-linecap: round;
-}
-
-.pot-ledge {
-  height: 0.375rem;
-  margin: -0.125rem -0.5rem 0.5rem;
-  border-radius: 2px;
-  background: #c9ccc8;
-}
-
-.pot-name {
-  font-size: 0.9375rem;
-}
-
-.pot-state {
-  font-weight: 600;
-}
-
-.pot-note {
-  color: var(--ink-soft);
-  font-variant-numeric: tabular-nums;
-}
-
-.is-due .pot-state,
-.is-due .pot-note {
-  color: var(--due);
-}
-
-.pot.is-due {
-  padding: 0 1rem 1rem;
-  border-left: 3px solid var(--due);
-}
-
-.pot.is-due .pot-art {
-  height: 8.5rem;
-}
-
-.pot.is-due .pot-name {
-  font-size: 1.125rem;
-}
-
-.pot.is-due .pot-btn {
-  background: var(--due);
-}
-
-.pot-track {
-  display: flex;
-  gap: 3px;
-  margin-top: 0.375rem;
-}
-
-.pot-track span {
-  flex: 1;
-  height: 4px;
-  border-radius: 2px;
-  background: rgb(31 35 33 / 0.15);
-}
-
-.pot-track .is-on {
-  background: var(--ink);
-}
-
-.pot-step {
-  color: var(--ink-soft);
+.msg .photo-credit {
+  color: var(--color-text-muted);
   font-size: 0.75rem;
 }
 
-.pot-btn {
-  justify-self: start;
-  margin-top: 0.375rem;
-  padding: 0.375rem 0.75rem;
-  border-radius: 0.375rem;
-  background: var(--ink);
-  color: var(--plaster);
-  font-weight: 600;
-  font-size: 0.8125rem;
-  white-space: nowrap;
-}
-
-.clay--glazed .pot-btn {
-  border: 1px solid var(--ink);
-  background: transparent;
-  color: var(--ink);
-}
-
 @media (max-width: 40rem) {
-  .pots,
-  .sketch-shelf {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .studio-lead {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .pot.is-due {
-    grid-column: 1 / -1;
+  .studio-lead img {
+    height: 14rem;
+  }
+
+  .studio-lead > div {
+    padding: 1.25rem 1rem 1.5rem;
+  }
+
+  .studio-lead strong {
+    max-width: none;
+  }
+
+  .studio-others {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .studio-others li {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr);
+    align-content: center;
+    padding: 0;
+  }
+
+  .studio-others img {
+    grid-row: 1 / 3;
+    height: 5rem;
+    margin: 0;
+  }
+
+  .studio-others strong {
+    align-self: end;
   }
 }
 </style>

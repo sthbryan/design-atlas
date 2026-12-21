@@ -315,7 +315,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 
 ## Shapes
 
-- Papers, prints, spines and rows are square. `sm` 4px on badges, inline code and keys; `md` 6px on every control (search field, filters, buttons, lists that open from them) and on code blocks; `lg` 10px on the home paths and the example session window; `pill` 999px only on the marks of the skill table.
+- Papers, prints, spines and rows are square. `sm` 4px on badges, inline code and keys; `md` 6px on every control (search field, filters, buttons, lists that open from them) and on code blocks; `lg` 10px on the home paths and the example session window.
 
 ## Components
 
@@ -344,7 +344,10 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Home paths | `button-primary` and an outlined link, 48px | `button-primary-hover`; stretch on narrow screens |
 | Home plate | Full-bleed engraving drawn by `public/plate.js` with Atkinson dithering at device-pixel resolution; `side` or `band` layout; edges dissolve through the dither; caption like a wall label | Static under reduced motion; no pointer spotlight on touch |
 | Badge | `badge-ship`, `badge-conditional`, `badge-look-only`, `badge-broken`, glyph plus word | Static |
-| Example session | A window with a title bar on `surface`; your messages as `surface-raised` bubbles; steps as a ruled list in mono | Tabs per skill; Before and After toggle as a radio group |
+| Example session | A window with a title bar on `surface`; your messages as `surface-raised` bubbles; steps as a ruled list in mono. The Studio session shows CC0 photographs of real ceramics on the example's own dark ground | Tabs per skill; Before and After toggle as a radio group |
+| Skill steps | A ruled table of one job; the skill that leads each step sits on its own paper, helpers in `text-muted` | Skill names link to their band; stacks under 768px |
+| Recommended skills | Ruled rows: name in Besley, what it does, install command | Stacks under 768px |
+| Skill tabs | "Ours" and "By other people" above the title of both skill pages; a 2px mark under the current one | Hover, current |
 
 - Icons: Phosphor Regular, 16px, inline sprite.
 - Out of scope: sortable columns, a sticky table header, tooltips.

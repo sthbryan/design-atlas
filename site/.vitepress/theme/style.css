@@ -2113,3 +2113,180 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
     font-size: var(--text-sm);
   }
 }
+
+/* Skills: ours, and the ones by other people. */
+.skill-tabs {
+  display: flex;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.vp-doc .skill-tabs a {
+  padding-block: var(--space-sm);
+  color: var(--color-text-muted);
+  font-weight: var(--weight-strong);
+  text-decoration: none;
+}
+
+.vp-doc .skill-tabs a:hover {
+  color: var(--color-text);
+}
+
+.vp-doc .skill-tabs a[aria-current] {
+  color: var(--color-text);
+  box-shadow: inset 0 calc(-1 * var(--mark-width)) var(--color-text);
+}
+
+.vp-doc .skill-tabs + h1 {
+  padding-top: var(--space-lg);
+}
+
+.vp-doc table.skill-steps {
+  display: table;
+  width: calc(100% - 2 * var(--gutter));
+  margin-block: var(--space-xl);
+  border-collapse: collapse;
+}
+
+.vp-doc .skill-steps :is(th, td) {
+  width: 25%;
+  padding: 0 var(--space-lg) 0 0;
+  border: 0;
+  border-bottom: var(--rule-width) solid var(--color-border);
+  background: none;
+  text-align: left;
+  color: var(--color-text);
+}
+
+.vp-doc .skill-steps thead th {
+  padding-block: var(--space-sm);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.vp-doc .skill-steps thead th:nth-child(2) {
+  padding-left: var(--space-lg);
+}
+
+.vp-doc .skill-steps thead th:nth-child(3) {
+  padding-left: var(--space-xl);
+}
+
+.vp-doc .skill-steps :is(thead th:first-child, tbody th) {
+  width: 42%;
+}
+
+.vp-doc .skill-steps tbody th {
+  font-size: var(--text-body);
+  font-weight: var(--weight-regular);
+}
+
+.vp-doc .skill-steps .skill-steps-lead {
+  display: flex;
+  width: auto;
+  padding: 0;
+}
+
+.vp-doc .skill-steps-lead a {
+  flex: 1;
+  padding: var(--space-md) var(--space-lg);
+  background: var(--paper);
+  color: var(--ink);
+  font: var(--weight-heading) 1.0625rem/1.4 var(--font-heading);
+  text-decoration: none;
+}
+
+.vp-doc .skill-steps-lead a:hover {
+  text-decoration: underline;
+}
+
+.vp-doc .skill-steps .skill-steps-help {
+  padding-inline: var(--space-xl) 0;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 767px) {
+  .vp-doc .skill-steps thead {
+    display: none;
+  }
+
+  .vp-doc .skill-steps tr {
+    display: grid;
+    padding-block: var(--space-md);
+    border-bottom: var(--rule-width) solid var(--color-border);
+  }
+
+  .vp-doc .skill-steps :is(th, td).skill-steps-help,
+  .vp-doc .skill-steps tbody :is(th, td) {
+    width: auto;
+    padding: 0;
+    border: 0;
+  }
+
+  .vp-doc .skill-steps-lead {
+    margin-block: var(--space-sm);
+  }
+
+  .skill-steps-help:not(:empty)::before {
+    content: 'With help from ';
+  }
+}
+
+/* The recommended skills: ruled rows instead of boxed tables, stacked on a phone. */
+.skills-others .vp-doc table {
+  display: table;
+  width: calc(100% - 2 * var(--gutter));
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.skills-others .vp-doc :is(tr, th, td) {
+  border: 0;
+  background: none;
+}
+
+.skills-others .vp-doc tr {
+  border-bottom: var(--rule-width) solid var(--color-border);
+}
+
+.skills-others .vp-doc :is(th, td) {
+  padding: var(--space-md) var(--space-xl) var(--space-md) 0;
+  text-align: left;
+  vertical-align: baseline;
+  overflow-wrap: anywhere;
+}
+
+.skills-others .vp-doc th:first-child {
+  width: 24%;
+}
+
+.skills-others .vp-doc th:last-child {
+  width: 36%;
+}
+
+.skills-others .vp-doc td:first-child a:first-child {
+  font: var(--weight-heading) 1.125rem/1.3 var(--font-heading);
+  text-decoration: none;
+}
+
+.skills-others .vp-doc td:first-child a:first-child:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .skills-others .vp-doc :is(table, tbody, tr, td) {
+    display: block;
+  }
+
+  .skills-others .vp-doc thead {
+    display: none;
+  }
+
+  .skills-others .vp-doc tr {
+    padding-block: var(--space-md);
+  }
+
+  .skills-others .vp-doc td {
+    padding: var(--space-xs) 0;
+  }
+}

@@ -3,13 +3,17 @@ title: Recommended skills
 description: Design skills by other people that we reviewed and would install ourselves, grouped by what they're for.
 ---
 
+<script setup>
+import SkillTabs from "./.vitepress/theme/components/SkillTabs.vue"
+</script>
+
+<SkillTabs />
+
 # Recommended skills
 
 Other people made these. We reviewed each one and would install it ourselves. In every row, the first link opens our review and the second opens the source. Most install with the [skills CLI](https://github.com/vercel-labs/skills); for the rest, our review explains the setup. They work in Claude Code, Codex, Cursor and similar agents.
 
 Pin a version when you install. A skill that follows its latest release can behave differently next week.
-
-Looking for ours? See [Design Atlas skills](skills.md).
 
 ## When the result looks generated
 

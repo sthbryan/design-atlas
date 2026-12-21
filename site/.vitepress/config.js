@@ -105,6 +105,7 @@ export default defineConfig({
     const [dir, file] = path.split('/');
     // atlas-bleed: the page opens with a full-width band in its paper colour, under the navigation.
     if (path === 'index.md') pageData.frontmatter.pageClass = 'atlas-home';
+    else if (path === 'skills/recommended.md') pageData.frontmatter.pageClass = 'skills-others';
     else if (path === 'sites/index.md') pageData.frontmatter.pageClass = `atlas-bleed ${paperClass('inspiration')}`;
     else if (dir === 'sites') pageData.frontmatter.pageClass = `atlas-bleed ${paperClass(pageData.frontmatter.topics[0])}`;
     else if (dir === 'topics' && path !== 'topics/index.md') pageData.frontmatter.pageClass = `atlas-bleed ${paperClass(file.slice(0, -3))}`;
