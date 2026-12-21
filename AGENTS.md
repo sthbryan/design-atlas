@@ -20,7 +20,7 @@ Before any UI work on the atlas website, read `site/DESIGN.md` and take every va
 
 ## Agent skills
 
-`skills/design-atlas/`, `skills/design-atlas-ui/`, `skills/design-atlas-studio/`, `skills/design-atlas-slop/` and `skills/design-atlas-voice/` are installable agent skills built on or alongside this atlas; the README's "Agent skills" section says what each does and how to install them. `design-atlas-studio` is standalone and does not depend on the atlas. `design-atlas-slop` scores how generic a page looks with a headless scan plus a blind jury the host runs; it never calls a model itself. `design-atlas-voice` writes and checks copy with an offline scan, a fact check and an optional blind jury. Inside a clone, `node skills/design-atlas/scripts/query.mjs --help` is a quick way to filter `sites.json` by topic, licence class, agent channel and verdict, and `--search "free text"` ranks sites by relevance. To edit a skill, follow "Edit the skills" in [CONTRIBUTING.md](CONTRIBUTING.md).
+`skills/design-atlas-research/`, `skills/design-atlas-ui/`, `skills/design-atlas-studio/`, `skills/design-atlas-slop/` and `skills/design-atlas-voice/` are installable agent skills built on or alongside this atlas; the README's "Agent skills" section says what each does and how to install them. `design-atlas-studio` is standalone and does not depend on the atlas. `design-atlas-slop` scores how generic a page looks with a headless scan plus a blind jury the host runs; it never calls a model itself. `design-atlas-voice` writes and checks copy with an offline scan, a fact check and an optional blind jury. Inside a clone, `node skills/design-atlas-research/scripts/query.mjs --help` is a quick way to filter `sites.json` by topic, licence class, agent channel and verdict, and `--search "free text"` ranks sites by relevance. To edit a skill, follow "Edit the skills" in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Generated content: never edit by hand
 
@@ -30,7 +30,7 @@ The build owns these parts; your edits there are overwritten or fail the check:
 - In each site page, the breadcrumb line directly after the frontmatter and the body of the `## Related` section.
 - `llms.txt` and `sites.json`.
 - `url-health.json`, the report `scripts/check-urls.mjs` writes for `query.mjs --link`, which the weekly workflow refreshes in a pull request.
-- `skills/design-atlas/references/catalog.json` and `skills/design-atlas/references/hub-map.md`, the snapshot the `design-atlas` skill falls back to offline, and `skills/design-atlas/references/search-index.json`, the index behind `query.mjs --search`.
+- `skills/design-atlas-research/references/catalog.json` and `skills/design-atlas-research/references/hub-map.md`, the snapshot the `design-atlas-research` skill falls back to offline, and `skills/design-atlas-research/references/search-index.json`, the index behind `query.mjs --search`.
 - `skills/design-atlas-ui/scripts/validate-design-md.mjs`, a copy of `scripts/design-md.mjs` that ships the DESIGN.md validator with the `design-atlas-ui` skill. Edit `scripts/design-md.mjs`, then run the build.
 
 Change the frontmatter instead, then run the build. The `atlas:sources` markers are the only HTML comments allowed anywhere in the repo. The `README.md` is written by hand, so update it yourself when the repository's structure or workflow changes.

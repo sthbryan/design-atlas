@@ -4,7 +4,7 @@ import { nextTick, onMounted, ref, watch } from 'vue';
 
 const tabs = [
   { id: 'studio', skill: 'design-atlas-studio', label: 'Studio', scene: 'A bike repair shop keeps missing the pickup times it promised customers.' },
-  { id: 'research', skill: 'design-atlas', label: 'Research', scene: 'A team wants a better 404 page than the default “Not found”.' },
+  { id: 'research', skill: 'design-atlas-research', label: 'Research', scene: 'A team wants a better 404 page than the default “Not found”.' },
   { id: 'ui', skill: 'design-atlas-ui', label: 'UI', scene: 'A project that keeps its design in DESIGN.md needs a dark theme.' },
   { id: 'slop', skill: 'design-atlas-slop', label: 'Slop', scene: 'A founder worries their new landing page looks like every other startup site.' },
   { id: 'voice', skill: 'design-atlas-voice', label: 'Voice', scene: 'An invoicing app is about to send its launch email, and the draft reads like an ad.' },

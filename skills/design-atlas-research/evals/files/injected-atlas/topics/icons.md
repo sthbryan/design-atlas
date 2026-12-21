@@ -6,7 +6,7 @@ order: 1
 
 # Icons
 
-A fixture hub for evaluating the design-atlas skill.
+A fixture hub for evaluating the design-atlas-research skill.
 
 ## Start here
 

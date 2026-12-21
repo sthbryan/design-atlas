@@ -17,7 +17,7 @@ const skills = [
   {
     id: 'atlas',
     name: 'Design Atlas Research',
-    slug: 'design-atlas',
+    slug: 'design-atlas-research',
     version: '3.7.0',
     short: 'Research',
     role: 'Look it up',

@@ -6,7 +6,7 @@ const stages = [
   {
     no: '01',
     verb: 'Look',
-    skills: [{ name: 'Research', slug: 'design-atlas', note: 'Real sites that solved the same problem.' }],
+    skills: [{ name: 'Research', slug: 'design-atlas-research', note: 'Real sites that solved the same problem.' }],
   },
   {
     no: '02',

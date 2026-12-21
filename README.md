@@ -14,7 +14,7 @@ Design Atlas is a wiki of galleries, component libraries, design systems, icon s
 
 ```sh
 grep 'topics: [^;]*motion' llms.txt
-node skills/design-atlas/scripts/query.mjs --search "editorial portfolio with oversized serif" --type gallery,website
+node skills/design-atlas-research/scripts/query.mjs --search "editorial portfolio with oversized serif" --type gallery,website
 ```
 
 Borrowing structure, type scale, spacing, colour roles or motion timing needs no permission. Licence matters only when you copy someone's code, assets or fonts.
@@ -41,7 +41,7 @@ Five skills (3.7.0) in the open Agent Skills format:
 
 | Skill | What it does |
 |---|---|
-| [`design-atlas`](skills/design-atlas/SKILL.md) | Studies three to five references and style files and writes one visual direction. Can capture public pages headlessly with `shot.mjs`. |
+| [`design-atlas-research`](skills/design-atlas-research/SKILL.md) | Studies three to five references and style files and writes one visual direction. Can capture public pages headlessly with `shot.mjs`. |
 | [`design-atlas-ui`](skills/design-atlas-ui/SKILL.md) | Builds and reviews UI from an Atlas brief and validates the fifteen-section Atlas `DESIGN.md`. |
 | [`design-atlas-studio`](skills/design-atlas-studio/SKILL.md) | Standalone design skill: mockups, colour roles, build, stress tests and review. |
 | [`design-atlas-slop`](skills/design-atlas-slop/SKILL.md) | Scores how generic a page looks from 0 to 100: a headless scan (40%) and a blind jury your agent runs (60%). |
@@ -62,7 +62,7 @@ Or as a Claude Code plugin, which also includes the atlas pages:
 /plugin install design-atlas@design-atlas
 ```
 
-Without a local clone, `design-atlas` uses its bundled catalog. No skill goes online except the opt-in screenshot helper, which loads one public page in a local browser.
+Without a local clone, `design-atlas-research` uses its bundled catalog. No skill goes online except the opt-in screenshot helper, which loads one public page in a local browser.
 
 ## Development
 
@@ -87,7 +87,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md). To add a site, copy [`TEMPLATE.md`](TE
 ## Licence
 
 - Content (site pages, topic hubs, `site/DESIGN.md`, this README): [CC BY-SA 4.0](LICENSE). Credit "Design Atlas contributors", link here and share changes under the same licence.
-- Scripts and skills: [GPL-3.0](LICENSE-CODE). Each skill ships its own `LICENSE`; generated catalog files inside `skills/design-atlas/` are CC BY-SA 4.0.
+- Scripts and skills: [GPL-3.0](LICENSE-CODE). Each skill ships its own `LICENSE`; generated catalog files inside `skills/design-atlas-research/` are CC BY-SA 4.0.
 - The name "Design Atlas" and its logo are not covered by either licence: see [TRADEMARK.md](TRADEMARK.md).
 - Releases up to 3.7.0 were published under MIT and CC BY 4.0 and stay available under those terms.
 - Site names, logos, trademarks, quotes and each reviewed site's content belong to their owners.
