@@ -3,8 +3,9 @@ import { fileURLToPath } from 'node:url';
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { transformWithEsbuild } from 'vite';
 import { defineConfig } from 'vitepress';
-import { GITHUB, ROUTES, atlasMarkdown, loadTopics, srcExclude } from './atlas.js';
+import { GITHUB, ROUTES, atlasMarkdown, srcExclude } from './atlas.js';
 import { renderSearch } from './search.js';
+import { paperClass, papersCss } from './theme/papers.js';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
 let searchIndexHref = null;
@@ -22,7 +23,6 @@ function searchIndexUrl() {
   return searchIndexHref;
 }
 
-const topics = loadTopics();
 const SITE_URL = 'https://atlas.justcallmebryan.com/';
 const SOCIAL_IMAGE = new URL('og.png', SITE_URL).href;
 
@@ -45,6 +45,8 @@ export default defineConfig({
   lastUpdated: false,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['link', { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/besley-latin.woff2', crossorigin: '' }],
+    ['style', {}, papersCss],
     // Pick the home plate before first paint and keep it for the browser session, so a reload
     // shows the same one; ?plate= forces one without storing it. Preload its image, and mark the
     // page as scrolled from here rather than from Vue, so the navigation never flashes its
@@ -100,14 +102,13 @@ export default defineConfig({
     const path = pageData.relativePath;
     const { reviewed } = pageData.frontmatter;
     if (reviewed instanceof Date) pageData.frontmatter.reviewed = reviewed.toISOString().slice(0, 10);
-    const index = path === 'sites/index.md' || path === 'topics/index.md';
-    if (path === 'site/home.md') pageData.frontmatter.pageClass = 'atlas-home';
-    else if (path.startsWith('sites/') && !index) {
-      pageData.frontmatter.pageClass = 'atlas-site';
-      pageData.frontmatter.aside = true;
-      pageData.frontmatter.outline = false;
-    }
-    else if (path.startsWith('topics/') || index) pageData.frontmatter.pageClass = 'atlas-hub';
+    const [dir, file] = path.split('/');
+    // atlas-bleed: the page opens with a full-width band in its paper colour, under the navigation.
+    if (path === 'index.md') pageData.frontmatter.pageClass = 'atlas-home';
+    else if (path === 'skills/recommended.md') pageData.frontmatter.pageClass = 'skills-others';
+    else if (path === 'sites/index.md') pageData.frontmatter.pageClass = `atlas-bleed ${paperClass('inspiration')}`;
+    else if (dir === 'sites') pageData.frontmatter.pageClass = `atlas-bleed ${paperClass(pageData.frontmatter.topics[0])}`;
+    else if (dir === 'topics' && path !== 'topics/index.md') pageData.frontmatter.pageClass = `atlas-bleed ${paperClass(file.slice(0, -3))}`;
   },
   themeConfig: {
     logo: { src: '/favicon.svg', alt: '', width: 24, height: 24 },
@@ -119,26 +120,7 @@ export default defineConfig({
       { text: 'DESIGN.md', link: '/design' },
     ],
     socialLinks: [{ icon: 'github', link: GITHUB, ariaLabel: 'Design Atlas on GitHub' }],
-    sidebar: [
-      {
-        text: 'Atlas',
-        collapsed: false,
-        items: [
-          { text: 'Home', link: '/' },
-          { text: 'All sites', link: '/sites/' },
-          { text: 'All topics', link: '/topics/' },
-          { text: 'Our skills', link: '/skills' },
-          { text: 'Recommended skills', link: '/skills/recommended' },
-          { text: 'Website DESIGN.md', link: '/design' },
-          { text: 'Contributing', link: '/contributing' },
-        ],
-      },
-      {
-        text: 'Topics',
-        collapsed: false,
-        items: topics.map((topic) => ({ text: topic.title, link: `/topics/${topic.slug}` })),
-      },
-    ],
+    sidebar: false,
     aside: false,
     outline: false,
     search: {

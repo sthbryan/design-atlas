@@ -1,10 +1,12 @@
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { WindowVirtualizer } from 'virtua/vue';
+import AtlasShelves from './AtlasShelves.vue';
 import FacetSelect from './FacetSelect.vue';
 import { withBase } from 'vitepress';
 import { data as sites } from '../sites.data.js';
-import { LICENCE_GROUPS, VERDICTS, gazetteerHeaderHtml, icon, legendHtml, licenceGroup, slotsHtml, words } from '../legend.js';
+import { LICENCE_GROUPS, VERDICTS, describe, icon, legendHtml, licenceGroup, slotsHtml, words } from '../legend.js';
+import { paperClass } from '../papers.js';
 
 const props = defineProps({ topic: { type: String, default: '' } });
 const catalog = sites.map((site) => ({
@@ -40,7 +42,7 @@ const facetOptions = computed(() => FACETS.filter((f) => !(f.all && props.topic)
 }));
 const filtering = computed(() => terms.value.length > 0 || Object.values(picked.value).some(Boolean));
 const visible = computed(() => shown.value.slice(0, visibleLimit.value));
-const countText = computed(() => `Showing ${visible.value.length} of ${shown.value.length} ${filtering.value ? 'matches' : 'sites'}`);
+const countText = computed(() => `${shown.value.length.toLocaleString('en')} ${shown.value.length === 1 ? 'site' : 'sites'}${filtering.value ? ' found' : ''}`);
 const remainingCount = computed(() => Math.min(pageSize, shown.value.length - visible.value.length));
 
 function syncQueryFromUrl() {
@@ -92,46 +94,47 @@ function clearAll() {
 </script>
 
 <template>
-  <div class="atlas-index">
-    <label class="atlas-label" for="atlas-filter">Filter sites</label>
-    <div class="atlas-search">
-      <span class="atlas-search-glyph" v-html="icon('magnifying-glass')"></span>
-      <input
-        id="atlas-filter"
-        aria-describedby="atlas-filter-count"
-        ref="field"
-        v-model="query"
-        type="search"
-        name="q"
-        autocomplete="off"
-        spellcheck="false"
-        placeholder="For example: icons mcp"
-      />
-      <button v-if="query" class="atlas-search-clear" type="button" aria-label="Clear the search" @click="clear">
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
-      </button>
+  <div class="atlas-catalog">
+    <div :class="topic ? 'atlas-finder' : 'atlas-finder atlas-finder--shelves'">
+      <label :class="topic ? 'atlas-label' : 'atlas-sr'" for="atlas-filter">{{ topic ? 'Filter these sites' : 'Search the shelves' }}</label>
+      <div class="atlas-search">
+        <span v-if="topic" class="atlas-search-glyph" v-html="icon('magnifying-glass')"></span>
+        <input
+          id="atlas-filter"
+          aria-describedby="atlas-filter-count"
+          ref="field"
+          v-model="query"
+          type="search"
+          name="q"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Try portfolio, icons or mcp"
+        />
+        <button v-if="query" class="atlas-search-clear" type="button" aria-label="Clear the search" @click="clear">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+        </button>
+      </div>
+      <p id="atlas-filter-count" class="atlas-count" role="status">{{ countText }}</p>
+      <AtlasShelves v-if="!topic" :sites="catalog" :shown="shown" :finding="filtering" />
     </div>
     <div class="atlas-facets" role="group" aria-label="Narrow the list">
       <FacetSelect v-for="f in facetOptions" :id="`facet-${f.key}`" :key="f.key" v-model="picked[f.key]" :label="f.label" :options="f.options" />
       <button v-if="filtering" class="atlas-facet-reset" type="button" @click="clearAll">Reset all</button>
     </div>
-    <p id="atlas-filter-count" class="atlas-count" role="status">{{ countText }}</p>
     <div v-html="legendHtml()"></div>
     <div v-if="shown.length && !keyboardNavigation" class="gazetteer atlas-virtual-gazetteer">
-      <div class="gz-header" aria-hidden="true" v-html="gazetteerHeaderHtml"></div>
       <WindowVirtualizer :key="query + JSON.stringify(picked)" :data="visible" :ssr-count="Math.min(pageSize, visible.length)" as="ul" item="li" class="atlas-virtual-list" #default="{ item: site }">
-        <div :key="site.slug" class="gz-row">
+        <div :key="site.slug" :class="['gz-row', paperClass(site.topics[0])]">
           <span class="gz-name"><a :href="withBase(`/sites/${site.slug}`)" :data-site="site.slug">{{ site.title }}</a></span>
-          <span class="gz-desc">{{ site.description }}</span>
+          <span class="gz-desc">{{ describe(site) }}</span>
           <span class="gz-slots" v-html="slotsHtml(site)"></span>
         </div>
       </WindowVirtualizer>
     </div>
     <ul v-else-if="shown.length" class="gazetteer">
-      <li class="gz-header" role="presentation" aria-hidden="true" v-html="gazetteerHeaderHtml"></li>
-      <li v-for="site in visible" :key="site.slug" v-memo="[site.slug]" class="gz-row">
+      <li v-for="site in visible" :key="site.slug" v-memo="[site.slug]" :class="['gz-row', paperClass(site.topics[0])]">
         <span class="gz-name"><a :href="withBase(`/sites/${site.slug}`)" :data-site="site.slug">{{ site.title }}</a></span>
-        <span class="gz-desc">{{ site.description }}</span>
+        <span class="gz-desc">{{ describe(site) }}</span>
         <span class="gz-slots" v-html="slotsHtml(site)"></span>
       </li>
     </ul>

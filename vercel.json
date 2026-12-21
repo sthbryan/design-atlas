@@ -1,6 +1,6 @@
 {
   "cleanUrls": true,
-  "buildCommand": "bun run site:build",
+  "buildCommand": "(git fetch --quiet --unshallow https://github.com/sthbryan/design-atlas.git main || true) && bun run site:build",
   "outputDirectory": "site/.vitepress/dist",
   "redirects": [
     {

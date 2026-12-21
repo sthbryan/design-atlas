@@ -1,9 +1,11 @@
 <script setup>
 // One shortened session per Design Atlas skill, drawn as a chat and switched with tabs.
 import { nextTick, onMounted, ref, watch } from 'vue';
+import { plateStyle } from '../plates.js';
+import StudioDemo from './StudioDemo.vue';
 
 const tabs = [
-  { id: 'studio', skill: 'design-atlas-studio', label: 'Studio', scene: 'A pottery studio gets the same message all week: is my piece out of the kiln yet?' },
+  { id: 'studio', skill: 'design-atlas-studio', label: 'Studio', scene: 'Six terminal tabs, all called zsh, and an agent in one of them has been waiting for you for ten minutes.' },
   { id: 'research', skill: 'design-atlas-research', label: 'Research', scene: 'A team wants a better 404 page than the default “Not found”.' },
   { id: 'ui', skill: 'design-atlas-ui', label: 'UI', scene: 'A project that keeps its design in DESIGN.md needs a dark theme.' },
   { id: 'slop', skill: 'design-atlas-slop', label: 'Slop', scene: 'A founder worries their new landing page looks like every other startup site.' },
@@ -13,11 +15,11 @@ const active = ref('studio');
 const tablist = ref(null);
 const indicator = ref(null);
 
-// Slide the underline to the selected tab. Until this runs (before hydration) the selected tab keeps its own border.
+// Slide the paper to the selected tab. Until this runs (before hydration) the tab has its own.
 function moveIndicator() {
   const button = tablist.value?.querySelector('[aria-selected="true"]');
   if (!button) return;
-  indicator.value = { transform: `translateX(${button.offsetLeft}px)`, width: `${button.offsetWidth}px` };
+  indicator.value = { ...plateStyle(active.value), transform: `translateX(${button.offsetLeft}px)`, width: `${button.offsetWidth}px` };
 }
 onMounted(() => {
   moveIndicator();
@@ -36,31 +38,10 @@ function onKey(event, index) {
   document.getElementById(`skill-example-tab-${tabs[next].id}`)?.focus();
 }
 
-const stages = ['Drying', 'Bisque', 'Glaze', 'Ready'];
-const shapes = {
-  mug: 'M18 24h34v38a6 6 0 0 1-6 6H24a6 6 0 0 1-6-6z',
-  bowl: 'M8 36h64c0 18-14 30-32 30S8 54 8 36z',
-  vase: 'M34 10h12v9c0 7 14 13 14 30 0 12-8 19-20 19s-20-7-20-19c0-17 14-23 14-30z',
-  plate: 'M6 58h68l-7 8H13z',
-};
-const before = [
-  { piece: 'Mug', made: '2 Dec', status: 'In progress' },
-  { piece: 'Bowl', made: '4 Dec', status: 'In progress' },
-  { piece: 'Vase', made: '6 Dec', status: 'In progress' },
-  { piece: 'Plate', made: '10 Dec', status: 'In progress' },
-];
-const pieces = [
-  { name: 'Bud vase', shape: 'vase', stage: 1, clay: 'bisque', state: 'Waiting for your glaze', note: 'Glaze it by Thu 18:00 to make Friday', action: 'Book a slot', due: true },
-  { name: 'Speckled mug', shape: 'mug', stage: 3, clay: 'glazed', state: 'Ready', note: 'On shelf C3 since Wed', action: 'Picked it up' },
-  { name: 'Wide bowl', shape: 'bowl', stage: 2, clay: 'kiln', state: 'In the glaze firing', note: 'Out Fri 10:00' },
-  { name: 'Side plate', shape: 'plate', stage: 0, clay: 'raw', state: 'Drying on the rack', note: 'Bisque firing Mon' },
-];
-const compare = ref('after');
 const studioChecks = [
-  'On a phone, a tablet and a desktop',
-  'In light and dark mode',
-  'With only a keyboard and a screen reader',
-  'When the kiln log is late: the date says “waiting on the kiln log” instead of guessing',
+  'Every tab works with a keyboard, and its state is written out, not only coloured',
+  'It fits a window as narrow as 320 pixels',
+  'With reduced motion on, tabs change place without sliding',
 ];
 const finds = [
   { name: '404 Gallery', href: '/sites/404-gallery', take: 'Ninety 404s grouped by industry. Each joke is about what that company sells.', date: '30 Oct 2026' },
@@ -89,6 +70,7 @@ const tells = [
         :key="tab.id"
         type="button"
         role="tab"
+        :style="plateStyle(tab.id)"
         :aria-selected="active === tab.id"
         :aria-controls="`skill-example-${tab.id}`"
         :tabindex="active === tab.id ? 0 : -1"
@@ -109,91 +91,45 @@ const tells = [
     >
       <p class="scene"><span class="tag">Example</span>{{ tab.scene }}</p>
 
+      <StudioDemo v-if="tab.id === 'studio'" />
+
       <div class="window">
         <p class="window-bar"><span>Your agent</span><code>{{ tab.skill }}</code></p>
 
       <ol v-if="tab.id === 'studio'" class="chat">
         <li class="msg msg--you">
           <p class="who">You</p>
-          <p>Members of our pottery studio keep messaging to ask if their pieces are out of the kiln. Redesign the My pieces page in the members app. Show me options first.</p>
+          <p>I keep six tabs open in our terminal app and they're all called zsh. When an agent stops to ask me something, I find out ten minutes later. Show me options first.</p>
         </li>
         <li class="msg msg--skill">
           <p class="who">Studio</p>
           <ul class="steps">
-            <li>Read the My pieces page, <code>DESIGN.md</code> and three weeks of member messages: 58 of 71 asked when a piece would be ready</li>
-            <li>Read the kiln log: every piece goes through a bisque firing and a glaze firing, and each one ends at a known time</li>
-            <li>Wrote down the stock answer, a grid of photo cards with status badges, so neither sketch is it</li>
+            <li>Read the tab bar, <code>DESIGN.md</code> and what each session reports about itself</li>
+            <li>The app already knows the project, the command and whether it is waiting. The tabs show none of it</li>
           </ul>
-          <p>Today the page says “In progress” for a mug cooling in the kiln and for a vase nobody has glazed yet. Members can't tell which wait is theirs.</p>
-          <p>Clay already shows its own progress: raw clay is grey, bisque is pale and chalky, glaze is coloured and shiny. The page can show each piece in the colour it is now, with the one date that matters next. Two sketches:</p>
-          <div class="versions">
-            <div class="screen" role="img" aria-label="Sketch A: the member's four pieces standing on a shelf, each outlined in the shade of its clay stage, with the next date under it; the vase is marked as needing glaze by Thursday">
-              <p class="screen-title">A · Your shelf <span>member first</span></p>
-              <p class="screen-sub">4 pieces · 1 needs you</p>
-              <ol class="sketch-shelf">
-                <li v-for="p in pieces" :key="p.name" :class="[`clay--${p.clay}`, { 'is-due': p.due }]">
-                  <svg viewBox="0 0 80 72" aria-hidden="true"><path :d="shapes[p.shape]" /></svg>
-                  <span>{{ p.name.split(' ')[1] }}</span><small>{{ p.note.split(' to ')[0] }}</small>
-                </li>
-              </ol>
+          <p>Three ways to show it:</p>
+          <div class="sketches">
+            <div role="img" aria-label="Sketch A: a sidebar with the tabs grouped by project; the one that needs you is first, in amber">
+              <div class="sketch sketch--list"><b /><i /><i /><i /><i /></div>
             </div>
-            <div class="screen" role="img" aria-label="Sketch B: the studio's kiln schedule as three firings in a column, with the member's pieces listed under the firing they are in">
-              <p class="screen-title">B · Kiln schedule <span>studio first</span></p>
-              <p class="screen-sub">This week's firings</p>
-              <ol class="sketch-kiln">
-                <li><b>Glaze · Thu 18:00 → Fri 10:00</b><span>Bowl</span><small>kiln full</small></li>
-                <li><b>Bisque · Mon 09:00 → Tue 08:00</b><span>Plate</span></li>
-                <li class="is-out"><b>Not in a firing</b><span>Mug · on shelf C3</span><span>Vase · needs glaze</span></li>
-              </ol>
+            <div role="img" aria-label="Sketch B: all six sessions tiled in a grid, one with an amber edge">
+              <div class="sketch sketch--wall"><i /><i /><b /><i /><i /><i /></div>
             </div>
+            <div role="img" aria-label="Sketch C: one full terminal with an amber line at the bottom">
+              <div class="sketch sketch--line"><i /><b /></div>
+            </div>
+            <p><strong>A. Sidebar.</strong> Tabs by project, with what each one is doing.</p>
+            <p><strong>B. Wall.</strong> You see everything at once, and can read none of it.</p>
+            <p><strong>C. One line.</strong> It says something is waiting. You still have to find it.</p>
           </div>
-          <p><strong>A</strong> answers the message members actually send: where is my mug. <strong>B</strong> is how the studio thinks, but a member has to find their own pieces inside it, and the vase that needs them sits at the bottom. I'd go with <strong>A</strong> and take B's firing times as its dates. Which one?</p>
+          <p>I'd go with <strong>A</strong>. It is the only one that says who needs you and takes you there. Which one?</p>
         </li>
-        <li class="msg msg--you msg--short"><p class="who">You</p><p>A.</p></li>
+        <li class="msg msg--you"><p class="who">You</p><p>A, and put the one waiting for me first.</p></li>
         <li class="msg msg--skill">
           <p class="who">Studio</p>
-          <p>Built A with your app's own components. Here it is next to the page you had:</p>
-          <div class="compare" role="radiogroup" aria-label="Compare the page">
-            <button type="button" role="radio" :aria-checked="compare === 'before'" @click="compare = 'before'">Before</button>
-            <button type="button" role="radio" :aria-checked="compare === 'after'" @click="compare = 'after'">After</button>
-          </div>
-          <div v-if="compare === 'before'" class="app" role="img" aria-label="Before: a table of four pieces by the date they were made, every one marked In progress">
-            <div class="app-bar"><strong>My pieces</strong><span>4 pieces</span></div>
-            <table class="app-table">
-              <thead><tr><th>Piece</th><th>Made</th><th>Status</th></tr></thead>
-              <tbody><tr v-for="b in before" :key="b.piece"><td>{{ b.piece }}</td><td>{{ b.made }}</td><td><span class="flat">{{ b.status }}</span></td></tr></tbody>
-            </table>
-          </div>
-          <div v-else class="studio" role="img" aria-label="After: four pieces standing on a shelf, each drawn in the colour of its clay. The speckled mug is glazed green and ready on shelf C3. The wide bowl is in the glaze firing, out Friday 10:00. The bud vase comes first, larger and marked in cobalt: it is pale bisque and waiting for glaze by Thursday 18:00, with a Book a slot button. The side plate is grey raw clay, drying, bisque firing Monday.">
-            <div class="studio-head">
-              <strong>Your pieces</strong>
-              <span class="studio-kiln"><i aria-hidden="true" />Kiln: glaze firing, out Fri 10:00</span>
-            </div>
-            <ol class="pots">
-              <li v-for="p in pieces" :key="p.name" :class="['pot', `clay--${p.clay}`, { 'is-due': p.due }]">
-                <svg class="pot-art" viewBox="0 0 80 72" aria-hidden="true">
-                  <path :d="shapes[p.shape]" />
-                  <path v-if="p.shape === 'mug'" class="pot-handle" d="M52 32h5a9 9 0 0 1 0 18h-5" />
-                  <path v-if="p.clay === 'glazed'" class="pot-shine" d="M24 30v24" />
-                </svg>
-                <span class="pot-ledge" aria-hidden="true" />
-                <strong class="pot-name">{{ p.name }}</strong>
-                <span class="pot-state">{{ p.state }}</span>
-                <span class="pot-note">{{ p.note }}</span>
-                <span class="pot-track" aria-hidden="true"><span v-for="(st, n) in stages" :key="st" :class="{ 'is-on': n <= p.stage }" /></span>
-                <span class="pot-step">{{ stages[p.stage] }} · step {{ p.stage + 1 }} of 4</span>
-                <span v-if="p.action" class="pot-btn">{{ p.action }}</span>
-              </li>
-            </ol>
-          </div>
-          <p>Then I checked it:</p>
-          <ul class="steps">
-            <li><code>shot.mjs --widths 320,390,768,1280</code> in light and dark</li>
-            <li><code>check-ui.mjs</code> on the changed files: 0 findings</li>
-            <li><code>slop.mjs --local</code>: 8 out of 100</li>
-          </ul>
+          <p>Built. It is the window above, playing the same work before and after. I checked it before handing it over:</p>
           <ul class="checks"><li v-for="c in studioChecks" :key="c">{{ c }}</li></ul>
-          <p class="finding"><span class="severity">Fixed</span> The stage was only in the colour of the clay, which a colour-blind member can't read. Each piece now also names its stage and shows it as step 1 to 4.</p>
+          <p class="finding"><span class="severity">Fixed</span> Tabs jumped when one started waiting, and you lost the one you were reading. Now they slide to their new place.</p>
         </li>
       </ol>
 
@@ -292,6 +228,10 @@ const tells = [
 </template>
 
 <style scoped>
+small {
+  font-size: 0.75rem;
+}
+
 .skill-examples {
   margin: 1.5rem 0 2rem;
 }
@@ -300,7 +240,6 @@ const tells = [
   position: relative;
   display: flex;
   gap: 0.25rem;
-  border-bottom: 1px solid var(--color-border);
 }
 
 @media (max-width: 29.999rem) {
@@ -309,21 +248,14 @@ const tells = [
     overflow-x: auto;
     scrollbar-width: none;
   }
-
-  .tabs button {
-    padding-inline: 0.625rem;
-  }
 }
 
 .tabs button {
-  margin-bottom: -1px;
-  padding: 0.5rem 1rem;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  background: none;
-  font: inherit;
-  font-size: 0.9375rem;
-  font-weight: 500;
+  position: relative;
+  min-height: 2.75rem;
+  padding: 0 1.125rem;
+  border-radius: 6px;
+  font: var(--weight-heading) 1.0625rem/1 var(--font-heading);
   color: var(--color-text-muted);
   cursor: pointer;
 }
@@ -333,8 +265,8 @@ const tells = [
 }
 
 .tabs button[aria-selected='true'] {
-  border-bottom-color: var(--color-text);
-  color: var(--color-text);
+  background: var(--paper);
+  color: var(--ink);
 }
 
 .tabs button:focus-visible,
@@ -349,20 +281,21 @@ const tells = [
 
 .tab-indicator {
   position: absolute;
-  bottom: -1px;
+  inset-block: 0;
   left: 0;
   width: 0;
-  height: 2px;
-  background: var(--color-text);
+  border-radius: 6px;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--color-border);
 }
 
 .tabs--measured button[aria-selected='true'] {
-  border-bottom-color: transparent;
+  background: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .tab-indicator {
-    transition: transform 240ms var(--ease-out), width 240ms var(--ease-out);
+    transition: transform 280ms var(--ease-out), width 280ms var(--ease-out), background-color 280ms ease;
   }
 
   .tabs button {
@@ -434,24 +367,12 @@ const tells = [
   background: var(--color-accent-soft);
 }
 
-.msg--short {
-  max-width: none;
-}
-
 .msg--skill {
   justify-self: start;
   max-width: 90%;
   border: 1px solid var(--color-border);
   border-bottom-left-radius: 0.25rem;
   background: var(--color-surface);
-}
-
-.versions {
-  display: grid;
-  align-items: start;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: 0.75rem;
-  margin: 0.875rem 0;
 }
 
 .screen {
@@ -462,95 +383,9 @@ const tells = [
   font-size: 0.8125rem;
 }
 
-.msg .screen-title {
-  display: flex;
-  justify-content: space-between;
-  gap: 0.5rem;
-  margin: 0;
-  padding: 0.5rem 0.75rem;
-  border-bottom: 1px solid var(--color-border);
-  font-weight: 600;
-}
-
-.screen-title span {
-  font-weight: 400;
-  color: var(--color-text-muted);
-}
-
-.msg .screen-sub {
-  margin: 0;
-  padding: 0.375rem 0.75rem;
-  border-bottom: 1px solid var(--color-border);
-  color: var(--color-text-muted);
-  font-size: 0.75rem;
-}
-
-.msg .row {
-  display: grid;
-  grid-template-columns: 2.75rem 1fr auto;
-  gap: 0.5rem;
-  align-items: center;
-  margin: 0;
-  padding: 0.5rem 0.75rem;
-  border-bottom: 1px solid var(--color-border);
-}
-
-.msg .row:last-child {
-  border-bottom: 0;
-}
-
-.time {
-  align-self: start;
-  padding-top: 0.0625rem;
-  font-variant-numeric: tabular-nums;
-  color: var(--color-text-muted);
-}
-
-.job {
-  display: grid;
-  min-width: 0;
-}
-
-.job strong {
-  font-weight: 600;
-}
-
-.job small,
 .next small {
   color: var(--color-text-muted);
   font-size: 0.75rem;
-}
-
-.end {
-  display: grid;
-  justify-items: end;
-  gap: 0.25rem;
-}
-
-.status {
-  color: var(--color-text-muted);
-  font-size: 0.75rem;
-  white-space: nowrap;
-}
-
-.mini-button {
-  padding: 0.125rem 0.5rem;
-  border-radius: 0.375rem;
-  background: var(--color-text);
-  color: var(--color-bg);
-  font-size: 0.6875rem;
-  font-weight: 600;
-}
-
-.row--risk {
-  box-shadow: inset 3px 0 0 var(--color-warning);
-  background: var(--color-warning-soft);
-}
-
-.row--risk .time,
-.row--risk .status {
-  font-weight: 600;
-  color: var(--color-warning);
 }
 
 .next {
@@ -561,23 +396,8 @@ const tells = [
   border-bottom: 1px solid var(--color-border);
 }
 
-.next-label {
-  font-size: 0.75rem;
-  color: var(--color-text-muted);
-}
-
 .next strong {
   font-size: 0.9375rem;
-}
-
-.fake-button {
-  margin-top: 0.375rem;
-  padding: 0.25rem 0.625rem;
-  border-radius: 0.375rem;
-  background: var(--color-text);
-  color: var(--color-bg);
-  font-size: 0.75rem;
-  font-weight: 600;
 }
 
 .checks,
@@ -779,33 +599,6 @@ const tells = [
   flex-basis: 100%;
   color: var(--color-text-muted);
 }
-.compare {
-  display: inline-flex;
-  gap: 0.25rem;
-  margin: 0.25rem 0 0.75rem;
-  padding: 0.1875rem;
-  border: 1px solid var(--color-border);
-  border-radius: 0.5rem;
-}
-
-.compare button {
-  min-height: 2rem;
-  padding: 0 0.75rem;
-  border-radius: 0.375rem;
-  color: var(--color-text-muted);
-  font-size: 0.8125rem;
-}
-
-.compare button[aria-checked='true'] {
-  background: var(--color-text);
-  color: var(--color-bg);
-  font-weight: 600;
-}
-
-.compare button:focus-visible {
-  outline: 2px solid var(--color-focus);
-  outline-offset: 2px;
-}
 
 .app {
   overflow: hidden;
@@ -816,341 +609,83 @@ const tells = [
   font-size: 0.8125rem;
 }
 
-.app-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.25rem 1rem;
-  padding: 0.75rem 1rem;
-  border-bottom: 1px solid #e3e3df;
-  background: #fff;
-}
-
-.app-bar strong {
-  font-size: 0.9375rem;
-}
-
-.app-bar span {
-  color: #6b6b66;
-}
-
-.app-bar em {
-  font-style: normal;
-  font-weight: 600;
-  color: #b4430f;
-}
-
-.app-table {
-  display: table;
+.msg--skill:has(.studio, .app) {
   width: 100%;
-  margin: 0;
-  border-collapse: collapse;
 }
 
-.app-table th,
-.app-table td {
-  padding: 0.5rem 1rem;
-  border: 0;
-  border-bottom: 1px solid #e3e3df;
-  background: transparent;
-  color: #1b1b1a;
-  text-align: left;
-  font-size: 0.8125rem;
-}
-
-.app-table th {
-  color: #6b6b66;
-  font-weight: 500;
-}
-
-.app-table tr {
-  background: transparent !important;
-  border: 0;
-}
-
-.flat {
-  color: #6b6b66;
-}
-
-@media (max-width: 40rem) {
-  .app-table th:nth-child(2),
-  .app-table td:nth-child(2) {
-    display: none;
+@media (max-width: 29.999rem) {
+  .tabs button {
+    padding-inline: 0.5rem;
+    font-size: 1rem;
   }
 }
 
-
-.sketch-shelf {
+.sketches {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem 1rem;
+  margin: 0.875rem 0;
+}
+
+.msg .sketches p {
   margin: 0;
-  padding: 0.75rem 0.75rem 0.875rem;
-  list-style: none;
+  font-size: 0.875rem;
 }
 
-.sketch-shelf li {
-  display: grid;
-  justify-items: center;
-  gap: 0.125rem;
-  margin: 0 !important;
-  font-size: 0.6875rem;
-  line-height: 1.3;
-  text-align: center;
-}
-
-.sketch-shelf svg {
-  width: 100%;
-  height: 4.5rem;
-  border-bottom: 2px solid var(--color-border-control);
-}
-
-.sketch-shelf path {
-  fill: none;
-  stroke: var(--color-text-muted);
-  stroke-width: 2;
-  stroke-dasharray: 4 3;
-}
-
-.sketch-shelf .clay--raw path { fill: color-mix(in srgb, var(--color-text-muted) 35%, transparent); }
-.sketch-shelf .clay--bisque path { fill: color-mix(in srgb, var(--color-text-muted) 15%, transparent); }
-.sketch-shelf .clay--glazed path,
-.sketch-shelf .clay--kiln path { fill: color-mix(in srgb, var(--color-text) 55%, transparent); }
-
-.sketch-shelf span {
-  font-weight: 600;
-  text-transform: capitalize;
-}
-
-.sketch-shelf small {
-  color: var(--color-text-muted);
-}
-
-.sketch-shelf .is-due small {
-  color: var(--color-warning);
-}
-
-.sketch-kiln {
+.sketch {
   display: grid;
   gap: 0.375rem;
-  margin: 0;
+  height: 9rem;
   padding: 0.75rem;
-  list-style: none;
+  border-radius: 6px;
+  background: #111214;
 }
 
-.sketch-kiln li {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 0.5rem;
-  margin: 0 !important;
-  padding: 0.5rem 0.625rem;
-  border: 1px dashed var(--color-border-control);
-  border-radius: 0.25rem;
-  font-size: 0.75rem;
-}
-
-.sketch-kiln b {
-  flex-basis: 100%;
-  font-family: var(--vp-font-family-mono);
-  font-size: 0.6875rem;
-  font-weight: 600;
-}
-
-.sketch-kiln span {
-  padding: 0 0.375rem;
-  border: 1px solid var(--color-border-control);
-  border-radius: 999px;
-}
-
-.sketch-kiln small {
-  color: var(--color-text-muted);
-}
-
-.sketch-kiln .is-out {
-  opacity: 0.7;
-}
-
-/* The built page: the studio's own light plaster palette in both themes, like a real screenshot. */
-.studio {
-  --plaster: #eceeeb;
-  --ink: #1f2321;
-  --ink-soft: #565d59;
-  --raw: #a29b91;
-  --bisque: #ead0b8;
-  --glaze: #7fae9c;
-  --kiln: #c9b8a6;
-  --due: #24479a;
-  padding: 1.25rem 1.25rem 1.5rem;
-  border-radius: 0.75rem;
-  background: var(--plaster);
-  color: var(--ink);
-}
-
-.studio-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.25rem 1rem;
-  margin-bottom: 1rem;
-}
-
-.studio-head strong {
-  font-size: 1.125rem;
-}
-
-.studio-kiln {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.375rem;
-  color: var(--ink-soft);
-  font-size: 0.8125rem;
-}
-
-.studio-kiln i {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  background: #d9792b;
-  box-shadow: 0 0 0 3px rgb(217 121 43 / 0.25);
-}
-
-.pots {
-  display: grid;
-  grid-template-columns: minmax(0, 1.7fr) repeat(3, minmax(0, 1fr));
-  gap: 1.5rem 1rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.pot {
-  display: grid;
-  align-content: start;
-  gap: 0.25rem;
-  margin: 0 !important;
-  font-size: 0.8125rem;
-  line-height: 1.35;
-}
-
-.pot-art {
-  width: 100%;
-  height: 6.5rem;
-}
-
-.pot-art path {
-  stroke: var(--ink);
-  stroke-width: 1.5;
-  stroke-linejoin: round;
-}
-
-.pot-handle {
-  fill: none;
-}
-
-.clay--raw .pot-art path:first-child { fill: var(--raw); }
-.clay--bisque .pot-art path:first-child { fill: var(--bisque); }
-.clay--glazed .pot-art path:first-child { fill: var(--glaze); }
-.clay--kiln .pot-art path:first-child { fill: var(--kiln); stroke-dasharray: 3 3; }
-
-.pot-shine {
-  fill: none;
-  stroke: rgb(255 255 255 / 0.7) !important;
-  stroke-width: 3 !important;
-  stroke-linecap: round;
-}
-
-.pot-ledge {
-  height: 0.375rem;
-  margin: -0.125rem -0.5rem 0.5rem;
+.sketch i {
   border-radius: 2px;
-  background: #c9ccc8;
+  background: #33363b;
 }
 
-.pot-name {
-  font-size: 0.9375rem;
-}
-
-.pot-state {
-  font-weight: 600;
-}
-
-.pot-note {
-  color: var(--ink-soft);
-  font-variant-numeric: tabular-nums;
-}
-
-.is-due .pot-state,
-.is-due .pot-note {
-  color: var(--due);
-}
-
-.pot.is-due {
-  padding: 0 1rem 1rem;
-  border-left: 3px solid var(--due);
-}
-
-.pot.is-due .pot-art {
-  height: 8.5rem;
-}
-
-.pot.is-due .pot-name {
-  font-size: 1.125rem;
-}
-
-.pot.is-due .pot-btn {
-  background: var(--due);
-}
-
-.pot-track {
-  display: flex;
-  gap: 3px;
-  margin-top: 0.375rem;
-}
-
-.pot-track span {
-  flex: 1;
-  height: 4px;
+.sketch b {
   border-radius: 2px;
-  background: rgb(31 35 33 / 0.15);
+  background: #e6b45e;
 }
 
-.pot-track .is-on {
-  background: var(--ink);
+.sketch--list {
+  grid-template: repeat(5, 1fr) / 38% 1fr;
+  gap: 0.375rem 0.75rem;
 }
 
-.pot-step {
-  color: var(--ink-soft);
-  font-size: 0.75rem;
+.sketch--list::after {
+  content: '';
+  grid-area: 1 / 2 / -1;
+  border-radius: 2px;
+  background: #1f2124;
 }
 
-.pot-btn {
-  justify-self: start;
-  margin-top: 0.375rem;
-  padding: 0.375rem 0.75rem;
-  border-radius: 0.375rem;
-  background: var(--ink);
-  color: var(--plaster);
-  font-weight: 600;
-  font-size: 0.8125rem;
-  white-space: nowrap;
+.sketch--list > * {
+  grid-column: 1;
 }
 
-.clay--glazed .pot-btn {
-  border: 1px solid var(--ink);
-  background: transparent;
-  color: var(--ink);
+.sketch--wall {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.sketch--line {
+  grid-template-rows: 1fr 0.75rem;
 }
 
 @media (max-width: 40rem) {
-  .pots,
-  .sketch-shelf {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .sketches {
+    grid-template-columns: 6rem minmax(0, 1fr);
+    grid-auto-flow: column;
+    grid-template-rows: repeat(3, auto);
+    align-items: center;
   }
 
-  .pot.is-due {
-    grid-column: 1 / -1;
+  .sketch {
+    height: 5.5rem;
+    padding: 0.5rem;
   }
 }
 </style>

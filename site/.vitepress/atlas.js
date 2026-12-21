@@ -2,7 +2,9 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
-import { gazetteerHeaderHtml, legendHtml, slotsHtml } from './theme/legend.js';
+import { describe, legendHtml, slotsHtml } from './theme/legend.js';
+import { paperClass } from './theme/papers.js';
+import { pageLayout } from './page-layout.js';
 
 export const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const GITHUB = 'https://github.com/sthbryan/design-atlas';
@@ -86,9 +88,10 @@ function gazetteer(state, sites) {
     if (open?.type !== 'bullet_list_open') continue;
     open.attrJoin('class', 'gazetteer');
     let j = i + 2;
+    let row;
     for (; j < tokens.length && !(tokens[j].type === 'bullet_list_close' && tokens[j].level === open.level); j++) {
       const token = tokens[j];
-      if (token.type === 'list_item_open') token.attrJoin('class', 'gz-row');
+      if (token.type === 'list_item_open') row = token;
       if (token.type !== 'inline') continue;
       const children = token.children;
       const start = children.findIndex((child) => child.type === 'link_open');
@@ -96,8 +99,10 @@ function gazetteer(state, sites) {
       const slug = (children[start]?.attrGet('href') ?? '').match(/^\.\.\/sites\/([a-z0-9-]+)\.md$/)?.[1];
       const site = bySlug.get(slug);
       if (!site || end < 0) continue;
+      row.attrJoin('class', `gz-row ${paperClass(site.topics[0])}`);
       const rest = children.slice(end + 1);
-      if (rest[0]?.type === 'text') rest[0].content = rest[0].content.replace(/^\s*\u2014\s*/, '');
+      if (rest[0]?.type === 'text') rest[0].content = rest[0].content.replace(/^\s*[:\u2014]\s*/, '');
+      if (site.description === '+' && rest[0]?.type === 'text') rest[0].content = describe(site);
       token.children = [
         html(state, '<span class="gz-name">'),
         ...children.slice(start, end + 1),
@@ -106,29 +111,32 @@ function gazetteer(state, sites) {
         html(state, `</span><span class="gz-slots">${slotsHtml(site)}</span>`),
       ];
     }
-    tokens.splice(i + 2, 0, html(state, `<li class="gz-header" role="presentation" aria-hidden="true">${gazetteerHeaderHtml}</li>\n`, 'html_block'));
     tokens.splice(i + 1, 0, html(state, legendHtml(), 'html_block'));
-    i = j + 2;
+    i = j + 1;
   }
 }
 
-function siteFacts(state) {
-  if (dirname(state.env.realPath ?? '') !== join(REPO, 'sites')) return;
-  const tokens = state.tokens;
-  const close = tokens.findIndex((token) => token.type === 'heading_close' && token.tag === 'h1');
-  if (close >= 0) tokens.splice(close + 1, 0, html(state, '<AtlasSiteFacts placement="inline" />\n', 'html_block'));
+// Search renders the same Markdown, but only needs its words.
+function layout(state, sites, topics) {
+  const source = state.env.realPath ?? state.env.path ?? '';
+  const dir = PAGE_DIRS.find((name) => dirname(source) === join(REPO, name));
+  if (dir && !state.env.plain) pageLayout(state, { dir, slug: source.split('/').pop().replace(/\.md$/, ''), topics, sites });
 }
 
 export function atlasMarkdown(md) {
   const sites = loadSites();
+  const topics = loadTopics();
   md.core.ruler.before('block', 'atlas_large_hubs', (state) => {
     const source = state.env.realPath ?? state.env.path ?? '';
     if (dirname(source) !== join(REPO, 'topics')) return;
     const topic = source.split('/').pop().replace(/\.md$/, '');
     if (sites.filter((site) => site.topics?.includes(topic)).length <= 50) return;
-    state.src = state.src.replace(/<!-- atlas:sources:start -->[\s\S]*?<!-- atlas:sources:end -->/, `<AtlasSiteIndex topic="${topic}" />`);
+    state.src = state.src.replace(/<!-- atlas:sources:start -->[\s\S]*?<!-- atlas:sources:end -->/, `<AtlasSiteIndex topic="${topic}" />`)
+      // Imported by the page, not registered as an async component: the router then waits for it
+      // and retries after a new deploy, instead of leaving the list blank.
+      + '\n\n<script setup>\nimport AtlasSiteIndex from "../site/.vitepress/theme/components/AtlasSiteIndex.vue"\n</script>\n';
   });
   md.core.ruler.push('atlas_gazetteer', (state) => gazetteer(state, sites));
   md.core.ruler.push('atlas_repo_links', rewriteLinks);
-  md.core.ruler.push('atlas_site_facts', siteFacts);
+  md.core.ruler.push('atlas_layout', (state) => layout(state, sites, topics));
 }
