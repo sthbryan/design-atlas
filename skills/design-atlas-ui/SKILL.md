@@ -1,7 +1,7 @@
 ---
 name: design-atlas-ui
 description: Builds or reviews UI from an Atlas brief, applies the project's Atlas DESIGN.md and validates its strict fifteen-section format. Use when the user brings an Atlas brief to build, or the project has or needs an Atlas DESIGN.md. Standalone design and critique go to design-atlas-studio, research to design-atlas, slop scoring to design-atlas-slop.
-license: MIT
+license: GPL-3.0-only
 compatibility: Node.js 20 or newer for the validator; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:
   version: "3.7.0"

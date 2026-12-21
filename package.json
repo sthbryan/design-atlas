@@ -2,7 +2,7 @@
   "name": "design-atlas",
   "private": true,
   "description": "Build and check scripts and the website for the Design Atlas wiki",
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "type": "module",
   "packageManager": "bun@1.4.2",
   "engines": {
