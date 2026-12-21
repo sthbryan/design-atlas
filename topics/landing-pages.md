@@ -121,7 +121,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [ForgeUI](../sites/forgeui.md) — Animated SaaS components, blocks and templates via the @forgeui shadcn namespace; free code has a no-redistribution licence, Pro is $99 one-time.
 - [Formula Won Labs](../sites/formulawonlabs.md) — 155 free MIT blocks shipped on real client sites: CTAs, pricing, forms, modals and nav, each with a usage note.
 - [Frameblox](../sites/frameblox.md) — Paid Framer UI kit with 1,400+ sections, 130+ pages and a Framer plugin; one-time licence, no refunds, Framer only.
-- [Framer](../sites/framer.md) — Canvas website builder and host with an in-app agent, skills, and a bridge that lets Claude Code or Codex edit projects on branches.
+- [Framer](../sites/framer.md) — Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.
 - [From Form](../sites/from-form.md) — A studio site with neo-brutalist styling, bold composition and an editorial feel.
 - [Fuser](../sites/fuser.md) — A polished recipe page explains an image workflow with a connected input, recipe and output diagram.
 - [Gallereee](../sites/gallereee.md) — A portfolio gallery filterable by visual style, with individual records that link to the published sites.

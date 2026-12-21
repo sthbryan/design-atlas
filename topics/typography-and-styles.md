@@ -72,7 +72,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Curated](../sites/curated-design.md) — Live-site gallery filtered by industry and style, with a separate section library for comparing page blocks.
 - [CyberBrokers](../sites/cyberbrokers.md) — A sci-fi IP site built as a fictional futuristic OS, with holographic interfaces and glitchy components.
 - [Cyberpunk 2077](../sites/cyberpunk-2077.md) — The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.
-- [daisyUI](../sites/daisyui.md) — MIT Tailwind plugin of semantic component classes and 35 themes; llms.txt doubles as a skill, paid Blueprint MCP.
+- [daisyUI](../sites/daisyui.md) — MIT Tailwind plugin of semantic component classes and themes; llms.txt doubles as a skill, paid Blueprint MCP.
 - [Daniel White](../sites/daniel-white.md) — A portfolio presented as an illustrated book, with warm paper tones, editorial serif typography and chapter-like project navigation.
 - [Dark Mode Design](../sites/dark-mode-design.md) — About 380 dark-by-default websites, hand-picked since 2020; plain paginated grid, no filters.
 - [Dead Simple Sites](../sites/dead-simple-sites.md) — A screenshot-led archive of minimal websites, with creator names and direct visit links in a sparse grid.

@@ -10,7 +10,7 @@ agent: [llms-txt, api]
 pricing: freemium
 licence: Free to browse. A standard submission costs $65 per site. Pro memberships were $6.70, $13.80 or $324 a month billed yearly at review, and courses cost $12 a month. The legal terms say all site material belongs to Awwwards and bar commercial reuse without permission. Featured sites stay the property of their makers
 licence_class: proprietary-paid
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [landing-love, scrolltide, minimal-gallery, siteinspire, best-website-gallery]
 ---

@@ -10,7 +10,7 @@ agent: []
 pricing: freemium
 licence: Free to browse and publish. Transactions on the free plan carry 15 to 30% platform fees. Behance Pro was US$9.99 a month at review, with a 7-day trial, 0% platform fees and an Adobe Portfolio site. Under Adobe's General Terms, creators keep ownership of their work and data mining or scraping is prohibited. Asset sellers set their own licence type for each asset
 licence_class: proprietary-paid
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [dribbble, inspiration-grid, typeface-fyi, designeer, inspora]
 ---
