@@ -55,6 +55,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [BestWebsiteTemplate.com](../sites/best-website-templates.md): Free template directory with filters, looping homepage previews and separate design and development scores; Aries is a detailed Webflow example.
 - [Bethesda](../sites/bethesda.md): A game studio hub with a dark theme, rounded cards, a franchise grid and a hidden navigation.
 - [Blizzard](../sites/blizzard.md): A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
+- [Bloc Shop](../sites/bloc-shop.md): Montreal climbing gym website with extra-wide black type, pink and violet haze, open price rows and a clear first-visit guide.
 - [BlueCanvas](../sites/bluecanvas.md): Seoul digital studio showing live motion experiments, interactive web craft and selected client projects alongside its service work.
 - [Boring Notch (broken)](../sites/boringnotch.md): Free Mac app that turns the MacBook notch into a hover panel for music, calendar, battery and a drag-and-drop file shelf.
 - [Bricks](../sites/bricks.md): WordPress visual builder whose pitch is the design system underneath the canvas — classes, variables, palettes and theme styles, with breakpoints on the canvas.
@@ -70,6 +71,8 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Chrissie Abbott](../sites/chrissie-abbott.md): A brutalist gallery site with bold colour, collage-like composition and a playful, raw feel.
 - [Claude Code](../sites/claude-code.md): Anthropic's coding agent page, using a warm cream canvas, oversized serif title and a sidebar UI mockup.
 - [Cline](../sites/cline.md): Open-source coding agent site that frames its name in braces and splits desktop, IDE and CLI routes into colour cards.
+- [Clínica Dental Dr. M. Esteve](../sites/clinica-dental-esteve.md): Family dental clinic in Palamós, Spain, with a dusk town photo, live opening hours, gold-seamed 3D teeth and a separate path for emergencies.
+- [Cocol](../sites/cocol-madrid.md): Independent craft shop in Madrid whose website sells the visit first, through crowded shelves, a blue shopfront and clear opening hours.
 - [Code and Chill](../sites/code-and-chill.md): Animated UI components and website templates in plain HTML, CSS and JS, with a licence for client work.
 - [Codex](../sites/codex.md): OpenAI's coding agent product page, pairing a text-led tour with plan cards and Markdown docs for agents.
 - [Compresto](../sites/compresto.md): A media-compression product page with clear before-and-after demos and measured output changes for each format.
@@ -77,6 +80,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Control](../sites/control.md): A site that uses neo-brutalism with a control-panel aesthetic and bold, technical styling.
 - [Cotool](../sites/cotool.md): Security AI landing page with a saturated blue field, dotted terrain artwork and a highlighted phrase inside its hero headline.
 - [Create UI](../sites/createui.md): React and Tailwind component library with a matching Figma design system, 18,500 components and variants, and MCP plus skill access.
+- [Creature Comforts](../sites/creature-comforts.md): London veterinary clinic group with lilac fields, light serif type, ink-wash animals, upfront prices and booking by clinic and reason.
 - [CRETE](../sites/crete.md): A biopunk roguelite site with fleshy mutation stills, organic plate frames, and DNA-rewriting copy.
 - [CSS Design Awards](../sites/css-design-awards.md): A daily web-awards archive with jury ratings and links to featured sites, useful for current portfolio and campaign references.
 - [CSS Nectar](../sites/css-nectar.md): A tagged website gallery with nominees, winners and daily selections that link from showcase cards to the live sites.
@@ -152,7 +156,9 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Heydays](../sites/heydays.md): Historical Oslo studio portfolio with a warm editorial home page and archived branding cases.
 - [Hidden Bar](../sites/hiddenbar.md): Free MIT-licensed Mac app that hides menu bar icons behind an arrow, with ⌘-drag sorting and a second always-hidden zone.
 - [Higgsfield](../sites/higgsfield.md): A dark, media-led creative-suite landing page with chartreuse controls, cinematic previews and a compact product navigation.
+- [hisonrisa](../sites/hisonrisa.md): Bilingual dental clinic in Mexico City with tilted photo cards, violet accents, a treatment price calculator and WhatsApp booking.
 - [HorizonX](../sites/horizonx.md): Premium UI kits, textures, shaders and mockups for vibe coders, with React and Tailwind code, Figma and MCP.
+- [Hotel Corazón](../sites/hotel-corazon.md): Boutique hotel and rural agroturismo in Mallorca, Spain, whose site runs one red ground and one brown ink behind twelve individually named rooms.
 - [Hoverstate](../sites/hoverstate.md): Curated gallery of real website and landing page designs, filterable by category, industry, style and technology.
 - [Huxley Saga](../sites/huxley-saga.md): A cinematic sci-fi site with scroll-driven title sequences and full-bleed 3D character renders.
 - [HyperUI](../sites/hyperui.md): Free MIT copy-paste Tailwind v4 snippets checked for keyboard, RTL and dark mode, with llms.txt, MCP and six templates.
@@ -182,10 +188,12 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Launch Videos Gallery](../sites/launchvideos-gallery.md): Daily feed of product launch videos posted on X, tagged by category and sorted by recency, with view counts showing which motion style travels.
 - [Lexington Motion — Atelier Reels](../sites/lexington-motion-atelier.md): A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
 - [Lightswind](../sites/lightswind.md): Huge flashy 3D/WebGL and liquid-glass library with its own CLI, MCP server and llms-full.txt.
+- [Living Architecture](../sites/living-architecture.md): Vacation house rentals in Britain, each designed by a noted architect, on a black-ruled white site that reads like a drawing sheet.
 - [Locomotive](../sites/locomotive.md): Montreal studio portfolio pairing an audiovisual hero with a filterable work archive and detailed project pages.
 - [Loewe Brutalist (broken)](../sites/loewe-brutalist.md): A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
 - [Lovable](../sites/lovable.md): AI app builder landing page with the prompt box as the central call to action, so visitors try the core interaction immediately.
 - [Lovable Prompts](../sites/lovable-prompts.md): 122 free copy-paste prompts for Lovable, each naming the states the builder skips, with the credit cost of four builds measured and published.
+- [Lullula Music](../sites/lullula-music.md): Berlin children's music school for ages 0 to 5, with ink-drawn birds, drifting notes and calm answers for new parents.
 - [Luma (AI)](../sites/luma-ai.md): Creative AI product site with a dark, editorial hero, production-focused workflow examples and pricing for multimodal creative agents.
 - [Luma Events](../sites/luma-events.md): Event platform with a Spanish-language landing page built around floating invitation cards, a centered headline and a clear create-event path.
 - [Luna UI](../sites/luna-ui.md): Framer startup templates and case studies with cinematic imagery, oversized type and scroll driven product showcases.
@@ -222,6 +230,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [ozzyx](../sites/ozzyx.md): Design engineer portfolio that turns an oversized, mixed-weight text introduction into the main visual composition.
 - [Pairfect](../sites/pairfect.md): Relationship activity app landing page with a two-person demo, activity previews and a free-plus-paid pricing ladder.
 - [Pentagram](../sites/pentagram.md): A design studio site with editorial restraint, a fixed white header and a work grid that alternates image sizes.
+- [Piaule Catskill](../sites/piaule-catskill.md): Landscape hotel with private cabins in Catskill, New York, whose home page is one full-screen photo and a booking form written as a sentence.
 - [Playdead](../sites/playdead.md): Game studio site with a spare dark layout, narrow uppercase typography and cinematic LIMBO and INSIDE project pages.
 - [Plnty](../sites/plnty.md): An app site that uses neo-brutalism with bold colour and chunky components for a playful feel.
 - [Poetic](../sites/poetic.md): Enterprise AI landing page with oversized type, proof metrics, a product walkthrough and a recovery example for evolving workflows.
@@ -235,6 +244,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [PX Push](../sites/pxpush.md): An Awwwards-winning Y2K site with liquid-chrome WebGL mark, CRT scanlines, and Winamp-era 3D chrome.
 - [Railway](../sites/railway.md): A cloud platform with a polished illustrated homepage and a focused no-signup VM campaign page.
 - [Raine Architects](../sites/raine-architects.md): An architecture studio site with a full-width 3D project viewer and a restrained editorial frame.
+- [Raus](../sites/raus.md): Cabin rentals in nature near German and Austrian cities, with a chunky green logo, warm cards and travel time, price and privacy on each listing.
 - [Raycast](../sites/raycast.md): Productivity launcher landing page: keyboard-first visuals and a strong voice that make a tool feel like a coherent world.
 - [Re UI](../sites/re-ui.md): KeenThemes' shadcn registry with data grid, Gantt and calendar primitives, paid blocks and an MCP server.
 - [Readymag](../sites/readymag.md): Design-first website builder with a freeform canvas, scroll effects and templates, shown on a collage-led homepage with an orange CTA.
@@ -258,6 +268,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Screen Movie](../sites/screen-movie.md): A macOS recording and motion editor whose site shows cinematic ways to frame, zoom and animate product demos.
 - [Scrolltide](../sites/scrolltide.md): Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.
 - [SEESAW](../sites/seesaw.md): About 860 hand-picked live sites, each tagged with its typefaces, plus a 630-font index.
+- [Self Space](../sites/self-space.md): London therapy practice with shopfront photography, blunt headlines, pink and yellow bands, and separate routes to match with a therapist or book.
 - [Sent](../sites/sent.md): Developer-tool landing page for one SMS, WhatsApp and RCS API, with a cost estimator and a per-country rate sheet instead of plan cards.
 - [Sera UI](../sites/sera-ui.md): About 90 MIT animated React and Tailwind components via shadcn registry URLs; now owned by Pimjo, repo quiet since February 2026.
 - [Sevalla](../sites/sevalla.md): Cloud hosting landing page that explains apps, databases, storage and static sites through product previews, location data and MCP workflows.
@@ -296,6 +307,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [The Internet Designs](../sites/the-internet-designs.md): Free UI inspiration gallery of designs from X and Pinterest, with masonry browsing, category tabs and colour search.
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md): Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
 - [The Outline](../sites/the-outline.md): A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
+- [The Urban Physio](../sites/the-urban-physio.md): Auckland physiotherapy clinic with a page-wide wordmark, cool grey ground, sky-blue sport photography and fees by session length.
 - [Tiger Dingsun](../sites/tiger-dingsun.md): A brutalist portfolio with experimental layout and bold, raw typography.
 - [Tilda](../sites/tilda.md): Website builder built on a library of 550+ pre-designed blocks, with a free canvas editor and typography handled block by block.
 - [Tilebit Footer Inspiration](../sites/tilebit.md): Footer examples from named real sites, each with platform labels and a link to a Figma, Framer or Webflow wireframe.
@@ -311,6 +323,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [UI Coach (broken)](../sites/ui-coach.md): Explore a large award-winning website gallery with filters and individual captures for studying layout, motion, type and colour.
 - [UI Layouts](../sites/ui-layouts.md): 300+ MIT animated React components and sections with a shadcn registry, an MCP server and a paid Pro block site.
 - [uibrik](../sites/uibrik.md): Animated React components and blocks with 158 free and 256 Pro items, a shadcn registry, MCP access and a one-time Pro licence.
+- [UNION©](../sites/union-construction.md): Quebec tiler and bathroom renovation website on black, with a giant wordmark, close-up tile photos and a phone number as the finale.
 - [Unseen Studio](../sites/unseen.md): Studio portfolio with a pastel 3D world, expressive serif and sans typography, and a filtered project grid.
 - [Unsiloed AI](../sites/unsiloed.md): Document-AI site that turns parsing into a layered illustration, with annotated document regions and side-by-side output examples.
 - [unstill](../sites/unstill.md): Copy-paste React components, motion pieces, shaders and complete sites; free core, Pro prompts, Studio adds source and MCP.
@@ -340,6 +353,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Wedoflow](../sites/wedoflow.md): Marketplace of 216 Webflow templates at $39 to $169 each, sold through an all-access pass, with category labels on every preview.
 - [Wensity UI](../sites/wensity-ui.md): 115 animated React components, 57 primitives and 87 blocks in one design language, with a CLI, MCP server, skills and a free background studio.
 - [Whirrls](../sites/whirrls.md): Playful one-time illustration pack with 800+ hand-drawn decorative elements, Figma and SVG files, and a bright doodle-covered landing page.
+- [White Mausu](../sites/white-mausu.md): Irish chilli oil and sauce brand with an online shop in electric blue and pale yellow, ruled like a printed label with sunburst line patterns.
 - [Wonderlist](../sites/wonderlist.md): 127 paid website designs in three fixed-price packages, sold as Figma files with 1,137 pages across SaaS, agency, portfolio and industry briefs.
 - [Wuchang: Fallen Feathers](../sites/wuchang-fallen-feathers.md): An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.
 - [Xnapper](../sites/xnapper.md): A screenshot app whose homepage demonstrates framing, backgrounds, ratios and redaction in its own editor UI.

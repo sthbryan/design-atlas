@@ -36,15 +36,20 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Baymard Ecommerce Design Examples](../sites/baymard-ecommerce-design-examples.md): Ecommerce page gallery with desktop, mobile and app captures annotated with research-based UX findings.
 - [before.click](../sites/before-click.md): 361 App Store screenshot strips, paywalls and onboarding flows, plus an MIT ASO agent skill.
 - [Better Design](../sites/better-design.md): MCP that gives coding agents complete design systems, UI and UX guides and review rules, with a free tier of 300 tool calls a month.
+- [Bloc Shop](../sites/bloc-shop.md): Montreal climbing gym website with extra-wide black type, pink and violet haze, open price rows and a clear first-visit guide.
 - [blocks.so](../sites/blocks-so.md): Free MIT shadcn app blocks (dialogs, auth, onboarding, stats, sidebars) from the @blocks-so registry.
 - [Bolderr (broken)](../sites/bolderr.md): Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [Built for Mars](../sites/built-for-mars.md): Annotated 404 examples from real companies: minigames, quizzes and in-jokes, inside a 1,517-example UX library.
 - [Call To Inspiration](../sites/call-to-inspiration.md): Pattern gallery with thousands of real website and app UI examples, sorted by component from logins and pricing to dashboards and 404s.
 - [Chartability](../sites/chartability.md): Heuristics and workbook for accessible data visualizations and data experiences, under CC BY-SA 3.0.
 - [Checklist Design](../sites/checklist-design.md): 138 design checklists by screen, component and flow, plus an agent skill that reviews a screenshot against the matching list.
+- [Clínica Dental Dr. M. Esteve](../sites/clinica-dental-esteve.md): Family dental clinic in Palamós, Spain, with a dusk town photo, live opening hours, gold-seamed 3D teeth and a separate path for emergencies.
 - [closeit.fast](../sites/closeit-fast.md): An e-signature product page with a clickable four-screen walkthrough and a step-by-step document lifecycle.
+- [Cocol](../sites/cocol-madrid.md): Independent craft shop in Madrid whose website sells the visit first, through crowded shelves, a blue shopfront and clear opening hours.
 - [Compresto](../sites/compresto.md): A media-compression product page with clear before-and-after demos and measured output changes for each format.
+- [Contramar](../sites/contramar.md): Seafood restaurant in Mexico City whose home page is the priced menu itself, set in white on flat sea blue under one wide food photo.
 - [coss ui](../sites/coss-ui.md): Cal.com's Base UI design system with composed particles and agent skills; mixed MIT/AGPL repo.
+- [Creature Comforts](../sites/creature-comforts.md): London veterinary clinic group with lilac fields, light serif type, ink-wash animals, upfront prices and booking by clinic and reason.
 - [Definitive UX Laws of UX](../sites/definitive-ux-laws-of-ux.md): Agent skill that turns the 30 Laws of UX into quick answers, reviews and build rules with current thresholds, loading one decision area at a time.
 - [DesEngs](../sites/desengs.md): Dated feed of about 106 design-engineering links (tools, libraries, essays, jobs) plus site, minimal-site and designer galleries; MIT source.
 - [Design Lounge](../sites/designlounge.md): Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
@@ -76,10 +81,13 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Growth.Design](../sites/growth-design.md): 66 free comic-format UX case studies and a psychology principles library that explain why real products work, plus paid courses.
 - [Gummble](../sites/gummble.md): Explore app screenshots and complete mobile and web flows with filters for platform, category and interface pattern.
 - [Gumroad](../sites/gumroad.md): Creator commerce with a pricing page that turns the fee model into the whole pitch, playful coin illustrations included.
+- [Gut Oggau](../sites/gut-oggau.md): Austrian natural winery whose site presents each wine as a hand-drawn family portrait, with outlined lettering, visits, tastings and a shop.
 - [Harshit Raghuwanshi](../sites/harshit-raghuwanshi.md): A developer portfolio mixing a pixel-art workstation banner, modular project cards and a compact command palette.
+- [Hart Bageri](../sites/hart-bageri.md): Copenhagen bakery site with full-screen shop photos, mono navigation, hours for each location and a pre-order flow that starts with the pickup shop.
 - [HAX Toolkit](../sites/hax-toolkit.md): Interactive library connecting Microsoft's 18 Guidelines for Human-AI Interaction to patterns and examples.
 - [Headless UI](../sites/headless-ui.md): Tailwind Labs' small set of unstyled accessible React components, styled through data attributes.
 - [Helsinki Design System](../sites/helsinki-design-system.md): City of Helsinki design system with navigation patterns documented on real services: mega menus, breadcrumbs and side navigation.
+- [hisonrisa](../sites/hisonrisa.md): Bilingual dental clinic in Mexico City with tilted photo cards, violet accents, a treatment price calculator and WhatsApp booking.
 - [Impeccable](../sites/impeccable.md): Apache-2.0 design skill with 24 commands, a deterministic slop detector for CI, and PRODUCT.md/DESIGN.md context.
 - [Inclusive Components](../sites/inclusive-components.md): Heydon Pickering's 11 in-depth posts on making common components accessible, each ending in a checklist.
 - [Inspicado (broken)](../sites/inspicado.md): Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
@@ -94,8 +102,11 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [laws-of-ux-lou](../sites/laws-of-ux-lou.md): Agent skill that critiques a mockup, screen or flow through two to four Laws of UX, one reference file per law, and validates the written critique.
 - [Layers](../sites/layers.md): Community where designers post product and web work, with profiles, teams and a job board; Plus from $6/month.
 - [Legible London](../sites/legible-london.md): TfL's pedestrian wayfinding system page, showing maps, 5 and 15 minute walking maps and monolith, midilith and digilith formats.
+- [Living Architecture](../sites/living-architecture.md): Vacation house rentals in Britain, each designed by a noted architect, on a black-ruled white site that reads like a drawing sheet.
+- [Lullula Music](../sites/lullula-music.md): Berlin children's music school for ages 0 to 5, with ink-drawn birds, drifting notes and calm answers for new parents.
 - [Luma Events](../sites/luma-events.md): Event platform with a Spanish-language landing page built around floating invitation cards, a centered headline and a clear create-event path.
 - [Lyssna](../sites/lyssna.md): User research platform for usability tests, card sorts, surveys and interviews, with an MCP server on every plan including Free.
+- [Marque Lawyers](../sites/marque-lawyers.md): Sydney law firm website led by inky blue and black figures, blunt headlines and a plain account of how fees are agreed.
 - [Maze](../sites/maze.md): User and market research platform for testing prototypes, live sites and mobile apps, with AI analysis and an MCP server.
 - [Metabase](../sites/metabase.md): Open source BI with explorable dashboards: a free AGPL edition with unlimited users and cloud plans that start as a trial.
 - [Microsoft Writing Style Guide](../sites/microsoft-writing-style-guide.md): Free Microsoft guide to voice, terminology and UI writing for apps and websites, with top tips, bias-free and global communication sections.
@@ -103,11 +114,13 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [MobileAppDesign](../sites/mobileappdesign.md): iOS screen-pattern library with 43 patterns and 50 flows drawn from 170,000+ shipped app screens, grouped by task and app state.
 - [Molveau Skills](../sites/molveau-skills.md): Review a generic interface with a source scanner, a direction exercise and separate checks for contrast, motion and copy.
 - [Motion Design Principles by Zajno](../sites/motion-zajno.md): An interactive lesson site that demonstrates easing, stagger, masking, parallax, zoom and other interface motion techniques.
+- [Mugaritz](../sites/mugaritz.md): Fine-dining restaurant near San Sebastián with a split-screen site, a vivid yellow panel to pull aside, and a plain FAQ on deposits and prices.
 - [NameThatUI](../sites/name-that-ui.md): A visual dictionary of UI elements that turns a bad description into the right name, the API symbol and an agent prompt.
 - [Nicelydone](../sites/nicelydone.md): Library of real SaaS screens, flows and components from 500+ apps, searchable by the words on screen.
 - [Nielsen Norman Group](../sites/nielsen-norman-group.md): NN/g research articles, videos and study guides on usability and UX, plus paid courses and a $249/year membership for self-paced courses.
 - [Nitrosend Onboarding Email Examples](../sites/nitrosend-onboarding-emails.md): Gallery of 205 real onboarding emails from 189 brands, with full-length views, filters, subject lines and statistics on the set.
 - [Notesnook](../sites/notesnook.md): Note app page that argues privacy by building fake note cards, a publish dialog and a clipper, each labelled with its encrypted state.
+- [Nui. Hostel & Bar Lounge](../sites/nui-hostel.md): Tokyo hostel site with scattered photos, colour-coded sections, clear dorm and private room cards, and a hand-drawn rail map for arriving guests.
 - [Octopus.do](../sites/octopus.md): Visual sitemap builder for website structure and wireframes, with MCP, API and ChatGPT and Claude integrations.
 - [One Switch](../sites/oneswitch.md): Mac utility that puts hide-desktop, dark mode, keep-awake, screen saver and AirPods toggles on one panel, sold with a lifetime licence.
 - [Open Paywall Gallery](../sites/open-paywall-gallery.md): Open GitHub dataset of 1,796 iOS subscription app paywalls and onboarding flows, in machine-readable Markdown with pattern and pricing tags.
@@ -118,6 +131,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Page Flows](../sites/page-flows.md): Recorded web and app journeys with annotated steps, screen references and UI examples.
 - [Pairfect](../sites/pairfect.md): Relationship activity app landing page with a two-person demo, activity previews and a free-plus-paid pricing ladder.
 - [PATTTTERNS](../sites/patttterns.md): Open catalog of 356 real UX flows and UI components in 22 categories, captured from shipped products; free to browse.
+- [Piaule Catskill](../sites/piaule-catskill.md): Landscape hotel with private cabins in Catskill, New York, whose home page is one full-screen photo and a booking form written as a sentence.
 - [Pimp My Type](../sites/pimp-my-type.md): Typography advice for product and UX designers, with a free type check, font reviews, Font Friday picks and guides on pairing and design systems.
 - [Plausible Analytics](../sites/plausible.md): Privacy-first web analytics: a pageview slider for pricing, a compact one-page dashboard and an AGPL self-hosted edition.
 - [Playwright CLI](../sites/playwright-cli.md): Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.
@@ -125,6 +139,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Primer](../sites/primer.md): GitHub's design system, with tokens, primitives, component docs, UI patterns and an MCP server for agents.
 - [Proper UI](../sites/properui.md): MIT web-app design references an agent can search and install: 233 full pages, 13 flows, 446 sections, MCP, CLI, skill and llms.txt.
 - [Rauno's Field Notes #5](../sites/rauno-field-notes-5.md): A video-backed interaction study of stacked sidebar cards, hover cues, hit areas and dismissal motion.
+- [Raus](../sites/raus.md): Cabin rentals in nature near German and Austrian cities, with a chunky green logo, warm cards and travel time, price and privacy on each listing.
 - [Reeoo](../sites/reeoo.md): Searchable references for websites, apps, store screenshots, event cards, icons and tools, with filters for industry, colour, style and layout.
 - [Refactoring UI](../sites/refactoring-ui.md): Practical interface design book by the Tailwind CSS creators, with two free chapters and tactic-led advice for developers.
 - [Refero](../sites/refero.md): Search real web and app screens by page type, UX pattern, element, flow, company, colour or font.
@@ -134,6 +149,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [SaaSFrame](../sites/saasframe.md): SaaS marketing pages, product screens, flows and emails tagged by page, section and UI pattern; most browsing and all Figma files are behind a Pro plan.
 - [Screenrove](../sites/screenrove.md): Screens, flows and written design guides for 223 SaaS products, free after sign-up, with an MCP for coding agents.
 - [ScreensDesign](../sites/screensdesign.md): Study real app onboarding, paywalls and product flows through searchable screens, chaptered videos and app breakdowns.
+- [Self Space](../sites/self-space.md): London therapy practice with shopfront photography, blunt headlines, pink and yellow bands, and separate routes to match with a therapist or book.
 - [Snapzy](../sites/snapzy.md): A macOS capture app whose landing page shows annotation, background presets and recording workflows in context.
 - [Sona UI](../sites/sona-ui.md): Small MIT set of accessible animated React components with an agent manifest, catalog, skill and read-only API through shadcn.
 - [Spotted in Prod](../sites/spotted-in-prod.md): Clips and stills of the best iOS app design in production, with leaderboards, staff picks and home setups.
@@ -147,6 +163,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [The A11Y Project](../sites/a11y-project.md): Community accessibility reference with a WCAG-mapped checklist, posts on accessibility practice, and a resource list; free.
 - [The Internet Designs](../sites/the-internet-designs.md): Free UI inspiration gallery of designs from X and Pinterest, with masonry browsing, category tabs and colour search.
 - [The Shape of AI](../sites/shape-of-ai.md): Emily Campbell's 57 AI UX patterns in six groups, each with trade-offs and real product examples; CC BY-NC-SA.
+- [The Urban Physio](../sites/the-urban-physio.md): Auckland physiotherapy clinic with a page-wide wordmark, cool grey ground, sky-blue sport photography and fees by session length.
 - [The UXologist](../sites/the-uxologist.md): Behavioural psychology for product teams: 105 principles with 415 sources, 31 annotated product journeys and a Decision Lab; freemium.
 - [ThinkUI](../sites/thinkui.md): Hosted MCP server giving coding agents screens, flows, components, animated icons and typefaces from shipped products.
 - [Typeform](../sites/typeform.md): Form platform whose site leads with an MCP banner and a one-question-at-a-time form, plus AI products for research and growth.

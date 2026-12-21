@@ -524,7 +524,7 @@ test('--not-topic holds when a search word sets a filter, and --sample prints ev
 });
 
 test('sector words the atlas lacks are reported as unmatched, not corrected', () => {
-  for (const word of ['hotel', 'sauce', 'insurance', 'clinic']) {
+  for (const word of ['hotel', 'insurance', 'accountant', 'funeral']) {
     const { search } = run('--search', word).out;
     assert.deepEqual(search.corrected, [], word);
     if (word !== 'hotel') assert.deepEqual(search.unmatched, [word]);

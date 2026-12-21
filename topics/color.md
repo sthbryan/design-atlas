@@ -24,13 +24,16 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [APCA Contrast Calculator](../sites/apca-contrast-calculator.md): APCA contrast calculator for light-on-dark and dark-on-light text, with Lc values, font weight and size tables and WCAG 2 bridge levels.
 - [Apple Human Interface Guidelines](../sites/apple-human-interface-guidelines.md): Apple platform UI reference with concrete examples for color, navigation, controls and adaptive interface states.
 - [Atmos](../sites/atmos.md): OKLCH palette workspace with shade, gamut and contrast tools for building UI color systems.
+- [Bloc Shop](../sites/bloc-shop.md): Montreal climbing gym website with extra-wide black type, pink and violet haze, open price rows and a clear first-visit guide.
 - [Business Cards on the Web — STstudio](../sites/business-cards-on-the-web.md): A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
 - [Coca-Cola Visual System](../sites/coca-cola-visual-system.md): Coca-Cola’s 2026 identity announcement and embedded film show how its signature assets extend across packaging, retail and digital work.
 - [Color Hunt](../sites/colorhunt.md): Hand-picked four-colour palette gallery with tags, likes and copyable hex codes; free to browse, no licence stated.
 - [Color.review](../sites/color-review.md): WCAG 2.1 contrast checker with pass/fail lines on the picker and shareable pair links.
 - [ColorBox](../sites/colorbox.md): Palette generator built on OKLCH and OKLAB, checking WCAG contrast as you edit and exporting CSS, Tailwind, Figma tokens or JSON.
+- [Contramar](../sites/contramar.md): Seafood restaurant in Mexico City whose home page is the priced menu itself, set in white on flat sea blue under one wide food photo.
 - [Coolors](../sites/coolors.md): Palette generator and visualizer for trying color sets on UI, branding, typography and pattern mockups.
 - [Cosmos](../sites/cosmos.md): Ad-free mood-board platform with hex-colour and visual-similarity search, AI-image filtering and source captions; Plus $8/month.
+- [Creature Comforts](../sites/creature-comforts.md): London veterinary clinic group with lilac fields, light serif type, ink-wash animals, upfront prices and booking by clinic and reason.
 - [daisyUI](../sites/daisyui.md): MIT Tailwind plugin of semantic component classes and themes; llms.txt doubles as a skill, paid Blueprint MCP.
 - [Dark Mode Design](../sites/dark-mode-design.md): About 380 dark-by-default websites, hand-picked since 2020; plain paginated grid, no filters.
 - [Design Minis](../sites/design-minis.md): Directory of small design tools filtered by category and price, including effects, backgrounds, motion, type and image editors.
@@ -48,6 +51,8 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [Grainient](../sites/grainient.md): A curated library of smooth, grainy and animated gradients, plus a live shader editor for custom backgrounds.
 - [Haikei](../sites/haikei.md): Free SVG generator for unique backgrounds and decorative visuals: waves, blobs, grids and gradients, exportable as SVG or PNG.
 - [Halftone Maker](../sites/halftone-maker.md): Browser studio for vector halftone and stipple images, with shape, grid, colour and sampling controls.
+- [hisonrisa](../sites/hisonrisa.md): Bilingual dental clinic in Mexico City with tilted photo cards, violet accents, a treatment price calculator and WhatsApp booking.
+- [Hotel Corazón](../sites/hotel-corazon.md): Boutique hotel and rural agroturismo in Mallorca, Spain, whose site runs one red ground and one brown ink behind twelve individually named rooms.
 - [Huemint](../sites/huemint.md): Palette generator that previews generated colors in brand, website, gradient and illustration templates.
 - [Huetone (stale)](../sites/huetone.md): LCH/OKLCH palette editor that lines up tone steps across hues, with WCAG and APCA readouts.
 - [IBM Design Language color](../sites/ibm-design-language-color.md): IBM's color reference shows palette families, accepted gradients, UI themes, accessibility rules and examples in use.
@@ -61,15 +66,18 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [Mesh](../sites/mesh-noman.md): A full-screen mesh-gradient maker with prompt entry, a few named starting points and a large PNG export.
 - [Meshy](../sites/meshgradient.md): Free mesh gradient generator with four-colour palettes, presets and PNG export at custom resolution.
 - [Noise & Gradient](../sites/noiseandgradient.md): A p5.js canvas generator for textured color gradients with editable palettes, chaos and grain controls.
+- [Nui. Hostel & Bar Lounge](../sites/nui-hostel.md): Tokyo hostel site with scattered photos, colour-coded sections, clear dorm and private room cards, and a hand-drawn rail map for arriving guests.
 - [OKLCH](../sites/oklch.md): Evil Martians' OKLCH picker and converter with P3/Rec. 2020 gamut views and sRGB fallbacks.
 - [OnePromptDesign](../sites/onepromptdesign.md): Dark editorial prompt gallery with image examples, searchable categories and editable color palettes for visual exploration.
 - [Open Props](../sites/open-props.md): Sub-atomic CSS custom properties for colour, type, spacing, shadows and easing, importable from a CDN as plain CSS.
 - [Radix](../sites/radix.md): WorkOS-maintained primitives, Themes, 15px icons and the 12-step Radix Colors system.
 - [Ramps](../sites/ramps.md): One brand hex becomes OKLCH ramps and light/dark semantic tokens with enforced AA/AAA, via llms.txt and a JSON API.
+- [Raus](../sites/raus.md): Cabin rentals in nature near German and Austrian cities, with a chunky green logo, warm cards and travel time, price and privacy on each listing.
 - [Realtime Colors](../sites/realtime-colors.md): Color and type visualizer that applies palette choices to a full responsive website-like sample.
 - [Refactoring UI](../sites/refactoring-ui.md): Practical interface design book by the Tailwind CSS creators, with two free chapters and tactic-led advice for developers.
 - [Regene Office — NOSIGNER](../sites/regene-office.md): NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.
 - [SakaniUI](../sites/sakaniui.md): Token-driven React design system with a Liquid Glass surface layer, 130+ components, 42 blocks and Figma parity.
+- [Self Space](../sites/self-space.md): London therapy practice with shopfront photography, blunt headlines, pink and yellow bands, and separate routes to match with a therapist or book.
 - [Sephiro](../sites/sephiro.md): A React and Preact component catalogue that pairs live state examples with six built-in themes and a compact token system.
 - [shadcn Design DS Manager](../sites/shadcndesign-ds-manager.md): Visual editor for shadcn/ui design systems: tune tokens on a live component canvas and install changes by CLI or MCP.
 - [Shadcn Studio](../sites/shadcn-studio.md): ThemeSelection's shadcn suite: blocks, templates, theme generator, Figma kit and an MCP; strict site licence.
@@ -86,6 +94,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [Vector Halftone Maker](../sites/vector-halftone-maker.md): Lightweight browser tool for turning an image into configurable dot grids, pixel-like shapes and PNG or SVG exports.
 - [WebAIM Contrast Checker](../sites/webaim-contrast-checker.md): Free contrast calculator for a foreground and background pair, with WCAG AA and AAA results and a JSON endpoint.
 - [Webzooo](../sites/webzooo.md): Browse live website captures by colour, industry and palette, then inspect a site's screenshot, colours and type.
+- [White Mausu](../sites/white-mausu.md): Irish chilli oil and sauce brand with an online shop in electric blue and pale yellow, ruled like a printed label with sunburst line patterns.
 - [Winden Tokens](../sites/winden-tokens.md): Free MIT Figma token manager with spreadsheet and graph views, plus palette and scale generation.
 <!-- atlas:sources:end -->
 

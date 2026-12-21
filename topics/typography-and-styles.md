@@ -160,6 +160,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Gradient Buttons](../sites/gradient-buttons.md): Gallery of copy-paste CSS gradient buttons.
 - [GT Maru](../sites/gt-maru.md): A neo-brutalist site that uses animation clearly and meaningfully, with bold type and thick borders.
 - [Gurafiku](../sites/gurafiku.md): Archive of Japanese graphic design covering posters, album covers, illustrations and influential designers.
+- [Gut Oggau](../sites/gut-oggau.md): Austrian natural winery whose site presents each wine as a hand-drawn family portrait, with outlined lettering, visits, tastings and a shop.
 - [Hallmark](../sites/hallmark.md): MIT anti-slop skill from Together AI: picks the page structure first, then runs 57 slop-test gates.
 - [Halo Waypoint](../sites/halo-waypoint.md): The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.
 - [Harshit Raghuwanshi](../sites/harshit-raghuwanshi.md): A developer portfolio mixing a pixel-art workstation banner, modular project cards and a compact command palette.
@@ -168,6 +169,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Heydays](../sites/heydays.md): Historical Oslo studio portfolio with a warm editorial home page and archived branding cases.
 - [History of Advertising Trust](../sites/history-of-advertising-trust.md): UK archive of British advertising heritage with commercials, print ads, brand archaeology and research services.
 - [HK Grotesk Wide](../sites/hk-grotesk-wide.md): A wide display family presented with bold green poster layouts and an editable preview across every weight.
+- [Hotel Corazón](../sites/hotel-corazon.md): Boutique hotel and rural agroturismo in Mallorca, Spain, whose site runs one red ground and one brown ink behind twelve individually named rooms.
 - [Httpster](../sites/httpster.md): A large gallery of website captures with separate filters for visual styles and site types, linking each reference to its live source.
 - [Huetone (stale)](../sites/huetone.md): LCH/OKLCH palette editor that lines up tone steps across hues, with WCAG and APCA readouts.
 - [Hyperbrowser DESIGNMD](../sites/hyperbrowser-design-md.md): Paste a domain, get a basic Google-style DESIGN.md via Hyperbrowser's branding API (bring your own key).
@@ -193,10 +195,12 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Linden Hill](../sites/linden-hill.md): Serif font specimen with Regular and Italic switching, a detailed glyph map and visual examples of OpenType features.
 - [loadmo.re](../sites/loadmore.md): Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
 - [Loewe Brutalist (broken)](../sites/loewe-brutalist.md): A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
+- [Lullula Music](../sites/lullula-music.md): Berlin children's music school for ages 0 to 5, with ink-drawn birds, drifting notes and calm answers for new parents.
 - [Luzhniki identity — Art. Lebedev Studio](../sites/luzhniki-identity.md): A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
 - [M+ Collection Online](../sites/m-plus-collection.md): Online collection of Hong Kong's M+ museum for 20th and 21st century visual culture, with design, architecture and moving image works.
 - [Manixh](../sites/manixh.md): A dark developer portfolio with outlined social panels, scrolling skill marquees, project cards and a dense technical profile.
 - [Marathon](../sites/marathonthegame.md): Bungie's game launch site pairs cinematic footage with acid-lime typography and a dense, game-like navigation rail.
+- [Marque Lawyers](../sites/marque-lawyers.md): Sydney law firm website led by inky blue and black figures, blunt headlines and a plain account of how fees are agreed.
 - [Material Symbols](../sites/material-symbols.md): Google's Apache 2.0 variable icon font: about 3,900 symbols in three styles with fill, weight, grade and optical size axes.
 - [McCafé Visual Identity Refresh](../sites/mccafe-visual-identity.md): McCafé’s 2026 refresh in packaging and storefront signage, pairing a script wordmark with gold, coffee-cherry tones and colorful drink photography.
 - [MDN OpenType Font Features](../sites/mdn-opentype-features.md): MDN reference on using OpenType features in CSS, with live examples for kerning, ligatures, small caps, numerals and alternates.
@@ -213,6 +217,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Montagu Slab](../sites/montagu-slab.md): Variable slab serif with a live tester that exposes weight, optical size, spacing and leading across several scripts.
 - [Motion Primitives](../sites/motion-primitives.md): Isolated, installable motion and text-effect components grouped by technique, quality over quantity.
 - [Movulab](../sites/movulab.md): Browser editor for looping animated type, with effect presets, typography controls and export options.
+- [Mugaritz](../sites/mugaritz.md): Fine-dining restaurant near San Sebastián with a split-screen site, a vivid yellow panel to pull aside, and a plain FAQ on deposits and prices.
 - [MUUUUU.ORG](../sites/muuuuu.md): A Japanese design award gallery that highlights a daily site and tags work by composition, typography, color, motion and visual technique.
 - [Muzli](../sites/muzli.md): Image-led design collections and a personalized inspiration feed, with project shots grouped by page type, style and theme.
 - [Nacelle](../sites/nacelle.md): Japanese type specimen pairing a quiet split layout and oversized word sample with named styles and an OFL licence.
@@ -239,6 +244,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Pentagram](../sites/pentagram.md): A design studio site with editorial restraint, a fixed white header and a work grid that alternates image sizes.
 - [People's Graphic Design Archive](../sites/peoples-graphic-design-archive.md): Crowd-sourced archive of graphic design at least ten years old, from posters and magazines to game covers, browsable by type, tag and date.
 - [Pepsi visual identity 2023](../sites/pepsi-visual-identity-2023.md): A 2023 Pepsi identity announcement pairs a bold wordmark and electric blue pulse with can, fleet and digital applications.
+- [Piaule Catskill](../sites/piaule-catskill.md): Landscape hotel with private cabins in Catskill, New York, whose home page is one full-screen photo and a booking form written as a sentence.
 - [Pimp My Type](../sites/pimp-my-type.md): Typography advice for product and UX designers, with a free type check, font reviews, Font Friday picks and guides on pairing and design systems.
 - [Pinterest](../sites/pinterest.md): The mass-market mood-board network, with visual search and AI-image labels; API v5 needs review, official MCP not yet public.
 - [Pixel Perfect UI](../sites/pixel-perfect.md): A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
@@ -294,6 +300,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md): Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
 - [The Neon Museum](../sites/neon-museum.md): Las Vegas museum preserving iconic neon signs, with a collection, exhibitions and visits centred on sign design and typography.
 - [The Outline](../sites/the-outline.md): A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
+- [The Urban Physio](../sites/the-urban-physio.md): Auckland physiotherapy clinic with a page-wide wordmark, cool grey ground, sky-blue sport photography and fees by session length.
 - [Tiger Dingsun](../sites/tiger-dingsun.md): A brutalist portfolio with experimental layout and bold, raw typography.
 - [Tilda](../sites/tilda.md): Website builder built on a library of 550+ pre-designed blocks, with a free canvas editor and typography handled block by block.
 - [Tinloof](../sites/tinloof.md): A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.
@@ -317,6 +324,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [UI Coach (broken)](../sites/ui-coach.md): Explore a large award-winning website gallery with filters and individual captures for studying layout, motion, type and colour.
 - [UI Style Guide](../sites/ui-style-guide.md): Free reference of 67 UI design styles in 10 categories, each with a live demo, palette, CSS notes and a prompt for coding agents.
 - [UIC School of Design Year End Show 2025](../sites/uic-year-end-show-2025.md): UIC's student exhibition splits work into undergraduate and graduate cohorts, with discipline filters and individual thesis excerpts.
+- [UNION©](../sites/union-construction.md): Quebec tiler and bathroom renovation website on black, with a giant wordmark, close-up tile photos and a phone number as the finale.
 - [Unscii](../sites/unscii.md): Bitmapped Unicode fonts in 8×8 and 8×16 cells, built for character-cell art, terminals and programming at fixed sizes.
 - [UNSW Art & Design Annual 2025](../sites/unsw-art-design-annual-2025.md): UNSW's graduate showcase pairs a media-led exhibition home page with filters for degree, discipline and student name.
 - [Upperquad](../sites/upperquad.md): The pure-typography extreme, with a corner wordmark and one all-caps line over a vast white field.
@@ -335,6 +343,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Web Typography](../sites/web-typography.md): Practical guide that applies classic typographic principles to CSS and web pages, from choosing typefaces to responsive text and layout.
 - [Website Designs by Chris Lemke](../sites/chris-lemke-website-designs.md): Collection of 314 web design aesthetics, each with a design guide and a standalone HTML and CSS example page, plus an agent skill.
 - [Websites on Display](../sites/on-display.md): A searchable web design archive with filters for style, type, typeface, color, technology and performance.
+- [White Mausu](../sites/white-mausu.md): Irish chilli oil and sauce brand with an online shop in electric blue and pale yellow, ruled like a printed label with sunburst line patterns.
 - [Wuchang: Fallen Feathers](../sites/wuchang-fallen-feathers.md): An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.
 - [YouTube Rewind](../sites/youtube-rewind.md): A mosaic grid of memories with neo-brutalist styling, letting users explore the past through a collection of clips.
 - [Zian Lu](../sites/zian-lu.md): Shanghai designer's portfolio spanning brand identity, typography and motion experiments, with concise credits and project context.
