@@ -23,6 +23,8 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [3D Valley](../sites/3d-valley.md) — Free library of CC0 3D models, textures, HDRIs, skyboxes, sprites, animations, sounds and music, with MCP and REST API.
 - [3dicons](../sites/3dicons.md) — Open-source and premium 3D icons: the site says 1,500+ renders, with a CC0 V1 set, an online Pro editor and a Figma plugin.
 - [Abstract by Wannathis](../sites/abstract-by-wannathis.md) — A pack of sculptural abstract 3D objects in fuzzy, metallic, glass, and gradient finishes for expressive hero art and backgrounds.
+- [AI-AP](../sites/ai-ap.md) — Archive and annual books for American Illustration and American Photography, with artist portfolios and competition-winner galleries.
+- [ambientCG](../sites/ambientcg.md) — Free CC0 PBR textures, HDRIs, substances and 3D models for rendering, with direct downloads and an API.
 - [Anim8](../sites/anim8.md) — Browser editor that traces video into editable animated SVG and Lottie; MCP and CLI on Pro.
 - [Animated Icons](../sites/animated-icons.md) — 4,000+ recolourable Lottie/SVG/GIF icons; free tier plus one-time All-Access, no attribution needed.
 - [AppShot Gallery](../sites/appshot-gallery.md) — 828 real App Store listing screenshot sets and icons, filterable by genre, style and tone, plus an MCP for search and screenshot generation.
@@ -39,7 +41,9 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Boxicons](../sites/boxicons.md) — Rounded UI icons with a free core, paid Pro packs and weights, framework packages, a CLI and a SKILL.md for coding agents.
 - [brandmd](../sites/brandmd.md) — Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
 - [Circle Loaders](../sites/circle-loaders.md) — 24 standalone animated SVG loading spinners.
+- [Cleveland Museum of Art Open Access](../sites/cleveland-open-access.md) — Open Access programme of the Cleveland Museum of Art with CC0 images of public-domain works and metadata for the whole collection.
 - [Collletttivo](../sites/collletttivo.md) — Independent open-source type foundry with 16 OFL typefaces, specimens and downloads, free for personal and commercial work.
+- [Cooper Hewitt Collection](../sites/cooper-hewitt.md) — Smithsonian Design Museum collection of 215,000+ objects across 30 centuries of design, searchable online with images and some open data.
 - [Craftwork](../sites/craftwork.md) — 40,000+ illustrations, mockups, fonts and templates; the Pro plan adds an OAuth MCP server and an agent setup wizard.
 - [Creatica](../sites/creatica.md) — Open source generator with 59 SVG and PNG background styles, deterministic seeds, CLI, MCP and Figma or code export.
 - [css.gg (stale)](../sites/css-gg.md) — 704 icons drawn in pure CSS, also as SVG and TSX; relicensed in 2024 to personal non-commercial use, so pin MIT v2.1.1.
@@ -53,6 +57,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [DesignEng](../sites/designeng-tools.md) — About 200 design-engineering links by category (component kits, icons, tools, agent skills, inspiration, people) with pricing filters and saves.
 - [Devault ASCII](../sites/devault-ascii.md) — Browser generator that redraws an image or video as ASCII, braille, halftone dots or dither, with CRT-style finishing controls and a hold-to-compare toggle.
 - [Devicon](../sites/devicon.md) — MIT set of language and dev-tool logos as SVG and a font, made for tech-stack rows.
+- [Directory of Illustration](../sites/directory-of-illustration.md) — Long-running showcase of professional illustration portfolios, with artist directories, ads and resources from Workbook Creative.
 - [Diseño Nacional](../sites/diseno-nacional.md) — Free graphic design archive of Chile with about 5,000 images from 1840 to 2000 across posters, editorial, advertising, brands and illustration.
 - [Dither Garden](../sites/dither-garden.md) — Browser dithering studio with classic diffusion, ordered and noise-based patterns, plus text export.
 - [Dither Me This](../sites/doodad-dither-me-this.md) — Browser image dithering tool with retro palette presets and controls for diffusion, ordered and random patterns.
@@ -85,6 +90,8 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Haikei](../sites/haikei.md) — Free SVG generator for unique backgrounds and decorative visuals: waves, blobs, grids and gradients, exportable as SVG or PNG.
 - [Halftone Maker](../sites/halftone-maker.md) — Browser studio for vector halftone and stipple images, with shape, grid, colour and sampling controls.
 - [Heroicons (stale)](../sites/heroicons.md) — Tailwind Labs' MIT set of 316 icons, each drawn in outline, solid, mini and micro sizes, with React and Vue packages.
+- [Historic New England Wallpaper](../sites/historic-new-england-wallpaper.md) — Collection of historic wallpapers at Historic New England, documenting patterns, colours and production from the 18th to 20th centuries.
+- [History of Advertising Trust](../sites/history-of-advertising-trust.md) — UK archive of British advertising heritage with commercials, print ads, brand archaeology and research services.
 - [HK Grotesk Wide](../sites/hk-grotesk-wide.md) — A wide display family presented with bold green poster layouts and an editable preview across every weight.
 - [HorizonX](../sites/horizonx.md) — Premium UI kits, textures, shaders and mockups for vibe coders, with React and Tailwind code, Figma and MCP.
 - [HTTP Cats](../sites/http-cats.md) — An image per HTTP status code plus JSON with MDN's description; MIT code, photographs with no separate licence.
@@ -101,6 +108,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Ideogram](../sites/ideogram.md) — AI image, vector and video platform with a lavender editorial hero, plan cards, open weights, API, MCP and CLI access.
 - [Ikonik](../sites/ikonik.md) — 50,000+ icons gathered from 44 open-source packs, with a built-in SVG editor and copy as SVG or JSX; each pack keeps its own free licence.
 - [Illos](../sites/illos.md) — Animated SVG illustrations that stay on-style, generated through skills for Claude Code, Cursor and Codex.
+- [IllustrationX](../sites/illustrationx.md) — Global illustration agency representing 200+ illustrators and animators, with portfolios browsable by style and sector.
 - [Imageory](../sites/imageory.md) — Small personal gallery of 125 AI-generated backgrounds and textures, each with its full prompt ready to copy; no licence stated.
 - [Inkword](../sites/inkword.md) — Turns one word into a small editable SVG editorial drawing in six fixed styles; private beta.
 - [Insposite](../sites/insposite.md) — Hand-picked list of 70 inspiration sites, designer portfolios and tools for design engineers, with its data file public on GitHub.
@@ -165,6 +173,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Recent](../sites/recent-design.md) — Curated visual feeds for websites and other design work, with source links, style tags and a directory of third-party agent skills.
 - [Reicon](../sites/reicon.md) — 2,630 MIT UI icons in Outline and Filled, with framework packages, llms files and an MCP server.
 - [Remix Icon](../sites/remix-icon.md) — About 3,230 line-and-fill system icons with an official MCP server, under a custom free licence since January 2026.
+- [RIBApix](../sites/ribapix.md) — Architectural image library from the Royal Institute of British Architects, with photographs, drawings, plans and featured collections.
 - [Rive](../sites/rive.md) — State-machine vector editor with MIT runtimes, an agent-friendly CLI and a local MCP; exporting needs a paid seat.
 - [Rueya Supply](../sites/rueya-supply.md) — Pre-launch shop whose one screen pairs 41.6px type at weight 300 on a 1.02 line height with an airy 1.75 body, over a cream-to-orange gradient.
 - [Rune Icons](../sites/rune-icons.md) — 223 Apache-2.0 glyphs, each in up to five styles including pixelated and glass, editable in the browser.
@@ -185,6 +194,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Simple Icons](../sites/simple-icons.md) — The standard CC0 set of 3,461 one-colour brand logos, with official hex colours and a colour CDN.
 - [Slidshift](../sites/slidshift.md) — Library of 1,180 designed presentation slides in 45 categories, copyable to Figma or as HTML for AI chats; 135 free.
 - [SND](../sites/snd.md) — A small library of handcrafted UI sounds with an npm package that plays them from code.
+- [Society of Illustrators](../sites/society-of-illustrators.md) — New York society for illustration with exhibitions, awards, membership, events and illustration history resources.
 - [Sonniss](../sites/sonniss.md) — A marketplace of interface sound libraries: 185 packs of clicks, confirms and alerts, royalty-free commercial (at review).
 - [soundcn](../sites/soundcn.md) — 813 recorded UI and game sounds installed via shadcn CLI; 110 Blizzard clips are non-commercial only.
 - [Spherium](../sites/spherium.md) — A WebGL globe editor for styling world maps as dot fields and exporting the result as SVG.
@@ -199,6 +209,9 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [SVGO](../sites/svgo.md) — MIT SVG optimizer for Node.js and the command line, with a JavaScript API and plugins for common build tools.
 - [Tabbied](../sites/tabbied.md) — 338 seeded geometric patterns as an MIT npm/React package, with a CLI and a hosted MCP.
 - [Tabler Icons](../sites/tabler-icons.md) — Over 6,200 MIT outline and filled icons on a 2px grid, with packages for every major framework and llms.txt docs.
+- [Textile Hive](../sites/textile-hive.md) — Digital textile archive and library with fabric collections, material culture, video archive and membership access.
+- [The Met Collection](../sites/met-open-access.md) — Metropolitan Museum collection of 534,000+ works with Open Access images under CC0, a search API and public datasets.
+- [The Rookies](../sites/the-rookies.md) — Community and competition for emerging digital artists, with portfolios across games, film, animation, design and motion.
 - [theSVG](../sites/thesvg.md) — 7,400+ brand and cloud icons with light, dark and wordmark variants, MCP, skill and CLI; licences vary per file.
 - [Tokokino](../sites/tokokino.md) — A browser editor with reusable device-frame, screenshot and animated product-demo compositions.
 - [Too Much Type](../sites/too-much-type.md) — Experimental type foundry and specimen lab with interactive variable fonts, browser controls and downloadable font projects.
@@ -215,11 +228,13 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [useAnimations](../sites/useanimations.md) — 87 free micro-animated icons (SVG + Lottie) and a React package; attribution required, licence inconsistent.
 - [Uwarp](../sites/uwarp.md) — Free collection of browser tools for designers, from image and document converters to icons, colour and media.
 - [V-Fonts](../sites/v-fonts.md) — Searchable variable-font catalogue with live specimens, adjustable axes, metadata and per-family licensing links.
+- [V&A Illustration](../sites/v-and-a-illustration.md) — V&A collection area for illustration from the 15th century to today, covering botanical art, book illustration, prints and digital art.
 - [Vector Halftone Maker](../sites/vector-halftone-maker.md) — Lightweight browser tool for turning an image into configurable dot grids, pixel-like shapes and PNG or SVG exports.
 - [Velvetyne (broken)](../sites/velvetyne.md) — French libre collective with 41 experimental display faces, mostly OFL; credit requested, don't crawl it.
 - [Venust Backgrounds](../sites/venust-backgrounds.md) — CC0 AI hero backgrounds sorted by page slot, each with its prompt; llms.txt and Markdown for agents.
 - [Wakamai Fondue](../sites/wakamai-fondue.md) — Drop in a font to see its OpenType features, variable axes and glyphs, then get ready-made CSS, all in-browser.
 - [Whirrls](../sites/whirrls.md) — Playful one-time illustration pack with 800+ hand-drawn decorative elements, Figma and SVG files, and a bright doodle-covered landing page.
+- [World Illustration Awards](../sites/world-illustration-awards.md) — International illustration awards from the Association of Illustrators and Ingram Prize, with a searchable archive of winning projects.
 - [Xnapper](../sites/xnapper.md) — A screenshot app whose homepage demonstrates framing, backgrounds, ratios and redaction in its own editor UI.
 <!-- atlas:sources:end -->
 
