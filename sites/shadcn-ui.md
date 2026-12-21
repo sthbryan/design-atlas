@@ -8,9 +8,9 @@ topics: [components, documentation, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, llms-txt, cli, registry, skill]
 pricing: free
-licence: free; MIT licence in the shadcn-ui/ui repository (about 125k GitHub stars at review)
+licence: free; MIT licence in the shadcn-ui/ui repository (about 131k GitHub stars at review)
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [base-ui, radix, base-cn, magic-ui, aceternity-ui, mapcn, uiable, 21st-dev]
 ---
@@ -20,7 +20,7 @@ related: [base-ui, radix, base-cn, magic-ui, aceternity-ui, mapcn, uiable, 21st-
 
 ## What it is
 
-Described as "the foundation for your design system": accessible, composable React components with thoughtful defaults, meant to be copied into your repo and freely edited rather than installed as a closed dependency. It's the de-facto standard other libraries in this atlas (Magic UI, Aceternity, mapcn, UIAble) build on top of.
+Described as "the foundation for your design system": accessible, composable React components with thoughtful defaults, meant to be copied into your repo and freely edited rather than installed as a closed dependency. It's the de-facto standard other libraries in this atlas (Magic UI, Aceternity, mapcn, UIAble) build on top of. Recent additions include Trace, Code Block and AI Elements.
 
 The same components ship for more than one set of primitives. Since July 2026 new projects start on [Base UI](base-ui.md) by default. [Radix](radix.md), the original base, is still fully supported (`npx shadcn init -b radix`), and a React Aria base followed later that month. The component API stays the same whichever base you pick; only the underlying implementation changes.
 

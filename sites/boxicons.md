@@ -1,16 +1,16 @@
 ---
 title: Boxicons
-description: Rounded UI icons with a free core, paid Pro packs and weights, framework packages, a CLI and a SKILL.md for coding agents.
+description: Rounded UI icons with a free core, paid Pro packs and weights, framework packages, an MCP server and a SKILL.md for agents.
 url: https://boxicons.com
 type: icon-library
-formats: icon library · CLI · agent skill file
+formats: icon library · CLI · MCP server · agent skill file
 topics: [icons, assets, agents-and-prompts]
 verdict: useful
-agent: [cli, skill]
+agent: [cli, skill, mcp]
 pricing: freemium
-licence: Freemium. The free docs put icons under CC 4.0, fonts under SIL OFL 1.1 and code under MIT, while GitHub and the npm packages say MIT. Pro is $39 a year for one user, $99 for up to 8 seats and $249 for up to 30, under a proprietary licence
+licence: "Freemium. The Free Licence (updated 30 November 2026) covers version 4+ Basic and Filled in Regular style at Normal weight plus Brands, for personal and commercial use, and forbids use to train or feed AI models. Pro is $49 a year or $99 lifetime for one seat; Team is $99 a year or $199 lifetime with 3 seats included (up to 100, extra seats $15 a year or $59 one-time), under a proprietary licence"
 licence_class: mixed
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [bootstrap-icons, iconsax, hugeicons, iconify, simple-icons]
 ---
@@ -20,11 +20,11 @@ related: [bootstrap-icons, iconsax, hugeicons, iconify, simple-icons]
 
 ## What it is
 
-Boxicons is a long-running open-source icon set that relaunched as version 3 in February 2026 with a paid Pro tier. The repository moved from `atisawd/boxicons` to `box-icons/boxicons` (about 3,200 stars at review). The free core holds 1,884 outline (Basic) icons, a matching Filled set and 295 brand logos on a 24×24 grid. According to the site, Pro raises the total past 50,000 across five packs (Basic, Filled, Duotone, Duotone Solid, Duotone Mix), three styles (regular, rounded, sharp) and three weights. The site banner already announces a v4.
+Boxicons is a long-running icon set that relaunched as a paid Pro tier in February 2026. The repository is `box-icons/boxicons` (about 3,200 stars at review). Version 4 at review lists 2,141 icons, with 1,789 in each of seven packs (Basic, Filled, Stroke, Duotone, Duotone Solid, Duotone Mix, Stroke Duotone), plus 352 brand logos, seven corner styles and five weights. The free tier includes 3,800+ icons (Basic, Filled and Brands in the Regular style), while Pro unlocks every pack, style and weight.
 
 ## When to open it
 
-Open it when you want a friendly, rounded UI set with a matching filled twin and brand logos in one family, or when a project already uses the older v2 `bx` classes. Pro makes sense only if you need the duotone packs or several weights.
+Open it when you want a friendly, rounded UI set with a matching filled twin and brand logos in one family, or when a project already uses the older v2 `bx` classes. Pro makes sense only if you need the stroke or duotone packs, other corner styles or several weights.
 
 ## Most useful
 
@@ -36,13 +36,13 @@ Open it when you want a friendly, rounded UI set with a matching filled twin and
 
 ## Using it with agents
 
-The `@boxicons/core` package includes a `SKILL.md` written for coding assistants. It lists the version, every free icon name, the install commands and naming rules (kebab-case files become PascalCase components, and names that start with a digit get an `Icon` prefix). The interactive `npx @boxicons/cli` offers to copy it into `.cursor/skills/boxicons/`. Other agents can read it from `node_modules/@boxicons/core/SKILL.md`. There is no MCP server or llms.txt.
+The `@boxicons/core` package includes a `SKILL.md` written for coding assistants. It lists the version, every free icon name, the install commands and naming rules (kebab-case files become PascalCase components, and names that start with a digit get an `Icon` prefix). The interactive `npx @boxicons/cli` offers to copy it into `.cursor/skills/boxicons/`. Other agents can read it from `node_modules/@boxicons/core/SKILL.md`. There is also an MCP server at `https://mcp.boxicons.com/mcp` and agent docs at `docs.boxicons.com`.
 
 ## Watch out for
 
 - Two generations live side by side. The npm package `boxicons` (about 240,000 downloads a month) is still v2.1.4 from 2022, with different class names, while the new `@boxicons/*` packages are far less used so far
-- The licence story is inconsistent: the docs say CC 4.0 for icons, while the repository and npm list MIT. Keep attribution to be safe
-- Pro terms forbid using Pro icons in open-source projects, public kits or templates for third-party platforms, and in AI training data. Seats are capped per plan
+- Licences changed with version 4: the Free Licence covers Basic, Filled and Brands in the Regular style, while version 3 and earlier stay under the licences they shipped with. The Free Licence forbids using the icons to train or feed AI models and forbids text and data mining
+- Pro assets have their own proprietary licence, which limits redistribution and text and data mining. Seats are capped per plan
 - The CLI writes your Pro API key into `.npmrc`, so keep that file out of public repositories
 - Much of the site pushes sign-up and Pro, so check the free filter when browsing
 

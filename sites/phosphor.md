@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: Free. MIT licence across the core assets and the official packages
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [lucide, hugeicons, iconoir, remix-icon, shadcn-ui]
 ---
@@ -20,7 +20,7 @@ related: [lucide, hugeicons, iconoir, remix-icon, shadcn-ui]
 
 ## What it is
 
-Phosphor is an open-source icon family whose selling point is six weights of every glyph: Thin, Light, Regular, Bold, Fill and Duotone. The icons are designed on a 16×16 grid so they read well small and scale up, and the stroke data is kept in the source files. The `@phosphor-icons/core` catalog held about 1,530 icons at review, grouped into 18 categories that include brands. The project lives in the `phosphor-icons` GitHub organisation, with Tobias Fried listed as author; the homepage repository has about 7,500 stars. The website is a JavaScript app with a search, weight switcher, size and colour controls, and copy or download for each icon.
+Phosphor is an open-source icon family whose selling point is six weights of every glyph: Thin, Light, Regular, Bold, Fill and Duotone. The icons are designed on a 16×16 grid so they read well small and scale up, and the stroke data is kept in the source files. The `@phosphor-icons/core` asset set held 1,512 icons at review, drawn in six weights (9,072 SVG files), grouped into 18 categories that include brands. The project lives in the `phosphor-icons` GitHub organisation, with Tobias Fried listed as author; `phosphor-icons/react` has about 1,800 stars. The website is a JavaScript app with a search, weight switcher, size and colour controls, and copy or download for each icon.
 
 ## When to open it
 
@@ -42,7 +42,7 @@ There is no llms.txt or MCP server, so the agent works from the npm packages. Th
 ## Watch out for
 
 - Counts are out of date in places: the homepage README still says 1,248 icons, well below the current catalog
-- Releases have slowed. `@phosphor-icons/react` was last published in May 2025 and the core GitHub release tags are older still, although the repositories were touched in 2026
+- Releases have slowed. `@phosphor-icons/react` 2.1.10 was last published in May 2025 and the core GitHub release tags are older still, although the repositories were touched in 2026
 - Recent React docs use `Icon`-suffixed names (`HorseIcon`) while older examples use bare names, so match the style of the version you install
 - Duotone draws a second layer at reduced opacity in the current colour. Check contrast on coloured backgrounds before shipping it
 - The web font loads a separate stylesheet and font file per weight, so pulling in all six adds real weight to a page

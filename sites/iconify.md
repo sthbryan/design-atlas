@@ -1,6 +1,6 @@
 ---
 title: Iconify
-description: One naming scheme, API and toolchain over 200+ open icon sets and about 300k+ icons.
+description: One naming scheme, API and toolchain over 296 open icon sets and 300,000+ icons at review.
 url: https://iconify.design
 type: icon-library
 formats: icon framework · API · icon browser
@@ -10,7 +10,7 @@ agent: [api]
 pricing: free
 licence: Free, funded by sponsors. Most of the code is MIT (a few older packages are Apache 2.0 or GPL 2.0). Icons keep each set's own licence, which ranges from MIT and CC0 to CC BY, GPL and a few non-commercial sets
 licence_class: mixed
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [icons0, icon-foundry, iconoir, morphicons]
 ---
@@ -20,7 +20,7 @@ related: [icons0, icon-foundry, iconoir, morphicons]
 
 ## What it is
 
-Iconify is an open-source framework that puts a large number of open icon sets behind one naming scheme (`prefix:name`, such as `mdi:home` or `lucide:bell`), one data format and one API. It is built by Vjacheslav Trushkin, an Estonian developer. It began in 2016 as SimpleSVG and became a full-time project in 2020, now under Iconify OÜ. The site says it offers over 300,000 icons from more than 200 sets. When reviewed, the public API's collection list held 238 sets and about 378,000 icons, 16 of them hidden. The same data drives the icon-sets browser at icon-sets.iconify.design, framework components, CSS tools, design plugins and a hosted API.
+Iconify is an open-source framework that puts a large number of open icon sets behind one naming scheme (`prefix:name`, such as `mdi:home` or `lucide:bell`), one data format and one API. It is built by Vjacheslav Trushkin, an Estonian developer. It began in 2016 as SimpleSVG and became a full-time project in 2020, now under Iconify OÜ. The site says it offers over 300,000 icons. At review, the public API's collection list held 296 sets. The same data drives the icon-sets browser at icon-sets.iconify.design, framework components, CSS tools, design plugins and a hosted API.
 
 ## When to open it
 
@@ -42,11 +42,11 @@ There is no llms.txt or MCP server, but agents can use the API with no key. A se
 
 ## Watch out for
 
-- Licences vary by set. Of the 238 sets reviewed, 108 were MIT, 52 CC BY 4.0 (attribution needed), 31 Apache 2.0, and a handful GPL or CC BY-SA. Two are non-commercial (CC BY-NC and CC BY-NC-SA). Check the licence in each set's metadata before shipping
+- Licences vary by set. Of the 296 sets reviewed, 158 were MIT, 59 CC BY 4.0 (attribution needed), 33 Apache 2.0, 12 SIL OFL, 10 CC0, and a handful GPL or CC BY-SA. One is non-commercial (CC BY-NC 4.0). Check the licence in each set's metadata before shipping
 - On-demand components fetch icons from the public API as pages load. That adds a third-party request and a point of failure unless you bundle icons or host the API yourself
 - The public API is free, but the project asks heavy users to sponsor it, because the servers are paid for by donations
 - Brand-logo sets bring trademark limits that no open licence removes
-- Counts on the site (300k+ icons, 200+ sets) trail the live API
+- Counts change as sets are added; check the live API's collection list before relying on a set name
 
 ## Reusable ideas
 

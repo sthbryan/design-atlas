@@ -83,7 +83,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [CSSline](../sites/cssline.md) — A long-running web design gallery with tagged site previews, a tag browser and direct links to current sites.
 - [CTA Examples](../sites/ctaexamples.md) — Library of 100 CTA copy examples by goal (SaaS, trial, newsletter, survey and more) with copy-to-clipboard, plus CTA section designs.
 - [Cult UI](../sites/cult-ui.md) — Textured, distinctive marketing components and shader heroes built with Motion; paid blocks and templates.
-- [Curated](../sites/curated-design.md) — Live-site gallery filtered by industry and style, with a separate section library for comparing page blocks.
+- [Curated](../sites/curated-design.md) — Live-site gallery of 2,946 websites filtered by industry and style, with a section library for comparing page blocks.
 - [Cursor](../sites/cursor.md) — AI code editor landing page that turns an interactive product demo into the hero, making the coding workflow the visual story.
 - [CyberBrokers](../sites/cyberbrokers.md) — A sci-fi IP site built as a fictional futuristic OS, with holographic interfaces and glitchy components.
 - [Cyberpunk 2077](../sites/cyberpunk-2077.md) — The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.
@@ -96,7 +96,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [DesignSorcery](../sites/design-sorcery.md) — Website gallery with scroll-video previews, screenshot modes, and filters for visual style, framework, color and industry.
 - [Destiny](../sites/destiny.md) — Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.
 - [Detail](../sites/detail.md) — A software-quality landing page built around a stark diagonal chart graphic and short product evidence.
-- [Details](../sites/details.md) — About 3,155 hand-tagged captures of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.
+- [Details](../sites/details.md) — About 3,784 hand-tagged captures at review of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.
 - [DjectStudio](../sites/djectstudio.md) — Design store of Framer and Next.js website templates, Figma UI kits, decks, icons and mockups, with free assets and an All-Access pass.
 - [Droppy (getdroppy.app)](../sites/getdroppy.md) — Mac utility landing page with a vivid blue hero, animated product films and a modular gallery of notch interactions.
 - [Dune: Spice Wars](../sites/dune-spice-wars.md) — A strategy game site with a sci-fi theme, scrollytelling and large fonts on a dark base.
@@ -155,7 +155,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [HorizonX](../sites/horizonx.md) — Premium UI kits, textures, shaders and mockups for vibe coders, with React and Tailwind code, Figma and MCP.
 - [Hoverstate](../sites/hoverstate.md) — Curated gallery of real website and landing page designs, filterable by category, industry, style and technology.
 - [Huxley Saga](../sites/huxley-saga.md) — A cinematic sci-fi site with scroll-driven title sequences and full-bleed 3D character renders.
-- [HyperUI](../sites/hyperui.md) — Free MIT copy-paste Tailwind v4 snippets (about 540 with dark variants) for apps, marketing and a neobrutalism set, plus small tools.
+- [HyperUI](../sites/hyperui.md) — Free MIT copy-paste Tailwind v4 snippets checked for keyboard, RTL and dark mode, with llms.txt, MCP and six templates.
 - [Ichiban Motorcycle](../sites/ichiban-bike.md) — A single-site visual reference for restrained product storytelling with oversized color, a centered object and tightly ordered labels.
 - [Igloo Inc](../sites/igloo.md) — An Awwwards Site of the Year winner with an immersive 3D experience and scroll-driven interaction.
 - [Inspira UI](../sites/inspira-ui.md) — MIT animated component collection for Vue and Nuxt: 150 components for text effects, backgrounds, cards and visualizations, copied as source.

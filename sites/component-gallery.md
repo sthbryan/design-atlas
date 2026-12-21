@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: Not stated (free to access; the site's own code is built with Astro/Tailwind, no access restrictions mentioned)
 licence_class: not-stated
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [shadcn-ui, aceternity-ui, magic-ui, uiverse, kage]
 ---

@@ -8,9 +8,9 @@ topics: [inspiration, ux-patterns, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, llms-txt, api]
 pricing: freemium
-licence: Freemium. Free is limited (no flows, search or MCP, 3 collections); Pro is $10/month billed yearly or $15/month billed quarterly and includes MCP; Team is $16–24 per member per month and adds the REST API. Screens stay the property of the apps shown, and the proprietary terms restrict reuse
+licence: "Freemium. Free is limited (no flows, search or MCP, 3 collections); Pro is $10/month billed yearly or $15/month billed quarterly (student and educator 50% off) and includes MCP; Team is $16-24 per member per month and adds the REST API; Enterprise is custom. Finance+ is a $399/month add-on billed yearly on Team or Enterprise. Screens stay the property of the apps shown, and the proprietary terms restrict reuse"
 licence_class: proprietary-paid
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [collect-ui, good-ui, laws-of-ux, appshot-gallery, appinspo]
 ---
@@ -20,7 +20,7 @@ related: [collect-ui, good-ui, laws-of-ux, appshot-gallery, appinspo]
 
 ## What it is
 
-Mobbin is a searchable library of screenshots and recorded flows from shipped products, run by Mobbin Pte. Ltd. in Singapore since 2018. At review the homepage counted 1,428 apps, more than 621,500 screens and 323,900 flows, covering iOS apps, web apps and about 200 marketing sites, with new content added weekly. You can browse by app category, screen type (login, paywall, settings), UI element (bottom sheet, toast, tab bar) and flow (onboarding, checkout, subscribing). You can also search the text inside screenshots. Flows play as video or as a clickable prototype.
+Mobbin is a searchable library of screenshots and recorded flows from shipped products, run by Mobbin Pte. Ltd. in Singapore since 2018. At review the homepage counted more than 600,000 screens, covering iOS apps, web apps and marketing sites, with new content added weekly. You can browse by app category, screen type (login, paywall, settings), UI element (bottom sheet, toast, tab bar) and flow (onboarding, checkout, subscribing). You can also search the text inside screenshots. Flows play as video or as a clickable prototype.
 
 ## When to open it
 
@@ -33,6 +33,7 @@ Open Mobbin before designing a common screen or journey when you want to see how
 - **Text in screenshots**: search the copy itself, handy for microcopy research ("are you sure", "skip for now")
 - **Collections and Figma**: save references with notes, upload your own screenshots, or paste screens into Figma with the plugin (paid plans)
 - **Website sections**: heroes, pricing, testimonials and footers from the sites catalogue
+- **Finance+ add-on**: more than 60 finance and banking apps, on Team and Enterprise for $399 a month billed yearly
 
 ## Using it with agents
 
@@ -45,7 +46,7 @@ Mobbin is one of the few galleries with first-party agent access. The MCP server
 - Deep Search costs 5 AI credits per search. Credit limits start after a grace period that begins on 5 October 2026 and is expected to last about six months
 - The terms bar scraping, mirroring, or using AI to make derivative works or train models unless the terms or Mobbin allow it. They also say derivative works made with the service belong to Mobbin. Read clause 10 before building on retrieved screens
 - Screens belong to the apps shown. The terms allow limited citation with credit to the owners, under Singapore fair-use law
-- Counts disagree across pages: the About page still says 100k+ screenshots, the homepage says 621,500+
+- Counts disagree across pages: the About page still says 100k+ screenshots, the homepage says 600,000+ screens at review
 
 ## Reusable ideas
 

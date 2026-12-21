@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: Free. MIT licensed, with no paid tier or sign-up. Brand logos in the set remain their owners' trademarks
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [ionicons, boxicons, iconoir, iconify, simple-icons]
 ---
@@ -20,7 +20,7 @@ related: [ionicons, boxicons, iconoir, iconify, simple-icons]
 
 ## What it is
 
-Bootstrap Icons is the official icon set of the Bootstrap project, designed mainly by Mark Otto (@mdo) and kept in the `twbs/icons` repository (about 8,100 stars at review). Release 1.13.1 holds 2,078 icons, 705 of them `-fill` variants of an outline glyph. Every icon is drawn on a 16×16 grid as a flattened filled path, and uses `currentColor`. The npm package `bootstrap-icons` gets about 2.7 million downloads a month. It works with or without the Bootstrap CSS framework.
+Bootstrap Icons is the official icon set of the Bootstrap project, designed mainly by Mark Otto (@mdo) and kept in the `twbs/icons` repository (about 8,200 stars at review). Release 1.13.1 holds 2,078 icons, 705 of them `-fill` variants of an outline glyph. Every icon is drawn on a 16×16 grid as a flattened filled path, and uses `currentColor`. The npm package `bootstrap-icons` gets about 4.9 million downloads a month. It works with or without the Bootstrap CSS framework.
 
 ## When to open it
 

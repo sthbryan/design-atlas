@@ -8,9 +8,9 @@ topics: [landing-pages, inspiration]
 verdict: useful
 agent: [llms-txt]
 pricing: freemium
-licence: Free with limits; Pro costs $6 a month billed yearly ($72) at review. Terms from Landbook Sp. z o.o. (Poland) leave submitted work with its owners and forbid using Landbook's content or data for machine learning, AI training or commercial reuse without written consent
+licence: Free Basic plan with limits; Pro starts at $6 a month at review. Terms from Landbook Sp. z o.o. (Poland) leave submitted work with its owners and forbid using Landbook's content or data for machine learning, AI training or commercial reuse without written consent
 licence_class: proprietary-paid
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [lapa-ninja, landingfolio, landdding, landing-love, sections-wtf]
 ---
@@ -32,6 +32,7 @@ When you need depth rather than a quick feed: many years of landing pages, portf
 - **Filters** by category (landing page, portfolio, e-commerce, blog), industry, style, platform and colour, with a setting for how strictly colours match
 - **Motion** and **OG image** collections, plus old site versions and mobile previews on Pro
 - **Boards** for saving references (three on the free plan) and a copy-to-Figma feature
+- **Pro extras**: unlimited categories, sections, motion, headlines and OG images, analytics, more boards, screenshot downloads, ad-free browsing and 15% off templates
 - **Experts directory** that links featured work to agencies and freelancers
 
 ## Using it with agents
@@ -40,8 +41,8 @@ The `llms.txt` maps the gallery, section, template and expert URLs and asks you 
 
 ## Watch out for
 
-- Free access is limited on categories, sections, motion, headlines, OG images and search results
-- The Pro page's header says $9 a month while the plan card shows $6 a month billed yearly
+- Free access is limited on categories, sections, motion, headlines, OG images and search results, with 3 boards and 3 profile websites
+- Pro starts at $6 a month at review; check the billing interval shown at checkout
 - Screenshot downloads are a Pro feature; the images still belong to the featured sites
 - Template listings are affiliate links
 

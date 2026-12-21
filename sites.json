@@ -2489,9 +2489,9 @@
         "api"
       ],
       "pricing": "freemium",
-      "licence": "Free Guest plan up to 200 blocks; Premium $7/month or $70/year; Supporter $120/year; students get 50% off for two years. Proprietary terms (effective 8 November 2023): personal, non-commercial viewing licence, no scraping or crawling, no abusive API use. Its robots.txt signals search yes, AI training no. The SDK repo is MIT; the MCP and CLI repos carried no licence file at review",
+      "licence": "Free Guest plan up to 200 blocks; Premium $7/month or $70/year; Plus Plus $150/year; students get 50% off for two years. Proprietary terms (effective 8 November 2023): personal, non-commercial viewing licence, no scraping or crawling, no abusive API use. Its robots.txt signals search yes, AI training no. The SDK repo is MIT; the MCP and CLI repos carried no licence file at review",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "cosmos",
@@ -4165,7 +4165,7 @@
       "pricing": "free",
       "licence": "free; GNU GPL (source GPL v2 or later, binaries distributed under GPL v3; Cycles is Apache-2.0). What you make, including `.blend` files, belongs to you. Published add-ons must be GPL-compatible",
       "licence_class": "open-source-copyleft",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "poly-haven",
@@ -4470,7 +4470,7 @@
       "pricing": "free",
       "licence": "Free. MIT licensed, with no paid tier or sign-up. Brand logos in the set remain their owners' trademarks",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "ionicons",
@@ -4534,10 +4534,10 @@
       "slug": "boxicons",
       "path": "sites/boxicons.md",
       "title": "Boxicons",
-      "description": "Rounded UI icons with a free core, paid Pro packs and weights, framework packages, a CLI and a SKILL.md for coding agents.",
+      "description": "Rounded UI icons with a free core, paid Pro packs and weights, framework packages, an MCP server and a SKILL.md for agents.",
       "url": "https://boxicons.com",
       "type": "icon-library",
-      "formats": "icon library · CLI · agent skill file",
+      "formats": "icon library · CLI · MCP server · agent skill file",
       "topics": [
         "icons",
         "assets",
@@ -4546,12 +4546,13 @@
       "verdict": "useful",
       "agent": [
         "cli",
-        "skill"
+        "skill",
+        "mcp"
       ],
       "pricing": "freemium",
-      "licence": "Freemium. The free docs put icons under CC 4.0, fonts under SIL OFL 1.1 and code under MIT, while GitHub and the npm packages say MIT. Pro is $39 a year for one user, $99 for up to 8 seats and $249 for up to 30, under a proprietary licence",
+      "licence": "Freemium. The Free Licence (updated 30 November 2026) covers version 4+ Basic and Filled in Regular style at Normal weight plus Brands, for personal and commercial use, and forbids use to train or feed AI models. Pro is $49 a year or $99 lifetime for one seat; Team is $99 a year or $199 lifetime with 3 seats included (up to 100, extra seats $15 a year or $59 one-time), under a proprietary licence",
       "licence_class": "mixed",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "bootstrap-icons",
@@ -5225,7 +5226,7 @@
       "slug": "carbon-design-system",
       "path": "sites/carbon-design-system.md",
       "title": "Carbon Design System",
-      "description": "IBM's Apache-2.0 system: about 50 components, 2,775 icons and 1,576 pictograms, llms.txt, and an IBMid-gated MCP.",
+      "description": "IBM's Apache-2.0 system: about 50 components, 2,788 icons and 1,584 pictograms at review, llms.txt, and an IBMid-gated MCP.",
       "url": "https://carbondesignsystem.com",
       "type": "design-system",
       "formats": "design system · icon library · MCP",
@@ -5242,9 +5243,9 @@
         "skill"
       ],
       "pricing": "free",
-      "licence": "Free. The main monorepo (`carbon-design-system/carbon`) and the npm packages, including `@carbon/icons` and `@carbon/pictograms`, are Apache-2.0. The Carbon MCP server is a free public preview, but it needs an IBMid, and people outside IBM have to request access. Apache-2.0 grants no trademark rights, so keep the IBM name and logo out of your product.",
+      "licence": "Free. The main monorepo (`carbon-design-system/carbon`) and the npm packages, including `@carbon/icons` and `@carbon/pictograms`, are Apache-2.0. The Carbon MCP server needs an IBMid (w3id for IBMers) for OAuth. Apache-2.0 grants no trademark rights, so keep the IBM name and logo out of your product.",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "iconoir",
@@ -6314,7 +6315,7 @@
       "pricing": "free",
       "licence": "Not stated (free to access; the site's own code is built with Astro/Tailwind, no access restrictions mentioned)",
       "licence_class": "not-stated",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "shadcn-ui",
@@ -6549,7 +6550,7 @@
       "slug": "cosmos",
       "path": "sites/cosmos.md",
       "title": "Cosmos",
-      "description": "Ad-free mood-board platform with hex-colour and visual-similarity search, AI-image filtering and source captions; Premium $8/month.",
+      "description": "Ad-free mood-board platform with hex-colour and visual-similarity search, AI-image filtering and source captions; Plus $8/month.",
       "url": "https://www.cosmos.so",
       "type": "design-workspace",
       "formats": "visual bookmarking and mood-board platform · web, iOS, Android, browser extensions",
@@ -6560,9 +6561,9 @@
       "verdict": "useful",
       "agent": [],
       "pricing": "freemium",
-      "licence": "Free core plan; Premium is $8/month according to the site's llms.txt and structured data. Proprietary terms (Cosmos Entity, Inc., last updated 25 September 2025): automated access with bots, crawlers or data-mining tools is prohibited, the app licence is personal and non-commercial, and uploaders must own what they post. Saved images belong to their original creators",
+      "licence": "Free core plan; Plus is $8/month according to the site's llms.txt. Proprietary terms (Cosmos Entity, Inc.): automated access with bots, crawlers or data-mining tools is prohibited, the app licence is personal and non-commercial, and uploaders must own what they post. Saved images belong to their original creators",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "are-na",
@@ -7241,7 +7242,7 @@
       "slug": "curated-design",
       "path": "sites/curated-design.md",
       "title": "Curated",
-      "description": "Live-site gallery filtered by industry and style, with a separate section library for comparing page blocks.",
+      "description": "Live-site gallery of 2,946 websites filtered by industry and style, with a section library for comparing page blocks.",
       "url": "https://curated.design",
       "type": "gallery",
       "formats": "inspiration gallery · section library",
@@ -7255,7 +7256,7 @@
       "pricing": "freemium",
       "licence": "Free to browse the site gallery; Pro $9/month (7-day trial) for the full section library, advanced filters and CSV/Notion exports. The terms let you study and take ideas from the library but forbid redistributing, republishing or bulk-scraping it; sites shown belong to their owners",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "craftwork",
@@ -8890,7 +8891,7 @@
       "slug": "details",
       "path": "sites/details.md",
       "title": "Details",
-      "description": "About 3,155 hand-tagged captures of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.",
+      "description": "About 3,784 hand-tagged captures at review of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.",
       "url": "https://www.details.so",
       "type": "gallery",
       "formats": "inspiration gallery · code vault · MCP server",
@@ -8906,9 +8907,9 @@
         "llms-txt"
       ],
       "pricing": "freemium",
-      "licence": "Free Starter tier; Pro $9/mo (annual) or $12/mo (quarterly); Max $19/mo or $25/mo; Team $22 or $28 per seat per month; Lifetime $490 one-time. Proprietary: Vault code may be used in your own and client projects on a paid plan, but not redistributed or used to train models. Screenshots belong to the featured sites",
+      "licence": "Free Starter tier; Pro $9/mo (annual) or $12/mo (quarterly); Max $19/mo or $25/mo; Team $22 or $28 per seat per month; Lifetime $890 one-time. Proprietary: Vault code may be used in your own and client projects on a paid plan, but not redistributed or used to train models. Screenshots belong to the featured sites",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "60fps",
@@ -9684,7 +9685,7 @@
       "slug": "drei",
       "path": "sites/drei.md",
       "title": "Drei",
-      "description": "133 MIT helpers for React Three Fiber (staging, loaders, controls, materials), with llms.txt and a docs MCP.",
+      "description": "133 MIT helpers at review for React Three Fiber (staging, loaders, controls, materials), with llms.txt and a docs MCP.",
       "url": "https://drei.docs.pmnd.rs",
       "type": "component-library",
       "formats": "React component library (npm) · docs with llms.txt and MCP server",
@@ -9700,7 +9701,7 @@
       "pricing": "free",
       "licence": "free; MIT (repository `pmndrs/drei`)",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "react-three-fiber",
@@ -11182,9 +11183,9 @@
         "llms-txt"
       ],
       "pricing": "freemium",
-      "licence": "the core library is free under MIT (repo `themesberg/flowbite`, about 9.4k GitHub stars at review; copyright Themesberg/Bergside Inc). The docs code is CC BY 3.0. Flowbite Pro (blocks, templates, Figma system) is under a separate EULA, sold as Developer and Designer editions with lifetime updates; prices load at checkout and were not captured at review",
+      "licence": "the core library is free under MIT (repo `themesberg/flowbite`, about 9.4k GitHub stars at review; copyright Themesberg/Bergside Inc). The docs code is CC BY 3.0. Flowbite Pro (blocks, templates, Figma system) is under a separate EULA, sold as Developer and Designer editions with lifetime access and one year of support; prices load at checkout and were not captured at review",
       "licence_class": "mixed",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "typeui",
@@ -11677,7 +11678,7 @@
       "pricing": "free",
       "licence": "Free for personal and commercial use / two licences: 64 families under the proprietary ITF Free Font License (FFL v2.0, dated 17 Aug 2026), 36 under the SIL Open Font License",
       "licence_class": "mixed",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "fontsource",
@@ -11690,7 +11691,7 @@
       "slug": "fontsource",
       "path": "sites/fontsource.md",
       "title": "Fontsource",
-      "description": "2,100 open fonts packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.",
+      "description": "2,381 open fonts at review packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.",
       "url": "https://fontsource.org",
       "type": "font-library",
       "formats": "font library · npm packages · API",
@@ -11705,9 +11706,9 @@
         "prompts"
       ],
       "pricing": "free",
-      "licence": "Free / tooling MIT; each font keeps its own licence (2,056 of 2,100 families SIL OFL 1.1, 36 Apache-2.0, 5 Ubuntu Font Licence, a few CC0, MIT or Unlicense)",
+      "licence": "Free / tooling MIT; each font keeps its own licence (2,334 families SIL OFL 1.1, 1 OFL 1.1 + CC BY 4.0, 36 Apache-2.0, 5 Ubuntu Font Licence, 3 MIT, 1 CC0-1.0 and 1 Unlicense)",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "fontshare",
@@ -14892,10 +14893,10 @@
       "slug": "hyperui",
       "path": "sites/hyperui.md",
       "title": "HyperUI",
-      "description": "Free MIT copy-paste Tailwind v4 snippets (about 540 with dark variants) for apps, marketing and a neobrutalism set, plus small tools.",
+      "description": "Free MIT copy-paste Tailwind v4 snippets checked for keyboard, RTL and dark mode, with llms.txt, MCP and six templates.",
       "url": "https://www.hyperui.dev",
       "type": "component-library",
-      "formats": "copy-paste Tailwind CSS snippet collection with small browser tools",
+      "formats": "copy-paste Tailwind CSS snippet collection with MCP server and small browser tools",
       "topics": [
         "components",
         "landing-pages",
@@ -14903,11 +14904,14 @@
         "cta"
       ],
       "verdict": "useful",
-      "agent": [],
+      "agent": [
+        "llms-txt",
+        "mcp"
+      ],
       "pricing": "free",
-      "licence": "free; MIT (repo `markmead/hyperui`, about 12.2k GitHub stars at review); no paid tier",
+      "licence": "free; MIT (repo `markmead/hyperui`, about 12.3k GitHub stars at review); no paid tier",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "meraki-ui",
@@ -15050,7 +15054,7 @@
       "slug": "iconify",
       "path": "sites/iconify.md",
       "title": "Iconify",
-      "description": "One naming scheme, API and toolchain over 200+ open icon sets and about 300k+ icons.",
+      "description": "One naming scheme, API and toolchain over 296 open icon sets and 300,000+ icons at review.",
       "url": "https://iconify.design",
       "type": "icon-library",
       "formats": "icon framework · API · icon browser",
@@ -15066,7 +15070,7 @@
       "pricing": "free",
       "licence": "Free, funded by sponsors. Most of the code is MIT (a few older packages are Apache 2.0 or GPL 2.0). Icons keep each set's own licence, which ranges from MIT and CC0 to CC BY, GPL and a few non-commercial sets",
       "licence_class": "mixed",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "icons0",
@@ -17290,9 +17294,9 @@
         "llms-txt"
       ],
       "pricing": "freemium",
-      "licence": "Free with limits; Pro costs $6 a month billed yearly ($72) at review. Terms from Landbook Sp. z o.o. (Poland) leave submitted work with its owners and forbid using Landbook's content or data for machine learning, AI training or commercial reuse without written consent",
+      "licence": "Free Basic plan with limits; Pro starts at $6 a month at review. Terms from Landbook Sp. z o.o. (Poland) leave submitted work with its owners and forbid using Landbook's content or data for machine learning, AI training or commercial reuse without written consent",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "lapa-ninja",
@@ -18687,7 +18691,7 @@
       "slug": "lucide",
       "path": "sites/lucide.md",
       "title": "Lucide",
-      "description": "Community fork of Feather with about 1,850 ISC-licensed stroke icons, official packages for most frameworks, llms.txt docs and shadcn's default.",
+      "description": "Community fork of Feather with 2,199 ISC-licensed stroke icons at review, official packages for most frameworks, llms.txt docs and shadcn's default.",
       "url": "https://lucide.dev",
       "type": "icon-library",
       "formats": "icon library",
@@ -18703,7 +18707,7 @@
       "pricing": "free",
       "licence": "Free. ISC licence, with 115 icons inherited from Feather still covered by Feather's MIT licence (both notices are in the licence file)",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "feather",
@@ -20296,9 +20300,9 @@
         "api"
       ],
       "pricing": "freemium",
-      "licence": "Freemium. Free is limited (no flows, search or MCP, 3 collections); Pro is $10/month billed yearly or $15/month billed quarterly and includes MCP; Team is $16–24 per member per month and adds the REST API. Screens stay the property of the apps shown, and the proprietary terms restrict reuse",
+      "licence": "Freemium. Free is limited (no flows, search or MCP, 3 collections); Pro is $10/month billed yearly or $15/month billed quarterly (student and educator 50% off) and includes MCP; Team is $16-24 per member per month and adds the REST API; Enterprise is custom. Finance+ is a $399/month add-on billed yearly on Team or Enterprise. Screens stay the property of the apps shown, and the proprietary terms restrict reuse",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "collect-ui",
@@ -20725,9 +20729,9 @@
         "skill"
       ],
       "pricing": "freemium",
-      "licence": "Free and MIT for the `motion`, `motion/react` and `motion-v` packages; Motion+ is a one-time Personal licence (the site's structured data lists £299) or an annual per-seat Business plan; Motion Studio is a separate subscription",
+      "licence": "Free and MIT for the `motion`, `motion/react` and `motion-v` packages; Motion+ is a one-time Personal licence ($399 USD in the site's structured data) or an annual per-seat Business plan; Motion Studio is a separate subscription",
       "licence_class": "mixed",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "motion-primitives",
@@ -24055,7 +24059,7 @@
       "pricing": "free",
       "licence": "Free. MIT licence across the core assets and the official packages",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "lucide",
@@ -26415,10 +26419,10 @@
       "slug": "rive",
       "path": "sites/rive.md",
       "title": "Rive",
-      "description": "State-machine vector editor with MIT runtimes, an agent-friendly CLI and a local MCP; exporting needs a paid seat.",
+      "description": "Agent-native 2D and 3D engine with an RML-based CLI, MIT runtimes and a paid editor; free exports play a splash screen.",
       "url": "https://rive.app",
       "type": "tool",
-      "formats": "tool · animation editor · runtimes · CLI · MCP server",
+      "formats": "tool · animation editor · runtimes · CLI",
       "topics": [
         "motion",
         "assets",
@@ -26426,14 +26430,13 @@
       ],
       "verdict": "very-useful",
       "agent": [
-        "mcp",
         "llms-txt",
         "cli"
       ],
       "pricing": "freemium",
-      "licence": "Free plan (3 collaborative files, no runtime export); Cadet, Voyager and Enterprise per seat, with exact prices that differ between the pricing page and the docs at review / closed commercial editor; official runtimes MIT; Marketplace files CC BY",
+      "licence": "Free plan ($0; unlimited local builds, 50 publishes or pushes per month, free exports play a splash screen); Cadet $9/seat/month (up to 3 seats), Voyager $32/seat/month (up to 25 seats, 5,000 CLI publishes/month per seat), Enterprise $120/seat/month; closed commercial editor and CLI; official runtimes MIT; Marketplace files CC BY",
       "licence_class": "mixed",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "lottiefiles",
@@ -27906,9 +27909,9 @@
         "skill"
       ],
       "pricing": "free",
-      "licence": "free; MIT licence in the shadcn-ui/ui repository (about 125k GitHub stars at review)",
+      "licence": "free; MIT licence in the shadcn-ui/ui repository (about 131k GitHub stars at review)",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "base-ui",
@@ -27925,7 +27928,7 @@
       "slug": "shadcnblocks",
       "path": "sites/shadcnblocks.md",
       "title": "shadcnblocks",
-      "description": "2,000+ paid shadcn marketing and app blocks in Radix, Base UI and React Aria builds, via CLI or MCP.",
+      "description": "4,000+ paid shadcn marketing and app blocks and templates at review, in Radix, Base UI and React Aria builds, via CLI or MCP.",
       "url": "https://www.shadcnblocks.com",
       "type": "component-registry",
       "formats": "component registry (shadcn/ui) · blocks · templates · Figma kit",
@@ -27940,9 +27943,9 @@
         "registry"
       ],
       "pricing": "freemium",
-      "licence": "freemium. A small set of free blocks (some need a free login); lifetime plans at $149 (Pro), $299 (Premium) and $399 (Elite) at review, plus a Team licence for up to 10 people. Paid code is under a proprietary licence (see Watch out for). The older free repo `shadcnblocks/shadcn-ui-blocks` is MIT plus a Commons Clause (about 400 stars, last push October 2025).",
+      "licence": "freemium. A small set of free blocks (some need a free login); lifetime plans at $149 (Pro), $299 (Premium) and $399 (Elite) at review, plus a Team licence for up to 10 people. Paid code is under a proprietary licence (see Watch out for). The older free repo `shadcnblocks/shadcn-ui-blocks` is MIT plus a Commons Clause (about 420 stars, last push October 2025).",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "shadcn-ui",
@@ -28633,7 +28636,7 @@
       "slug": "simple-icons",
       "path": "sites/simple-icons.md",
       "title": "Simple Icons",
-      "description": "The standard CC0 set of 3,461 one-colour brand logos, with official hex colours and a colour CDN.",
+      "description": "The standard CC0 set of 3,478 one-colour brand logos at review, with official hex colours and a colour CDN.",
       "url": "https://simpleicons.org",
       "type": "icon-library",
       "formats": "brand logo library",
@@ -28646,7 +28649,7 @@
       "pricing": "free",
       "licence": "Free. The project is released under CC0 1.0, but the disclaimer says that does not make every icon CC0: some carry their own licence, and all remain their owners' trademarks",
       "licence_class": "mixed",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "thesvg",
@@ -29480,9 +29483,9 @@
         "llms-txt"
       ],
       "pricing": "freemium",
-      "licence": "freemium; Free plan with limited files and a watermark on web exports, Hobby $12, Pro $25 and Max $60 per seat per month billed yearly ($15, $30 and $70 monthly), Enterprise on request. The editor and runtime are proprietary; community files default to Spline's \"Standard Commercial License\" for remixing",
+      "licence": "freemium; Free plan with limited files, 20 MCP calls/day and a watermark on web exports; Hobby $12, Pro $25 and Max $60 per seat per month billed yearly ($15, $30 and $70 monthly), with 2,000, 3,000 and 10,000 monthly credits per seat; Enterprise on request. The editor and runtime are proprietary; community files default to Spline's 'Standard Commercial License' for remixing",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "threejs",
@@ -30733,7 +30736,7 @@
       "slug": "tabler-icons",
       "path": "sites/tabler-icons.md",
       "title": "Tabler Icons",
-      "description": "Over 6,200 MIT outline and filled icons on a 2px grid, with packages for every major framework and llms.txt docs.",
+      "description": "7,009 MIT outline and filled icons at review on a 2px grid, with packages for every major framework and llms.txt docs.",
       "url": "https://tabler.io/icons",
       "type": "icon-library",
       "formats": "icon library",
@@ -30749,7 +30752,7 @@
       "pricing": "freemium",
       "licence": "Free. The icon source is MIT for personal and commercial use. Optional paid bundles ($9 for compiled PNG, PDF and web font files; $69 for an all-products package with premium templates and illustrations) are one-time payments that support the project",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "lucide",
@@ -31450,7 +31453,7 @@
       "slug": "threejs",
       "path": "sites/threejs.md",
       "title": "Three.js",
-      "description": "The default MIT WebGL/WebGPU library: 607 examples, an editor, TSL, and an llms.txt with rules for code generators.",
+      "description": "The default MIT WebGL/WebGPU library: 621 examples at review, an editor, TSL, and an llms.txt with rules for code generators.",
       "url": "https://threejs.org",
       "type": "js-library",
       "formats": "JavaScript 3D library (npm) · docs, manual and examples with llms.txt",
@@ -31465,7 +31468,7 @@
       "pricing": "free",
       "licence": "free; MIT (repository `mrdoob/three.js`). Some sample models and textures in the examples carry their own licences, credited on each example",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "react-three-fiber",

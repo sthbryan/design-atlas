@@ -1,6 +1,6 @@
 ---
 title: Cosmos
-description: Ad-free mood-board platform with hex-colour and visual-similarity search, AI-image filtering and source captions; Premium $8/month.
+description: Ad-free mood-board platform with hex-colour and visual-similarity search, AI-image filtering and source captions; Plus $8/month.
 url: https://www.cosmos.so
 type: design-workspace
 formats: visual bookmarking and mood-board platform · web, iOS, Android, browser extensions
@@ -8,9 +8,9 @@ topics: [inspiration, color]
 verdict: useful
 agent: []
 pricing: freemium
-licence: "Free core plan; Premium is $8/month according to the site's llms.txt and structured data. Proprietary terms (Cosmos Entity, Inc., last updated 25 September 2025): automated access with bots, crawlers or data-mining tools is prohibited, the app licence is personal and non-commercial, and uploaders must own what they post. Saved images belong to their original creators"
+licence: "Free core plan; Plus is $8/month according to the site's llms.txt. Proprietary terms (Cosmos Entity, Inc.): automated access with bots, crawlers or data-mining tools is prohibited, the app licence is personal and non-commercial, and uploaders must own what they post. Saved images belong to their original creators"
 licence_class: proprietary-paid
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [are-na, pinterest, designspiration, appinspo, browse-cool]
 ---
@@ -40,7 +40,7 @@ No official API, MCP or data export for agents; the llms.txt only describes the 
 
 ## Watch out for
 
-- Sources differ on what is free: the llms.txt says collaboration is free for everyone, while the help centre lists collaboration, bulk ZIP export, grid sizes and short usernames under Premium.
+- Sources differ on what is free: the llms.txt says collaboration is free for everyone, while the help centre lists collaboration, bulk ZIP export, grid sizes and short usernames under the paid plan.
 - AI captions are a research aid, not proof of authorship. Check the source before crediting anyone.
 - Everything you save is third-party work with no reuse rights attached.
 

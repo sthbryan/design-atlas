@@ -1,6 +1,6 @@
 ---
 title: Curated
-description: Live-site gallery filtered by industry and style, with a separate section library for comparing page blocks.
+description: Live-site gallery of 2,946 websites filtered by industry and style, with a section library for comparing page blocks.
 url: https://curated.design
 type: gallery
 formats: inspiration gallery · section library
@@ -10,7 +10,7 @@ agent: []
 pricing: freemium
 licence: Free to browse the site gallery; Pro $9/month (7-day trial) for the full section library, advanced filters and CSV/Notion exports. The terms let you study and take ideas from the library but forbid redistributing, republishing or bulk-scraping it; sites shown belong to their owners
 licence_class: proprietary-paid
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [craftwork, sections-wtf, seesaw, minimal-gallery, dark-mode-design]
 ---
@@ -20,7 +20,7 @@ related: [craftwork, sections-wtf, seesaw, minimal-gallery, dark-mode-design]
 
 ## What it is
 
-Curated is a gallery of live websites, each reviewed by a person and filed by industry and visual style, with every record linking to the real page. It is run by the team behind [Craftwork](craftwork.md). Its changelog says it began on Webflow in 2022, spent about eleven months as a section of craftwork.design, and returned to its own domain in August 2026. Alongside the site gallery it keeps a section library of page blocks such as heroes, pricing tables, footers and FAQs.
+Curated is a gallery of 2,946 live websites at review, each reviewed by a person and filed by industry and visual style, with every record linking to the real page. It is run by the team behind [Craftwork](craftwork.md). Its changelog says it began on Webflow in 2022, spent about eleven months as a section of craftwork.design, and returned to its own domain in August 2026. Alongside the site gallery it keeps a section library of page blocks such as heroes, pricing tables, footers and FAQs, and pitches real sections from handpicked websites assembled into a page for a coding agent.
 
 ## When to open it
 
@@ -30,14 +30,14 @@ Curated is a gallery of live websites, each reviewed by a person and filed by in
 
 ## Most useful
 
-- The [style and industry shelves](https://curated.design/inspiration/) combine visual direction with the kind of site. The neobrutalism shelf currently shows 83 records, including agency, portfolio, product and finance examples.
+- The [style and industry shelves](https://curated.design/inspiration/) combine visual direction with the kind of site. The neobrutalism shelf includes agency, portfolio, product and finance examples.
 - Individual records show their category and style tags, a screenshot, and a **Live at** link. For example, [Basement Studio](https://curated.design/sites/s/44841/) is tagged Neobrutalism, Animated, Colorful and Dark and links to [basement.studio](https://basement.studio/); [Tinloof](https://curated.design/sites/s/44837/) is tagged Neobrutalism and Minimal and links to [tinloof.com](https://tinloof.com/).
 - The separate [section library](https://curated.design/sections/) groups examples by type and links each section to the page it came from. A sample is free; the full library is part of Pro.
 - Browsing the full website collection is free. Pro is $9/month with a seven-day trial; it adds the full section library, unlimited bookmarks, advanced filters and CSV exports.
 
 ## Using it with agents
 
-No MCP, llms.txt or API is listed. For a visual request, open the matching shelf, choose two or three records, then follow **Live at** to the real sites. Inspect them in the browser at desktop and mobile widths; compare the page structure, typography, spacing, colour, borders and interaction, and tell the agent which specific decisions to adapt. For instance, start from the [neobrutalism shelf](https://curated.design/inspiration/neobrutalism/) and compare [Basement Studio](https://basement.studio/) with [Tinloof](https://tinloof.com/) rather than treating the style label as the whole brief. Pro's CSV export can keep a reference list with a project brief.
+No MCP or API is listed, and `llms.txt` returned 404 at review, although the site now pitches sections assembled into a page for a coding agent. For a visual request, open the matching shelf, choose two or three records, then follow **Live at** to the real sites. Inspect them in the browser at desktop and mobile widths; compare the page structure, typography, spacing, colour, borders and interaction, and tell the agent which specific decisions to adapt. For instance, start from the [neobrutalism shelf](https://curated.design/inspiration/neobrutalism/) and compare [Basement Studio](https://basement.studio/) with [Tinloof](https://tinloof.com/) rather than treating the style label as the whole brief. Pro's CSV export can keep a reference list with a project brief.
 
 ## Watch out for
 
