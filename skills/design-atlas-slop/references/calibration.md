@@ -30,6 +30,10 @@ No new signal fired on a designed site. Default metadata fired on nine of twelve
 
 Rejected in this run: a "trusted by" logo wall with unlinked logos fired on Figma and Raycast as often as on builder pages, and counting settled `opacity: 1; transform: none` styles below 20 fired on Stripe and Figma. Placeholder, stock and AI-generated images fired on neither set; they stay because each is a direct leftover, covered by tests.
 
+## Token drift, 2026-12-21 (draft)
+
+Two colour signals from token-drift counting: `accent-sprawl` (five or more separate accent hue families) and `mixed-greys` (warm and cool tinted greys side by side). Eleven of the twelve designed sites were captured again (this site's capture failed). At four hue families `accent-sprawl` fired on Basecamp, a deliberately colourful brand, so the threshold is five; at five neither signal fired on any designed site, and no designed score rose. The builder pages from the earlier runs were not recorded, so the builder side has not been re-run: the signals stay at severity 1 until a builder set shows they widen the gap.
+
 ## What the runs changed
 
 - Current builder output avoids the old tells (Inter, violet gradients) and lands on a newer default: a display serif over a grotesk with mono labels, cream with a rust accent, numbered steps and three price tiers. Signals `editorial-default-pairing`, `warm-editorial-palette` and `stock-sections` cover it.

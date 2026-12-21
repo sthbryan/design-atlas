@@ -72,6 +72,20 @@
       "fix": "Derive the accent from a brand constraint and check it on a button, a link and a selected row."
     },
     {
+      "id": "accent-sprawl",
+      "category": "colour",
+      "severity": 1,
+      "title": "Five or more unrelated accent hues",
+      "fix": "Keep one accent with a role and give status colours words or icons; drop decorative hues that carry no meaning."
+    },
+    {
+      "id": "mixed-greys",
+      "category": "colour",
+      "severity": 1,
+      "title": "Warm and cool tinted greys mixed",
+      "fix": "Pick one grey family tinted toward the accent or the ground and use it for every neutral."
+    },
+    {
       "id": "neon-on-dark",
       "category": "colour",
       "severity": 2,
