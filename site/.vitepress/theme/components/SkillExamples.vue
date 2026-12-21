@@ -3,11 +3,11 @@
 import { nextTick, onMounted, ref, watch } from 'vue';
 
 const tabs = [
-  { id: 'studio', label: 'Studio', scene: 'A bike repair shop keeps missing the pickup times it promised customers.' },
-  { id: 'research', label: 'Research', scene: 'A team wants a better 404 page than the default “Not found”.' },
-  { id: 'ui', label: 'UI', scene: 'A project that keeps its design in DESIGN.md needs a dark theme.' },
-  { id: 'slop', label: 'Slop', scene: 'A founder worries their new landing page looks like every other startup site.' },
-  { id: 'voice', label: 'Voice', scene: 'An invoicing app is about to send its launch email, and the draft reads like an ad.' },
+  { id: 'studio', skill: 'design-atlas-studio', label: 'Studio', scene: 'A bike repair shop keeps missing the pickup times it promised customers.' },
+  { id: 'research', skill: 'design-atlas', label: 'Research', scene: 'A team wants a better 404 page than the default “Not found”.' },
+  { id: 'ui', skill: 'design-atlas-ui', label: 'UI', scene: 'A project that keeps its design in DESIGN.md needs a dark theme.' },
+  { id: 'slop', skill: 'design-atlas-slop', label: 'Slop', scene: 'A founder worries their new landing page looks like every other startup site.' },
+  { id: 'voice', skill: 'design-atlas-voice', label: 'Voice', scene: 'An invoicing app is about to send its launch email, and the draft reads like an ad.' },
 ];
 const active = ref('studio');
 const tablist = ref(null);
@@ -37,13 +37,15 @@ function onKey(event, index) {
 }
 
 const versionA = [
-  { time: '14:00', job: 'Brake', state: 'waiting for cable', action: 'At risk', risk: true },
-  { time: '14:30', job: 'Wheel', state: 'ready', action: 'Start' },
-  { time: '16:00', job: 'Chain', state: 'in progress', action: 'Resume' },
+  { time: '14:00', job: 'Brake bleed', who: 'Ana Ruiz · no cable yet', status: 'Late by 25 min', action: 'Call Ana', risk: true },
+  { time: '14:30', job: 'Wheel true', who: 'Leo Park · Sam', status: 'Ready', action: 'Notify' },
+  { time: '15:00', job: 'Tune-up', who: 'Mia Chen · Sam', status: '40 min left' },
+  { time: '16:00', job: 'Chain swap', who: 'Tom Gil · not started', status: 'On time' },
 ];
 const versionB = [
-  { time: '16:00', job: 'Chain', state: 'in progress', action: 'Resume' },
-  { time: '14:00', job: 'Brake', state: 'waiting', action: 'Blocked' },
+  { time: '15:00', job: 'Tune-up', who: 'Mia Chen', status: 'Next' },
+  { time: '16:00', job: 'Chain swap', who: 'Tom Gil', status: 'Queued' },
+  { time: '14:00', job: 'Brake bleed', who: 'Ana Ruiz', status: 'Waiting for cable', risk: true },
 ];
 const studioChecks = [
   'On a phone, a tablet and a desktop',
@@ -98,6 +100,9 @@ const tells = [
     >
       <p class="scene"><span class="tag">Example</span>{{ tab.scene }}</p>
 
+      <div class="window">
+        <p class="window-bar"><span>Your agent</span><code>{{ tab.skill }}</code></p>
+
       <ol v-if="tab.id === 'studio'" class="chat">
         <li class="msg msg--you">
           <p class="who">You</p>
@@ -105,30 +110,44 @@ const tells = [
         </li>
         <li class="msg msg--skill">
           <p class="who">Studio</p>
-          <p>Two people read this screen for different reasons. The mechanic wants the next job. The front desk wants to know which customer is about to be let down. Each version puts one of them first.</p>
+          <ul class="steps">
+            <li>Read the queue screen, <code>DESIGN.md</code> and last month's job data</li>
+            <li>Looked at three dispatch boards in the atlas, at phone and desktop size</li>
+          </ul>
+          <p>Two people read this screen for different reasons. The mechanic wants the next job. The front desk wants to know which customer is about to be let down. The stock answer is a kanban of coloured cards; neither version is that.</p>
           <div class="versions">
-            <div class="screen" role="img" aria-label="Version A: jobs sorted by pickup time, with the 14:00 brake job marked at risk at the top">
+            <div class="screen" role="img" aria-label="Version A: today's jobs sorted by pickup time. Ana Ruiz's 14:00 brake bleed is late by 25 minutes, with a Call Ana button">
               <p class="screen-title">A · By pickup time <span>front desk first</span></p>
+              <p class="screen-sub">Today · 1 pickup at risk</p>
               <p v-for="r in versionA" :key="r.time" :class="['row', { 'row--risk': r.risk }]">
-                <span class="time">{{ r.time }}</span><span>{{ r.job }} · {{ r.state }}</span><span class="pill">{{ r.action }}</span>
+                <span class="time">{{ r.time }}</span>
+                <span class="job"><strong>{{ r.job }}</strong><small>{{ r.who }}</small></span>
+                <span class="end"><span class="status">{{ r.status }}</span><span v-if="r.action" class="mini-button">{{ r.action }}</span></span>
               </p>
             </div>
-            <div class="screen" role="img" aria-label="Version B: the next ready job, a wheel due 14:30, shown large with a Start button; the 14:00 brake job is last">
+            <div class="screen" role="img" aria-label="Version B: Sam's next job, a wheel true for Leo Park due 14:30, shown large with a Start button; Ana Ruiz's brake bleed sits last, waiting for a cable">
               <p class="screen-title">B · By what's ready <span>mechanic first</span></p>
-              <div class="next"><span class="next-label">Next job</span><strong>Wheel · due 14:30</strong><span class="fake-button">Start job</span></div>
-              <p v-for="r in versionB" :key="r.time" class="row">
-                <span class="time">{{ r.time }}</span><span>{{ r.job }} · {{ r.state }}</span><span class="pill">{{ r.action }}</span>
+              <div class="next"><span class="next-label">Sam's next job · 20 min</span><strong>Wheel true for Leo Park</strong><small>Pickup 14:30 · rear wheel, 2 spokes</small><span class="fake-button">Start job</span></div>
+              <p v-for="r in versionB" :key="r.time" :class="['row', { 'row--risk': r.risk }]">
+                <span class="time">{{ r.time }}</span>
+                <span class="job"><strong>{{ r.job }}</strong><small>{{ r.who }}</small></span>
+                <span class="end"><span class="status">{{ r.status }}</span></span>
               </p>
             </div>
           </div>
-          <p><strong>A</strong> makes the 14:00 brake job impossible to miss. <strong>B</strong> gets mechanics working sooner, but that brake job sinks to the bottom.</p>
-          <p>You said the problem is missed pickups, so I'd go with <strong>A</strong>. Which one do you want?</p>
+          <p><strong>A</strong> makes the 14:00 brake job impossible to miss. <strong>B</strong> gets mechanics working sooner, but that brake job sinks to the bottom. You said the problem is missed pickups, so I'd go with <strong>A</strong>. Which one?</p>
         </li>
         <li class="msg msg--you msg--short"><p class="who">You</p><p>A.</p></li>
         <li class="msg msg--skill">
           <p class="who">Studio</p>
-          <p>Built version A with your app's own components, then tried it:</p>
+          <p>Built A with your app's own components. Then I checked it:</p>
+          <ul class="steps">
+            <li><code>shot.mjs --widths 320,390,768,1280</code> in light and dark</li>
+            <li><code>check-ui.mjs</code> on the changed files: 0 findings</li>
+            <li><code>slop.mjs --local</code>: 9 out of 100</li>
+          </ul>
           <ul class="checks"><li v-for="c in studioChecks" :key="c">{{ c }}</li></ul>
+          <p class="finding"><span class="severity">Fixed</span> At 320px the “At risk” label wrapped under the job name. It now has its own column, so the row keeps one line.</p>
         </li>
       </ol>
 
@@ -139,7 +158,11 @@ const tells = [
         </li>
         <li class="msg msg--skill">
           <p class="who">Research</p>
-          <p>I searched the atlas's error pages topic and opened each site to check it still matches the review. Start with these three:</p>
+          <ul class="steps">
+            <li><code>query.mjs --topic error-pages</code>: 22 reviewed sites</li>
+            <li>Opened the top five at desktop and phone size; two had changed since review, so I left them out</li>
+          </ul>
+          <p>Start with these three:</p>
           <ul class="finds">
             <li v-for="f in finds" :key="f.name">
               <a :href="f.href">{{ f.name }}</a>
@@ -147,7 +170,8 @@ const tells = [
               <small>Reviewed {{ f.date }}</small>
             </li>
           </ul>
-          <p>If you want, Studio can sketch your own 404 from these.</p>
+          <p>What carries over to you: a plain title, a search box and links to your three most visited pages. What to skip: the mini games. Your visitors arrive from old links in emails and want the page they were after.</p>
+          <p>I wrote that up as a brief Studio or UI can build from.</p>
         </li>
       </ol>
 
@@ -158,9 +182,14 @@ const tells = [
         </li>
         <li class="msg msg--skill">
           <p class="who">Slop</p>
-          <p>I scanned the page, then three jurors who saw only screenshots scored it on their own. Together: <strong>72 out of 100</strong>, mostly template. What gave it away:</p>
+          <ul class="steps">
+            <li><code>slop.mjs</code> on desktop and phone: 68 from 7 signals</li>
+            <li><code>jury.mjs</code>: three jurors with fresh context saw only the screenshots and scored 70, 74 and 78</li>
+          </ul>
+          <div class="score"><strong>72</strong><span>out of 100 · Vibe-coded</span><small>40% scan, 60% jury median</small></div>
+          <p>What gave it away, with what the scan found:</p>
           <ul class="checks checks--tells"><li v-for="t in tells" :key="t">{{ t }}</li></ul>
-          <p>The fastest drop: swap the gradient for a photo of your product in use, and replace the three cards with one real customer story. Want Studio to sketch that?</p>
+          <p>Fix first: replace the gradient with a photo of the product in use, and turn the three cards into one customer story with a name. Studio can make those changes, then I'll score it again.</p>
         </li>
       </ol>
 
@@ -171,9 +200,15 @@ const tells = [
         </li>
         <li class="msg msg--skill">
           <p class="who">Voice</p>
-          <p>The draft scored <strong>89 out of 100</strong>: three hype words, the team’s excitement instead of the change, and an exclamation. Here it is with only the facts you gave me:</p>
+          <ul class="steps">
+            <li><code>voice.mjs</code>: 89 out of 100. Three hype words, the team’s excitement instead of the change, one exclamation</li>
+          </ul>
+          <p>Here it is with only the facts you gave me:</p>
           <div class="voice-email"><p class="voice-subject"><span>Subject</span> Get paid by card from your invoices</p><p>Your clients can now pay any invoice by card. The money reaches your account in 2 working days.</p></div>
-          <p>That scores 0. I kept the 2-day payout and added nothing new. If you have a customer who tried it early, I can add one line with their name.</p>
+          <ul class="steps">
+            <li><code>voice.mjs --before</code>: 0 out of 100. Every number and name kept, nothing added</li>
+          </ul>
+          <p>For a launch this size I'd skip the jury. If you have a customer who tried it early, I can add one line with their name.</p>
         </li>
       </ol>
 
@@ -184,6 +219,9 @@ const tells = [
         </li>
         <li class="msg msg--skill">
           <p class="who">UI</p>
+          <ul class="steps">
+            <li><code>validate-design-md.mjs</code>: 15 of 15 sections, 0 errors</li>
+          </ul>
           <p>DESIGN.md has no dark colours yet, so I added them there first and checked each one against the page colour:</p>
           <table class="tokens">
             <tbody>
@@ -194,11 +232,15 @@ const tells = [
               </tr>
             </tbody>
           </table>
-          <p>Then I built the theme with those values and compared the screen with the file. One thing didn't match:</p>
+          <ul class="steps">
+            <li>Built the theme from those tokens only</li>
+            <li><code>shot.mjs --theme dark --widths 390,1280</code>, then compared each screen with the file</li>
+          </ul>
           <p class="finding"><span class="severity">Important</span> The search box uses <code>#333</code>, which isn't in DESIGN.md. It should use <code>--color-surface-raised</code>.</p>
           <p>Want me to fix it?</p>
         </li>
       </ol>
+      </div>
     </section>
   </div>
 </template>
@@ -388,13 +430,21 @@ const tells = [
   color: var(--color-text-muted);
 }
 
+.msg .screen-sub {
+  margin: 0;
+  padding: 0.375rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+}
+
 .msg .row {
   display: grid;
-  grid-template-columns: 3rem 1fr auto;
+  grid-template-columns: 2.75rem 1fr auto;
   gap: 0.5rem;
   align-items: center;
   margin: 0;
-  padding: 0.45rem 0.75rem;
+  padding: 0.5rem 0.75rem;
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -403,30 +453,57 @@ const tells = [
 }
 
 .time {
+  align-self: start;
+  padding-top: 0.0625rem;
   font-variant-numeric: tabular-nums;
   color: var(--color-text-muted);
 }
 
-.pill {
-  padding: 0.0625rem 0.45rem;
-  border: 1px solid var(--color-border);
-  border-radius: 999px;
-  font-size: 0.6875rem;
+.job {
+  display: grid;
+  min-width: 0;
+}
+
+.job strong {
+  font-weight: 600;
+}
+
+.job small,
+.next small {
   color: var(--color-text-muted);
+  font-size: 0.75rem;
+}
+
+.end {
+  display: grid;
+  justify-items: end;
+  gap: 0.25rem;
+}
+
+.status {
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.mini-button {
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.375rem;
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-size: 0.6875rem;
+  font-weight: 600;
 }
 
 .row--risk {
+  box-shadow: inset 3px 0 0 var(--color-warning);
   background: var(--color-warning-soft);
 }
 
 .row--risk .time,
-.row--risk .pill {
+.row--risk .status {
   font-weight: 600;
   color: var(--color-warning);
-}
-
-.row--risk .pill {
-  border-color: var(--color-warning);
 }
 
 .next {
@@ -582,5 +659,78 @@ const tells = [
   margin-right: 0.375rem;
   color: var(--color-text-muted);
   font-weight: 400;
+}
+.window {
+  max-width: 46rem;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 0.875rem;
+  background: var(--color-surface);
+}
+
+.window-bar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+}
+
+.window-bar code {
+  padding: 0;
+  background: none;
+  font-size: 0.75rem;
+}
+
+.window .chat {
+  max-width: none;
+  padding: 1.25rem 1rem;
+}
+
+.window .msg--skill {
+  max-width: 100%;
+  border: 0;
+  background: transparent;
+  padding-left: 0;
+}
+
+.steps {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0.5rem 0 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 2px solid var(--color-border);
+  list-style: none;
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+}
+
+.steps li {
+  margin: 0;
+}
+
+.steps code {
+  font-size: 0.75rem;
+}
+
+.score {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.score strong {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.score small {
+  flex-basis: 100%;
+  color: var(--color-text-muted);
 }
 </style>
