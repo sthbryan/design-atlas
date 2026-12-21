@@ -30,14 +30,27 @@ function settle(sheet) {
 
 function drawn(sheet) {
   if (sheet.shown) return;
-  sheet.shown = true;
-  // The fade lasts 320ms; a timer also covers reduced motion, where no transition ends.
-  setTimeout(settle, 360, sheet);
+  // Let the browser paint the finished print first: a fade that starts in the same frame drops
+  // most of its own frames.
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    sheet.shown = true;
+    // For reduced motion, where no transition ends.
+    setTimeout(settle, 1000, sheet);
+  }));
+}
+
+const loaded = new Set();
+function preload(slug) {
+  if (loaded.has(slug)) return;
+  loaded.add(slug);
+  new Image().src = `/plates/${slug}.webp`;
 }
 
 function point(slug, event) {
   if (event.pointerType !== 'mouse') return;
-  if (slug !== current.value) new Image().src = `/plates/${slug}.webp`;
+  // This print and its neighbours, so the next one is ready when the pointer gets there.
+  const at = sorted.findIndex((topic) => topic.slug === slug);
+  for (const topic of sorted.slice(Math.max(0, at - 1), at + 3)) preload(topic.slug);
   clearTimeout(timer);
   // A short wait, so crossing the list doesn't draw every plate on the way.
   timer = setTimeout(show, 90, slug);
@@ -58,6 +71,7 @@ const day = computed(() => new Intl.DateTimeFormat('en-GB', { day: 'numeric', mo
         :class="['home-plate', { 'is-in': sheet.shown }]"
         :style="plateStyle(sheet.slug)"
         :inert="sheet.slug !== current"
+        @transitionend.self="settle(sheet)"
       >
         <div class="home-plate-art"><AtlasPlate :name="sheet.slug" @drawn="drawn(sheet)" /></div>
         <figcaption>

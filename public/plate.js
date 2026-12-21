@@ -188,7 +188,11 @@ function mountCanvas(canvas) {
     }
     frame = ctx.createImageData(w, h);
     const [r, g, b] = rgb(getComputedStyle(canvas).color);
-    for (let i = 0; i < w * h; i++) frame.data.set([r, g, b], i * 4);
+    for (let i = 0; i < w * h * 4; i += 4) {
+      frame.data[i] = r;
+      frame.data[i + 1] = g;
+      frame.data[i + 2] = b;
+    }
   }
 
   // Atkinson error diffusion: passes 6/8 of each pixel's error to six neighbours and drops
