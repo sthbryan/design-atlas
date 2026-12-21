@@ -61,6 +61,14 @@ export default defineConfig({
     ['meta', { property: 'og:image:width', content: '1200' }],
     ['meta', { property: 'og:image:height', content: '630' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+    ['script', { type: 'application/ld+json' }, JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'Design Atlas',
+      url: SITE_URL,
+      description: 'Reviewed design references for building websites and UI, with how each one plugs into a coding agent.',
+      inLanguage: 'en',
+    })],
   ],
   async buildEnd({ outDir }) {
     const file = join(outDir, 'plate.js');
