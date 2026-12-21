@@ -40,7 +40,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Blobmaker](../sites/blobmaker.md) — Free generator for random organic SVG blob shapes with complexity and contrast controls; now folded into Haikei.
 - [Blush](../sites/blush.md) — Illustration tool for customising artist-made collections, with randomise, PNG and SVG export and free and Pro access.
 - [Bootstrap Icons](../sites/bootstrap-icons.md) — Bootstrap's official MIT set of 2,078 icons on a 16px grid, delivered as SVG, sprite, icon font, npm, Composer and Figma.
-- [Boxicons](../sites/boxicons.md) — Rounded UI icons with a free core, paid Pro packs and weights, framework packages, a CLI and a SKILL.md for coding agents.
+- [Boxicons](../sites/boxicons.md) — Rounded UI icons with a free core, paid Pro packs and weights, framework packages, an MCP server and a SKILL.md for agents.
 - [brandmd](../sites/brandmd.md) — Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
 - [BrowserFrame](../sites/browserframe.md) — Free web tool that wraps screenshots in browser window frames with padding, shadows, themes and backgrounds.
 - [Circle Loaders](../sites/circle-loaders.md) — 24 standalone animated SVG loading spinners.
@@ -83,7 +83,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Font Squirrel](../sites/font-squirrel.md) — Hand-picked library of free commercial-use fonts with a webfont generator and a font identifier.
 - [FontFridge](../sites/fontfridge.md) — Google Fonts browser that filters by what type does — OpenType features, variable axes, writing systems, colour — with JSON catalogs for agents.
 - [Fontshare](../sites/fontshare.md) — 100 free families from Indian Type Foundry with a CSS/JSON API; 64 are proprietary with strict no-modify terms.
-- [Fontsource](../sites/fontsource.md) — 2,100 open fonts packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.
+- [Fontsource](../sites/fontsource.md) — 2,381 open fonts at review packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.
 - [Frame](../sites/framegui.md) — Free open-source native media workspace that converts video, audio and images with FFmpeg, processed locally.
 - [Freesound](../sites/freesound.md) — 738,000+ Creative Commons sounds with a v2 API, per-file licences and Gen AI opt-out preferences; downloads need an account.
 - [Frutiger Aero Archive](../sites/frutiger-aero-archive.md) — Digital museum of Frutiger Aero and 2000s styles, with wallpapers, icons, resources, music, videos, history pages and a forum.
@@ -109,7 +109,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Humaaans](../sites/humaaans.md) — CC0 mix-and-match library of vector people by Pablo Stanley, with editable hairdos, tops, pants and poses.
 - [Icon Foundry](../sites/icon-foundry.md) — Free search across about 49k icons from open sets plus logos; check each source's licence.
 - [Icônes](../sites/icones.md) — Instant offline-search icon explorer over Iconify's sets, with an icon-font packer, SVG download and copy-ready usage snippets.
-- [Iconify](../sites/iconify.md) — One naming scheme, API and toolchain over 200+ open icon sets and about 300k+ icons.
+- [Iconify](../sites/iconify.md) — One naming scheme, API and toolchain over 296 open icon sets and 300,000+ icons at review.
 - [Iconoir](../sites/iconoir.md) — 1,671 MIT SVG icons (regular + solid) with React, Vue, React Native, Flutter, Swift, CSS, Figma and Framer.
 - [Icons.download](../sites/icons-download.md) — 275 hand-drawn UI icons in 16 styles (weight, fill, corner), free SVG and Figma.
 - [icons0 (broken)](../sites/icons0.md) — Hybrid search over roughly 200k Iconify icons with a licence filter, a shadcn registry and a token-gated MCP.
@@ -143,7 +143,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Lottie Web](../sites/lottie-web.md) — Airbnb's original Lottie player for the web, rendering After Effects JSON exports in SVG, canvas or HTML.
 - [Lottielab](../sites/lottielab.md) — Lottie editor for product teams, from Figma or After Effects imports to one animation file that ships to iOS, Android and web.
 - [Lovely Package](../sites/lovely-package.md) — Packaging design archive sorted by category, from beer to cosmetics, for surface, material and print references.
-- [Lucide](../sites/lucide.md) — Community fork of Feather with about 1,850 ISC-licensed stroke icons, official packages for most frameworks, llms.txt docs and shadcn's default.
+- [Lucide](../sites/lucide.md) — Community fork of Feather with 2,199 ISC-licensed stroke icons at review, official packages for most frameworks, llms.txt docs and shadcn's default.
 - [MagicPattern](../sites/magicpattern.md) — A toolbox of live pattern, mesh-gradient, shader and background editors with image and code exports.
 - [Mascofast](../sites/mascofast.md) — Paid AI tool that turns text or photos into mascots, exported as transparent GIF, WebM or Lottie.
 - [Material Symbols](../sites/material-symbols.md) — Google's Apache 2.0 variable icon font: about 3,900 symbols in three styles with fill, weight, grade and optical size axes.
@@ -194,7 +194,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Reicon](../sites/reicon.md) — 2,630 MIT UI icons in Outline and Filled, with framework packages, llms files and an MCP server.
 - [Remix Icon](../sites/remix-icon.md) — About 3,230 line-and-fill system icons with an official MCP server, under a custom free licence since January 2026.
 - [RIBApix](../sites/ribapix.md) — Architectural image library from the Royal Institute of British Architects, with photographs, drawings, plans and featured collections.
-- [Rive](../sites/rive.md) — State-machine vector editor with MIT runtimes, an agent-friendly CLI and a local MCP; exporting needs a paid seat.
+- [Rive](../sites/rive.md) — Agent-native 2D and 3D engine with an RML-based CLI, MIT runtimes and a paid editor; free exports play a splash screen.
 - [Rueya Supply](../sites/rueya-supply.md) — Pre-launch shop whose one screen pairs 41.6px type at weight 300 on a 1.02 line height with an airy 1.75 body, over a cream-to-orange gradient.
 - [Rune Icons](../sites/rune-icons.md) — 223 Apache-2.0 glyphs, each in up to five styles including pixelated and glass, editable in the browser.
 - [Saved](../sites/saved.md) — Daily design gallery with filters for web, interfaces, branding, motion, 3D, illustration, typography and posters.
@@ -211,7 +211,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Shotreel](../sites/shotreel.md) — Browser studio that turns still images into looping showcase videos with 174 templates; free 720p tier, Pro $9/mo or $149 once.
 - [Shots](../sites/shots.md) — Free online mockup generator for screenshots: iPhone, MacBook and browser frames with layouts, zoom and animation effects.
 - [Silkscreen](../sites/silkscreen.md) — Jason Kottke's 1999 pixel typeface for small web graphics, in four cuts plus an expanded variant, uppercase only, under the OFL.
-- [Simple Icons](../sites/simple-icons.md) — The standard CC0 set of 3,461 one-colour brand logos, with official hex colours and a colour CDN.
+- [Simple Icons](../sites/simple-icons.md) — The standard CC0 set of 3,478 one-colour brand logos at review, with official hex colours and a colour CDN.
 - [Slidshift](../sites/slidshift.md) — Library of 1,180 designed presentation slides in 45 categories, copyable to Figma or as HTML for AI chats; 135 free.
 - [SND](../sites/snd.md) — A small library of handcrafted UI sounds with an npm package that plays them from code.
 - [Society of Illustrators](../sites/society-of-illustrators.md) — New York society for illustration with exhibitions, awards, membership, events and illustration history resources.
@@ -229,7 +229,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Svgl](../sites/svgl.md) — Searchable brand-logo SVG library with category filters, light and dark variants, copy formats, downloads and an API.
 - [SVGO](../sites/svgo.md) — MIT SVG optimizer for Node.js and the command line, with a JavaScript API and plugins for common build tools.
 - [Tabbied](../sites/tabbied.md) — 338 seeded geometric patterns as an MIT npm/React package, with a CLI and a hosted MCP.
-- [Tabler Icons](../sites/tabler-icons.md) — Over 6,200 MIT outline and filled icons on a 2px grid, with packages for every major framework and llms.txt docs.
+- [Tabler Icons](../sites/tabler-icons.md) — 7,009 MIT outline and filled icons at review on a 2px grid, with packages for every major framework and llms.txt docs.
 - [Textile Hive](../sites/textile-hive.md) — Digital textile archive and library with fabric collections, material culture, video archive and membership access.
 - [The Met Collection](../sites/met-open-access.md) — Metropolitan Museum collection of 534,000+ works with Open Access images under CC0, a search API and public datasets.
 - [The Rookies](../sites/the-rookies.md) — Community and competition for emerging digital artists, with portfolios across games, film, animation, design and motion.

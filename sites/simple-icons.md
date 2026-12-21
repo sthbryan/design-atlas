@@ -1,6 +1,6 @@
 ---
 title: Simple Icons
-description: The standard CC0 set of 3,461 one-colour brand logos, with official hex colours and a colour CDN.
+description: The standard CC0 set of 3,478 one-colour brand logos at review, with official hex colours and a colour CDN.
 url: https://simpleicons.org
 type: icon-library
 formats: brand logo library
@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: "Free. The project is released under CC0 1.0, but the disclaimer says that does not make every icon CC0: some carry their own licence, and all remain their owners' trademarks"
 licence_class: mixed
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [thesvg, devicon, shieldcn, icons0]
 ---
@@ -20,7 +20,7 @@ related: [thesvg, devicon, shieldcn, icons0]
 
 ## What it is
 
-Simple Icons is the long-running community collection of single-colour brand logos, started in 2012 and maintained on GitHub (`simple-icons/simple-icons`, about 25,900 stars at review). Release 16.32.0 (20 September 2026) holds 3,461 icons. Each one is a single path on a 24×24 viewBox, paired with the brand's official hex colour, a source link, aliases, and where known a licence and a link to brand guidelines. The `simple-icons` npm package gets about 4 million downloads a month. The website is a Rust app compiled to WebAssembly, so it needs JavaScript to load.
+Simple Icons is the long-running community collection of single-colour brand logos, started in 2012 and maintained on GitHub (`simple-icons/simple-icons`, about 26,400 stars at review). Release 16.41.0 (13 December 2026) holds 3,478 icons. Each one is a single path on a 24×24 viewBox, paired with the brand's official hex colour, a source link, aliases, and where known a licence and a link to brand guidelines. The `simple-icons` npm package gets about 13 million downloads a month. The website is a Rust app compiled to WebAssembly, so it needs JavaScript to load.
 
 ## When to open it
 
@@ -40,7 +40,7 @@ There is no official MCP or llms.txt, but the data is predictable enough for age
 
 ## Watch out for
 
-- Trademark rules apply on top of the file licence. Only 836 icons link to brand guidelines and 223 have licence data at review, and a missing entry does not mean there are no rules
+- Trademark rules apply on top of the file licence. Only 849 icons link to brand guidelines and 226 have licence data at review, and a missing entry does not mean there are no rules
 - Brands can ask for removal. Icons are dropped in major releases, so `@latest` URLs can suddenly 404; pin a major version
 - Scope is strict: a brand must pass a popularity test based on web traffic rank before it is added, so small or new products are often missing
 - Several big names are missing: Microsoft, LinkedIn, Adobe, Slack, AWS and OpenAI were all absent at review. Check the list before planning a logo wall around it

@@ -1,6 +1,6 @@
 ---
 title: Drei
-description: 133 MIT helpers for React Three Fiber (staging, loaders, controls, materials), with llms.txt and a docs MCP.
+description: 133 MIT helpers at review for React Three Fiber (staging, loaders, controls, materials), with llms.txt and a docs MCP.
 url: https://drei.docs.pmnd.rs
 type: component-library
 formats: React component library (npm) · docs with llms.txt and MCP server
@@ -10,7 +10,7 @@ agent: [mcp, llms-txt]
 pricing: free
 licence: free; MIT (repository `pmndrs/drei`)
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [react-three-fiber, threejs, poly-haven, gltf-report, canvas-ui]
 ---
@@ -20,7 +20,7 @@ related: [react-three-fiber, threejs, poly-haven, gltf-report, canvas-ui]
 
 ## What it is
 
-Drei is the helper library for React Three Fiber, maintained by the Poimandres (pmndrs) open-source collective. It wraps common three.js chores as ready-made components and hooks: cameras, orbit and scroll controls, model and texture loaders, text, environment lighting, soft shadows, special materials, portals and performance tools. At review, its docs listed 133 helpers in 12 groups, the largest being staging (25), abstractions (21), misc (21), loaders (13) and performance (12). The package `@react-three/drei` was on 10.7.9, needs React 19 and Fiber 9, had about 9,900 GitHub stars and was downloaded roughly 14 million times a month. A separate Storybook shows each helper running live.
+Drei is the helper library for React Three Fiber, maintained by the Poimandres (pmndrs) open-source collective. It wraps common three.js chores as ready-made components and hooks: cameras, orbit and scroll controls, model and texture loaders, text, environment lighting, soft shadows, special materials, portals and performance tools. At review, its docs listed 133 helpers in 12 groups, the largest being staging (25), abstractions (21), misc (21), loaders (13) and performance (12). The package `@react-three/drei` was on 10.7.9, needs React 19 and Fiber 9, had about 10,300 GitHub stars and was downloaded roughly 26 million times a month. A separate Storybook shows each helper running live.
 
 ## When to open it
 

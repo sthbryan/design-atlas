@@ -24,8 +24,8 @@ Icon sets for interfaces and marketing pages, from outline SVG systems to animat
 - [Animate UI](../sites/animate-ui.md) — Animated primitives for Radix UI, Base UI and React Aria, styled components and animated Lucide icons, with a CLI, Vue and a skill.
 - [Animated Icons](../sites/animated-icons.md) — 4,000+ recolourable Lottie/SVG/GIF icons; free tier plus one-time All-Access, no attribution needed.
 - [Bootstrap Icons](../sites/bootstrap-icons.md) — Bootstrap's official MIT set of 2,078 icons on a 16px grid, delivered as SVG, sprite, icon font, npm, Composer and Figma.
-- [Boxicons](../sites/boxicons.md) — Rounded UI icons with a free core, paid Pro packs and weights, framework packages, a CLI and a SKILL.md for coding agents.
-- [Carbon Design System](../sites/carbon-design-system.md) — IBM's Apache-2.0 system: about 50 components, 2,775 icons and 1,576 pictograms, llms.txt, and an IBMid-gated MCP.
+- [Boxicons](../sites/boxicons.md) — Rounded UI icons with a free core, paid Pro packs and weights, framework packages, an MCP server and a SKILL.md for agents.
+- [Carbon Design System](../sites/carbon-design-system.md) — IBM's Apache-2.0 system: about 50 components, 2,788 icons and 1,584 pictograms at review, llms.txt, and an IBMid-gated MCP.
 - [css.gg (stale)](../sites/css-gg.md) — 704 icons drawn in pure CSS, also as SVG and TSX; relicensed in 2024 to personal non-commercial use, so pin MIT v2.1.1.
 - [Devicon](../sites/devicon.md) — MIT set of language and dev-tool logos as SVG and a font, made for tech-stack rows.
 - [Feather (stale)](../sites/feather.md) — The original 287-icon minimal stroke set that Lucide forked. MIT, still usable, but no new icons since 2022.
@@ -38,7 +38,7 @@ Icon sets for interfaces and marketing pages, from outline SVG systems to animat
 - [Icon Foundry](../sites/icon-foundry.md) — Free search across about 49k icons from open sets plus logos; check each source's licence.
 - [Icon Museum](../sites/icon-museum.md) — A hand-picked archive of 245 crafted iOS app icons with copyable palettes, designer credits and redesign history.
 - [Icônes](../sites/icones.md) — Instant offline-search icon explorer over Iconify's sets, with an icon-font packer, SVG download and copy-ready usage snippets.
-- [Iconify](../sites/iconify.md) — One naming scheme, API and toolchain over 200+ open icon sets and about 300k+ icons.
+- [Iconify](../sites/iconify.md) — One naming scheme, API and toolchain over 296 open icon sets and 300,000+ icons at review.
 - [Iconly](../sites/iconly.md) — Inspiration library of 2,400+ app, game and web app icons, searchable by category, style and colour, with 30 free and the rest behind a subscription.
 - [IconMCP](../sites/iconmcp.md) — 6,248 original outline icons with an MCP server your coding agent can search by meaning, MIT licensed.
 - [IconMind](../sites/iconmind.md) — 5,287 open-source icons for AI-era software, in outline and duotone across three weights.
@@ -53,7 +53,7 @@ Icon sets for interfaces and marketing pages, from outline SVG systems to animat
 - [Ionicons](../sites/ionicons.md) — Ionic's MIT icon set: about 1,357 SVGs in filled, outline and sharp variants, served by a lazy-loading ion-icon web component.
 - [Keyline Icons](../sites/keyline-icons.md) — 1,940 MIT icons in four styles (stroke, two-tone, duotone, fill) and two corner cuts, with React, CLI, MCP and Iconify.
 - [loading.io](../sites/loading-io.md) — Generator for SVG, GIF, PNG and Lottie loaders, patterns, text animations and progress bars, with free CSS spinners under CC0.
-- [Lucide](../sites/lucide.md) — Community fork of Feather with about 1,850 ISC-licensed stroke icons, official packages for most frameworks, llms.txt docs and shadcn's default.
+- [Lucide](../sites/lucide.md) — Community fork of Feather with 2,199 ISC-licensed stroke icons at review, official packages for most frameworks, llms.txt docs and shadcn's default.
 - [Lucide Animated](../sites/lucide-animated.md) — 469 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
 - [Material Symbols](../sites/material-symbols.md) — Google's Apache 2.0 variable icon font: about 3,900 symbols in three styles with fill, weight, grade and optical size axes.
 - [morphicons](../sites/morphicons.md) — Tiny zero-dependency library that morphs any stroke icon into another using interruptible springs.
@@ -70,7 +70,7 @@ Icon sets for interfaces and marketing pages, from outline SVG systems to animat
 - [Remix Icon](../sites/remix-icon.md) — About 3,230 line-and-fill system icons with an official MCP server, under a custom free licence since January 2026.
 - [Rune Icons](../sites/rune-icons.md) — 223 Apache-2.0 glyphs, each in up to five styles including pixelated and glass, editable in the browser.
 - [Shadcn Labs Skills](../sites/shadcn-skills.md) — Six MIT skills: launch a shadcn registry, generate, audit and extend SVG icon sets, Tailwind-to-StyleX.
-- [Simple Icons](../sites/simple-icons.md) — The standard CC0 set of 3,461 one-colour brand logos, with official hex colours and a colour CDN.
+- [Simple Icons](../sites/simple-icons.md) — The standard CC0 set of 3,478 one-colour brand logos at review, with official hex colours and a colour CDN.
 - [Snapicon](../sites/snapicon.md) — 1,671 animated SVG icons for React and Next.js: 250 free, one-time Pro licences, shadcn registry, Figma, MCP server and llms.txt.
 - [Stick It Up](../sites/stick-it-up.md) — Free UI sticker component library for React and Next.js with 65+ interactive vinyl-style stickers.
 - [Streamline](../sites/streamline.md) — Icon, illustration and element library with coordinated styles, free tier with credit, paid plans, MCP and API access.
@@ -78,7 +78,7 @@ Icon sets for interfaces and marketing pages, from outline SVG systems to animat
 - [SVG Shapes](../sites/shapes-gallery.md) — Copy-first gallery of 70+ hand-drawn SVG shapes, one click to the clipboard, with a download-all option and no account.
 - [Svgl](../sites/svgl.md) — Searchable brand-logo SVG library with category filters, light and dark variants, copy formats, downloads and an API.
 - [SVGO](../sites/svgo.md) — MIT SVG optimizer for Node.js and the command line, with a JavaScript API and plugins for common build tools.
-- [Tabler Icons](../sites/tabler-icons.md) — Over 6,200 MIT outline and filled icons on a 2px grid, with packages for every major framework and llms.txt docs.
+- [Tabler Icons](../sites/tabler-icons.md) — 7,009 MIT outline and filled icons at review on a 2px grid, with packages for every major framework and llms.txt docs.
 - [The Iconography Encyclopedia](../sites/iconography-encyclopedia.md) — An alphabetical field guide to icon design terms, from alignment and anatomy to stroke weight and wayfinding.
 - [theSVG](../sites/thesvg.md) — 7,400+ brand and cloud icons with light, dark and wordmark variants, MCP, skill and CLI; licences vary per file.
 - [Trazo](../sites/trazo.md) — Hand-drawn wax-crayon sticker SVGs for React and the web, recolourable live and installable from npm.

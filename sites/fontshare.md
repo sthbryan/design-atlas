@@ -10,7 +10,7 @@ agent: [api]
 pricing: free
 licence: "Free for personal and commercial use / two licences: 64 families under the proprietary ITF Free Font License (FFL v2.0, dated 17 Aug 2026), 36 under the SIL Open Font License"
 licence_class: mixed
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [fontsource, velvetyne, klim, typeface-fyi]
 ---

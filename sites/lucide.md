@@ -1,6 +1,6 @@
 ---
 title: Lucide
-description: Community fork of Feather with about 1,850 ISC-licensed stroke icons, official packages for most frameworks, llms.txt docs and shadcn's default.
+description: Community fork of Feather with 2,199 ISC-licensed stroke icons at review, official packages for most frameworks, llms.txt docs and shadcn's default.
 url: https://lucide.dev
 type: icon-library
 formats: icon library
@@ -10,7 +10,7 @@ agent: [llms-txt]
 pricing: free
 licence: Free. ISC licence, with 115 icons inherited from Feather still covered by Feather's MIT licence (both notices are in the licence file)
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [feather, lucide-animated, shadcn-ui, simple-icons, tabler-icons]
 ---
@@ -20,7 +20,7 @@ related: [feather, lucide-animated, shadcn-ui, simple-icons, tabler-icons]
 
 ## What it is
 
-Lucide is the community-run fork of Feather that became the default outline icon set for a large share of React and shadcn/ui projects. The site listed 1,856 icons at review, all drawn on a 24×24 grid with a 2px stroke, `currentColor` and round caps. Development happens in `lucide-icons/lucide` on GitHub (about 24,700 stars at review); Eric Fennis is the listed package author. Version 1 is out: release 1.48.0 shipped on 24 September 2026, and `lucide-react` alone was downloaded about 362 million times in the month before review. There is no paid tier.
+Lucide is the community-run fork of Feather that became the default outline icon set for a large share of React and shadcn/ui projects. The site listed 2,199 icons at review, all drawn on a 24×24 grid with a 2px stroke, `currentColor` and round caps. Development happens in `lucide-icons/lucide` on GitHub (about 26,600 stars at review); Eric Fennis is the listed package author. Version 1 is out: release 1.94.0 shipped on 17 December 2026, and `lucide-react` alone was downloaded about 617 million times in the month before review. There is no paid tier.
 
 ## When to open it
 
@@ -45,7 +45,7 @@ Lucide is agent-friendly. `lucide.dev/llms.txt` indexes the whole documentation,
 - `DynamicIcon` loads icons by name at runtime, but the docs warn that it pulls every icon into the build and can flash while loading. Keep it for CMS-driven names only
 - Package names changed in v1: `lucide-vue-next` became `@lucide/vue`, and Svelte 4 projects need the older `lucide-svelte` package
 - Filled variants are not officially supported. Setting `fill` works on some shapes only
-- Counts differ between pages: the homepage said 1,856 at review while the introduction still says 1,600+
+- Counts differ between pages: the homepage search showed 2,199 at review, while some older docs pages still show lower numbers
 
 ## Reusable ideas
 

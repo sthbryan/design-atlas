@@ -1,6 +1,6 @@
 ---
 title: Fontsource
-description: 2,100 open fonts packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.
+description: 2,381 open fonts at review packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.
 url: https://fontsource.org
 type: font-library
 formats: font library · npm packages · API
@@ -8,9 +8,9 @@ topics: [typography-and-styles, assets]
 verdict: very-useful
 agent: [llms-txt, api, prompts]
 pricing: free
-licence: Free / tooling MIT; each font keeps its own licence (2,056 of 2,100 families SIL OFL 1.1, 36 Apache-2.0, 5 Ubuntu Font Licence, a few CC0, MIT or Unlicense)
+licence: "Free / tooling MIT; each font keeps its own licence (2,334 families SIL OFL 1.1, 1 OFL 1.1 + CC BY 4.0, 36 Apache-2.0, 5 Ubuntu Font Licence, 3 MIT, 1 CC0-1.0 and 1 Unlicense)"
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [fontshare, utopia, wakamai-fondue, typeface-fyi]
 ---
@@ -20,7 +20,7 @@ related: [fontshare, utopia, wakamai-fondue, typeface-fyi]
 
 ## What it is
 
-Fontsource packages open-source fonts as one npm package per family, so you can self-host them like any other dependency instead of loading them from Google's servers. Its API lists 2,100 families: 1,980 from Google Fonts and 120 from other open sources, 570 of them with variable versions. It also packages Material Icons and Material Symbols. The project is open source on GitHub (MIT, about 6,100 stars) and is mostly maintained by one developer, Ayuhito, who asks API users to sponsor it on GitHub Sponsors. The website is a searchable catalogue with a type tester and a setup page for each font, plus docs, framework guides and two in-browser font tools.
+Fontsource packages open-source fonts as one npm package per family, so you can self-host them like any other dependency instead of loading them from Google's servers. Its API lists 2,381 families: most come from Google Fonts and the rest from other open sources, and many have variable versions. It also packages Material Icons and Material Symbols. The project is open source on GitHub (MIT, about 6,300 stars) and is mostly maintained by one developer, Ayuhito, who asks API users to sponsor it on GitHub Sponsors. The website is a searchable catalogue with a type tester and a setup page for each font, plus docs, framework guides and two in-browser font tools.
 
 ## When to open it
 

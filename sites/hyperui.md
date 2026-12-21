@@ -1,16 +1,16 @@
 ---
 title: HyperUI
-description: Free MIT copy-paste Tailwind v4 snippets (about 540 with dark variants) for apps, marketing and a neobrutalism set, plus small tools.
+description: Free MIT copy-paste Tailwind v4 snippets checked for keyboard, RTL and dark mode, with llms.txt, MCP and six templates.
 url: https://www.hyperui.dev
 type: component-library
-formats: copy-paste Tailwind CSS snippet collection with small browser tools
+formats: copy-paste Tailwind CSS snippet collection with MCP server and small browser tools
 topics: [components, landing-pages, footers, cta]
 verdict: useful
-agent: []
+agent: [llms-txt, mcp]
 pricing: free
-licence: free; MIT (repo `markmead/hyperui`, about 12.2k GitHub stars at review); no paid tier
+licence: free; MIT (repo `markmead/hyperui`, about 12.3k GitHub stars at review); no paid tier
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [meraki-ui, uiverse, flowbite, preline]
 ---
@@ -20,7 +20,7 @@ related: [meraki-ui, uiverse, flowbite, preline]
 
 ## What it is
 
-HyperUI is Mark Mead's collection of free Tailwind CSS v4 snippets, and there is nothing to install: you copy the HTML. The site (built with Astro) groups them into three sets. At review there were 34 application categories (about 295 snippets, including 22 chart examples, tables, forms, side menus and steps), 22 marketing categories (about 171 snippets: announcements, banners, blog cards, carts, CTAs, contact forms, footers, headers, pricing, product cards) and a neobrutalism set of 11 categories (about 74 snippets). The counts include separate dark-mode versions of most snippets. A templates section combines snippets into five full-page starting points (analytics dashboard, portfolio, SaaS landing page, storefront, support inbox), and the site is clear they are not production-ready.
+HyperUI is Mark Mead's collection of free Tailwind CSS v4 snippets, and there is nothing to install: you copy the HTML. The site (built with Astro) groups them into application and marketing components plus a neobrutalism set, with light and dark versions of most snippets, and says the components are checked for keyboard use, right-to-left layouts and dark mode. At review it listed 36 application components, 21 marketing categories and six full-page templates, including an analytics dashboard, portfolio, SaaS landing page, storefront and support inbox; the site is clear the templates are not production-ready.
 
 ## When to open it
 
@@ -35,12 +35,12 @@ Open it when you want clean, framework-free Tailwind markup for a marketing page
 
 ## Using it with agents
 
-There is no `llms.txt` (404 at review), no MCP server, no registry and no CLI; the README says so and asks you to copy and paste. Agents can still read the snippet source from the GitHub repo, and the plain HTML is easy for a model to adapt. A sister site, HyperUX (`js.hyperui.dev`), is an experimental set of Alpine.js interaction patterns (dialog, combobox, command palette, dropdown).
+The site publishes `llms.txt` and `llms-full.txt`, and component pages have Markdown twins with the full HTML for every variant. Agents can also use the MCP server at `https://hyperui.dev/mcp`, which offers `search_components` and `get_component`. With no build step or JavaScript, the plain HTML is easy for a model to adapt. A sister site, HyperUX (`js.hyperui.dev`), is an experimental set of Alpine.js interaction patterns (dialog, combobox, command palette, dropdown).
 
 ## Watch out for
 
 - Snippets are static markup; menus, modals and accordions often rely on `<details>` or need your own JavaScript
-- Several tools (config builder, contrast checker) were still marked "coming soon" at review
+- The tools are small side projects; check they still work before relying on them in a build
 - Everything depends on one maintainer
 
 ## Reusable ideas

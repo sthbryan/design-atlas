@@ -1,6 +1,6 @@
 ---
 title: Three.js
-description: "The default MIT WebGL/WebGPU library: 607 examples, an editor, TSL, and an llms.txt with rules for code generators."
+description: "The default MIT WebGL/WebGPU library: 621 examples at review, an editor, TSL, and an llms.txt with rules for code generators."
 url: https://threejs.org
 type: js-library
 formats: JavaScript 3D library (npm) · docs, manual and examples with llms.txt
@@ -10,7 +10,7 @@ agent: [llms-txt]
 pricing: free
 licence: free; MIT (repository `mrdoob/three.js`). Some sample models and textures in the examples carry their own licences, credited on each example
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [react-three-fiber, drei, shaderfrog, book-of-shaders, paper-shaders, compute-toys]
 ---
@@ -20,7 +20,7 @@ related: [react-three-fiber, drei, shaderfrog, book-of-shaders, paper-shaders, c
 
 ## What it is
 
-Three.js is the most widely used JavaScript library for 3D in the browser. Ricardo Cabello (mrdoob) started it, and a large group of contributors now maintains it. It gives you a scene graph, cameras, lights, physically based materials, loaders for glTF and many other formats, an animation system, post-processing and WebXR, and it draws with either the mature `WebGLRenderer` or the newer `WebGPURenderer`. The WebGPU renderer uses TSL, a node-based shading language that also compiles for WebGL. At review the release was r186 (npm `0.186.1`, 24 September 2026), with about 116,000 GitHub stars and roughly 58 million npm downloads a month. The site lists 607 official examples, among them 230 WebGPU demos, and links to the docs, a manual, a TSL guide, a browser-based editor and devtools.
+Three.js is the most widely used JavaScript library for 3D in the browser. Ricardo Cabello (mrdoob) started it, and a large group of contributors now maintains it. It gives you a scene graph, cameras, lights, physically based materials, loaders for glTF and many other formats, an animation system, post-processing and WebXR, and it draws with either the mature `WebGLRenderer` or the newer `WebGPURenderer`. The WebGPU renderer uses TSL, a node-based shading language that also compiles for WebGL. At review the release was r187, with about 122,000 GitHub stars and roughly 177 million npm downloads a month. The site lists 621 official examples, among them 243 WebGPU demos, and links to the docs, a manual, a TSL guide, a browser-based editor and devtools.
 
 ## When to open it
 
