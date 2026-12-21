@@ -1,6 +1,7 @@
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { WindowVirtualizer } from 'virtua/vue';
+import FacetSelect from './FacetSelect.vue';
 import { withBase } from 'vitepress';
 import { data as sites } from '../sites.data.js';
 import { LICENCE_GROUPS, VERDICTS, gazetteerHeaderHtml, icon, legendHtml, licenceGroup, slotsHtml, words } from '../legend.js';
@@ -34,7 +35,7 @@ const shown = computed(() => scoped.value.filter((site) => matchesTerms(site) &&
 const facetOptions = computed(() => FACETS.filter((f) => !(f.all && props.topic)).map((f) => {
   const counts = new Map();
   for (const site of scoped.value) if (matchesTerms(site) && matchesFacets(site, f.key)) for (const v of f.values(site)) counts.set(v, (counts.get(v) || 0) + 1);
-  const options = [...counts].sort((a, b) => (f.order ? f.order.indexOf(a[0]) - f.order.indexOf(b[0]) : b[1] - a[1])).map(([value, count]) => ({ value, count, text: `${f.name(value)} (${count})` }));
+  const options = [...counts].sort((a, b) => (f.order ? f.order.indexOf(a[0]) - f.order.indexOf(b[0]) : b[1] - a[1])).map(([value, count]) => ({ value, count, name: f.name(value) }));
   return { ...f, options };
 }));
 const filtering = computed(() => terms.value.length > 0 || Object.values(picked.value).some(Boolean));
@@ -106,17 +107,13 @@ function clearAll() {
         spellcheck="false"
         placeholder="For example: icons mcp"
       />
-      <button v-if="query" class="atlas-button" type="button" @click="clear">Clear</button>
+      <button v-if="query" class="atlas-search-clear" type="button" aria-label="Clear the search" @click="clear">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" /></svg>
+      </button>
     </div>
     <div class="atlas-facets" role="group" aria-label="Narrow the list">
-      <label v-for="f in facetOptions" :key="f.key" class="atlas-facet">
-        <span class="atlas-facet-label">{{ f.label }}</span>
-        <select v-model="picked[f.key]" :name="f.key" :class="{ 'is-set': picked[f.key] }">
-          <option value="">Any</option>
-          <option v-for="o in f.options" :key="o.value" :value="o.value">{{ o.text }}</option>
-        </select>
-      </label>
-      <button v-if="filtering" class="atlas-button atlas-facet-reset" type="button" @click="clearAll">Reset</button>
+      <FacetSelect v-for="f in facetOptions" :id="`facet-${f.key}`" :key="f.key" v-model="picked[f.key]" :label="f.label" :options="f.options" />
+      <button v-if="filtering" class="atlas-facet-reset" type="button" @click="clearAll">Reset all</button>
     </div>
     <p id="atlas-filter-count" class="atlas-count" role="status">{{ countText }}</p>
     <div v-html="legendHtml()"></div>
