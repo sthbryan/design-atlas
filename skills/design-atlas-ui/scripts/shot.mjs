@@ -120,7 +120,12 @@ Output JSON:
   --full it also has page_height and truncated, true when the page exceeds the
   capture limit. Width and height are read from the PNG header. On Node.js 22
   or newer each screenshot also has overflow_x, true when the document is wider
-  than the viewport (horizontal scrolling, a reflow failure at narrow widths).
+  than the viewport (horizontal scrolling, a reflow failure at narrow widths),
+  and http_status. Two more keys appear only when the picture may not show the
+  page: blocked, a reason, when the server answered 400 or above or the page
+  looks like a bot check; and overlay {selector, share, text} for a dialog,
+  cookie notice or signup panel over at least 15% of the first screen. Nothing
+  is dismissed or bypassed. Don't describe a page from a blocked capture.
 
   With --probe each screenshot also has probe, with these keys:
     overflow_elements   up to 10 {selector, right, width} past the right edge
@@ -128,8 +133,8 @@ Output JSON:
     broken_images       {src, selector} for images that failed to load
     small_text          {count, samples} for visible text under 12px as
                         rendered, so SVG text counts after viewBox scaling
-    tight_line_height   {count, samples} for multi-line p and li with line
-                        height under 1.3 times the font size
+    tight_line_height   {count, samples} for multi-line p and li under 32px
+                        with line height under 1.3 times the font size
     long_lines          {count, samples} for text blocks wider than about 80
                         characters per line
     heading_skips       {from, to, selector} where a heading level jumps by
@@ -137,7 +142,8 @@ Output JSON:
     small_targets       {count, under_44, samples} for controls under 24x24 px;
                         under_44 counts controls under 44x44 px
     covered_text        {count, samples} for text whose centre is covered by
-                        another element, except a label's own control. Visually
+                        another element, except a label's own control or a
+                        transparent link stretched over its card. Visually
                         hidden text is left out of the text checks
     contrast            {measured, unknown, failures_count, failures, pixel}
                         where each failure has selector, ratio, fg, bg, with
@@ -807,10 +813,18 @@ function pageTools() {
     return value;
   };
   const hex = (c) => `#${c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
+  const pen = document.createElement('canvas').getContext('2d');
   const textRects = (el) => [...el.childNodes].filter((node) => node.nodeType === 3 && node.data.trim()).flatMap((node) => {
     const range = document.createRange();
     range.selectNodeContents(node);
-    return [...range.getClientRects()].filter((r) => r.width > 0 && r.height > 0);
+    const s = getComputedStyle(el);
+    pen.font = `${s.fontStyle} ${s.fontWeight} ${s.fontSize} ${s.fontFamily}`;
+    const ink = pen.measureText(node.data.trim());
+    const above = Math.max(0, ink.fontBoundingBoxAscent - ink.actualBoundingBoxAscent);
+    const below = Math.max(0, ink.fontBoundingBoxDescent - ink.actualBoundingBoxDescent);
+    const flat = s.writingMode === 'horizontal-tb';
+    return [...range.getClientRects()].filter((r) => r.width > 0 && r.height > 0)
+      .map((r) => (flat && above + below < r.height * 0.8 ? new DOMRect(r.left, r.top + above, r.width, r.height - above - below) : r));
   });
   const bring = (el, saved) => {
     for (let node = el.parentElement; node; node = node.parentElement) if (!saved.has(node)) saved.set(node, [node.scrollLeft, node.scrollTop]);
@@ -820,6 +834,36 @@ function pageTools() {
     for (const [node, [left, top]] of saved) if (node.scrollLeft !== left || node.scrollTop !== top) node.scrollTo({ left, top, behavior: 'instant' });
   };
   return { parse, over, composite, opacity, hex, textRects, bring, putBack };
+}
+
+function pageObstacles(cssPath) {
+  const flat = (text) => String(text || '').replace(/\s+/g, ' ').trim();
+  const body = flat(document.body?.innerText);
+  const WALL = /just a moment|attention required|access (to this page has been |is )?denied|verify(ing)? (that )?you are (a )?human|are you (a )?(human|robot)|checking your browser|unusual traffic|request (was )?blocked|you have been blocked|security (check|verification)/i;
+  const title = flat(document.title);
+  const challenge = WALL.test(title) ? title : body.length < 800 ? body.match(WALL)?.[0] ?? null : null;
+  const NOTICE = /cookie|consent|gdpr|newsletter|subscribe|sign up|suscr|consentimiento|einwillig|datenschutz|abonne/i;
+  const hits = new Map();
+  const STEPS = 10;
+  for (let i = 0; i < STEPS; i += 1) {
+    for (let j = 0; j < STEPS; j += 1) {
+      let node = document.elementFromPoint(innerWidth * (i + 0.5) / STEPS, innerHeight * (j + 0.5) / STEPS);
+      let top = null;
+      for (; node && node !== document.body && node !== document.documentElement; node = node.parentElement ?? node.getRootNode().host ?? null) {
+        if (node.matches('dialog[open], [aria-modal="true"], [role="dialog"]') || getComputedStyle(node).position === 'fixed') top = node;
+      }
+      if (top) hits.set(top, (hits.get(top) ?? 0) + 1);
+    }
+  }
+  let overlay = null;
+  for (const [node, count] of hits) {
+    const share = count / (STEPS * STEPS);
+    const text = flat(node.innerText || node.shadowRoot?.textContent || node.textContent);
+    const modal = node.matches('dialog[open], [aria-modal="true"], [role="dialog"]') || node.querySelector('dialog[open], [aria-modal="true"], [role="dialog"]');
+    if (share < 0.15 || (!modal && !(NOTICE.test(text) && text.length < 3000)) || (overlay && overlay.share >= share)) continue;
+    overlay = { selector: cssPath(node), share, text: text.slice(0, 80) };
+  }
+  return { challenge, overlay };
 }
 
 function pageProbe(cssPath, pageTools, MAX_PIXEL) {
@@ -935,7 +979,7 @@ function pageProbe(cssPath, pageTools, MAX_PIXEL) {
       const tops = [];
       for (const box of range.getClientRects()) if (box.width > 1 && !tops.some((top) => Math.abs(top - box.top) < fs * 0.6)) tops.push(box.top);
       const lines = tops.length;
-      if (lh && lines > 1 && lh / fs < 1.3) {
+      if (lh && lines > 1 && fs < 32 && lh / fs < 1.3) {
         tight.count += 1;
         if (tight.samples.length < SAMPLES) tight.samples.push({ selector: cssPath(el), ratio: round(lh / fs), line_height: normal ? 'normal' : round(lh), font_size: round(fs), lines });
       }
@@ -980,6 +1024,17 @@ function pageProbe(cssPath, pageTools, MAX_PIXEL) {
   }
 
   const covered = { count: 0, samples: [] };
+  const stretched = (hit, x, y) => {
+    if (!hit.matches('a, button')) return false;
+    const paints = [null, '::before', '::after'].some((part) => {
+      const s = getComputedStyle(hit, part);
+      return s.content !== 'none' && (s.backgroundImage !== 'none' || !/^(transparent|rgba\(.*, 0\))$/.test(s.backgroundColor));
+    });
+    if (paints) return false;
+    const range = document.createRange();
+    range.selectNodeContents(hit);
+    return ![...range.getClientRects()].some((r) => x >= r.left && x <= r.right && y >= r.top && y <= r.bottom);
+  };
   for (const { el } of textEls) {
     if (outOfTime()) break;
     const r = el.getBoundingClientRect();
@@ -989,6 +1044,7 @@ function pageProbe(cssPath, pageTools, MAX_PIXEL) {
     const hit = document.elementFromPoint(x, y);
     if (!hit || hit === el || el.contains(hit) || hit.contains(el)) continue;
     if ([...(hit.labels ?? [])].some((label) => label.contains(el))) continue;
+    if (stretched(hit, x, y)) continue;
     covered.count += 1;
     if (covered.samples.length < SAMPLES) covered.samples.push({ selector: cssPath(el), covered_by: cssPath(hit), text: clip(el.textContent) });
   }
@@ -1925,7 +1981,8 @@ async function captureCdp(cdp, mainFrame, desktopUa, view, url, opts, dir, now) 
       if (!allowed && frameId === mainFrame) state.refused = refusal(request.url);
       cdp.send(allowed ? 'Fetch.continueRequest' : 'Fetch.failRequest', allowed ? { requestId } : { requestId, errorReason: 'BlockedByClient' }).catch(() => {});
     }),
-    cdp.on('Network.responseReceived', ({ type, response }) => {
+    cdp.on('Network.responseReceived', ({ type, response, frameId }) => {
+      if (type === 'Document' && frameId === mainFrame && response?.status) state.status = response.status;
       const ip = response?.remoteIPAddress;
       if (type !== 'Document' || !ip || !/^https?:/.test(response.url) || /^198\.1[89]\./.test(ip)) return;
       if (isPublicHost(ip) || (opts.local && isLoopbackHost(new URL(response.url).hostname) && isLoopbackHost(ip))) return;
@@ -2051,6 +2108,11 @@ async function captureCdp(cdp, mainFrame, desktopUa, view, url, opts, dir, now) 
       overflow_x: overflowPx > 0,
     };
     if (overflowPx > 0) result.overflow_px = overflowPx;
+    if (state.status) result.http_status = state.status;
+    const seen = await evaluateValue(cdp, pageCall(pageObstacles, cssPath), Math.min(3000, remaining())).catch(() => null);
+    if (state.status >= 400) result.blocked = `the server answered ${state.status}`;
+    else if (seen?.challenge) result.blocked = `looks like a bot check or block page: ${seen.challenge}`;
+    if (seen?.overlay) result.overlay = seen.overlay;
     if (clip) {
       result.page_height = pageHeight;
       result.truncated = truncated;
