@@ -16,6 +16,7 @@ export default {
       status: site.status,
       topics: site.topics ?? [],
       type: site.type,
+      pricing: site.pricing ?? 'not-stated',
     }));
   },
 };
