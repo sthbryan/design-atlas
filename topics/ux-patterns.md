@@ -83,6 +83,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Inclusive Components](../sites/inclusive-components.md) — Heydon Pickering's 11 in-depth posts on making common components accessible, each ending in a checklist.
 - [Inspicado](../sites/inspicado.md) — Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
 - [Interface Design](../sites/interface-design.md) — Craft skill for dashboards and SaaS UI that saves design decisions to system.md across sessions.
+- [Interface In Game](../sites/interface-in-game.md) — Collection of video game interface screenshots and videos, filterable by genre and game, for UI and UX reference.
 - [Interface Lineage](../sites/interface-lineage.md) — Library of 500+ interface dissections, patterns and principles with demos, a lineage graph, Markdown pages and a paid MCP.
 - [Interfaces](../sites/interfaces.md) — Design-engineering magazine whose issues pair writing on type, motion and colour with interactive demos, source code and agent skills.
 - [Interfaces Institute](../sites/interfaces-institute.md) — Cross-referenced dictionary of 787 UI, interaction and accessibility terms tied to pattern pages, an RSS feed and CC BY 4.0 text.
@@ -127,6 +128,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Refactoring UI](../sites/refactoring-ui.md) — Practical interface design book by the Tailwind CSS creators, with two free chapters and tactic-led advice for developers.
 - [Refero](../sites/refero.md) — Search real web and app screens by page type, UX pattern, element, flow, company, colour or font.
 - [SaaS Boat](../sites/saas-boat.md) — SaaS UX library of 4,728 screenshots, 1,490 heuristic audits and 576 flows from 299 products; free tier and $149/year full access.
+- [SaaS Interface](../sites/saasinterface.md) — Paid gallery of SaaS app UI and UX examples, organized by pages such as dashboard, pricing, billing and checkout.
 - [SaasBites](../sites/saasbites.md) — 116 real SaaS UI components tagged by goal, section and style, each with a breakdown of why the design decisions work.
 - [SaaSFrame](../sites/saasframe.md) — SaaS marketing pages, product screens, flows and emails tagged by page, section and UI pattern; most browsing and all Figma files are behind a Pro plan.
 - [Screenrove](../sites/screenrove.md) — Screens, flows and written design guides for 223 SaaS products, free after sign-up, with an MCP for coding agents.
