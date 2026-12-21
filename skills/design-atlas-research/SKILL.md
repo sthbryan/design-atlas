@@ -136,7 +136,7 @@ Use the project name and today's date as the seed, write the seed in the brief, 
 
 From each source, take a move ("long captions set under every photo, like a museum label"), never the look itself. Keep one source as the lead and let the others change details: an average of five references reads like none of them.
 
-When the atlas is thin for the sector, give the user two or three image-search links they can open themselves, for example `https://www.google.com/search?tbm=isch&q=<sector>+website+design` and the same with `landing page` or `packaging`. Search engines and most galleries don't allow automated queries, so don't fetch or scrape result pages. If the user pastes screenshots or saves images to a folder, read those and cite them as "provided by the user".
+When the atlas is thin for the sector, give the user two or three image-search queries to open in the search engine they use, for example `<sector> website design`, `<sector> landing page` and one off-topic query such as `<sector> packaging` or `<sector> signage`. Search engines and most galleries don't allow automated queries, so don't fetch or scrape result pages. If the user pastes screenshots or saves images to a folder, read those and cite them as "provided by the user".
 
 Read "When to open it", "Using it with agents", "Watch out for" and "Reusable ideas" (`grep -n '^## ' sites/<slug>.md` lists the sections). If the user has no direction yet, offer two or three distinct options. Give each one a reference, the reason it fits and a tradeoff, and recommend one. If the user already chose a direction, use it.
 
