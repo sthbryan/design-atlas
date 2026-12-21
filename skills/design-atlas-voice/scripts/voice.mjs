@@ -76,6 +76,7 @@ function clean(text) {
     .replace(/^---\n[\s\S]*?\n---\n/, (m) => m.replace(/[^\n]/g, ' '))
     .replace(/^\s*\|?[\s:|-]+\|[\s:|-]*$/gm, (m) => ' '.repeat(m.length))
     .replace(/```[\s\S]*?```/g, (m) => m.replace(/[^\n]/g, ' '))
+    .replace(/<!--[\s\S]*?-->/g, (m) => m.replace(/[^\n]/g, ' '))
     .replace(/`[^`\n]*`/g, (m) => ' '.repeat(m.length))
     .replace(/https?:\/\/\S+/g, (m) => ' '.repeat(m.length))
     .replace(/"[^"\n]{1,200}"|“[^”\n]{1,200}”|«[^»\n]{1,200}»/g, (m) => ' '.repeat(m.length));
@@ -113,11 +114,15 @@ function analyse(raw, { kind, lang }) {
     for (const rule of RULES) {
       const re = rule.re[language];
       if (!re) continue;
-      for (const m of line.matchAll(re)) add(rule.id, rule.title, rule.weight, rule.fix, i + 1, m[0]);
+      for (const m of line.matchAll(re)) {
+        const before = line.slice(0, m.index).trimEnd();
+        const name = /^\p{Lu}/u.test(m[0]) && before && !/[.!?:#>*\-•(]$/u.test(before);
+        if (!name) add(rule.id, rule.title, rule.weight, rule.fix, i + 1, m[0]);
+      }
     }
     const c = COUNTED;
     for (const m of line.matchAll(/!+/g)) if (!/!\[/.test(line.slice(m.index, m.index + 2))) add('exclamation', c.exclamation.title, c.exclamation.weight, c.exclamation.fix, i + 1, line.slice(Math.max(0, m.index - 30), m.index + 1));
-    for (const m of line.matchAll(/\s?—\s?/g)) add('em-dash', c['em-dash'].title, c['em-dash'].weight, c['em-dash'].fix, i + 1, line.slice(Math.max(0, m.index - 25), m.index + 25));
+    if (!/^\s*[-*•]\s+\[[^\]]+\]\([^)]*\)\s*—/.test(line)) for (const m of line.matchAll(/\s?—\s?/g)) add('em-dash', c['em-dash'].title, c['em-dash'].weight, c['em-dash'].fix, i + 1, line.slice(Math.max(0, m.index - 25), m.index + 25));
     for (const m of line.matchAll(/\p{Extended_Pictographic}/gu)) add('emoji', c.emoji.title, c.emoji.weight, c.emoji.fix, i + 1, m[0]);
     if (language === 'es') {
       const heading = line.replace(/^\s*#+\s*/, '').trim();

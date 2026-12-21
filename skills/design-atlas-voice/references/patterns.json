@@ -139,7 +139,7 @@
       "title": "Assistant residue left in the copy",
       "weight": 3,
       "fix": "Delete it. It talks to the person who asked the model, not to the reader.",
-      "en": "\\b(i hope this helps|great question|as an ai|feel free to|don'?t hesitate to|let me know if you|happy to help|here (is|are) (a|an|the|some) (revised|rewritten|polished|improved))\\b|^certainly[!,]",
+      "en": "\\b(i hope this helps|great question|as an ai (language model|assistant|model)|feel free to|don'?t hesitate to|let me know if you|happy to help|here (is|are) (a|an|the|some) (revised|rewritten|polished|improved))\\b|^certainly[!,]",
       "es": "\\b(espero que (esto )?te (sirva|ayude)|excelente pregunta|como (modelo de lenguaje|ia)|no dudes en|si necesitas algo más|aquí (tienes|está) (una|la) versión (mejorada|revisada))\\b|^¡?claro[!,]"
     },
     {
