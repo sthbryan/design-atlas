@@ -1,7 +1,7 @@
 ---
 title: British Cartoon Archive
 description: University of Kent archive of 200,000+ British editorial, political and pocket cartoons from the 19th century to today.
-url: https://cartoons.ac.uk/
+url: https://www.kent.ac.uk/library/special-collections/british-cartoon-archive
 type: gallery
 formats: cartoon archive · editorial and political cartoons · comic strips · newspaper cuttings · books and magazines
 topics: [galleries, typography-and-styles]
@@ -12,6 +12,7 @@ licence: Free to browse and search at review; using or reproducing cartoons requ
 licence_class: proprietary-free
 reviewed: 2026-12-21
 status: active
+note: Moved from cartoons.ac.uk; the archive now serves under kent.ac.uk (checked 2026-12-21).
 related: [billy-ireland, v-and-a-illustration, design-reviewed, society-of-illustrators]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)

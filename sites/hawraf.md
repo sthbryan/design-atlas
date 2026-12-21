@@ -12,7 +12,7 @@ licence: The site is free to browse. No reuse licence for its design, code or br
 licence_class: not-stated
 reviewed: 2026-12-14
 status: broken
-note: The original site is gone. The domain now redirects to a 2019 It's Nice That article about the studio's closure (checked 2026-12-15).
+note: The original site is gone. The domain now redirects to a 2019 It's Nice That article about the studio's closure (checked 2026-12-15 and 2026-12-21).
 related: [brutalist-websites, basement-studio, tinloof]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)

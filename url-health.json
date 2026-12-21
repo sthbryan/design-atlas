@@ -1,5 +1,5 @@
 {
-"about":{"checked":"2026-12-21","generated_by":"scripts/check-urls.mjs","sites":1301,"live":1171,"moved":7,"blocked":113,"dead":10},
+"about":{"checked":"2026-12-21","generated_by":"scripts/check-urls.mjs","sites":1301,"live":1171,"moved":6,"blocked":114,"dead":10},
 "sites":[
 {"slug":"1000-posters-1000-trends","status":"live","http":200,"final_url":"http://1000posters1000trends.com/archive/"},
 {"slug":"100000-stars","status":"live","http":200,"final_url":"https://stars.chromeexperiments.com/"},
@@ -1066,7 +1066,7 @@
 {"slug":"spacedrive","status":"live","http":200,"final_url":"https://spacedrive.com/"},
 {"slug":"spacejam1996","status":"live","http":200,"final_url":"https://www.spacejam.com/1996/"},
 {"slug":"spaceui-sounds","status":"blocked","http":403,"final_url":"https://sounds.spaceui.one/"},
-{"slug":"specimen","status":"moved","http":200,"final_url":"https://nexonauts.cloudflareaccess.com/cdn-cgi/access/login/specimen.nexonauts.com?kid=f1cd65e4418ea28f7ab8cc6de4dc578e3bbda7d0f3c951d4e798f3b3d3246a88&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjVlYzg2NTNjMmZjNjk0Y2NkOTg2ZWE1NTNjYjQxZDhkMGM1YTkyYjY2MmY2NDEzY2RiNDBhMWI4MTNlMjdkOTAifQ.eyJ3b3JrZXJfaWQiOiJiZTc4Y2IxMTEyMzk0MTQ2OGI2Y2I2YmRiNGIzOTdlOCIsInR5cGUiOiJtZXRhIiwiYXVkIjoiZjFjZDY1ZTQ0MThlYTI4ZjdhYjhjYzZkZTRkYzU3OGUzYmJkYTdkMGYzYzk1MWQ0ZTc5OGYzYjNkMzI0NmE4OCIsImhvc3RuYW1lIjoic3BlY2ltZW4ubmV4b25hdXRzLmNvbSIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk3ODY3MjY4LCJuYmYiOjE3OTc4NjY5NjgsImlhdCI6MTc5Nzg2Njk2OCwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6ImUzMGQ2ZDc5NjgzNDFkMzQ3Y2U5Yjk1YWE5ZWZkZmNiMzUwM2M5NDQ2MWEyMjZlZDk1NDZiNDkzYmNiZTcyNmIifQ.hFLXrsp5z6WMTR5UXAnZ38_EuZV1bkGMm9nlnV5rcnAz0olo6W71Dz9_kd00jfri242hgvzWwKlinIljjY-7zW9Ui-aVs4tgvoTmMwtb0N8YDu7PJIUqRNN_KBNSbSEutbfjOxRWRuwEoZ19phF77j5qNJXQFyBiKz7Tf5srphskEUlJBqRsDMTZEIqFnP-PrQMjPJ9U6Y9GgIqhdQ_YXPvYh5NIu57FHCxAS3AEGlpNE-28FA1XMG3i0Anss6t79Uq3LKwTlvcgI6YziroAnhjYQRyESjLhNjJck4fDP4N8iSg1htT92ZLLN7HDbt5QHbExrGb_oJRn9N5e4bzxsw&redirect_url=%2F"},
+{"slug":"specimen","status":"blocked","http":null,"final_url":"https://specimen.nexonauts.com","error":"login wall"},
 {"slug":"spectrum-ui","status":"live","http":200,"final_url":"https://ui.spectrumhq.in/"},
 {"slug":"spell-ui","status":"live","http":200,"final_url":"https://spell.sh/"},
 {"slug":"spherium","status":"live","http":200,"final_url":"https://tryspherium.com/"},

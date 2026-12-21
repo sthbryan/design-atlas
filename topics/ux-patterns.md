@@ -37,7 +37,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [before.click](../sites/before-click.md): 361 App Store screenshot strips, paywalls and onboarding flows, plus an MIT ASO agent skill.
 - [Better Design](../sites/better-design.md): MCP that gives coding agents complete design systems, UI and UX guides and review rules, with a free tier of 300 tool calls a month.
 - [blocks.so](../sites/blocks-so.md): Free MIT shadcn app blocks (dialogs, auth, onboarding, stats, sidebars) from the @blocks-so registry.
-- [Bolderr](../sites/bolderr.md): Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
+- [Bolderr (broken)](../sites/bolderr.md): Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [Built for Mars](../sites/built-for-mars.md): Annotated 404 examples from real companies: minigames, quizzes and in-jokes, inside a 1,517-example UX library.
 - [Call To Inspiration](../sites/call-to-inspiration.md): Pattern gallery with thousands of real website and app UI examples, sorted by component from logins and pricing to dashboards and 404s.
 - [Chartability](../sites/chartability.md): Heuristics and workbook for accessible data visualizations and data experiences, under CC BY-SA 3.0.
@@ -82,7 +82,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Helsinki Design System](../sites/helsinki-design-system.md): City of Helsinki design system with navigation patterns documented on real services: mega menus, breadcrumbs and side navigation.
 - [Impeccable](../sites/impeccable.md): Apache-2.0 design skill with 24 commands, a deterministic slop detector for CI, and PRODUCT.md/DESIGN.md context.
 - [Inclusive Components](../sites/inclusive-components.md): Heydon Pickering's 11 in-depth posts on making common components accessible, each ending in a checklist.
-- [Inspicado](../sites/inspicado.md): Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
+- [Inspicado (broken)](../sites/inspicado.md): Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
 - [Interface Design](../sites/interface-design.md): Craft skill for dashboards and SaaS UI that saves design decisions to system.md across sessions.
 - [Interface In Game](../sites/interface-in-game.md): Collection of video game interface screenshots and videos, filterable by genre and game, for UI and UX reference.
 - [Interface Lineage](../sites/interface-lineage.md): Library of 500+ interface dissections, patterns and principles with demos, a lineage graph, Markdown pages and a paid MCP.

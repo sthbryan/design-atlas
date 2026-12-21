@@ -74,7 +74,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Chrissie Abbott](../sites/chrissie-abbott.md): A brutalist gallery site with bold colour, collage-like composition and a playful, raw feel.
 - [Chrome Music Lab](../sites/chrome-music-lab.md): Google's hands-on music experiments, useful for studying playful grids, musical controls and sound-led visual interaction.
 - [Chronicle](../sites/chronicle.md): AI deck builder on a freeform canvas, sold on brand rules and designer-made templates rather than on generating slides from nothing.
-- [Chrono Skin](../sites/chrono-skin.md): Generates era-based web style packs with a .design folder, tokens and rules that coding agents follow for every screen.
+- [Chrono Skin (broken)](../sites/chrono-skin.md): Generates era-based web style packs with a .design folder, tokens and rules that coding agents follow for every screen.
 - [CIRKA®](../sites/cirka.md): Singapore creative portfolio pairing extreme condensed display type and compact project metadata with a cream canvas and full case studies.
 - [closeit.fast](../sites/closeit-fast.md): An e-signature product page with a clickable four-screen walkthrough and a step-by-step document lifecycle.
 - [Coca-Cola Visual System](../sites/coca-cola-visual-system.md): Coca-Cola’s 2026 identity announcement and embedded film show how its signature assets extend across packaging, retail and digital work.

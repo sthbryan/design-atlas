@@ -53,7 +53,7 @@ How sites document components, design systems and style — for human readers an
 - [Design System Gallery](../sites/design-system-gallery.md): Reference that compares how public design systems build the same component, with navigation at 64 examples.
 - [Design Tokens Community Group](../sites/design-tokens-community-group.md): W3C community group standardising design tokens and publishing the DTCG JSON format, now at its first stable version 2025.10.
 - [DESIGN.md](../sites/designmd.md): Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
-- [Design.md Store](../sites/designmd-store.md): 51 free brand-inspired DESIGN.md packs plus clear docs on the Google DESIGN.md format; strict reuse terms.
+- [Design.md Store (broken)](../sites/designmd-store.md): 51 free brand-inspired DESIGN.md packs plus clear docs on the Google DESIGN.md format; strict reuse terms.
 - [Devouring Details](../sites/devouring-details.md): Rauno Freiberg's paid interactive manual on interaction craft, with 23 chapters and downloadable React prototypes.
 - [Diagram Design](../sites/diagram-design.md): Agent skill that draws 45 editorial diagram types as self-contained HTML and SVG, brand-matched to your site, installed in one command.
 - [DialKit](../sites/dialkit.md): MIT live control panel for tuning springs, easing, layout and timelines in React, Vue, Svelte, Solid and plain JS.

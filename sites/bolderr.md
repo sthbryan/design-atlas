@@ -11,7 +11,8 @@ pricing: freemium
 licence: Free to browse. Editable Figma packs are $39 each; the site does not state a reuse licence for screens or token exports at review.
 licence_class: proprietary-paid
 reviewed: 2026-12-21
-status: active
+status: broken
+note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED), so the site serves a plain-text error (checked 2026-12-21).
 related: [mobileappdesign, before-click, tokens-studio, figma]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [design-tokens](../topics/design-tokens.md)

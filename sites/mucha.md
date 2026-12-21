@@ -1,7 +1,7 @@
 ---
 title: Mucha Foundation
 description: The Mucha Foundation archive site with sinuous organic linework, floral panels, and Belle Époque palette.
-url: https://muchafoundation.org/
+url: https://mucha.eu/
 type: website
 formats: museum site · art nouveau · archive
 topics: [landing-pages, inspiration, motion]
@@ -10,8 +10,9 @@ agent: []
 pricing: free
 licence: The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.
 licence_class: not-stated
-reviewed: 2026-12-14
+reviewed: 2026-12-21
 status: active
+note: Moved from muchafoundation.org; the Mucha Foundation site now serves at mucha.eu (checked 2026-12-21).
 related: [poklonnaya9, chrissie-abbott, fiorucci]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)

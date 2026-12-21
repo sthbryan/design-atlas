@@ -11,7 +11,8 @@ pricing: freemium
 licence: the 51 packs are free (the Terms say downloading may require registration). A Pro subscription is mentioned, but no price is published. The Terms grant a non-exclusive, non-transferable licence for personal and commercial projects. They forbid reselling or sublicensing packs, republishing the raw files on other platforms without permission, and removing copyright notices.
 licence_class: proprietary-paid
 reviewed: 2026-09-25
-status: active
+status: broken
+note: The site returns 404 on both designmd-store.com and www.designmd-store.com (checked 2026-12-21).
 related: [getdesign-md, designmd, refero-styles, designmd-supply, typeui]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [typography-and-styles](../topics/typography-and-styles.md), [documentation](../topics/documentation.md)

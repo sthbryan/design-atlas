@@ -27,11 +27,11 @@ Design systems written as a single markdown file an agent can read: the librarie
 - [Awesome DESIGN.md](../sites/awesome-design-md.md): Categorised repository of DESIGN.md files for well-known brands, each with an HTML preview and often a dark one.
 - [Better Design](../sites/better-design.md): MCP that gives coding agents complete design systems, UI and UX guides and review rules, with a free tier of 300 tool calls a month.
 - [brandmd](../sites/brandmd.md): Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
-- [Creatsly](../sites/creatsly.md): Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.
+- [Creatsly (broken)](../sites/creatsly.md): Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.
 - [Dembrandt](../sites/dembrandt.md): Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
 - [design.dev](../sites/design-dev.md): Free generators for DESIGN.md, AGENTS.md, CLAUDE.md and more, plus component prompts and style packs; strict terms.
 - [DESIGN.md](../sites/designmd.md): Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
-- [Design.md Store](../sites/designmd-store.md): 51 free brand-inspired DESIGN.md packs plus clear docs on the Google DESIGN.md format; strict reuse terms.
+- [Design.md Store (broken)](../sites/designmd-store.md): 51 free brand-inspired DESIGN.md packs plus clear docs on the Google DESIGN.md format; strict reuse terms.
 - [DesignMD (designmd.co)](../sites/designmd-co.md): Catalog of brand DESIGN.md files with an MCP server, so agents can search real design systems and pull blocks and motion per brand.
 - [DesignMD (designmd.me)](../sites/designmd-me.md): Credit-based URL-to-DESIGN.md generator with CLI, agent skill, Figma import and a free Discover gallery.
 - [DesignMD.cc](../sites/designmd-cc.md): Free URL-to-DESIGN.md generator measuring live CSS, with an MIT CLI and a benchmark library.

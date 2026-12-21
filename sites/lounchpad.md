@@ -1,7 +1,7 @@
 ---
 title: Lounchpad
 description: "Site selling reusable AI skills and prompt templates that claim to cut token costs; sparse landing with no public catalogue."
-url: https://lounchpad.com
+url: https://recordmee.com/
 type: tool
 formats: AI skill generator · prompt templates · design systems
 topics: [agents-and-prompts, agent-skills]
@@ -10,8 +10,9 @@ agent: []
 pricing: not-stated
 licence: "The page title calls it a free design tool, but no pricing page was reachable at review and the terms say some features may need a paid subscription. The footer says all tools are Lounchpad's intellectual property, and the terms forbid reproducing or distributing the content without permission."
 licence_class: proprietary-free
-reviewed: 2026-12-15
+reviewed: 2026-12-21
 status: active
+note: Moved from lounchpad.com and rebranded as RecordMee; the same skill listings now serve at recordmee.com (checked 2026-12-21).
 related: [better-design, lovable-prompts, prompt-kit, vibeprompts]
 ---
 [← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [agent-skills](../topics/agent-skills.md)
