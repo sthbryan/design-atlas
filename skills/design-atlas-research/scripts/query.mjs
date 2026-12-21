@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildCorpus, planQuery, prepareSynonyms, rank } from './search.mjs';
+import { buildCorpus, planQuery, prepareSynonyms, rank, styleCoverage } from './search.mjs';
 
 const DEFAULT_LIMIT = 12;
 const MAX_LIMIT = 50;
@@ -16,6 +16,7 @@ const SEARCH_INDEX = join('skills', 'design-atlas-research', 'references', 'sear
 const BUNDLED_SEARCH = join(SKILL_DIR, 'references', 'search-index.json');
 const SYNONYMS = join(SKILL_DIR, 'references', 'synonyms.json');
 const VERDICT_RANK = { 'very-useful': 3, useful: 2, niche: 1 };
+const STYLE_SOURCE_LIMIT = 5;
 const STATUS_RANK = { active: 2, stale: 1, broken: 0 };
 const FRESHNESS_RANK = { fresh: 1, due: 0 };
 const AFTER_USE_RANK = { 'held-up': 2, 'let-down': 0 };
@@ -50,7 +51,9 @@ Search:
                        no sites. A query that mentions MCP ranks sites with
                        an mcp channel first and suggests --agent mcp. The
                        header's auto_filters and suggest record what was
-                       applied and what to add yourself.
+                       applied and what to add yourself. A style query with
+                       fewer than two reviewed sites naming that style gets
+                       a warning, style_sources to check and search.coverage.
 
 Filters (comma-separated values):
   --topic a,b          sites tagged with any of these hub slugs
@@ -270,6 +273,18 @@ function shape(site, full) {
   return row;
 }
 
+function styleSources(sites, preferred = []) {
+  const usable = (s) => ['gallery', 'directory', 'style-library', 'documentation'].includes(s.type)
+    && (s.topics ?? []).includes('typography-and-styles') && s.status === 'active';
+  const bySlug = new Map(sites.filter(usable).map((s) => [s.slug, s]));
+  const picked = (preferred ?? []).map((slug) => bySlug.get(slug)).filter(Boolean);
+  if (picked.length) return picked.slice(0, STYLE_SOURCE_LIMIT);
+  return [...bySlug.values()]
+    .sort((a, b) => (VERDICT_RANK[b.verdict] ?? 0) - (VERDICT_RANK[a.verdict] ?? 0)
+      || a.title.localeCompare(b.title, 'en', { sensitivity: 'base' }))
+    .slice(0, STYLE_SOURCE_LIMIT);
+}
+
 function freshnessOf(site, today = new Date().toISOString().slice(0, 10)) {
   const due = site.stale_after ?? (site.reviewed
     ? new Date(new Date(`${site.reviewed}T00:00:00Z`).getTime() + REVIEW_DAYS * 864e5).toISOString().slice(0, 10)
@@ -328,7 +343,8 @@ if (opts.search !== undefined) {
     ? (existsSync(localIndex) ? localIndex : null)
     : BUNDLED_SEARCH;
   const docs = indexPath && existsSync(indexPath) ? readJson(indexPath)?.docs : null;
-  const synonyms = prepareSynonyms(existsSync(SYNONYMS) ? readJson(SYNONYMS) : {});
+  const synonymsRaw = existsSync(SYNONYMS) ? readJson(SYNONYMS) : {};
+  const synonyms = prepareSynonyms(synonymsRaw);
   const corpus = buildCorpus(sites, docs);
   const plan = planQuery(opts.search, corpus, synonyms);
   if (!plan.terms.size && !plan.unmatched.length) {
@@ -345,6 +361,16 @@ if (opts.search !== undefined) {
     corrected: plan.corrected,
     unmatched: plan.unmatched,
   };
+  const coverage = styleCoverage(plan, corpus);
+  if (coverage?.level === 'limited') {
+    const sources = styleSources(sites, synonymsRaw?.style_sources);
+    header.search.coverage = { level: coverage.level, styles: coverage.styles, exact: coverage.exact };
+    if (sources.length) header.search.style_sources = sources.map((s) => s.slug);
+    const names = sources.map((s) => s.title).join(', ');
+    const styles = coverage.styles.map((t) => `"${t}"`).join(', ');
+    process.stderr.write(`limited style coverage: ${coverage.exact} reviewed site(s) mention ${styles}; `
+      + `${names ? `check style sources: ${names}. ` : ''}Try --topic typography-and-styles.\n`);
+  }
   const auto = opts['no-auto-filter'] ? [] : plan.hints
     .map((hint) => ({ hint, key: hint.split(' ')[0].slice(2), value: hint.split(' ').slice(1).join(' ') }))
     .filter(({ key }) => ['pricing', 'licence'].includes(key) && !(key in opts.filters)

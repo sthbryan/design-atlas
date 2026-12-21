@@ -109,6 +109,7 @@ const SYNONYM_MAX_SHARE = 0.25;
 const FUZZY_WEIGHT = { 1: 0.7, 2: 0.5 };
 const STATUS_FACTOR = { active: 1, stale: 0.85, broken: 0.7 };
 const MIN_SHARE_OF_BEST = 0.25;
+const MIN_STYLE_SITES = 2;
 const STYLE_QUERY_FILLER = new Set(['site', 'sites', 'websit', 'websites', 'web', 'design', 'graphic', 'aesthetic', 'style', 'art']);
 const TYPE_INTENTS = [
   { types: ['icon-library'], words: ['icon', 'icons', 'icono', 'iconos', 'glyph', 'glyphs'] },
@@ -222,6 +223,8 @@ function closest(word, candidates, df) {
 }
 
 export function planQuery(query, corpus, { synonyms, filters, visualStyles = new Set(), realWords = new Set() }) {
+  const queryWords = words(query);
+  const queryStems = queryWords.map(stem);
   const singles = [...synonyms.keys()].filter((k) => !k.includes(' '));
   const known = new Set([...corpus.df.keys(), ...singles]);
   const candidates = [...known].sort();
@@ -230,8 +233,8 @@ export function planQuery(query, corpus, { synonyms, filters, visualStyles = new
   const unmatched = [];
   const hints = new Set();
   const dropped = [];
-  const queryWords = words(query);
-  const hasVisualStyle = queryWords.some((raw) => visualStyles.has(stem(raw)));
+  const styleTerms = [...new Set(queryStems.filter((word) => visualStyles.has(word)))];
+  const hasVisualStyle = styleTerms.length > 0;
   const raws = hasVisualStyle ? queryWords.filter((raw) => !STYLE_QUERY_FILLER.has(stem(raw))) : queryWords;
   for (let i = 0; i < raws.length; i += 1) {
     const raw = raws[i];
@@ -275,7 +278,18 @@ export function planQuery(query, corpus, { synonyms, filters, visualStyles = new
     if (group.size) groups.push(group);
   }
   const expanded = [...new Set(groups.flatMap((g) => [...g.keys()]).filter((t) => !terms.has(t)))];
-  return { terms, expanded, groups, corrected, unmatched, hints: [...hints], dropped, visualStyle: hasVisualStyle, typeIntents: typeIntentFor(queryWords), mcpIntent: queryWords.includes('mcp') };
+  return { terms, expanded, groups, corrected, unmatched, hints: [...hints], dropped, visualStyle: hasVisualStyle, styleTerms, typeIntents: typeIntentFor(queryWords), mcpIntent: queryWords.includes('mcp') };
+}
+
+export function styleCoverage(plan, corpus) {
+  const styles = plan.styleTerms ?? [];
+  if (!styles.length) return null;
+  const fields = ['title', 'description', 'type', 'topics', 'body'];
+  let exact = 0;
+  for (const doc of corpus.docs.values()) {
+    if (styles.some((term) => fields.some((field) => doc[field].tf.has(term)))) exact += 1;
+  }
+  return { level: exact < MIN_STYLE_SITES ? 'limited' : 'ok', exact, styles };
 }
 
 export function rank(sites, plan, corpus) {
