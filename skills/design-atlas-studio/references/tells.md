@@ -70,7 +70,7 @@ This table is the single list of tells. The other references point here.
 | "X. No Y." slogan copy ("One price. No surprises.") | One sentence that says the actual benefit | `staccato-copy` | polish |
 | Stacked exclamation marks, ALL CAPS shouting | Sentence case, punctuation that stays calm | judgement | polish |
 | Em dash (U+2014) in UI copy | A comma, a colon, parentheses or two sentences | `em-dash-copy` | polish |
-| Money with three or more decimals ("$0.4200") | The currency's standard precision, the same across a list | `money-precision` | polish |
+| Money with four or more decimals ("$0.4200") | The currency's standard precision, the same across a list | `money-precision` | polish |
 | Greeting headline on a work screen ("Welcome back, Sam 👋") | The work itself: what changed, what needs attention | judgement | with reason |
 | A change with no base ("+12%"), mixed number formats on one screen | Name the period and comparison; one number format per kind of value | judgement | with reason |
 | A sparkline or mini chart on every stat card; equal cards each holding the same chart | One chart where a trend matters; plain values elsewhere | judgement | with reason |

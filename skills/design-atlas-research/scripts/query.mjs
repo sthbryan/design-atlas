@@ -353,7 +353,11 @@ const byDefault = (a, b) => (STATUS_RANK[b.status] ?? 0) - (STATUS_RANK[a.status
   || (VERDICT_RANK[b.verdict] ?? 0) - (VERDICT_RANK[a.verdict] ?? 0)
   || a.title.localeCompare(b.title, 'en', { sensitivity: 'base' });
 const notTopics = new Set(opts.notTopics || []);
-if (notTopics.size) checkVocabulary(sites, topics, { topic: [...notTopics] });
+if (notTopics.size) {
+  const known = new Set(topics.map((t) => t.slug));
+  const bad = [...notTopics].filter((t) => !known.has(t));
+  if (bad.length) die(2, `unknown --not-topic value "${bad[0]}"; known: ${[...known].sort().join(', ')}.`);
+}
 const filtered = sites.filter((s) => matches(s, opts, health) && !(s.topics || []).some((t) => notTopics.has(t)));
 let hits = filtered.sort(byDefault);
 let rows = (list) => list.map((s) => shape(s, opts.full));

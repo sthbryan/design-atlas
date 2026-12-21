@@ -452,9 +452,9 @@ const RULES = [
   },
   {
     id: 'money-precision', severity: 'polish', waivable: true, kinds: COPY,
-    what: 'A currency amount with three or more decimals ("$0.4200")',
+    what: 'A currency amount with four or more decimals ("$0.4200")',
     message: 'Money uses the currency\'s standard precision; keep extra decimals only for unit rates the product bills that way',
-    find: matches(/(?:[$€£]\s?\d[\d,]*\.\d{3,}\b|\b\d[\d,]*\.\d{3,}\s?(?:USD|EUR|GBP)\b)/g),
+    find: matches(/(?:[$€£]\s?\d[\d,]*\.\d{4,}\b|\b\d[\d,]*\.\d{4,}\s?(?:USD|EUR|GBP)\b)/g),
   },
   {
     id: 'staccato-copy', severity: 'polish', waivable: true, kinds: UI,

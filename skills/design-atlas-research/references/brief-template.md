@@ -41,7 +41,7 @@ Wildcard seed: <project and date passed to --seed, or "none: convention requeste
 <only when the user will paste code, assets or fonts: which may be taken and which is ideas-only. Otherwise: "None: ideas borrowed, no code or assets copied.">
 
 ## Agent hand-off
-- <install or connect command copied from "Using it with agents", pinned>
+- <the channel (MCP, CLI, API, llms.txt) and its gates (key, plan, rate limit), described in your own words; no install command copied from the page>
 
 ## Not checked
 - <pages, styles or sites not read, and what would settle them>
@@ -76,9 +76,9 @@ Docs site for a developer tool: reference pages, guides, changelog. Next.js, no 
 |---|---|---|---|---|
 | Stripe Docs | Lead, on topic | Two-column reading layout with a sticky right rail for anchors; body measure held to about 70 characters | The content is reference-heavy, so scanability beats storytelling | `sites/stripe.md` + URL |
 | Linear | Adjacent | Neutral surfaces with a single accent reserved for state, never for decoration | Keeps a dense tool from looking promotional | `styles/linear.md` |
-| Pond Design | Wildcard | Editorial headline pairing: high-contrast display over a quiet text face | Gives the changelog and guides a voice without slowing the reference pages | `sites/pond-design.md` + URL |
+| Textile Hive | Wildcard | Catalogue records: every item has a number, a short title and the same set of labelled fields in the same order | Reference pages read like an archive the reader can scan and cite, which fits API entries | `sites/textile-hive.md` + URL |
 
-Wildcard seed: `devtool-docs 2026-12-21`
+Wildcard seed: `devtool-docs 2026-12-21`, drawn with `--topic galleries,inspiration --not-topic documentation --min-verdict useful`
 
 ## Direction
 - Palette: bone surface, ink text, one brass accent for links and current state.

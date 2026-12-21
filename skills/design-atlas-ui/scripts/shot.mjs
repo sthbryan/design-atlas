@@ -963,7 +963,7 @@ function pageProbe(cssPath) {
 
   const inputZoom = { count: 0, samples: [] };
   if (viewW <= 480) {
-    for (const el of document.querySelectorAll('input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]), select, textarea')) {
+    for (const el of document.querySelectorAll('input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]):not([type=submit]):not([type=button]):not([type=reset]):not([type=image]):not([type=file]):not([type=color]), select, textarea')) {
       const style = getComputedStyle(el);
       if (!visible(el, style)) continue;
       const fs = parseFloat(style.fontSize);

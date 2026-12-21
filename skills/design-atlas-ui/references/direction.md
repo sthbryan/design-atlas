@@ -37,15 +37,15 @@ If none exists, say so and write `Atlas not available` in the References section
 
 ## Look up references
 
-Read the index before pages. Read at most two hubs and five site pages, and cite at most five atlas sources, unless the user asks for more. These are the same limits the `design-atlas-research` skill uses.
+Read the index before pages. Read one to three hubs and at most five site pages, and cite at most five atlas sources, unless the user asks for more. These are the same limits the `design-atlas-research` skill uses, including its mix of on-topic, adjacent and seeded wildcard references for a visual direction.
 
-1. **Query the index.** When the `design-atlas-research` skill sits beside this skill folder, or the atlas root has `skills/design-atlas-research/`, run its query script and follow the offline rule in that skill's "Find the atlas" section. The examples below are the offline form, which reads a local clone or that skill's bundled catalog and nothing else:
+1. **Query the index.** When the `design-atlas-research` skill sits beside this skill folder, or the atlas root has `skills/design-atlas-research/`, run its query script and follow the offline rule in that skill's "Find the atlas" section. The script never uses the network; it reads a local clone or that skill's bundled catalog:
 
    ```sh
-   Q=path/to/design-atlas/scripts/query.mjs
-   node "$Q" --offline --topics
-   node "$Q" --offline --topic landing-pages,page-sections --min-verdict useful
-   node "$Q" --offline --topic icons --full
+   Q=path/to/design-atlas-research/scripts/query.mjs
+   node "$Q" --topics
+   node "$Q" --topic landing-pages,page-sections --min-verdict useful
+   node "$Q" --topic icons --full
    ```
 
    When the script reports `"location":"bundled"`, only the index is on disk. Use its rows, skip steps 3 and 5, and mark each atlas page `page not read` in DESIGN.md. The row's URL can still lead to a live source.

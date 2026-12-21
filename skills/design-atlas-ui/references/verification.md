@@ -150,7 +150,7 @@ Copy this, fill every row and attach it to the report. Add rows for anything the
 | Empty, loading, error states | PASS | three captures in .design-check/2026-09-25/projects/ |
 | Numbers add up | PASS | 4 KPIs traced to fixtures/data.json; segments sum to 100% |
 | Console and network | PASS | 0 errors, 0 failed requests |
-| Ban list | PASS | 19 patterns searched in changed files, 0 hits |
+| Ban list | PASS | every ban-list pattern searched in changed files, 0 hits |
 | Screen reader | Not verified | no screen reader available in this session |
 ```
 

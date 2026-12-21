@@ -88,7 +88,8 @@ Then note only the constraints that change the shortlist:
 ### 2. Query the index before opening pages
 
 ```sh
-SKILL_DIR=path/to/design-atlas
+SKILL_DIR=path/to/design-atlas-research   # this skill's folder
+ATLAS=path/to/design-atlas                 # the clone query.mjs reports as base
 node "$SKILL_DIR/scripts/query.mjs" --topics
 node "$SKILL_DIR/scripts/query.mjs" --search "editorial portfolio with oversized serif" --type gallery,website
 node "$SKILL_DIR/scripts/query.mjs" --topic components --min-verdict useful
@@ -114,7 +115,7 @@ The output lists the brands that have an exported style and the URL of each sour
 Read only "Start here", "Patterns worth reusing" and "Pitfalls" from the chosen hubs. Skip "All sources", because it repeats the index and grows with every new site; the largest hub is already over 100 KB. Extract the useful sections without loading the whole file:
 
 ```sh
-awk '/^## (Start here|Patterns worth reusing|Pitfalls)$/{f=1;print;next} /^## /{f=0} f' "$SKILL_DIR/topics/<hub>.md"
+awk '/^## (Start here|Patterns worth reusing|Pitfalls)$/{f=1;print;next} /^## /{f=0} f' "$ATLAS/topics/<hub>.md"
 ```
 
 If a hub has fewer than three matching sites, tell the user it is thin and widen to one adjacent hub, with the reason. Do not add unrelated sites to fill the list.

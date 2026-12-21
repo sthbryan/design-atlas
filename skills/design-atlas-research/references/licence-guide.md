@@ -68,4 +68,4 @@ Write the class, then the consequence, in one cell:
 - `cc-noncommercial: ideas only for this commercial app`
 - `not-stated: look only until a licence is found`
 
-List every conditional or look-only reference again under "Licence caveats", with the condition and where the user can confirm it.
+List every conditional or look-only reference again under "Copying someone's code or assets" in the brief, with the condition and where the user can confirm it.

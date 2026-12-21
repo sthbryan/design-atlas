@@ -30,7 +30,7 @@ The Design Atlas DESIGN.md: one markdown file at the project root that records t
 
 ## Validate
 
-This skill ships a validator, [scripts/validate-design-md.mjs](../scripts/validate-design-md.mjs), that checks every rule on this page a machine can check. It needs Node 18 or later and nothing else. Run it from the project root:
+This skill ships a validator, [scripts/validate-design-md.mjs](../scripts/validate-design-md.mjs), that checks every rule on this page a machine can check. It needs Node 20 or later and nothing else. Run it from the project root:
 
 ```sh
 node <this skill's folder>/scripts/validate-design-md.mjs DESIGN.md
