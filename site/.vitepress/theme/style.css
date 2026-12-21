@@ -2295,3 +2295,8 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 :root .vp-doc :is(h1, h2, h3)[tabindex='-1']:focus-visible {
   outline: none;
 }
+
+/* A page title needs no link to itself. */
+.vp-doc h1 .header-anchor {
+  display: none;
+}
