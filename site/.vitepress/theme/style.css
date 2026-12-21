@@ -1201,56 +1201,49 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 .atlas-facets {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
-  gap: var(--space-sm) var(--space-md);
+  align-items: center;
+  gap: var(--space-sm);
   margin-top: var(--space-md);
 }
 
-.atlas-facet {
-  display: grid;
-  gap: var(--space-2xs, 4px);
-  min-width: 0;
-}
-
-.atlas-facet-label {
+.atlas-facet-reset {
+  min-height: 2.75rem;
+  padding: 0 var(--space-sm);
   color: var(--color-text-muted);
-  font-size: var(--text-small, 0.875rem);
+  font-size: var(--text-sm);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
 }
 
-.atlas-facet select {
-  min-height: 44px;
-  max-width: 14rem;
-  padding: 0 var(--space-xl, 2rem) 0 var(--space-sm);
-  border: var(--rule-width) solid var(--color-border-control);
-  border-radius: var(--radius-md);
-  background-color: var(--color-surface-raised);
+.atlas-facet-reset:hover {
   color: var(--color-text);
-  font: inherit;
 }
 
-.atlas-facet select.is-set {
-  border-color: var(--color-text);
+.atlas-search-clear {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  color: var(--color-text-muted);
+  cursor: pointer;
 }
 
-.atlas-facet select:focus-visible {
+.atlas-search-clear svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.atlas-search-clear:hover {
+  background: var(--color-accent-soft);
+  color: var(--color-text);
+}
+
+.atlas-search-clear:focus-visible,
+.atlas-facet-reset:focus-visible {
   outline: var(--ring-width) solid var(--color-focus);
   outline-offset: var(--ring-offset);
-}
-
-.atlas-facets .atlas-facet-reset {
-  min-height: 44px;
-}
-
-@media (max-width: 35.999rem) {
-  .atlas-facets {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .atlas-facet select {
-    width: 100%;
-    max-width: none;
-  }
 }
 
 .atlas-search-glyph {
