@@ -103,7 +103,7 @@ export default defineConfig({
     else if (path.startsWith('sites/') && !index) {
       pageData.frontmatter.pageClass = 'atlas-site';
       pageData.frontmatter.aside = true;
-      pageData.frontmatter.outline = { level: 2, label: 'On this page' };
+      pageData.frontmatter.outline = false;
     }
     else if (path.startsWith('topics/') || index) pageData.frontmatter.pageClass = 'atlas-hub';
   },
