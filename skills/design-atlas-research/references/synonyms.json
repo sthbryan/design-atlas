@@ -116,7 +116,7 @@
     "encabezado": ["header", "navigation", "hero"],
     "cabecera": ["header", "hero", "navigation"],
     "barra de navegacion": ["navigation", "navbar", "header"],
-    "pie de pagina": ["footer", "navigation"],
+    "pie de pagina": ["page-sections", "footer", "navigation"],
     "barra lateral": ["sidebar", "panel", "navigation"],
     "panel": ["dashboard", "admin", "sidebar"],
     "tablero": ["dashboard", "data-viz", "admin"],

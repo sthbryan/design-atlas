@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
@@ -7,6 +8,7 @@ import { stem, tokenize } from '../skills/design-atlas-research/scripts/search.m
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const QUERY = join(ROOT, 'skills/design-atlas-research/scripts/query.mjs');
+const SYNONYMS = join(ROOT, 'skills/design-atlas-research/references/synonyms.json');
 
 function run(...args) {
   const res = spawnSync(process.execPath, [QUERY, '--atlas', ROOT, '--offline', ...args], { encoding: 'utf8' });
@@ -305,6 +307,24 @@ test('an MCP query boosts sites with an MCP channel and still suggests the filte
   assert.equal(filtered.code, 0);
   assert.equal(filtered.out.search.suggest, undefined);
   for (const row of filtered.out.sites) assert.ok(row.agent.includes('mcp'), row.slug);
+});
+
+test('page-section synonyms point at page-sections instead of removed hubs', () => {
+  const raw = JSON.parse(readFileSync(SYNONYMS, 'utf8'));
+  const removed = new Set(['cta', 'footers', 'error-pages']);
+  for (const [key, values] of Object.entries(raw.synonyms)) {
+    for (const value of values) assert.ok(!removed.has(value), `${key} still points at removed hub: ${value}`);
+  }
+  for (const key of ['cta', 'footer', 'error page', '404', 'pricing page', 'pie de pagina']) {
+    assert.ok(raw.synonyms[key]?.includes('page-sections'), `${key} does not point at page-sections`);
+  }
+  for (const query of ['cta', 'footers', 'error pages', '404']) {
+    const { code, out } = run('--search', query, '--limit', '10');
+    assert.equal(code, 0, query);
+    const top5 = out.sites.slice(0, 5);
+    assert.ok(top5.some((s) => (s.topics ?? []).includes('page-sections')),
+      `${query}: no page-sections site in top 5: ${top5.map((s) => s.slug).join(', ')}`);
+  }
 });
 
 test('the default limit still applies', () => {
