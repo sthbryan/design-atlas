@@ -28,6 +28,7 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 - [Abeto](../sites/abeto.md) — An interactive studio portfolio pairing a warm, illustrated botanical hero with realtime digital experiences.
 - [Abstract by Wannathis](../sites/abstract-by-wannathis.md) — A pack of sculptural abstract 3D objects in fuzzy, metallic, glass, and gradient finishes for expressive hero art and backgrounds.
 - [Active Theory](../sites/active-theory.md) — A creative studio portfolio built around a dark, animated particle scene and a compact route into its project work.
+- [ambientCG](../sites/ambientcg.md) — Free CC0 PBR textures, HDRIs, substances and 3D models for rendering, with direct downloads and an API.
 - [Astra Nova](../sites/astranova.md) — A sci-fi game ecosystem site with portal-entry interaction and layered lore panels over Unreal-style key art.
 - [Atelier UI](../sites/atelier-ui.md) — An interactive library of shader and motion components with a live preview, adjustable controls and copyable implementation prompts.
 - [Atomic Heart](../sites/atomic-heart.md) — Mundfish's atompunk game site with retro space-program chrome, red graphics, and badge emblem iconography.
@@ -78,6 +79,7 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 - [NextWell Lab](../sites/nextwell-lab.md) — A portfolio lab of browser experiments with deep-linked 3D, interaction, game, clock and Pomodoro scenes.
 - [Noho](../sites/noho.md) — An Awwwards Site of the Day winner with an energy-saving dark theme and 3D product interaction.
 - [OKOK Services](../sites/okok-services.md) — Singapore and Amsterdam studio portfolio with a black chrome hero and links to interactive client experiences.
+- [OpenProcessing](../sites/openprocessing.md) — Community for p5.js creative coding, with a sketch gallery, browser editor, classes and open-source sketches to fork and remix.
 - [OpenShaderLibrary](../sites/openshader-library.md) — 117 shader effects written once and exported for React, React Native and SwiftUI, so web and native apps share the same visuals.
 - [Orbkit](../sites/orbkit.md) — 33 state-driven WebGL orbs for voice and chat agents, with llms.txt, a skill, a JSON API and a shadcn install.
 - [OriginKit](../sites/originkit.md) — An interactive component catalogue for shader, cursor, animation and other high-impact web effects, with live parameter controls.

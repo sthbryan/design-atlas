@@ -1132,6 +1132,32 @@
       ]
     },
     {
+      "slug": "ai-ap",
+      "path": "sites/ai-ap.md",
+      "title": "AI-AP",
+      "description": "Archive and annual books for American Illustration and American Photography, with artist portfolios and competition-winner galleries.",
+      "url": "https://www.ai-ap.com/",
+      "type": "gallery",
+      "formats": "illustration and photography archive · artist portfolios · annual books · articles and newsletters",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse the archive at review; selected images appear in paid annual books, and artwork remains the artists' property.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "society-of-illustrators",
+        "illustrationx",
+        "directory-of-illustration",
+        "world-illustration-awards"
+      ]
+    },
+    {
       "slug": "ai-ux-playground",
       "path": "sites/ai-ux-playground.md",
       "title": "AI UX Playground",
@@ -1443,6 +1469,34 @@
       "status": "active",
       "related": [
         "marathonthegame"
+      ]
+    },
+    {
+      "slug": "ambientcg",
+      "path": "sites/ambientcg.md",
+      "title": "ambientCG",
+      "description": "Free CC0 PBR textures, HDRIs, substances and 3D models for rendering, with direct downloads and an API.",
+      "url": "https://ambientcg.com/",
+      "type": "asset-library",
+      "formats": "PBR surfaces · HDRIs · substances · 3D models · terrain · API and add-ons",
+      "topics": [
+        "assets",
+        "3d-and-shaders"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "All assets are CC0 at review, free for personal and commercial use without attribution.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "poly-haven",
+        "threejs",
+        "svgbackgrounds",
+        "haikei"
       ]
     },
     {
@@ -3419,6 +3473,32 @@
       ]
     },
     {
+      "slug": "bauhaus-archiv",
+      "path": "sites/bauhaus-archiv.md",
+      "title": "Bauhaus-Archiv / Museum für Gestaltung",
+      "description": "Museum and research site for the world's largest Bauhaus collection, with one million objects, exhibitions, stories and a podcast.",
+      "url": "https://www.bauhaus.de/en/",
+      "type": "gallery",
+      "formats": "collection and research pages · exhibitions · stories · podcast · visitor information",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; image and archive reuse terms are set by the Bauhaus-Archiv, so check before publishing material.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "design-reviewed",
+        "aiga-design-archives",
+        "design-isms",
+        "v-and-a-illustration"
+      ]
+    },
+    {
       "slug": "baymard-ecommerce-design-examples",
       "path": "sites/baymard-ecommerce-design-examples.md",
       "title": "Baymard Ecommerce Design Examples",
@@ -3953,6 +4033,32 @@
         "motion-primitives",
         "evil-charts",
         "sona-ui"
+      ]
+    },
+    {
+      "slug": "billy-ireland",
+      "path": "sites/billy-ireland.md",
+      "title": "Billy Ireland Cartoon Library & Museum",
+      "description": "Ohio State museum and library holding the world's largest collection of cartoon and comics material, with digital collections and exhibits.",
+      "url": "https://cartoons.osu.edu/",
+      "type": "gallery",
+      "formats": "cartoon and comics collections · museum galleries · reading room · digital exhibits",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to visit and browse at review; image reproduction and permissions are handled by the library, and comic artwork remains protected.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "british-cartoon-archive",
+        "v-and-a-illustration",
+        "society-of-illustrators",
+        "design-reviewed"
       ]
     },
     {
@@ -4509,6 +4615,32 @@
         "kite",
         "figma",
         "penpot"
+      ]
+    },
+    {
+      "slug": "british-cartoon-archive",
+      "path": "sites/british-cartoon-archive.md",
+      "title": "British Cartoon Archive",
+      "description": "University of Kent archive of 200,000+ British editorial, political and pocket cartoons from the 19th century to today.",
+      "url": "https://cartoons.ac.uk/",
+      "type": "gallery",
+      "formats": "cartoon archive · editorial and political cartoons · comic strips · newspaper cuttings · books and magazines",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse and search at review; using or reproducing cartoons requires permission from the University of Kent and rights holders.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "billy-ireland",
+        "v-and-a-illustration",
+        "design-reviewed",
+        "society-of-illustrators"
       ]
     },
     {
@@ -5528,6 +5660,34 @@
       ]
     },
     {
+      "slug": "cleveland-open-access",
+      "path": "sites/cleveland-open-access.md",
+      "title": "Cleveland Museum of Art Open Access",
+      "description": "Open Access programme of the Cleveland Museum of Art with CC0 images of public-domain works and metadata for the whole collection.",
+      "url": "https://www.clevelandart.org/open-access",
+      "type": "gallery",
+      "formats": "downloadable images · collection metadata · API · CC0 public-domain artworks",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "CC0 for Open Access images and all collection metadata at review; some works remain in copyright and are not open access.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "met-open-access",
+        "cooper-hewitt",
+        "design-reviewed",
+        "v-and-a-illustration"
+      ]
+    },
+    {
       "slug": "cline",
       "path": "sites/cline.md",
       "title": "Cline",
@@ -6119,6 +6279,34 @@
         "color-review",
         "huetone",
         "designspiration"
+      ]
+    },
+    {
+      "slug": "cooper-hewitt",
+      "path": "sites/cooper-hewitt.md",
+      "title": "Cooper Hewitt Collection",
+      "description": "Smithsonian Design Museum collection of 215,000+ objects across 30 centuries of design, searchable online with images and some open data.",
+      "url": "https://www.cooperhewitt.org/collections/",
+      "type": "gallery",
+      "formats": "collection search · 215,000+ object records · images · advanced search · API",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Free to browse at review; collection images and metadata have mixed rights, with open metadata and some public-domain images, so check each record.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "met-open-access",
+        "cleveland-open-access",
+        "design-museum-gent",
+        "historic-new-england-wallpaper"
       ]
     },
     {
@@ -7656,6 +7844,31 @@
       ]
     },
     {
+      "slug": "design-museum-gent",
+      "path": "sites/design-museum-gent.md",
+      "title": "Design Museum Gent Collection",
+      "description": "Freely searchable online collection of Design Museum Gent, with objects, stories, materials and technical information.",
+      "url": "https://www.designmuseumgent.be/en/collection",
+      "type": "gallery",
+      "formats": "online collection · object records · stories · technical information · collection profile",
+      "topics": [
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site says the online collection is freely accessible and searchable at review; reuse licence for object images was not verified.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "memphis-milano",
+        "met-open-access",
+        "cooper-hewitt",
+        "design-reviewed"
+      ]
+    },
+    {
       "slug": "design-reviewed",
       "path": "sites/design-reviewed.md",
       "title": "Design Reviewed",
@@ -8767,6 +8980,32 @@
         "60fps",
         "motion-primitives",
         "animejs"
+      ]
+    },
+    {
+      "slug": "directory-of-illustration",
+      "path": "sites/directory-of-illustration.md",
+      "title": "Directory of Illustration",
+      "description": "Long-running showcase of professional illustration portfolios, with artist directories, ads and resources from Workbook Creative.",
+      "url": "https://www.directoryofillustration.com/",
+      "type": "directory",
+      "formats": "illustrator portfolios · artist directories · featured artists · ads and resources",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free to browse portfolios at review; artist promotion and listing options are paid, and artwork remains the illustrators' property.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "illustrationx",
+        "ai-ap",
+        "society-of-illustrators",
+        "world-illustration-awards"
       ]
     },
     {
@@ -13661,6 +13900,59 @@
       ]
     },
     {
+      "slug": "historic-new-england-wallpaper",
+      "path": "sites/historic-new-england-wallpaper.md",
+      "title": "Historic New England Wallpaper",
+      "description": "Collection of historic wallpapers at Historic New England, documenting patterns, colours and production from the 18th to 20th centuries.",
+      "url": "https://www.historicnewengland.org/explore/collections-access/wallpaper/",
+      "type": "gallery",
+      "formats": "wallpaper collection · historic patterns · collection access pages",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; image use and reproduction are managed by Historic New England, so check permissions before reuse.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "cooper-hewitt",
+        "met-open-access",
+        "design-reviewed",
+        "textile-hive"
+      ]
+    },
+    {
+      "slug": "history-of-advertising-trust",
+      "path": "sites/history-of-advertising-trust.md",
+      "title": "History of Advertising Trust",
+      "description": "UK archive of British advertising heritage with commercials, print ads, brand archaeology and research services.",
+      "url": "https://www.hatads.org.uk/",
+      "type": "gallery",
+      "formats": "advertising archive · commercials · print ads · brand archaeology · document files",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Browsing and catalogue search are free at review; media requests, copies and commercial reuse are handled through the trust's services and fees.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "design-reviewed",
+        "coverjunkie",
+        "aiga-design-archives",
+        "webdesign-museum"
+      ]
+    },
+    {
       "slug": "hk-grotesk-wide",
       "path": "sites/hk-grotesk-wide.md",
       "title": "HK Grotesk Wide",
@@ -14654,6 +14946,32 @@
       ]
     },
     {
+      "slug": "illustrationx",
+      "path": "sites/illustrationx.md",
+      "title": "IllustrationX",
+      "description": "Global illustration agency representing 200+ illustrators and animators, with portfolios browsable by style and sector.",
+      "url": "https://www.illustrationx.com/",
+      "type": "directory",
+      "formats": "illustrator portfolios · styles · sectors such as advertising, editorial and children's books",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "paid",
+      "licence": "Browsing portfolios is free at review; commissioning or licensing artwork is paid and arranged with the agency.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "world-illustration-awards",
+        "directory-of-illustration",
+        "ai-ap",
+        "society-of-illustrators"
+      ]
+    },
+    {
       "slug": "imageory",
       "path": "sites/imageory.md",
       "title": "Imageory",
@@ -14767,6 +15085,32 @@
         "aesthetics-wiki",
         "vocab-design",
         "stylemoth"
+      ]
+    },
+    {
+      "slug": "india-street-lettering",
+      "path": "sites/india-street-lettering.md",
+      "title": "India Street Lettering",
+      "description": "Visual archive and book on Indian street lettering, with collections by script, city, lettering style and type of establishment.",
+      "url": "https://www.indiastreetlettering.com/",
+      "type": "gallery",
+      "formats": "street lettering archive · collections by script, style, city and function · book",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; the project also sells a book, and reuse terms for photographs were not established.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "thaipography-archive",
+        "arabic-design-archive",
+        "type-specimens",
+        "v-and-a-illustration"
       ]
     },
     {
@@ -17900,6 +18244,32 @@
       ]
     },
     {
+      "slug": "m-plus-collection",
+      "path": "sites/m-plus-collection.md",
+      "title": "M+ Collection Online",
+      "description": "Online collection of Hong Kong's M+ museum for 20th and 21st century visual culture, with design, architecture and moving image works.",
+      "url": "https://www.mplus.org.hk/en/collection/",
+      "type": "gallery",
+      "formats": "collection online · object records · makers index · collection highlights",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to search and browse at review; image use and reproduction are handled by M+ and rights holders.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "cooper-hewitt",
+        "design-museum-gent",
+        "design-reviewed",
+        "dnp-collection-database"
+      ]
+    },
+    {
       "slug": "made-in-webflow",
       "path": "sites/made-in-webflow.md",
       "title": "Made in Webflow",
@@ -18632,6 +19002,32 @@
       ]
     },
     {
+      "slug": "memphis-milano",
+      "path": "sites/memphis-milano.md",
+      "title": "Memphis Milano",
+      "description": "Official site of the Memphis Milano design movement and brand, with products, authors, history and exhibitions rooted in 1980s postmodernism.",
+      "url": "https://www.memphis-milano.com/",
+      "type": "gallery",
+      "formats": "product catalogue · designers · history · exhibitions",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; product images and designs are owned by Memphis or their authors, and the site is an online shop.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "design-isms",
+        "design-reviewed",
+        "bauhaus-archiv",
+        "el-futuro-que-fue"
+      ]
+    },
+    {
       "slug": "menubarx",
       "path": "sites/menubarx.md",
       "title": "MenubarX",
@@ -18789,6 +19185,34 @@
       "related": [
         "bruno-simon",
         "hexgl"
+      ]
+    },
+    {
+      "slug": "met-open-access",
+      "path": "sites/met-open-access.md",
+      "title": "The Met Collection",
+      "description": "Metropolitan Museum collection of 534,000+ works with Open Access images under CC0, a search API and public datasets.",
+      "url": "https://www.metmuseum.org/art/collection",
+      "type": "gallery",
+      "formats": "collection search · Open Access images · public API · datasets",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Open Access images and collection data are CC0 at review; other collection images may be under copyright, so filter for Open Access.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "cleveland-open-access",
+        "cooper-hewitt",
+        "v-and-a-illustration",
+        "design-reviewed"
       ]
     },
     {
@@ -20210,6 +20634,32 @@
       ]
     },
     {
+      "slug": "neon-museum",
+      "path": "sites/neon-museum.md",
+      "title": "The Neon Museum",
+      "description": "Las Vegas museum preserving iconic neon signs, with a collection, exhibitions and visits centred on sign design and typography.",
+      "url": "https://www.neonmuseum.org/",
+      "type": "gallery",
+      "formats": "neon sign collection · exhibitions · visit info · events",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "paid",
+      "licence": "Museum visits and events are ticketed at review. Sign images and archive material belong to the museum; reuse requires permission.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "history-of-advertising-trust",
+        "design-reviewed",
+        "typographic-posters",
+        "bauhaus-archiv"
+      ]
+    },
+    {
       "slug": "neuform",
       "path": "sites/neuform.md",
       "title": "Neuform",
@@ -21626,6 +22076,33 @@
         "scrolltide",
         "animejs",
         "dialkit"
+      ]
+    },
+    {
+      "slug": "openprocessing",
+      "path": "sites/openprocessing.md",
+      "title": "OpenProcessing",
+      "description": "Community for p5.js creative coding, with a sketch gallery, browser editor, classes and open-source sketches to fork and remix.",
+      "url": "https://openprocessing.org/",
+      "type": "gallery",
+      "formats": "p5.js sketch gallery · browser editor · forks · classes · collections",
+      "topics": [
+        "motion",
+        "3d-and-shaders",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; each sketch has its own licence set by its author, often open source or Creative Commons.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "codepen",
+        "shadertoy",
+        "threejs",
+        "thesvg"
       ]
     },
     {
@@ -24868,6 +25345,32 @@
       ]
     },
     {
+      "slug": "ribapix",
+      "path": "sites/ribapix.md",
+      "title": "RIBApix",
+      "description": "Architectural image library from the Royal Institute of British Architects, with photographs, drawings, plans and featured collections.",
+      "url": "https://www.ribapix.com/",
+      "type": "gallery",
+      "formats": "image library · featured collections · architect and photographer sets · paid image orders",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Browsing is free at review; RIBApix sells image licences and orders, so reuse requires a purchase or permission.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "design-reviewed",
+        "v-and-a-illustration",
+        "segd",
+        "brand-center-gallery"
+      ]
+    },
+    {
       "slug": "riot-games",
       "path": "sites/riot-games.md",
       "title": "Riot Games",
@@ -27583,6 +28086,32 @@
       ]
     },
     {
+      "slug": "society-of-illustrators",
+      "path": "sites/society-of-illustrators.md",
+      "title": "Society of Illustrators",
+      "description": "New York society for illustration with exhibitions, awards, membership, events and illustration history resources.",
+      "url": "https://societyillustrators.org/",
+      "type": "directory",
+      "formats": "exhibitions · awards and calls · events · membership · illustration resources",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse public pages at review; membership and tickets are paid where noted, and artwork remains the illustrators' property.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "ai-ap",
+        "world-illustration-awards",
+        "illustrationx",
+        "directory-of-illustration"
+      ]
+    },
+    {
       "slug": "sona-ui",
       "path": "sites/sona-ui.md",
       "title": "Sona UI",
@@ -29446,6 +29975,32 @@
       ]
     },
     {
+      "slug": "textile-hive",
+      "path": "sites/textile-hive.md",
+      "title": "Textile Hive",
+      "description": "Digital textile archive and library with fabric collections, material culture, video archive and membership access.",
+      "url": "https://www.textilehive.com/",
+      "type": "gallery",
+      "formats": "textile design collections · material culture · fashion · video archive · library · membership",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free to browse parts of the site at review; deeper library access, tours and appointments are through membership or booking, and image reuse terms must be checked.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "cooper-hewitt",
+        "historic-new-england-wallpaper",
+        "met-open-access",
+        "design-reviewed"
+      ]
+    },
+    {
       "slug": "textmotion",
       "path": "sites/textmotion.md",
       "title": "slot-text",
@@ -29628,6 +30183,32 @@
         "dataviz-project",
         "flourish",
         "awwwards"
+      ]
+    },
+    {
+      "slug": "the-rookies",
+      "path": "sites/the-rookies.md",
+      "title": "The Rookies",
+      "description": "Community and competition for emerging digital artists, with portfolios across games, film, animation, design and motion.",
+      "url": "https://www.therookies.co/",
+      "type": "gallery",
+      "formats": "student and emerging artist portfolios · competition entries · blogs · challenges",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; portfolios and entered works belong to their creators, so do not reuse without permission.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "behance",
+        "dribbble",
+        "save-design",
+        "illustrationx"
       ]
     },
     {
@@ -32275,6 +32856,33 @@
       ]
     },
     {
+      "slug": "v-and-a-illustration",
+      "path": "sites/v-and-a-illustration.md",
+      "title": "V&A Illustration",
+      "description": "V&A collection area for illustration from the 15th century to today, covering botanical art, book illustration, prints and digital art.",
+      "url": "https://www.vam.ac.uk/collections/illustration",
+      "type": "gallery",
+      "formats": "collection highlights · 1.25 million searchable objects · prints, drawings and rare books · features",
+      "topics": [
+        "inspiration",
+        "assets",
+        "typography-and-styles"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; many images are available under V&A terms, but each object record states its own reuse conditions.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "british-cartoon-archive",
+        "billy-ireland",
+        "met-open-access",
+        "type-specimens"
+      ]
+    },
+    {
       "slug": "v-fonts",
       "path": "sites/v-fonts.md",
       "title": "V-Fonts",
@@ -33660,6 +34268,32 @@
         "made-in-webflow",
         "best-website-gallery",
         "figma"
+      ]
+    },
+    {
+      "slug": "world-illustration-awards",
+      "path": "sites/world-illustration-awards.md",
+      "title": "World Illustration Awards",
+      "description": "International illustration awards from the Association of Illustrators and Ingram Prize, with a searchable archive of winning projects.",
+      "url": "https://worldillustrationawards.com/",
+      "type": "gallery",
+      "formats": "award projects · previous winners archive · categories · touring exhibition · news",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; entered projects remain the illustrators' property, and reuse requires permission.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "society-of-illustrators",
+        "ai-ap",
+        "illustrationx",
+        "directory-of-illustration"
       ]
     },
     {

@@ -46,14 +46,17 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Atmos](../sites/atmos.md) — OKLCH palette workspace with shade, gamut and contrast tools for building UI color systems.
 - [Axis-Praxis](../sites/axis-praxis.md) — Browser playground for variable fonts, with sliders for axes, fit-to-width and layout demos for testing real fonts.
 - [Basement Studio](../sites/basement-studio.md) — A neo-brutalist studio site with hard edges, dark mode and bold motion, tagged across several style labels at once.
+- [Bauhaus-Archiv / Museum für Gestaltung](../sites/bauhaus-archiv.md) — Museum and research site for the world's largest Bauhaus collection, with one million objects, exhibitions, stories and a podcast.
 - [Behance](../sites/behance.md) — Adobe's portfolio network of long-form case studies for branding, type and UI; blocks AI crawlers and scripted access.
 - [Best Designs on X](../sites/bestdesignsonx.md) — Hourly feed of 9,400+ credited design posts from X, plus Instagram, Dribbble, Behance, fonts, app icons and OG images; Panda Network, sponsor-funded.
 - [Best Free Fonts](../sites/best-free-fonts.md) — A searchable font catalog with live specimens, variable-font details and license information on each font page.
 - [Bethesda](../sites/bethesda.md) — A game studio hub with a dark theme, rounded cards, a franchise grid and a hidden navigation.
+- [Billy Ireland Cartoon Library & Museum](../sites/billy-ireland.md) — Ohio State museum and library holding the world's largest collection of cartoon and comics material, with digital collections and exhibits.
 - [Blizzard](../sites/blizzard.md) — A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
 - [Book Cover Archive](../sites/book-cover-archive.md) — Curated archive of book cover design, browsable by genre and designer, with an RSS feed and cover credits.
 - [Bounshy](../sites/bounshy.md) — A live Framer specimen for glitching text, particle trails and configurable colour treatments on hover.
 - [BP&O](../sites/bpando.md) — Independent reviews of brand identity and packaging projects, with a searchable archive, guides and a paid Plus membership.
+- [British Cartoon Archive](../sites/british-cartoon-archive.md) — University of Kent archive of 200,000+ British editorial, political and pocket cartoons from the 19th century to today.
 - [Browse.cool](../sites/browse-cool.md) — A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
 - [BRRRANDING](../sites/brrranding.md) — Human curated identity projects with filters for industry, colour, typography, medium and year, linked to original case studies.
 - [Bruno Tome](../sites/bruno-tome.md) — A brutalist site with decorative typography, hover animation and a raw, editorial feel.
@@ -155,6 +158,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [HAWRAF (broken)](../sites/hawraf.md) — A studio site with a brutalist layout, bold typography and an experimental, raw feel.
 - [Hellboy Web of Wyrd](../sites/hellboy-web-of-wyrd.md) — A single-page game launch site that turns Mike Mignola's comic art into the interface, with large areas of negative space and a controlled, occult palette.
 - [Heydays](../sites/heydays.md) — Historical Oslo studio portfolio with a warm editorial home page and archived branding cases.
+- [History of Advertising Trust](../sites/history-of-advertising-trust.md) — UK archive of British advertising heritage with commercials, print ads, brand archaeology and research services.
 - [HK Grotesk Wide](../sites/hk-grotesk-wide.md) — A wide display family presented with bold green poster layouts and an editable preview across every weight.
 - [Httpster](../sites/httpster.md) — A large gallery of website captures with separate filters for visual styles and site types, linking each reference to its live source.
 - [Huetone (stale)](../sites/huetone.md) — LCH/OKLCH palette editor that lines up tone steps across hues, with WCAG and APCA readouts.
@@ -162,6 +166,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Ichiban Motorcycle](../sites/ichiban-bike.md) — A single-site visual reference for restrained product storytelling with oversized color, a centered object and tightly ordered labels.
 - [Identity Designed](../sites/identity-designed.md) — Index of brand identity projects with the studios credited, presented as case studies rather than screenshots.
 - [IndexStyle](../sites/indexstyle.md) — Sourced dictionary of 776 design styles with eras, comparisons, web and app style guides, JSON API and a read-only MCP server.
+- [India Street Lettering](../sites/india-street-lettering.md) — Visual archive and book on Indian street lettering, with collections by script, city, lettering style and type of establishment.
 - [Inspiration Grid](../sites/inspiration-grid.md) — Daily art, illustration, branding and typography magazine since 2011; broad moodboard fuel, little interface content.
 - [Inspora](../sites/inspora.md) — Small, fresh archive of recent design work tagged by industry, color and style.
 - [Interface Design](../sites/interface-design.md) — Craft skill for dashboards and SaaS UI that saves design decisions to system.md across sessions.
@@ -181,12 +186,14 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [loadmo.re](../sites/loadmore.md) — Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
 - [Loewe Brutalist (broken)](../sites/loewe-brutalist.md) — A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
 - [Luzhniki identity — Art. Lebedev Studio](../sites/luzhniki-identity.md) — A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
+- [M+ Collection Online](../sites/m-plus-collection.md) — Online collection of Hong Kong's M+ museum for 20th and 21st century visual culture, with design, architecture and moving image works.
 - [Manixh](../sites/manixh.md) — A dark developer portfolio with outlined social panels, scrolling skill marquees, project cards and a dense technical profile.
 - [Marathon](../sites/marathonthegame.md) — Bungie's game launch site pairs cinematic footage with acid-lime typography and a dense, game-like navigation rail.
 - [Material Symbols](../sites/material-symbols.md) — Google's Apache 2.0 variable icon font: about 3,900 symbols in three styles with fill, weight, grade and optical size axes.
 - [McCafé Visual Identity Refresh](../sites/mccafe-visual-identity.md) — McCafé’s 2026 refresh in packaging and storefront signage, pairing a script wordmark with gold, coffee-cherry tones and colorful drink photography.
 - [MDN OpenType Font Features](../sites/mdn-opentype-features.md) — MDN reference on using OpenType features in CSS, with live examples for kerning, ligatures, small caps, numerals and alternates.
 - [Memorables](../sites/memorables.md) — Curated archive of web, interface, motion, 3D, branding and typography work, searchable by tool, style and colour, with an MCP for Pro.
+- [Memphis Milano](../sites/memphis-milano.md) — Official site of the Memphis Milano design movement and brand, with products, authors, history and exhibitions rooted in 1980s postmodernism.
 - [Metro Exodus](../sites/metro-exodus.md) — A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.
 - [Microsoft Flight Simulator](../sites/microsoft-flight-simulator.md) — A majestic, cinematic launch site with a full-bleed header video, large navigation and a dark, premium tone built around flight.
 - [Minimal Gallery](../sites/minimal-gallery.md) — Minimalist sites and templates collected since 2013, filterable by type and platform.
@@ -272,6 +279,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [The Anatomy of Type](../sites/type-anatomy.md) — Online companion to Stephen Coles's book, with excerpts, type tests and short phrases that reveal the distinguishing features of a typeface.
 - [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
+- [The Neon Museum](../sites/neon-museum.md) — Las Vegas museum preserving iconic neon signs, with a collection, exhibitions and visits centred on sign design and typography.
 - [The Outline](../sites/the-outline.md) — A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
 - [Tiger Dingsun](../sites/tiger-dingsun.md) — A brutalist portfolio with experimental layout and bold, raw typography.
 - [Tilda](../sites/tilda.md) — Website builder built on a library of 550+ pre-designed blocks, with a free canvas editor and typography handled block by block.
@@ -299,6 +307,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Utopia](../sites/utopia.md) — Free calculators that turn two type and spacing scales into fluid CSS clamp() tokens, with npm packages.
 - [Utopia Tokyo](../sites/utopia-tokyo.md) — A Tokyo-based studio site with neo-brutalist styling, bold typography and a dark, atmospheric base.
 - [V-Fonts](../sites/v-fonts.md) — Searchable variable-font catalogue with live specimens, adjustable axes, metadata and per-family licensing links.
+- [V&A Illustration](../sites/v-and-a-illustration.md) — V&A collection area for illustration from the 15th century to today, covering botanical art, book illustration, prints and digital art.
 - [Valorant](../sites/valorant.md) — A tactical shooter site with a dark base, neon accents and sharp, angular UI elements.
 - [Velvetyne (broken)](../sites/velvetyne.md) — French libre collective with 41 experimental display faces, mostly OFL; credit requested, don't crawl it.
 - [Vessa](../sites/vessa.md) — Paid hosted brand guidelines with motion tokens, a public brand.json and llms.txt per brand, and an OAuth MCP.

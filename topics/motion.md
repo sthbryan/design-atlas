@@ -240,6 +240,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Ola](../sites/ola.md) — Small JavaScript library that interpolates numbers in real time, with no tick loop, for custom canvas and DOM motion.
 - [Oneko](../sites/oneko.md) — Cursor-chasing pixel cat for React via shadcn, with llms.txt and an agent prompt; sprite art not relicensed.
 - [OpenMotion](../sites/openmotion.md) — Free closed desktop app that drives your Claude Code or Codex CLI to turn a brief into editable launch videos; nothing for your own agent to call.
+- [OpenProcessing](../sites/openprocessing.md) — Community for p5.js creative coding, with a sketch gallery, browser editor, classes and open-source sketches to fork and remix.
 - [OpenShaderLibrary](../sites/openshader-library.md) — 117 shader effects written once and exported for React, React Native and SwiftUI, so web and native apps share the same visuals.
 - [OrbUI](../sites/orbui.md) — 113 animated React components for AI interfaces with design tokens, five motion personalities and a free tier of 20.
 - [OriginKit](../sites/originkit.md) — An interactive component catalogue for shader, cursor, animation and other high-impact web effects, with live parameter controls.
