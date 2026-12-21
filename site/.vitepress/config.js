@@ -1,6 +1,7 @@
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { transformWithEsbuild } from 'vite';
 import { defineConfig } from 'vitepress';
 import { GITHUB, ROUTES, atlasMarkdown, loadTopics, srcExclude } from './atlas.js';
 import { renderSearch } from './search.js';
@@ -61,6 +62,12 @@ export default defineConfig({
     ['meta', { property: 'og:image:height', content: '630' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
   ],
+  async buildEnd({ outDir }) {
+    const file = join(outDir, 'plate.js');
+    if (!existsSync(file)) return;
+    const { code } = await transformWithEsbuild(readFileSync(file, 'utf8'), file, { minify: true, format: 'esm' });
+    writeFileSync(file, code);
+  },
   transformHead({ pageData, title, description }) {
     const url = publicUrl(pageData.relativePath);
     const searchHref = searchIndexUrl();
@@ -89,7 +96,7 @@ export default defineConfig({
     else if (path.startsWith('topics/') || index) pageData.frontmatter.pageClass = 'atlas-hub';
   },
   themeConfig: {
-    logo: { src: '/favicon.svg', alt: '' },
+    logo: { src: '/favicon.svg', alt: '', width: 24, height: 24 },
     siteTitle: 'Design Atlas',
     nav: [
       { text: 'Topics', link: '/topics/', activeMatch: '^/topics/' },
