@@ -4,7 +4,7 @@ description: Long-running showcase of professional illustration portfolios, with
 url: https://www.directoryofillustration.com/
 type: directory
 formats: illustrator portfolios · artist directories · featured artists · ads and resources
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [illustrationx, ai-ap, society-of-illustrators, world-illustration-awards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # Directory of Illustration
 

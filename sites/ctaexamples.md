@@ -4,7 +4,7 @@ description: Library of 100 CTA copy examples by goal (SaaS, trial, newsletter, 
 url: https://ctaexamples.com
 type: gallery
 formats: CTA copy library · CTA section examples
-topics: [cta, landing-pages]
+topics: [page-sections, landing-pages]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-06
 status: active
 related: [cta-gallery, evil-buttons, saasbites]
 ---
-[← Atlas](../site/home.md) · Topics: [cta](../topics/cta.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [landing-pages](../topics/landing-pages.md)
 
 # CTA Examples
 

@@ -4,7 +4,7 @@ description: 361 App Store screenshot strips, paywalls and onboarding flows, plu
 url: https://before.click
 type: gallery
 formats: gallery · agent skill
-topics: [inspiration, ux-patterns, agent-skills]
+topics: [galleries, ux-patterns, agent-skills]
 verdict: useful
 agent: [skill]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [appshot-gallery, screan, what-ships]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [agent-skills](../topics/agent-skills.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [agent-skills](../topics/agent-skills.md)
 
 # before.click
 

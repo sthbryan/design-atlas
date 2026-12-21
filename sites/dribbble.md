@@ -4,7 +4,7 @@ description: Huge shot-sharing community and designer marketplace for fast visua
 url: https://dribbble.com
 type: gallery
 formats: design shot-sharing community · designer marketplace · publishing API
-topics: [inspiration, motion]
+topics: [galleries, motion]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [behance, inspora, collect-ui, mobbin, inspiration-grid]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md)
 
 # Dribbble
 

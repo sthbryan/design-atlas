@@ -4,7 +4,7 @@ description: Magazine cover archive celebrating creative covers and their design
 url: https://coverjunkie.com
 type: gallery
 formats: magazine cover archive · categories · title search · animated covers · llms.txt
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [book-cover-archive, covering-photography, poster-house, design-reviewed]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # coverjunkie
 

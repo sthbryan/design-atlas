@@ -4,7 +4,7 @@ description: Pattern gallery with thousands of real website and app UI examples,
 url: https://calltoinspiration.com
 type: gallery
 formats: UI pattern gallery · example collections
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [saasframe, viewport-ui, recent-design, 404s]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Call To Inspiration
 

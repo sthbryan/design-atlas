@@ -4,7 +4,7 @@ description: Free template directory with filters, looping homepage previews and
 url: https://bestwebsitetemplate.com/
 type: directory
 formats: curated Webflow, Framer and Shopify templates · review scores · video previews
-topics: [inspiration, landing-pages]
+topics: [galleries, landing-pages]
 verdict: useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-29
 status: active
 related: [made-in-webflow, awwwards, best-website-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 # BestWebsiteTemplate.com
 

@@ -4,7 +4,7 @@ description: Daily feed of product launch videos posted on X, tagged by category
 url: https://launchvideos.gallery
 type: gallery
 formats: curated launch video feed · category tags · view and engagement counts · email digest
-topics: [motion, inspiration, landing-pages]
+topics: [motion, galleries, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-02
 status: active
 related: [promo-ai-videos, awwwards, landing-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 
 # Launch Videos Gallery

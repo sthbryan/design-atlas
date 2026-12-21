@@ -4,7 +4,7 @@ description: Gallery of motion videos made by coding agents, each shown with the
 url: https://motionvideo.xyz
 type: gallery
 formats: prompt gallery · agent skill · MCP server · public API · prompt templates
-topics: [motion, agents-and-prompts, inspiration]
+topics: [motion, agents-and-prompts, galleries]
 verdict: useful
 agent: [mcp, llms-txt, skill, api, prompts]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-11
 status: active
 related: [60fps, motionsites, motion-primitives]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md), [galleries](../topics/galleries.md)
 
 
 # MotionVideo

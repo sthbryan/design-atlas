@@ -4,7 +4,7 @@ description: Creative web demos, interaction tutorials and a handpicked site exh
 url: https://tympanus.net/codrops/
 type: gallery
 formats: web design publication · demo library · tutorials · curated site exhibition
-topics: [inspiration, motion, 3d-and-shaders]
+topics: [galleries, motion, 3d-and-shaders]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [awwwards, compute-toys, best-website-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md)
 
 # Codrops
 

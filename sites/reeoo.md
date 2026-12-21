@@ -4,7 +4,7 @@ description: Searchable references for websites, apps, store screenshots, event 
 url: https://reeoo.com/
 type: gallery
 formats: website and app references · store screenshots · event cards · icons · design tools · visual metadata
-topics: [inspiration, ux-patterns, icons]
+topics: [galleries, ux-patterns, icons]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [siteinspire, appinspo, appshot-gallery, a1-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [icons](../topics/icons.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [icons](../topics/icons.md)
 
 # Reeoo
 

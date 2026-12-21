@@ -4,7 +4,7 @@ description: About 2,220 startup launch videos from X, with llms.txt, an OpenAPI
 url: https://whatships.com
 type: directory
 formats: directory of launch videos · open API
-topics: [motion, inspiration, agents-and-prompts]
+topics: [motion, galleries, agents-and-prompts]
 verdict: useful
 agent: [llms-txt, api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [openmotion, motionimo, recent-design, collect-ui, 60fps]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # What Ships
 

@@ -4,7 +4,7 @@ description: Human curated identity projects with filters for industry, colour, 
 url: https://www.brrranding.com/
 type: gallery
 formats: branding inspiration gallery · case studies
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [rebrand-gallery, the-brand-identity, best-website-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # BRRRANDING
 

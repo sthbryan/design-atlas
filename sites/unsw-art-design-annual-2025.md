@@ -4,7 +4,7 @@ description: UNSW's graduate showcase pairs a media-led exhibition home page wit
 url: https://annual.artdesign.unsw.edu.au/
 type: gallery
 formats: university graduate showcase · student work catalogue · degree, discipline and name filters
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [folios-gallery, wall-of-portfolios]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # UNSW Art & Design Annual 2025
 

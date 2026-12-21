@@ -4,7 +4,7 @@ description: An English-language gallery of Japanese websites with visual mood f
 url: https://japanwebdesign.com/
 type: gallery
 formats: Japanese website gallery · mood filters · editorial site notes
-topics: [inspiration, landing-pages, typography-and-styles]
+topics: [galleries, landing-pages, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [81-web, muuuuu, web-design-clip, pop-is-you-sakae]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Japan Web Design Gallery
 

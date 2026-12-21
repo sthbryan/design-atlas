@@ -4,7 +4,7 @@ description: Documentary archive of Arabic design and visual culture, filterable
 url: https://arabicdesignarchive.com/collection
 type: gallery
 formats: archive · filters by material type and creator · item records · high-resolution requests
-topics: [inspiration, typography-and-styles, assets]
+topics: [galleries, typography-and-styles, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [design-reviewed, diseno-nacional, thaipography-archive, typographic-posters]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [assets](../topics/assets.md)
 
 # Arabic Design Archive
 

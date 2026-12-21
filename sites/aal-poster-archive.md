@@ -4,7 +4,7 @@ description: Digitized collection of 4,000+ posters from the Art Academy of Latv
 url: https://arhivs.lma.lv/s/posters/page/about
 type: gallery
 formats: 4,000+ posters · search · Explore Laboratory · poster records
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [dnp-collection-database, poster-house, diseno-nacional, design-reviewed]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # AAL Poster Archive
 

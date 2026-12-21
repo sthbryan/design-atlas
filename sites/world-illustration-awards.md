@@ -4,7 +4,7 @@ description: International illustration awards from the Association of Illustrat
 url: https://worldillustrationawards.com/
 type: gallery
 formats: award projects · previous winners archive · categories · touring exhibition · news
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [society-of-illustrators, ai-ap, illustrationx, directory-of-illustration]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # World Illustration Awards
 

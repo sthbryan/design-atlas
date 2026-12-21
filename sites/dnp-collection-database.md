@@ -4,7 +4,7 @@ description: Japanese collection database with the DNP Graphic Design Archive, I
 url: https://collection.dnpfcp.jp/en/
 type: gallery
 formats: collection database · artist archives · search · bookmarks · English and Japanese
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [aal-poster-archive, poster-house, design-reviewed, japan-web-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # DNP Foundation Collection Database
 

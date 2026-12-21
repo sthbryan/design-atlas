@@ -4,7 +4,7 @@ description: Internet Archive search engine over millions of animated GIFs saved
 url: https://gifcities.org
 type: gallery
 formats: animated GIF search · semantic search · GeoCities archive · links to archived pages
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [geocities-gallery, one-terabyte-of-kilobyte-age, frutiger-aero-archive, webdesign-museum]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # GifCities
 

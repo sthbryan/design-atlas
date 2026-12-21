@@ -4,7 +4,7 @@ description: Minimalist sites and templates collected since 2013, filterable by 
 url: https://minimal.gallery
 type: gallery
 formats: inspiration gallery
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [component-gallery, kage, designeer, appshot-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Minimal Gallery
 

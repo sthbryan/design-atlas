@@ -4,7 +4,7 @@ description: Museum collections and interactive exhibits for studying editorial 
 url: https://artsandculture.google.com/
 type: gallery
 formats: museum collections · online exhibits · interactive experiments · 3D objects · virtual galleries
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [internet-artifacts-neal-fun, refs-gallery, a1-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Google Arts & Culture
 

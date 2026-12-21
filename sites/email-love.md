@@ -4,7 +4,7 @@ description: Gallery of real brand emails with mobile and dark-mode views, journ
 url: https://emaillove.com/inspiration
 type: gallery
 formats: brand email gallery · full campaign view · mobile and dark mode views · journeys · MCP server · REST API
-topics: [email, inspiration]
+topics: [email, galleries]
 verdict: useful
 agent: [mcp, api]
 pricing: freemium
@@ -15,7 +15,7 @@ status: active
 note: The page returned 403 to a scripted check at review while the site served normally in a browser, so this review relied on its published documentation.
 related: [reallygood-emails, mailviews, react-email]
 ---
-[← Atlas](../site/home.md) · Topics: [email](../topics/email.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [email](../topics/email.md), [galleries](../topics/galleries.md)
 
 # Email Love
 

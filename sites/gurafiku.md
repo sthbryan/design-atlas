@@ -4,7 +4,7 @@ description: Archive of Japanese graphic design covering posters, album covers, 
 url: https://gurafiku.tumblr.com/
 type: gallery
 formats: curated archive · posters · album covers · illustrations · designer labels · RSS and archive
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [thaipography-archive, peoples-graphic-design-archive, tokyo-tdc, letterform-archive]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Gurafiku
 

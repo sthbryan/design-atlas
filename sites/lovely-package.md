@@ -4,7 +4,7 @@ description: Packaging design archive sorted by category, from beer to cosmetics
 url: https://lovelypackage.com
 type: gallery
 formats: packaging archive · category index · search · large-format photography
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-10
 status: active
 related: [identity-designed, abstract-by-wannathis, refs-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 
 # Lovely Package

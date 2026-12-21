@@ -4,7 +4,7 @@ description: Motion design video archive with 615 films, filters by shape and le
 url: https://refs.video/archive/motion
 type: gallery
 formats: motion films · filters · shot breakdowns · build blueprints · MCP server
-topics: [motion, inspiration, agents-and-prompts]
+topics: [motion, galleries, agents-and-prompts]
 verdict: useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [art-of-the-title, bbc-motion-graphics-archive, eyecannndy, huds-and-guis]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Refs
 

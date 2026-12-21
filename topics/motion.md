@@ -417,7 +417,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 
 - [Components](components.md)
 - [Typography and styles](typography-and-styles.md)
-- [CTA](cta.md)
+- [Page sections](page-sections.md)
 - [Icons](icons.md)
 - [Inspiration](inspiration.md)
 - [3D and shaders](3d-and-shaders.md)

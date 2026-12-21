@@ -4,7 +4,7 @@ description: Sourced dictionary of 776 design styles with eras, comparisons, web
 url: https://indexstyle.org
 type: directory
 formats: style dictionary · guides · comparisons · JSON API · Markdown design specs · MCP
-topics: [inspiration, typography-and-styles, agents-and-prompts]
+topics: [galleries, typography-and-styles, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [internet-aesthetics, aesthetics-wiki, vocab-design, stylemoth]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # IndexStyle
 

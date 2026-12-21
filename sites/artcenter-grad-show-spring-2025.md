@@ -4,7 +4,7 @@ description: A clean, searchable graduate portfolio catalogue with department ro
 url: https://gradshow.artcenter.edu/spring-2025-grad-show
 type: gallery
 formats: college graduate show · searchable student directory · project portfolios
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [folios-gallery, wall-of-portfolios]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # ArtCenter Spring 2025 Grad Show
 

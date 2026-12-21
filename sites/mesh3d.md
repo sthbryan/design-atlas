@@ -4,7 +4,7 @@ description: A hand-picked gallery of interactive Three.js and WebGL sites, with
 url: https://mesh3d.gallery
 type: gallery
 formats: curated Three.js and WebGL gallery · experiments · maker directory
-topics: [3d-and-shaders, inspiration, motion]
+topics: [3d-and-shaders, galleries, motion]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [threejs, awwwards, 60fps, shaderfrog]
 ---
-[← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [galleries](../topics/galleries.md), [motion](../topics/motion.md)
 
 # mesh3d
 

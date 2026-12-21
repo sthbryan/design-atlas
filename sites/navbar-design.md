@@ -4,7 +4,7 @@ description: 29 hand-picked navbars sorted by 7 types and 9 styles, each with a 
 url: https://navbar.design
 type: gallery
 formats: navbar gallery · detail page per entry · llms.txt index · submissions
-topics: [navigation, inspiration]
+topics: [navigation, galleries]
 verdict: niche
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-10-30
 status: active
 related: [navbar-gallery, footer-design, 404s, hover-states]
 ---
-[← Atlas](../site/home.md) · Topics: [navigation](../topics/navigation.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [navigation](../topics/navigation.md), [galleries](../topics/galleries.md)
 
 
 # Navbar Design

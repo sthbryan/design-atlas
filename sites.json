@@ -4,7 +4,13 @@
       "slug": "inspiration",
       "path": "topics/inspiration.md",
       "title": "Inspiration",
-      "description": "galleries of real interfaces and sites to look at before designing your own."
+      "description": "individual sites worth studying live, from portfolios and studios to product pages and shops."
+    },
+    {
+      "slug": "galleries",
+      "path": "topics/galleries.md",
+      "title": "Galleries",
+      "description": "curated collections of real sites, pages and sections, filtered by style, industry or page type."
     },
     {
       "slug": "landing-pages",
@@ -19,22 +25,10 @@
       "description": "navbars, menus and wayfinding patterns."
     },
     {
-      "slug": "footers",
-      "path": "topics/footers.md",
-      "title": "Footers",
-      "description": "footer structure, density and content patterns."
-    },
-    {
-      "slug": "cta",
-      "path": "topics/cta.md",
-      "title": "CTA",
-      "description": "calls-to-action: buttons, forms, modals and conversion copy."
-    },
-    {
-      "slug": "error-pages",
-      "path": "topics/error-pages.md",
-      "title": "Error pages",
-      "description": "404s and other dead-end pages worth turning into a moment."
+      "slug": "page-sections",
+      "path": "topics/page-sections.md",
+      "title": "Page sections",
+      "description": "footers, calls to action and error pages, the sections every site needs and most leave at the default."
     },
     {
       "slug": "ux-patterns",
@@ -155,7 +149,7 @@
       "type": "gallery",
       "formats": "about 1,000 posters · category by graphic technique · usage charts by category and year · logo position and size charts",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "data-viz"
       ],
@@ -184,7 +178,7 @@
       "topics": [
         "data-viz",
         "3d-and-shaders",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -296,8 +290,7 @@
       "topics": [
         "components",
         "3d-and-shaders",
-        "footers",
-        "error-pages"
+        "page-sections"
       ],
       "verdict": "niche",
       "agent": [
@@ -384,8 +377,8 @@
       "type": "gallery",
       "formats": "single-page screenshot gallery · no filters",
       "topics": [
-        "error-pages",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -410,8 +403,8 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "error-pages",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [
@@ -438,7 +431,7 @@
       "type": "gallery",
       "formats": "inspiration gallery (motion)",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "agents-and-prompts"
       ],
@@ -469,7 +462,7 @@
       "type": "gallery",
       "formats": "Japanese website gallery · desktop and mobile previews · cover and masonry layouts · multi-axis filters",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "landing-pages"
       ],
@@ -577,7 +570,7 @@
       "type": "gallery",
       "formats": "website and component inspiration archive · category tags · desktop and mobile previews · paid all-access tier",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "typography-and-styles"
       ],
@@ -603,7 +596,7 @@
       "type": "gallery",
       "formats": "curated website gallery · section and page library · font index · MCP server · Chrome extension",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "agents-and-prompts",
         "navigation"
@@ -660,7 +653,7 @@
       "type": "gallery",
       "formats": "4,000+ posters · search · Explore Laboratory · poster records",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -788,7 +781,7 @@
       "formats": "curated test results · category filters · per-test write-ups with a results table and source",
       "topics": [
         "ux-patterns",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -945,7 +938,7 @@
       "type": "gallery",
       "formats": "27 categories with counts · colour tags · interactions section · site of the day · saved list with an account · RSS feed and weekly newsletter · submission form",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -994,7 +987,7 @@
       "type": "directory",
       "formats": "aesthetic index · categories by type and decade · visual index · image finder · community wiki",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -1103,7 +1096,7 @@
       "type": "directory",
       "formats": "734 UI styles · 36 image-layer styles · 18 motion-layer styles · catalog.yaml · AGENTS.md · skills",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "agents-and-prompts",
         "design-tokens"
@@ -1196,7 +1189,7 @@
       "type": "gallery",
       "formats": "illustration and photography archive · artist portfolios · annual books · articles and newsletters",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -1309,9 +1302,8 @@
       "type": "gallery",
       "formats": "footer gallery · CTA gallery · section references",
       "topics": [
-        "footers",
-        "cta",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -1336,7 +1328,7 @@
       "type": "gallery",
       "formats": "design archive · curated collections · filters by colour, year and format · search",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "documentation"
       ],
@@ -1463,7 +1455,7 @@
       "type": "directory",
       "formats": "software directory · categories · comparisons · community-submitted listings",
       "topics": [
-        "inspiration",
+        "galleries",
         "ai-interfaces"
       ],
       "verdict": "useful",
@@ -2258,7 +2250,7 @@
       "type": "gallery",
       "formats": "inspiration gallery · screenshot-to-style-brief generator",
       "topics": [
-        "inspiration",
+        "galleries",
         "agents-and-prompts",
         "design-md"
       ],
@@ -2313,7 +2305,7 @@
       "type": "gallery",
       "formats": "iOS screens and flows · video chapters · UI element index · MCP",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "components"
       ],
@@ -2342,7 +2334,7 @@
       "type": "gallery",
       "formats": "inspiration gallery · assets · MCP server",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "niche",
@@ -2369,7 +2361,7 @@
       "type": "gallery",
       "formats": "archive · filters by material type and creator · item records · high-resolution requests",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "assets"
       ],
@@ -2423,7 +2415,7 @@
       "type": "gallery",
       "formats": "website gallery · section library · web app flows and UI elements · MCP server · llms.txt",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "agents-and-prompts"
       ],
@@ -2453,7 +2445,7 @@
       "type": "gallery",
       "formats": "design archive · collection pages · digital lending",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "very-useful",
@@ -2594,7 +2586,7 @@
       "formats": "title sequence archive · interviews · credits by designer and studio · RSS feed",
       "topics": [
         "motion",
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -2646,7 +2638,7 @@
       "type": "gallery",
       "formats": "college graduate show · searchable student directory · project portfolios",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -3232,7 +3224,7 @@
       "formats": "DESIGN.md examples · HTML previews · dark previews · copy-ready files",
       "topics": [
         "design-md",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -3256,10 +3248,10 @@
       "type": "gallery",
       "formats": "web design awards and gallery · interaction clip library · llms.txt · read-only awards API",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "landing-pages",
-        "error-pages"
+        "page-sections"
       ],
       "verdict": "useful",
       "agent": [
@@ -3537,7 +3529,7 @@
       "type": "gallery",
       "formats": "collection and research pages · exhibitions · stories · podcast · visitor information",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -3564,7 +3556,7 @@
       "formats": "ecommerce screenshot library · 74 page types · UX annotations · desktop, mobile web and app",
       "topics": [
         "ux-patterns",
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -3590,7 +3582,7 @@
       "formats": "motion graphics archive · opening titles · idents · stings · promos · search by designer, genre and decade",
       "topics": [
         "motion",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -3703,7 +3695,7 @@
       "type": "gallery",
       "formats": "gallery · agent skill",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "agent-skills"
       ],
@@ -3731,7 +3723,7 @@
       "type": "gallery",
       "formats": "creative portfolio network · case studies · freelance marketplace · asset store",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -3818,7 +3810,7 @@
       "type": "gallery",
       "formats": "bento layout gallery · category and theme filters · source links",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "components"
       ],
@@ -3871,8 +3863,8 @@
       "formats": "inspiration gallery (screenshots, section crops) · footer gallery · MCP server · llms.txt · Markdown twin",
       "topics": [
         "landing-pages",
-        "inspiration",
-        "footers"
+        "galleries",
+        "page-sections"
       ],
       "verdict": "useful",
       "agent": [
@@ -3901,7 +3893,7 @@
       "type": "gallery",
       "formats": "curated website gallery · design-engineering link log · RSS",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "niche",
@@ -3928,7 +3920,7 @@
       "type": "directory",
       "formats": "curated Webflow, Framer and Shopify templates · review scores · video previews",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -3980,7 +3972,7 @@
       "type": "gallery",
       "formats": "inspiration feed of design posts from X, Instagram, Dribbble and Behance",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -4100,7 +4092,7 @@
       "type": "gallery",
       "formats": "cartoon and comics collections · museum galleries · reading room · digital exhibits",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -4382,7 +4374,7 @@
       "type": "gallery",
       "formats": "app flow library · design systems · tokens · design.md specs · Figma plugin",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "design-tokens"
       ],
@@ -4411,7 +4403,7 @@
       "type": "gallery",
       "formats": "cover archive · genres · designers · publishers · RSS feed",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -4572,7 +4564,7 @@
       "type": "gallery",
       "formats": "brand identity reviews · packaging reviews · archive · guides · Plus membership",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -4598,7 +4590,7 @@
       "type": "gallery",
       "formats": "brand guideline examples · brand portal examples · press kit examples · screenshots · notes",
       "topics": [
-        "inspiration",
+        "galleries",
         "documentation"
       ],
       "verdict": "useful",
@@ -4624,7 +4616,7 @@
       "type": "gallery",
       "formats": "identity reviews · before and after images · Friday Likes roundups · archive · podcast · newsletter",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -4734,7 +4726,7 @@
       "type": "gallery",
       "formats": "cartoon archive · editorial and political cartoons · comic strips · newspaper cuttings · books and magazines",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -4760,7 +4752,7 @@
       "type": "gallery",
       "formats": "inspiration gallery of sites and screenshots, beta",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "motion"
       ],
@@ -4813,7 +4805,7 @@
       "type": "gallery",
       "formats": "branding inspiration gallery · case studies",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -4890,7 +4882,7 @@
       "type": "gallery",
       "formats": "gallery · brutalism · inspiration",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "landing-pages"
       ],
@@ -4916,7 +4908,7 @@
       "type": "gallery",
       "formats": "style-specific gallery · written definition of the style · submission form",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -4941,7 +4933,7 @@
       "type": "gallery",
       "formats": "gallery · brutalism · inspiration",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "landing-pages"
       ],
@@ -4967,7 +4959,7 @@
       "type": "gallery",
       "formats": "product gallery · category directory",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -4991,7 +4983,7 @@
       "type": "gallery",
       "formats": "annotated 404 examples · UX pattern library · newsletter",
       "topics": [
-        "error-pages",
+        "page-sections",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -5095,7 +5087,7 @@
       "type": "gallery",
       "formats": "UI pattern gallery · example collections",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -5292,7 +5284,7 @@
       "formats": "aesthetics index · dated style pages · image galleries · glossary and articles",
       "topics": [
         "typography-and-styles",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -5500,9 +5492,7 @@
       "formats": "checklists · agent skill · Figma skill and plugin · copy or export to Notion, Linear, Jira and others",
       "topics": [
         "ux-patterns",
-        "cta",
-        "footers",
-        "error-pages"
+        "page-sections"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -5668,7 +5658,7 @@
       "type": "gallery",
       "formats": "Chrome Experiments collection · WebGL tag · third-party live demos",
       "topics": [
-        "inspiration",
+        "galleries",
         "3d-and-shaders",
         "motion"
       ],
@@ -5881,7 +5871,7 @@
       "formats": "downloadable images · collection metadata · API · CC0 public-domain artworks",
       "topics": [
         "assets",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -6044,7 +6034,7 @@
       "type": "gallery",
       "formats": "interactive front-end demos · challenge prompts · public collections",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "data-viz"
       ],
@@ -6102,7 +6092,7 @@
       "type": "gallery",
       "formats": "web design publication · demo library · tutorials · curated site exhibition",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "3d-and-shaders"
       ],
@@ -6128,7 +6118,7 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "components",
         "motion"
       ],
@@ -6155,7 +6145,7 @@
       "type": "gallery",
       "formats": "curated index · one entry per view · shuffle control · credited studio per entry",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -6281,8 +6271,8 @@
       "type": "gallery",
       "formats": "404 roundup · editorial collection",
       "topics": [
-        "error-pages",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -6528,7 +6518,7 @@
       "type": "gallery",
       "formats": "collection search · 215,000+ object records · images · advanced search · API",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "very-useful",
@@ -6641,7 +6631,7 @@
       "type": "gallery",
       "formats": "cover art archive · MusicBrainz API · client libraries · community review",
       "topics": [
-        "inspiration",
+        "galleries",
         "documentation"
       ],
       "verdict": "niche",
@@ -6669,7 +6659,7 @@
       "type": "gallery",
       "formats": "book cover archive · filters by photographer, author, publisher, designer, genre and year",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -6695,7 +6685,7 @@
       "type": "gallery",
       "formats": "magazine cover archive · categories · title search · animated covers · llms.txt",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -6839,7 +6829,7 @@
       "type": "gallery",
       "formats": "website references · style files · DESIGN.md · CSS variables · Tailwind and tokens · MCP",
       "topics": [
-        "inspiration",
+        "galleries",
         "design-md",
         "agents-and-prompts"
       ],
@@ -6924,7 +6914,7 @@
       "type": "gallery",
       "formats": "decoded websites · DESIGN.md files · tokens · shadcn installs · page-type gallery · MCP · agent skill",
       "topics": [
-        "inspiration",
+        "galleries",
         "design-tokens",
         "agents-and-prompts"
       ],
@@ -6954,7 +6944,7 @@
       "type": "gallery",
       "formats": "web design awards · Website of the Day archive · nominee gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "landing-pages"
       ],
@@ -7007,7 +6997,7 @@
       "type": "gallery",
       "formats": "website showcase · nominees · winners · site-of-the-day",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -7085,7 +7075,7 @@
       "type": "gallery",
       "formats": "website showcase · tags · search · site details and outbound links",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "typography-and-styles"
       ],
@@ -7111,8 +7101,8 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "cta",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -7136,7 +7126,7 @@
       "type": "gallery",
       "formats": "CTA copy library · CTA section examples",
       "topics": [
-        "cta",
+        "page-sections",
         "landing-pages"
       ],
       "verdict": "niche",
@@ -7248,7 +7238,7 @@
       "type": "gallery",
       "formats": "inspiration gallery · section library",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "typography-and-styles"
       ],
@@ -7276,7 +7266,7 @@
       "type": "directory",
       "formats": "directory of design galleries, resource sites and tools",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -7520,7 +7510,7 @@
       "type": "gallery",
       "formats": "dark website gallery · category filters · free templates",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -7544,7 +7534,7 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "color"
       ],
@@ -7572,7 +7562,7 @@
       "formats": "chart gallery",
       "topics": [
         "data-viz",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -7598,7 +7588,7 @@
       "formats": "data visualization taxonomy · illustrated examples · one-dataset study",
       "topics": [
         "data-viz",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -7672,7 +7662,7 @@
       "type": "gallery",
       "formats": "minimal website archive · screenshot grid · creator credits · live-site links",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "landing-pages"
       ],
@@ -7724,7 +7714,7 @@
       "type": "gallery",
       "formats": "curated presentation deck gallery · slide search · MCP server · ChatGPT plugin · llms.txt · public catalog JSON",
       "topics": [
-        "inspiration",
+        "galleries",
         "agents-and-prompts"
       ],
       "verdict": "useful",
@@ -7886,7 +7876,7 @@
       "type": "directory",
       "formats": "directory · resource feed · website gallery · open-source Astro site",
       "topics": [
-        "inspiration",
+        "galleries",
         "components",
         "ux-patterns"
       ],
@@ -7912,7 +7902,7 @@
       "type": "gallery",
       "formats": "graduate exhibition · BA and MA project archive · year and department filters",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -7966,7 +7956,7 @@
       "type": "directory",
       "formats": "directory of design, development and AI tools · llms.txt",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "niche",
@@ -8056,7 +8046,7 @@
       "type": "directory",
       "formats": "49 design -isms · visual reference board · implementation briefs · search · API · MCP server · skill · CLI",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "agents-and-prompts"
       ],
@@ -8116,7 +8106,7 @@
       "type": "gallery",
       "formats": "online collection · object records · stories · technical information · collection profile",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -8141,7 +8131,7 @@
       "type": "gallery",
       "formats": "design archive · scans · format and designer filters · articles · membership",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "documentation"
       ],
@@ -8168,7 +8158,7 @@
       "type": "gallery",
       "formats": "website screenshot gallery · scroll-video previews · DESIGN.md downloads",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "typography-and-styles"
       ],
@@ -8196,7 +8186,7 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion"
       ],
       "verdict": "useful",
@@ -8282,7 +8272,7 @@
       "formats": "curated directory of design systems · style guides · pattern libraries",
       "topics": [
         "components",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -8359,8 +8349,8 @@
       "type": "gallery",
       "formats": "404 roundup · inspiration issue",
       "topics": [
-        "error-pages",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -8443,7 +8433,7 @@
       "type": "directory",
       "formats": "directory · discovery tool",
       "topics": [
-        "inspiration",
+        "galleries",
         "components",
         "assets"
       ],
@@ -8473,7 +8463,7 @@
       "type": "directory",
       "formats": "directory · categorised link cards · user profiles and saved lists",
       "topics": [
-        "inspiration",
+        "galleries",
         "components",
         "assets"
       ],
@@ -8501,7 +8491,7 @@
       "type": "directory",
       "formats": "directory · single-page link list",
       "topics": [
-        "inspiration",
+        "galleries",
         "3d-and-shaders",
         "motion"
       ],
@@ -8789,7 +8779,7 @@
       "type": "gallery",
       "formats": "image and colour search engine for design inspiration, with mood-board tool",
       "topics": [
-        "inspiration",
+        "galleries",
         "color"
       ],
       "verdict": "useful",
@@ -8844,7 +8834,7 @@
       "topics": [
         "ux-patterns",
         "motion",
-        "inspiration",
+        "galleries",
         "agents-and-prompts"
       ],
       "verdict": "useful",
@@ -8897,7 +8887,7 @@
       "type": "gallery",
       "formats": "inspiration gallery · code vault · MCP server",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "landing-pages",
         "agents-and-prompts"
@@ -9013,9 +9003,9 @@
       "type": "gallery",
       "formats": "section gallery · JSON API · font and style inspiration",
       "topics": [
-        "footers",
+        "page-sections",
         "navigation",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -9280,7 +9270,7 @@
       "type": "directory",
       "formats": "illustrator portfolios · artist directories · featured artists · ads and resources",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -9306,7 +9296,7 @@
       "type": "gallery",
       "formats": "about 5,000 images · six thematic areas · posters, editorial, advertising, brands, symbols and illustration",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "assets"
       ],
@@ -9500,7 +9490,7 @@
       "type": "gallery",
       "formats": "collection database · artist archives · search · bookmarks · English and Japanese",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -9721,7 +9711,7 @@
       "type": "gallery",
       "formats": "design shot-sharing community · designer marketplace · publishing API",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion"
       ],
       "verdict": "useful",
@@ -9969,7 +9959,7 @@
       "type": "gallery",
       "formats": "university graduate show · student portfolios · topic search · curated collections",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "niche",
@@ -10193,7 +10183,7 @@
       "formats": "brand email gallery · full campaign view · mobile and dark mode views · journeys · MCP server · REST API",
       "topics": [
         "email",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -10250,7 +10240,7 @@
       "type": "gallery",
       "formats": "single-page screenshot gallery · static build",
       "topics": [
-        "error-pages",
+        "page-sections",
         "ux-patterns"
       ],
       "verdict": "niche",
@@ -10433,7 +10423,7 @@
       "formats": "component library (shadcn registry)",
       "topics": [
         "components",
-        "cta",
+        "page-sections",
         "motion"
       ],
       "verdict": "niche",
@@ -10575,7 +10565,7 @@
       "formats": "filmmaking technique library · clips and GIFs · breakdowns",
       "topics": [
         "motion",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -10716,7 +10706,7 @@
       "formats": "product · analytics · usage-based pricing",
       "topics": [
         "ux-patterns",
-        "cta"
+        "page-sections"
       ],
       "verdict": "useful",
       "agent": [],
@@ -11093,8 +11083,7 @@
       "formats": "component library (copy-paste) · website templates",
       "topics": [
         "components",
-        "error-pages",
-        "cta",
+        "page-sections",
         "navigation"
       ],
       "verdict": "niche",
@@ -11176,7 +11165,7 @@
         "components",
         "landing-pages",
         "agents-and-prompts",
-        "error-pages"
+        "page-sections"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -11427,7 +11416,7 @@
       "type": "gallery",
       "formats": "inspiration gallery of designer and studio portfolio sites",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "motion"
       ],
@@ -11566,7 +11555,7 @@
       "formats": "logo font database · search · community submissions · logo text generator",
       "topics": [
         "typography-and-styles",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -11644,7 +11633,7 @@
       "formats": "typography archive · real-world web and print examples",
       "topics": [
         "typography-and-styles",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "very-useful",
       "agent": [],
@@ -11727,8 +11716,8 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "footers",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -11783,7 +11772,7 @@
       "type": "component-library",
       "formats": "free blocks · copyable code · usage guidance",
       "topics": [
-        "cta",
+        "page-sections",
         "components",
         "landing-pages"
       ],
@@ -11964,7 +11953,7 @@
       "formats": "searchable film and advertising frame library · text and image search · saved projects",
       "topics": [
         "motion",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -11988,7 +11977,7 @@
       "type": "gallery",
       "formats": "full-page website captures · desktop and mobile · extracted palettes · industry and style tags",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -12014,7 +12003,7 @@
       "type": "gallery",
       "formats": "coded 404 examples · demos · source links · browser support notes",
       "topics": [
-        "error-pages",
+        "page-sections",
         "motion"
       ],
       "verdict": "niche",
@@ -12151,7 +12140,7 @@
       "type": "gallery",
       "formats": "wallpapers · icons · resources · music and videos · history · forum",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "assets"
       ],
@@ -12291,7 +12280,7 @@
       "type": "gallery",
       "formats": "awards archive · winners · jury judging · editorial",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -12342,7 +12331,7 @@
       "type": "gallery",
       "formats": "curated portfolio gallery · style and profession filters · website detail pages · live-site links",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "landing-pages"
       ],
@@ -12396,7 +12385,7 @@
       "type": "gallery",
       "formats": "game screen archive · categories · search · videos · filters",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "very-useful",
@@ -12449,7 +12438,7 @@
       "type": "template-library",
       "formats": "interactive templates · presentations, infographics, quizzes and games · branching scenarios · microsites",
       "topics": [
-        "inspiration",
+        "galleries",
         "components"
       ],
       "verdict": "niche",
@@ -12474,7 +12463,7 @@
       "type": "gallery",
       "formats": "restored site archive · neighborhoods · embedded audio flags · changelog",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "niche",
@@ -12620,7 +12609,7 @@
       "type": "website",
       "formats": "product · publishing CMS · open source",
       "topics": [
-        "cta",
+        "page-sections",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -12670,7 +12659,7 @@
       "type": "gallery",
       "formats": "animated GIF search · semantic search · GeoCities archive · links to archived pages",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -12963,7 +12952,7 @@
       "type": "gallery",
       "formats": "website gallery · UI gallery · Open Graph gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "assets"
       ],
@@ -13016,7 +13005,7 @@
       "type": "gallery",
       "formats": "curated web and app references · website records · section and asset galleries",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "motion"
       ],
@@ -13096,7 +13085,7 @@
       "type": "pattern-library",
       "formats": "pattern library · A/B test database",
       "topics": [
-        "cta",
+        "page-sections",
         "ux-patterns",
         "landing-pages"
       ],
@@ -13123,7 +13112,7 @@
       "type": "gallery",
       "formats": "full-page ecommerce screenshots · desktop and mobile · industry, style and UX-pattern filters",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "landing-pages"
       ],
@@ -13149,7 +13138,7 @@
       "type": "gallery",
       "formats": "inspiration gallery · curated collections",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "motion"
       ],
@@ -13175,7 +13164,7 @@
       "type": "gallery",
       "formats": "museum collections · online exhibits · interactive experiments · 3D objects · virtual galleries",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -13412,7 +13401,7 @@
       "formats": "DESIGN.md library · Markdown files · JSON index · llms.txt",
       "topics": [
         "design-md",
-        "inspiration",
+        "galleries",
         "agents-and-prompts"
       ],
       "verdict": "very-useful",
@@ -13521,7 +13510,7 @@
       "type": "gallery",
       "formats": "curated app showcase",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "niche",
@@ -13577,7 +13566,7 @@
       "type": "directory",
       "formats": "directory · link cards · collections in progress",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "niche",
@@ -13631,7 +13620,7 @@
       "formats": "case studies · comics · psychology principles · newsletter · paid courses",
       "topics": [
         "ux-patterns",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -13738,7 +13727,7 @@
       "type": "gallery",
       "formats": "app screenshots · UI elements · user flows · MCP",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -13765,7 +13754,7 @@
       "type": "website",
       "formats": "product · creator commerce · fee-based pricing",
       "topics": [
-        "cta",
+        "page-sections",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -13789,7 +13778,7 @@
       "type": "gallery",
       "formats": "curated archive · posters · album covers · illustrations · designer labels · RSS and archive",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -14299,7 +14288,7 @@
       "url": "https://swipe.hex.inc/",
       "type": "gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "landing-pages"
       ],
@@ -14464,7 +14453,7 @@
       "type": "gallery",
       "formats": "wallpaper collection · historic patterns · collection access pages",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -14490,7 +14479,7 @@
       "type": "gallery",
       "formats": "advertising archive · commercials · print ads · brand archaeology · document files",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "assets"
       ],
@@ -14571,7 +14560,7 @@
       "type": "gallery",
       "formats": "long-running inspiration archive of experimental websites",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "navigation"
       ],
@@ -14598,7 +14587,7 @@
       "type": "gallery",
       "formats": "website gallery · landing pages · OG images · fonts · tools · OpenAPI",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -14650,7 +14639,7 @@
       "type": "asset-library",
       "formats": "image API · JSON per status code · one HTML page per status",
       "topics": [
-        "error-pages",
+        "page-sections",
         "assets"
       ],
       "verdict": "niche",
@@ -14681,7 +14670,7 @@
       "type": "gallery",
       "formats": "website gallery · style and type filters · linked live examples",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -14707,7 +14696,7 @@
       "type": "gallery",
       "formats": "fictional UI articles · interviews · podcast · tags · sitemap",
       "topics": [
-        "inspiration",
+        "galleries",
         "ai-interfaces",
         "motion"
       ],
@@ -14903,8 +14892,7 @@
       "topics": [
         "components",
         "landing-pages",
-        "footers",
-        "cta"
+        "page-sections"
       ],
       "verdict": "useful",
       "agent": [
@@ -15010,7 +14998,7 @@
       "formats": "app icon gallery",
       "topics": [
         "icons",
-        "inspiration",
+        "galleries",
         "color"
       ],
       "verdict": "useful",
@@ -15092,7 +15080,7 @@
       "formats": "curated app icon gallery · category, style and colour filters · saves and collections",
       "topics": [
         "icons",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -15398,7 +15386,7 @@
       "type": "gallery",
       "formats": "identity gallery · 365 projects in the index at review · studio credits · books and writing",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -15538,7 +15526,7 @@
       "type": "directory",
       "formats": "illustrator portfolios · styles · sectors such as advertising, editorial and children's books",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -15650,7 +15638,7 @@
       "type": "directory",
       "formats": "style dictionary · guides · comparisons · JSON API · Markdown design specs · MCP",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "agents-and-prompts"
       ],
@@ -15680,7 +15668,7 @@
       "type": "gallery",
       "formats": "street lettering archive · collections by script, style, city and function · book",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -15706,7 +15694,7 @@
       "type": "directory",
       "formats": "human-edited web directory · blog · webring · site submission guide",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -15789,7 +15777,7 @@
       "type": "gallery",
       "formats": "design reference library · 465K screens, 118K flows, 24K creator ads, 300+ sites · MCP server · MIT agent skills",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "agents-and-prompts"
       ],
@@ -15847,7 +15835,7 @@
       "type": "gallery",
       "formats": "online design and art magazine · RSS",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "niche",
@@ -15874,7 +15862,7 @@
       "type": "gallery",
       "formats": "website and screen archive · design profiles · MCP",
       "topics": [
-        "inspiration",
+        "galleries",
         "agents-and-prompts",
         "design-md"
       ],
@@ -15902,7 +15890,7 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "niche",
@@ -15930,7 +15918,7 @@
       "type": "directory",
       "formats": "small curated directory of portfolios, inspiration sites and tools · open-source site",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "niche",
@@ -15956,7 +15944,7 @@
       "type": "gallery",
       "formats": "interactive 3D and 2D web experiences · configurators · scored reviews · feature and technology filters",
       "topics": [
-        "inspiration",
+        "galleries",
         "3d-and-shaders"
       ],
       "verdict": "useful",
@@ -16011,7 +15999,7 @@
       "type": "gallery",
       "formats": "game UI screenshots · videos · genres · game pages",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -16154,7 +16142,7 @@
       "type": "directory",
       "formats": "style dictionary · palettes and type cues · DESIGN.md files · public domain images · prompts · JSON API · MCP",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "color",
         "agents-and-prompts"
@@ -16191,7 +16179,7 @@
       "type": "gallery",
       "formats": "interactive timeline · illustrated digital archive",
       "topics": [
-        "inspiration",
+        "galleries",
         "data-viz",
         "motion"
       ],
@@ -16216,8 +16204,8 @@
       "type": "gallery",
       "formats": "404 roundup · editorial collection",
       "topics": [
-        "error-pages",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -16404,7 +16392,7 @@
       "type": "gallery",
       "formats": "Japanese website gallery · mood filters · editorial site notes",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "typography-and-styles"
       ],
@@ -16431,7 +16419,7 @@
       "type": "gallery",
       "formats": "art browsing gallery · shared curation game",
       "topics": [
-        "inspiration",
+        "galleries",
         "ai-interfaces"
       ],
       "verdict": "niche",
@@ -16584,7 +16572,7 @@
       "type": "gallery",
       "formats": "real-site gallery · component library · design prompts · MCP server",
       "topics": [
-        "inspiration",
+        "galleries",
         "agents-and-prompts",
         "components"
       ],
@@ -17021,7 +17009,7 @@
       "type": "gallery",
       "formats": "curated interface and motion references · X · Dribbble · Behance",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -17128,7 +17116,7 @@
       "type": "gallery",
       "formats": "directory · screenshot grid with a date per entry · saved list · category tabs for websites, mobile sites, blogs and reference links · llms.txt",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -17231,7 +17219,7 @@
       "type": "gallery",
       "formats": "designer portfolio of live product-UI experiments",
       "topics": [
-        "inspiration",
+        "galleries",
         "components",
         "typography-and-styles"
       ],
@@ -17290,7 +17278,7 @@
       "formats": "inspiration gallery (screenshots, motion, sections, OG images) · template marketplace · experts directory · llms.txt",
       "topics": [
         "landing-pages",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -17319,7 +17307,7 @@
       "formats": "inspiration gallery (screenshots) · template listings · llms.txt",
       "topics": [
         "landing-pages",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [
@@ -17348,7 +17336,7 @@
       "formats": "landing page archive · page, builder and framework filters · responsive and OG image previews · MCP for coding agents",
       "topics": [
         "landing-pages",
-        "inspiration",
+        "galleries",
         "agents-and-prompts"
       ],
       "verdict": "useful",
@@ -17377,7 +17365,7 @@
       "topics": [
         "landing-pages",
         "motion",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -17406,7 +17394,7 @@
       "formats": "inspiration gallery · section examples · component library (Tailwind, Webflow, Figma) · MCP server",
       "topics": [
         "landing-pages",
-        "inspiration",
+        "galleries",
         "components",
         "agents-and-prompts"
       ],
@@ -17464,9 +17452,9 @@
       "formats": "inspiration gallery (screenshots, video, OG images) · freebies · book and course lists · agent skills list",
       "topics": [
         "landing-pages",
-        "inspiration",
+        "galleries",
         "assets",
-        "footers"
+        "page-sections"
       ],
       "verdict": "useful",
       "agent": [],
@@ -17519,7 +17507,7 @@
       "formats": "curated launch video feed · category tags · view and engagement counts · email digest",
       "topics": [
         "motion",
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -17602,7 +17590,7 @@
       "type": "gallery",
       "formats": "community platform where designers post work, with portfolios, teams and a job board",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -17744,7 +17732,7 @@
       "type": "gallery",
       "formats": "special collections library · Online Archive · collection guides · virtual exhibitions · shop",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -17771,7 +17759,7 @@
       "formats": "Remotion templates · vertical reels · template gallery · Lexington MCP available separately",
       "topics": [
         "motion",
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -18139,7 +18127,7 @@
       "formats": "gallery",
       "topics": [
         "components",
-        "cta",
+        "page-sections",
         "motion",
         "3d-and-shaders"
       ],
@@ -18220,7 +18208,7 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "motion"
       ],
@@ -18329,7 +18317,7 @@
       "type": "gallery",
       "formats": "logo archive · identity search · annual trend reports",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -18353,7 +18341,7 @@
       "type": "gallery",
       "formats": "logo archive · letter and number index · shape, object, nature, animal and business categories · resources page",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -18378,7 +18366,7 @@
       "type": "gallery",
       "formats": "logo library · wordmarks · symbols · animated logos · filters · designer profiles",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -18429,7 +18417,7 @@
       "type": "directory",
       "formats": "curated directory · disciplines and locations · markdown twins · llms.txt · OpenAPI · MCP server",
       "topics": [
-        "inspiration",
+        "galleries",
         "agents-and-prompts"
       ],
       "verdict": "very-useful",
@@ -18459,7 +18447,7 @@
       "type": "gallery",
       "formats": "900+ screenshots at review · 40+ brands · component tags such as hero, card, navigation, filters and footer · search with stable query URLs · grid and list views · newsletter",
       "topics": [
-        "inspiration",
+        "galleries",
         "components"
       ],
       "verdict": "useful",
@@ -18641,7 +18629,7 @@
       "type": "gallery",
       "formats": "packaging archive · category index · search · large-format photography",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -18809,7 +18797,7 @@
       "formats": "Framer website templates · design studio portfolio",
       "topics": [
         "landing-pages",
-        "inspiration",
+        "galleries",
         "motion"
       ],
       "verdict": "useful",
@@ -18913,7 +18901,7 @@
       "type": "gallery",
       "formats": "collection online · object records · makers index · collection highlights",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -18939,7 +18927,7 @@
       "type": "gallery",
       "formats": "Webflow community showcase · live sites · cloneable projects",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "landing-pages"
       ],
@@ -18999,7 +18987,7 @@
       "topics": [
         "components",
         "motion",
-        "cta"
+        "page-sections"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -19334,7 +19322,7 @@
       "formats": "reference library · collections · MCP server",
       "topics": [
         "agents-and-prompts",
-        "inspiration",
+        "galleries",
         "motion"
       ],
       "verdict": "useful",
@@ -19470,8 +19458,8 @@
       "type": "gallery",
       "formats": "section gallery · website gallery · llms.txt · MCP server on the paid plan",
       "topics": [
-        "footers",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -19642,7 +19630,7 @@
       "type": "gallery",
       "formats": "design archive · motion gallery · 3D and branding references",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "typography-and-styles"
       ],
@@ -19671,7 +19659,7 @@
       "type": "gallery",
       "formats": "product catalogue · designers · history · exhibitions",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -19722,8 +19710,7 @@
       "formats": "copy-paste Tailwind CSS component collection with a few free and paid templates",
       "topics": [
         "components",
-        "error-pages",
-        "cta",
+        "page-sections",
         "navigation"
       ],
       "verdict": "useful",
@@ -19806,7 +19793,7 @@
       "formats": "curated Three.js and WebGL gallery · experiments · maker directory",
       "topics": [
         "3d-and-shaders",
-        "inspiration",
+        "galleries",
         "motion"
       ],
       "verdict": "very-useful",
@@ -19883,7 +19870,7 @@
       "type": "gallery",
       "formats": "collection search · Open Access images · public API · datasets",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "very-useful",
@@ -20127,7 +20114,7 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -20153,7 +20140,7 @@
       "type": "gallery",
       "formats": "curated website archive · agency, portfolio, design, development and resources categories · search and RSS",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "landing-pages"
       ],
@@ -20292,7 +20279,7 @@
       "type": "gallery",
       "formats": "screen and flow library · MCP server · REST API",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "agents-and-prompts"
       ],
@@ -20324,7 +20311,7 @@
       "type": "gallery",
       "formats": "mobile UI pattern library · user flows · screenshot gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "very-useful",
@@ -20510,7 +20497,7 @@
       "type": "gallery",
       "formats": "graduate exhibition archive · student, course and award indexes",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -20807,7 +20794,7 @@
       "formats": "inspiration gallery (motion design video) · resource directory",
       "topics": [
         "motion",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [
@@ -20835,7 +20822,7 @@
       "formats": "interactive demos · motion prompts and specs",
       "topics": [
         "motion",
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "very-useful",
@@ -20890,7 +20877,7 @@
       "topics": [
         "motion",
         "agents-and-prompts",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -20922,7 +20909,7 @@
       "topics": [
         "agents-and-prompts",
         "agent-skills",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -21056,7 +21043,7 @@
       "type": "gallery",
       "formats": "Japanese web design gallery · daily site award · visual and industry categories · studio credits",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "motion"
       ],
@@ -21083,7 +21070,7 @@
       "type": "gallery",
       "formats": "design inspiration gallery · browser extension · curated collections",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "typography-and-styles"
       ],
@@ -21218,7 +21205,7 @@
       "formats": "navbar gallery · detail page per entry · llms.txt index · submissions",
       "topics": [
         "navigation",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [
@@ -21246,7 +21233,7 @@
       "formats": "inspiration gallery",
       "topics": [
         "navigation",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [
@@ -21355,7 +21342,7 @@
       "type": "gallery",
       "formats": "web hosting community · tag browser · activity feed · site profiles",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "niche",
@@ -21381,7 +21368,7 @@
       "type": "gallery",
       "formats": "neon sign collection · exhibitions · visit info · events",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "niche",
@@ -21491,7 +21478,7 @@
       "type": "gallery",
       "formats": "personal experiment gallery · CSS, Canvas, Three.js and WebGL demos",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "3d-and-shaders"
       ],
@@ -21604,10 +21591,10 @@
       "type": "gallery",
       "formats": "screen library · user flows · UI components · MCP server · Figma export",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "agents-and-prompts",
-        "error-pages"
+        "page-sections"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -22170,7 +22157,7 @@
       "topics": [
         "components",
         "motion",
-        "cta"
+        "page-sections"
       ],
       "verdict": "niche",
       "agent": [
@@ -22226,7 +22213,7 @@
       "formats": "OG image gallery · category filters · index by site",
       "topics": [
         "assets",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -22434,7 +22421,7 @@
       "type": "gallery",
       "formats": "design community · gallery feed · designer profiles",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "niche",
@@ -22459,7 +22446,7 @@
       "type": "gallery",
       "formats": "website archive · filters for industry, design style, page type, typeface, color, technology, performance and author",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "landing-pages"
       ],
@@ -22514,9 +22501,9 @@
       "type": "gallery",
       "formats": "one-page website gallery · section archive · template directory · public MCP server · llms.txt",
       "topics": [
-        "inspiration",
+        "galleries",
         "agents-and-prompts",
-        "footers",
+        "page-sections",
         "navigation"
       ],
       "verdict": "very-useful",
@@ -22546,7 +22533,7 @@
       "type": "gallery",
       "formats": "GeoCities screenshots · original URL and archive date · tags · RSS feed",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "niche",
@@ -22738,7 +22725,7 @@
       "formats": "open dataset · Markdown files with structured front matter · paywall pattern indexes",
       "topics": [
         "ux-patterns",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -22956,7 +22943,7 @@
       "topics": [
         "motion",
         "3d-and-shaders",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -23250,7 +23237,7 @@
       "formats": "Webflow and Framer templates · standalone sections · prompt handoff",
       "topics": [
         "landing-pages",
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -23461,7 +23448,7 @@
       "formats": "mobile and web flows · screen recordings · annotations",
       "topics": [
         "ux-patterns",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "very-useful",
       "agent": [],
@@ -23593,7 +23580,7 @@
       "type": "gallery",
       "formats": "described design references · structured filters · Figma moodboard plugin · MCP server",
       "topics": [
-        "inspiration",
+        "galleries",
         "agents-and-prompts"
       ],
       "verdict": "useful",
@@ -23976,7 +23963,7 @@
       "type": "gallery",
       "formats": "crowd-sourced design archive · tags and collections · item pages with designer and date",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -24249,7 +24236,7 @@
       "type": "gallery",
       "formats": "interactive project gallery · games · product configurators · WebGL/WebGPU demos",
       "topics": [
-        "inspiration",
+        "galleries",
         "3d-and-shaders"
       ],
       "verdict": "useful",
@@ -24568,7 +24555,7 @@
       "type": "gallery",
       "formats": "poster collection · keyword search · filters by period, country and designer",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -24622,7 +24609,7 @@
       "type": "gallery",
       "formats": "inspiration gallery · API",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets",
         "agents-and-prompts"
       ],
@@ -24848,7 +24835,7 @@
       "type": "gallery",
       "formats": "profile and brand asset gallery · X and LinkedIn profiles, banners, logos, launch videos, OG images and websites · filters · llms.txt",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "assets"
       ],
@@ -24877,7 +24864,7 @@
       "formats": "promotional video gallery · style and model indexes · paid video generator",
       "topics": [
         "motion",
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -25124,7 +25111,7 @@
       "type": "directory",
       "formats": "brand guideline library · brand skills for agents",
       "topics": [
-        "inspiration",
+        "galleries",
         "agents-and-prompts",
         "design-tokens"
       ],
@@ -25293,7 +25280,7 @@
       "type": "gallery",
       "formats": "flyer and poster archive · galleries by place · free sign-in for galleries",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "niche",
@@ -25623,7 +25610,7 @@
       "formats": "campaign gallery · categories · saved collections · RGE Studio · MCP server",
       "topics": [
         "email",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -25675,7 +25662,7 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -25701,7 +25688,7 @@
       "type": "gallery",
       "formats": "inspiration gallery · skills directory",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets",
         "agents-and-prompts"
       ],
@@ -25731,7 +25718,7 @@
       "type": "gallery",
       "formats": "gallery · prompts · paid skill",
       "topics": [
-        "inspiration",
+        "galleries",
         "3d-and-shaders",
         "landing-pages",
         "agents-and-prompts"
@@ -25787,7 +25774,7 @@
       "type": "gallery",
       "formats": "website and app references · store screenshots · event cards · icons · design tools · visual metadata",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "icons"
       ],
@@ -25871,7 +25858,7 @@
       "type": "gallery",
       "formats": "web and iOS screen gallery · user flows · Figma plugin · MCP · agent skill",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "agents-and-prompts"
       ],
@@ -25900,7 +25887,7 @@
       "type": "gallery",
       "formats": "curated website gallery · tag and stack filters · collections · editorial articles (Margins) · weekly newsletter · sponsorship slots · llm.txt",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "agents-and-prompts"
       ],
@@ -25931,7 +25918,7 @@
       "formats": "motion films · filters · shot breakdowns · build blueprints · MCP server",
       "topics": [
         "motion",
-        "inspiration",
+        "galleries",
         "agents-and-prompts"
       ],
       "verdict": "useful",
@@ -26352,7 +26339,7 @@
       "type": "gallery",
       "formats": "image library · featured collections · architect and photographer sets · paid image orders",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -26406,7 +26393,7 @@
       "formats": "UI motion video references · platform and interaction categories · Figma plugin",
       "topics": [
         "motion",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -26653,7 +26640,7 @@
       "formats": "screenshot gallery · heuristic audits · user flow diagrams · Figma plugin",
       "topics": [
         "ux-patterns",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -26679,7 +26666,7 @@
       "formats": "inspiration gallery (full-page screenshots) · template directory",
       "topics": [
         "landing-pages",
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -26706,7 +26693,7 @@
       "type": "pattern-library",
       "formats": "SaaS component gallery · conversion patterns · design breakdowns",
       "topics": [
-        "cta",
+        "page-sections",
         "landing-pages",
         "ux-patterns"
       ],
@@ -26735,8 +26722,8 @@
       "topics": [
         "landing-pages",
         "ux-patterns",
-        "error-pages",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -26762,7 +26749,7 @@
       "type": "gallery",
       "formats": "SaaS app UI gallery · pages · patterns · pricing plans",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -26789,8 +26776,8 @@
       "formats": "inspiration gallery (screenshots)",
       "topics": [
         "landing-pages",
-        "inspiration",
-        "cta"
+        "galleries",
+        "page-sections"
       ],
       "verdict": "useful",
       "agent": [],
@@ -26816,8 +26803,7 @@
       "type": "gallery",
       "formats": "element gallery · page gallery · user flows · B2B email examples",
       "topics": [
-        "cta",
-        "footers",
+        "page-sections",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -26998,7 +26984,7 @@
       "type": "gallery",
       "formats": "element gallery · website analyzer · saved boards · llms.txt · MCP",
       "topics": [
-        "cta",
+        "page-sections",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -27026,7 +27012,7 @@
       "url": "https://saved.design",
       "type": "gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "motion",
         "typography-and-styles",
         "assets"
@@ -27055,7 +27041,7 @@
       "formats": "After Effects · Figma · Jitter motion templates",
       "topics": [
         "motion",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -27215,7 +27201,7 @@
       "type": "gallery",
       "formats": "screenshot gallery · user flows · written design guides · MCP server",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -27243,7 +27229,7 @@
       "type": "gallery",
       "formats": "app screenshots · recorded flows · paywalls · onboarding · MCP",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -27351,7 +27337,7 @@
       "topics": [
         "motion",
         "agents-and-prompts",
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -27380,8 +27366,8 @@
       "type": "gallery",
       "formats": "editorial article · 51 real 404 examples · grouped by tone (funny, formal) and vertical (SaaS, ecommerce) · best-practice notes",
       "topics": [
-        "error-pages",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -27406,8 +27392,8 @@
       "type": "gallery",
       "formats": "footer gallery",
       "topics": [
-        "footers",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -27433,10 +27419,8 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "inspiration",
-        "cta",
-        "footers",
-        "error-pages"
+        "galleries",
+        "page-sections"
       ],
       "verdict": "very-useful",
       "agent": [],
@@ -27463,7 +27447,7 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "typography-and-styles"
       ],
@@ -27491,7 +27475,7 @@
       "type": "gallery",
       "formats": "wayfinding projects · signage · exhibition graphics · placemaking · case studies",
       "topics": [
-        "inspiration",
+        "galleries",
         "navigation",
         "documentation"
       ],
@@ -27518,7 +27502,7 @@
       "type": "gallery",
       "formats": "curated design archive · editorial notes · structured JSON and CSV dataset",
       "topics": [
-        "inspiration",
+        "galleries",
         "components",
         "assets"
       ],
@@ -27777,7 +27761,7 @@
       "type": "component-library",
       "formats": "CTA blocks · shadcn registry · MCP server",
       "topics": [
-        "cta",
+        "page-sections",
         "components",
         "landing-pages"
       ],
@@ -27940,8 +27924,7 @@
       "topics": [
         "components",
         "agents-and-prompts",
-        "cta",
-        "footers"
+        "page-sections"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -28121,7 +28104,7 @@
       "formats": "GLSL fragment shaders · interactive WebGL canvas · API",
       "topics": [
         "3d-and-shaders",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -28354,7 +28337,7 @@
       "topics": [
         "components",
         "agents-and-prompts",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -28591,7 +28574,7 @@
       "type": "gallery",
       "formats": "curated gallery · full-page screenshot per entry · written design note · category collections · saved list · llms.txt",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "very-useful",
@@ -28672,7 +28655,7 @@
       "type": "gallery",
       "formats": "curated website gallery · collections · agency directory · design glossary · events calendar · Wix MCP server · llms.txt",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "agents-and-prompts"
       ],
@@ -28703,7 +28686,7 @@
       "type": "gallery",
       "formats": "curated web design gallery · category filters · website detail pages · creator profiles",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "agents-and-prompts"
       ],
@@ -28731,7 +28714,7 @@
       "type": "gallery",
       "formats": "curated website gallery · category and style tags · palette strips · detail pages",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "landing-pages"
       ],
@@ -28758,7 +28741,7 @@
       "formats": "interactive 3D model viewer · glTF · Viewer API",
       "topics": [
         "3d-and-shaders",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -28897,7 +28880,7 @@
       "formats": "AI pitch deck builder · deck templates · financial modelling service · design agency",
       "topics": [
         "landing-pages",
-        "cta"
+        "page-sections"
       ],
       "verdict": "niche",
       "agent": [],
@@ -29118,7 +29101,7 @@
       "type": "directory",
       "formats": "exhibitions · awards and calls · events · membership · illustration resources",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -29561,7 +29544,7 @@
       "type": "gallery",
       "formats": "iOS design gallery · video clips · leaderboards",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -30297,9 +30280,9 @@
       "type": "gallery",
       "formats": "inspiration gallery",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
-        "cta"
+        "page-sections"
       ],
       "verdict": "niche",
       "agent": [],
@@ -30779,7 +30762,7 @@
       "topics": [
         "components",
         "landing-pages",
-        "footers"
+        "page-sections"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -30810,7 +30793,7 @@
       "topics": [
         "components",
         "design-md",
-        "cta",
+        "page-sections",
         "navigation"
       ],
       "verdict": "useful",
@@ -31034,7 +31017,7 @@
       "type": "gallery",
       "formats": "textile design collections · material culture · fashion · video archive · library · membership",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -31089,7 +31072,7 @@
       "type": "gallery",
       "formats": "Thai lettering archive · categories · timeline · contributors · Thai script extension · blog",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -31115,7 +31098,7 @@
       "type": "gallery",
       "formats": "brand identity case studies · interviews · type and motion resources",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "motion"
       ],
@@ -31167,7 +31150,7 @@
       "type": "gallery",
       "formats": "curated UI design gallery · masonry feed from X and Pinterest · categories, search and colour filter · public Next.js source",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "ux-patterns"
       ],
@@ -31220,7 +31203,7 @@
       "formats": "visual journalism · interactive essays · data storytelling",
       "topics": [
         "data-viz",
-        "inspiration",
+        "galleries",
         "motion"
       ],
       "verdict": "useful",
@@ -31245,7 +31228,7 @@
       "type": "gallery",
       "formats": "student and emerging artist portfolios · competition entries · blogs · challenges",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -31349,8 +31332,8 @@
       "type": "gallery",
       "formats": "404 roundup · Elementor build guide",
       "topics": [
-        "error-pages",
-        "inspiration"
+        "page-sections",
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -31437,7 +31420,7 @@
       "topics": [
         "agents-and-prompts",
         "ux-patterns",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [
@@ -31545,7 +31528,7 @@
       "type": "gallery",
       "formats": "real-site footer references · platform labels · copy to wireframe · Figma, Framer and Webflow templates",
       "topics": [
-        "footers",
+        "page-sections",
         "landing-pages"
       ],
       "verdict": "niche",
@@ -31678,7 +31661,7 @@
       "type": "gallery",
       "formats": "award archive 1990 to 2026 · prize winners and nominees · exhibition news · annual awards entry",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -31756,7 +31739,7 @@
       "type": "directory",
       "formats": "directory of design tools and visual reference sites · categorized resources",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "niche",
@@ -31993,7 +31976,7 @@
       "type": "gallery",
       "formats": "12,721 images at review · 58 named trends with counts · tag, country and year filters · 128 pages of thumbnails · adjustable thumbnail height · light and dark themes · credited source per entry",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -32228,7 +32211,7 @@
       "formats": "curated specimens · commentary · journal · newsletter · specimen builder · RSS feed",
       "topics": [
         "typography-and-styles",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -32389,7 +32372,7 @@
       "formats": "web typography gallery · font recommendations · pairing guides",
       "topics": [
         "typography-and-styles",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "very-useful",
       "agent": [],
@@ -32441,7 +32424,7 @@
       "formats": "poster archive · typographic and graphic design · print-process references",
       "topics": [
         "typography-and-styles",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "very-useful",
       "agent": [],
@@ -32550,7 +32533,7 @@
       "type": "gallery",
       "formats": "award-winning website gallery · project screenshots · colour references",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "typography-and-styles"
       ],
@@ -32577,7 +32560,7 @@
       "type": "gallery",
       "formats": "interface gallery · designer profiles · visual tags and search",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -32602,7 +32585,7 @@
       "type": "gallery",
       "formats": "website and app reference library · searchable sections · MCP · REST API",
       "topics": [
-        "inspiration",
+        "galleries",
         "agents-and-prompts",
         "ux-patterns"
       ],
@@ -32631,7 +32614,7 @@
       "type": "gallery",
       "formats": "app flow gallery · screenshots · patterns · glossary · MCP server",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -32780,7 +32763,7 @@
       "type": "directory",
       "formats": "67 UI styles · 10 categories · live demos · colour palettes · CSS and build notes · agent prompts",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "agents-and-prompts"
       ],
@@ -32900,7 +32883,7 @@
       "type": "gallery",
       "formats": "school exhibition archive · undergraduate and graduate project catalogues · special projects",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles",
         "motion"
       ],
@@ -32925,7 +32908,7 @@
       "type": "template-library",
       "formats": "standalone HTML templates · live demos · playful and practical variants",
       "topics": [
-        "error-pages"
+        "page-sections"
       ],
       "verdict": "useful",
       "agent": [],
@@ -32951,7 +32934,7 @@
       "topics": [
         "motion",
         "components",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -32977,8 +32960,8 @@
       "type": "gallery",
       "formats": "website section gallery · style and type filters · company pages · pattern statistics",
       "topics": [
-        "footers",
-        "inspiration",
+        "page-sections",
+        "galleries",
         "components"
       ],
       "verdict": "very-useful",
@@ -33034,7 +33017,7 @@
       "type": "gallery",
       "formats": "measured page references · desktop and mobile captures · design tokens · agent skill",
       "topics": [
-        "inspiration",
+        "galleries",
         "design-tokens",
         "agents-and-prompts"
       ],
@@ -33094,7 +33077,7 @@
       "formats": "community gallery of UI snippets (CSS/Tailwind)",
       "topics": [
         "components",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -33119,7 +33102,7 @@
       "type": "gallery",
       "formats": "experimental interaction-pattern showcase, demo-only",
       "topics": [
-        "inspiration",
+        "galleries",
         "ux-patterns",
         "navigation"
       ],
@@ -33147,7 +33130,7 @@
       "formats": "UI reference library · screens and flows search · agent tools",
       "topics": [
         "agents-and-prompts",
-        "inspiration",
+        "galleries",
         "ux-patterns"
       ],
       "verdict": "useful",
@@ -33287,9 +33270,9 @@
       "type": "gallery",
       "formats": "website section gallery · style and type filters · templates",
       "topics": [
-        "inspiration",
+        "galleries",
         "components",
-        "cta",
+        "page-sections",
         "navigation"
       ],
       "verdict": "very-useful",
@@ -33428,7 +33411,7 @@
       "type": "gallery",
       "formats": "university graduate showcase · student work catalogue · degree, discipline and name filters",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "niche",
@@ -33455,7 +33438,7 @@
         "components",
         "landing-pages",
         "inspiration",
-        "error-pages"
+        "page-sections"
       ],
       "verdict": "very-useful",
       "agent": [
@@ -33650,7 +33633,7 @@
       "formats": "annotated onboarding teardowns · UX pattern articles",
       "topics": [
         "ux-patterns",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],
@@ -33968,7 +33951,7 @@
       "type": "gallery",
       "formats": "collection highlights · 1.25 million searchable objects · prints, drawings and rare books · features",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets",
         "typography-and-styles"
       ],
@@ -34362,7 +34345,7 @@
       "type": "gallery",
       "formats": "website histories · operating system histories · application histories · game histories · discontinued products",
       "topics": [
-        "inspiration"
+        "galleries"
       ],
       "verdict": "useful",
       "agent": [],
@@ -34477,7 +34460,7 @@
       "topics": [
         "agents-and-prompts",
         "components",
-        "cta"
+        "page-sections"
       ],
       "verdict": "useful",
       "agent": [
@@ -34507,7 +34490,7 @@
       "topics": [
         "agents-and-prompts",
         "components",
-        "cta",
+        "page-sections",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -34536,7 +34519,7 @@
       "type": "gallery",
       "formats": "curated websites, sections, launch videos and UI shots · moodboards · \"surprise me\" · build notes and DESIGN.md per design · MCP server · llms.txt",
       "topics": [
-        "inspiration",
+        "galleries",
         "design-md"
       ],
       "verdict": "useful",
@@ -34564,7 +34547,7 @@
       "type": "gallery",
       "formats": "visual reference gallery · web, desktop, mobile, watch, icon and motion categories",
       "topics": [
-        "inspiration",
+        "galleries",
         "components",
         "motion"
       ],
@@ -34839,7 +34822,7 @@
       "type": "directory",
       "formats": "curated directory of product, UX and visual designer portfolios, with case studies and a job tracker",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -35025,7 +35008,7 @@
       "type": "gallery",
       "formats": "Japanese website gallery · color and layout filters · category and technology tags · regional collections",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "typography-and-styles"
       ],
@@ -35188,7 +35171,7 @@
       "type": "gallery",
       "formats": "archive · screenshot and video exhibits · dated exhibitions · platform and category indexes · RSS · quizzes",
       "topics": [
-        "inspiration",
+        "galleries",
         "typography-and-styles"
       ],
       "verdict": "useful",
@@ -35213,7 +35196,7 @@
       "type": "gallery",
       "formats": "website directory · business and site categories · image previews · live links and short annotations",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages",
         "ux-patterns"
       ],
@@ -35239,7 +35222,7 @@
       "type": "gallery",
       "formats": "website inspiration gallery · colour search · desktop and mobile captures",
       "topics": [
-        "inspiration",
+        "galleries",
         "color"
       ],
       "verdict": "useful",
@@ -35264,7 +35247,7 @@
       "type": "template-library",
       "formats": "Webflow template marketplace · 216 templates at review · all-access pass · per-template purchase",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "useful",
@@ -35325,7 +35308,7 @@
       "formats": "directory of launch videos · open API",
       "topics": [
         "motion",
-        "inspiration",
+        "galleries",
         "agents-and-prompts"
       ],
       "verdict": "useful",
@@ -35408,7 +35391,7 @@
       "type": "template-library",
       "formats": "paid Figma website designs · 1,137 page designs · single-payment packages · font pack",
       "topics": [
-        "inspiration",
+        "galleries",
         "landing-pages"
       ],
       "verdict": "niche",
@@ -35434,7 +35417,7 @@
       "type": "gallery",
       "formats": "award projects · previous winners archive · categories · touring exhibition · news",
       "topics": [
-        "inspiration",
+        "galleries",
         "assets"
       ],
       "verdict": "useful",
@@ -35520,7 +35503,7 @@
       "type": "gallery",
       "formats": "inspiration gallery of experimental websites",
       "topics": [
-        "inspiration",
+        "galleries",
         "3d-and-shaders"
       ],
       "verdict": "niche",
@@ -35825,7 +35808,7 @@
       "formats": "continuous zoom artwork · keyboard-controlled navigation",
       "topics": [
         "motion",
-        "inspiration"
+        "galleries"
       ],
       "verdict": "niche",
       "agent": [],

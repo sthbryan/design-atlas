@@ -4,7 +4,7 @@ description: Archive and annual books for American Illustration and American Pho
 url: https://www.ai-ap.com/
 type: gallery
 formats: illustration and photography archive · artist portfolios · annual books · articles and newsletters
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [society-of-illustrators, illustrationx, directory-of-illustration, world-illustration-awards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # AI-AP
 

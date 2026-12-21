@@ -4,7 +4,7 @@ description: iOS screen-pattern library with 43 patterns and 50 flows drawn from
 url: https://www.mobileappdesign.io
 type: gallery
 formats: mobile UI pattern library · user flows · screenshot gallery
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: very-useful
 agent: []
 pricing: not-stated
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [before-click, screenrove, viewport-ui, call-to-inspiration]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # MobileAppDesign
 

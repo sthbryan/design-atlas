@@ -4,7 +4,7 @@ description: A free interface gallery with credited shots, designer pages and ta
 url: https://sampler.design/
 type: gallery
 formats: interface gallery · designer profiles · visual tags and search
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [mobbin, refero-styles, appinspo]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # ui-design.studio
 

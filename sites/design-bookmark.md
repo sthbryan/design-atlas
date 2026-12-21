@@ -4,7 +4,7 @@ description: Directory of about 2,500 design, dev and AI tools in 59 categories,
 url: https://designbookmark.com
 type: directory
 formats: directory of design, development and AI tools · llms.txt
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: niche
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [designeer, insposite, curations-supply, libraries-dev-orbs]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # DesignBookmark
 

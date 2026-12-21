@@ -205,5 +205,5 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Documentation](documentation.md)
 - [Motion](motion.md)
 - [AI interfaces](ai-interfaces.md)
-- [CTA](cta.md)
+- [Page sections](page-sections.md)
 - [Agents and prompts](agents-and-prompts.md)

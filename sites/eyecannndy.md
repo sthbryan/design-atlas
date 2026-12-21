@@ -4,7 +4,7 @@ description: Browse named visual techniques through short explanations and examp
 url: https://eyecannndy.com
 type: gallery
 formats: filmmaking technique library · clips and GIFs · breakdowns
-topics: [motion, inspiration]
+topics: [motion, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [60fps, design-spells, transitions-dev]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md)
 
 # Eyecandy
 

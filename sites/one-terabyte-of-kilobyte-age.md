@@ -4,7 +4,7 @@ description: Tumblr archive of screenshots generated from rescued GeoCities home
 url: https://oneterabyteofkilobyteage.tumblr.com
 type: gallery
 formats: GeoCities screenshots · original URL and archive date · tags · RSS feed
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [gifcities, geocities-gallery, webdesign-museum, neocities]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # One Terabyte of Kilobyte Age Photo Op
 

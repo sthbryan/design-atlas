@@ -4,7 +4,7 @@ description: About 3,784 hand-tagged captures at review of website heroes, loade
 url: https://www.details.so
 type: gallery
 formats: inspiration gallery · code vault · MCP server
-topics: [inspiration, motion, landing-pages, agents-and-prompts]
+topics: [galleries, motion, landing-pages, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [60fps, supahero, footer-design, scrolltide, landing-love]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Details
 

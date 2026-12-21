@@ -4,7 +4,7 @@ description: The biggest library of real app screens and flows, searchable by ag
 url: https://mobbin.com
 type: gallery
 formats: screen and flow library · MCP server · REST API
-topics: [inspiration, ux-patterns, agents-and-prompts]
+topics: [galleries, ux-patterns, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, llms-txt, api]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [collect-ui, good-ui, laws-of-ux, appshot-gallery, appinspo]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Mobbin
 

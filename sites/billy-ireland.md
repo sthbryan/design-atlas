@@ -4,7 +4,7 @@ description: Ohio State museum and library holding the world's largest collectio
 url: https://cartoons.osu.edu/
 type: gallery
 formats: cartoon and comics collections · museum galleries · reading room · digital exhibits
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [british-cartoon-archive, v-and-a-illustration, society-of-illustrators, design-reviewed]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Billy Ireland Cartoon Library & Museum
 

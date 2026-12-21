@@ -4,7 +4,7 @@ description: Hand-picked sites, 11,219 sections and web-app flows and UI element
 url: https://arche.directory
 type: gallery
 formats: website gallery · section library · web app flows and UI elements · MCP server · llms.txt
-topics: [inspiration, ux-patterns, agents-and-prompts]
+topics: [galleries, ux-patterns, agents-and-prompts]
 verdict: useful
 agent: [mcp, llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [mobbin, refero, screenrove, saas-boat]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Arche Directory
 

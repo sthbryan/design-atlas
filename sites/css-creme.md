@@ -4,7 +4,7 @@ description: Gallery that decodes real web interfaces into measured tokens, DESI
 url: https://csscreme.com
 type: gallery
 formats: decoded websites · DESIGN.md files · tokens · shadcn installs · page-type gallery · MCP · agent skill
-topics: [inspiration, design-tokens, agents-and-prompts]
+topics: [galleries, design-tokens, agents-and-prompts]
 verdict: useful
 agent: [mcp, skill]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [gradientdeck, refero-styles, uitaste-dev, pano]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [design-tokens](../topics/design-tokens.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [design-tokens](../topics/design-tokens.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # CSS Crème
 

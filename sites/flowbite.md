@@ -4,7 +4,7 @@ description: Large MIT Tailwind library with data-attribute JS, React/Svelte/Vue
 url: https://flowbite.com
 type: component-library
 formats: Tailwind CSS component library with a JS plugin, framework ports, Figma kit and paid Pro blocks
-topics: [components, landing-pages, agents-and-prompts, error-pages]
+topics: [components, landing-pages, agents-and-prompts, page-sections]
 verdict: very-useful
 agent: [mcp, llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [typeui, preline, daisyui, meraki-ui, headless-ui]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md), [error-pages](../topics/error-pages.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md), [page-sections](../topics/page-sections.md)
 
 # Flowbite
 

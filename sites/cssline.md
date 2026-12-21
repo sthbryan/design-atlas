@@ -4,7 +4,7 @@ description: A long-running web design gallery with tagged site previews, a tag 
 url: https://cssline.com/
 type: gallery
 formats: website showcase · tags · search · site details and outbound links
-topics: [inspiration, landing-pages, typography-and-styles]
+topics: [galleries, landing-pages, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [siteinspire, minimal-gallery, godly]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # CSSline
 

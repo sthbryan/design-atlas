@@ -4,7 +4,7 @@ description: Free, no-login catalogue of 553 SaaS sites with per-section crops, 
 url: https://bestsaaswebdesigns.com
 type: gallery
 formats: inspiration gallery (screenshots, section crops) · footer gallery · MCP server · llms.txt · Markdown twin
-topics: [landing-pages, inspiration, footers]
+topics: [landing-pages, galleries, page-sections]
 verdict: useful
 agent: [llms-txt, mcp]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [saaspo, saas-landing-page, supahero, saasframe, footer-design]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [footers](../topics/footers.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [galleries](../topics/galleries.md), [page-sections](../topics/page-sections.md)
 
 # Best SaaS Web Designs
 

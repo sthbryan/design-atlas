@@ -4,7 +4,7 @@ description: Analyses about 1,000 film posters from 100 Films 100 Posters by gra
 url: http://1000posters1000trends.com/archive/
 type: gallery
 formats: about 1,000 posters · category by graphic technique · usage charts by category and year · logo position and size charts
-topics: [inspiration, typography-and-styles, data-viz]
+topics: [galleries, typography-and-styles, data-viz]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [poster-house, typographic-posters, design-reviewed, aal-poster-archive]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [data-viz](../topics/data-viz.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [data-viz](../topics/data-viz.md)
 
 # 1000 Posters 1000 Trends
 

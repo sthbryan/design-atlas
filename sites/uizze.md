@@ -4,7 +4,7 @@ description: Searchable library of real web and iOS screens and user flows, buil
 url: https://uizze.com
 type: gallery
 formats: UI reference library · screens and flows search · agent tools
-topics: [agents-and-prompts, inspiration, ux-patterns]
+topics: [agents-and-prompts, galleries, ux-patterns]
 verdict: useful
 agent: [llms-txt]
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-11-26
 status: active
 related: [thinkui, marked, mobbin]
 ---
-[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Uizze
 

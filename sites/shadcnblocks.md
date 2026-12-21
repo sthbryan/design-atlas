@@ -4,7 +4,7 @@ description: 4,000+ paid shadcn marketing and app blocks and templates at review
 url: https://www.shadcnblocks.com
 type: component-registry
 formats: component registry (shadcn/ui) · blocks · templates · Figma kit
-topics: [components, agents-and-prompts, cta, footers]
+topics: [components, agents-and-prompts, page-sections]
 verdict: very-useful
 agent: [registry]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [shadcn-ui, kibo-ui, shadcn-studio, blocks-so, shoogle, 21st-dev]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md), [cta](../topics/cta.md), [footers](../topics/footers.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md), [page-sections](../topics/page-sections.md)
 
 # shadcnblocks
 

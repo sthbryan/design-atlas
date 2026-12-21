@@ -4,7 +4,7 @@ description: A landing page library with filters for page type, site builder and
 url: https://landing.gallery/
 type: gallery
 formats: landing page archive · page, builder and framework filters · responsive and OG image previews · MCP for coding agents
-topics: [landing-pages, inspiration, agents-and-prompts]
+topics: [landing-pages, galleries, agents-and-prompts]
 verdict: useful
 agent: [mcp]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [landingfolio, lapa-ninja, land-book]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Landing.Gallery
 

@@ -4,7 +4,7 @@ description: AIGA archive of 20,000+ communication design selections since 1924,
 url: https://designarchives.aiga.org
 type: gallery
 formats: design archive · curated collections · filters by colour, year and format · search
-topics: [inspiration, typography-and-styles, documentation]
+topics: [galleries, typography-and-styles, documentation]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [design-reviewed, archives-design, letterform-archive, identity-designed]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [documentation](../topics/documentation.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [documentation](../topics/documentation.md)
 
 # AIGA Design Archives
 

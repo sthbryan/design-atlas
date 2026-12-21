@@ -4,7 +4,7 @@ description: About ninety 404 screenshots from Russian sites, each joke built ar
 url: https://www.404.gallery
 type: gallery
 formats: single-page screenshot gallery · no filters
-topics: [error-pages, inspiration]
+topics: [page-sections, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-10-30
 status: active
 related: [404s, checklist-design, footer-design, cta-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [error-pages](../topics/error-pages.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 
 # 404 Gallery

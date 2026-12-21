@@ -4,7 +4,7 @@ description: Curated directory of 1,009 studios, 291 designers and 157 foundries
 url: https://longlist.design
 type: directory
 formats: curated directory · disciplines and locations · markdown twins · llms.txt · OpenAPI · MCP server
-topics: [inspiration, agents-and-prompts]
+topics: [galleries, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, llms-txt, api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [awwwards, selected-screens, typewolf, saasframe]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Longlist
 

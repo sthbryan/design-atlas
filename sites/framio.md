@@ -4,7 +4,7 @@ description: Full-page desktop and mobile captures of curated websites, with ext
 url: https://www.framio.site/
 type: gallery
 formats: full-page website captures · desktop and mobile · extracted palettes · industry and style tags
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [siteinspire, godly, a1-gallery, minimal-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Framio
 

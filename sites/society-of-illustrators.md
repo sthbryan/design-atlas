@@ -4,7 +4,7 @@ description: New York society for illustration with exhibitions, awards, members
 url: https://societyillustrators.org/
 type: directory
 formats: exhibitions · awards and calls · events · membership · illustration resources
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [ai-ap, world-illustration-awards, illustrationx, directory-of-illustration]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # Society of Illustrators
 

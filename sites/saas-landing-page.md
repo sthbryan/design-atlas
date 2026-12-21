@@ -4,7 +4,7 @@ description: Long-running gallery of about 840 SaaS landing pages with fonts, pa
 url: https://saaslandingpage.com
 type: gallery
 formats: inspiration gallery (full-page screenshots) · template directory
-topics: [landing-pages, inspiration, typography-and-styles]
+topics: [landing-pages, galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [saaspo, best-saas-web-designs, saasframe, supahero, landingfolio]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # SaaS Landing Page
 

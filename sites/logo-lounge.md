@@ -4,7 +4,7 @@ description: A searchable logo archive and open annual trend reports for researc
 url: https://www.logolounge.com/
 type: gallery
 formats: logo archive · identity search · annual trend reports
-topics: [inspiration]
+topics: [galleries]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [the-brand-identity, designspiration, typographic-posters]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 # LogoLounge
 

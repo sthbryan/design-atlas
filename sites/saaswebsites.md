@@ -4,7 +4,7 @@ description: Screenshot library of 84 SaaS call-to-action sections, 49 footers a
 url: https://saaswebsites.com/elements/saas-call-to-action-section-examples/
 type: gallery
 formats: element gallery · page gallery · user flows · B2B email examples
-topics: [cta, footers, landing-pages]
+topics: [page-sections, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-30
 status: active
 related: [saaspo, saasframe, best-saas-web-designs, unsection]
 ---
-[← Atlas](../site/home.md) · Topics: [cta](../topics/cta.md), [footers](../topics/footers.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [landing-pages](../topics/landing-pages.md)
 
 # SaaS Websites
 

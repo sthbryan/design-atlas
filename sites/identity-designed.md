@@ -4,7 +4,7 @@ description: Index of brand identity projects with the studios credited, present
 url: https://identitydesigned.com
 type: gallery
 formats: identity gallery · 365 projects in the index at review · studio credits · books and writing
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-10
 status: active
 related: [rebrand-gallery, fonts-in-use, lovely-package]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 
 # Identity Designed

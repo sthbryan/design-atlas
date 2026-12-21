@@ -4,7 +4,7 @@ description: Gallery of brutalist sites, with the style defined up front as a re
 url: https://brutalistwebsites.com
 type: gallery
 formats: style-specific gallery · written definition of the style · submission form
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-10
 status: active
 related: [404-gallery, minimal-gallery, refs-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 
 # Brutalist Websites

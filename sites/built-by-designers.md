@@ -4,7 +4,7 @@ description: Curated list of shipped creative products, filterable by category a
 url: https://builtbydesigners.com/
 type: gallery
 formats: product gallery · category directory
-topics: [inspiration]
+topics: [galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-30
 status: active
 related: [bencho, curated-design, a1-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 # Built by Designers
 

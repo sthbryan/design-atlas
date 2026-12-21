@@ -4,7 +4,7 @@ description: A website inspiration directory organized by industry and site purp
 url: https://websitevice.com/
 type: gallery
 formats: website directory · business and site categories · image previews · live links and short annotations
-topics: [inspiration, landing-pages, ux-patterns]
+topics: [galleries, landing-pages, ux-patterns]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [siteinspire, made-in-webflow, godly]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Websitevice
 

@@ -4,7 +4,7 @@ description: Explore app screenshots and complete mobile and web flows with filt
 url: https://gummble.com/apps
 type: gallery
 formats: app screenshots · UI elements · user flows · MCP
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [appllama, page-flows, mobbin]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Gummble
 

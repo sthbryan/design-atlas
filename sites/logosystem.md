@@ -4,7 +4,7 @@ description: Free logo inspiration library of 1,600+ logos, wordmarks, symbols a
 url: https://logosystem.co
 type: gallery
 formats: logo library · wordmarks · symbols · animated logos · filters · designer profiles
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [fontinlogo, brandmd, identity-designed, brand-center-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # Logosystem
 

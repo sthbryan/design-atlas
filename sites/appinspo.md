@@ -4,7 +4,7 @@ description: A curated feed of about 760 app shots by device, plus a tool that t
 url: https://appinspo.com
 type: gallery
 formats: inspiration gallery · screenshot-to-style-brief generator
-topics: [inspiration, agents-and-prompts, design-md]
+topics: [galleries, agents-and-prompts, design-md]
 verdict: useful
 agent: [prompts]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [refero-styles, getdesign-md, collect-ui, mobbin]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md), [design-md](../topics/design-md.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md), [design-md](../topics/design-md.md)
 
 # Appinspo
 

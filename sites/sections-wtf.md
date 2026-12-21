@@ -4,7 +4,7 @@ description: Short recordings of individual website sections, filterable by 22 b
 url: https://sections.wtf
 type: gallery
 formats: inspiration gallery
-topics: [inspiration, cta, footers, error-pages]
+topics: [galleries, page-sections]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [supahero, cta-gallery, footer-design, navbar-gallery, 404s, curated-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [cta](../topics/cta.md), [footers](../topics/footers.md), [error-pages](../topics/error-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [page-sections](../topics/page-sections.md)
 
 # Sections.wtf
 

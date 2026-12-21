@@ -4,7 +4,7 @@ description: About 380 dark-by-default websites, hand-picked since 2020; plain p
 url: https://www.darkmodedesign.com
 type: gallery
 formats: inspiration gallery
-topics: [inspiration, typography-and-styles, color]
+topics: [galleries, typography-and-styles, color]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [curated-design, minimal-gallery, seesaw, recent-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [color](../topics/color.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [color](../topics/color.md)
 
 # Dark Mode Design
 

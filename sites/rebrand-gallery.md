@@ -4,7 +4,7 @@ description: Brand identity launches with reveal videos, bento boards and applie
 url: https://www.rebrand.gallery
 type: gallery
 formats: inspiration gallery
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [typeface-fyi, craftwork, seesaw, curated-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Rebrand Gallery
 

@@ -4,7 +4,7 @@ description: A categorized gallery of interactive web sections with live example
 url: https://motionin.design
 type: gallery
 formats: interactive demos · motion prompts and specs
-topics: [motion, inspiration, landing-pages]
+topics: [motion, galleries, landing-pages]
 verdict: very-useful
 agent: [prompts]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [60fps, motion-primitives]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 # Motion (motionin.design)
 

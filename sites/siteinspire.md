@@ -4,7 +4,7 @@ description: A curated website gallery with filters for visual style, site type,
 url: https://www.siteinspire.com
 type: gallery
 formats: curated web design gallery · category filters · website detail pages · creator profiles
-topics: [inspiration, typography-and-styles, agents-and-prompts]
+topics: [galleries, typography-and-styles, agents-and-prompts]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [minimal-gallery, typeface-fyi, curated-design, awwwards, a1-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Siteinspire
 

@@ -4,7 +4,7 @@ description: A searchable showcase of AI-made promotional videos, grouped by vis
 url: https://www.promoaivideos.com/
 type: gallery
 formats: promotional video gallery · style and model indexes · paid video generator
-topics: [motion, inspiration, assets]
+topics: [motion, galleries, assets]
 verdict: useful
 agent: []
 pricing: freemium
@@ -15,7 +15,7 @@ status: broken
 note: The site answers HTTP 503 (flagged dead by the 2026-12-06 URL health report and re-checked the same day; still 503 on 2026-12-15).
 related: [motionwiki, motion-dev, vibeprompts]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # Promo AI Videos
 

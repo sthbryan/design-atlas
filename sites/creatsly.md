@@ -4,7 +4,7 @@ description: Catalogue of 521 website references with colours, typography and do
 url: https://creatsly.com/design
 type: gallery
 formats: website references · style files · DESIGN.md · CSS variables · Tailwind and tokens · MCP
-topics: [inspiration, design-md, agents-and-prompts]
+topics: [galleries, design-md, agents-and-prompts]
 verdict: useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [css-creme, pano, refero-styles, gradientdeck]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [design-md](../topics/design-md.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [design-md](../topics/design-md.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Creatsly
 

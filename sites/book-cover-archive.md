@@ -4,7 +4,7 @@ description: Curated archive of book cover design, browsable by genre and design
 url: https://bookcoverarchive.com
 type: gallery
 formats: cover archive · genres · designers · publishers · RSS feed
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [covering-photography, coverjunkie, design-reviewed, fonts-in-use]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Book Cover Archive
 

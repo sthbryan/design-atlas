@@ -4,7 +4,7 @@ description: Daily publication of logo and identity reviews by UnderConsideratio
 url: https://www.underconsideration.com/brandnew/
 type: gallery
 formats: identity reviews · before and after images · Friday Likes roundups · archive · podcast · newsletter
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [bpando, logobook, the-brand-identity, logo-lounge]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Brand New
 

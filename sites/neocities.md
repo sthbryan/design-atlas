@@ -4,7 +4,7 @@ description: Web hosting community of independent personal sites, with a tag bro
 url: https://neocities.org
 type: gallery
 formats: web hosting community · tag browser · activity feed · site profiles
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: niche
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [indieseek, recent-design, minimal-gallery, call-to-inspiration]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Neocities
 

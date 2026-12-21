@@ -4,7 +4,7 @@ description: A tagged website gallery with nominees, winners and daily selection
 url: https://cssnectar.com/
 type: gallery
 formats: website showcase · nominees · winners · site-of-the-day
-topics: [inspiration, landing-pages]
+topics: [galleries, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [best-website-gallery, made-in-webflow, the-brand-identity]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 # CSS Nectar
 

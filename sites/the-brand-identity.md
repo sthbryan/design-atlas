@@ -4,7 +4,7 @@ description: Editorial case studies of identity systems across typography, packa
 url: https://the-brandidentity.com/
 type: gallery
 formats: brand identity case studies · interviews · type and motion resources
-topics: [inspiration, typography-and-styles, motion]
+topics: [galleries, typography-and-styles, motion]
 verdict: very-useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [logo-lounge, typographic-posters, css-nectar]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md)
 
 # The Brand Identity
 

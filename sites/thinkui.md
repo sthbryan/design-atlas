@@ -4,7 +4,7 @@ description: Hosted MCP server giving coding agents screens, flows, components, 
 url: https://thinkui.xyz
 type: gallery
 formats: UI reference library · MCP server · components and icons
-topics: [agents-and-prompts, ux-patterns, inspiration]
+topics: [agents-and-prompts, ux-patterns, galleries]
 verdict: useful
 agent: [mcp, llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-26
 status: active
 related: [uizze, marked, mobbin]
 ---
-[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [ux-patterns](../topics/ux-patterns.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [agents-and-prompts](../topics/agents-and-prompts.md), [ux-patterns](../topics/ux-patterns.md), [galleries](../topics/galleries.md)
 
 # ThinkUI
 

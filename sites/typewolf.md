@@ -4,7 +4,7 @@ description: Typography reference for the web, pairing real site screenshots wit
 url: https://www.typewolf.com
 type: gallery
 formats: web typography gallery · font recommendations · pairing guides
-topics: [typography-and-styles, inspiration]
+topics: [typography-and-styles, galleries]
 verdict: very-useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [fonts-in-use, typeface-fyi, fontshare, fontsource]
 ---
-[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [galleries](../topics/galleries.md)
 
 # Typewolf
 

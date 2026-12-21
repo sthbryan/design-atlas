@@ -4,7 +4,7 @@ description: Gallery of real brand guidelines sites, portals and press kits with
 url: https://brandcenter.gallery
 type: gallery
 formats: brand guideline examples · brand portal examples · press kit examples · screenshots · notes
-topics: [inspiration, documentation]
+topics: [galleries, documentation]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [fes-brand-library, identity-designed, brandmd, fonts-in-use]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [documentation](../topics/documentation.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [documentation](../topics/documentation.md)
 
 # Brand Center Gallery
 

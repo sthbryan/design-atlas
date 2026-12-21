@@ -4,7 +4,7 @@ description: A small, opinionated gallery of about 216 well-crafted indie iOS ap
 url: https://greatapps.fyi
 type: gallery
 formats: curated app showcase
-topics: [inspiration, ux-patterns]
+topics: [galleries, ux-patterns]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [sections-wtf, appshot-gallery, icon-museum, mobbin]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Great Apps
 

@@ -4,7 +4,7 @@ description: 31 playful and stateful shadcn buttons, from hold-to-confirm and co
 url: https://www.evilbuttons.com
 type: component-library
 formats: component library (shadcn registry)
-topics: [components, cta, motion]
+topics: [components, page-sections, motion]
 verdict: niche
 agent: [llms-txt, registry]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [gradient-buttons, magic-ui, rareui, interior-dev, uiverse]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [cta](../topics/cta.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [page-sections](../topics/page-sections.md), [motion](../topics/motion.md)
 
 # Evil Buttons
 

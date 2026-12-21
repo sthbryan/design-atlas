@@ -4,7 +4,7 @@ description: A Japanese website gallery with separate Japan, world, landing-page
 url: https://webdesignclip.com
 type: gallery
 formats: Japanese website gallery · color and layout filters · category and technology tags · regional collections
-topics: [inspiration, landing-pages, typography-and-styles]
+topics: [galleries, landing-pages, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [siteinspire, a1-gallery, minimal-gallery, awwwards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Web Design Clip
 

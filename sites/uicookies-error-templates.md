@@ -4,7 +4,7 @@ description: 22 self-contained HTML error pages, including 404, 500, offline and
 url: https://uicookies.com/500-error-page-templates
 type: template-library
 formats: standalone HTML templates · live demos · playful and practical variants
-topics: [error-pages]
+topics: [page-sections]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-07
 status: active
 related: [freefrontend-404, 404-gallery, flowbite]
 ---
-[← Atlas](../site/home.md) · Topics: [error-pages](../topics/error-pages.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md)
 
 # uiCookies Error Templates
 

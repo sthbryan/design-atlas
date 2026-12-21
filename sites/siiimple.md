@@ -4,7 +4,7 @@ description: Minimalist gallery running since 2008, with a full-page screenshot 
 url: https://siiimple.com
 type: gallery
 formats: curated gallery · full-page screenshot per entry · written design note · category collections · saved list · llms.txt
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: very-useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-10
 status: active
 related: [minimal-gallery, best-website-gallery, refs-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 
 # Siiimple

@@ -4,7 +4,7 @@ description: 138 design checklists by screen, component and flow, plus an agent 
 url: https://www.checklist.design
 type: pattern-library
 formats: checklists · agent skill · Figma skill and plugin · copy or export to Notion, Linear, Jira and others
-topics: [ux-patterns, cta, footers, error-pages]
+topics: [ux-patterns, page-sections]
 verdict: very-useful
 agent: [skill]
 pricing: free
@@ -16,7 +16,7 @@ reviewed: 2026-10-30
 status: active
 related: [good-ui, cta-gallery, footer-design, 404s]
 ---
-[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [cta](../topics/cta.md), [footers](../topics/footers.md), [error-pages](../topics/error-pages.md)
+[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [page-sections](../topics/page-sections.md)
 
 
 # Checklist Design

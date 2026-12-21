@@ -4,7 +4,7 @@ description: 141 conversion patterns backed by 642 shared A/B tests; the effect 
 url: https://goodui.org
 type: pattern-library
 formats: pattern library · A/B test database
-topics: [cta, ux-patterns, landing-pages]
+topics: [page-sections, ux-patterns, landing-pages]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [cta-gallery, supahero, laws-of-ux, ui-playbook]
 ---
-[← Atlas](../site/home.md) · Topics: [cta](../topics/cta.md), [ux-patterns](../topics/ux-patterns.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [ux-patterns](../topics/ux-patterns.md), [landing-pages](../topics/landing-pages.md)
 
 # Good UI
 

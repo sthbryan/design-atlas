@@ -4,7 +4,7 @@ description: Interactive 3D model gallery with orbitable browser previews, model
 url: https://sketchfab.com/3d-models
 type: gallery
 formats: interactive 3D model viewer · glTF · Viewer API
-topics: [3d-and-shaders, inspiration]
+topics: [3d-and-shaders, galleries]
 verdict: useful
 agent: [api]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [spline, mesh3d, 3dicons]
 ---
-[← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [galleries](../topics/galleries.md)
 
 # Sketchfab
 

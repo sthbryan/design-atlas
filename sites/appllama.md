@@ -4,7 +4,7 @@ description: iOS app screen and flow archive with recorded walkthroughs, screen 
 url: https://appllama.io/
 type: gallery
 formats: iOS screens and flows · video chapters · UI element index · MCP
-topics: [inspiration, ux-patterns, components]
+topics: [galleries, ux-patterns, components]
 verdict: very-useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [before-click, appinspo, appshot-gallery, loader-buttons]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [components](../topics/components.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [components](../topics/components.md)
 
 # Appllama
 

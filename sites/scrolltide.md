@@ -4,7 +4,7 @@ description: Paid library of 145 cinematic scroll-driven templates, each paired 
 url: https://scrolltide.co
 type: template-library
 formats: template library · AI prompts · MCP server
-topics: [motion, agents-and-prompts, inspiration, landing-pages]
+topics: [motion, agents-and-prompts, galleries, landing-pages]
 verdict: useful
 agent: [prompts, mcp]
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [kage, refero-styles, animejs, kinetics]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md), [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md), [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 # Scrolltide
 

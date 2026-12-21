@@ -4,7 +4,7 @@ description: Searchable archive of logos, symbols and trademarks organised by le
 url: https://logobook.com/
 type: gallery
 formats: logo archive · letter and number index · shape, object, nature, animal and business categories · resources page
-topics: [inspiration]
+topics: [galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [brand-new, logo-lounge, brand-center-gallery, bpando]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 # Logobook
 

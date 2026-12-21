@@ -4,7 +4,7 @@ description: An archive of about 1,775 experimental sites since 2012, each with 
 url: https://www.hoverstat.es
 type: gallery
 formats: long-running inspiration archive of experimental websites
-topics: [inspiration, motion, navigation]
+topics: [galleries, motion, navigation]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [wwwtf, browse-cool, minimal-gallery, design-spells]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [navigation](../topics/navigation.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [navigation](../topics/navigation.md)
 
 # Hover States
 

@@ -4,7 +4,7 @@ description: A portfolio gallery filterable by visual style, with individual rec
 url: https://gallereee.com/
 type: gallery
 formats: curated portfolio gallery · style and profession filters · website detail pages · live-site links
-topics: [inspiration, typography-and-styles, landing-pages]
+topics: [galleries, typography-and-styles, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [siteinspire, a1-gallery, one-page-love]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
 
 # Gallereee
 

@@ -4,7 +4,7 @@ description: Explore a large award-winning website gallery with filters and indi
 url: https://www.uicoach.io/inspirations/award-winning
 type: gallery
 formats: award-winning website gallery · project screenshots · colour references
-topics: [inspiration, landing-pages, typography-and-styles]
+topics: [galleries, landing-pages, typography-and-styles]
 verdict: useful
 agent: []
 pricing: freemium
@@ -15,7 +15,7 @@ status: broken
 note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06 and 2026-12-15).
 related: [awwwards, siteinspire, curated-design]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # UI Coach
 

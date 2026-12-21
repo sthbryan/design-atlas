@@ -4,7 +4,7 @@ description: UK archive of British advertising heritage with commercials, print 
 url: https://www.hatads.org.uk/
 type: gallery
 formats: advertising archive · commercials · print ads · brand archaeology · document files
-topics: [inspiration, typography-and-styles, assets]
+topics: [galleries, typography-and-styles, assets]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [design-reviewed, coverjunkie, aiga-design-archives, webdesign-museum]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [assets](../topics/assets.md)
 
 # History of Advertising Trust
 

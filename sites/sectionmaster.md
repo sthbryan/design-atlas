@@ -4,7 +4,7 @@ description: A curated gallery of real website footer sections, with an llms.txt
 url: https://sectionmaster.com/inspiration/footer
 type: gallery
 formats: footer gallery
-topics: [footers, inspiration]
+topics: [page-sections, galleries]
 verdict: useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [footer-design, hyperui, sections-wtf]
 ---
-[← Atlas](../site/home.md) · Topics: [footers](../topics/footers.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 # sectionmaster
 

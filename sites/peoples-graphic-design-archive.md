@@ -4,7 +4,7 @@ description: Crowd-sourced archive of graphic design at least ten years old, fro
 url: https://peoplesgdarchive.org/
 type: gallery
 formats: crowd-sourced design archive · tags and collections · item pages with designer and date
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [typographic-posters, fonts-in-use, cari]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # People's Graphic Design Archive
 

@@ -4,7 +4,7 @@ description: A hand-picked gallery of Open Graph images, filtered by category an
 url: https://www.ogimage.gallery
 type: gallery
 formats: OG image gallery · category filters · index by site
-topics: [assets, inspiration]
+topics: [assets, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-10-29
 status: active
 related: [ogimagecn, savee, godly]
 ---
-[← Atlas](../site/home.md) · Topics: [assets](../topics/assets.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [assets](../topics/assets.md), [galleries](../topics/galleries.md)
 
 # OGimage.gallery
 

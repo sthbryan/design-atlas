@@ -4,7 +4,7 @@ description: Design community gallery and feed with debuts, collections, jobs an
 url: https://on.design
 type: gallery
 formats: design community · gallery feed · designer profiles
-topics: [inspiration, landing-pages]
+topics: [galleries, landing-pages]
 verdict: niche
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-26
 status: active
 related: [goodest, bestdesignsonx, awwwards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 # on.design
 

@@ -4,7 +4,7 @@ description: Ravensbourne archive of BBC motion graphics from the 1940s to early
 url: https://www.ravensbourne.ac.uk/bbc-motion-graphics-archive/introduction
 type: gallery
 formats: motion graphics archive · opening titles · idents · stings · promos · search by designer, genre and decade
-topics: [motion, inspiration]
+topics: [motion, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [refs-video, art-of-the-title, huds-and-guis, eyecannndy]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md)
 
 # BBC Motion Graphics Archive
 

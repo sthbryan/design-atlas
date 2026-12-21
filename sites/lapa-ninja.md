@@ -4,7 +4,7 @@ description: Landing page gallery running since 2015, with about 7,500 curated s
 url: https://www.lapa.ninja
 type: gallery
 formats: inspiration gallery (screenshots, video, OG images) · freebies · book and course lists · agent skills list
-topics: [landing-pages, inspiration, assets, footers]
+topics: [landing-pages, galleries, assets, page-sections]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [land-book, landingfolio, landing-love, landdding]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [assets](../topics/assets.md), [footers](../topics/footers.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [galleries](../topics/galleries.md), [assets](../topics/assets.md), [page-sections](../topics/page-sections.md)
 
 # Lapa Ninja
 

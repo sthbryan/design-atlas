@@ -4,7 +4,7 @@ description: SaaS marketing pages, product screens, flows and emails tagged by p
 url: https://www.saasframe.io
 type: gallery
 formats: inspiration gallery (screenshots, flows) · Figma file downloads
-topics: [landing-pages, ux-patterns, error-pages, inspiration]
+topics: [landing-pages, ux-patterns, page-sections, galleries]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [saaspo, mobbin, best-saas-web-designs, land-book, sections-wtf]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md), [error-pages](../topics/error-pages.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md), [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 # SaaSFrame
 

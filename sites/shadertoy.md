@@ -4,7 +4,7 @@ description: Community gallery of live GLSL scenes with an in-browser shader edi
 url: https://www.shadertoy.com/
 type: gallery
 formats: GLSL fragment shaders · interactive WebGL canvas · API
-topics: [3d-and-shaders, inspiration]
+topics: [3d-and-shaders, galleries]
 verdict: useful
 agent: [api]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [grainient, metalforge, mesh3d]
 ---
-[← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [galleries](../topics/galleries.md)
 
 # Shadertoy
 

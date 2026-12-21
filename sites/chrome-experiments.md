@@ -4,7 +4,7 @@ description: Google's archive of creative browser experiments, with WebGL, sound
 url: https://experiments.withgoogle.com
 type: gallery
 formats: Chrome Experiments collection · WebGL tag · third-party live demos
-topics: [inspiration, 3d-and-shaders, motion]
+topics: [galleries, 3d-and-shaders, motion]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [threejs, book-of-shaders]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [3d-and-shaders](../topics/3d-and-shaders.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [3d-and-shaders](../topics/3d-and-shaders.md), [motion](../topics/motion.md)
 
 # Chrome Experiments
 

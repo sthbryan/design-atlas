@@ -4,7 +4,7 @@ description: 150+ animated React and Tailwind components and effects that instal
 url: https://magicui.design
 type: component-library
 formats: animated component library
-topics: [components, motion, cta]
+topics: [components, motion, page-sections]
 verdict: very-useful
 agent: [registry]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [aceternity-ui, motion-primitives, shadcn-ui, 21st-dev, cta-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md), [cta](../topics/cta.md)
+[← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md), [page-sections](../topics/page-sections.md)
 
 # Magic UI
 

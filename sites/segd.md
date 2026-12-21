@@ -4,7 +4,7 @@ description: Project gallery from the Society for Experiential Graphic Design, c
 url: https://segd.org/projects/
 type: gallery
 formats: wayfinding projects · signage · exhibition graphics · placemaking · case studies
-topics: [inspiration, navigation, documentation]
+topics: [galleries, navigation, documentation]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [design-reviewed, brand-center-gallery, identity-designed, aiga-design-archives]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [navigation](../topics/navigation.md), [documentation](../topics/documentation.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [navigation](../topics/navigation.md), [documentation](../topics/documentation.md)
 
 # SEGD
 

@@ -4,7 +4,7 @@ description: Calls-to-action pulled from real sites and classified by business f
 url: https://cta.gallery
 type: gallery
 formats: inspiration gallery
-topics: [cta, inspiration]
+topics: [page-sections, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-11
 status: active
 related: [navbar-gallery, footer-design, gradient-buttons]
 ---
-[← Atlas](../site/home.md) · Topics: [cta](../topics/cta.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 # CTA Gallery
 

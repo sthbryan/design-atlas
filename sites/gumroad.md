@@ -4,7 +4,7 @@ description: "Creator commerce with a pricing page that turns the fee model into
 url: https://gumroad.com
 type: website
 formats: product · creator commerce · fee-based pricing
-topics: [cta, ux-patterns]
+topics: [page-sections, ux-patterns]
 verdict: useful
 agent: []
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-11-26
 status: active
 related: [ghost, plausible]
 ---
-[← Atlas](../site/home.md) · Topics: [cta](../topics/cta.md), [ux-patterns](../topics/ux-patterns.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [ux-patterns](../topics/ux-patterns.md)
 
 # Gumroad
 

@@ -4,7 +4,7 @@ description: Browse a large gallery of dark-themed websites with category filter
 url: https://www.dark.design
 type: gallery
 formats: dark website gallery · category filters · free templates
-topics: [inspiration]
+topics: [galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [dark-mode-design, curated-design, a1-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 # Dark Design
 

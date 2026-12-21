@@ -4,7 +4,7 @@ description: A Japanese web design archive with filters for type, category, colo
 url: https://81-web.com
 type: gallery
 formats: Japanese website gallery · desktop and mobile previews · cover and masonry layouts · multi-axis filters
-topics: [inspiration, typography-and-styles, landing-pages]
+topics: [galleries, typography-and-styles, landing-pages]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [siteinspire, a1-gallery, minimal-gallery, awwwards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [landing-pages](../topics/landing-pages.md)
 
 # 81-web
 

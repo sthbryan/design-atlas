@@ -4,7 +4,7 @@ description: About 450 curated motion-graphics videos (brand films, explainers, 
 url: https://motionimo.xyz
 type: gallery
 formats: inspiration gallery (motion design video) · resource directory
-topics: [motion, inspiration]
+topics: [motion, galleries]
 verdict: niche
 agent: [llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [openmotion, 60fps, design-spells, what-ships]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md)
 
 # Motionimo
 

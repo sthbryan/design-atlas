@@ -4,7 +4,7 @@ description: A portfolio lab of browser experiments with deep-linked 3D, interac
 url: https://nextwell.top
 type: gallery
 formats: personal experiment gallery · CSS, Canvas, Three.js and WebGL demos
-topics: [inspiration, motion, 3d-and-shaders]
+topics: [galleries, motion, 3d-and-shaders]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [60fps, threejs, shaderfrog, awwwards]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md)
 
 # NextWell Lab
 

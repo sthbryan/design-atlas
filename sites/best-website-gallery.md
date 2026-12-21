@@ -4,7 +4,7 @@ description: One curator's 2,640 noteworthy sites since 2008, tagged by colour, 
 url: https://bestwebsite.gallery
 type: gallery
 formats: curated website gallery · design-engineering link log · RSS
-topics: [inspiration, landing-pages]
+topics: [galleries, landing-pages]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [minimal-gallery, details, recent-design, awwwards, siteinspire]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 # Best Website Gallery
 

@@ -4,7 +4,7 @@ description: Marketplace of 216 Webflow templates at $39 to $169 each, sold thro
 url: https://www.wedoflow.com
 type: template-library
 formats: Webflow template marketplace · 216 templates at review · all-access pass · per-template purchase
-topics: [inspiration, landing-pages]
+topics: [galleries, landing-pages]
 verdict: useful
 agent: []
 pricing: paid
@@ -14,7 +14,7 @@ reviewed: 2026-11-02
 status: active
 related: [wonderlist, made-in-webflow, best-website-templates]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
 
 # Wedoflow

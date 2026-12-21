@@ -4,7 +4,7 @@ description: Focused 404 design roundup spanning playful, minimal and interactiv
 url: https://design4users.com/web-design-inspiration-404-page-designs
 type: gallery
 formats: 404 roundup · inspiration issue
-topics: [error-pages, inspiration]
+topics: [page-sections, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-06
 status: active
 related: [404s, http-cats, colorlib, internetdevels]
 ---
-[← Atlas](../site/home.md) · Topics: [error-pages](../topics/error-pages.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 # Design4Users
 

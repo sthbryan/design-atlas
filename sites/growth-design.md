@@ -4,7 +4,7 @@ description: "66 free comic-format UX case studies and a psychology principles l
 url: https://growth.design
 type: gallery
 formats: case studies · comics · psychology principles · newsletter · paid courses
-topics: [ux-patterns, inspiration]
+topics: [ux-patterns, galleries]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [the-uxologist, nielsen-norman-group, ux-knowledge-base]
 ---
-[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [galleries](../topics/galleries.md)
 
 # Growth.Design
 

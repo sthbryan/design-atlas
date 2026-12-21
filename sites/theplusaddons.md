@@ -4,7 +4,7 @@ description: 20 404 examples grouped by approach with the copyable idea from eac
 url: https://theplusaddons.com/blog/404-page-examples
 type: gallery
 formats: 404 roundup · Elementor build guide
-topics: [error-pages, inspiration]
+topics: [page-sections, galleries]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-06
 status: active
 related: [404s, colorlib, design4users, internetdevels]
 ---
-[← Atlas](../site/home.md) · Topics: [error-pages](../topics/error-pages.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
 # The Plus Addons
 

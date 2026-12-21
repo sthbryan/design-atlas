@@ -11,7 +11,7 @@ const md = await createMarkdownRenderer(REPO, { config: atlasMarkdown });
 
 test('large hubs paginate while small hubs retain their complete source list', () => {
   const sites = loadSites();
-  for (const topic of ['inspiration', 'error-pages']) {
+  for (const topic of ['inspiration', 'email']) {
     const path = join(REPO, 'topics', `${topic}.md`);
     const html = md.render(readFileSync(path, 'utf8'), { path });
     const count = sites.filter((site) => site.topics?.includes(topic)).length;

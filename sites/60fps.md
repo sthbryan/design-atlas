@@ -4,7 +4,7 @@ description: "2,000+ real iOS interaction recordings with storyboards, a glossar
 url: https://60fps.design
 type: gallery
 formats: inspiration gallery (motion)
-topics: [inspiration, motion, agents-and-prompts]
+topics: [galleries, motion, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, llms-txt]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [design-spells, kinetics, openmotion, dialkit, motion-primitives]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # 60fps
 

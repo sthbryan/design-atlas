@@ -4,7 +4,7 @@ description: Search film and advertising frames by text or image, then open indi
 url: https://frameset.app/
 type: gallery
 formats: searchable film and advertising frame library · text and image search · saved projects
-topics: [motion, inspiration]
+topics: [motion, galleries]
 verdict: useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [eyecannndy, motionimo, landing-love]
 ---
-[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md)
 
 # Frameset
 

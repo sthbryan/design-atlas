@@ -4,7 +4,7 @@ description: Tokyo Type Directors Club award archive from 1990 to today, with wi
 url: https://tokyotypedirectorsclub.org/en/
 type: gallery
 formats: award archive 1990 to 2026 · prize winners and nominees · exhibition news · annual awards entry
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [gurafiku, typographic-posters, letterform-archive, thaipography-archive]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Tokyo TDC
 

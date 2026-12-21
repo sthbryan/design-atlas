@@ -4,7 +4,7 @@ description: Independent graphic design archive of 11,000+ artefacts, filterable
 url: https://designreviewed.com/archive/
 type: gallery
 formats: design archive · scans · format and designer filters · articles · membership
-topics: [inspiration, typography-and-styles, documentation]
+topics: [galleries, typography-and-styles, documentation]
 verdict: very-useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [aiga-design-archives, archives-design, letterform-archive, segd]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [documentation](../topics/documentation.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md), [documentation](../topics/documentation.md)
 
 # Design Reviewed
 

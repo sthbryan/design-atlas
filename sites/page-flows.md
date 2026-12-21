@@ -4,7 +4,7 @@ description: Recorded web and app journeys with annotated steps, screen referenc
 url: https://pageflows.com/
 type: gallery
 formats: mobile and web flows · screen recordings · annotations
-topics: [ux-patterns, inspiration]
+topics: [ux-patterns, galleries]
 verdict: very-useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-27
 status: active
 related: [appllama, before-click, useronboard]
 ---
-[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [galleries](../topics/galleries.md)
 
 # Page Flows
 

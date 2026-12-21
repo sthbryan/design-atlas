@@ -4,7 +4,7 @@ description: Editorial archive of fictional interfaces from film, TV, games and 
 url: https://www.hudsandguis.com
 type: gallery
 formats: fictional UI articles · interviews · podcast · tags · sitemap
-topics: [inspiration, ai-interfaces, motion]
+topics: [galleries, ai-interfaces, motion]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [game-ui-database, art-of-the-title, refs-video, eyecannndy]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ai-interfaces](../topics/ai-interfaces.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ai-interfaces](../topics/ai-interfaces.md), [motion](../topics/motion.md)
 
 # HUDS+GUIS
 

@@ -4,7 +4,7 @@ description: Web design index that shows one site at a time and reshuffles on de
 url: https://collected.li
 type: gallery
 formats: curated index · one entry per view · shuffle control · credited studio per entry
-topics: [inspiration]
+topics: [galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-10
 status: active
 related: [best-website-gallery, minimal-gallery, refs-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
 
 # Collected

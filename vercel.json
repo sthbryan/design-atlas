@@ -1,5 +1,22 @@
 {
   "cleanUrls": true,
   "buildCommand": "bun run site:build",
-  "outputDirectory": "site/.vitepress/dist"
+  "outputDirectory": "site/.vitepress/dist",
+  "redirects": [
+    {
+      "source": "/topics/footers",
+      "destination": "/topics/page-sections",
+      "permanent": true
+    },
+    {
+      "source": "/topics/cta",
+      "destination": "/topics/page-sections",
+      "permanent": true
+    },
+    {
+      "source": "/topics/error-pages",
+      "destination": "/topics/page-sections",
+      "permanent": true
+    }
+  ]
 }

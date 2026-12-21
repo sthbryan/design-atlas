@@ -4,7 +4,7 @@ description: Categorised repository of DESIGN.md files for well-known brands, ea
 url: https://github.com/VoltAgent/awesome-design-md
 type: directory
 formats: DESIGN.md examples · HTML previews · dark previews · copy-ready files
-topics: [design-md, inspiration]
+topics: [design-md, galleries]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-07
 status: active
 related: [google-design-md, designmd, refero-styles]
 ---
-[← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [galleries](../topics/galleries.md)
 
 # Awesome DESIGN.md
 

@@ -4,7 +4,7 @@ description: An international archive of print posters with filters for composit
 url: https://www.typographicposters.com/
 type: gallery
 formats: poster archive · typographic and graphic design · print-process references
-topics: [typography-and-styles, inspiration]
+topics: [typography-and-styles, galleries]
 verdict: very-useful
 agent: []
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-26
 status: active
 related: [designspiration, logo-lounge, the-brand-identity]
 ---
-[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [galleries](../topics/galleries.md)
 
 # typo/graphic posters
 

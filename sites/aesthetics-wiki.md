@@ -4,7 +4,7 @@ description: Community wiki listing hundreds of named aesthetics across internet
 url: https://aesthetics.fandom.com/wiki/List_of_Aesthetics
 type: directory
 formats: aesthetic index · categories by type and decade · visual index · image finder · community wiki
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [internet-aesthetics, indexstyle, vocab-design, are-na]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 # Aesthetics Wiki
 

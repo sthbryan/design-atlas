@@ -4,7 +4,7 @@ description: Landing page and section galleries with an MCP that returns screens
 url: https://www.landingfolio.com
 type: gallery
 formats: inspiration gallery · section examples · component library (Tailwind, Webflow, Figma) · MCP server
-topics: [landing-pages, inspiration, components, agents-and-prompts]
+topics: [landing-pages, galleries, components, agents-and-prompts]
 verdict: very-useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [land-book, lapa-ninja, saaspo, shadcnblocks, mobbin]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [galleries](../topics/galleries.md), [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # Landingfolio
 

@@ -4,7 +4,7 @@ description: 2,156 landing pages recorded as full-page scrolling videos, with GS
 url: https://www.landing.love
 type: gallery
 formats: inspiration gallery (video)
-topics: [landing-pages, motion, inspiration]
+topics: [landing-pages, motion, galleries]
 verdict: useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [details, supahero, minimal-gallery, scrolltide, recent-design]
 ---
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [motion](../topics/motion.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [motion](../topics/motion.md), [galleries](../topics/galleries.md)
 
 # Landing Love
 

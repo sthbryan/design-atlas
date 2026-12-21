@@ -4,7 +4,7 @@ description: 337 hand-picked recordings of micro-interactions and easter eggs; l
 url: https://designspells.com
 type: gallery
 formats: inspiration gallery
-topics: [inspiration, motion]
+topics: [galleries, motion]
 verdict: useful
 agent: [llms-txt]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [60fps, kinetics, microkit, 404s, minimal-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [motion](../topics/motion.md)
 
 # Design Spells
 

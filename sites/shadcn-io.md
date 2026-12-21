@@ -4,7 +4,7 @@ description: 100 CTA blocks for React, Vue, Svelte and Solid with semantic token
 url: https://www.shadcn.io/cta-block
 type: component-library
 formats: CTA blocks · shadcn registry · MCP server
-topics: [cta, components, landing-pages]
+topics: [page-sections, components, landing-pages]
 verdict: useful
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-06
 status: active
 related: [shadcn-ui, cta-gallery, hyperui, aceternity-ui]
 ---
-[← Atlas](../site/home.md) · Topics: [cta](../topics/cta.md), [components](../topics/components.md), [landing-pages](../topics/landing-pages.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [components](../topics/components.md), [landing-pages](../topics/landing-pages.md)
 
 # shadcn.io
 

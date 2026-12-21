@@ -4,7 +4,7 @@ description: Library of 1,350 measured web pages, captured on desktop and mobile
 url: https://uitaste.dev
 type: gallery
 formats: measured page references · desktop and mobile captures · design tokens · agent skill
-topics: [inspiration, design-tokens, agents-and-prompts]
+topics: [galleries, design-tokens, agents-and-prompts]
 verdict: useful
 agent: [skill]
 pricing: not-stated
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [css-creme, pano, refero-styles, gradientdeck]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [design-tokens](../topics/design-tokens.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [design-tokens](../topics/design-tokens.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # ui taste (uitaste.dev)
 

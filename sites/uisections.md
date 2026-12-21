@@ -4,7 +4,7 @@ description: A gallery of 2,111 real website sections from 305 companies, includ
 url: https://uisections.com
 type: gallery
 formats: website section gallery · style and type filters · company pages · pattern statistics
-topics: [footers, inspiration, components]
+topics: [page-sections, galleries, components]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-29
 status: active
 related: [lapa-ninja, unsection, sectionmaster, one-page-love]
 ---
-[← Atlas](../site/home.md) · Topics: [footers](../topics/footers.md), [inspiration](../topics/inspiration.md), [components](../topics/components.md)
+[← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md), [components](../topics/components.md)
 
 # UI Sections
 

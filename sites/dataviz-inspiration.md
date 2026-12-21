@@ -4,7 +4,7 @@ description: A Pinterest-style gallery of hundreds of chart examples sorted by t
 url: https://dataviz-inspiration.com
 type: gallery
 formats: chart gallery
-topics: [data-viz, inspiration]
+topics: [data-viz, galleries]
 verdict: useful
 agent: [llms-txt]
 pricing: not-stated
@@ -14,7 +14,7 @@ reviewed: 2026-11-28
 status: active
 related: [dataviz-project, python-graph-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [inspiration](../topics/inspiration.md)
+[← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [galleries](../topics/galleries.md)
 
 # DataViz Inspiration
 

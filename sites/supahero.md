@@ -4,7 +4,7 @@ description: About 570 real website hero sections on one page, searchable by nam
 url: https://supahero.io
 type: gallery
 formats: inspiration gallery
-topics: [inspiration, landing-pages, cta]
+topics: [galleries, landing-pages, page-sections]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [cta-gallery, navbar-gallery, footer-design, vibeui, minimal-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [cta](../topics/cta.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md), [page-sections](../topics/page-sections.md)
 
 # Supahero
 

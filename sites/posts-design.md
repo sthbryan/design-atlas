@@ -4,7 +4,7 @@ description: Real company social posts, headers and OG images by post purpose, w
 url: https://posts.design
 type: gallery
 formats: inspiration gallery · API
-topics: [inspiration, assets, agents-and-prompts]
+topics: [galleries, assets, agents-and-prompts]
 verdict: useful
 agent: [llms-txt, api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [recent-design, inspora, appshot-gallery, collect-ui]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # posts.design
 

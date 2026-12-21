@@ -4,7 +4,7 @@ description: Archive of screenshots and videos of sites, apps, software and Flas
 url: https://www.webdesignmuseum.org
 type: gallery
 formats: archive · screenshot and video exhibits · dated exhibitions · platform and category indexes · RSS · quizzes
-topics: [inspiration, typography-and-styles]
+topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-11-10
 status: active
 related: [404-gallery, rebrand-gallery, best-website-gallery]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
 
 # Web Design Museum

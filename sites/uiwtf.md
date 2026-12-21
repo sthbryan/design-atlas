@@ -4,7 +4,7 @@ description: Rauno Freiberg's seven classic experiments (command menu, copy sour
 url: https://uiw.tf
 type: gallery
 formats: experimental interaction-pattern showcase, demo-only
-topics: [inspiration, ux-patterns, navigation]
+topics: [galleries, ux-patterns, navigation]
 verdict: niche
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-09-25
 status: active
 related: [ui-playbook, devouring-details, design-spells, uilabs]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [ux-patterns](../topics/ux-patterns.md), [navigation](../topics/navigation.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [navigation](../topics/navigation.md)
 
 # UIWTF
 

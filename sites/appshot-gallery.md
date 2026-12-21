@@ -4,7 +4,7 @@ description: 828 real App Store listing screenshot sets and icons, filterable by
 url: https://appshot.gallery
 type: gallery
 formats: inspiration gallery · assets · MCP server
-topics: [inspiration, assets]
+topics: [galleries, assets]
 verdict: niche
 agent: [mcp]
 pricing: freemium
@@ -14,7 +14,7 @@ reviewed: 2026-12-15
 status: active
 related: [minimal-gallery, designeer, 3dicons]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
 # AppShot Gallery
 
