@@ -1,7 +1,7 @@
 ---
 name: design-atlas-voice
 description: Writes and edits copy that sounds like a person who knows the product, in plain words, for marketing pages, emails, launches and interface text (buttons, errors, empty states, notifications). Scores how much existing copy reads like unedited AI text, from 0 to 100, and checks that a rewrite keeps every fact. Use when the user asks to write, rewrite, humanise or "unslop" copy, wants text that does not sound like AI, or asks how generic their copy reads. Visual slop goes to design-atlas-slop.
-license: MIT
+license: GPL-3.0-only
 compatibility: Node.js 22 or newer for the scripts. The optional jury needs a host that can start fresh-context agents or sessions.
 metadata:
   version: "3.7.0"
