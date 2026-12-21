@@ -56,6 +56,8 @@ const FIXTURE = `<!doctype html>
 <p id="tiny" style="font-size: 10px">Tiny text here</p>
 <p id="faint" style="color: #bbbbbb">Low contrast grey text</p>
 <button id="small" style="width: 16px; height: 16px; padding: 0; border: 0">x</button>
+<p id="leak">Total: NaN items</p>
+<p id="described" aria-describedby="nowhere">Described</p>
 <img id="broken" src="missing-image.png" alt="missing">
 <button id="fake" onclick="document.getElementById('msg').textContent = 'Saved!'">Save</button><span id="msg"></span>
 <script>console.error('planted console error')</script>
@@ -86,6 +88,9 @@ test('--probe and --click-log find planted problems in a local page', { timeout:
   assert.ok(probe.small_targets.samples.some((item) => item.selector === '#small' && item.width === 16 && item.height === 16), JSON.stringify(probe.small_targets));
   assert.ok(probe.small_targets.under_44 >= probe.small_targets.count);
   assert.ok(probe.broken_images.some((item) => item.selector === '#broken'), JSON.stringify(probe.broken_images));
+  assert.ok(probe.placeholder_leaks.samples.some((item) => item.selector === '#leak' && item.match === 'NaN'), JSON.stringify(probe.placeholder_leaks));
+  assert.ok(probe.broken_references.some((item) => item.selector === '#described' && item.missing_id === 'nowhere'), JSON.stringify(probe.broken_references));
+  assert.equal(probe.input_zoom.count, 0);
   assert.ok(probe.console_errors.some((line) => line.includes('planted console error')), JSON.stringify(probe.console_errors));
   const small = clicks.find((item) => item.selector === '#small');
   assert.equal(small?.dead, true, JSON.stringify(clicks));
