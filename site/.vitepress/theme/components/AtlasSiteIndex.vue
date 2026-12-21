@@ -19,7 +19,7 @@ const pageSize = 50;
 const visibleLimit = ref(pageSize);
 const terms = computed(() => query.value.toLowerCase().split(/\s+/).filter(Boolean));
 const scoped = computed(() => props.topic ? catalog.filter((site) => site.topics.includes(props.topic)) : catalog);
-const cap = (v) => v.charAt(0).toUpperCase() + v.slice(1);
+const cap = (v) => (v.charAt(0).toUpperCase() + v.slice(1)).replace(/\b(Js|Css|Ui|Ai|Api|Mcp|Svg|Ux)\b/g, (m) => m.toUpperCase());
 const FACETS = [
   { key: 'topic', label: 'Topic', values: (site) => site.topics, name: (v) => cap(words(v)), all: true },
   { key: 'type', label: 'Type', values: (site) => [site.type], name: (v) => cap(words(v)) },
