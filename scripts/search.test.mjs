@@ -364,6 +364,64 @@ test('--explain shows base score, terms, synonyms, auto filters and boosts', () 
     JSON.stringify(typo.out.sites[0].explain.terms));
 });
 
+test('--explain shows style gallery, style topic and status boosts', () => {
+  const assertScore = (row) => {
+    const { base, boosts } = row.explain;
+    const factor = Object.values(boosts).reduce((a, b) => a * b, 1);
+    assert.ok(Math.abs(base * factor - row.score) < 0.05, `${row.slug}: ${base} * ${factor} != ${row.score}`);
+  };
+
+  const style = run('--search', 'brutalist website design', '--explain', '--limit', '50');
+  assert.equal(style.code, 0);
+  let galleries = 0;
+  let topicOnly = 0;
+  for (const row of style.out.sites) {
+    const { boosts } = row.explain;
+    const hasTopic = row.topics.includes('typography-and-styles');
+    const isStyleGallery = row.type === 'gallery' && hasTopic;
+    assert.equal(boosts.style_gallery, isStyleGallery ? 1.6 : undefined, row.slug);
+    assert.equal(boosts.style_topic, hasTopic ? 1.6 : undefined, row.slug);
+    if (boosts.style_gallery) galleries += 1;
+    if (boosts.style_topic && !boosts.style_gallery) topicOnly += 1;
+    assertScore(row);
+  }
+  assert.ok(galleries >= 2, `expected at least 2 style galleries, got ${galleries}`);
+  assert.ok(topicOnly >= 1, `expected at least 1 style-topic site that is not a gallery, got ${topicOnly}`);
+  const brokenStyle = style.out.sites.find((row) => row.status === 'broken');
+  assert.ok(brokenStyle, 'expected a broken style site in the results');
+  assert.equal(brokenStyle.explain.boosts.status, 0.7, brokenStyle.slug);
+  assert.equal(brokenStyle.explain.boosts.style_topic, 1.6, brokenStyle.slug);
+  assertScore(brokenStyle);
+
+  const stale = run('--search', 'icons', '--status', 'stale', '--explain', '--limit', '5');
+  assert.equal(stale.code, 0);
+  assert.ok(stale.out.sites.length > 0);
+  for (const row of stale.out.sites) {
+    assert.equal(row.status, 'stale');
+    assert.equal(row.explain.boosts.status, 0.85, row.slug);
+    assertScore(row);
+  }
+
+  const broken = run('--search', 'icons', '--status', 'broken', '--explain', '--limit', '5');
+  assert.equal(broken.code, 0);
+  assert.ok(broken.out.sites.length > 0);
+  for (const row of broken.out.sites) {
+    assert.equal(row.status, 'broken');
+    assert.equal(row.explain.boosts.status, 0.7, row.slug);
+    assertScore(row);
+  }
+
+  const active = run('--search', 'icons', '--status', 'active', '--explain', '--limit', '5');
+  assert.equal(active.code, 0);
+  for (const row of active.out.sites) {
+    assert.equal(row.status, 'active');
+    assert.equal(row.explain.boosts.status, undefined, row.slug);
+    assert.equal(row.explain.boosts.style_gallery, undefined, row.slug);
+    assert.equal(row.explain.boosts.style_topic, undefined, row.slug);
+    assertScore(row);
+  }
+});
+
 test('--explain without --search is a usage error', () => {
   for (const args of [['--explain'], ['--topic', 'galleries', '--explain']]) {
     const res = spawnSync(process.execPath, [QUERY, '--atlas', ROOT, '--offline', ...args], { encoding: 'utf8' });
