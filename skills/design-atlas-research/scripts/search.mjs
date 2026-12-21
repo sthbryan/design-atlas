@@ -275,7 +275,7 @@ export function planQuery(query, corpus, { synonyms, filters, visualStyles = new
     if (group.size) groups.push(group);
   }
   const expanded = [...new Set(groups.flatMap((g) => [...g.keys()]).filter((t) => !terms.has(t)))];
-  return { terms, expanded, groups, corrected, unmatched, hints: [...hints], dropped, visualStyle: hasVisualStyle, typeIntents: typeIntentFor(queryWords) };
+  return { terms, expanded, groups, corrected, unmatched, hints: [...hints], dropped, visualStyle: hasVisualStyle, typeIntents: typeIntentFor(queryWords), mcpIntent: queryWords.includes('mcp') };
 }
 
 export function rank(sites, plan, corpus) {
@@ -312,7 +312,8 @@ export function rank(sites, plan, corpus) {
         ? (isStyleGallery ? 1.6 : 1) * (site.topics?.includes('typography-and-styles') ? 1.6 : 1)
         : 1;
       const typeFactor = plan.typeIntents?.has(site.type) ? 1.6 : 1;
-      out.push({ site, score: score * (STATUS_FACTOR[site.status] ?? 1) * styleFactor * typeFactor, match });
+      const mcpFactor = plan.mcpIntent && site.agent?.includes('mcp') ? 1.6 : 1;
+      out.push({ site, score: score * (STATUS_FACTOR[site.status] ?? 1) * styleFactor * typeFactor * mcpFactor, match });
     }
   }
   const best = Math.max(0, ...out.map((r) => r.score));

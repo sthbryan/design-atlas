@@ -271,6 +271,19 @@ test('frequent Spanish queries expand to atlas terms and are never corrected', (
   }
 });
 
+test('an MCP query boosts sites with an MCP channel and still suggests the filter', () => {
+  const { code, out } = run('--search', 'design system mcp');
+  assert.equal(code, 0);
+  assert.ok(out.search.suggest?.includes('--agent mcp'), JSON.stringify(out.search.suggest));
+  const top = out.sites.slice(0, 3);
+  assert.ok(top.every((s) => (s.agent ?? []).includes('mcp')),
+    top.map((s) => `${s.slug}[${(s.agent ?? []).join(',')}]`).join(', '));
+  const filtered = run('--search', 'design system mcp', '--agent', 'mcp', '--limit', '50');
+  assert.equal(filtered.code, 0);
+  assert.equal(filtered.out.search.suggest, undefined);
+  for (const row of filtered.out.sites) assert.ok(row.agent.includes('mcp'), row.slug);
+});
+
 test('the default limit still applies', () => {
   const { out, stderr } = run('--search', 'components');
   assert.equal(out.shown, 12);
