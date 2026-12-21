@@ -44,6 +44,15 @@ Five candidate signals, tested on eleven designed sites captured again (this sit
 
 No designed score changed. The two kept signals add points only to builder pages. The rejected facts stay in the capture for the jury to read.
 
+Confidence (new field: low, medium or high from how many signals fire and across how many categories) separated the sets better than the score: high on six of fourteen builder pages and on one of eleven designed sites (Raycast, 53). Two builder pages scored low (6 and 12): the scan misses builder pages that avoid the listed tells.
+
+Pages used, so the run can be repeated:
+
+- Designed: stripe.com, linear.app, vercel.com, apple.com, figma.com, notion.com, raycast.com, arc.net, are.na, github.com, basecamp.com.
+- Builder: second-day.lovable.app, nd-apps.lovable.app, wwwe.lovable.app, thekoda.lovable.app, nove.bolt.host, missionivy.bolt.host, mod-hub-website-npmb.bolt.host, outilsia.netlify.app, v0-void-studio-website.vercel.app, v0-admission-test-platform-ct.vercel.app, v0-comparison.vercel.app, trip-smart-swift.base44.app, mypage.base44.app, again-daily-checklist.replit.app.
+
+Pages change; when one no longer carries its builder marker, replace it with another that does and note the swap.
+
 ## What the runs changed
 
 - Current builder output avoids the old tells (Inter, violet gradients) and lands on a newer default: a display serif over a grotesk with mono labels, cream with a rust accent, numbered steps and three price tiers. Signals `editorial-default-pairing`, `warm-editorial-palette` and `stock-sections` cover it.

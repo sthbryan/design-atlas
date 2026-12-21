@@ -60,7 +60,18 @@ It prints the combined result as JSON. Done when every juror's `verdict-<n>.json
 3. **What to keep**, from the jurors' keep lists. Fixing slop must not remove the parts that already show taste.
 4. **Three fixes, most impact first.** Each names the element, the change and the signal it removes. Prefer changes of decision (a typeface from the subject, a hero that shows the product, one primary action) over surface polish.
 
-Mark anything not run as `Not verified`. Present the score as describing one page at one date, never the company.
+Mark anything not run as `Not verified`. Present the score as describing one page at one date, never the company. Report the scan's `confidence` next to the score: with `low`, say the tells could be chance or a deliberate choice.
+
+## False positives
+
+Every signal can fire on a page someone designed with care. The scan measures how generic a page looks, never who or what made it: don't tell the user a page was built with AI. In calibration, Raycast scored 53 with high confidence and Linear 43, while two builder pages scored 6 and 12.
+
+- **Common on good sites too.** Inter or system fonts, a centred hero with two buttons, rounded cards, an arrow on every link and a headline that changes colour halfway all appear on designed sites. The arrow and two-colour headline are recorded for the jury but not scored for that reason.
+- **Deliberate choices.** A colourful brand, an editorial site with section labels, a docs page that follows convention: when the purpose explains a hit, say so and leave it out of the fixes.
+- **What the scan cannot see.** Stock photos chosen with care, real copy that happens to use a listed word, a layout that is standard because users expect it.
+- **What it misses.** A page can score low and still look generic: the tells it has may not be on the list yet. That is what the jury is for.
+
+Confirm each signal on the screenshot before reporting it. If the user disputes one, accept their reason, drop it from the fixes and note it.
 
 ## 5. Fix, then measure again
 

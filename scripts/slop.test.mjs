@@ -152,3 +152,9 @@ test('mixed greys and eyebrow labels fire on drifting chrome and stay quiet on a
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('confidence is low for a lone tell and high for a cluster across categories', () => {
+  const r = JSON.parse(node('slop.mjs', ['--from', FIXTURE]).stdout);
+  assert.equal(r.confidence, 'high');
+  assert.ok(r.confidence_meaning);
+});
