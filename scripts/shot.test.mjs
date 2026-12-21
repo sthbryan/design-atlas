@@ -56,6 +56,10 @@ const FIXTURE = `<!doctype html>
 <p id="tiny" style="font-size: 10px">Tiny text here</p>
 <p id="faint" style="color: #bbbbbb">Low contrast grey text</p>
 <button id="small" style="width: 16px; height: 16px; padding: 0; border: 0">x</button>
+<p id="leak">Total: NaN items</p>
+<p id="described" aria-describedby="nowhere">Described</p>
+<button id="closed" aria-expanded="false" aria-controls="unmounted">Menu</button>
+<input id="smallfield" style="font-size: 14px" aria-label="Small field"><input id="go" type="submit" value="Go" style="font-size: 12px">
 <img id="broken" src="missing-image.png" alt="missing">
 <button id="fake" onclick="document.getElementById('msg').textContent = 'Saved!'">Save</button><span id="msg"></span>
 <script>console.error('planted console error')</script>
@@ -86,6 +90,15 @@ test('--probe and --click-log find planted problems in a local page', { timeout:
   assert.ok(probe.small_targets.samples.some((item) => item.selector === '#small' && item.width === 16 && item.height === 16), JSON.stringify(probe.small_targets));
   assert.ok(probe.small_targets.under_44 >= probe.small_targets.count);
   assert.ok(probe.broken_images.some((item) => item.selector === '#broken'), JSON.stringify(probe.broken_images));
+  assert.ok(probe.placeholder_leaks.samples.some((item) => item.selector === '#leak' && item.match === 'NaN'), JSON.stringify(probe.placeholder_leaks));
+  assert.ok(probe.broken_references.some((item) => item.selector === '#described' && item.missing_id === 'nowhere'), JSON.stringify(probe.broken_references));
+  assert.ok(!probe.broken_references.some((item) => item.selector === '#closed'), JSON.stringify(probe.broken_references));
+  assert.equal(probe.input_zoom.count, 0);
+  const phone = run(page, '--local', '--probe', '--widths', '390', '--wait', '0', '--timeout', '90000', '--out', join(dir, 'phone'));
+  assert.equal(phone.status, 0, phone.stderr);
+  const zoom = JSON.parse(phone.stdout).screenshots[0].probe.input_zoom;
+  assert.ok(zoom.samples.some((item) => item.selector === '#smallfield' && item.font_size === 14), JSON.stringify(zoom));
+  assert.ok(!zoom.samples.some((item) => item.selector === '#go'), JSON.stringify(zoom));
   assert.ok(probe.console_errors.some((line) => line.includes('planted console error')), JSON.stringify(probe.console_errors));
   const small = clicks.find((item) => item.selector === '#small');
   assert.equal(small?.dead, true, JSON.stringify(clicks));

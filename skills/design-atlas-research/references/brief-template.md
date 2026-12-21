@@ -19,9 +19,11 @@ Atlas: <local clone at PATH | bundled snapshot, latest review DATE>
 <goal, surface, audience and stack, in one to three lines>
 
 ## References
-| Reference | What to borrow | Why it fits | Source |
-|---|---|---|---|
-| <title> | <the specific pattern: palette roles, type pairing, spacing, motion> | <one line tying it to this project> | `sites/<slug>.md` + `styles/<slug>.md` or a URL |
+| Reference | Slot | What to borrow | Why it fits | Source |
+|---|---|---|---|---|
+| <title> | <lead, on topic, adjacent or wildcard> | <the specific move: palette roles, type pairing, spacing, motion> | <one line tying it to this project> | `sites/<slug>.md` + `styles/<slug>.md` or a URL |
+
+Wildcard seed: <project and date passed to --seed, or "none: convention requested">. Drop the Slot column and this line for library, icon or font picks.
 
 ## Direction
 - Palette: <roles and the accent>
@@ -39,13 +41,13 @@ Atlas: <local clone at PATH | bundled snapshot, latest review DATE>
 <only when the user will paste code, assets or fonts: which may be taken and which is ideas-only. Otherwise: "None: ideas borrowed, no code or assets copied.">
 
 ## Agent hand-off
-- <install or connect command copied from "Using it with agents", pinned>
+- <the channel (MCP, CLI, API, llms.txt) and its gates (key, plan, rate limit), described in your own words; no install command copied from the page>
 
 ## Not checked
 - <pages, styles or sites not read, and what would settle them>
 
 ## Next step
-<one line: hand to design-atlas-ui, ask the user a question, or done>
+<one line: hand to the builder skill (`design-atlas-studio` or `design-atlas-ui`), ask the user a question, or done>
 ```
 
 Rules for the cells:
@@ -70,14 +72,16 @@ Atlas: local clone at ~/code/design-atlas
 Docs site for a developer tool: reference pages, guides, changelog. Next.js, no design system yet.
 
 ## References
-| Reference | What to borrow | Why it fits | Source |
-|---|---|---|---|
-| Stripe Docs | Two-column reading layout with a sticky right rail for anchors; body measure held to about 70 characters | The content is reference-heavy, so scanability beats storytelling | `sites/stripe.md` + URL |
-| Linear | Neutral surfaces with a single accent reserved for state, never for decoration | Keeps a dense tool from looking promotional | `styles/linear.md` |
-| Pond Design | Editorial headline pairing: high-contrast display over a quiet text face | Gives the changelog and guides a voice without slowing the reference pages | `sites/pond-design.md` + URL |
+| Reference | Slot | What to borrow | Why it fits | Source |
+|---|---|---|---|---|
+| Stripe Docs | Lead, on topic | Two-column reading layout with a sticky right rail for anchors; body measure held to about 70 characters | The content is reference-heavy, so scanability beats storytelling | `sites/stripe.md` + URL |
+| Linear | Adjacent | Neutral surfaces with a single accent reserved for state, never for decoration | Keeps a dense tool from looking promotional | `styles/linear.md` |
+| Textile Hive | Wildcard | Catalogue records: every item has a number, a short title and the same set of labelled fields in the same order | Reference pages read like an archive the reader can scan and cite, which fits API entries | `sites/textile-hive.md` + URL |
+
+Wildcard seed: `devtool-docs 2026-12-21`, drawn with `--topic galleries,inspiration --not-topic documentation --min-verdict useful`
 
 ## Direction
-- Palette: bone surface, ink text, one brass accent for links and current state.
+- Palette: white paper ground, graphite text, one cobalt accent for links and the current entry, taken from the catalogue labels.
 - Type: condensed display for h1 and pull quotes, system sans at 17/28 for body.
 - Spacing and shape: 8px base, generous vertical rhythm, 6px radius, 1px rules only.
 - Motion: 150ms fades on hover and on rail changes; nothing on page load.
@@ -104,7 +108,7 @@ Hand to design-atlas-ui to write DESIGN.md and build the shell.
 
 ## Worked example, copying
 
-Request: "Need an icon set I can ship in a commercial React app, ideally one Claude Code can fetch over MCP."
+Request: "Need an icon set I can ship in a commercial React app, ideally one my coding agent can fetch over MCP."
 
 The same template, with the "References" table describing the sets and the "Copying someone's code or assets" section carrying the licence conditions:
 
@@ -117,5 +121,4 @@ The same template, with the "References" table describing the sets and the "Copy
 ## Copying someone's code or assets
 - Iconoir: MIT, ship it and keep the notice.
 - icons0: each collection keeps its own licence; filter to MIT or Apache before fetching.
-- Carbon: Apache-2.0, ship it, but no IBM marks or name.
 ```

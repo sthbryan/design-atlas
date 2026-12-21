@@ -34,7 +34,7 @@ This table is the single list of tells. The other references point here.
 | Fonts picked by category reflex | Values chosen from the dials and subject world | judgement | with reason |
 | Colour literals or font families that DESIGN.md does not declare | A role token, or add the value to the system on purpose | `off-system-colour`, `off-system-font` | with reason |
 | Hex, rgb, hsl or oklch literals inside components | Role tokens | `colour-literal` | polish |
-| Serif italic accent words in headings; Space Grotesk with Instrument Serif by reflex | Emphasis by weight or colour; type chosen for this product | judgement | with reason |
+| Space Grotesk with Instrument Serif by reflex | Type chosen for this product | judgement | with reason |
 | Monospace as a technical costume outside code, data or measurement | The body face, or monospace with a real job | judgement | with reason |
 | Light weights (100 to 300) below 18px | Weight 400 or more at small sizes | `light-small-text` | with reason |
 | Grey body text on coloured surfaces | Secondary colour tinted toward its surface | render | never |
@@ -70,6 +70,7 @@ This table is the single list of tells. The other references point here.
 | "X. No Y." slogan copy ("One price. No surprises.") | One sentence that says the actual benefit | `staccato-copy` | polish |
 | Stacked exclamation marks, ALL CAPS shouting | Sentence case, punctuation that stays calm | judgement | polish |
 | Em dash (U+2014) in UI copy | A comma, a colon, parentheses or two sentences | `em-dash-copy` | polish |
+| Money with four or more decimals ("$0.4200") | The currency's standard precision, the same across a list | `money-precision` | polish |
 | Greeting headline on a work screen ("Welcome back, Sam 👋") | The work itself: what changed, what needs attention | judgement | with reason |
 | A change with no base ("+12%"), mixed number formats on one screen | Name the period and comparison; one number format per kind of value | judgement | with reason |
 | A sparkline or mini chart on every stat card; equal cards each holding the same chart | One chart where a trend matters; plain values elsewhere | judgement | with reason |
@@ -92,5 +93,5 @@ This table is the single list of tells. The other references point here.
 | After a cleanup: grey #161616, Inter and the old brand colour on a single button; or the next trend (glass, bento, grain) replacing the removed one | A direction chosen for this product, not the absence of the last one | judgement | with reason |
 | Light or dark mode chosen by category ("dev tools are dark") | The theme that fits where and when people use it | judgement | with reason |
 | A solid or tinted block painted behind an image or canvas so a blend mode can colour it; on a slow load it shows as an empty square | Nothing behind media until its first frame: reserve the box, fade the media in when it has drawn, keep any plate colour part of the design in every state | render | with reason |
-| Copy laid over a busy picture, rescued with a dark scrim or a blur | A quiet zone in the artwork itself: crop, place or fade the picture where the copy sits | render | with reason |
-| Generated "classical" or stock art with no source; a dither effect on any image | A real, credited work with a known licence, chosen because its subject says something about the product | judgement | never |
+| Copy laid over the busiest part of a picture by reflex | First a quiet zone in the artwork itself (crop, place or fade the picture where the copy sits); a scrim only when no crop works, checked for contrast | render | with reason |
+| Generated "classical" or stock art with no source; a dither effect used to disguise a weak image | A real, credited work with a known licence, chosen because its subject says something about the product | judgement | with reason |

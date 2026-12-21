@@ -1,8 +1,8 @@
 # DESIGN.md, short form
 
-One file at the project root that records the look you are building, in enough detail that the next agent does not reinvent it. Seven sections, about 80 lines. Use it by default.
+One file at the project root that records the look you are building, in enough detail that the next agent does not reinvent it. Seven sections, about 80 lines, for projects that do not need the strict format.
 
-The strict fifteen-section format in [design-md-format.md](design-md-format.md) is for work that has to survive an audit: a design system, a marketing site with many hands, or the atlas's own site. Do not impose it on a product page because a document exists.
+The strict fifteen-section format in [design-md-format.md](design-md-format.md) is the one this skill owns and validates. Use it when the project already has one or needs an auditable system: a design system, a marketing site with many hands, or the atlas's own site.
 
 ## Rules
 
@@ -21,12 +21,12 @@ version: alpha
 name: <project>
 description: <one line: surface, audience, and the look in a phrase>
 colors:
-  bg: "#F8F7F2"
-  surface: "#F1EFE7"
-  text: "#2A2618"
-  text-muted: "#625C4A"
-  accent: "#7E5E14"
-  border: "#DFDBCE"
+  bg: "<hex>"
+  surface: "<hex>"
+  text: "<hex>"
+  text-muted: "<hex>"
+  accent: "<hex>"
+  border: "<hex>"
 typography:
   display:
     fontFamily: "<display stack>"
@@ -56,8 +56,8 @@ Surface and job, the subject world the look borrows from, the signature element,
 ## 2. Colour
 | Token | Hex | OKLCH | Job |
 |---|---|---|---|
-| bg | #F8F7F2 | 0.976 0.007 97 | Page |
-| accent | #7E5E14 | 0.502 0.095 83 | Links, active state |
+| bg | <hex> | <L C H> | Page |
+| accent | <hex> | <L C H> | Links, active state |
 
 Contrast: body text on bg <ratio>:1, muted text <ratio>:1, accent on bg <ratio>:1.
 

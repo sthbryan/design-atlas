@@ -75,6 +75,11 @@ Filters (comma-separated values):
   --min-verdict v      useful = useful or very-useful
   --status a,b         active, stale, broken
   --slug a,b           exact site slugs (combine with --full for licence text)
+  --not-topic a,b      leave out sites tagged with any of these hub slugs
+  --seed TEXT          draw a repeatable pseudo-random sample from the matches
+                       instead of ranking them; the same seed gives the same
+                       pick, a new seed a different one (no --search)
+  --sample N           with --seed, how many sites to draw (default 1)
   --text "words"       every word must appear in slug, title, url, description or licence
 
 Options:
@@ -115,7 +120,7 @@ function dieJson(code, head, message) {
 function parseArgs(argv) {
   const opts = { filters: {}, limit: DEFAULT_LIMIT };
   const flags = new Set(['full', 'topics', 'offline', 'help', 'no-auto-filter', 'explain']);
-  const valued = new Set([...Object.keys(LIST_FILTERS), ...EXTRA_FILTERS, 'min-verdict', 'text', 'search', 'limit', 'atlas', 'location']);
+  const valued = new Set([...Object.keys(LIST_FILTERS), ...EXTRA_FILTERS, 'min-verdict', 'text', 'search', 'limit', 'atlas', 'location', 'not-topic', 'sample', 'seed']);
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (!arg.startsWith('--')) die(2, `unexpected argument "${arg}"; options start with --. Run --help.`);
@@ -132,6 +137,9 @@ function parseArgs(argv) {
       if (values.some((v) => !v)) die(2, `--${key} values must not be empty.`);
       opts.filters[key] = values;
     }
+    else if (key === 'not-topic') opts.notTopics = value.split(',').map((v) => v.trim()).filter(Boolean);
+    else if (key === 'sample') opts.sample = Number(value);
+    else if (key === 'seed') opts.seed = value;
     else if (key === 'min-verdict') opts.minVerdict = value;
     else if (key === 'text') opts.text = value.toLowerCase().split(/\s+/).filter(Boolean);
     else if (key === 'search') opts.search = value;
@@ -143,6 +151,10 @@ function parseArgs(argv) {
   opts.limit = Math.min(opts.limit, MAX_LIMIT);
   if (opts.location && !['local', 'bundled'].includes(opts.location)) die(2, `--location must be local or bundled.`);
   if (opts.minVerdict && !(opts.minVerdict in VERDICT_RANK)) die(2, `--min-verdict must be one of: ${Object.keys(VERDICT_RANK).join(', ')}.`);
+  if (opts.sample !== undefined && (!Number.isInteger(opts.sample) || opts.sample < 1)) die(2, `--sample must be a positive integer.`);
+  if (opts.sample !== undefined && opts.seed === undefined) die(2, '--sample needs --seed, so the pick can be repeated; use the project name and today\'s date.');
+  if (opts.seed !== undefined && opts.sample === undefined) opts.sample = 1;
+  if (opts.sample !== undefined && opts.search !== undefined) die(2, '--seed and --sample draw from filters, not from --search; drop one of them.');
   if (opts.filters.asset && !opts.filters.licence) die(2, '--asset narrows --licence; add a class or a group such as ship.');
   return opts;
 }
@@ -340,7 +352,13 @@ const byDefault = (a, b) => (STATUS_RANK[b.status] ?? 0) - (STATUS_RANK[a.status
   || (AFTER_USE_RANK[b.verdict_after_use?.verdict] ?? 1) - (AFTER_USE_RANK[a.verdict_after_use?.verdict] ?? 1)
   || (VERDICT_RANK[b.verdict] ?? 0) - (VERDICT_RANK[a.verdict] ?? 0)
   || a.title.localeCompare(b.title, 'en', { sensitivity: 'base' });
-const filtered = sites.filter((s) => matches(s, opts, health));
+const notTopics = new Set(opts.notTopics || []);
+if (notTopics.size) {
+  const known = new Set(topics.map((t) => t.slug));
+  const bad = [...notTopics].filter((t) => !known.has(t));
+  if (bad.length) die(2, `unknown --not-topic value "${bad[0]}"; known: ${[...known].sort().join(', ')}.`);
+}
+const filtered = sites.filter((s) => matches(s, opts, health) && !(s.topics || []).some((t) => notTopics.has(t)));
 let hits = filtered.sort(byDefault);
 let rows = (list) => list.map((s) => shape(s, opts.full));
 if (opts.search !== undefined) {
@@ -421,6 +439,15 @@ if (opts.search !== undefined) {
   }]));
   hits = scored.map((r) => r.site);
   rows = (list) => list.map((s) => ({ ...shape(s, opts.full), ...extra.get(s.slug) }));
+}
+if (opts.sample !== undefined) {
+  const hash = (text) => {
+    let h = 0x811c9dc5;
+    for (const ch of text) h = Math.imul(h ^ ch.codePointAt(0), 0x01000193) >>> 0;
+    return h;
+  };
+  hits = hits.map((s) => ({ s, k: hash(`${opts.seed}\u0000${s.slug}`) })).sort((a, b) => a.k - b.k || a.s.slug.localeCompare(b.s.slug)).map((r) => r.s).slice(0, opts.sample);
+  header.sample = { seed: opts.seed, size: opts.sample };
 }
 const shown = rows(hits.slice(0, opts.limit));
 emit({ ...header, total: hits.length, shown: shown.length }, 'sites', shown);

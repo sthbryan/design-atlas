@@ -26,11 +26,11 @@ The Design Atlas DESIGN.md: one markdown file at the project root that records t
 - Measured values go in tokens. Uncertainty goes in prose, marked `inferred`, and a value you could not measure is written `not measured`, never guessed.
 - Do's and Don'ts are hard limits a reviewer can check ("one filled button per view"), not advice ("keep it clean").
 - Values that differ from `references/resolved-conflicts.md` are listed under Overrides with a reason, so later agents follow the project instead of the default. A motion token in the Motion table whose value differs from the token block there is named in an Overrides row.
-- No HTML comments. Anything worth saying goes in the prose.
+- No HTML comments: some renderers and parsers drop or mangle them, so anything worth saying goes in the prose.
 
 ## Validate
 
-This skill ships a validator, [scripts/validate-design-md.mjs](../scripts/validate-design-md.mjs), that checks every rule on this page a machine can check. It needs Node 18 or later and nothing else. Run it from the project root:
+This skill ships a validator, [scripts/validate-design-md.mjs](../scripts/validate-design-md.mjs), that checks every rule on this page a machine can check. It needs Node 20 or later and nothing else. Run it from the project root:
 
 ```sh
 node <this skill's folder>/scripts/validate-design-md.mjs DESIGN.md

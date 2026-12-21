@@ -18,32 +18,17 @@ Good UX is not a set of laws to quote. It is a set of decisions about attention,
 
 ## Laws of UX in practice
 
+Only the principles that most often change a decision are listed. Grouping laws (proximity, common region, similarity) live in [layout](layout.md#grouping-and-hierarchy); cognitive load is under [task flow](#task-flow-and-hierarchy).
+
 | Law or principle | What it means for a screen | Typical fix |
 |---|---|---|
-| Aesthetic-Usability | People trust and tolerate a usable-looking interface more than an ugly one, and vice versa | Fix visual hierarchy alongside friction; never use polish to hide a broken flow |
 | Choice Overload and Hick's law | More choices and harder decisions slow response time and increase abandonment | Cut secondary actions from the primary view, order options by likely use, use sensible defaults |
-| Chunking and Miller's law | Working memory holds only a few chunks at once | Group related fields and facts; split long flows; do not rely on memory across steps |
-| Cognitive Load | Every irrelevant element competes with the task | Remove decoration and duplicate information from decision screens; move help near the field |
 | Doherty Threshold | Feedback within about 400ms keeps a person in flow | Acknowledge input immediately; show pressed and pending states; keep transitions quick |
 | Fitts's law | Targets that are larger, closer and at screen edges are easier to hit | Make primary actions large; put frequent controls near the work; keep targets apart |
-| Flow and Goal-gradient | People stay engaged when progress is visible and effort feels finite | Show steps and remaining work; celebrate completion without blocking the next task |
 | Jakob's law | People expect familiar patterns to work like the others they know | Follow platform conventions unless a different pattern gives a clear, learnable gain |
-| Law of Common Region | Elements inside a shared boundary read as one group | Use surfaces, borders or spacing to group related controls; avoid boxing everything |
-| Law of Proximity | Close things feel related, distant things feel separate | Tighten space within groups and widen it between groups before adding dividers |
-| Law of Prägnanz | People read ambiguous images in the simplest form | Simplify icons and charts; avoid visual noise that suggests false relationships |
-| Law of Similarity | Shared colour, shape or weight reads as shared function | Use one visual language per role; do not reuse the same style for different semantics |
-| Law of Uniform Connectedness | Connected elements feel more related than disconnected ones | Use shared containers or connecting lines for steps and related controls |
-| Occam's Razor and Pareto | Most value comes from a few features; extra elements add cost | Remove anything that does not help the primary task; keep the vital few visible |
-| Paradox of the Active User | People start using before reading instructions | Make the first-run experience useful with sensible defaults and in-context guidance |
-| Parkinson's law | Work expands to fill the time available; perceived wait matters | Show progress and instant acknowledgement; never fake progress or hide real status |
 | Peak-End rule | People remember the peak moment and the ending most | Craft the success state, confirmation and completion screens; do not leave empty endings |
 | Postel's law | Be generous in what you accept from people, careful in what you return | Accept pasted, formatted, partial input and normalise it; output clean, predictable values |
-| Selective Attention | People filter out anything that looks like an ad or boilerplate | Do not style important content like a banner; make real actions unmistakably actionable |
-| Serial Position | First and last items are remembered best | Put the primary action first or last in a group; keep the middle for secondary options |
 | Tesler's law | Complexity cannot be removed, only moved | Absorb complexity into good defaults and progressive disclosure, not into the user's face |
-| Von Restorff | The item that differs from its peers is noticed and remembered | Make the one primary action or key fact genuinely distinct, not everything |
-| Working Memory | People cannot hold many details while doing another task | Keep context visible across steps, show selected values, allow going back without losing input |
-| Zeigarnik effect | Unfinished tasks stay on the mind and can distract | Show completion clearly, let people finish or dismiss drafts, avoid nagging open loops |
 
 ## Usability heuristics
 
@@ -72,6 +57,7 @@ A practical checklist for a review, adapted from Jakob Nielsen's ten heuristics:
 - Order screens by frequency: everyday actions close and prominent; rare configuration tucked away but findable.
 - Use real forms of input for the job: date picker with typed entry allowed, segmented control for two or three choices, select for long uniform lists, searchable combobox when options are many, toggles only for immediate on or off settings, checkboxes for independent options.
 - Test with the longest real content, the shortest, zero items and a very large number. Layout and copy must survive all four.
+- Cognitive load: separate the load the task carries from the load the design adds, and cut the second. Per screen, count decisions asked, items remembered from an earlier screen, new concepts and steps to finish. As a working threshold (judgment), more than three decisions, three remembered items, one new concept or five steps on one screen is a redesign signal. Walk the flow as someone tired, interrupted and new to the product.
 
 ## Navigation and search
 
@@ -103,16 +89,10 @@ A practical checklist for a review, adapted from Jakob Nielsen's ten heuristics:
 
 ## Forms and validation
 
-Full field-level rules live in [interaction.md](interaction.md). Flow-level rules:
+Field-level rules, including validation timing and where focus goes after a failed submit, live in [interaction](interaction.md#validation-and-error-messages). Flow-level rules:
 
 - Ask only for what the task needs now. Move optional fields to a later step. Explain why a sensitive field is required.
-- Labels sit above or beside fields; placeholders are examples, never the only label.
-- Validate after a field is touched or on submit, not on every keystroke before the user finishes. Keep error messages near the field and focus the first error on submit.
-- Never clear a form on error. Preserve every valid value and allow retry.
-- Keep the submit action enabled until submission starts. If the form is invalid, show what to fix instead of a disabled button that hides the reason.
-- Show format hints before the user types, not only as an error after.
-- Support paste, autofill and password managers. Never block paste.
-- For multi-step flows, label steps, permit back navigation, keep data, and show a review step before payment or submission.
+- For multi-step flows, label steps, permit back navigation, keep data, save progress automatically beyond about three steps, and show a review step before payment or submission. When a session expires, restore what people entered after they sign in again.
 - Confirm what happened at the end: what was submitted, to where, how to undo or edit.
 
 ## States and edge cases
@@ -159,12 +139,6 @@ For repeated rows, assign stable positions to the values people scan and let one
 - Coach marks are easy to overdo. One contextual hint at the moment of need beats a six-step tour. Make tours skippable and never trap focus in them.
 - Empty states are onboarding: explain the value, show an example and offer one primary action.
 - Re-engagement messages should be few and specific. Do not nag with badges for things the user already dismissed.
-
-## Cognitive load
-
-Separate the load the task itself carries from the load the design adds, and cut the second. For each screen count decisions asked of the person, things they must remember from an earlier screen, new concepts introduced and steps to finish. As a working threshold (judgment, from inclusive design practice): more than three decisions, three remembered items, one new concept or five steps on one screen is a redesign signal. Walk the flow as someone tired, interrupted and new to the product.
-
-Save progress automatically in any flow longer than about three steps, and never make people start over when a session expires: restore what they entered after they sign in again.
 
 ## Quick diagnosis
 

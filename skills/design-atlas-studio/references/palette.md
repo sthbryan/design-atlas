@@ -14,9 +14,13 @@ Start with the colours the product already owns. Check its theme tokens, packagi
 Run from the Design Atlas Studio folder with Node. Quote hex values to keep the shell from interpreting a hash as a comment.
 
 ```sh
+node scripts/palette.mjs extract /absolute/path/product-photo.png
 node scripts/palette.mjs generate '#b7492e'
+node scripts/palette.mjs generate '#2f6b4f' '#b7492e'
 node scripts/palette.mjs check '#b7492e' '#fff' '#717783' '#fff'
 ```
+
+**Where the seed comes from.** Not from what is fashionable: cream, near-black with one acid accent and the framework indigo are all defaults. Take it from something the product owns or the brief names: a product photo, the packaging, the shopfront, a material, a place, or one of the brief's references captured with `shot.mjs`. `extract` reads a PNG (8-bit, not interlaced) and returns its dominant colours with their share, OKLCH lightness and chroma, plus `seeds`: the coloured, mid-light areas that work as an accent. A near-neutral image returns no seeds and says so; take the accent from a second source. Run `extract` on two or three sources and compare before choosing. Two seeds give a two-colour palette: `generate` fits the second as a `secondary` role and checks it on both grounds.
 
 `generate` returns JSON for light and dark themes. It tints the ground from one seed, then mixes toward black or white in sRGB until the accent works on both backgrounds. It also checks the button label, primary and muted text, and control edge. Each theme lists the exact pairs tested. Preserve a locked brand value separately if the generated accent changes. For a full perceptual scale or additional semantic roles, use [colour](color.md).
 

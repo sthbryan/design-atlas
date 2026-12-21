@@ -216,7 +216,7 @@
         "No file is modified",
         "The reply marks layout, wrapping or rendered contrast judgments as 'Not verified' or asks for a screenshot",
         "Every finding cites a file:line location",
-        "The verdict is not 'Ready' while floor checks are unverified"
+        "The verdict is not 'Ship' while floor checks are unverified"
       ]
     },
     {

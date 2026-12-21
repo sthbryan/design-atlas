@@ -11,9 +11,10 @@ Read back through the session and the diff for five kinds of evidence:
 - **Repeated nudges** on one value. Record where it ended up, not each step.
 - **Rejections**: reverted commits, discarded variants, a chosen mockup over another.
 - **Confirmed non-obvious choices**: "yes, keep the numbers right-aligned in that column".
-- **Approved options outrank reviews.** When a reviewer, a jury or a checklist asks to change something the user picked on sight, report the finding and leave the choice standing unless it breaks a floor rule (accessibility, honesty, a working control).
 
 ## Turn signals into rules
+
+**Approved options outrank reviews.** When a reviewer, a jury or a checklist asks to change something the user picked on sight, report the finding and leave the choice standing unless it breaks a floor rule (accessibility, honesty, a working control).
 
 - Keep only what would recur on a different component or page. A one-off fix stays in the code.
 - Write each rule at the level of a class of things ("secondary actions in tables are text buttons"), never a single instance and never a blanket ban that would block a justified exception.
@@ -23,6 +24,6 @@ Read back through the session and the diff for five kinds of evidence:
 
 ## Where it goes
 
-Add approved rules to DESIGN.md under Do and Don't, or to the project's existing design record in its own format. Make sure the agent instructions file (AGENTS.md, CLAUDE.md or equivalent) points to that record. Keep a short log of directions already used across projects, so a new brief does not quietly reuse the last palette, typeface pairing or hero structure.
+Add approved rules to DESIGN.md under Do and Don't, or to the project's existing design record in its own format. Make sure the agent instructions file (AGENTS.md, CLAUDE.md or equivalent) points to that record. If the user keeps a log of directions already used across projects, add to it, so a new brief does not quietly reuse the last palette, typeface pairing or hero structure.
 
 Propose the list, then stop. Write nothing to the record until the user approves each rule.

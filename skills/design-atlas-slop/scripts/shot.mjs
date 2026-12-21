@@ -127,6 +127,14 @@ Output JSON:
     contrast            {measured, unknown, failures_count, failures} where
                         each failure has selector, ratio, fg, bg; text over
                         images or gradients counts as unknown
+    placeholder_leaks   {count, samples} for visible text showing [object Object],
+                        NaN, undefined, Invalid Date or unfilled {{templates}}
+    input_zoom          {count, samples} at widths up to 480px for fields with
+                        text under 16px, which makes iOS zoom on focus
+    broken_references   up to 10 {selector, attribute, missing_id} where
+                        aria-labelledby, aria-describedby, aria-controls,
+                        aria-owns, aria-activedescendant or label for points at
+                        an id the page does not have
   With --click-log each screenshot also has clicks, a list of {selector, text,
   dom_changed, navigated, requests, dead, fake_success}. dead is true when
   the click changed nothing, did not navigate and sent no request.
@@ -940,6 +948,42 @@ function pageProbe(cssPath) {
   }
   if (!contrast.unknown_samples.length) delete contrast.unknown_samples;
 
+  const leaks = { count: 0, samples: [] };
+  const LEAK = /\[object Object\]|\bNaN\b|\bundefined\b|Invalid Date|\{\{[^}]*\}\}/;
+  const walker = document.createTreeWalker(document.body || document.documentElement, NodeFilter.SHOW_TEXT);
+  for (let node = walker.nextNode(); node && !outOfTime(); node = walker.nextNode()) {
+    const host = node.parentElement;
+    if (!host || /^(script|style|noscript|code|pre|kbd|samp|textarea)$/.test(host.localName)) continue;
+    const text = node.textContent;
+    const hit = text && text.match(LEAK);
+    if (!hit || !visible(host)) continue;
+    leaks.count += 1;
+    if (leaks.samples.length < SAMPLES) leaks.samples.push({ selector: cssPath(host), match: hit[0], text: clip(text) });
+  }
+
+  const inputZoom = { count: 0, samples: [] };
+  if (viewW <= 480) {
+    for (const el of document.querySelectorAll('input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]):not([type=submit]):not([type=button]):not([type=reset]):not([type=image]):not([type=file]):not([type=color]), select, textarea')) {
+      const style = getComputedStyle(el);
+      if (!visible(el, style)) continue;
+      const fs = parseFloat(style.fontSize);
+      if (fs >= 16) continue;
+      inputZoom.count += 1;
+      if (inputZoom.samples.length < SAMPLES) inputZoom.samples.push({ selector: cssPath(el), font_size: round(fs) });
+    }
+  }
+
+  const ariaRefs = [];
+  for (const el of document.querySelectorAll('[aria-labelledby], [aria-describedby], [aria-controls], [aria-owns], [aria-activedescendant], label[for]')) {
+    for (const attr of ['aria-labelledby', 'aria-describedby', 'aria-controls', 'aria-owns', 'aria-activedescendant', 'for']) {
+      const value = el.getAttribute(attr);
+      if (!value || (attr === 'aria-controls' && el.getAttribute('aria-expanded') === 'false')) continue;
+      for (const id of value.split(/\s+/).filter(Boolean)) {
+        if (!document.getElementById(id) && ariaRefs.length < SAMPLES) ariaRefs.push({ selector: cssPath(el), attribute: attr, missing_id: id });
+      }
+    }
+  }
+
   return {
     overflow_elements: overflow,
     broken_images: brokenImages,
@@ -951,6 +995,9 @@ function pageProbe(cssPath) {
     small_targets: targets,
     covered_text: covered,
     contrast,
+    placeholder_leaks: leaks,
+    input_zoom: inputZoom,
+    broken_references: ariaRefs,
     text_elements_scanned: textEls.length,
     truncated: outOfTime(),
   };

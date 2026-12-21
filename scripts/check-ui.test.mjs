@@ -58,6 +58,7 @@ const TRAPS = {
   'eyebrow-overuse': { hit: ['a.jsx', '<p className="uppercase tracking-wide text-xs">One</p>\n<p className="uppercase tracking-widest text-xs">Two</p>'], miss: ['a.jsx', '<p className="uppercase tracking-wide text-xs">One</p>\n<p className="uppercase">KPI</p>'] },
   'generic-table-headers': { hit: ['a.html', '<tr><th>Name</th><th>Status</th><th>Date</th><th>Actions</th></tr>'], miss: ['a.html', '<tr><th>Invoice</th><th>Status</th><th>Due</th><th>Amount</th></tr>'] },
   'glass-glow-cap': { hit: ['a.jsx', '<a className="backdrop-blur-md" />\n<b className="backdrop-blur" />\n<i className="shadow-[0_0_40px_rgba(0,0,0,.2)]" />'], miss: ['a.jsx', '<a className="backdrop-blur-md" />\n<b className="backdrop-blur" />'] },
+  'money-precision': { hit: ['a.jsx', 'export const p = "$0.4200 per run";'], miss: ['a.jsx', 'export const p = "$0.42 per run, 1.125 GB, €1.250, 12.500 EUR";'] },
   'em-dash-copy': { hit: ['a.jsx', 'export const t = "Invoices \u2014 all of them";'], miss: ['a.jsx', '// Invoices \u2014 a comment\nexport const t = "Invoices, all of them";'] },
   'staccato-copy': { hit: ['a.html', '<p>One price. No surprises.</p>'], miss: ['a.html', '<p>One price covers every seat, and nothing is added later.</p>'] },
   'debug-leftover': { hit: ['a.ts', 'export function f() {\n  console.log(1);\n  debugger;\n}'], miss: ['a.ts', 'export function f() {\n  console.error("failed");\n}'] },

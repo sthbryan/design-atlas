@@ -45,11 +45,81 @@ test('generated role pairs clear their thresholds in both themes for varied seed
 });
 
 test('help is JSON and ambiguous or unsupported colours fail without partial output', () => {
-  assert.equal(read('--help').usage.length, 2);
+  assert.equal(read('--help').usage.length, 3);
   for (const args of [['check', 'fff'], ['check', 'fff', '000', 'bad', 'red'], ['generate', '#0000'], ['generate', '#11223344'], ['generate', 'xyz']]) {
     const result = invoke(...args);
     assert.equal(result.status, 1);
     assert.ok(result.stderr);
     assert.equal(result.stdout, '');
+  }
+});
+
+test('extract finds the dominant colours of a PNG and suggests seeds', async () => {
+  const { deflateSync } = await import('node:zlib');
+  const { mkdtempSync, writeFileSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const crcTable = Array.from({ length: 256 }, (_, n) => {
+    let c = n;
+    for (let k = 0; k < 8; k += 1) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+    return c >>> 0;
+  });
+  const crc = (buf) => {
+    let c = 0xffffffff;
+    for (const b of buf) c = crcTable[(c ^ b) & 255] ^ (c >>> 8);
+    return (c ^ 0xffffffff) >>> 0;
+  };
+  const chunk = (type, data) => {
+    const len = Buffer.alloc(4);
+    len.writeUInt32BE(data.length);
+    const body = Buffer.concat([Buffer.from(type, 'ascii'), data]);
+    const sum = Buffer.alloc(4);
+    sum.writeUInt32BE(crc(body));
+    return Buffer.concat([len, body, sum]);
+  };
+  const w = 50;
+  const h = 40;
+  const rows = [];
+  for (let y = 0; y < h; y += 1) {
+    const row = [y % 2 ? 2 : 1];
+    const line = [];
+    for (let x = 0; x < w; x += 1) line.push(...(x < 30 ? [0x2f, 0x6b, 0x4f] : [0xf4, 0xf4, 0xf4]));
+    if (row[0] === 1) for (let i = line.length - 1; i >= 3; i -= 1) line[i] = (line[i] - line[i - 3] + 256) & 255;
+    else if (y > 0) {
+      const prev = [];
+      for (let x = 0; x < w; x += 1) prev.push(...(x < 30 ? [0x2f, 0x6b, 0x4f] : [0xf4, 0xf4, 0xf4]));
+      for (let i = 0; i < line.length; i += 1) line[i] = (line[i] - prev[i] + 256) & 255;
+    }
+    rows.push(Buffer.from([...row, ...line]));
+  }
+  const ihdr = Buffer.alloc(13);
+  ihdr.writeUInt32BE(w, 0);
+  ihdr.writeUInt32BE(h, 4);
+  ihdr[8] = 8;
+  ihdr[9] = 2;
+  const png = Buffer.concat([Buffer.from('89504e470d0a1a0a', 'hex'), chunk('IHDR', ihdr), chunk('IDAT', deflateSync(Buffer.concat(rows))), chunk('IEND', Buffer.alloc(0))]);
+  const dir = mkdtempSync(join(tmpdir(), 'palette-extract-'));
+  try {
+    const file = join(dir, 'two.png');
+    writeFileSync(file, png);
+    const out = read('extract', file, '3');
+    assert.equal(out.colours[0].hex, '#2f6b4f');
+    assert.equal(out.colours[0].share, 60);
+    assert.ok(out.colours.some((c) => c.hex === '#f4f4f4'));
+    assert.deepEqual(out.seeds, ['#2f6b4f']);
+    writeFileSync(join(dir, 'not.png'), 'hello');
+    assert.equal(invoke('extract', join(dir, 'not.png')).status, 1);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('generate with a second seed adds a secondary role checked on both grounds', () => {
+  const out = read('generate', '#2f6b4f', '#b7492e');
+  for (const mode of ['light', 'dark']) {
+    assert.ok(out[mode].tokens.secondary);
+    const checks = out[mode].checks.filter((c) => c.fg === 'secondary');
+    assert.equal(checks.length, 2);
+    assert.ok(checks.every((c) => c.pass));
   }
 });

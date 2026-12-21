@@ -55,16 +55,16 @@ List at most ten findings in full and count the rest in one line under their lev
 
 | Verdict | When |
 |---|---|
-| Blocked | Any Blocking finding remains |
-| Ready, with gaps | No Blocking findings, but at least one floor check is `Not verified` |
-| Ready | No Blocking findings, and every floor check has evidence |
+| Ship | No Blocking findings, and every floor check has evidence |
+| Ship after fixes | Blocking findings remain, each with a small, clear fix, or a floor check is `Not verified` |
+| Not ready | The direction or structure needs rework, a core flow is broken, or too much floor evidence is missing to judge |
 
-Never declare Ready for coverage you did not inspect. When the direction was never approved, add "Direction not reviewed" to the verdict line.
+These are the verdict names `design-atlas-studio` uses. Never declare Ship for coverage you did not inspect. When the direction was never approved, add "Direction not reviewed" to the verdict line.
 
 ## Example
 
 ```markdown
-Reviewed the pricing section (src/components/Pricing.tsx) at 1280, 390 and 320px, light theme only. Verdict: Blocked.
+Reviewed the pricing section (src/components/Pricing.tsx) at 1280, 390 and 320px, light theme only. Verdict: Ship after fixes.
 
 ### Blocking
 1. **What:** The "Start trial" button text is white on #6366F1 at 16px/600, which measures 4.47:1.

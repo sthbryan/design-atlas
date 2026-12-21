@@ -1,6 +1,6 @@
 # Languages
 
-The rules in SKILL.md hold in every language: lead with the point, plain words, facts over adjectives, respect the reader, keep every fact. What changes is which words and habits give a draft away. Talk to the user in their language and write the copy in the product's language.
+The rules in SKILL.md hold in every language: lead with the point, plain words, facts over adjectives, respect the reader, keep every fact. What changes is which words and habits give a draft away.
 
 ## Spanish
 

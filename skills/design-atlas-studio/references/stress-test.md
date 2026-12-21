@@ -6,6 +6,7 @@ Demo data flatters every layout. Use this guide after the chosen direction is bu
 
 - [Worst-case data](#worst-case-data)
 - [Layout shift](#layout-shift)
+- [Failing network](#failing-network)
 - [Phone baseline](#phone-baseline)
 - [Headless capture](#headless-capture)
 
@@ -32,7 +33,7 @@ Rules that usually come out of this pass:
 - When a row's text can wrap, align the row to the top. Centred alignment drifts as soon as one line becomes three.
 - Build initials from grapheme clusters (`Intl.Segmenter`), skip generational suffixes, and fall back to an icon when nothing usable remains.
 - Choose truncation per field. End truncation suits prose. Middle truncation suits values that differ at the end, such as file names, hashes and addresses on a shared domain. Never truncate an amount, a date or a count: wrap, abbreviate with a unit, or widen the column. Give every truncated value its full text on focus or hover and in the accessible name.
-- Relative times ("3 hours ago") switch to an absolute date after roughly a week.
+- Relative times ("3 hours ago") switch to an absolute date after a day or two, as in [content](content.md#numbers-dates-and-units).
 
 ## Layout shift
 
@@ -70,6 +71,20 @@ Content that moves after it appears costs trust and causes mis-clicks. Measure i
 
 Record before and after for each fix and re-measure the same route.
 
+## Failing network
+
+Worst-case data tests what the screen shows. Also test what it does when the network misbehaves. On a local preview, intercept the app's data requests (a browser devtools override, a Playwright `page.route`, or a flag in the mock server) and run each case on the main flow:
+
+| Case | How | What should happen |
+|---|---|---|
+| Slow | Hold each data request about 1 second | A loading state appears in place, at the final size, without moving what is already on screen |
+| Server error | Answer with HTTP 500 | An error next to the affected area that says what failed, keeps what the person typed and offers a retry |
+| Empty | Return empty lists for collections | The empty state for that list, with the next step, not a blank area or a spinner that never stops |
+| Double submit | Click the primary action twice quickly | One request, and the control shows it is busy |
+| Back | Submit, then press Back | The previous screen returns with its filters and scroll position, and nothing is sent again |
+
+A case passes only when you saw it on screen. Note any you could not run as `Not verified`.
+
 ## Phone baseline
 
 These make a web app behave like it belongs on the device. Check the ones the project lacks.
@@ -95,7 +110,7 @@ node scripts/shot.mjs http://127.0.0.1:5173/ --local --widths 320,390,768,1280 -
 node scripts/shot.mjs /abs/path/mockup-a.html --local --widths 390,1280 --wait-for "main"
 ```
 
-For a full responsive pass, sweep 360, 390, 430, 600, 768, 820, 1024, 1366, 1440 and 1920 in two runs (the script takes six widths at a time). Copy that sits over artwork breaks at the widths and heights between the obvious ones. For full-bleed heroes also capture a tablet and a short wide screen, and reload once with the cache disabled to see the first paint before media arrives:
+For a full responsive pass, sweep 320, 360, 390, 430, 600, 768, 820, 1024, 1366, 1440 and 1920 in two runs (the script takes six widths at a time). Copy that sits over artwork breaks at the widths and heights between the obvious ones. For full-bleed heroes also capture a tablet and a short wide screen, and reload once with the cache disabled to see the first paint before media arrives:
 
 ```sh
 node scripts/shot.mjs http://127.0.0.1:5173/ --local --widths 768,1024 --theme light --reduced-motion

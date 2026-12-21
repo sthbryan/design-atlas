@@ -1,6 +1,6 @@
 # Fresh-context reviewer
 
-Use this when the host can start a subagent. The reviewer gets the brief, the chosen direction and the screenshots, and nothing from the build conversation, so it judges the screen the way a new person would.
+Use this when the host can start a subagent or a fresh session; if neither exists, skip it and say so in the report. The reviewer gets the brief, the chosen direction and the screenshots, and nothing from the build conversation, so it judges the screen the way a new person would.
 
 ## What to send it
 

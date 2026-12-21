@@ -36,7 +36,7 @@ function mix(from, to, fraction) {
   ).join('');
 }
 
-export function theme(seed, dark) {
+export function theme(seed, dark, second) {
   const ink = dark ? '#ffffff' : '#000000';
   const paper = dark ? '#000000' : '#ffffff';
   const ground = mix(dark ? '#111111' : '#f6f6f6', seed, 0.025);
@@ -56,9 +56,10 @@ export function theme(seed, dark) {
     'text-muted': fit(ground, 4.6),
     'border-strong': fit(ground, 3.1),
   };
+  if (second) tokens.secondary = fit(second, 4.6);
   const pairs = [['on-accent', 'accent']];
   for (const bg of ['ground', 'surface']) {
-    for (const fg of ['text', 'text-muted', 'accent', 'border-strong']) pairs.push([fg, bg]);
+    for (const fg of ['text', 'text-muted', 'accent', ...(second ? ['secondary'] : []), 'border-strong']) pairs.push([fg, bg]);
   }
   const checks = pairs.map(([fg, bg]) => {
     const ratio = contrast(tokens[fg], tokens[bg]);

@@ -126,8 +126,8 @@ Use this as a binary gate before calling work done. Each row is `Pass`, `Fail`, 
 | Hierarchy | Primary action obvious; three levels readable in grayscale; page title and section order make sense |
 | Typography | Role scale and tokens used; body measure and line-height adequate; no clipped text, no light-weight small text |
 | Colour | Roles used consistently; contrast passes in every theme; states not colour-only; no decorative glow or gradient text |
-| Layout | Spacing consistent; no nested cards; responsive at target widths; no overflow at 320px or 200% zoom |
-| Shape and surfaces | Radius roles and elevation language consistent; no one-sided stripes; shadows purposeful |
+| Layout | Spacing consistent; no nested cards unless the brief asks; responsive at target widths; no overflow at 320px or 200% zoom |
+| Shape and surfaces | Radius roles and elevation language consistent; no one-sided stripes unless the direction calls for them; shadows purposeful |
 | States | Required interactive, loading, empty and error states exist and are reachable |
 | Forms | Labels, validation, errors, focus handling and data preservation correct |
 | Interaction | Native elements, keyboard patterns, focus visible, dialogs and menus behave, touch targets adequate |
@@ -159,7 +159,7 @@ When a screen looks generated and needs a rewrite, do not edit pixels randomly. 
 3. **Spacing and layout.** Apply one spacing scale, group by proximity, align shared edges, remove nested cards, fix responsive breakpoints.
 4. **Typography.** Set the role scale, weights, line-height, measure and wrapping. Remove reflex fonts and decorative italics.
 5. **Colour and surfaces.** Replace gradient and glow chrome with role tokens, one accent and quiet surfaces. Fix contrast and theme pairs.
-6. **States and interaction.** Add missing hover, focus, active, disabled, loading, empty and error states. Replace dead controls and native fixes.
+6. **States and interaction.** Add missing hover, focus, active, disabled, loading, empty and error states. Replace dead controls; use native elements where a custom one was built.
 7. **Copy.** Rewrite labels, errors, empty states and headings in the product's language. Remove buzzwords and em dashes.
 8. **Motion and detail.** Reduce or rebuild animation with the motion tokens, press feedback and reduced-motion path. Finish optical alignment and icon consistency.
 
@@ -233,31 +233,7 @@ A build task also ends with this report. If nothing is wrong, say so and stop.
 
 ## Fast code patterns to search
 
-`scripts/check-ui.mjs` checks most of these and lists its rules with `--help`; [tells](tells.md) maps each tell to its rule id. Use the project's search tooling for the rest. This list is a starting point, not a substitute for reading the code and rendering it.
-
-| Pattern | Why it matters |
-|---|---|
-| `outline:\s*(none|0)` or `outline-none` without a nearby `focus-visible` alternative | Removes keyboard focus |
-| `<div[^>]*(onClick|onclick)` or `<span[^>]*(onClick|onclick)` | Non-semantic control |
-| `transition:\s*all` or `transition-all` | Unintended animations and layout work |
-| `scale(0)` or `scale(0.0` in entrance | Elements appearing from nothing |
-| `ease-in\b` on UI transitions | Slow start feels sluggish |
-| `\b100vh\b` on mobile full-height sections | Browser chrome overlap; use `svh` for sections, `dvh` for app shells |
-| `href="#"`, empty `onClick`, `TODO` handlers | Dead controls |
-| `user-scalable=no` or `maximum-scale=1` | Blocks zoom |
-| `placeholder=` without a label nearby | Placeholder-only fields |
-| `disabled={` or `disabled=` on submit tied to validation | Hides error reasons |
-| `aria-live="assertive"` on success messages | Interrupts screen reader for routine updates |
-| `<img` without `alt` or explicit dimensions | Missing alternatives and layout shift |
-| `!important` on layout or colour as a pattern | Overrides token system |
-| Hex, rgb, hsl or oklch literals in components | Bypasses role tokens |
-| U+2014 (em dash) in UI copy or docs | Replace with comma, colon, parentheses or two sentences |
-| `console\.(log|warn|debug)` or `debugger` in diff | Leftover debugging |
-| `font-weight:\s*(100|200|300)` on small text | Light text below 18px is hard to read |
-| `background-clip:\s*text` or `text-fill-color` with gradient | Gradient headings look generated |
-| `backdrop-blur` or `backdrop-filter` on static cards | Decorative glass; verify necessity and fallback |
-| `transition.*scale` or `hover:scale-` on many elements | Hover entertainment on everything |
-| `animation:.*infinite` on decorative dots or glows | Fake live status |
+Run `scripts/check-ui.mjs --help` for the rules the script checks, and use [tells](tells.md) as the single list of tells and their rule ids. Read and render the code as well; a search is a starting point.
 
 ## When you cannot render
 
@@ -268,14 +244,6 @@ A build task also ends with this report. If nothing is wrong, say so and stop.
 
 ## Reviewing DESIGN.md
 
-When the deliverable is DESIGN.md or the system behind it, review it for:
-
-- **Completeness:** the adopted format covers all required roles, without empty placeholders. Use nine sections for a new standalone record.
-- **Consistency:** every token referenced by a component exists; no unused or duplicate roles; type roles match typography; states covered for main components.
-- **Contrast:** each text and UI pair declared with light and dark values and checked; contrast ratios match computed values.
-- **Specificity:** do's and don'ts name this product's rules, not generic advice; signature element described; rejected options recorded.
-- **Honesty:** inferred values marked, dates current, unknown decisions listed instead of invented.
-- **Implementation match:** rendered UI uses the tokens and rules; if code disagrees, either the code or DESIGN.md is wrong and both need updating together.
-- **No brand leakage:** values and rules belong to this product; references are credited, not copied as assets.
+Review a DESIGN.md with the [review checklist](design-md.md#review-checklist) in design-md.md.
 
 A DESIGN.md that is thorough but unused by the code is documentation debt. In a read-only review identify the stale part. Update it only when implementing an authorised change.

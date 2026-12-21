@@ -451,6 +451,12 @@ const RULES = [
     find: matches(/\u2014/g),
   },
   {
+    id: 'money-precision', severity: 'polish', waivable: true, kinds: COPY,
+    what: 'A currency amount with four or more decimals ("$0.4200")',
+    message: 'Money uses the currency\'s standard precision; keep extra decimals only for unit rates the product bills that way',
+    find: matches(/(?:[$€£]\s?\d[\d,]*\.\d{4,}\b|\b\d[\d,]*\.\d{4,}\s?(?:USD|EUR|GBP)\b)/g),
+  },
+  {
     id: 'staccato-copy', severity: 'polish', waivable: true, kinds: UI,
     what: 'Slogan copy shaped "X. No Y." as a whole string or text node',
     message: '"X. No Y." slogan rhythm reads as generated; say the actual benefit in one sentence',
