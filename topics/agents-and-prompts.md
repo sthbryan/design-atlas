@@ -57,7 +57,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Craftwork](../sites/craftwork.md) — 40,000+ illustrations, mockups, fonts and templates; the Pro plan adds an OAuth MCP server and an agent setup wizard.
 - [Croqui](../sites/croqui.md) — Design canvas for coding agents where every frame is a real React file, reviewed and approved in place.
 - [Cuelume](../sites/cuelume.md) — Seventeen synthesised interaction cues wired by data attributes and bind(), with a full agents.md guide.
-- [daisyUI](../sites/daisyui.md) — MIT Tailwind plugin of semantic component classes and 35 themes; llms.txt doubles as a skill, paid Blueprint MCP.
+- [daisyUI](../sites/daisyui.md) — MIT Tailwind plugin of semantic component classes and themes; llms.txt doubles as a skill, paid Blueprint MCP.
 - [Deck.Gallery](../sites/deck-gallery.md) — Curated gallery of 240+ real presentation decks and 14,000+ slides, with an MCP connector and llms.txt for agents.
 - [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
 - [design.dev](../sites/design-dev.md) — Free generators for DESIGN.md, AGENTS.md, CLAUDE.md and more, plus component prompts and style packs; strict terms.
@@ -82,7 +82,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Fluenticons](../sites/fluenticons.md) — Free MCP server, HTTP API and CLI for Microsoft Fluent UI icons; no API key, with llms.txt.
 - [FlyonUI](../sites/flyonui.md) — Semantic Tailwind classes plus bundled Preline JS plugins; MIT with Preline Fair Use terms inherited, paid Pro blocks and MCP builder.
 - [Fragiola](../sites/fragiola.md) — Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
-- [Framer](../sites/framer.md) — Canvas website builder and host with an in-app agent, skills, and a bridge that lets Claude Code or Codex edit projects on branches.
+- [Framer](../sites/framer.md) — Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.
 - [GAIA UI](../sites/gaia-ui.md) — MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
 - [getdesign.md](../sites/getdesign-md.md) — ~73 free MIT brand-analysis DESIGN.md files with previews and a one-command CLI install.
 - [GetLayers](../sites/getlayers.md) — Paid library of WebGL scenes, gradients and cinematic templates, each copied as one prompt; MCP needs the top tier.

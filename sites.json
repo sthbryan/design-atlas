@@ -2891,7 +2891,7 @@
       "pricing": "freemium",
       "licence": "Free to browse. A standard submission costs $65 per site. Pro memberships were $6.70, $13.80 or $324 a month billed yearly at review, and courses cost $12 a month. The legal terms say all site material belongs to Awwwards and bar commercial reuse without permission. Featured sites stay the property of their makers",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "landing-love",
@@ -3060,9 +3060,9 @@
         "llms-txt"
       ],
       "pricing": "free",
-      "licence": "Free. MIT, and the FAQ says it may be used in commercial projects (repo `mui/base-ui`, about 11k GitHub stars at review)",
+      "licence": "Free. MIT, and the FAQ says it may be used in commercial projects (repo `mui/base-ui`, about 11.7k GitHub stars and `@base-ui/react` 1.10.0 at review)",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "shadcn-ui",
@@ -3283,7 +3283,7 @@
       "pricing": "freemium",
       "licence": "Free to browse and publish. Transactions on the free plan carry 15 to 30% platform fees. Behance Pro was US$9.99 a month at review, with a 7-day trial, 0% platform fees and an Adobe Portfolio site. Under Adobe's General Terms, creators keep ownership of their work and data mining or scraping is prohibited. Asset sellers set their own licence type for each asset",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "dribbble",
@@ -6322,7 +6322,7 @@
       "slug": "daisyui",
       "path": "sites/daisyui.md",
       "title": "daisyUI",
-      "description": "MIT Tailwind plugin of semantic component classes and 35 themes; llms.txt doubles as a skill, paid Blueprint MCP.",
+      "description": "MIT Tailwind plugin of semantic component classes and themes; llms.txt doubles as a skill, paid Blueprint MCP.",
       "url": "https://daisyui.com",
       "type": "style-library",
       "formats": "CSS component plugin for Tailwind CSS with themes, plus paid AI and design add-ons",
@@ -6339,9 +6339,9 @@
         "skill"
       ],
       "pricing": "freemium",
-      "licence": "the library is free under MIT (repo `saadeghi/daisyui`, about 42.5k GitHub stars at review). Paid extras: the Blueprint MCP server ($22 a month, $45 a quarter or $600 lifetime at review), Dashboard and Charts skills (from $29 and $39), a Figma library (from $49) and templates ($19 to $69)",
+      "licence": "the library is free under MIT (repo `saadeghi/daisyui`, about 43.2k GitHub stars at review). Paid extras: the Blueprint MCP server ($22 a month, $45 a quarter or $600 lifetime at review), Dashboard and Charts skills (from $29 and $39), a Figma library (from $49) and templates ($19 to $69)",
       "licence_class": "mixed",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "flyonui",
@@ -8242,7 +8242,7 @@
       "pricing": "freemium",
       "licence": "Free to browse and post. Pro plans for designers were $4, $8 or $99 a month billed yearly at review. Marketplace projects carry graduated platform fees: 10% down to 4% for designers, 5% down to 2% for clients, plus card processing. Members keep the rights to their work, but Dribbble may use it for marketing. The terms forbid scraping and copying site content",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "behance",
@@ -9288,9 +9288,9 @@
         "skill"
       ],
       "pricing": "freemium",
-      "licence": "Freemium and proprietary. Starter is free with limited files and up to 500 AI credits a month. Professional costs $16 per Full seat, $12 per Dev seat and $3 per Collab seat per month; Organization ($55/$25/$5) and Enterprise ($90/$35/$5) are billed yearly. The AI terms leave inputs and outputs with the customer. Community files are licensed by their creators, not by Figma",
+      "licence": "Freemium and proprietary. Starter is free with limited access and 150 AI credits a day, up to 500 a month. Professional costs $16 per Full seat (3,000 AI credits a month), $12 per Dev seat and $3 per Collab seat (500 credits each) per month; Organization ($55/$25/$5) and Enterprise ($90/$35/$5) are billed yearly. Extra AI credits are sold as an add-on. The AI terms leave inputs and outputs with the customer. Community files are licensed by their creators, not by Figma",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "shadcn-ui",
@@ -10143,10 +10143,10 @@
       "slug": "framer",
       "path": "sites/framer.md",
       "title": "Framer",
-      "description": "Canvas website builder and host with an in-app agent, skills, and a bridge that lets Claude Code or Codex edit projects on branches.",
+      "description": "Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.",
       "url": "https://framer.com",
       "type": "design-workspace",
-      "formats": "visual website builder and host · built-in AI agent and skills · external-agent bridge (`@framer/agent`) · Server API (npm) · template marketplace · llms.txt",
+      "formats": "visual website builder and host · built-in AI agent and skills · MCP server (preview) · external-agent bridge (`@framer/agent`) · Server API (npm) · template marketplace · llms.txt",
       "topics": [
         "landing-pages",
         "motion",
@@ -10154,15 +10154,16 @@
       ],
       "verdict": "very-useful",
       "agent": [
+        "mcp",
         "llms-txt",
         "cli",
         "api",
         "skill"
       ],
       "pricing": "freemium",
-      "licence": "Freemium and proprietary. Free includes a Framer subdomain, 1 GB bandwidth and 500 trial AI credits, and the pricing FAQ calls it ideal for non-commercial use. With yearly billing, Basic is $10 and Pro is $30 per site per month, with 1,000 and 3,000 agent credits. Extra editors are $20 a month, and Enterprise is custom. Customers keep ownership of their content. Marketplace templates come from Framer or third-party creators",
+      "licence": "Freemium and proprietary. Free includes a Framer subdomain, 5 GB bandwidth, 500 AI credits a month and the MCP server in preview, and the pricing FAQ calls it ideal for non-commercial use. Basic is $10 and Pro is $30 per site per month, with 1,000 and 3,000 credits; basic limits are 2 CMS collections and 50 GB bandwidth, Pro gives 10 collections, 100 GB, staging, branching and A/B testing as an add-on. MCP server is free during preview. Extra editors are $20 a month, viewers free, Enterprise custom. Customers keep ownership of their content. Marketplace templates come from Framer or third-party creators",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "motion-dev",
@@ -11605,7 +11606,7 @@
       "pricing": "free",
       "licence": "Free for everyone, including every plugin and commercial use / Webflow's proprietary \"Standard no-charge\" GSAP licence (not open source); the official `gsap-skills` repo is MIT",
       "licence_class": "proprietary-free",
-      "reviewed": "2026-09-25",
+      "reviewed": "2026-12-21",
       "status": "active",
       "related": [
         "motion-dev",

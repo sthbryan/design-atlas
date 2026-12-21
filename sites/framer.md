@@ -1,16 +1,16 @@
 ---
 title: Framer
-description: Canvas website builder and host with an in-app agent, skills, and a bridge that lets Claude Code or Codex edit projects on branches.
+description: Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.
 url: https://framer.com
 type: design-workspace
-formats: visual website builder and host · built-in AI agent and skills · external-agent bridge (`@framer/agent`) · Server API (npm) · template marketplace · llms.txt
+formats: visual website builder and host · built-in AI agent and skills · MCP server (preview) · external-agent bridge (`@framer/agent`) · Server API (npm) · template marketplace · llms.txt
 topics: [landing-pages, motion, agents-and-prompts]
 verdict: very-useful
-agent: [llms-txt, cli, api, skill]
+agent: [mcp, llms-txt, cli, api, skill]
 pricing: freemium
-licence: Freemium and proprietary. Free includes a Framer subdomain, 1 GB bandwidth and 500 trial AI credits, and the pricing FAQ calls it ideal for non-commercial use. With yearly billing, Basic is $10 and Pro is $30 per site per month, with 1,000 and 3,000 agent credits. Extra editors are $20 a month, and Enterprise is custom. Customers keep ownership of their content. Marketplace templates come from Framer or third-party creators
+licence: Freemium and proprietary. Free includes a Framer subdomain, 5 GB bandwidth, 500 AI credits a month and the MCP server in preview, and the pricing FAQ calls it ideal for non-commercial use. Basic is $10 and Pro is $30 per site per month, with 1,000 and 3,000 credits; basic limits are 2 CMS collections and 50 GB bandwidth, Pro gives 10 collections, 100 GB, staging, branching and A/B testing as an add-on. MCP server is free during preview. Extra editors are $20 a month, viewers free, Enterprise custom. Customers keep ownership of their content. Marketplace templates come from Framer or third-party creators
 licence_class: proprietary-paid
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [motion-dev, aura, spline, rive, figma, v0]
 ---
@@ -33,10 +33,11 @@ Open it for marketing sites, launch pages and portfolios that a designer or mark
 - **Branching and staging**: preview links, reviews and rollback before anything goes live
 - **Marketplace** of free and paid templates, components, plugins and vectors, useful as landing-page references even outside Framer
 - **Agent-readable output**: published pages can be served as Markdown by adding `?md`, and there is a help article on adding your own `llms.txt`
+- **MCP server preview**: the pricing page lists a Framer MCP server, free during preview, to connect AI tools to a Framer project
 
 ## Using it with agents
 
-Framer does not require an MCP server. The External Agents page gives an install prompt that runs `npx @framer/agent setup`, which installs two skills into your agent's skills folder. Running `/framer` then links Claude Code, Codex, Cursor, Antigravity or any agent with a terminal to a project you approve in the browser. The agent can read and write the canvas, components and CMS, and every change lands on a branch you review before publishing. External agents are free during the preview. Scripts can use the MIT `framer-api` Server API package with a per-project API key. Framer's own site publishes `llms.txt`, and most pages have Markdown versions.
+Framer now lists an MCP server in preview on its pricing page, free during preview. Its main route for coding agents is still the External Agents page: an install prompt runs `npx @framer/agent setup`, which installs two skills into your agent's skills folder. Running `/framer` then links Claude Code, Codex, Cursor, Antigravity or any agent with a terminal to a project you approve in the browser. The agent can read and write the canvas, components and CMS, and every change lands on a branch you review before publishing. External agents are free during the preview. Scripts can use the MIT `framer-api` Server API package with a per-project API key. Framer's own site publishes `llms.txt`, and most pages have Markdown versions.
 
 ## Watch out for
 

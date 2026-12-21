@@ -10,7 +10,7 @@ agent: [llms-txt, skill]
 pricing: free
 licence: Free for everyone, including every plugin and commercial use / Webflow's proprietary "Standard no-charge" GSAP licence (not open source); the official `gsap-skills` repo is MIT
 licence_class: proprietary-free
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [motion-dev, annnimate, animejs, scrolltide, reactbits]
 ---
@@ -20,7 +20,7 @@ related: [motion-dev, annnimate, animejs, scrolltide, reactbits]
 
 ## What it is
 
-GSAP (GreenSock Animation Platform) is a framework-agnostic JavaScript animation engine. It tweens any value JavaScript can reach: CSS, SVG, canvas, WebGL uniforms or plain objects. Timelines sequence those tweens. Webflow bought GreenSock and, in April 2025, made the whole toolset free, including the plugins that used to be members-only. That set now includes ScrollTrigger, ScrollSmoother, ScrollTo, DrawSVG, MorphSVG, MotionPath, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, Physics2D, CustomEase and GSDevTools, all in the single public `gsap` npm package. It was at 3.15.0 at review (April 2026), with about 4.7 million weekly downloads and 28.6k GitHub stars.
+GSAP (GreenSock Animation Platform) is a framework-agnostic JavaScript animation engine. It tweens any value JavaScript can reach: CSS, SVG, canvas, WebGL uniforms or plain objects. Timelines sequence those tweens. Webflow bought GreenSock and, in April 2025, made the whole toolset free, including the plugins that used to be members-only. That set now includes ScrollTrigger, ScrollSmoother, ScrollTo, DrawSVG, MorphSVG, MotionPath, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, Physics2D, CustomEase and GSDevTools, all in the single public `gsap` npm package. It was at 3.15.1 at review (December 2026), with millions of weekly downloads and about 32.6k GitHub stars.
 
 ## When to open it
 
@@ -39,7 +39,7 @@ GSAP (GreenSock Animation Platform) is a framework-agnostic JavaScript animation
 
 ## Using it with agents
 
-`gsap.com/llms.txt` indexes about 410 Markdown docs pages, from the API to resources such as "Common GSAP mistakes". The official `greensock/gsap-skills` repo (MIT, about 15.7k stars) holds eight Agent Skills: core, timeline, ScrollTrigger, plugins, utils, React, performance and other frameworks. Install them with `npx skills add https://github.com/greensock/gsap-skills` or as a Claude Code plugin marketplace. The licence FAQ says plainly that AI-generated GSAP code is allowed.
+`gsap.com/llms.txt` indexes about 410 Markdown docs pages, from the API to resources such as "Common GSAP mistakes". The official `greensock/gsap-skills` repo (MIT, about 20.2k stars at review) holds eight Agent Skills: core, timeline, ScrollTrigger, plugins, utils, React, performance and other frameworks. Install them with `npx skills add https://github.com/greensock/gsap-skills` or as a Claude Code plugin marketplace. The licence FAQ says plainly that AI-generated GSAP code is allowed.
 
 ## Watch out for
 

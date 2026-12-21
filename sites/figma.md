@@ -8,9 +8,9 @@ topics: [components, agents-and-prompts, typography-and-styles]
 verdict: very-useful
 agent: [mcp, llms-txt, cli, api, skill]
 pricing: freemium
-licence: Freemium and proprietary. Starter is free with limited files and up to 500 AI credits a month. Professional costs $16 per Full seat, $12 per Dev seat and $3 per Collab seat per month; Organization ($55/$25/$5) and Enterprise ($90/$35/$5) are billed yearly. The AI terms leave inputs and outputs with the customer. Community files are licensed by their creators, not by Figma
+licence: Freemium and proprietary. Starter is free with limited access and 150 AI credits a day, up to 500 a month. Professional costs $16 per Full seat (3,000 AI credits a month), $12 per Dev seat and $3 per Collab seat (500 credits each) per month; Organization ($55/$25/$5) and Enterprise ($90/$35/$5) are billed yearly. Extra AI credits are sold as an add-on. The AI terms leave inputs and outputs with the customer. Community files are licensed by their creators, not by Figma
 licence_class: proprietary-paid
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [shadcn-ui, kombai, open-design, penpot, framer, v0]
 ---
@@ -32,11 +32,12 @@ Open it whenever the design already exists in Figma and an agent has to build fr
 - **Variables and modes**: colour, number, string and boolean tokens with modes for themes or breakpoints, readable through the REST API, plugins and MCP
 - **Code Connect**: maps Figma components to React, HTML/Web Components, SwiftUI, Jetpack Compose or Storybook code. The `@figma/code-connect` CLI is MIT and was downloaded about 4.3 million times a month at review
 - **Figma Make**: prompt-to-code prototypes whose code resources can be handed to an agent through MCP
+- **Figma Specs**, **Figma Motion** and **Figma Sites**: beta products on the pricing page at review, with Motion and Sites on Full seats
 - **Developer docs** with an `llms.txt` index plus separate `llms.txt` files for the Plugin, Widget, REST and Code Connect references
 
 ## Using it with agents
 
-The recommended route is the remote MCP server at `https://mcp.figma.com/mcp`, authorised through OAuth. For Claude Code, Figma suggests its plugin (`claude plugin install figma@claude-plugins-official`), which bundles the server settings and agent skills; `claude mcp add --transport http figma https://mcp.figma.com/mcp` also works. Read tools include `get_design_context`, `get_variable_defs`, `get_screenshot`, `get_metadata` and `search_design_system`. `create_design_system_rules` drafts a rules file for your repo. Newer tools write back to the canvas: `use_figma` builds frames, components and variables, and `generate_figma_design` captures a rendered page into Figma. A desktop server running through the Figma app remains for organisations that need it. Figma's `mcp-server-guide` repo collects prompts, rules and skills (about 2,000 stars, no licence file at review).
+The recommended route is the remote MCP server at `https://mcp.figma.com/mcp`, authorised through OAuth. For Claude Code, Figma suggests its plugin (`claude plugin install figma@claude-plugins-official`), which bundles the server settings and agent skills; `claude mcp add --transport http figma https://mcp.figma.com/mcp` also works. Read tools include `get_design_context`, `get_variable_defs`, `get_screenshot`, `get_metadata` and `search_design_system`. `create_design_system_rules` drafts a rules file for your repo. Newer tools write back to the canvas: `use_figma` builds frames, components and variables, and `generate_figma_design` captures a rendered page into Figma. A desktop server running through the Figma app remains for organisations that need it. Figma's `mcp-server-guide` repo collects prompts, rules and skills (about 2,600 stars, no licence file at review).
 
 ## Watch out for
 

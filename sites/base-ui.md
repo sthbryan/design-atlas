@@ -8,9 +8,9 @@ topics: [components, documentation, agents-and-prompts]
 verdict: very-useful
 agent: [llms-txt]
 pricing: free
-licence: Free. MIT, and the FAQ says it may be used in commercial projects (repo `mui/base-ui`, about 11k GitHub stars at review)
+licence: Free. MIT, and the FAQ says it may be used in commercial projects (repo `mui/base-ui`, about 11.7k GitHub stars and `@base-ui/react` 1.10.0 at review)
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [shadcn-ui, base-cn, coss-ui, radix, headless-ui]
 ---
@@ -20,7 +20,7 @@ related: [shadcn-ui, base-cn, coss-ui, radix, headless-ui]
 
 ## What it is
 
-Base UI is a library of unstyled, accessible React components. It is built by a team that includes people from Radix, Floating UI and Material UI, and it sits in the MUI GitHub organisation. It ships as one tree-shakable package, `@base-ui/react` (renamed from `@base-ui-components/react`). Version 1.0 came out in December 2025, and releases have come roughly monthly since then, reaching v1.8.0 in September 2026. The docs list 37 components and 4 utilities. Most are the usual primitives (dialog, menu, popover, select, tabs, tooltip). Some are harder to find elsewhere: Combobox, Autocomplete, Number Field with scrubbing, OTP Field, Meter, Menubar, Toolbar, a Drawer with swipe-to-dismiss and Toast notifications. The components bundle no CSS. You style them with Tailwind, CSS Modules, CSS-in-JS or plain CSS, using the state data attributes that each part exposes.
+Base UI is a library of unstyled, accessible React components. It is built by a team that includes people from Radix, Floating UI and Material UI, and it sits in the MUI GitHub organisation. It ships as one tree-shakable package, `@base-ui/react` (renamed from `@base-ui-components/react`). Version 1.0 came out in December 2025, and releases have come roughly monthly since then, reaching v1.10.0 at review. The docs list 37 components and 4 utilities. Most are the usual primitives (dialog, menu, popover, select, tabs, tooltip). Some are harder to find elsewhere: Combobox, Autocomplete, Number Field with scrubbing, OTP Field, Meter, Menubar, Toolbar, a Drawer with swipe-to-dismiss and Toast notifications. The components bundle no CSS. You style them with Tailwind, CSS Modules, CSS-in-JS or plain CSS, using the state data attributes that each part exposes.
 
 ## When to open it
 
