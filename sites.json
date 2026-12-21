@@ -1104,6 +1104,7 @@
       "formats": "734 UI styles · 36 image-layer styles · 18 motion-layer styles · catalog.yaml · AGENTS.md · skills",
       "topics": [
         "inspiration",
+        "typography-and-styles",
         "agents-and-prompts",
         "design-tokens"
       ],
@@ -30123,6 +30124,7 @@
       "formats": "154 visual styles · tokens · component recipes · Tailwind constraints · prompts · MCP server · skill · CLI · registry",
       "topics": [
         "inspiration",
+        "typography-and-styles",
         "agents-and-prompts",
         "design-tokens"
       ],
@@ -32779,6 +32781,7 @@
       "formats": "67 UI styles · 10 categories · live demos · colour palettes · CSS and build notes · agent prompts",
       "topics": [
         "inspiration",
+        "typography-and-styles",
         "agents-and-prompts"
       ],
       "verdict": "useful",

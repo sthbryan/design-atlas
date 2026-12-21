@@ -106,7 +106,7 @@ const SYNONYM_MAX_SHARE = 0.25;
 const FUZZY_WEIGHT = { 1: 0.7, 2: 0.5 };
 const STATUS_FACTOR = { active: 1, stale: 0.85, broken: 0.7 };
 const MIN_SHARE_OF_BEST = 0.25;
-const STYLE_QUERY_FILLER = new Set(['site', 'sites', 'websit', 'websites', 'web', 'design', 'graphic', 'aesthetic', 'style']);
+const STYLE_QUERY_FILLER = new Set(['site', 'sites', 'websit', 'websites', 'web', 'design', 'graphic', 'aesthetic', 'style', 'art']);
 
 function unpack(packed) {
   const tf = new Map();
@@ -289,8 +289,9 @@ export function rank(sites, plan, corpus) {
       score += best;
     }
     if (score > 0) {
+      const isStyleGallery = site.type === 'gallery' && site.topics?.includes('typography-and-styles');
       const styleFactor = plan.visualStyle
-        ? (site.type === 'gallery' ? 1.6 : 1) * (site.topics?.includes('typography-and-styles') ? 1.6 : 1)
+        ? (isStyleGallery ? 1.6 : 1) * (site.topics?.includes('typography-and-styles') ? 1.6 : 1)
         : 1;
       out.push({ site, score: score * (STATUS_FACTOR[site.status] ?? 1) * styleFactor, match });
     }

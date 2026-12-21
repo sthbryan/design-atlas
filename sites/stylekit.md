@@ -4,7 +4,7 @@ description: Library of 154 visual UI styles with tokens, component recipes, Tai
 url: https://stylekit.top
 type: tool
 formats: 154 visual styles · tokens · component recipes · Tailwind constraints · prompts · MCP server · skill · CLI · registry
-topics: [inspiration, agents-and-prompts, design-tokens]
+topics: [inspiration, typography-and-styles, agents-and-prompts, design-tokens]
 verdict: very-useful
 agent: [mcp, skill, cli, registry]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [indexstyle, design-isms, ui-style-guide, retro-design-system]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md), [design-tokens](../topics/design-tokens.md)
+[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md), [design-tokens](../topics/design-tokens.md)
 
 # StyleKit
 

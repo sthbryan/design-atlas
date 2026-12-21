@@ -125,6 +125,33 @@ test('uncommon style searches keep style galleries and references near the top',
   }
 });
 
+test('second batch of uncommon styles ranks style references and avoids wrong corrections', () => {
+  const cases = [
+    { query: 'memphis design', top: ['memphis-milano'], styleRefs: 2 },
+    { query: 'solarpunk', first: 'terranil', expanded: ['eco'] },
+    { query: 'steampunk', expanded: ['dieselpunk'], top: ['metropius'], styleRefs: 2 },
+    { query: 'art deco', terms: ['deco'], expanded: ['ornamental'], top: ['poklonnaya9', 'metropius'], styleRefs: 2 },
+    { query: 'mid-century modern', styleRefs: 2 },
+    { query: 'synthwave', expanded: ['neon'], top: ['neon-museum', 'neocities', 'retrowave'], styleRefs: 2 },
+    { query: 'risograph', expanded: ['riso'], styleRefs: 2 },
+    { query: 'maximalism', expanded: ['bold'], top: ['memphis-milano'], styleRefs: 1 },
+    { query: 'pixel art', terms: ['pixel'], expanded: ['retro'], styleRefs: 2 },
+    { query: 'skeuomorphism', expanded: ['skeuomorphic'], top: ['frutiger-aero-archive'], styleRefs: 2 },
+  ];
+  for (const c of cases) {
+    const { code, out } = run('--search', c.query);
+    assert.equal(code, 0, c.query);
+    assert.deepEqual(out.search.corrected, [], c.query);
+    if (c.terms) assert.deepEqual(out.search.terms, c.terms, c.query);
+    for (const term of c.expanded ?? []) assert.ok(out.search.expanded.includes(term), `${c.query}: expected ${term} in expanded: ${out.search.expanded.join(', ')}`);
+    if (c.first) assert.equal(out.sites[0].slug, c.first, c.query);
+    const top5 = out.sites.slice(0, 5);
+    for (const slug of c.top ?? []) assert.ok(top5.some((s) => s.slug === slug), `${c.query}: ${slug} not in top 5: ${top5.map((s) => s.slug).join(', ')}`);
+    const styleRefs = top5.filter((s) => ['gallery', 'directory'].includes(s.type) && (s.topics ?? []).includes('typography-and-styles'));
+    assert.ok(styleRefs.length >= (c.styleRefs ?? 0), `${c.query}: expected at least ${c.styleRefs} style galleries or directories in top 5, got ${top5.map((s) => s.slug).join(', ')}`);
+  }
+});
+
 test('the default limit still applies', () => {
   const { out, stderr } = run('--search', 'components');
   assert.equal(out.shown, 12);

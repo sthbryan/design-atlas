@@ -4,7 +4,7 @@ description: Free reference of 67 UI design styles in 10 categories, each with a
 url: https://uistyleguide.com
 type: directory
 formats: 67 UI styles · 10 categories · live demos · colour palettes · CSS and build notes · agent prompts
-topics: [inspiration, agents-and-prompts]
+topics: [inspiration, typography-and-styles, agents-and-prompts]
 verdict: useful
 agent: [prompts]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [stylekit, design-isms, indexstyle, refactoring-ui]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md)
+[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
 # UI Style Guide
 

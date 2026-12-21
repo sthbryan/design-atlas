@@ -4,7 +4,7 @@ description: CC-BY catalogue of 734 UI design languages, 36 image-layer and 18 m
 url: https://github.com/starvingarc/agent-ui-atlas
 type: directory
 formats: 734 UI styles · 36 image-layer styles · 18 motion-layer styles · catalog.yaml · AGENTS.md · skills
-topics: [inspiration, agents-and-prompts, design-tokens]
+topics: [inspiration, typography-and-styles, agents-and-prompts, design-tokens]
 verdict: very-useful
 agent: [skill, api]
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [duply, designmd-me, stylekit, design-isms]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [agents-and-prompts](../topics/agents-and-prompts.md), [design-tokens](../topics/design-tokens.md)
+[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [agents-and-prompts](../topics/agents-and-prompts.md), [design-tokens](../topics/design-tokens.md)
 
 # Agent UI Atlas
 
