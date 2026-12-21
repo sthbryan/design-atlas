@@ -212,7 +212,7 @@ const outputs = new Map();
 for (const t of topics) {
   const members = listed.filter((s) => s.topics?.includes(t.slug)).sort(byTitle);
   let src = replaceBlock(t.path, t.src, 'sources',
-    members.map((s) => `- [${shownTitle(s)}](../sites/${s.slug}.md) — ${s.description}`).join('\n'));
+    members.map((s) => `- [${shownTitle(s)}](../sites/${s.slug}.md): ${s.description}`).join('\n'));
   const startHere = (t.body.match(/^## Start here\n([\s\S]*?)(?=^## )/m) ?? [])[1] ?? '';
   const picks = [...startHere.matchAll(/^- \[[^\]]*\]\(\.\.\/sites\/([a-z0-9-]+)\.md\)/gm)].map((m) => m[1]);
   if (picks.length > MAX_START_HERE) fail(t.path, `Start here has ${picks.length} entries; keep it to ${MAX_START_HERE}`);

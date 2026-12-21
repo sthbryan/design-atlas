@@ -11,369 +11,369 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 
 ## Start here
 
-- [Transitions.dev](../sites/transitions-dev.md) — curated product-UI transitions as portable CSS with reduced-motion guards, plus an agent skill that finds ad-hoc motion in your project.
-- [React Bits](../sites/reactbits.md) — hundreds of animated pieces (GSAP, three.js, Framer Motion) with an `llms.txt` index.
-- [Easing Wizard](../sites/easing-wizard.md) — a visual editor that turns springs and bounces into plain CSS `linear()` curves, with a free REST API, MCP server and Claude Code plugin.
-- [DialKit](../sites/dialkit.md) — an MIT live control panel for tuning springs, easing and timelines in the real component, with an agent-facing guide.
-- [60fps](../sites/60fps.md) — about 2,080 recorded interactions from shipped apps, with storyboards and a paid MCP that returns motion breakdowns.
+- [Transitions.dev](../sites/transitions-dev.md): curated product-UI transitions as portable CSS with reduced-motion guards, plus an agent skill that finds ad-hoc motion in your project.
+- [React Bits](../sites/reactbits.md): hundreds of animated pieces (GSAP, three.js, Framer Motion) with an `llms.txt` index.
+- [Easing Wizard](../sites/easing-wizard.md): a visual editor that turns springs and bounces into plain CSS `linear()` curves, with a free REST API, MCP server and Claude Code plugin.
+- [DialKit](../sites/dialkit.md): an MIT live control panel for tuning springs, easing and timelines in the real component, with an agent-facing guide.
+- [60fps](../sites/60fps.md): about 2,080 recorded interactions from shipped apps, with storyboards and a paid MCP that returns motion breakdowns.
 
 ## All sources
 
 <!-- atlas:sources:start -->
-- [60fps](../sites/60fps.md) — 2,000+ real iOS interaction recordings with storyboards, a glossary, llms.txt and a paid MCP that returns motion breakdowns.
-- [8bit.ai](../sites/8bit.md) — Enterprise AI site that turns a dark 3D logo and streaking light into a scroll-led introduction to its services.
-- [A-Frame](../sites/aframe.md) — An HTML-first framework for interactive WebXR scenes, with live 3D examples and a visual inspector.
-- [Aave Design & Engineering](../sites/aave-design.md) — Aave Labs’ engineering article pairs live glass-effect controls with a cross-browser SVG displacement and WebGL implementation.
-- [Abeto](../sites/abeto.md) — An interactive studio portfolio pairing a warm, illustrated botanical hero with realtime digital experiences.
-- [Aceternity UI](../sites/aceternity-ui.md) — 200+ React and Tailwind landing-page components, blocks and templates; 118+ components free, All-Access paid from $169 one-time.
-- [ACRONYM](../sites/acrnm.md) — The techwear benchmark with a bare alphanumeric product-code list and spec-sheet typography.
-- [Active Theory](../sites/active-theory.md) — A creative studio portfolio built around a dark, animated particle scene and a compact route into its project work.
-- [Amacro](../sites/amacro.md) — 86 full-screen theme and page reveal effects on View Transitions, delivered as copyable CSS snippets.
-- [Amanita Design](../sites/amanita-design.md) — Game studio site with an illustrated rotating feature, a tiled game catalogue and media-rich individual game pages.
-- [Amicro](../sites/amicro.md) — 170+ MIT React micro-interactions on a shadcn registry, with short stated easings, reduced-motion respected and an llms.txt.
-- [Anim8](../sites/anim8.md) — Browser editor that traces video into editable animated SVG and Lottie; MCP and CLI on Pro.
-- [Animata](../sites/animata.md) — Copy-in animated React components, 157 at review, browsed as moving previews rather than static screenshots.
-- [Animate UI](../sites/animate-ui.md) — Animated primitives for Radix UI, Base UI and React Aria, styled components and animated Lucide icons, with a CLI, Vue and a skill.
-- [Animated Icons](../sites/animated-icons.md) — 4,000+ recolourable Lottie/SVG/GIF icons; free tier plus one-time All-Access, no attribution needed.
-- [Animated shadcn/ui](../sites/animated-shadcn-ui.md) — Alpha MIT set of stock shadcn/ui components with Motion added, installed via its own CLI or npm package.
-- [Anime.js](../sites/animejs.md) — JavaScript animation engine (v4) with timelines, scroll, SVG, draggable, springs and WAAPI, a modular API and an easing editor.
-- [Animista](../sites/animista.md) — A live CSS animation workbench with preview objects, timing controls and copyable generated keyframes.
-- [Annnimate](../sites/annnimate.md) — 105 GSAP components in React, Vue and HTML from a studio, with an MCP for paid subscribers.
-- [Ansphare](../sites/ansphare.md) — Free gallery that pairs a design with its prompt, its DESIGN.md or a skill file you can drop into Claude or Cursor.
-- [Anti Studio](../sites/anti-studio.md) — Interaction sound design studio and engine: one theme object generates a coherent sound identity, free for personal use.
-- [Apex Legends](../sites/apex-legends.md) — A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
-- [Arc](../sites/arc-ui.md) — React components and interactive blocks with motion and live examples.
-- [Armin Unruh](../sites/armin-unruh.md) — An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
-- [Art of the Title](../sites/art-of-the-title.md) — Archive and editorial site about title sequences, with films, interviews, designer and studio credits and an RSS feed.
-- [ASCII Magic](../sites/ascii-magic.md) — Browser image and video studio for ASCII, dithering, mosaics and visual effects, with an MCP server for agents.
-- [ASCII Studio](../sites/ascii-studio.md) — Turns images, GIFs and video into ASCII animation and exports a self-contained React component.
-- [Astra Nova](../sites/astranova.md) — A sci-fi game ecosystem site with portal-entry interaction and layered lore panels over Unreal-style key art.
-- [Atelier UI](../sites/atelier-ui.md) — An interactive library of shader and motion components with a live preview, adjustable controls and copyable implementation prompts.
-- [Atomic Heart](../sites/atomic-heart.md) — Mundfish's atompunk game site with retro space-program chrome, red graphics, and badge emblem iconography.
-- [Awesmos](../sites/awesmos.md) — One-time paid library of 150 animated React components, 42 heroes and 20 templates, each with source and an AI prompt; MCP in the top plan.
-- [Awwwards](../sites/awwwards.md) — Paid-entry web design awards with jury-scored winners, interaction clips and studio credits; llms.txt plus a small awards API.
-- [Axis-Praxis](../sites/axis-praxis.md) — Browser playground for variable fonts, with sliders for axes, fit-to-width and layout demos for testing real fonts.
-- [Basement Studio](../sites/basement-studio.md) — A neo-brutalist studio site with hard edges, dark mode and bold motion, tagged across several style labels at once.
-- [BBC Motion Graphics Archive](../sites/bbc-motion-graphics-archive.md) — Ravensbourne archive of BBC motion graphics from the 1940s to early 2000s, searchable by programme, designer, genre and decade.
-- [Beamline UI](../sites/beamline-ui.md) — 240+ polished React components and 340+ complete product screens with real motion, sold once, wired for MCP.
-- [Bencho](../sites/bencho.md) — 38 live, tunable React blocks whose "Copy prompt" hands an agent full source plus token-mapping instructions.
-- [benday](../sites/benday.md) — An MIT React component that turns a logo into a halftone mark with 21 controllable loading and agent-state animations.
-- [Bethesda](../sites/bethesda.md) — A game studio hub with a dark theme, rounded cards, a franchise grid and a hidden navigation.
-- [beUI](../sites/beui.md) — MIT motion components, agent UI and charts with llms.txt, JSON API, agent skill and hosted MCP; paid Pro adds blocks and templates.
-- [Blizzard](../sites/blizzard.md) — A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
-- [BlueCanvas](../sites/bluecanvas.md) — Seoul digital studio showing live motion experiments, interactive web craft and selected client projects alongside its service work.
-- [Bounshy](../sites/bounshy.md) — A live Framer specimen for glitching text, particle trails and configurable colour treatments on hover.
-- [Browse.cool](../sites/browse-cool.md) — A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
-- [Bruno Simon](../sites/bruno-simon.md) — A playable 3D portfolio that turns project discovery into driving through a stylized low-poly world.
-- [Bruno Tome](../sites/bruno-tome.md) — A brutalist site with decorative typography, hover animation and a raw, editorial feel.
-- [Bungie](../sites/bungie.md) — A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
-- [Cameron's World](../sites/cameronsworld.md) — A web-collage of archived GeoCities GIFs and text with a fake Catscape Navigator browser and under-construction homes.
-- [Canvas UI](../sites/canvas-ui.md) — 35 GPU effects over live, clickable HTML in WebGL or WebGPU, for six frameworks through a shadcn registry.
-- [Canvas UI Qwen Demo](../sites/canvas-ui-qwen-demo.md) — An interactive Canvas UI showcase that previews shader effects over live HTML and keeps its controls and install snippets beside each example.
-- [Chornobyl Exclusion Zone — Banda](../sites/chornobyl-exclusion-zone.md) — Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
-- [Chrome Experiments](../sites/chrome-experiments.md) — Google's archive of creative browser experiments, with WebGL, sound and motion collections linked to their live demos.
-- [Chrome Music Lab](../sites/chrome-music-lab.md) — Google's hands-on music experiments, useful for studying playful grids, musical controls and sound-led visual interaction.
-- [Circle Loaders](../sites/circle-loaders.md) — 24 standalone animated SVG loading spinners.
-- [Code and Chill](../sites/code-and-chill.md) — Animated UI components and website templates in plain HTML, CSS and JS, with a licence for client work.
-- [CodePen](../sites/codepen.md) — Public interactive Pens and monthly challenges make it easy to study small web experiments, motion and interface details.
-- [Codrops](../sites/codrops.md) — Creative web demos, interaction tutorials and a handpicked site exhibition for expressive frontend design.
-- [Collect UI](../sites/collect-ui.md) — Daily feed of UI shots and motion clips, 150+ element categories with designer leaderboards.
-- [Componentry](../sites/componentry.md) — 53 animated React effects, from text and WebGL hero backgrounds to image effects, installed through the shadcn CLI.
-- [Craft](../sites/craft-gustavo-fior.md) — Short design-engineering notes pair practical interface principles with small live demos and before-and-after comparisons.
-- [CRETE](../sites/crete.md) — A biopunk roguelite site with fleshy mutation stills, organic plate frames, and DNA-rewriting copy.
-- [CSS Design Awards](../sites/css-design-awards.md) — A daily web-awards archive with jury ratings and links to featured sites, useful for current portfolio and campaign references.
-- [CSS Text Effects](../sites/css-text-effects.md) — 90 copy-ready animated text effects in pure CSS, with custom-property colour tokens.
-- [Cue](../sites/cue-design.md) — Hand-picked web interaction and UI component references with motion demos and prompts for recreating them.
-- [Cult UI](../sites/cult-ui.md) — Textured, distinctive marketing components and shader heroes built with Motion; paid blocks and templates.
-- [CyberBrokers](../sites/cyberbrokers.md) — A sci-fi IP site built as a fictional futuristic OS, with holographic interfaces and glitchy components.
-- [Cyberpunk 2077](../sites/cyberpunk-2077.md) — The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.
-- [Cyberpunk.net](../sites/cyberpunknet.md) — CD Projekt Red's dark-future site with neon-on-black modules and glitch/terminal-style labels.
-- [Der Baukasten](../sites/der-baukasten.md) — A concept page that commits to Bauhaus rules with primary colors, Futura type, and WebGL toy blocks.
-- [Design Engineer Tools](../sites/designengineer-tools.md) — One-page list of about 128 apps and sites a web design engineer uses, from galleries and component kits to 3D, capture and motion tools.
-- [Design Minis](../sites/design-minis.md) — Directory of small design tools filtered by category and price, including effects, backgrounds, motion, type and image editors.
-- [Design Spells](../sites/design-spells.md) — 337 hand-picked recordings of micro-interactions and easter eggs; llms.txt plus a Markdown homepage via Accept header.
-- [DesignBookmark Motion](../sites/design-bookmark-motion.md) — Library of animated UI components with free live previews, code and prompts for Claude and Codex, plus a paid Pro tier.
-- [Destiny](../sites/destiny.md) — Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.
-- [Detail (detail.design)](../sites/detail-design.md) — About 130 curated interface details (interaction, copy, accessibility, motion) with an installable agent skill for polish.
-- [Details](../sites/details.md) — About 3,784 hand-tagged captures at review of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.
-- [Devouring Details](../sites/devouring-details.md) — Rauno Freiberg's paid interactive manual on interaction craft, with 23 chapters and downloadable React prototypes.
-- [DialKit](../sites/dialkit.md) — MIT live control panel for tuning springs, easing, layout and timelines in React, Vue, Svelte, Solid and plain JS.
-- [dissolve](../sites/dissolve.md) — Open-source animated UI components for React Native and React, copied into your app with an agent prompt and CLI.
-- [Ditther](../sites/ditther.md) — A browser editor and effect gallery for pixel, dither, ASCII and print-like treatments across still images and motion.
-- [Dot Matrix](../sites/dot-matrix.md) — 90 dot-grid loading animations as a shadcn registry, with a props playground; licence is restrictive.
-- [DotForge](../sites/dotforge.md) — Browser tool with 51 animated effects, dither patterns and post-FX; exports PNG, video or an HTML embed.
-- [Drawably](../sites/drawably.md) — MIT hand-drawn UI controls that sketch fresh on each mount, keep native inputs and ship an agent.md.
-- [Dribbble](../sites/dribbble.md) — Huge shot-sharing community and designer marketplace for fast visual and motion exploration; mostly concepts, no agent access.
-- [Droppy (getdroppy.app)](../sites/getdroppy.md) — Mac utility landing page with a vivid blue hero, animated product films and a modular gallery of notch interactions.
-- [Dune: Spice Wars](../sites/dune-spice-wars.md) — A strategy game site with a sci-fi theme, scrollytelling and large fonts on a dark base.
-- [Eased UI](../sites/eased.md) — Motion-first React components for shadcn: 75 free MIT components, 60 Pro pieces, tuned springs, MCP server, agent skill and llms.txt.
-- [Easing Wizard](../sites/easing-wizard.md) — Visual CSS easing editor (Bézier, spring, bounce) with a free REST API, MCP server and Claude Code plugin.
-- [Easings.net](../sites/easings.md) — Open-source cheat sheet of 30 easing functions with live curves, CSS cubic-bezier values and TypeScript code.
-- [Elden Ring](../sites/elden-ring.md) — A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.
-- [Eldora UI](../sites/eldora-ui.md) — MIT animated landing-page components, text effects, device mockups and blocks, installed via the @eldoraui shadcn namespace, with llms.txt.
-- [Emil Kowalski's skills](../sites/emil-kowalski-skills.md) — Emil Kowalski's 19 motion-first skills: when to animate, exact curves and durations, springs, gestures, audits and mobile fixes.
-- [Epic Easing](../sites/epic-easing.md) — Easing curve generator with bezier, spring and bounce kinds, a property preview, and CSS, SCSS, Swift and Obj-C export.
-- [Everlatern Academy](../sites/everlatern.md) — A fictional university site split into Light, Green and Dark Academia quarters with chapter structure.
-- [Evil Buttons](../sites/evil-buttons.md) — 31 playful and stateful shadcn buttons, from hold-to-confirm and cooldowns to cursor-dodging joke CTAs.
-- [Evil Charts](../sites/evil-charts.md) — Animated shadcn chart components on Recharts or ECharts, with llms.txt, a skill and an MCP server.
-- [Exo Ape](../sites/exo-ape.md) — Motion-first studio portfolio: immersive project storytelling and carefully crafted interaction as the whole pitch.
-- [Eyecandy](../sites/eyecannndy.md) — Browse named visual techniques through short explanations and example clips, useful for motion and art-direction references.
-- [Fancy Components](../sites/fancy-components.md) — Playful MIT React effects: text swaps, variable-font play, Matter.js gravity, with llms.txt and shadcn registry.
-- [Filmagic](../sites/filmagic.md) — Paste a product URL and get a launch video, with free media tools for compressing, converting and resizing.
-- [Final Fantasy XIV](../sites/final-fantasy-xiv.md) — A fantasy MMO site with a rich, colourful palette, large character art and a dense, information-heavy layout.
-- [Firewatch](../sites/firewatch.md) — A launching-soon game page that uses a forest parallax effect, minimal layout and a newsletter signup to build anticipation.
-- [Fluid Functionalism](../sites/fluid-functionalism.md) — Spring-driven shadcn registry (Radix or Base UI) with proximity hover, AI chat parts and copy prompts.
-- [Foley](../sites/foley.md) — 28 UI sound cues in 7 families, synthesized live with Web Audio, MIT licensed, with an agents.md and no audio files.
-- [Folios.Gallery](../sites/folios-gallery.md) — 23 hand-picked, expressive designer and studio portfolio sites, split into Individual and Studio, from the curator of Browse.cool.
-- [ForgeUI](../sites/forgeui.md) — Animated SaaS components, blocks and templates via the @forgeui shadcn namespace; free code has a no-redistribution licence, Pro is $99 one-time.
-- [framecn](../sites/framecn.md) — Editframe video scenes, captions, transitions and WebGL shader backdrops; Editframe itself is licensed by headcount.
-- [Framer](../sites/framer.md) — Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.
-- [Frameset](../sites/frameset.md) — Search film and advertising frames by text or image, then open individual references to study composition, colour and camera treatment.
-- [FreeFrontend 404 Templates](../sites/freefrontend-404.md) — Coded 404 page examples with demos and source links, useful for interaction and markup ideas rather than visuals alone.
-- [Funshader](../sites/funshader.md) — Nine animated WebGL shader components, four landing pages and five heroes installed as source with the shadcn CLI.
-- [GetLayers](../sites/getlayers.md) — Paid library of WebGL scenes, gradients and cinematic templates, each copied as one prompt; MCP needs the top tier.
-- [gifenc](../sites/gifenc.md) — Small, fast pure-JavaScript GIF encoder with a color quantizer and palette mapping, for canvas frames in browser or Node.
-- [Gil Huybrecht](../sites/gil-huybrecht.md) — Art director portfolio using a black canvas, dense project thumbnails and a compact service and recognition index.
-- [glass-lens-react](../sites/glass-lens-react.md) — A React glass-surface demo showing how refractive controls behave over video, images, gradients and interface elements.
-- [glimm](../sites/glimm.md) — WebGL colour-band page transitions for React/Next.js, with a copyable agent prompt.
-- [Glisse](../sites/glisse.md) — MIT React components that reproduce Apple's Liquid Glass in the browser — switch, slider, tab bar, menu, input and the glass surface itself.
-- [God of War](../sites/god-of-war.md) — A cinematic game site with a dark, atmospheric base, large-scale imagery and a strong typographic hierarchy.
-- [Godly](../sites/godly.md) — A dark, masonry-style gallery for websites, app screens, logos and UI details, with focused routes for page sections and visual assets.
-- [Goodest](../sites/goodest.md) — Curated design inspiration gallery with 1,097 items across apps, websites, motion, 3D, logos and more.
-- [Google Evolving Identity](../sites/google-evolving-identity.md) — Google's 2015 identity story, with visual studies of its logotype, animated dots, compact G, color and product applications.
-- [Gradient Spin](../sites/gradient-spin.md) — A tiny React grid spinner swept by an OKLab-blended gradient wave, in four patterns.
-- [Grainient](../sites/grainient.md) — A curated library of smooth, grainy and animated gradients, plus a live shader editor for custom backgrounds.
-- [Great UI](../sites/great-ui.md) — 50 Motion and Tailwind components strong on page and theme transitions; the badge says MIT but the licence bars redistribution.
-- [Grimdark Magazine](../sites/grimdarkmagazine.md) — A dark SFF magazine with issue storefront and review-driven editorial on a black surface.
-- [GSAP](../sites/gsap.md) — Timeline animation engine, now free with every plugin under Webflow; llms.txt plus official agent skills.
-- [GT Maru](../sites/gt-maru.md) — A neo-brutalist site that uses animation clearly and meaningfully, with bold type and thick borders.
-- [GT Mechanik](../sites/gt-mechanik.md) — Grilli Type's cassette-futurist font microsite with signal-broadcast narrative and hardware-style controls.
-- [Halo Waypoint](../sites/halo-waypoint.md) — The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.
-- [Hellboy Web of Wyrd](../sites/hellboy-web-of-wyrd.md) — A single-page game launch site that turns Mike Mignola's comic art into the interface, with large areas of negative space and a controlled, occult palette.
-- [Heroicons Animated](../sites/heroicons-animated.md) — 316 Heroicons outline icons with hover animations built on Motion, via shadcn registry, npm and llms.txt.
-- [HEX Swipe File](../sites/hex-swipe-file.md) — Agency-maintained reference wall of brand, web, motion and product work, filterable by tag and presented in varied image sizes.
-- [Higgsfield](../sites/higgsfield.md) — A dark, media-led creative-suite landing page with chartreuse controls, cinematic previews and a compact product navigation.
-- [Hover States](../sites/hover-states.md) — An archive of about 1,775 experimental sites since 2012, each with a short note on its interaction and credits.
-- [HUDS+GUIS](../sites/huds-and-guis.md) — Editorial archive of fictional interfaces from film, TV, games and concepts, with articles, interviews, podcasts and design insights.
-- [Huxley Saga](../sites/huxley-saga.md) — A cinematic sci-fi site with scroll-driven title sequences and full-bleed 3D character renders.
-- [IconScout](../sites/iconscout.md) — Marketplace of 15M+ icons, Lottie animations, illustrations and 3D assets, with AI generators, API and MCP for agent workflows.
-- [Igloo Inc](../sites/igloo.md) — An Awwwards Site of the Year winner with an immersive 3D experience and scroll-driven interaction.
-- [Inspira UI](../sites/inspira-ui.md) — MIT animated component collection for Vue and Nuxt: 150 components for text effects, backgrounds, cards and visualizations, copied as source.
-- [Interfaces](../sites/interfaces.md) — Design-engineering magazine whose issues pair writing on type, motion and colour with interactive demos, source code and agent skills.
-- [interior.dev](../sites/interior-dev.md) — 54 carefully finished React micro-interactions with headless hooks, shadcn registry and llms-full.txt.
-- [Internet Artifacts](../sites/internet-artifacts-neal-fun.md) — Neal.fun's interactive timeline of early internet objects, built as a playful illustrated archive.
-- [Jakub Krehel Skills](../sites/jakubkrehel-skills.md) — MIT skill collection for reviewing and building product UI across accessibility, layout, motion, type, colour and copy.
-- [Jitter](../sites/jitter.md) — Browser motion design editor with animation presets, Lottie and video export, and AI features for variations and bulk edits.
-- [Keep Liminal](../sites/keepliminal.md) — An endless walk through spaces between spaces with empty office corridors and dreamlike poolrooms.
-- [Keyframery](../sites/keyframery.md) — MIT-licensed library of 99 UI SDK components for React, Vue and Svelte, animated in plain CSS with five switchable motion styles and agent skill.
-- [Kidus Yohannes](../sites/kidus-yohannes.md) — A dark portfolio that pairs a star-speckled introduction with a horizontal, section-by-section career journey.
-- [Kinetics](../sites/kinetics.md) — 153 spring-physics interaction effects in CSS, React and prompt form, with a live parameter editor.
-- [Kokonut UI](../sites/kokonut-ui.md) — Playful Motion components with AI inputs; llms.txt links per-component Markdown pages with full source.
-- [Konva](../sites/konva.md) — 2D canvas scene graph for interactive editors, whiteboards and diagrams, with drag, transforms, filters and export.
-- [Ladybug](../sites/theladybug.md) — Make wild visual effects in the browser, from ASCII and dither to halftone, with no plugins and no AI.
-- [Landing Love](../sites/landing-love.md) — 2,156 landing pages recorded as full-page scrolling videos, with GSAP, WebGL and Three.js collections.
-- [Lando Norris](../sites/lando-norris.md) — An Awwwards Site of the Year and Users' Choice winner with a polished, motorsport-driven design.
-- [Laser Drift](../sites/laser-drift.md) — A playable WebGL arcade game with a synthwave identity, neon low-poly worlds and a radio-station framing device.
-- [Launch Videos Gallery](../sites/launchvideos-gallery.md) — Daily feed of product launch videos posted on X, tagged by category and sorted by recency, with view counts showing which motion style travels.
-- [Lexington Motion — Atelier Reels](../sites/lexington-motion-atelier.md) — A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
-- [Libraries.dev](../sites/libraries-dev.md) — Nine MIT effect libraries and three on-device models for AI interfaces, with agent skill, llms.txt and copy-ready prompts.
-- [Libraries.dev: Thinking orbs](../sites/libraries-dev-orbs.md) — MIT React loading orbs with nine AI "thinking" states, copy-prompt buttons and an installable agent skill.
-- [Light Rails](../sites/light-rails.md) — Interactive editor for shaping animated light patterns with geometry, colour and timing controls, then exporting the result.
-- [Lightswind](../sites/lightswind.md) — Huge flashy 3D/WebGL and liquid-glass library with its own CLI, MCP server and llms-full.txt.
-- [Liquefy UI](../sites/liquefy-ui.md) — MIT React primitives with a live playground for tuning refractive glass, spring motion, and accessible component states.
-- [Liquid Glass](../sites/liquid-glass.md) — DOM-manipulation tool for real-time refractive "liquid glass" distortion effects.
-- [Liquid Glass Playground by Pallav](../sites/glass-projects-lab-demo.md) — A long-form playground that maps liquid-glass presets, parameters and interface uses into a browsable visual lab.
-- [Liquid Glass Web React](../sites/liquid-glass-web-react.md) — A detailed playground for draggable refractive lenses, with live controls for shape, light, colour fringing and motion.
-- [Liten UI](../sites/liten-ui.md) — Dark, depth-focused React component library with 46 documented examples, live previews and copyable implementation notes.
-- [Loader Buttons](../sites/loader-buttons.md) — 25 experimental loading-state buttons in WebGL, SVG, Canvas and CSS; no licence published.
-- [loading.dev](../sites/loading-dev.md) — 27 small React 19 spinners that inherit currentColor, with a Markdown page per spinner.
-- [loading.io](../sites/loading-io.md) — Generator for SVG, GIF, PNG and Lottie loaders, patterns, text animations and progress bars, with free CSS spinners under CC0.
-- [loadmo.re](../sites/loadmore.md) — Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
-- [Locomotive](../sites/locomotive.md) — Montreal studio portfolio pairing an audiovisual hero with a filterable work archive and detailed project pages.
-- [Loewe Brutalist (broken)](../sites/loewe-brutalist.md) — A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
-- [Lottie](../sites/lottiefiles.md) — Huge Lottie library, Creator editor with an MIT MCP, and dotLottie players; its licence and terms conflict.
-- [Lottie Web](../sites/lottie-web.md) — Airbnb's original Lottie player for the web, rendering After Effects JSON exports in SVG, canvas or HTML.
-- [Lottielab](../sites/lottielab.md) — Lottie editor for product teams, from Figma or After Effects imports to one animation file that ships to iOS, Android and web.
-- [Lucide Animated](../sites/lucide-animated.md) — 469 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
-- [Luna UI](../sites/luna-ui.md) — Framer startup templates and case studies with cinematic imagery, oversized type and scroll driven product showcases.
-- [Lusion](../sites/lusion.md) — A creative studio portfolio with sculptural 3D scenes, restrained typography and immersive project storytelling.
-- [Made in Webflow](../sites/made-in-webflow.md) — A searchable showcase of community websites, with category filters, live previews and an explicit cloneable-sites option.
-- [Magic UI](../sites/magic-ui.md) — 150+ animated React and Tailwind components and effects that install like shadcn/ui, positioned as its companion.
-- [MagicPattern](../sites/magicpattern.md) — A toolbox of live pattern, mesh-gradient, shader and background editors with image and code exports.
-- [Manim Community](../sites/manim.md) — Python framework and CLI for programmatic math and explainer animations, with scenes, LaTeX and video renders.
-- [Marathon](../sites/marathonthegame.md) — Bungie's game launch site pairs cinematic footage with acid-lime typography and a dense, game-like navigation rail.
-- [marked.dev](../sites/marked.md) — Save interfaces, interactions and motion from the web into collections your coding agent can read over MCP.
-- [Mascofast](../sites/mascofast.md) — Paid AI tool that turns text or photos into mascots, exported as transparent GIF, WebM or Lottie.
-- [Matheus Bulitini](../sites/matheusbulitini.md) — A Y2K-revival portfolio with chrome-inflated 3D logo, CRT-monitor nav icons, and a Winamp-style player.
-- [Memorables](../sites/memorables.md) — Curated archive of web, interface, motion, 3D, branding and typography work, searchable by tool, style and colour, with an MCP for Pro.
-- [mesh3d](../sites/mesh3d.md) — A hand-picked gallery of interactive Three.js and WebGL sites, with separate experiment and maker directories.
-- [Messenger](../sites/messenger.md) — A browser game's illustrated tiny-planet title screen, with a single contrasting entry action and an immersive 3D scene.
-- [MetalForge](../sites/metalforge.md) — Gallery and live editor for shader animations, with SwiftUI, React Native and web outputs and an MCP beta.
-- [Metro Exodus](../sites/metro-exodus.md) — A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.
-- [Metropius](../sites/metropius.md) — A dieselpunk noir game site with art-deco spires, vintage transit typography, and transmedia framing.
-- [MicroKit](../sites/microkit.md) — 49 React microinteractions with polished transitions, ready to copy and adapt.
-- [Microsoft Flight Simulator](../sites/microsoft-flight-simulator.md) — A majestic, cinematic launch site with a full-bleed header video, large navigation and a dark, premium tone built around flight.
-- [Molveau Skills](../sites/molveau-skills.md) — Review a generic interface with a source scanner, a direction exercise and separate checks for contrast, motion and copy.
-- [Mondobruto](../sites/mondobruto.md) — A concrete-terrarium art studio site with macro photography of raw concrete invaded by plants.
-- [morphicons](../sites/morphicons.md) — Tiny zero-dependency library that morphs any stroke icon into another using interruptible springs.
-- [Morphrig](../sites/morphrig.md) — Interactive manual on how SVG icon morphing works, with measured browser findings and llms-full.txt.
-- [Motion](../sites/motion-dev.md) — Former Framer Motion for React, JS and Vue: MIT core, free docs MCP and skill, paid Motion+ extras.
-- [Motion (motionin.design)](../sites/motionin.md) — A categorized gallery of interactive web sections with live examples and detailed motion specifications.
-- [Motion Canvas](../sites/motion-canvas.md) — MIT TypeScript animation library with a web editor for vector animations synced to voice-over.
-- [Motion Design Principles by Zajno](../sites/motion-zajno.md) — An interactive lesson site that demonstrates easing, stagger, masking, parallax, zoom and other interface motion techniques.
-- [Motion Primitives](../sites/motion-primitives.md) — Isolated, installable motion and text-effect components grouped by technique, quality over quantity.
-- [Motionimo](../sites/motionimo.md) — About 450 curated motion-graphics videos (brand films, explainers, logo stings) plus a directory of motion-design tools.
-- [MotionVideo](../sites/motionvideo.md) — Gallery of motion videos made by coding agents, each shown with the prompt that produced it, plus named moves and a free MCP catalogue.
-- [movements.dev](../sites/movements.md) — Six browser-tunable UI utilities and libraries for refining component details, from refractive glass to shimmer and shadows.
-- [Movulab](../sites/movulab.md) — Browser editor for looping animated type, with effect presets, typography controls and export options.
-- [Mucha Foundation](../sites/mucha.md) — The Mucha Foundation archive site with sinuous organic linework, floral panels, and Belle Époque palette.
-- [MUUUUU.ORG](../sites/muuuuu.md) — A Japanese design award gallery that highlights a daily site and tags work by composition, typography, color, motion and visual technique.
-- [Naughty Dog](../sites/naughty-dog.md) — A game studio site with polished key art up front, news cards and press coverage.
-- [NextWell Lab](../sites/nextwell-lab.md) — A portfolio lab of browser experiments with deep-linked 3D, interaction, game, clock and Pomodoro scenes.
-- [Nexvyn UI](../sites/nexvyn-ui.md) — 40 MIT spring-physics components for shadcn projects, from gooey dropdowns to eye-tracking password fields, via the @nexvyn namespace.
-- [Nike Why Do It?](../sites/nike-why-do-it.md) — A 2025 Nike campaign page documents its film, athlete photography and cinematic newsroom presentation as a dated brand example.
-- [Noho](../sites/noho.md) — An Awwwards Site of the Day winner with an energy-saving dark theme and 3D product interaction.
-- [NumberFlow](../sites/number-flow.md) — The standard animated-number component: Intl formatting, digit spins, grouping, React/Vue/Svelte/vanilla.
-- [ObsidianUI](../sites/obsidianui.md) — A free React component library whose live previews pair restrained documentation layouts with expressive hover and motion effects.
-- [Odyssey UI](../sites/odyssey-ui.md) — Animated primitives, AI chat parts and pricing blocks built on Animate UI, via the @odysseyui namespace; no licence file in the repo.
-- [OKOK Services](../sites/okok-services.md) — Singapore and Amsterdam studio portfolio with a black chrome hero and links to interactive client experiences.
-- [Ola](../sites/ola.md) — Small JavaScript library that interpolates numbers in real time, with no tick loop, for custom canvas and DOM motion.
-- [Oneko](../sites/oneko.md) — Cursor-chasing pixel cat for React via shadcn, with llms.txt and an agent prompt; sprite art not relicensed.
-- [OpenMotion](../sites/openmotion.md) — Free closed desktop app that drives your Claude Code or Codex CLI to turn a brief into editable launch videos; nothing for your own agent to call.
-- [OpenProcessing](../sites/openprocessing.md) — Community for p5.js creative coding, with a sketch gallery, browser editor, classes and open-source sketches to fork and remix.
-- [OpenShaderLibrary](../sites/openshader-library.md) — 117 shader effects written once and exported for React, React Native and SwiftUI, so web and native apps share the same visuals.
-- [OrbUI](../sites/orbui.md) — 113 animated React components for AI interfaces with design tokens, five motion personalities and a free tier of 20.
-- [OriginKit](../sites/originkit.md) — An interactive component catalogue for shader, cursor, animation and other high-impact web effects, with live parameter controls.
-- [Overtone](../sites/overtone.md) — Aarhus design studio site pairing a large pale gradient headline with a compact floating navigation and image-led project pages.
-- [Overwatch](../sites/overwatch.md) — Blizzard's team-based shooter site pairs a bright, optimistic hero roster with a full-screen video and a global nav.
-- [PaceUI](../sites/paceui.md) — React components, animated crafts, page blocks and app templates with live previews and a shadcn-compatible registry.
-- [Painting Loaders](../sites/painterly.md) — Slow p5.brush loaders that paint Monet-style scenes; each copies out as one standalone HTML file.
-- [Paper Animation](../sites/paperanimation.md) — Browser tool that turns one image or word into paper-fold and newspaper-clipping motion clips, exported as MP4 or GIF with a green screen.
-- [Paper Shaders](../sites/paper-shaders.md) — 30 zero-dependency WebGL2 canvas shaders for React or vanilla JS, Apache-2.0, with a full prop reference in llms.txt.
-- [Patatap](../sites/patatap.md) — A keyboard-driven sound and shape toy where each letter triggers a brief animated mark against a quiet canvas.
-- [Pattterns](../sites/pattterns.md) — Animated seamless background generator with 23 patterns, 160+ styles, cursor reactions, code exports and an MCP server on Pro.
-- [Pepsi visual identity 2023](../sites/pepsi-visual-identity-2023.md) — A 2023 Pepsi identity announcement pairs a bold wordmark and electric blue pulse with can, fleet and digital applications.
-- [Piixpal](../sites/piixpal.md) — 300+ free MIT animated UI components and templates, from pixel characters that live on the page to WebGL hero sections.
-- [Pin UI (broken)](../sites/pin-ui.md) — Six playful React components rebuilt from Pinterest interface shots, installed by shadcn URL; MIT per the site terms, brand new.
-- [Pixel Perfect UI](../sites/pixel-perfect.md) — A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
-- [Planes](../sites/useplanes.md) — 230+ animated React components for shadcn/ui and Next.js, shipped as React, Tailwind and Motion source.
-- [Playgrnd](../sites/playgrnd.md) — 52 free in-browser generative toys for backgrounds, patterns, posters and textures; no licence published.
-- [Poklonnaya 9](../sites/poklonnaya9.md) — An Awwwards Site of the Day for an Art Deco façade tower with gold-on-dark ornamental geometry.
-- [Polygonjs](../sites/polygonjs.md) — Node-based 3D editor that compiles scenes into three.js projects; the MIT version is frozen while a paid v2 continues the product.
-- [POP IS YOU SAKAE](../sites/pop-is-you-sakae.md) — A Nagoya event microsite that links pop-culture listings to a calendar and a filterable map of Sakae venues.
-- [Premotio](../sites/premotio.md) — Browser motion editor that turns still designs into looping videos with presets, plus a remote MCP server for Pro users.
-- [Prestige UI](../sites/prestige-ui.md) — Animated React components and page blocks for Tailwind and Motion, installed as source with the shadcn CLI; 48 free, rest paid.
-- [Problem Studio](../sites/problem-studio.md) — A studio site with complex distortion effects, oversized typography and a purposefully broken grid.
-- [Promo AI Videos (broken)](../sites/promo-ai-videos.md) — A searchable showcase of AI-made promotional videos, grouped by visual style, medium and aspect ratio.
-- [Public Domain Review](../sites/publicdomainreview.md) — An editorial journal of out-of-copyright art and literature with archival plates and cream-and-ink reading surface.
-- [PX Push](../sites/pxpush.md) — An Awwwards-winning Y2K site with liquid-chrome WebGL mark, CRT scanlines, and Winamp-era 3D chrome.
-- [Rare UI](../sites/rareui.md) — About 20 unusual Motion and Tailwind React components via the shadcn CLI; MIT + Commons Clause + visible attribution.
-- [Rauno's Field Notes #5](../sites/rauno-field-notes-5.md) — A video-backed interaction study of stacked sidebar cards, hover cues, hit areas and dismissal motion.
-- [React Bits](../sites/reactbits.md) — Large catalogue of animated React components and WebGL backgrounds (GSAP, three.js, Framer Motion) with an llms.txt index.
-- [ReactDrops](../sites/reactdrops.md) — React components, animations and effects to preview live and bring into your next project.
-- [Reelfolio](../sites/reelfolio.md) — A showreel maker whose template previews demonstrate ways to stage interface screenshots as short motion sequences.
-- [Refs](../sites/refs-video.md) — Motion design video archive with 615 films, filters by shape and length, shot breakdowns and an MCP server for agents.
-- [Remocn](../sites/remocn.md) — 308 Remotion video components plus an agent skill that composes launch and demo videos from them.
-- [Remotion](../sites/remotion.md) — React framework for making videos and motion graphics as code, with Studio preview and rendering.
-- [Remotion Agent Skills](../sites/remotion-skills.md) — Official agent skills for Remotion video projects, covering creation, markup, maps, captions, rendering and upgrades.
-- [Retrowave](../sites/retrowave.md) — A synthwave site with scroll-to-accelerate neon night drive, grid horizon, striped sun, and chrome lettering.
-- [Reverse UI](../sites/reverse-ui.md) — 68 animated React feature illustrations and shader effects for SaaS pages; 19 free, the rest a one-time paid licence. MUI and Emotion.
-- [RewampUI](../sites/rewampui.md) — About 75 animated React navbars, backgrounds, toggles and cursors with a copy CLI and per-component prompts; designs are admitted remixes.
-- [Riot Games](../sites/riot-games.md) — A studio site with a dark editorial grid where game-cover photography carries the colour and crimson acts as a text-and-border accent.
-- [Ripplix](../sites/ripplix.md) — Real-app UI microinteractions and motion clips, searchable by product, interaction and platform.
-- [Rive](../sites/rive.md) — Agent-native 2D and 3D engine with an RML-based CLI, MIT runtimes and a paid editor; free exports play a splash screen.
-- [Rockstar Games](../sites/rockstar-games.md) — A cinematic studio site with a full-viewport marquee, thumbnail grids and minimal chrome.
-- [Rolling Number](../sites/rolling-number.md) — Interruptible rolling digits and split-flap text for DOM, React and Solid, with llms.txt and Markdown docs.
-- [Roze Bunker](../sites/roze-bunker.md) — A Dutch syrup brand uses art-journal aesthetics, broken grids and animations for a DIY neo-brutalist feel.
-- [Ruru UI (stale)](../sites/ruru-ui.md) — Small Radix and Tailwind v3 library with its own CLI; its author says it is no longer maintained.
-- [Sanrio Games](../sites/sanrio-games.md) — Character game hub with a pastel opening, illustrated gallery and a vivid rhythm-game page built from long visual sections.
-- [Saved](../sites/saved.md) — Daily design gallery with filters for web, interfaces, branding, motion, 3D, illustration, typography and posters.
-- [Savee](../sites/savee.md) — Editorial motion-template shop with After Effects, Figma and Jitter previews for studying kinetic type and product compositions.
-- [SceneAI](../sites/sceneai.md) — Curated landing-page prompts, animated backgrounds and gradients for studying expressive web sections and motion.
-- [Scorn](../sites/scorn.md) — Ebb Software's biomechanical horror site with Giger-esque organic architecture and fleshy growth imagery.
-- [Screen Movie](../sites/screen-movie.md) — A macOS recording and motion editor whose site shows cinematic ways to frame, zoom and animate product demos.
-- [Scritto](../sites/scritto.md) — MIT web component that animates only the characters that change in any string.
-- [Scroll Shaders](../sites/scrollshaders.md) — Paid library of 117 looping WebGL backgrounds, shader components and 6K stills, sold as paste-in code or as MP4 for tools that take no code.
-- [Scrolltide](../sites/scrolltide.md) — Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.
-- [Sera UI](../sites/sera-ui.md) — About 90 MIT animated React and Tailwind components via shadcn registry URLs; now owned by Pimjo, repo quiet since February 2026.
-- [Shader Gradient](../sites/shader-gradient.md) — Web editor, Figma and Framer plugins and an MIT React component for looping 3D shader gradients.
-- [Shaders](../sites/shaders.md) — MIT WebGPU component library with 200 shader effects for React, Vue, Svelte and Solid, plus a paid pro library, visual editor and MCP server.
-- [Shane Chellam](../sites/shane-chellam.md) — An interactive portfolio that turns a career into a four-stop 3D bike journey with a clear one-page recruiter route.
-- [Shifty](../sites/shifty.md) — Lightweight TypeScript tweening engine with promises, playback control and hooks, built to sit under custom animation code.
-- [Shotreel](../sites/shotreel.md) — Browser studio that turns still images into looping showcase videos with 174 templates; free 720p tier, Pro $9/mo or $149 once.
-- [SIGNALIS](../sites/signalis.md) — Rose Engine's cassette-futurist survival horror site with austere terminal aesthetics and cold-war retro-tech.
-- [Skiper UI](../sites/skiper-ui.md) — Numbered, polished recreations of well-known designers' interactions; small free subset, murky licence.
-- [slot-text](../sites/textmotion.md) — Tiny slot-machine text roll for buttons, statuses and counters; copy-ready usage doc for agents.
-- [Smooth UI](../sites/smooth-ui.md) — 198 MIT animated components with a large AI-interface set, llms.txt, JSON catalog and a no-auth REST API.
-- [SNASK](../sites/snask.md) — Stockholm creative agency portfolio with a dramatic video hero, oversized rounded type and a stream of image-led case pages.
-- [Sona UI](../sites/sona-ui.md) — Small MIT set of accessible animated React components with an agent manifest, catalog, skill and read-only API through shadcn.
-- [Sora UI](../sites/sora-ui.md) — Animated React component registry with live motion demos and ready-made layout showcases.
-- [Space Jam 1996](../sites/spacejam1996.md) — The untouched 1996 Warner Bros. site with table layout, frames, starfield background, and pixel art.
-- [Space UI Sounds](../sites/spaceui-sounds.md) — Procedural Web Audio UI sounds with an interactive studio: 27 triggers, brand voice seeds and zero audio files.
-- [Spell UI](../sites/spell-ui.md) — Small, refined MIT set strong on text reveal animations, playful buttons and light-ray backgrounds.
-- [Spline](../sites/spline.md) — Browser and desktop 3D tool with an event system, code and glTF export, and an MCP server in the desktop app.
-- [Spotify Wrapped 2021](../sites/spotify-wrapped-2021.md) — Spotify’s 2021 Wrapped interview explains a campaign-specific ribbon, symbols, motion and digital applications through contemporary examples.
-- [Squints](../sites/squints.md) — Free Chrome extension that measures spacing, identifies type and colour, and slows or scrubs animations on any live page.
-- [SSGOI](../sites/ssgoi.md) — Page transitions for any router, named as a small vocabulary — zoom, drill, sheet, fade — with real apps rebuilt to demonstrate each.
-- [Starbucks Holiday Ad (2024)](../sites/starbucks-holiday-ad-2024.md) — A stop-motion holiday film that places Starbucks green, the Siren and red seasonal details inside densely staged miniature scenes.
-- [Studio Brot](../sites/studio-brot.md) — A German creative agency site that combines bare-bones construction with motion and cursor effects for a quirky, personal feel.
-- [Studio Dumbar](../sites/studio-dumbar.md) — Rotterdam studio portfolio for bold visual identities, motion systems and expressive typography.
-- [Studio Yukiko](../sites/studio-yukiko.md) — Berlin studio portfolio pairing a condensed display face with a varied project grid, category filters and editorial case studies.
-- [Subframe Motion](../sites/subframe-motion.md) — 309 MIT React and WebGL motion examples you can copy out, exposed to agents through a Motion MCP server.
-- [Supermassive Games](../sites/supermassive-games.md) — Game studio site built around cinematic title art, with a poster catalogue and dedicated pages for its narrative games.
-- [Swift Pieces](../sites/swift-pieces.md) — Animated SwiftUI components for iOS with live interaction previews, single-file source and agent installation paths.
-- [Syntax UI (stale)](../sites/syntax-ui.md) — MIT copy-paste Tailwind and Framer Motion buttons, loaders, blocks and effects; mostly dormant, with some docs pages erroring at review.
-- [Tails Noir](../sites/tails-noir.md) — A post-noir detective game site set in dystopian Vancouver with a raccoon private eye.
-- [TakayuStudio](../sites/takayu-studio.md) — Game UI designer's studio site connecting a motion portfolio, game UI references, browser tools and a structured course path.
-- [Taste Skill](../sites/taste-skill.md) — Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
-- [Terra Nil](../sites/terranil.md) — Free Lives' eco-reclamation game site with lush biomes, hand-drawn field-guide motif, and real conservation partnership.
-- [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
-- [THE FINALS](../sites/the-finals.md) — Embark's game-show shooter site with Vectorheart graphics, saturated blocks, broadcast-style modular sections.
-- [The Gilded Bog](../sites/gildedbog.md) — An artist-made site with field-guide specimens, trinket guardians, and a damp-forest taxonomy.
-- [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
-- [The Pudding](../sites/the-pudding.md) — Visual essays that turn data and reported stories into distinctive, interactive editorial experiences.
-- [Theatre.js (stale)](../sites/theatrejs.md) — In-browser keyframe editor for THREE.js and R3F scenes; Apache core, AGPL studio, stalled since 2024.
-- [Thinking Orbs](../sites/thinking-orbs.md) — Animated React and JavaScript status indicators for AI interfaces, with a live gallery of states, shapes and rendering styles.
-- [Three.js](../sites/threejs.md) — The default MIT WebGL/WebGPU library: 621 examples at review, an editor, TSL, and an llms.txt with rules for code generators.
-- [Tokokino](../sites/tokokino.md) — A browser editor with reusable device-frame, screenshot and animated product-demo compositions.
-- [Torph](../sites/torph.md) — Dependency-free text morphing for changing labels, with place-value number rolls and springs.
-- [Toukana Interactive](../sites/toukana-interactive.md) — Indie studio site with a split game carousel, numbered project stories and colorful game art framing clear platform links.
-- [Transitions.dev](../sites/transitions-dev.md) — Curated product-UI transitions as portable CSS, with an agent skill, CLI and live Refine timeline.
-- [Turion Space](../sites/turion-space.md) — A space-infrastructure brand with dark orbital 3D visuals and oversized technical display type.
-- [TweenJS](../sites/tweenjs.md) — Part of CreateJS, a chained tweening library for JavaScript object properties and CSS styles, last updated in 2023.
-- [Two.js](../sites/two-js.md) — Renderer-agnostic 2D drawing API in JavaScript, with the same scene graph running in SVG, canvas or WebGL.
-- [UI Labs](../sites/uilabs.md) — Mariana Castilho's dozen live Framer Motion experiments with morphing toolbars, popovers and widgets; demo-only.
-- [UI Layouts](../sites/ui-layouts.md) — 300+ MIT animated React components and sections with a shadcn registry, an MCP server and a paid Pro block site.
-- [UI Skills](../sites/ui-skills.md) — 306 design-engineering skills from 84 authors, with a routing skill, CLI, MCP and 18 real company DESIGN.md files.
-- [ui.camera](../sites/ui-camera.md) — Puts UI screenshots in a 3D scene for angled 4K stills and camera-move videos; commercial use needs Pro.
-- [uibrik](../sites/uibrik.md) — Animated React components and blocks with 158 free and 256 Pro items, a shadcn registry, MCP access and a one-time Pro licence.
-- [UIC School of Design Year End Show 2025](../sites/uic-year-end-show-2025.md) — UIC's student exhibition splits work into undergraduate and graduate cohorts, with discipline filters and individual thesis excerpts.
-- [Uiuno](../sites/uiuno.md) — Early shadcn workspace where a bot collects motion and shader effects into registries; credit to originals is lost.
-- [Unicorn Studio](../sites/unicorn-studio.md) — A visual shader editor with a gallery of animated, interactive graphics that can be embedded on websites.
-- [unlumen UI](../sites/unlumen-ui.md) — Animated React registry forked from Animate UI, with motion primitives, copyable components and a paid Pro set.
-- [Unseen Studio](../sites/unseen.md) — Studio portfolio with a pastel 3D world, expressive serif and sans typography, and a filtered project grid.
-- [unstill](../sites/unstill.md) — Copy-paste React components, motion pieces, shaders and complete sites; free core, Pro prompts, Studio adds source and MCP.
-- [useAnimations](../sites/useanimations.md) — 87 free micro-animated icons (SVG + Lottie) and a React package; attribution required, licence inconsistent.
-- [useLayouts](../sites/uselayouts.md) — 13 animated navigation components for React in a free MIT collection of 69, each a single TypeScript file or a shadcn CLI install.
-- [User Interface Wiki](../sites/user-interface-wiki.md) — Raphael Salaja's nine demo-rich articles on motion, sound and type, installable as a 152-rule agent skill.
-- [Valorant](../sites/valorant.md) — A tactical shooter site with a dark base, neon accents and sharp, angular UI elements.
-- [Vaporware 94](../sites/vaporware94.md) — A vaporwave FPS marketing site with pastel mall concourse, marble statues, Windows 95 screens, and VHS static.
-- [Vaporwave Art](../sites/vaporwaveart.md) — A vaporwave archive and print shop with gallery, generator, radio, and pink-sun marble-bust wallpapers.
-- [Velora UI](../sites/velora-ui.md) — New MIT set of 100 animated shadcn components, 31 blocks and a free landing template, each with size and dependency counts.
-- [Vengeance UI](../sites/vengeance-ui.md) — MIT animated hover, text and scroll effects plus landing blocks for Next.js, installed with shadcn from a GitHub-hosted registry.
-- [Vessa](../sites/vessa.md) — Paid hosted brand guidelines with motion tokens, a public brand.json and llms.txt per brand, and an OAuth MCP.
-- [Viewport UI](../sites/viewport-ui.md) — A visual gallery of web, mobile and motion references, with category filters and individual design records linked to their sources.
-- [Vucko](../sites/vucko.md) — A motion identity studio portfolio with vivid brand case studies and a modular, clock-and-project rail.
-- [Warhammer 40,000](../sites/warhammer.md) — Games Workshop's grimdark hub with cinematic key art, faction taxonomies, and lore-first copy.
-- [Watermelon UI](../sites/watermelon-ui.md) — MIT shadcn registry of 850+ components, blocks and dashboards with a keyless public API, llms.txt and a hosted MCP server.
-- [Wensity UI](../sites/wensity-ui.md) — 115 animated React components, 57 primitives and 87 blocks in one design language, with a CLI, MCP server, skills and a free background studio.
-- [What Ships](../sites/what-ships.md) — About 2,220 startup launch videos from X, with llms.txt, an OpenAPI description and a JSON index.
-- [Wuchang: Fallen Feathers](../sites/wuchang-fallen-feathers.md) — An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.
-- [WunderUI](../sites/wunderui.md) — Agentic React and Figma design system with 194 components, 285 screens, 181 motion effects, MCP, skills and DESIGN.md.
-- [YouTube Rewind](../sites/youtube-rewind.md) — A mosaic grid of memories with neo-brutalist styling, letting users explore the past through a collection of clips.
-- [Zero Project Backrooms](../sites/zero-project.md) — A three.js liminal-space walkthrough with procedural world generation and ambient sound.
-- [Zian Lu](../sites/zian-lu.md) — Shanghai designer's portfolio spanning brand identity, typography and motion experiments, with concise credits and project context.
-- [Zoomquilt](../sites/zoomquilt.md) — A collaborative painting built as a seamless infinite zoom, useful for studying continuous visual transitions and layered surreal scenes.
+- [60fps](../sites/60fps.md): 2,000+ real iOS interaction recordings with storyboards, a glossary, llms.txt and a paid MCP that returns motion breakdowns.
+- [8bit.ai](../sites/8bit.md): Enterprise AI site that turns a dark 3D logo and streaking light into a scroll-led introduction to its services.
+- [A-Frame](../sites/aframe.md): An HTML-first framework for interactive WebXR scenes, with live 3D examples and a visual inspector.
+- [Aave Design & Engineering](../sites/aave-design.md): Aave Labs’ engineering article pairs live glass-effect controls with a cross-browser SVG displacement and WebGL implementation.
+- [Abeto](../sites/abeto.md): An interactive studio portfolio pairing a warm, illustrated botanical hero with realtime digital experiences.
+- [Aceternity UI](../sites/aceternity-ui.md): 200+ React and Tailwind landing-page components, blocks and templates; 118+ components free, All-Access paid from $169 one-time.
+- [ACRONYM](../sites/acrnm.md): The techwear benchmark with a bare alphanumeric product-code list and spec-sheet typography.
+- [Active Theory](../sites/active-theory.md): A creative studio portfolio built around a dark, animated particle scene and a compact route into its project work.
+- [Amacro](../sites/amacro.md): 86 full-screen theme and page reveal effects on View Transitions, delivered as copyable CSS snippets.
+- [Amanita Design](../sites/amanita-design.md): Game studio site with an illustrated rotating feature, a tiled game catalogue and media-rich individual game pages.
+- [Amicro](../sites/amicro.md): 170+ MIT React micro-interactions on a shadcn registry, with short stated easings, reduced-motion respected and an llms.txt.
+- [Anim8](../sites/anim8.md): Browser editor that traces video into editable animated SVG and Lottie; MCP and CLI on Pro.
+- [Animata](../sites/animata.md): Copy-in animated React components, 157 at review, browsed as moving previews rather than static screenshots.
+- [Animate UI](../sites/animate-ui.md): Animated primitives for Radix UI, Base UI and React Aria, styled components and animated Lucide icons, with a CLI, Vue and a skill.
+- [Animated Icons](../sites/animated-icons.md): 4,000+ recolourable Lottie/SVG/GIF icons; free tier plus one-time All-Access, no attribution needed.
+- [Animated shadcn/ui](../sites/animated-shadcn-ui.md): Alpha MIT set of stock shadcn/ui components with Motion added, installed via its own CLI or npm package.
+- [Anime.js](../sites/animejs.md): JavaScript animation engine (v4) with timelines, scroll, SVG, draggable, springs and WAAPI, a modular API and an easing editor.
+- [Animista](../sites/animista.md): A live CSS animation workbench with preview objects, timing controls and copyable generated keyframes.
+- [Annnimate](../sites/annnimate.md): 105 GSAP components in React, Vue and HTML from a studio, with an MCP for paid subscribers.
+- [Ansphare](../sites/ansphare.md): Free gallery that pairs a design with its prompt, its DESIGN.md or a skill file you can drop into Claude or Cursor.
+- [Anti Studio](../sites/anti-studio.md): Interaction sound design studio and engine: one theme object generates a coherent sound identity, free for personal use.
+- [Apex Legends](../sites/apex-legends.md): A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
+- [Arc](../sites/arc-ui.md): React components and interactive blocks with motion and live examples.
+- [Armin Unruh](../sites/armin-unruh.md): An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
+- [Art of the Title](../sites/art-of-the-title.md): Archive and editorial site about title sequences, with films, interviews, designer and studio credits and an RSS feed.
+- [ASCII Magic](../sites/ascii-magic.md): Browser image and video studio for ASCII, dithering, mosaics and visual effects, with an MCP server for agents.
+- [ASCII Studio](../sites/ascii-studio.md): Turns images, GIFs and video into ASCII animation and exports a self-contained React component.
+- [Astra Nova](../sites/astranova.md): A sci-fi game ecosystem site with portal-entry interaction and layered lore panels over Unreal-style key art.
+- [Atelier UI](../sites/atelier-ui.md): An interactive library of shader and motion components with a live preview, adjustable controls and copyable implementation prompts.
+- [Atomic Heart](../sites/atomic-heart.md): Mundfish's atompunk game site with retro space-program chrome, red graphics, and badge emblem iconography.
+- [Awesmos](../sites/awesmos.md): One-time paid library of 150 animated React components, 42 heroes and 20 templates, each with source and an AI prompt; MCP in the top plan.
+- [Awwwards](../sites/awwwards.md): Paid-entry web design awards with jury-scored winners, interaction clips and studio credits; llms.txt plus a small awards API.
+- [Axis-Praxis](../sites/axis-praxis.md): Browser playground for variable fonts, with sliders for axes, fit-to-width and layout demos for testing real fonts.
+- [Basement Studio](../sites/basement-studio.md): A neo-brutalist studio site with hard edges, dark mode and bold motion, tagged across several style labels at once.
+- [BBC Motion Graphics Archive](../sites/bbc-motion-graphics-archive.md): Ravensbourne archive of BBC motion graphics from the 1940s to early 2000s, searchable by programme, designer, genre and decade.
+- [Beamline UI](../sites/beamline-ui.md): 240+ polished React components and 340+ complete product screens with real motion, sold once, wired for MCP.
+- [Bencho](../sites/bencho.md): 38 live, tunable React blocks whose "Copy prompt" hands an agent full source plus token-mapping instructions.
+- [benday](../sites/benday.md): An MIT React component that turns a logo into a halftone mark with 21 controllable loading and agent-state animations.
+- [Bethesda](../sites/bethesda.md): A game studio hub with a dark theme, rounded cards, a franchise grid and a hidden navigation.
+- [beUI](../sites/beui.md): MIT motion components, agent UI and charts with llms.txt, JSON API, agent skill and hosted MCP; paid Pro adds blocks and templates.
+- [Blizzard](../sites/blizzard.md): A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
+- [BlueCanvas](../sites/bluecanvas.md): Seoul digital studio showing live motion experiments, interactive web craft and selected client projects alongside its service work.
+- [Bounshy](../sites/bounshy.md): A live Framer specimen for glitching text, particle trails and configurable colour treatments on hover.
+- [Browse.cool](../sites/browse-cool.md): A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
+- [Bruno Simon](../sites/bruno-simon.md): A playable 3D portfolio that turns project discovery into driving through a stylized low-poly world.
+- [Bruno Tome](../sites/bruno-tome.md): A brutalist site with decorative typography, hover animation and a raw, editorial feel.
+- [Bungie](../sites/bungie.md): A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
+- [Cameron's World](../sites/cameronsworld.md): A web-collage of archived GeoCities GIFs and text with a fake Catscape Navigator browser and under-construction homes.
+- [Canvas UI](../sites/canvas-ui.md): 35 GPU effects over live, clickable HTML in WebGL or WebGPU, for six frameworks through a shadcn registry.
+- [Canvas UI Qwen Demo](../sites/canvas-ui-qwen-demo.md): An interactive Canvas UI showcase that previews shader effects over live HTML and keeps its controls and install snippets beside each example.
+- [Chornobyl Exclusion Zone — Banda](../sites/chornobyl-exclusion-zone.md): Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
+- [Chrome Experiments](../sites/chrome-experiments.md): Google's archive of creative browser experiments, with WebGL, sound and motion collections linked to their live demos.
+- [Chrome Music Lab](../sites/chrome-music-lab.md): Google's hands-on music experiments, useful for studying playful grids, musical controls and sound-led visual interaction.
+- [Circle Loaders](../sites/circle-loaders.md): 24 standalone animated SVG loading spinners.
+- [Code and Chill](../sites/code-and-chill.md): Animated UI components and website templates in plain HTML, CSS and JS, with a licence for client work.
+- [CodePen](../sites/codepen.md): Public interactive Pens and monthly challenges make it easy to study small web experiments, motion and interface details.
+- [Codrops](../sites/codrops.md): Creative web demos, interaction tutorials and a handpicked site exhibition for expressive frontend design.
+- [Collect UI](../sites/collect-ui.md): Daily feed of UI shots and motion clips, 150+ element categories with designer leaderboards.
+- [Componentry](../sites/componentry.md): 53 animated React effects, from text and WebGL hero backgrounds to image effects, installed through the shadcn CLI.
+- [Craft](../sites/craft-gustavo-fior.md): Short design-engineering notes pair practical interface principles with small live demos and before-and-after comparisons.
+- [CRETE](../sites/crete.md): A biopunk roguelite site with fleshy mutation stills, organic plate frames, and DNA-rewriting copy.
+- [CSS Design Awards](../sites/css-design-awards.md): A daily web-awards archive with jury ratings and links to featured sites, useful for current portfolio and campaign references.
+- [CSS Text Effects](../sites/css-text-effects.md): 90 copy-ready animated text effects in pure CSS, with custom-property colour tokens.
+- [Cue](../sites/cue-design.md): Hand-picked web interaction and UI component references with motion demos and prompts for recreating them.
+- [Cult UI](../sites/cult-ui.md): Textured, distinctive marketing components and shader heroes built with Motion; paid blocks and templates.
+- [CyberBrokers](../sites/cyberbrokers.md): A sci-fi IP site built as a fictional futuristic OS, with holographic interfaces and glitchy components.
+- [Cyberpunk 2077](../sites/cyberpunk-2077.md): The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.
+- [Cyberpunk.net](../sites/cyberpunknet.md): CD Projekt Red's dark-future site with neon-on-black modules and glitch/terminal-style labels.
+- [Der Baukasten](../sites/der-baukasten.md): A concept page that commits to Bauhaus rules with primary colors, Futura type, and WebGL toy blocks.
+- [Design Engineer Tools](../sites/designengineer-tools.md): One-page list of about 128 apps and sites a web design engineer uses, from galleries and component kits to 3D, capture and motion tools.
+- [Design Minis](../sites/design-minis.md): Directory of small design tools filtered by category and price, including effects, backgrounds, motion, type and image editors.
+- [Design Spells](../sites/design-spells.md): 337 hand-picked recordings of micro-interactions and easter eggs; llms.txt plus a Markdown homepage via Accept header.
+- [DesignBookmark Motion](../sites/design-bookmark-motion.md): Library of animated UI components with free live previews, code and prompts for Claude and Codex, plus a paid Pro tier.
+- [Destiny](../sites/destiny.md): Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.
+- [Detail (detail.design)](../sites/detail-design.md): About 130 curated interface details (interaction, copy, accessibility, motion) with an installable agent skill for polish.
+- [Details](../sites/details.md): About 3,784 hand-tagged captures at review of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.
+- [Devouring Details](../sites/devouring-details.md): Rauno Freiberg's paid interactive manual on interaction craft, with 23 chapters and downloadable React prototypes.
+- [DialKit](../sites/dialkit.md): MIT live control panel for tuning springs, easing, layout and timelines in React, Vue, Svelte, Solid and plain JS.
+- [dissolve](../sites/dissolve.md): Open-source animated UI components for React Native and React, copied into your app with an agent prompt and CLI.
+- [Ditther](../sites/ditther.md): A browser editor and effect gallery for pixel, dither, ASCII and print-like treatments across still images and motion.
+- [Dot Matrix](../sites/dot-matrix.md): 90 dot-grid loading animations as a shadcn registry, with a props playground; licence is restrictive.
+- [DotForge](../sites/dotforge.md): Browser tool with 51 animated effects, dither patterns and post-FX; exports PNG, video or an HTML embed.
+- [Drawably](../sites/drawably.md): MIT hand-drawn UI controls that sketch fresh on each mount, keep native inputs and ship an agent.md.
+- [Dribbble](../sites/dribbble.md): Huge shot-sharing community and designer marketplace for fast visual and motion exploration; mostly concepts, no agent access.
+- [Droppy (getdroppy.app)](../sites/getdroppy.md): Mac utility landing page with a vivid blue hero, animated product films and a modular gallery of notch interactions.
+- [Dune: Spice Wars](../sites/dune-spice-wars.md): A strategy game site with a sci-fi theme, scrollytelling and large fonts on a dark base.
+- [Eased UI](../sites/eased.md): Motion-first React components for shadcn: 75 free MIT components, 60 Pro pieces, tuned springs, MCP server, agent skill and llms.txt.
+- [Easing Wizard](../sites/easing-wizard.md): Visual CSS easing editor (Bézier, spring, bounce) with a free REST API, MCP server and Claude Code plugin.
+- [Easings.net](../sites/easings.md): Open-source cheat sheet of 30 easing functions with live curves, CSS cubic-bezier values and TypeScript code.
+- [Elden Ring](../sites/elden-ring.md): A dark fantasy game site with an atmospheric palette, large-scale imagery and a strong typographic hierarchy.
+- [Eldora UI](../sites/eldora-ui.md): MIT animated landing-page components, text effects, device mockups and blocks, installed via the @eldoraui shadcn namespace, with llms.txt.
+- [Emil Kowalski's skills](../sites/emil-kowalski-skills.md): Emil Kowalski's 19 motion-first skills: when to animate, exact curves and durations, springs, gestures, audits and mobile fixes.
+- [Epic Easing](../sites/epic-easing.md): Easing curve generator with bezier, spring and bounce kinds, a property preview, and CSS, SCSS, Swift and Obj-C export.
+- [Everlatern Academy](../sites/everlatern.md): A fictional university site split into Light, Green and Dark Academia quarters with chapter structure.
+- [Evil Buttons](../sites/evil-buttons.md): 31 playful and stateful shadcn buttons, from hold-to-confirm and cooldowns to cursor-dodging joke CTAs.
+- [Evil Charts](../sites/evil-charts.md): Animated shadcn chart components on Recharts or ECharts, with llms.txt, a skill and an MCP server.
+- [Exo Ape](../sites/exo-ape.md): Motion-first studio portfolio: immersive project storytelling and carefully crafted interaction as the whole pitch.
+- [Eyecandy](../sites/eyecannndy.md): Browse named visual techniques through short explanations and example clips, useful for motion and art-direction references.
+- [Fancy Components](../sites/fancy-components.md): Playful MIT React effects: text swaps, variable-font play, Matter.js gravity, with llms.txt and shadcn registry.
+- [Filmagic](../sites/filmagic.md): Paste a product URL and get a launch video, with free media tools for compressing, converting and resizing.
+- [Final Fantasy XIV](../sites/final-fantasy-xiv.md): A fantasy MMO site with a rich, colourful palette, large character art and a dense, information-heavy layout.
+- [Firewatch](../sites/firewatch.md): A launching-soon game page that uses a forest parallax effect, minimal layout and a newsletter signup to build anticipation.
+- [Fluid Functionalism](../sites/fluid-functionalism.md): Spring-driven shadcn registry (Radix or Base UI) with proximity hover, AI chat parts and copy prompts.
+- [Foley](../sites/foley.md): 28 UI sound cues in 7 families, synthesized live with Web Audio, MIT licensed, with an agents.md and no audio files.
+- [Folios.Gallery](../sites/folios-gallery.md): 23 hand-picked, expressive designer and studio portfolio sites, split into Individual and Studio, from the curator of Browse.cool.
+- [ForgeUI](../sites/forgeui.md): Animated SaaS components, blocks and templates via the @forgeui shadcn namespace; free code has a no-redistribution licence, Pro is $99 one-time.
+- [framecn](../sites/framecn.md): Editframe video scenes, captions, transitions and WebGL shader backdrops; Editframe itself is licensed by headcount.
+- [Framer](../sites/framer.md): Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.
+- [Frameset](../sites/frameset.md): Search film and advertising frames by text or image, then open individual references to study composition, colour and camera treatment.
+- [FreeFrontend 404 Templates](../sites/freefrontend-404.md): Coded 404 page examples with demos and source links, useful for interaction and markup ideas rather than visuals alone.
+- [Funshader](../sites/funshader.md): Nine animated WebGL shader components, four landing pages and five heroes installed as source with the shadcn CLI.
+- [GetLayers](../sites/getlayers.md): Paid library of WebGL scenes, gradients and cinematic templates, each copied as one prompt; MCP needs the top tier.
+- [gifenc](../sites/gifenc.md): Small, fast pure-JavaScript GIF encoder with a color quantizer and palette mapping, for canvas frames in browser or Node.
+- [Gil Huybrecht](../sites/gil-huybrecht.md): Art director portfolio using a black canvas, dense project thumbnails and a compact service and recognition index.
+- [glass-lens-react](../sites/glass-lens-react.md): A React glass-surface demo showing how refractive controls behave over video, images, gradients and interface elements.
+- [glimm](../sites/glimm.md): WebGL colour-band page transitions for React/Next.js, with a copyable agent prompt.
+- [Glisse](../sites/glisse.md): MIT React components that reproduce Apple's Liquid Glass in the browser — switch, slider, tab bar, menu, input and the glass surface itself.
+- [God of War](../sites/god-of-war.md): A cinematic game site with a dark, atmospheric base, large-scale imagery and a strong typographic hierarchy.
+- [Godly](../sites/godly.md): A dark, masonry-style gallery for websites, app screens, logos and UI details, with focused routes for page sections and visual assets.
+- [Goodest](../sites/goodest.md): Curated design inspiration gallery with 1,097 items across apps, websites, motion, 3D, logos and more.
+- [Google Evolving Identity](../sites/google-evolving-identity.md): Google's 2015 identity story, with visual studies of its logotype, animated dots, compact G, color and product applications.
+- [Gradient Spin](../sites/gradient-spin.md): A tiny React grid spinner swept by an OKLab-blended gradient wave, in four patterns.
+- [Grainient](../sites/grainient.md): A curated library of smooth, grainy and animated gradients, plus a live shader editor for custom backgrounds.
+- [Great UI](../sites/great-ui.md): 50 Motion and Tailwind components strong on page and theme transitions; the badge says MIT but the licence bars redistribution.
+- [Grimdark Magazine](../sites/grimdarkmagazine.md): A dark SFF magazine with issue storefront and review-driven editorial on a black surface.
+- [GSAP](../sites/gsap.md): Timeline animation engine, now free with every plugin under Webflow; llms.txt plus official agent skills.
+- [GT Maru](../sites/gt-maru.md): A neo-brutalist site that uses animation clearly and meaningfully, with bold type and thick borders.
+- [GT Mechanik](../sites/gt-mechanik.md): Grilli Type's cassette-futurist font microsite with signal-broadcast narrative and hardware-style controls.
+- [Halo Waypoint](../sites/halo-waypoint.md): The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.
+- [Hellboy Web of Wyrd](../sites/hellboy-web-of-wyrd.md): A single-page game launch site that turns Mike Mignola's comic art into the interface, with large areas of negative space and a controlled, occult palette.
+- [Heroicons Animated](../sites/heroicons-animated.md): 316 Heroicons outline icons with hover animations built on Motion, via shadcn registry, npm and llms.txt.
+- [HEX Swipe File](../sites/hex-swipe-file.md): Agency-maintained reference wall of brand, web, motion and product work, filterable by tag and presented in varied image sizes.
+- [Higgsfield](../sites/higgsfield.md): A dark, media-led creative-suite landing page with chartreuse controls, cinematic previews and a compact product navigation.
+- [Hover States](../sites/hover-states.md): An archive of about 1,775 experimental sites since 2012, each with a short note on its interaction and credits.
+- [HUDS+GUIS](../sites/huds-and-guis.md): Editorial archive of fictional interfaces from film, TV, games and concepts, with articles, interviews, podcasts and design insights.
+- [Huxley Saga](../sites/huxley-saga.md): A cinematic sci-fi site with scroll-driven title sequences and full-bleed 3D character renders.
+- [IconScout](../sites/iconscout.md): Marketplace of 15M+ icons, Lottie animations, illustrations and 3D assets, with AI generators, API and MCP for agent workflows.
+- [Igloo Inc](../sites/igloo.md): An Awwwards Site of the Year winner with an immersive 3D experience and scroll-driven interaction.
+- [Inspira UI](../sites/inspira-ui.md): MIT animated component collection for Vue and Nuxt: 150 components for text effects, backgrounds, cards and visualizations, copied as source.
+- [Interfaces](../sites/interfaces.md): Design-engineering magazine whose issues pair writing on type, motion and colour with interactive demos, source code and agent skills.
+- [interior.dev](../sites/interior-dev.md): 54 carefully finished React micro-interactions with headless hooks, shadcn registry and llms-full.txt.
+- [Internet Artifacts](../sites/internet-artifacts-neal-fun.md): Neal.fun's interactive timeline of early internet objects, built as a playful illustrated archive.
+- [Jakub Krehel Skills](../sites/jakubkrehel-skills.md): MIT skill collection for reviewing and building product UI across accessibility, layout, motion, type, colour and copy.
+- [Jitter](../sites/jitter.md): Browser motion design editor with animation presets, Lottie and video export, and AI features for variations and bulk edits.
+- [Keep Liminal](../sites/keepliminal.md): An endless walk through spaces between spaces with empty office corridors and dreamlike poolrooms.
+- [Keyframery](../sites/keyframery.md): MIT-licensed library of 99 UI SDK components for React, Vue and Svelte, animated in plain CSS with five switchable motion styles and agent skill.
+- [Kidus Yohannes](../sites/kidus-yohannes.md): A dark portfolio that pairs a star-speckled introduction with a horizontal, section-by-section career journey.
+- [Kinetics](../sites/kinetics.md): 153 spring-physics interaction effects in CSS, React and prompt form, with a live parameter editor.
+- [Kokonut UI](../sites/kokonut-ui.md): Playful Motion components with AI inputs; llms.txt links per-component Markdown pages with full source.
+- [Konva](../sites/konva.md): 2D canvas scene graph for interactive editors, whiteboards and diagrams, with drag, transforms, filters and export.
+- [Ladybug](../sites/theladybug.md): Make wild visual effects in the browser, from ASCII and dither to halftone, with no plugins and no AI.
+- [Landing Love](../sites/landing-love.md): 2,156 landing pages recorded as full-page scrolling videos, with GSAP, WebGL and Three.js collections.
+- [Lando Norris](../sites/lando-norris.md): An Awwwards Site of the Year and Users' Choice winner with a polished, motorsport-driven design.
+- [Laser Drift](../sites/laser-drift.md): A playable WebGL arcade game with a synthwave identity, neon low-poly worlds and a radio-station framing device.
+- [Launch Videos Gallery](../sites/launchvideos-gallery.md): Daily feed of product launch videos posted on X, tagged by category and sorted by recency, with view counts showing which motion style travels.
+- [Lexington Motion — Atelier Reels](../sites/lexington-motion-atelier.md): A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
+- [Libraries.dev](../sites/libraries-dev.md): Nine MIT effect libraries and three on-device models for AI interfaces, with agent skill, llms.txt and copy-ready prompts.
+- [Libraries.dev: Thinking orbs](../sites/libraries-dev-orbs.md): MIT React loading orbs with nine AI "thinking" states, copy-prompt buttons and an installable agent skill.
+- [Light Rails](../sites/light-rails.md): Interactive editor for shaping animated light patterns with geometry, colour and timing controls, then exporting the result.
+- [Lightswind](../sites/lightswind.md): Huge flashy 3D/WebGL and liquid-glass library with its own CLI, MCP server and llms-full.txt.
+- [Liquefy UI](../sites/liquefy-ui.md): MIT React primitives with a live playground for tuning refractive glass, spring motion, and accessible component states.
+- [Liquid Glass](../sites/liquid-glass.md): DOM-manipulation tool for real-time refractive "liquid glass" distortion effects.
+- [Liquid Glass Playground by Pallav](../sites/glass-projects-lab-demo.md): A long-form playground that maps liquid-glass presets, parameters and interface uses into a browsable visual lab.
+- [Liquid Glass Web React](../sites/liquid-glass-web-react.md): A detailed playground for draggable refractive lenses, with live controls for shape, light, colour fringing and motion.
+- [Liten UI](../sites/liten-ui.md): Dark, depth-focused React component library with 46 documented examples, live previews and copyable implementation notes.
+- [Loader Buttons](../sites/loader-buttons.md): 25 experimental loading-state buttons in WebGL, SVG, Canvas and CSS; no licence published.
+- [loading.dev](../sites/loading-dev.md): 27 small React 19 spinners that inherit currentColor, with a Markdown page per spinner.
+- [loading.io](../sites/loading-io.md): Generator for SVG, GIF, PNG and Lottie loaders, patterns, text animations and progress bars, with free CSS spinners under CC0.
+- [loadmo.re](../sites/loadmore.md): Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
+- [Locomotive](../sites/locomotive.md): Montreal studio portfolio pairing an audiovisual hero with a filterable work archive and detailed project pages.
+- [Loewe Brutalist (broken)](../sites/loewe-brutalist.md): A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
+- [Lottie](../sites/lottiefiles.md): Huge Lottie library, Creator editor with an MIT MCP, and dotLottie players; its licence and terms conflict.
+- [Lottie Web](../sites/lottie-web.md): Airbnb's original Lottie player for the web, rendering After Effects JSON exports in SVG, canvas or HTML.
+- [Lottielab](../sites/lottielab.md): Lottie editor for product teams, from Figma or After Effects imports to one animation file that ships to iOS, Android and web.
+- [Lucide Animated](../sites/lucide-animated.md): 469 hover-animated SVG Lucide icons for React, with shadcn registry, llms.txt, skill.md and a hosted MCP endpoint.
+- [Luna UI](../sites/luna-ui.md): Framer startup templates and case studies with cinematic imagery, oversized type and scroll driven product showcases.
+- [Lusion](../sites/lusion.md): A creative studio portfolio with sculptural 3D scenes, restrained typography and immersive project storytelling.
+- [Made in Webflow](../sites/made-in-webflow.md): A searchable showcase of community websites, with category filters, live previews and an explicit cloneable-sites option.
+- [Magic UI](../sites/magic-ui.md): 150+ animated React and Tailwind components and effects that install like shadcn/ui, positioned as its companion.
+- [MagicPattern](../sites/magicpattern.md): A toolbox of live pattern, mesh-gradient, shader and background editors with image and code exports.
+- [Manim Community](../sites/manim.md): Python framework and CLI for programmatic math and explainer animations, with scenes, LaTeX and video renders.
+- [Marathon](../sites/marathonthegame.md): Bungie's game launch site pairs cinematic footage with acid-lime typography and a dense, game-like navigation rail.
+- [marked.dev](../sites/marked.md): Save interfaces, interactions and motion from the web into collections your coding agent can read over MCP.
+- [Mascofast](../sites/mascofast.md): Paid AI tool that turns text or photos into mascots, exported as transparent GIF, WebM or Lottie.
+- [Matheus Bulitini](../sites/matheusbulitini.md): A Y2K-revival portfolio with chrome-inflated 3D logo, CRT-monitor nav icons, and a Winamp-style player.
+- [Memorables](../sites/memorables.md): Curated archive of web, interface, motion, 3D, branding and typography work, searchable by tool, style and colour, with an MCP for Pro.
+- [mesh3d](../sites/mesh3d.md): A hand-picked gallery of interactive Three.js and WebGL sites, with separate experiment and maker directories.
+- [Messenger](../sites/messenger.md): A browser game's illustrated tiny-planet title screen, with a single contrasting entry action and an immersive 3D scene.
+- [MetalForge](../sites/metalforge.md): Gallery and live editor for shader animations, with SwiftUI, React Native and web outputs and an MCP beta.
+- [Metro Exodus](../sites/metro-exodus.md): A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.
+- [Metropius](../sites/metropius.md): A dieselpunk noir game site with art-deco spires, vintage transit typography, and transmedia framing.
+- [MicroKit](../sites/microkit.md): 49 React microinteractions with polished transitions, ready to copy and adapt.
+- [Microsoft Flight Simulator](../sites/microsoft-flight-simulator.md): A majestic, cinematic launch site with a full-bleed header video, large navigation and a dark, premium tone built around flight.
+- [Molveau Skills](../sites/molveau-skills.md): Review a generic interface with a source scanner, a direction exercise and separate checks for contrast, motion and copy.
+- [Mondobruto](../sites/mondobruto.md): A concrete-terrarium art studio site with macro photography of raw concrete invaded by plants.
+- [morphicons](../sites/morphicons.md): Tiny zero-dependency library that morphs any stroke icon into another using interruptible springs.
+- [Morphrig](../sites/morphrig.md): Interactive manual on how SVG icon morphing works, with measured browser findings and llms-full.txt.
+- [Motion](../sites/motion-dev.md): Former Framer Motion for React, JS and Vue: MIT core, free docs MCP and skill, paid Motion+ extras.
+- [Motion (motionin.design)](../sites/motionin.md): A categorized gallery of interactive web sections with live examples and detailed motion specifications.
+- [Motion Canvas](../sites/motion-canvas.md): MIT TypeScript animation library with a web editor for vector animations synced to voice-over.
+- [Motion Design Principles by Zajno](../sites/motion-zajno.md): An interactive lesson site that demonstrates easing, stagger, masking, parallax, zoom and other interface motion techniques.
+- [Motion Primitives](../sites/motion-primitives.md): Isolated, installable motion and text-effect components grouped by technique, quality over quantity.
+- [Motionimo](../sites/motionimo.md): About 450 curated motion-graphics videos (brand films, explainers, logo stings) plus a directory of motion-design tools.
+- [MotionVideo](../sites/motionvideo.md): Gallery of motion videos made by coding agents, each shown with the prompt that produced it, plus named moves and a free MCP catalogue.
+- [movements.dev](../sites/movements.md): Six browser-tunable UI utilities and libraries for refining component details, from refractive glass to shimmer and shadows.
+- [Movulab](../sites/movulab.md): Browser editor for looping animated type, with effect presets, typography controls and export options.
+- [Mucha Foundation](../sites/mucha.md): The Mucha Foundation archive site with sinuous organic linework, floral panels, and Belle Époque palette.
+- [MUUUUU.ORG](../sites/muuuuu.md): A Japanese design award gallery that highlights a daily site and tags work by composition, typography, color, motion and visual technique.
+- [Naughty Dog](../sites/naughty-dog.md): A game studio site with polished key art up front, news cards and press coverage.
+- [NextWell Lab](../sites/nextwell-lab.md): A portfolio lab of browser experiments with deep-linked 3D, interaction, game, clock and Pomodoro scenes.
+- [Nexvyn UI](../sites/nexvyn-ui.md): 40 MIT spring-physics components for shadcn projects, from gooey dropdowns to eye-tracking password fields, via the @nexvyn namespace.
+- [Nike Why Do It?](../sites/nike-why-do-it.md): A 2025 Nike campaign page documents its film, athlete photography and cinematic newsroom presentation as a dated brand example.
+- [Noho](../sites/noho.md): An Awwwards Site of the Day winner with an energy-saving dark theme and 3D product interaction.
+- [NumberFlow](../sites/number-flow.md): The standard animated-number component: Intl formatting, digit spins, grouping, React/Vue/Svelte/vanilla.
+- [ObsidianUI](../sites/obsidianui.md): A free React component library whose live previews pair restrained documentation layouts with expressive hover and motion effects.
+- [Odyssey UI](../sites/odyssey-ui.md): Animated primitives, AI chat parts and pricing blocks built on Animate UI, via the @odysseyui namespace; no licence file in the repo.
+- [OKOK Services](../sites/okok-services.md): Singapore and Amsterdam studio portfolio with a black chrome hero and links to interactive client experiences.
+- [Ola](../sites/ola.md): Small JavaScript library that interpolates numbers in real time, with no tick loop, for custom canvas and DOM motion.
+- [Oneko](../sites/oneko.md): Cursor-chasing pixel cat for React via shadcn, with llms.txt and an agent prompt; sprite art not relicensed.
+- [OpenMotion](../sites/openmotion.md): Free closed desktop app that drives your Claude Code or Codex CLI to turn a brief into editable launch videos; nothing for your own agent to call.
+- [OpenProcessing](../sites/openprocessing.md): Community for p5.js creative coding, with a sketch gallery, browser editor, classes and open-source sketches to fork and remix.
+- [OpenShaderLibrary](../sites/openshader-library.md): 117 shader effects written once and exported for React, React Native and SwiftUI, so web and native apps share the same visuals.
+- [OrbUI](../sites/orbui.md): 113 animated React components for AI interfaces with design tokens, five motion personalities and a free tier of 20.
+- [OriginKit](../sites/originkit.md): An interactive component catalogue for shader, cursor, animation and other high-impact web effects, with live parameter controls.
+- [Overtone](../sites/overtone.md): Aarhus design studio site pairing a large pale gradient headline with a compact floating navigation and image-led project pages.
+- [Overwatch](../sites/overwatch.md): Blizzard's team-based shooter site pairs a bright, optimistic hero roster with a full-screen video and a global nav.
+- [PaceUI](../sites/paceui.md): React components, animated crafts, page blocks and app templates with live previews and a shadcn-compatible registry.
+- [Painting Loaders](../sites/painterly.md): Slow p5.brush loaders that paint Monet-style scenes; each copies out as one standalone HTML file.
+- [Paper Animation](../sites/paperanimation.md): Browser tool that turns one image or word into paper-fold and newspaper-clipping motion clips, exported as MP4 or GIF with a green screen.
+- [Paper Shaders](../sites/paper-shaders.md): 30 zero-dependency WebGL2 canvas shaders for React or vanilla JS, Apache-2.0, with a full prop reference in llms.txt.
+- [Patatap](../sites/patatap.md): A keyboard-driven sound and shape toy where each letter triggers a brief animated mark against a quiet canvas.
+- [Pattterns](../sites/pattterns.md): Animated seamless background generator with 23 patterns, 160+ styles, cursor reactions, code exports and an MCP server on Pro.
+- [Pepsi visual identity 2023](../sites/pepsi-visual-identity-2023.md): A 2023 Pepsi identity announcement pairs a bold wordmark and electric blue pulse with can, fleet and digital applications.
+- [Piixpal](../sites/piixpal.md): 300+ free MIT animated UI components and templates, from pixel characters that live on the page to WebGL hero sections.
+- [Pin UI (broken)](../sites/pin-ui.md): Six playful React components rebuilt from Pinterest interface shots, installed by shadcn URL; MIT per the site terms, brand new.
+- [Pixel Perfect UI](../sites/pixel-perfect.md): A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
+- [Planes](../sites/useplanes.md): 230+ animated React components for shadcn/ui and Next.js, shipped as React, Tailwind and Motion source.
+- [Playgrnd](../sites/playgrnd.md): 52 free in-browser generative toys for backgrounds, patterns, posters and textures; no licence published.
+- [Poklonnaya 9](../sites/poklonnaya9.md): An Awwwards Site of the Day for an Art Deco façade tower with gold-on-dark ornamental geometry.
+- [Polygonjs](../sites/polygonjs.md): Node-based 3D editor that compiles scenes into three.js projects; the MIT version is frozen while a paid v2 continues the product.
+- [POP IS YOU SAKAE](../sites/pop-is-you-sakae.md): A Nagoya event microsite that links pop-culture listings to a calendar and a filterable map of Sakae venues.
+- [Premotio](../sites/premotio.md): Browser motion editor that turns still designs into looping videos with presets, plus a remote MCP server for Pro users.
+- [Prestige UI](../sites/prestige-ui.md): Animated React components and page blocks for Tailwind and Motion, installed as source with the shadcn CLI; 48 free, rest paid.
+- [Problem Studio](../sites/problem-studio.md): A studio site with complex distortion effects, oversized typography and a purposefully broken grid.
+- [Promo AI Videos (broken)](../sites/promo-ai-videos.md): A searchable showcase of AI-made promotional videos, grouped by visual style, medium and aspect ratio.
+- [Public Domain Review](../sites/publicdomainreview.md): An editorial journal of out-of-copyright art and literature with archival plates and cream-and-ink reading surface.
+- [PX Push](../sites/pxpush.md): An Awwwards-winning Y2K site with liquid-chrome WebGL mark, CRT scanlines, and Winamp-era 3D chrome.
+- [Rare UI](../sites/rareui.md): About 20 unusual Motion and Tailwind React components via the shadcn CLI; MIT + Commons Clause + visible attribution.
+- [Rauno's Field Notes #5](../sites/rauno-field-notes-5.md): A video-backed interaction study of stacked sidebar cards, hover cues, hit areas and dismissal motion.
+- [React Bits](../sites/reactbits.md): Large catalogue of animated React components and WebGL backgrounds (GSAP, three.js, Framer Motion) with an llms.txt index.
+- [ReactDrops](../sites/reactdrops.md): React components, animations and effects to preview live and bring into your next project.
+- [Reelfolio](../sites/reelfolio.md): A showreel maker whose template previews demonstrate ways to stage interface screenshots as short motion sequences.
+- [Refs](../sites/refs-video.md): Motion design video archive with 615 films, filters by shape and length, shot breakdowns and an MCP server for agents.
+- [Remocn](../sites/remocn.md): 308 Remotion video components plus an agent skill that composes launch and demo videos from them.
+- [Remotion](../sites/remotion.md): React framework for making videos and motion graphics as code, with Studio preview and rendering.
+- [Remotion Agent Skills](../sites/remotion-skills.md): Official agent skills for Remotion video projects, covering creation, markup, maps, captions, rendering and upgrades.
+- [Retrowave](../sites/retrowave.md): A synthwave site with scroll-to-accelerate neon night drive, grid horizon, striped sun, and chrome lettering.
+- [Reverse UI](../sites/reverse-ui.md): 68 animated React feature illustrations and shader effects for SaaS pages; 19 free, the rest a one-time paid licence. MUI and Emotion.
+- [RewampUI](../sites/rewampui.md): About 75 animated React navbars, backgrounds, toggles and cursors with a copy CLI and per-component prompts; designs are admitted remixes.
+- [Riot Games](../sites/riot-games.md): A studio site with a dark editorial grid where game-cover photography carries the colour and crimson acts as a text-and-border accent.
+- [Ripplix](../sites/ripplix.md): Real-app UI microinteractions and motion clips, searchable by product, interaction and platform.
+- [Rive](../sites/rive.md): Agent-native 2D and 3D engine with an RML-based CLI, MIT runtimes and a paid editor; free exports play a splash screen.
+- [Rockstar Games](../sites/rockstar-games.md): A cinematic studio site with a full-viewport marquee, thumbnail grids and minimal chrome.
+- [Rolling Number](../sites/rolling-number.md): Interruptible rolling digits and split-flap text for DOM, React and Solid, with llms.txt and Markdown docs.
+- [Roze Bunker](../sites/roze-bunker.md): A Dutch syrup brand uses art-journal aesthetics, broken grids and animations for a DIY neo-brutalist feel.
+- [Ruru UI (stale)](../sites/ruru-ui.md): Small Radix and Tailwind v3 library with its own CLI; its author says it is no longer maintained.
+- [Sanrio Games](../sites/sanrio-games.md): Character game hub with a pastel opening, illustrated gallery and a vivid rhythm-game page built from long visual sections.
+- [Saved](../sites/saved.md): Daily design gallery with filters for web, interfaces, branding, motion, 3D, illustration, typography and posters.
+- [Savee](../sites/savee.md): Editorial motion-template shop with After Effects, Figma and Jitter previews for studying kinetic type and product compositions.
+- [SceneAI](../sites/sceneai.md): Curated landing-page prompts, animated backgrounds and gradients for studying expressive web sections and motion.
+- [Scorn](../sites/scorn.md): Ebb Software's biomechanical horror site with Giger-esque organic architecture and fleshy growth imagery.
+- [Screen Movie](../sites/screen-movie.md): A macOS recording and motion editor whose site shows cinematic ways to frame, zoom and animate product demos.
+- [Scritto](../sites/scritto.md): MIT web component that animates only the characters that change in any string.
+- [Scroll Shaders](../sites/scrollshaders.md): Paid library of 117 looping WebGL backgrounds, shader components and 6K stills, sold as paste-in code or as MP4 for tools that take no code.
+- [Scrolltide](../sites/scrolltide.md): Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.
+- [Sera UI](../sites/sera-ui.md): About 90 MIT animated React and Tailwind components via shadcn registry URLs; now owned by Pimjo, repo quiet since February 2026.
+- [Shader Gradient](../sites/shader-gradient.md): Web editor, Figma and Framer plugins and an MIT React component for looping 3D shader gradients.
+- [Shaders](../sites/shaders.md): MIT WebGPU component library with 200 shader effects for React, Vue, Svelte and Solid, plus a paid pro library, visual editor and MCP server.
+- [Shane Chellam](../sites/shane-chellam.md): An interactive portfolio that turns a career into a four-stop 3D bike journey with a clear one-page recruiter route.
+- [Shifty](../sites/shifty.md): Lightweight TypeScript tweening engine with promises, playback control and hooks, built to sit under custom animation code.
+- [Shotreel](../sites/shotreel.md): Browser studio that turns still images into looping showcase videos with 174 templates; free 720p tier, Pro $9/mo or $149 once.
+- [SIGNALIS](../sites/signalis.md): Rose Engine's cassette-futurist survival horror site with austere terminal aesthetics and cold-war retro-tech.
+- [Skiper UI](../sites/skiper-ui.md): Numbered, polished recreations of well-known designers' interactions; small free subset, murky licence.
+- [slot-text](../sites/textmotion.md): Tiny slot-machine text roll for buttons, statuses and counters; copy-ready usage doc for agents.
+- [Smooth UI](../sites/smooth-ui.md): 198 MIT animated components with a large AI-interface set, llms.txt, JSON catalog and a no-auth REST API.
+- [SNASK](../sites/snask.md): Stockholm creative agency portfolio with a dramatic video hero, oversized rounded type and a stream of image-led case pages.
+- [Sona UI](../sites/sona-ui.md): Small MIT set of accessible animated React components with an agent manifest, catalog, skill and read-only API through shadcn.
+- [Sora UI](../sites/sora-ui.md): Animated React component registry with live motion demos and ready-made layout showcases.
+- [Space Jam 1996](../sites/spacejam1996.md): The untouched 1996 Warner Bros. site with table layout, frames, starfield background, and pixel art.
+- [Space UI Sounds](../sites/spaceui-sounds.md): Procedural Web Audio UI sounds with an interactive studio: 27 triggers, brand voice seeds and zero audio files.
+- [Spell UI](../sites/spell-ui.md): Small, refined MIT set strong on text reveal animations, playful buttons and light-ray backgrounds.
+- [Spline](../sites/spline.md): Browser and desktop 3D tool with an event system, code and glTF export, and an MCP server in the desktop app.
+- [Spotify Wrapped 2021](../sites/spotify-wrapped-2021.md): Spotify’s 2021 Wrapped interview explains a campaign-specific ribbon, symbols, motion and digital applications through contemporary examples.
+- [Squints](../sites/squints.md): Free Chrome extension that measures spacing, identifies type and colour, and slows or scrubs animations on any live page.
+- [SSGOI](../sites/ssgoi.md): Page transitions for any router, named as a small vocabulary — zoom, drill, sheet, fade — with real apps rebuilt to demonstrate each.
+- [Starbucks Holiday Ad (2024)](../sites/starbucks-holiday-ad-2024.md): A stop-motion holiday film that places Starbucks green, the Siren and red seasonal details inside densely staged miniature scenes.
+- [Studio Brot](../sites/studio-brot.md): A German creative agency site that combines bare-bones construction with motion and cursor effects for a quirky, personal feel.
+- [Studio Dumbar](../sites/studio-dumbar.md): Rotterdam studio portfolio for bold visual identities, motion systems and expressive typography.
+- [Studio Yukiko](../sites/studio-yukiko.md): Berlin studio portfolio pairing a condensed display face with a varied project grid, category filters and editorial case studies.
+- [Subframe Motion](../sites/subframe-motion.md): 309 MIT React and WebGL motion examples you can copy out, exposed to agents through a Motion MCP server.
+- [Supermassive Games](../sites/supermassive-games.md): Game studio site built around cinematic title art, with a poster catalogue and dedicated pages for its narrative games.
+- [Swift Pieces](../sites/swift-pieces.md): Animated SwiftUI components for iOS with live interaction previews, single-file source and agent installation paths.
+- [Syntax UI (stale)](../sites/syntax-ui.md): MIT copy-paste Tailwind and Framer Motion buttons, loaders, blocks and effects; mostly dormant, with some docs pages erroring at review.
+- [Tails Noir](../sites/tails-noir.md): A post-noir detective game site set in dystopian Vancouver with a raccoon private eye.
+- [TakayuStudio](../sites/takayu-studio.md): Game UI designer's studio site connecting a motion portfolio, game UI references, browser tools and a structured course path.
+- [Taste Skill](../sites/taste-skill.md): Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
+- [Terra Nil](../sites/terranil.md): Free Lives' eco-reclamation game site with lush biomes, hand-drawn field-guide motif, and real conservation partnership.
+- [The Brand Identity](../sites/the-brand-identity.md): Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
+- [THE FINALS](../sites/the-finals.md): Embark's game-show shooter site with Vectorheart graphics, saturated blocks, broadcast-style modular sections.
+- [The Gilded Bog](../sites/gildedbog.md): An artist-made site with field-guide specimens, trinket guardians, and a damp-forest taxonomy.
+- [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md): Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
+- [The Pudding](../sites/the-pudding.md): Visual essays that turn data and reported stories into distinctive, interactive editorial experiences.
+- [Theatre.js (stale)](../sites/theatrejs.md): In-browser keyframe editor for THREE.js and R3F scenes; Apache core, AGPL studio, stalled since 2024.
+- [Thinking Orbs](../sites/thinking-orbs.md): Animated React and JavaScript status indicators for AI interfaces, with a live gallery of states, shapes and rendering styles.
+- [Three.js](../sites/threejs.md): The default MIT WebGL/WebGPU library: 621 examples at review, an editor, TSL, and an llms.txt with rules for code generators.
+- [Tokokino](../sites/tokokino.md): A browser editor with reusable device-frame, screenshot and animated product-demo compositions.
+- [Torph](../sites/torph.md): Dependency-free text morphing for changing labels, with place-value number rolls and springs.
+- [Toukana Interactive](../sites/toukana-interactive.md): Indie studio site with a split game carousel, numbered project stories and colorful game art framing clear platform links.
+- [Transitions.dev](../sites/transitions-dev.md): Curated product-UI transitions as portable CSS, with an agent skill, CLI and live Refine timeline.
+- [Turion Space](../sites/turion-space.md): A space-infrastructure brand with dark orbital 3D visuals and oversized technical display type.
+- [TweenJS](../sites/tweenjs.md): Part of CreateJS, a chained tweening library for JavaScript object properties and CSS styles, last updated in 2023.
+- [Two.js](../sites/two-js.md): Renderer-agnostic 2D drawing API in JavaScript, with the same scene graph running in SVG, canvas or WebGL.
+- [UI Labs](../sites/uilabs.md): Mariana Castilho's dozen live Framer Motion experiments with morphing toolbars, popovers and widgets; demo-only.
+- [UI Layouts](../sites/ui-layouts.md): 300+ MIT animated React components and sections with a shadcn registry, an MCP server and a paid Pro block site.
+- [UI Skills](../sites/ui-skills.md): 306 design-engineering skills from 84 authors, with a routing skill, CLI, MCP and 18 real company DESIGN.md files.
+- [ui.camera](../sites/ui-camera.md): Puts UI screenshots in a 3D scene for angled 4K stills and camera-move videos; commercial use needs Pro.
+- [uibrik](../sites/uibrik.md): Animated React components and blocks with 158 free and 256 Pro items, a shadcn registry, MCP access and a one-time Pro licence.
+- [UIC School of Design Year End Show 2025](../sites/uic-year-end-show-2025.md): UIC's student exhibition splits work into undergraduate and graduate cohorts, with discipline filters and individual thesis excerpts.
+- [Uiuno](../sites/uiuno.md): Early shadcn workspace where a bot collects motion and shader effects into registries; credit to originals is lost.
+- [Unicorn Studio](../sites/unicorn-studio.md): A visual shader editor with a gallery of animated, interactive graphics that can be embedded on websites.
+- [unlumen UI](../sites/unlumen-ui.md): Animated React registry forked from Animate UI, with motion primitives, copyable components and a paid Pro set.
+- [Unseen Studio](../sites/unseen.md): Studio portfolio with a pastel 3D world, expressive serif and sans typography, and a filtered project grid.
+- [unstill](../sites/unstill.md): Copy-paste React components, motion pieces, shaders and complete sites; free core, Pro prompts, Studio adds source and MCP.
+- [useAnimations](../sites/useanimations.md): 87 free micro-animated icons (SVG + Lottie) and a React package; attribution required, licence inconsistent.
+- [useLayouts](../sites/uselayouts.md): 13 animated navigation components for React in a free MIT collection of 69, each a single TypeScript file or a shadcn CLI install.
+- [User Interface Wiki](../sites/user-interface-wiki.md): Raphael Salaja's nine demo-rich articles on motion, sound and type, installable as a 152-rule agent skill.
+- [Valorant](../sites/valorant.md): A tactical shooter site with a dark base, neon accents and sharp, angular UI elements.
+- [Vaporware 94](../sites/vaporware94.md): A vaporwave FPS marketing site with pastel mall concourse, marble statues, Windows 95 screens, and VHS static.
+- [Vaporwave Art](../sites/vaporwaveart.md): A vaporwave archive and print shop with gallery, generator, radio, and pink-sun marble-bust wallpapers.
+- [Velora UI](../sites/velora-ui.md): New MIT set of 100 animated shadcn components, 31 blocks and a free landing template, each with size and dependency counts.
+- [Vengeance UI](../sites/vengeance-ui.md): MIT animated hover, text and scroll effects plus landing blocks for Next.js, installed with shadcn from a GitHub-hosted registry.
+- [Vessa](../sites/vessa.md): Paid hosted brand guidelines with motion tokens, a public brand.json and llms.txt per brand, and an OAuth MCP.
+- [Viewport UI](../sites/viewport-ui.md): A visual gallery of web, mobile and motion references, with category filters and individual design records linked to their sources.
+- [Vucko](../sites/vucko.md): A motion identity studio portfolio with vivid brand case studies and a modular, clock-and-project rail.
+- [Warhammer 40,000](../sites/warhammer.md): Games Workshop's grimdark hub with cinematic key art, faction taxonomies, and lore-first copy.
+- [Watermelon UI](../sites/watermelon-ui.md): MIT shadcn registry of 850+ components, blocks and dashboards with a keyless public API, llms.txt and a hosted MCP server.
+- [Wensity UI](../sites/wensity-ui.md): 115 animated React components, 57 primitives and 87 blocks in one design language, with a CLI, MCP server, skills and a free background studio.
+- [What Ships](../sites/what-ships.md): About 2,220 startup launch videos from X, with llms.txt, an OpenAPI description and a JSON index.
+- [Wuchang: Fallen Feathers](../sites/wuchang-fallen-feathers.md): An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.
+- [WunderUI](../sites/wunderui.md): Agentic React and Figma design system with 194 components, 285 screens, 181 motion effects, MCP, skills and DESIGN.md.
+- [YouTube Rewind](../sites/youtube-rewind.md): A mosaic grid of memories with neo-brutalist styling, letting users explore the past through a collection of clips.
+- [Zero Project Backrooms](../sites/zero-project.md): A three.js liminal-space walkthrough with procedural world generation and ambient sound.
+- [Zian Lu](../sites/zian-lu.md): Shanghai designer's portfolio spanning brand identity, typography and motion experiments, with concise credits and project context.
+- [Zoomquilt](../sites/zoomquilt.md): A collaborative painting built as a seamless infinite zoom, useful for studying continuous visual transitions and layered surreal scenes.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing
