@@ -95,7 +95,7 @@ Options:
                        icons, icon sets, generator leftovers, metadata, dead links, proof
                        blocks, scroll reveals, image hosts, em dashes and the
                        visible headings, buttons and paragraphs
-  --motion             after load, record the boxes of up to ${MAX_MOTION_ELEMENTS} visible elements on
+  --motion             after load, record the position of up to ${MAX_MOTION_ELEMENTS} visible elements on
                        every animation frame for about ${MOTION_SCROLL_MS / 1000} s while scrolling down one
                        viewport and back, then ${MOTION_IDLE_MS / 1000} s more without input, and add a
                        motion object to each screenshot with frame jumps (snaps)
@@ -127,7 +127,8 @@ Output JSON:
     overflow_elements   up to 10 {selector, right, width} past the right edge
     console_errors      up to ${MAX_CONSOLE_ERRORS} console errors and uncaught exceptions
     broken_images       {src, selector} for images that failed to load
-    small_text          {count, samples} for visible text under 12px
+    small_text          {count, samples} for visible text under 12px as
+                        rendered, so SVG text counts after viewBox scaling
     tight_line_height   {count, samples} for multi-line p and li with line
                         height under 1.3 times the font size
     long_lines          {count, samples} for text blocks wider than about 80
@@ -137,15 +138,18 @@ Output JSON:
     small_targets       {count, under_44, samples} for controls under 24x24 px;
                         under_44 counts controls under 44x44 px
     covered_text        {count, samples} for text whose centre is covered by
-                        another element
+                        another element, except a label's own control. Visually
+                        hidden text is left out of the text checks
     contrast            {measured, unknown, failures_count, failures, pixel}
-                        where each failure has selector, ratio, fg, bg; text
-                        over images or gradients counts as unknown. For up to
-                        20 unknown elements inside the viewport, pixel lists
-                        {selector, fg, bg_worst, ratio, required, pass} measured
-                        from a screenshot with the text hidden, against the
-                        darkest and lightest 10th percentile of the background;
-                        failures_count includes pixel failures
+                        where each failure has selector, ratio, fg, bg, with
+                        alpha and opacity blended in; disabled controls are
+                        skipped. Text over images, gradients or other elements
+                        counts as unknown. For up to ${MAX_PIXEL_CONTRAST} of those, pixel lists
+                        {selector, fg, bg_worst, ratio, required, pass} from a
+                        screenshot of the text area with the text hidden, at
+                        the lowest tenth of the contrast ratios; the page is
+                        scrolled to reach them. failures_count includes pixel
+                        failures
     placeholder_leaks   {count, samples} for visible text showing [object Object],
                         NaN, undefined, Invalid Date or unfilled {{templates}}
     input_zoom          {count, samples} at widths up to 480px for fields with
@@ -755,7 +759,67 @@ function cssPath(el) {
   return parts.join(' > ');
 }
 
-function pageProbe(cssPath, MAX_PIXEL) {
+function pageTools() {
+  const probe = document.createElement('i');
+  probe.style.cssText = 'display:none!important;transition:none!important;animation:none!important';
+  const cache = new Map();
+  const read = (text) => {
+    const m = /^(rgba?|color)\((?:srgb\s)?([^)]*)\)$/.exec(text);
+    if (!m || (m[1] === 'color' && !text.startsWith('color(srgb '))) return null;
+    const n = m[2].split(/[\s,/]+/).filter(Boolean).map((part) => (part === 'none' ? 0 : parseFloat(part) / (part.endsWith('%') ? 100 : 1)));
+    if (n.length < 3 || n.some((v) => !Number.isFinite(v))) return null;
+    const scale = m[1] === 'color' ? 255 : 1;
+    return [...n.slice(0, 3).map((v) => Math.min(255, Math.max(0, v * scale))), n[3] ?? 1];
+  };
+  const resolve = (value) => {
+    document.documentElement.append(probe);
+    probe.style.setProperty('color', 'rgb(1, 2, 3)', 'important');
+    probe.style.setProperty('color', value, 'important');
+    const text = getComputedStyle(probe).color;
+    probe.remove();
+    return text;
+  };
+  const parse = (value) => {
+    if (!cache.has(value)) cache.set(value, read(value) ?? read(resolve(`color-mix(in srgb, ${value}, ${value})`)));
+    return cache.get(value);
+  };
+  const over = (top, bottom) => {
+    const a = top[3] + bottom[3] * (1 - top[3]);
+    if (a === 0) return [0, 0, 0, 0];
+    return [0, 1, 2].map((i) => (top[i] * top[3] + bottom[i] * bottom[3] * (1 - top[3])) / a).concat(a);
+  };
+  const canvas = read(resolve('Canvas')) ?? [255, 255, 255, 1];
+  const composite = (el, start, withOpacity) => {
+    let colour = start;
+    for (let node = el; node && (withOpacity || colour[3] < 1); node = node.parentElement) {
+      const s = getComputedStyle(node);
+      colour = over(colour, parse(s.backgroundColor) ?? [0, 0, 0, 0]);
+      if (withOpacity) colour = [...colour.slice(0, 3), colour[3] * Number(s.opacity)];
+    }
+    return over(colour, canvas);
+  };
+  const opacity = (el) => {
+    let value = 1;
+    for (let node = el; node; node = node.parentElement) value *= Number(getComputedStyle(node).opacity);
+    return value;
+  };
+  const hex = (c) => `#${c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
+  const textRects = (el) => [...el.childNodes].filter((node) => node.nodeType === 3 && node.data.trim()).flatMap((node) => {
+    const range = document.createRange();
+    range.selectNodeContents(node);
+    return [...range.getClientRects()].filter((r) => r.width > 0 && r.height > 0);
+  });
+  const bring = (el, saved) => {
+    for (let node = el.parentElement; node; node = node.parentElement) if (!saved.has(node)) saved.set(node, [node.scrollLeft, node.scrollTop]);
+    el.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' });
+  };
+  const putBack = (saved) => {
+    for (const [node, [left, top]] of saved) if (node.scrollLeft !== left || node.scrollTop !== top) node.scrollTo({ left, top, behavior: 'instant' });
+  };
+  return { parse, over, composite, opacity, hex, textRects, bring, putBack };
+}
+
+function pageProbe(cssPath, pageTools, MAX_PIXEL) {
   const started = performance.now();
   const budget = 4000;
   const outOfTime = () => performance.now() - started > budget;
@@ -803,6 +867,23 @@ function pageProbe(cssPath, MAX_PIXEL) {
     if (img.complete && img.naturalWidth === 0 && src) brokenImages.push({ src: clip(src, 200), selector: cssPath(img) });
   }
 
+  const hiddenFromSight = (el) => {
+    for (let node = el; node && node !== document.body; node = node.parentElement) {
+      const s = getComputedStyle(node);
+      const r = node.getBoundingClientRect();
+      if ((r.width <= 1 || r.height <= 1) && s.overflow !== 'visible') return true;
+      if (/^inset\((50|100)%/.test(s.clipPath)) return true;
+      const c = /absolute|fixed/.test(s.position) && /^rect\(([^)]*)\)$/.exec(s.clip);
+      const [top, right, bottom, left] = c ? c[1].split(/[\s,]+/).map(parseFloat) : [];
+      if (right - left <= 1 || bottom - top <= 1) return true;
+    }
+    return false;
+  };
+  const renderedSize = (el, style) => {
+    const m = (el.getScreenCTM ? el : el.closest('foreignObject'))?.getScreenCTM?.();
+    return parseFloat(style.fontSize) * (m ? Math.sqrt(Math.abs(m.a * m.d - m.b * m.c)) : 1);
+  };
+
   const textEls = [];
   const seen = new Set();
   if (document.body) {
@@ -817,14 +898,14 @@ function pageProbe(cssPath, MAX_PIXEL) {
       seen.add(el);
       if (/^(script|style|noscript|template|option|title)$/.test(el.localName)) continue;
       const style = getComputedStyle(el);
-      if (!visible(el, style)) continue;
+      if (!visible(el, style) || hiddenFromSight(el)) continue;
       textEls.push({ el, style });
     }
   }
 
   const small = { count: 0, samples: [] };
   for (const { el, style } of textEls) {
-    const fs = parseFloat(style.fontSize);
+    const fs = renderedSize(el, style);
     if (fs < 12) {
       small.count += 1;
       if (small.samples.length < SAMPLES) small.samples.push({ selector: cssPath(el), font_size: round(fs), text: clip(el.textContent) });
@@ -900,40 +981,12 @@ function pageProbe(cssPath, MAX_PIXEL) {
     if (x < 0 || y < 0 || x >= viewW || y >= viewH) continue;
     const hit = document.elementFromPoint(x, y);
     if (!hit || hit === el || el.contains(hit) || hit.contains(el)) continue;
+    if ([...(hit.labels ?? [])].some((label) => label.contains(el))) continue;
     covered.count += 1;
     if (covered.samples.length < SAMPLES) covered.samples.push({ selector: cssPath(el), covered_by: cssPath(hit), text: clip(el.textContent) });
   }
 
-  let canvasCtx = null;
-  const parseColor = (value) => {
-    const m = /^rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:\s*[,/]\s*([\d.]+%?))?\s*\)$/.exec(value);
-    if (m) {
-      let a = m[4] === undefined ? 1 : m[4].endsWith('%') ? parseFloat(m[4]) / 100 : parseFloat(m[4]);
-      return [Number(m[1]), Number(m[2]), Number(m[3]), a];
-    }
-    if (value === 'transparent') return [0, 0, 0, 0];
-    try {
-      if (!canvasCtx) {
-        const canvas = document.createElement('canvas');
-        canvas.width = 1;
-        canvas.height = 1;
-        canvasCtx = canvas.getContext('2d', { willReadFrequently: true });
-      }
-      canvasCtx.clearRect(0, 0, 1, 1);
-      canvasCtx.fillStyle = 'rgba(0,0,0,0)';
-      canvasCtx.fillStyle = value;
-      canvasCtx.fillRect(0, 0, 1, 1);
-      const d = canvasCtx.getImageData(0, 0, 1, 1).data;
-      return [d[0], d[1], d[2], d[3] / 255];
-    } catch {
-      return null;
-    }
-  };
-  const over = (top, bottom) => {
-    const a = top[3] + bottom[3] * (1 - top[3]);
-    if (a === 0) return [0, 0, 0, 0];
-    return [0, 1, 2].map((i) => (top[i] * top[3] + bottom[i] * bottom[3] * (1 - top[3])) / a).concat(a);
-  };
+  const { parse, composite, opacity, hex, textRects, bring, putBack } = pageTools();
   const luminance = (c) => {
     const ch = c.slice(0, 3).map((v) => {
       const x = v / 255;
@@ -941,68 +994,68 @@ function pageProbe(cssPath, MAX_PIXEL) {
     });
     return 0.2126 * ch[0] + 0.7152 * ch[1] + 0.0722 * ch[2];
   };
-  const hex = (c) => `#${c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
-  const media = /^(img|video|canvas|picture|svg|iframe|object|embed)$/;
   const contrast = { measured: 0, unknown: 0, failures_count: 0, failures: [], unknown_samples: [] };
+  const pixelTargets = [];
   const pixelCandidates = [];
-  for (const old of document.querySelectorAll('[data-atlas-pixel]')) old.removeAttribute('data-atlas-pixel');
+  const scrolled = new Map();
+  const sheet = new CSSStyleSheet();
+  sheet.replaceSync('*, *::before, *::after { pointer-events: auto !important; }');
+  document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
+  const stackAt = (el) => {
+    const r = textRects(el)[0];
+    const stack = r ? document.elementsFromPoint(r.left + r.width / 2, r.top + r.height / 2) : [];
+    return stack.includes(el) ? stack.slice(stack.indexOf(el)) : null;
+  };
+  const backdropIssue = (el) => {
+    let stack = stackAt(el);
+    if (!stack) {
+      bring(el, scrolled);
+      stack = stackAt(el);
+    }
+    if (!stack) return { reason: 'clipped or outside the visible page' };
+    for (const node of stack) {
+      const own = node.contains(el);
+      const s = getComputedStyle(node);
+      if (own && /text/.test(s.webkitBackgroundClip || s.backgroundClip)) return { reason: 'text filled with a background' };
+      if (s.backgroundImage !== 'none') return { reason: 'background image or gradient', pixel: true };
+      const bg = parse(s.backgroundColor);
+      if (!bg) return { reason: 'unreadable background colour', pixel: true };
+      if (!own && !el.contains(node) && (bg[3] > 0 || node.closest('img, video, canvas, svg, iframe, object, embed'))) return { reason: 'over another element or an image', pixel: true };
+      if (own && bg[3] >= 1) return null;
+    }
+    return null;
+  };
   for (const { el, style } of textEls.slice(0, 200)) {
     if (outOfTime()) break;
-    const fg = parseColor(style.color);
-    let reason = null;
-    const layers = [];
-    for (let node = el; node && node.nodeType === 1; node = node.parentElement) {
-      const s = node === el ? style : getComputedStyle(node);
-      if (s.backgroundImage && s.backgroundImage !== 'none') {
-        reason = 'background image or gradient';
-        break;
-      }
-      const bg = parseColor(s.backgroundColor);
-      if (!bg) {
-        reason = 'unreadable background colour';
-        break;
-      }
-      if (bg[3] > 0) layers.push(bg);
-      if (bg[3] >= 1) break;
-    }
-    if (!reason && !fg) reason = 'unreadable text colour';
-    if (!reason) {
-      const r = el.getBoundingClientRect();
-      const x = r.left + r.width / 2;
-      const y = r.top + r.height / 2;
-      if (x >= 0 && y >= 0 && x < viewW && y < viewH && document.elementsFromPoint) {
-        const stack = document.elementsFromPoint(x, y);
-        if (stack.some((node) => media.test(node.localName) && !el.contains(node) && !node.contains(el))) reason = 'over an image or media element';
-      }
-    }
-    if (reason) {
+    if (el.closest(':disabled, [aria-disabled="true"]')) continue;
+    const fg = parse(style.webkitTextFillColor || style.color);
+    const issue = el.getScreenCTM ? { reason: 'text inside an svg' } : fg ? backdropIssue(el) : { reason: 'unreadable text colour' };
+    const fs = parseFloat(style.fontSize);
+    const large = fs >= 24 || (fs >= 18.66 && Number(style.fontWeight) >= 700);
+    const min = large ? 3 : 4.5;
+    if (issue) {
       contrast.unknown += 1;
-      if (contrast.unknown_samples.length < 5) contrast.unknown_samples.push({ selector: cssPath(el), ratio: 'unknown', reason });
-      const box = el.getBoundingClientRect();
-      if (fg && fg[3] > 0 && pixelCandidates.length < MAX_PIXEL && box.width >= 1 && box.height >= 1 && box.left >= 0 && box.top >= 0 && box.right <= viewW && box.bottom <= viewH) {
-        const fsize = parseFloat(style.fontSize);
-        const heavy = Number(style.fontWeight) >= 700 || style.fontWeight === 'bold';
-        el.setAttribute('data-atlas-pixel', String(pixelCandidates.length));
-        pixelCandidates.push({ selector: cssPath(el), fg: fg.slice(0, 3), required: fsize >= 24 || (fsize >= 18.66 && heavy) ? 3 : 4.5, box: { x: box.left, y: box.top, width: box.width, height: box.height } });
+      if (contrast.unknown_samples.length < 5) contrast.unknown_samples.push({ selector: cssPath(el), ratio: 'unknown', reason: issue.reason });
+      if (issue.pixel && fg[3] > 0 && pixelCandidates.length < MAX_PIXEL) {
+        pixelTargets.push(el);
+        pixelCandidates.push({ selector: cssPath(el), fg: [...fg.slice(0, 3), fg[3] * opacity(el)], required: min });
       }
       continue;
     }
-    let bg = [255, 255, 255, 1];
-    for (let i = layers.length - 1; i >= 0; i -= 1) bg = over(layers[i], bg);
-    const fgSolid = over(fg, bg);
+    const bg = composite(el, [0, 0, 0, 0], true);
+    const fgSolid = composite(el, fg, true);
     const l1 = luminance(fgSolid);
     const l2 = luminance(bg);
     const ratio = (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
     contrast.measured += 1;
-    const fs = parseFloat(style.fontSize);
-    const bold = Number(style.fontWeight) >= 700 || style.fontWeight === 'bold';
-    const large = fs >= 24 || (fs >= 18.66 && bold);
-    const min = large ? 3 : 4.5;
     if (ratio < min) {
       contrast.failures_count += 1;
       if (contrast.failures.length < 20) contrast.failures.push({ selector: cssPath(el), ratio: round(ratio), fg: hex(fgSolid), bg: hex(bg), font_size: round(fs), large, required: min, text: clip(el.textContent, 40) });
     }
   }
+  document.adoptedStyleSheets = document.adoptedStyleSheets.filter((item) => item !== sheet);
+  putBack(scrolled);
+  window.__designAtlasPixel = pixelTargets;
   if (!contrast.unknown_samples.length) delete contrast.unknown_samples;
 
   const leaks = { count: 0, samples: [] };
@@ -1010,7 +1063,7 @@ function pageProbe(cssPath, MAX_PIXEL) {
   const walker = document.createTreeWalker(document.body || document.documentElement, NodeFilter.SHOW_TEXT);
   for (let node = walker.nextNode(); node && !outOfTime(); node = walker.nextNode()) {
     const host = node.parentElement;
-    if (!host || /^(script|style|noscript|code|pre|kbd|samp|textarea)$/.test(host.localName)) continue;
+    if (!host || host.closest('script, style, noscript, code, pre, kbd, samp, textarea')) continue;
     const text = node.textContent;
     const hit = text && text.match(LEAK);
     if (!hit || !visible(host)) continue;
@@ -1061,7 +1114,7 @@ function pageProbe(cssPath, MAX_PIXEL) {
   };
 }
 
-function pageFacts(cssPath) {
+function pageFacts(cssPath, pageTools) {
   const started = performance.now();
   const budget = 5000;
   const outOfTime = () => performance.now() - started > budget;
@@ -1081,7 +1134,31 @@ function pageFacts(cssPath) {
   const firstFamily = (stack) => String(stack || '').split(',')[0].replace(/["']/g, '').trim();
   const bump = (map, key, n = 1) => { if (key) map.set(key, (map.get(key) || 0) + n); };
   const ranked = (map, limit = 12) => [...map.entries()].sort((a, b) => b[1] - a[1]).slice(0, limit);
-  const clear = (c) => !c || c === 'transparent' || /rgba?\([^)]*[,/]\s*0\)$/.test(c);
+  const { parse, composite, hex } = pageTools();
+  const clear = (c) => parse(c)?.[3] === 0;
+  const pageBackground = () => {
+    const root = document.documentElement;
+    const body = document.body;
+    let page = composite(clear(getComputedStyle(root).backgroundColor) && body ? body : root, [0, 0, 0, 0]);
+    if (!body) return hex(page);
+    const pageH = Math.max(root.scrollHeight, viewH);
+    const textLength = body.innerText.length;
+    const covers = (el) => {
+      const s = getComputedStyle(el);
+      const r = el.getBoundingClientRect();
+      if (!visible(el, s) || r.left > viewW * 0.02 || r.right < viewW * 0.98) return false;
+      const behind = Number(s.zIndex) < 0;
+      if (s.position === 'fixed' && behind) return r.top <= 0 && r.bottom >= viewH;
+      if (r.height < pageH * 0.9) return false;
+      return behind || !/fixed|absolute/.test(s.position) || (textLength > 0 && el.innerText.length >= textLength / 2);
+    };
+    for (let level = [body]; level.length;) {
+      const found = level.filter(covers);
+      for (const el of found) if (!clear(getComputedStyle(el).backgroundColor)) page = composite(el, [0, 0, 0, 0]);
+      level = found.flatMap((el) => [...el.children]);
+    }
+    return hex(page);
+  };
   const EMOJI = /^(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}|\uFE0F|\u200D|\s)+$/u;
 
   const fontChars = new Map();
@@ -1106,7 +1183,8 @@ function pageFacts(cssPath) {
       visibleChars += text.length;
       emDashes += (text.match(/\u2014/g) || []).length;
       bump(fontChars, firstFamily(s.fontFamily), text.length);
-      bump(textColours, s.color, text.length);
+      const ink = parse(s.webkitTextFillColor || s.color);
+      if (ink && ink[3] > 0) bump(textColours, hex(composite(el, ink)), text.length);
       if (/^h[1-3]$/.test(el.localName) || el.closest('h1,h2,h3')) bump(headingFonts, firstFamily(s.fontFamily), text.length);
       if (!seen.has(el) && EMOJI.test(text) && text.length <= 4 && emojiIcons.length < 20) {
         seen.add(el);
@@ -1142,7 +1220,7 @@ function pageFacts(cssPath) {
     if (!visible(el, s)) continue;
     const r = el.getBoundingClientRect();
     const area = Math.round(r.width * r.height);
-    if (s.backgroundColor && !clear(s.backgroundColor)) bump(bgColours, s.backgroundColor, area);
+    if (!clear(s.backgroundColor)) bump(bgColours, hex(composite(el, [0, 0, 0, 0])), area);
     if (/gradient\(/.test(s.backgroundImage)) {
       const clipText = /text/.test(s.webkitBackgroundClip || s.backgroundClip || '');
       const entry = { selector: cssPath(el), value: clip(s.backgroundImage, 220), area };
@@ -1285,8 +1363,11 @@ function pageFacts(cssPath) {
     if (outOfTime()) break;
     if (!h.getClientRects().length) continue;
     const prev = h.previousElementSibling || h.parentElement?.previousElementSibling;
-    if (prev && prev.textContent.trim().length > 0 && prev.textContent.trim().length <= 48) {
-      const ps = getComputedStyle(prev);
+    const label = prev && visible(prev, getComputedStyle(prev)) ? prev.textContent.trim() : '';
+    if (label && label.length <= 48) {
+      let holder = prev;
+      for (let next = prev; next; next = [...next.children].find((child) => child.textContent.trim() === label)) holder = next;
+      const ps = getComputedStyle(holder);
       if (ps.textTransform === 'uppercase' && parseFloat(ps.fontSize) <= 14 && parseFloat(ps.letterSpacing) >= parseFloat(ps.fontSize) * 0.06) eyebrows += 1;
     }
     const base = getComputedStyle(h).color;
@@ -1294,17 +1375,19 @@ function pageFacts(cssPath) {
     if (odd && splitHeadings.length < 10) splitHeadings.push(clip(h.textContent, 60));
   }
   let arrowControls = 0;
+  const ARROW = /(?<![a-z])arrow|Arrow/;
   for (const el of document.querySelectorAll('a, button')) {
     if (outOfTime()) break;
     if (!el.getClientRects().length) continue;
     const text = el.textContent || '';
-    const svgArrow = [...el.querySelectorAll('svg')].some((svg) => /arrow|chevron-right|move-right|up-right/i.test(`${svg.getAttribute('class') || ''} ${svg.getAttribute('data-icon') || ''} ${svg.getAttribute('aria-label') || ''}`));
-    if (/[\u2192\u2197\u279C\u27F6]/.test(text) || svgArrow || el.querySelector('[class*="arrow" i]')) arrowControls += 1;
+    const svgArrow = [...el.querySelectorAll('svg')].map((svg) => `${svg.getAttribute('class') || ''} ${svg.getAttribute('data-icon') || ''} ${svg.getAttribute('aria-label') || ''}`).some((name) => ARROW.test(name) || /chevron-right|move-right|up-right/i.test(name));
+    if (/[\u2192\u2197\u279C\u27F6]/.test(text) || svgArrow || [...el.querySelectorAll('[class]')].some((node) => ARROW.test(node.getAttribute('class')))) arrowControls += 1;
   }
 
   return {
     title: clip(document.title, 120),
     lang: document.documentElement.lang || null,
+    page_background: pageBackground(),
     generator,
     visible_chars: visibleChars,
     em_dashes: emDashes,
@@ -1565,44 +1648,70 @@ function relativeLuminance(rgb) {
 
 const toHex = (rgb) => `#${rgb.map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
 
-function worstBackground(png, fg) {
+function worstBackground(png, rects, fg) {
   const pixels = [];
-  for (let i = 0; i < png.data.length; i += png.channels) {
-    const rgb = [png.data[i], png.data[i + 1], png.data[i + 2]];
-    pixels.push({ rgb, lum: relativeLuminance(rgb) });
+  for (const rect of rects) {
+    for (let y = Math.max(0, Math.floor(rect.y)); y < Math.min(png.height, Math.ceil(rect.y + rect.height)); y += 1) {
+      for (let x = Math.max(0, Math.floor(rect.x)); x < Math.min(png.width, Math.ceil(rect.x + rect.width)); x += 1) {
+        const i = (y * png.width + x) * png.channels;
+        const bg = [png.data[i], png.data[i + 1], png.data[i + 2]];
+        const ink = bg.map((v, c) => v + (fg[c] - v) * fg[3]);
+        const a = relativeLuminance(bg);
+        const b = relativeLuminance(ink);
+        pixels.push({ bg, ink, ratio: (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05) });
+      }
+    }
   }
-  if (!pixels.length) return null;
-  pixels.sort((a, b) => a.lum - b.lum);
-  const dark = pixels[Math.floor((pixels.length - 1) * 0.1)];
-  const light = pixels[Math.ceil((pixels.length - 1) * 0.9)];
-  const fgLum = relativeLuminance(fg);
-  const ratioOf = (lum) => (Math.max(lum, fgLum) + 0.05) / (Math.min(lum, fgLum) + 0.05);
-  const darkRatio = ratioOf(dark.lum);
-  const lightRatio = ratioOf(light.lum);
-  return darkRatio <= lightRatio ? { bg: dark.rgb, ratio: darkRatio } : { bg: light.rgb, ratio: lightRatio };
+  pixels.sort((a, b) => a.ratio - b.ratio);
+  return pixels[Math.floor((pixels.length - 1) * 0.1)] ?? null;
 }
 
-function pageHideText(index, hide) {
-  const el = document.querySelector(`[data-atlas-pixel="${index}"]`);
-  if (!el) return false;
-  const nodes = [el, ...el.querySelectorAll('*')];
-  if (hide) {
-    window.__designAtlasPixel = nodes.map((node) => [node, node.getAttribute('style')]);
-    for (const node of nodes) {
-      node.style.setProperty('-webkit-text-fill-color', 'transparent', 'important');
-      node.style.setProperty('color', 'transparent', 'important');
-      node.style.setProperty('text-shadow', 'none', 'important');
-      node.style.setProperty('caret-color', 'transparent', 'important');
-    }
-    return true;
+async function pageHideText(pageTools, index) {
+  const el = window.__designAtlasPixel?.[index];
+  if (!el || !el.isConnected) return null;
+  const { textRects, bring } = pageTools();
+  const frames = () => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+  const inView = () => textRects(el).map((r) => {
+    const left = Math.max(0, r.left);
+    const top = Math.max(0, r.top);
+    return { x: left, y: top, width: Math.min(innerWidth, r.right) - left, height: Math.min(innerHeight, r.bottom) - top };
+  }).filter((r) => r.width >= 1 && r.height >= 1);
+  const state = { scrolled: new Map(), styles: [] };
+  window.__designAtlasHidden = state;
+  const first = inView()[0];
+  if (!first || !document.elementsFromPoint(first.x + first.width / 2, first.y + first.height / 2).includes(el)) {
+    bring(el, state.scrolled);
+    await new Promise((resolve) => setTimeout(resolve, 150));
   }
-  for (const [node, saved] of window.__designAtlasPixel || []) {
-    if (saved === null) node.removeAttribute('style');
-    else node.setAttribute('style', saved);
+  for (const node of [el, ...el.querySelectorAll('*')]) {
+    state.styles.push([node, node.getAttribute('style')]);
+    node.style.setProperty('transition', 'none', 'important');
+    for (const name of ['-webkit-text-fill-color', 'color', 'caret-color']) node.style.setProperty(name, 'transparent', 'important');
+    node.style.setProperty('text-shadow', 'none', 'important');
   }
-  window.__designAtlasPixel = null;
-  el.removeAttribute('data-atlas-pixel');
-  return true;
+  await frames();
+  const rects = inView();
+  if (!rects.length) return null;
+  const x = Math.floor(Math.min(...rects.map((r) => r.x)));
+  const y = Math.floor(Math.min(...rects.map((r) => r.y)));
+  return {
+    clip: { x: x + scrollX, y: y + scrollY, width: Math.ceil(Math.max(...rects.map((r) => r.x + r.width))) - x, height: Math.ceil(Math.max(...rects.map((r) => r.y + r.height))) - y, scale: 1 },
+    rects: rects.map((r) => ({ ...r, x: r.x - x, y: r.y - y })),
+  };
+}
+
+function pageShowText(pageTools) {
+  const state = window.__designAtlasHidden;
+  if (!state) return;
+  const put = (node, value) => (value === null ? node.removeAttribute('style') : node.setAttribute('style', value));
+  for (const [node, saved] of state.styles) {
+    put(node, saved);
+    node.style.setProperty('transition', 'none', 'important');
+  }
+  for (const [node] of state.styles) void getComputedStyle(node).color;
+  for (const [node, saved] of state.styles) put(node, saved);
+  pageTools().putBack(state.scrolled);
+  window.__designAtlasHidden = null;
 }
 
 async function measurePixelContrast(cdp, candidates, remaining) {
@@ -1610,30 +1719,32 @@ async function measurePixelContrast(cdp, candidates, remaining) {
   for (let index = 0; index < candidates.length; index += 1) {
     const item = candidates[index];
     if (remaining() < 2000) break;
-    const x = Math.max(0, Math.floor(item.box.x));
-    const y = Math.max(0, Math.floor(item.box.y));
-    const clip = { x, y, width: Math.max(1, Math.ceil(item.box.x + item.box.width) - x), height: Math.max(1, Math.ceil(item.box.y + item.box.height) - y), scale: 1 };
     try {
-      await cdp.send('Page.captureScreenshot', { format: 'png', fromSurface: true, clip });
-      if (!(await evaluateValue(cdp, pageCall(pageHideText, index, true), 3000))) continue;
-      let shot;
-      try {
-        shot = await cdp.send('Page.captureScreenshot', { format: 'png', fromSurface: true, clip });
-      } finally {
-        await evaluateValue(cdp, pageCall(pageHideText, index, false), 3000).catch(() => {});
-      }
-      const worst = worstBackground(decodePng(Buffer.from(shot.data, 'base64')), item.fg);
+      const area = await evaluateValue(cdp, pageCall(pageHideText, pageTools, index), 3000);
+      if (!area) continue;
+      const shot = await cdp.send('Page.captureScreenshot', { format: 'png', fromSurface: true, clip: area.clip });
+      const worst = worstBackground(decodePng(Buffer.from(shot.data, 'base64')), area.rects, item.fg);
       if (!worst) continue;
-      const ratio = Math.round(worst.ratio * 100) / 100;
-      results.push({ selector: item.selector, fg: toHex(item.fg), bg_worst: toHex(worst.bg), ratio, required: item.required, pass: worst.ratio >= item.required });
+      results.push({ selector: item.selector, fg: toHex(worst.ink), bg_worst: toHex(worst.bg), ratio: Math.round(worst.ratio * 100) / 100, required: item.required, pass: worst.ratio >= item.required });
     } catch {
       continue;
+    } finally {
+      await evaluateValue(cdp, pageCall(pageShowText, pageTools), 3000).catch(() => {});
     }
   }
   return results;
 }
 
-function pageMotion(cssPath, max, scrollMs, idleMs) {
+function pageCountFrames() {
+  const request = window.requestAnimationFrame;
+  window.__designAtlasFrames = 0;
+  window.requestAnimationFrame = (callback) => {
+    window.__designAtlasFrames += 1;
+    return request.call(window, callback);
+  };
+}
+
+function pageMotion(cssPath, max, scrollMs, idleMs, sureGap) {
   const viewH = window.innerHeight;
   const viewW = document.documentElement.clientWidth || window.innerWidth;
   const tracked = [];
@@ -1884,10 +1995,17 @@ async function captureCdp(cdp, mainFrame, desktopUa, view, url, opts, dir, now) 
       result.page_height = pageHeight;
       result.truncated = truncated;
     }
+    if (opts.facts) {
+      try {
+        result.facts = await evaluateValue(cdp, pageCall(pageFacts, cssPath, pageTools), remaining());
+      } catch (error) {
+        result.facts = { error: error.message };
+      }
+    }
     if (opts.probe) {
       let measured;
       try {
-        measured = await evaluateValue(cdp, pageCall(pageProbe, cssPath, MAX_PIXEL_CONTRAST), Math.max(PROBE_MIN_MS, remaining()));
+        measured = await evaluateValue(cdp, pageCall(pageProbe, cssPath, pageTools, MAX_PIXEL_CONTRAST), remaining());
       } catch (error) {
         measured = { error: error.message };
       }
@@ -1897,17 +2015,10 @@ async function captureCdp(cdp, mainFrame, desktopUa, view, url, opts, dir, now) 
         rest.contrast.failures_count += rest.contrast.pixel.filter((item) => !item.pass).length;
       }
       result.probe = {
-        overflow_elements: overflowPx > 0 || overflowElements.length ? overflowElements : [],
+        overflow_elements: overflowElements,
         console_errors: consoleErrors.slice(),
         ...rest,
       };
-    }
-    if (opts.facts) {
-      try {
-        result.facts = await evaluateValue(cdp, pageCall(pageFacts, cssPath), Math.max(PROBE_MIN_MS, remaining()));
-      } catch (error) {
-        result.facts = { error: error.message };
-      }
     }
     if (opts.motion) {
       try {

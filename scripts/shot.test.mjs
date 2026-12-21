@@ -167,7 +167,90 @@ function workspace(t) {
   return { dir, tmp, profiles, launch, capture };
 }
 
+const PLAIN = '<style>body { margin: 0; font: 16px/1.5 sans-serif; }</style>';
+
+const PAGES = [
+  ['a white page with one dark footer is white', '#ffffff', '<body style="background: #fff"><div style="height: 900px">Text</div><footer style="background: #0b0b0c; color: #ff5a1f">Contact</footer>'],
+  ['the body background is reported', '#0b0b0c', '<body style="background: #0b0b0c; color: #eee"><p>Text</p>'],
+  ['the html background wins over a gradient on top of it', '#101010', '<html style="background: linear-gradient(red, blue) #101010"><p>Text</p>'],
+  ['no background is white', '#ffffff', '<p>Text</p>'],
+  ['a wrapper that covers the page hides the canvas', '#000000', '<body><div id="root"><main style="background: rgb(0, 0, 0); color: #fff; min-height: 100vh">Text</main></div>'],
+  ['a dark hero one viewport high is not the page', '#ffffff', '<body><section style="background: #000; color: #fff; height: 100vh">Hero</section><div style="height: 1500px">Rest of the page</div>'],
+  ['a modal scrim is not the page', '#ffffff', '<body><p>A paragraph with text that belongs to the page</p><div style="position: fixed; inset: 0; background: rgba(0, 0, 0, 0.8)">Hi</div>'],
+];
+
 describe('rendered measurements', { concurrency: 4 }, () => {
+for (const [name, expected, html] of PAGES) {
+  test(`page_background: ${name}`, { timeout: 90000 }, async (t) => {
+    const shots = await workspace(t).capture(PLAIN + html, '--facts');
+    if (!shots) return t.skip('no Chromium-based browser detected');
+    assert.equal(shots[0].facts.page_background, expected);
+  });
+}
+
+test('--facts reports colours as sRGB hex with alpha blended, and keeps black and red', { timeout: 90000 }, async (t) => {
+  const shots = await workspace(t).capture(`${PLAIN}<style>div, button { width: 300px; height: 60px; border: 0; }</style>
+<section><h1>Title</h1><button style="background: rgb(255, 0, 0)">Buy</button></section>
+<div style="background: rgb(0, 0, 0); color: #fff">black</div>
+<div style="background: oklch(0.145 0 none); color: #fff">oklch</div>
+<div style="background: color(srgb 0.5 0 0.5); color: #fff">srgb</div>
+<div style="background: lab(100% 1e-5 0); color: #000">lab</div><p style="color: rgba(0, 0, 0, 0.5)">Half</p>
+<div style="background: transparent; color: transparent">clear</div>
+<div style="background: #000"><div style="background: rgba(255, 255, 255, 0.2); color: #fff">over black</div></div>`, '--facts');
+  if (!shots) return t.skip('no Chromium-based browser detected');
+  const { background_colours: backgrounds, text_colours: texts, hero } = shots[0].facts;
+  const found = backgrounds.map((item) => item.colour);
+  for (const colour of [...found, ...texts]) assert.match(colour, /^#[0-9a-f]{6}$/);
+  for (const colour of ['#ff0000', '#000000', '#0a0a0a', '#800080', '#ffffff', '#333333']) assert.ok(found.includes(colour), `${colour} missing from ${found}`);
+  assert.equal(found.length, 6, String(found));
+  assert.ok(texts.includes('#808080'), String(texts));
+  assert.equal(hero.cta_count, 1);
+});
+
+test('--facts counts visible eyebrow labels and real arrows only', { timeout: 90000 }, async (t) => {
+  const shots = await workspace(t).capture(`${PLAIN}<style>.e { text-transform: uppercase; font-size: 12px; letter-spacing: 0.1em; }</style>
+<div class="e" style="display: none">Hidden</div><h2>One</h2>
+<div><span class="e">Nested</span></div><h2>Two</h2>
+<div class="e">Direct</div><h2>Three</h2>
+<a href="/a"><span class="narrow">Narrow</span></a><a href="/b">Go <i class="icon-arrow">x</i></a><a href="/c">Go <i class="ArrowRight">x</i></a>`, '--facts');
+  if (!shots) return t.skip('no Chromium-based browser detected');
+  assert.equal(shots[0].facts.eyebrows, 2);
+  assert.equal(shots[0].facts.arrow_controls, 2);
+});
+
+const DARK = 'background: linear-gradient(90deg, #202020, #303030)';
+const CONTRAST_FIXTURE = `${PLAIN}<style>p, h2 { margin: 0 0 8px; } .on { position: relative; color: #fff; }</style><body style="background: #fff; color: #111">
+<p id="solid" style="${DARK}; color: #fff">Solid white text on a dark gradient</p>
+<p id="alpha" style="${DARK}; color: rgba(255, 255, 255, 0.3)">Thirty percent white on a dark gradient</p>
+<p id="left" style="background: linear-gradient(90deg, #000 40%, #fff 80%); color: #fff">Short left</p>
+<h2 id="clip" style="background: linear-gradient(90deg, #fff, #eee); -webkit-background-clip: text; -webkit-text-fill-color: transparent">Gradient text</h2>
+<p id="faded" style="opacity: 0.2">Faded by opacity</p>
+<button disabled style="color: #ccc; background: #fff">Disabled</button>
+<pre><code><span>undefined</span></code></pre>
+<div style="height: 1200px"></div>
+<div style="position: relative; height: 200px"><div style="position: absolute; inset: 0; background: #000; pointer-events: none"></div><p id="below" class="on">White over a black sibling</p></div>
+<div style="position: relative; height: 200px"><div style="position: absolute; inset: 0; background: #eee"></div><p id="pale" class="on">White over a pale sibling</p></div>
+<p id="last" style="${DARK}; color: #fff; transition: all 2s; font-size: 30px; font-weight: 900; width: max-content">MMMMMMMM</p>`;
+
+test('--probe contrast follows the text, its alpha and what is painted behind it', { timeout: 90000 }, async (t) => {
+  const { capture } = workspace(t);
+  for (const args of [[], ['#last']]) {
+    const shots = await capture(CONTRAST_FIXTURE, ...args, '--probe', '--facts');
+    if (!shots) return t.skip('no Chromium-based browser detected');
+    const { contrast, placeholder_leaks: leaks } = shots[0].probe;
+    const pixel = Object.fromEntries(contrast.pixel.map((item) => [item.selector.slice(1), item]));
+    const detail = JSON.stringify(contrast);
+    for (const id of ['solid', 'left', 'below', 'last']) assert.equal(pixel[id]?.pass, true, `${id} ${detail}`);
+    for (const id of ['alpha', 'pale']) assert.equal(pixel[id]?.pass, false, `${id} ${detail}`);
+    assert.equal(pixel.pale.bg_worst, '#eeeeee');
+    assert.equal(pixel.clip, undefined, detail);
+    assert.deepEqual(contrast.failures.map((item) => item.selector), ['#faded'], detail);
+    assert.equal(contrast.failures_count, 3, detail);
+    assert.equal(leaks.count, 0);
+    assert.ok(shots[0].facts.text_colours.includes('#ffffff'));
+  }
+});
+
 test('a URL with a fragment is captured in every viewport', { timeout: 90000 }, async (t) => {
   const shots = await workspace(t).capture('<h1 id="x">x</h1>', '#x', '--widths', '390,1280');
   if (!shots) return t.skip('no Chromium-based browser detected');
@@ -186,6 +269,21 @@ test('a dialog does not block a capture and a busy page stops at --timeout', { t
   assert.ok(Date.now() - begin < 20000);
   assert.deepEqual(profiles(), []);
 });
+});
+
+test('--probe skips visually hidden text and label controls, and scales SVG text', { timeout: 90000 }, async (t) => {
+  const shots = await workspace(t).capture(`${PLAIN}<style>.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; white-space: nowrap; } .cover { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; } label, .box { position: relative; display: block; width: 200px; height: 40px; }</style>
+<div class="box"><span class="sr">One pixel box</span><div class="cover"></div></div>
+<div class="box"><span style="position: absolute; clip: rect(0, 0, 0, 0)">Old clip</span><div class="cover"></div></div>
+<div class="box"><span style="position: absolute; clip-path: inset(50%)">Clip path</span><div class="cover"></div></div>
+<label><input type="radio" class="cover">Choice</label>
+<div class="box"><span id="under">Really covered</span><div class="cover"></div></div>
+<svg width="100" height="50" viewBox="0 0 400 200"><text id="shrunk" x="0" y="40" font-size="20">Small</text></svg>
+<svg width="400" height="200" viewBox="0 0 100 50"><text id="grown" x="0" y="20" font-size="8">Large</text></svg>`, '--probe');
+  if (!shots) return t.skip('no Chromium-based browser detected');
+  const { covered_text: covered, small_text: small } = shots[0].probe;
+  assert.deepEqual(covered.samples.map((item) => item.selector), ['#under']);
+  assert.deepEqual(small.samples.map((item) => [item.selector, item.font_size]), [['#shrunk', 5]]);
 });
 
 test('the script exits after its output although a browser helper keeps the pipe open', { timeout: 90000, skip: process.platform === 'win32' }, async (t) => {
