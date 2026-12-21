@@ -338,6 +338,7 @@ if (opts.search !== undefined) {
     unmatched: plan.unmatched,
   };
   const hints = plan.hints.filter((h) => !(h.split(' ')[0].slice(2) in opts.filters));
+  if (/\bmcp\b/i.test(opts.search) && !opts.filters.agent) hints.push('--agent mcp');
   if (plan.dropped.length) header.search.filter_words = plan.dropped;
   if (hints.length) {
     header.search.suggest = hints;
