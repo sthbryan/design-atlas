@@ -29,7 +29,9 @@ sidebar: false
   <a href="/skills#install">Setup guide →</a>
 </div>
 
-Four sets of instructions for Claude Code, Codex, Cursor and similar agents. Studio sketches and builds UI. Research looks things up in this atlas. UI makes sure a project sticks to its DESIGN.md. Slop scores how generic a page looks.
+Four sets of instructions for Claude Code, Codex, Cursor and similar agents.
+
+<AtlasSkillIndex />
 
 ```sh
 npx skills add sthbryan/design-atlas
