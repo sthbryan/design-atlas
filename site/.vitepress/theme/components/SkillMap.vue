@@ -1,4 +1,6 @@
 <script setup>
+import SkillIcon from './SkillIcon.vue';
+
 // Which Design Atlas skill covers each step of a design job. 2 leads the step, 1 helps, 0 not covered.
 const skills = [
   {
@@ -81,6 +83,7 @@ const label = ['Not covered', 'Helps', 'Leads'];
   <div class="skill-cards">
     <article v-for="s in skills" :id="s.slug" :key="s.id" :class="['skill-card', `skill-card--${s.id}`]">
       <div>
+        <SkillIcon :slug="s.slug" class="skill-row-icon" />
         <p class="skill-role">{{ s.role }}</p>
         <h3>{{ s.name }}</h3>
         <p class="skill-slug"><code>{{ s.slug }}</code> · {{ s.version }}</p>
@@ -137,6 +140,11 @@ const label = ['Not covered', 'Helps', 'Leads'];
   padding: 1.5rem 0;
   border-bottom: 1px solid var(--color-border);
   scroll-margin-top: calc(var(--vp-nav-height) + 1rem);
+}
+
+.skill-row-icon {
+  display: block;
+  margin-bottom: var(--space-sm);
 }
 
 .skill-role {
