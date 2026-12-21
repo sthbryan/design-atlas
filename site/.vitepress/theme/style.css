@@ -9,7 +9,7 @@
   --color-accent: #303134;
   --color-accent-strong: #101113;
   --color-accent-soft: #E8E8E9;
-  /* Engraving ink: the home plates and their catalogue marks only. */
+  /* Engraving ink: small marks on the home only (the italic title word, catalogue numbers). */
   --color-sepia: #8A5A2E;
   --color-focus: #13151D;
   --color-success: #2C6A3C;
@@ -469,20 +469,20 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 
 /* Figures beside the title are drawn in grey, a step back from it. */
 .atlas-plate--side {
-  --plate-art: color-mix(in srgb, var(--color-sepia) 80%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-text) 58%, var(--color-bg));
 }
 
 .dark .atlas-plate--side {
-  --plate-art: color-mix(in srgb, var(--color-sepia) 85%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-text) 78%, var(--color-bg));
 }
 
 /* Scenes behind the title are printed in a soft grey, a step under full ink. */
 .atlas-plate--band {
-  --plate-art: color-mix(in srgb, var(--color-sepia) 62%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-text) 52%, var(--color-bg));
 }
 
 .dark .atlas-plate--band {
-  --plate-art: color-mix(in srgb, var(--color-sepia) 66%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-text) 56%, var(--color-bg));
 }
 
 .atlas-plate canvas {
@@ -629,7 +629,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 
 .vp-doc .atlas-plate-ways a:first-child {
   border-color: transparent;
-  background: var(--color-sepia);
+  background: var(--plate-ink);
   color: var(--plate-bg);
 }
 
@@ -648,7 +648,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 }
 
 .vp-doc .atlas-plate-ways a:first-child:hover {
-  background: color-mix(in srgb, var(--color-sepia) 85%, var(--plate-ink));
+  background: color-mix(in srgb, var(--plate-ink) 85%, var(--plate-bg));
 }
 
 .vp-doc .atlas-plate-ways a:focus-visible {
