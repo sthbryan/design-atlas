@@ -355,7 +355,7 @@ const RULES = [
         if (/(?<![\w-])text-(?:xs|sm|base)(?![\w-])/.test(lineText(ctx, m.index))) out.push({ index: m.index });
       }
       for (const m of ctx.text.matchAll(/\bfont-weight\s*:\s*[123]00\b/g)) {
-        const size = block(ctx, m.index).body.match(/\bfont-size\s*:\s*([\d.]+)(px|rem|em)\b/);
+        const size = block(ctx, m.index).body.match(/\bfont-size\s*:\s*([\d.]+)(px|rem)\b/);
         if (size && Number(size[1]) * (size[2] === 'px' ? 1 : 16) < 18) out.push({ index: m.index });
       }
       return out;
