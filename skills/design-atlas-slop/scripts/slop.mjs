@@ -154,11 +154,6 @@ const DETECTORS = {
     const hit = used.find((c) => stock.some((s) => near(c, s)));
     return hit ? `rgb(${hit.join(', ')}) matches a framework default accent` : null;
   },
-  'accent-sprawl': (f) => {
-    const cols = [...(f.background_colours || []).map((b) => b.colour), ...(f.text_colours || [])].map(rgb).filter(Boolean).map(hsl);
-    const families = new Set(cols.filter((c) => c.s > 0.45 && c.l > 0.25 && c.l < 0.75).map((c) => Math.round(c.h / 40) % 9));
-    return families.size >= 5 ? `${families.size} separate accent hue families in text and backgrounds` : null;
-  },
   'mixed-greys': (f) => {
     const cols = [...(f.background_colours || []).map((b) => b.colour), ...(f.text_colours || [])].map(rgb).filter(Boolean).map(hsl)
       .filter((c) => c.s >= 0.06 && c.s <= 0.3 && c.l > 0.08 && c.l < 0.95);
@@ -166,6 +161,7 @@ const DETECTORS = {
     const cool = cols.some((c) => c.h >= 190 && c.h <= 250);
     return warm && cool ? 'warm and cool tinted greys used side by side' : null;
   },
+  'eyebrow-everywhere': (f) => (f.eyebrows >= 6 ? `${f.eyebrows} small uppercase labels sit above headings` : null),
   'neon-on-dark': (f) => {
     const page = rgb(f.background_colours?.[0]?.colour);
     if (!page || hsl(page).l > 0.12) return null;

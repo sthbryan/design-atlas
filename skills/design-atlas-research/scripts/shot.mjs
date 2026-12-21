@@ -1221,6 +1221,29 @@ function pageFacts(cssPath) {
   for (const img of images) { const h = hostOf(img.src); if (h) imageHosts[h] = (imageHosts[h] || 0) + 1; }
   const generatedImages = images.filter((img) => /dall[-_ ]?e|midjourney|stable[-_ ]?diffusion|ai[-_ ]generated|generated[-_ ]image|leonardo\.ai|firefly/i.test(`${img.src} ${img.alt}`)).length;
 
+  let eyebrows = 0;
+  const splitHeadings = [];
+  for (const h of document.querySelectorAll('h1, h2, h3')) {
+    if (outOfTime()) break;
+    if (!h.getClientRects().length) continue;
+    const prev = h.previousElementSibling || h.parentElement?.previousElementSibling;
+    if (prev && prev.textContent.trim().length > 0 && prev.textContent.trim().length <= 48) {
+      const ps = getComputedStyle(prev);
+      if (ps.textTransform === 'uppercase' && parseFloat(ps.fontSize) <= 14 && parseFloat(ps.letterSpacing) >= parseFloat(ps.fontSize) * 0.06) eyebrows += 1;
+    }
+    const base = getComputedStyle(h).color;
+    const odd = [...h.querySelectorAll('span, em, strong, mark, b, i')].find((el) => el.textContent.trim() && getComputedStyle(el).color !== base);
+    if (odd && splitHeadings.length < 10) splitHeadings.push(clip(h.textContent, 60));
+  }
+  let arrowControls = 0;
+  for (const el of document.querySelectorAll('a, button')) {
+    if (outOfTime()) break;
+    if (!el.getClientRects().length) continue;
+    const text = el.textContent || '';
+    const svgArrow = [...el.querySelectorAll('svg')].some((svg) => /arrow|chevron-right|move-right|up-right/i.test(`${svg.getAttribute('class') || ''} ${svg.getAttribute('data-icon') || ''} ${svg.getAttribute('aria-label') || ''}`));
+    if (/[\u2192\u2197\u279C\u27F6]/.test(text) || svgArrow || el.querySelector('[class*="arrow" i]')) arrowControls += 1;
+  }
+
   return {
     title: clip(document.title, 120),
     lang: document.documentElement.lang || null,
@@ -1255,6 +1278,9 @@ function pageFacts(cssPath) {
     image_count: images.length,
     image_hosts: imageHosts,
     generated_images: generatedImages,
+    eyebrows,
+    split_colour_headings: splitHeadings,
+    arrow_controls: arrowControls,
     headings,
     h1,
     buttons,

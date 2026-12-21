@@ -30,9 +30,19 @@ No new signal fired on a designed site. Default metadata fired on nine of twelve
 
 Rejected in this run: a "trusted by" logo wall with unlinked logos fired on Figma and Raycast as often as on builder pages, and counting settled `opacity: 1; transform: none` styles below 20 fired on Stripe and Figma. Placeholder, stock and AI-generated images fired on neither set; they stay because each is a direct leftover, covered by tests.
 
-## Token drift, 2026-12-21 (draft)
+## Third run, 2026-12-21: token drift and section chrome
 
-Two colour signals from token-drift counting: `accent-sprawl` (five or more separate accent hue families) and `mixed-greys` (warm and cool tinted greys side by side). Eleven of the twelve designed sites were captured again (this site's capture failed). At four hue families `accent-sprawl` fired on Basecamp, a deliberately colourful brand, so the threshold is five; at five neither signal fired on any designed site, and no designed score rose. The builder pages from the earlier runs were not recorded, so the builder side has not been re-run: the signals stay at severity 1 until a builder set shows they widen the gap.
+Five candidate signals, tested on eleven designed sites captured again (this site's capture failed) and fourteen pages published straight from AI builders, each with a builder marker in its HTML (four Lovable, three Bolt, one Bolt on Netlify, three v0, two Base44, one Replit). `shot.mjs --facts` now also records `eyebrows`, `arrow_controls` and `split_colour_headings`.
+
+| Candidate | Designed sites hit | Builder pages hit | Kept |
+|---|---|---|---|
+| `mixed-greys` (warm and cool tinted greys side by side) | 0 | 2 | Yes |
+| `eyebrow-everywhere` (six or more uppercase labels above headings) | 0 | 1 | Yes |
+| `accent-sprawl` (five or more accent hue families) | 0 | 0 | No: never fired; at four families it hit Basecamp |
+| `arrow-everywhere` (ten or more links and buttons with an arrow) | 4 (GitHub, Linear, Notion, Stripe) | 0 | No: an arrow on links is a house style of good sites too |
+| `split-colour-headline` (two or more headings that change colour mid-line) | 3 (Are.na, Linear, Stripe) | 3 | No: no gap |
+
+No designed score changed. The two kept signals add points only to builder pages. The rejected facts stay in the capture for the jury to read.
 
 ## What the runs changed
 

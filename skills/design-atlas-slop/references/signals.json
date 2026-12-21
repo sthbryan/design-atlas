@@ -72,13 +72,6 @@
       "fix": "Derive the accent from a brand constraint and check it on a button, a link and a selected row."
     },
     {
-      "id": "accent-sprawl",
-      "category": "colour",
-      "severity": 1,
-      "title": "Five or more unrelated accent hues",
-      "fix": "Keep one accent with a role and give status colours words or icons; drop decorative hues that carry no meaning."
-    },
-    {
       "id": "mixed-greys",
       "category": "colour",
       "severity": 1,
@@ -126,6 +119,13 @@
       "severity": 1,
       "title": "Template section run: numbered steps, three price tiers, a \"ready to\" banner",
       "fix": "Cut or merge sections that only exist because templates have them; lead with what the visitor decides."
+    },
+    {
+      "id": "eyebrow-everywhere",
+      "category": "layout",
+      "severity": 1,
+      "title": "A small uppercase label above almost every heading",
+      "fix": "Keep a label only where it adds information the heading lacks (a date, a category people filter by); let headings stand alone."
     },
     {
       "id": "rounded-everything",
