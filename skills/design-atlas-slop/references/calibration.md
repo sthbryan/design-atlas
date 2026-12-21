@@ -5,7 +5,7 @@ How the mechanical layer was tuned, so later changes can be checked against the 
 ## Method
 
 1. Two sets of public landing pages captured with `scripts/shot.mjs --both --full --facts`: twelve sites widely cited for their design, and twelve pages published straight from AI site builders with the builder's default title still in place.
-2. Every saved capture scored with `scripts/slop.mjs --from`. A change to `signals.json` or a detector is kept only when it widens the gap between the two sets without pushing any designed site above 45.
+2. Every saved capture scored with `scripts/slop.mjs --from`. A change to `signals.json` or a detector is kept only when it widens the gap between the two sets without raising the score of any designed site. The first run kept every designed site at 45 or below; the second run's designed range reached 53 before any new signal, so the ceiling is now "no designed site rises", not a fixed number.
 3. An A/B pair built from the same brief (a plain prompt, and the same prompt following design-atlas-studio) scored by both layers, with three blind jurors per version.
 
 ## Result at catalogue 2026-12-21
@@ -35,4 +35,4 @@ Rejected in this run: a "trusted by" logo wall with unlinked logos fired on Figm
 - Current builder output avoids the old tells (Inter, violet gradients) and lands on a newer default: a display serif over a grotesk with mono labels, cream with a rust accent, numbered steps and three price tiers. Signals `editorial-default-pairing`, `warm-editorial-palette` and `stock-sections` cover it.
 - Modern CSS reports colours as `oklch()` and `oklab()`; the colour detectors read both.
 - A centred hero with two actions is common on designed sites too, so it weighs 1.
-- Overlap between 20 and 45 is expected. The mechanical layer finds tells; the jury decides taste.
+- Overlap between 20 and about 55 is expected. The mechanical layer finds tells; the jury decides taste.

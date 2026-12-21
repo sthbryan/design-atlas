@@ -33,7 +33,7 @@ Rules that usually come out of this pass:
 - When a row's text can wrap, align the row to the top. Centred alignment drifts as soon as one line becomes three.
 - Build initials from grapheme clusters (`Intl.Segmenter`), skip generational suffixes, and fall back to an icon when nothing usable remains.
 - Choose truncation per field. End truncation suits prose. Middle truncation suits values that differ at the end, such as file names, hashes and addresses on a shared domain. Never truncate an amount, a date or a count: wrap, abbreviate with a unit, or widen the column. Give every truncated value its full text on focus or hover and in the accessible name.
-- Relative times ("3 hours ago") switch to an absolute date after roughly a week.
+- Relative times ("3 hours ago") switch to an absolute date after a day or two, as in [content](content.md#numbers-dates-and-units).
 
 ## Layout shift
 

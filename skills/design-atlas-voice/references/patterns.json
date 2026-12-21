@@ -127,6 +127,14 @@
       "es": "\\b(la verdad es que|aquí está el (truco|detalle|secreto)|esto es lo que|déjame (explicarte|contarte)|vamos a (sumergirnos|profundizar)|en conclusión|en resumen|en definitiva|para resumir|imagina un mundo|piénsalo)\\b"
     },
     {
+      "id": "borrowed-authority",
+      "title": "Leans on unnamed experts or studies",
+      "weight": 1,
+      "fix": "Name the source and what it found, or cut the claim.",
+      "en": "\\b(experts (say|agree|believe|suggest)|studies (show|suggest|have shown)|research (shows|suggests|has shown)|it'?s widely (known|believed|accepted)|many (experts|people) (say|believe|agree))\\b",
+      "es": "\\b(los expertos (dicen|coinciden|afirman|aseguran)|según (los )?expertos|(los )?estudios (muestran|demuestran|indican)|está demostrado que|muchos expertos)\\b"
+    },
+    {
       "id": "binary-contrast",
       "title": "\"Not X, but Y\" framing that argues with no one",
       "weight": 3,

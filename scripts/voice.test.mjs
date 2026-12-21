@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
@@ -94,4 +94,18 @@ test('jury prepare hides which text is the rewrite and combine reads the key', (
   assert.equal(r.jury.median, 15);
   assert.equal(r.jury.rewrite_preferred, '2 of 2');
   assert.equal(r.score, Math.round(0.4 * r.mechanical.score + 0.6 * 15));
+});
+
+test('unnamed experts and studies count as borrowed authority in both languages', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'voice-authority-'));
+  try {
+    const en = join(dir, 'en.md');
+    const es = join(dir, 'es.md');
+    writeFileSync(en, 'Experts say the new export saves an hour a week. Studies show teams like it.\n');
+    writeFileSync(es, 'Los expertos coinciden en que la nueva exportación ahorra una hora a la semana. Según expertos, funciona.\n');
+    assert.ok(scan([en]).counts['borrowed-authority'] >= 2);
+    assert.ok(scan([es, '--lang', 'es']).counts['borrowed-authority'] >= 2);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

@@ -126,7 +126,7 @@ Rules:
 
 - Use sentence case for buttons, labels, headings, errors and helper text unless the product's style guide says otherwise. Title case on long labels slows scanning.
 - One exclamation mark per screen is already plenty; product UI usually needs none. Avoid ellipses beside buttons except "Working…" or example patterns. Ellipses in copy should be the single character, not three dots.
-- Use curly quotes and apostrophes in rendered prose. Use en dash for ranges and a space or colon instead of em dashes. Em dashes are not used in UI copy or this repository's docs; rewrite with commas, colons, parentheses or two sentences.
+- Use curly quotes and apostrophes in rendered prose. Use en dash for ranges and a space or colon instead of em dashes. Avoid em dashes in UI copy unless the project's style guide uses them; rewrite with commas, colons, parentheses or two sentences.
 - No ALL CAPS for emphasis in sentences. Uppercase is for labels styled with tracking, acronyms and codes; even there, small caps or weight can be calmer.
 - Avoid "please" and "sorry" everywhere. "Please enter your email" is slower than "Enter your email"; reserve "sorry" for genuinely apologetic brand moments, not routine errors.
 - Do not use slash alternatives ("Email/username") when two labels are clearer, and avoid ampersands in running prose except established names and buttons where space is tight.
@@ -158,5 +158,5 @@ Aim for roughly a seventh-grade reading level for general audiences and about te
 - Success is confirmed where the result is visible; toasts are not redundant.
 - Numbers, dates, units and plurals use locale-aware formatting; tabular numerals for changing values.
 - No invented proof, metrics, testimonials, logos or badges; placeholders are labelled.
-- Sentence case, calm punctuation, no em dashes in UI or repository docs, no exclamation clutter.
+- Sentence case, calm punctuation, no em dashes in UI unless the style guide uses them, no exclamation clutter.
 - Strings can expand for translation; no concatenation; logical CSS for RTL; `lang` and `dir` set.
