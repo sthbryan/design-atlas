@@ -23,15 +23,18 @@ Navbars, menus and wayfinding patterns — how to structure the thing every page
 - [DevDojo](../sites/devdojo.md): Inspiration library of 3,960 real website sections with a public JSON API, plus fonts and design styles.
 - [Droppy Code](../sites/droppy-code.md): A native Mac coding-agent app presented through detailed interface walkthroughs and a Liquid Glass visual system.
 - [Float UI](../sites/float-ui.md): Free Tailwind sections in HTML, React, Vue and Svelte, with five 404 pages; custom no-redistribution licence despite the open-source label.
+- [Hart Bageri](../sites/hart-bageri.md): Copenhagen bakery site with full-screen shop photos, mono navigation, hours for each location and a pre-order flow that starts with the pickup shop.
 - [Helsinki Design System](../sites/helsinki-design-system.md): City of Helsinki design system with navigation patterns documented on real services: mega menus, breadcrumbs and side navigation.
 - [Hover States](../sites/hover-states.md): An archive of about 1,775 experimental sites since 2012, each with a short note on its interaction and credits.
 - [Kando](../sites/kando.md): Cross-platform pie menu whose page argues for radial selection, gesture memory and a dedicated menu per application.
 - [Kidus Yohannes](../sites/kidus-yohannes.md): A dark portfolio that pairs a star-speckled introduction with a horizontal, section-by-section career journey.
 - [Legible London](../sites/legible-london.md): TfL's pedestrian wayfinding system page, showing maps, 5 and 15 minute walking maps and monolith, midilith and digilith formats.
+- [Living Architecture](../sites/living-architecture.md): Vacation house rentals in Britain, each designed by a noted architect, on a black-ruled white site that reads like a drawing sheet.
 - [MenubarX](../sites/menubarx.md): Mac app that turns the menu bar into a small browser, with per-site user agents, pinned panels and a detachable window.
 - [Meraki UI](../sites/meraki-ui.md): Free MIT Tailwind snippets (about 228) with left-to-right and right-to-left versions and dark mode; Alpine.js for interactive parts.
 - [Navbar Design](../sites/navbar-design.md): 29 hand-picked navbars sorted by 7 types and 9 styles, each with a screenshot, a short note and a link to the live site.
 - [Navbar Gallery](../sites/navbar-gallery.md): Real examples of every major navbar pattern (sticky, mega menu, sidebar, tabs and more), plus a blog on when to use each.
+- [Nui. Hostel & Bar Lounge](../sites/nui-hostel.md): Tokyo hostel site with scattered photos, colour-coded sections, clear dorm and private room cards, and a hand-drawn rail map for arriving guests.
 - [One Page Love](../sites/one-page-love.md): One-page sites and section examples; filter by style and page type, or query its free MCP for screenshots and live references.
 - [POP IS YOU SAKAE](../sites/pop-is-you-sakae.md): A Nagoya event microsite that links pop-culture listings to a calendar and a filterable map of Sakae venues.
 - [Rare UI](../sites/rareui.md): About 20 unusual Motion and Tailwind React components via the shadcn CLI; MIT + Commons Clause + visible attribution.

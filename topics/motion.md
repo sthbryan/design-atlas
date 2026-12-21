@@ -227,6 +227,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [movements.dev](../sites/movements.md): Six browser-tunable UI utilities and libraries for refining component details, from refractive glass to shimmer and shadows.
 - [Movulab](../sites/movulab.md): Browser editor for looping animated type, with effect presets, typography controls and export options.
 - [Mucha Foundation](../sites/mucha.md): The Mucha Foundation archive site with sinuous organic linework, floral panels, and Belle Époque palette.
+- [Mugaritz](../sites/mugaritz.md): Fine-dining restaurant near San Sebastián with a split-screen site, a vivid yellow panel to pull aside, and a plain FAQ on deposits and prices.
 - [MUUUUU.ORG](../sites/muuuuu.md): A Japanese design award gallery that highlights a daily site and tags work by composition, typography, color, motion and visual technique.
 - [Naughty Dog](../sites/naughty-dog.md): A game studio site with polished key art up front, news cards and press coverage.
 - [NextWell Lab](../sites/nextwell-lab.md): A portfolio lab of browser experiments with deep-linked 3D, interaction, game, clock and Pomodoro scenes.

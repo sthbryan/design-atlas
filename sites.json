@@ -4221,6 +4221,33 @@
       ]
     },
     {
+      "slug": "bloc-shop",
+      "path": "sites/bloc-shop.md",
+      "title": "Bloc Shop",
+      "description": "Montreal climbing gym website with extra-wide black type, pink and violet haze, open price rows and a clear first-visit guide.",
+      "url": "https://blocshop.com/",
+      "type": "website",
+      "formats": "climbing gym website · pricing page · first-visit guide · French and English",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "ux-patterns",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. Entry and membership prices are public; a regular entry was CAD 19 and memberships started at CAD 64 a month with a 12-month commitment, before tax, at review. The footer carries a copyright line and no reuse licence was found.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "feastables",
+        "fiorucci",
+        "awwwards"
+      ]
+    },
+    {
       "slug": "blocks-so",
       "path": "sites/blocks-so.md",
       "title": "blocks.so",
@@ -5926,6 +5953,34 @@
       ]
     },
     {
+      "slug": "clinica-dental-esteve",
+      "path": "sites/clinica-dental-esteve.md",
+      "title": "Clínica Dental Dr. M. Esteve",
+      "description": "Family dental clinic in Palamós, Spain, with a dusk town photo, live opening hours, gold-seamed 3D teeth and a separate path for emergencies.",
+      "url": "https://dentistapalamos.com/",
+      "type": "website",
+      "formats": "dental clinic website · opening-hours strip · emergency page · eight languages",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "The site is free to browse. Public website for a dental clinic; no treatment prices were seen on the pages reviewed. The legal notice protects text, photos, logos, graphics, structure and design, and does not allow reproduction or adaptation without authorisation.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "hisonrisa",
+        "the-urban-physio",
+        "awwwards"
+      ]
+    },
+    {
       "slug": "closeit-fast",
       "path": "sites/closeit-fast.md",
       "title": "closeit.fast",
@@ -6000,6 +6055,35 @@
         "the-brand-identity",
         "brrranding",
         "vucko"
+      ]
+    },
+    {
+      "slug": "cocol-madrid",
+      "path": "sites/cocol-madrid.md",
+      "title": "Cocol",
+      "description": "Independent craft shop in Madrid whose website sells the visit first, through crowded shelves, a blue shopfront and clear opening hours.",
+      "url": "https://cocolmadrid.es/",
+      "type": "website",
+      "formats": "independent shop website · online store · Spanish, English and French",
+      "topics": [
+        "inspiration",
+        "ux-patterns",
+        "landing-pages"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "mcp"
+      ],
+      "pricing": "free",
+      "licence": "The site is free to browse. Products have public prices; one glass candle holder was EUR 15 at review. The legal notice reserves all rights and forbids reproducing the site or its contents, or using them commercially, without written permission.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "fiorucci",
+        "feastables",
+        "siteinspire"
       ]
     },
     {
@@ -6435,6 +6519,32 @@
       ]
     },
     {
+      "slug": "contramar",
+      "path": "sites/contramar.md",
+      "title": "Contramar",
+      "description": "Seafood restaurant in Mexico City whose home page is the priced menu itself, set in white on flat sea blue under one wide food photo.",
+      "url": "https://www.contramar.com.mx/",
+      "type": "website",
+      "formats": "restaurant site · online menu · Spanish and English",
+      "topics": [
+        "inspiration",
+        "ux-patterns",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse; dishes are priced in Mexican pesos on the page at review. The footer's terms link opens a privacy notice PDF, and no reuse licence for the photos, logo or layout was found. Treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "mugaritz",
+        "siteinspire",
+        "feastables"
+      ]
+    },
+    {
       "slug": "control",
       "path": "sites/control.md",
       "title": "Control",
@@ -6851,6 +6961,35 @@
         "pano",
         "refero-styles",
         "gradientdeck"
+      ]
+    },
+    {
+      "slug": "creature-comforts",
+      "path": "sites/creature-comforts.md",
+      "title": "Creature Comforts",
+      "description": "London veterinary clinic group with lilac fields, light serif type, ink-wash animals, upfront prices and booking by clinic and reason.",
+      "url": "https://www.creaturecomforts.co.uk/",
+      "type": "website",
+      "formats": "veterinary clinic website · membership pricing · clinic finder · online booking",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "ux-patterns",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "The site is free to browse. Vet membership costs 20 pounds a month and pay-as-you-go consultations 65 to 75 pounds at review. The terms restrict copying content from the app; no reuse licence for the website was found.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "hisonrisa",
+        "self-space",
+        "siteinspire"
       ]
     },
     {
@@ -13801,6 +13940,35 @@
       ]
     },
     {
+      "slug": "gut-oggau",
+      "path": "sites/gut-oggau.md",
+      "title": "Gut Oggau",
+      "description": "Austrian natural winery whose site presents each wine as a hand-drawn family portrait, with outlined lettering, visits, tastings and a shop.",
+      "url": "https://www.gutoggau.com/",
+      "type": "website",
+      "formats": "winery site · wine shop · visits calendar · membership · German, English and Japanese",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "ux-patterns"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "mcp"
+      ],
+      "pricing": "free",
+      "licence": "The site is free to browse; wines, tastings and memberships are priced in euros at review. The legal notice claims copyright over all images and content and limits the information to personal use. Treat the portraits, lettering and photos as look-only.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "white-mausu",
+        "mucha",
+        "konfekt"
+      ]
+    },
+    {
       "slug": "haikei",
       "path": "sites/haikei.md",
       "title": "Haikei",
@@ -14010,6 +14178,32 @@
       "related": [
         "anzal-abidi",
         "firefly-builds"
+      ]
+    },
+    {
+      "slug": "hart-bageri",
+      "path": "sites/hart-bageri.md",
+      "title": "Hart Bageri",
+      "description": "Copenhagen bakery site with full-screen shop photos, mono navigation, hours for each location and a pre-order flow that starts with the pickup shop.",
+      "url": "https://hartbageri.com/",
+      "type": "website",
+      "formats": "bakery site · store locator · pre-order shop",
+      "topics": [
+        "inspiration",
+        "ux-patterns",
+        "navigation"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse; breads and pastries are priced in Danish kroner at review. The terms cover orders only and state no reuse licence for the design, photos or brand. Treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "contramar",
+        "toteme",
+        "konfekt"
       ]
     },
     {
@@ -14450,6 +14644,35 @@
       ]
     },
     {
+      "slug": "hisonrisa",
+      "path": "sites/hisonrisa.md",
+      "title": "hisonrisa",
+      "description": "Bilingual dental clinic in Mexico City with tilted photo cards, violet accents, a treatment price calculator and WhatsApp booking.",
+      "url": "https://hisonrisa.com/",
+      "type": "website",
+      "formats": "dental clinic website · price calculator · appointment request form · English and Spanish",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "ux-patterns",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "The site is free to browse. Dental treatments are priced on the site, from 699 MXN for a basic exam at review. The terms allow personal and informational viewing of texts, images and designs, but not reproduction or commercial use without permission.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "clinica-dental-esteve",
+        "creature-comforts",
+        "awwwards"
+      ]
+    },
+    {
       "slug": "historic-new-england-wallpaper",
       "path": "sites/historic-new-england-wallpaper.md",
       "title": "Historic New England Wallpaper",
@@ -14554,6 +14777,33 @@
         "uberdesigner",
         "code-and-chill",
         "magic-ui"
+      ]
+    },
+    {
+      "slug": "hotel-corazon",
+      "path": "sites/hotel-corazon.md",
+      "title": "Hotel Corazón",
+      "description": "Boutique hotel and rural agroturismo in Mallorca, Spain, whose site runs one red ground and one brown ink behind twelve individually named rooms.",
+      "url": "https://hotelcorazon.com/",
+      "type": "website",
+      "formats": "boutique hotel website · room pages · external booking engine",
+      "topics": [
+        "inspiration",
+        "color",
+        "landing-pages",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No room rates appear on the pages reviewed; the booking button leads to an external engine. No reuse licence was found on the home, contact or privacy pages, so treat photography, emblems and copy as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "toteme",
+        "siteinspire",
+        "land-book"
       ]
     },
     {
@@ -18124,6 +18374,33 @@
       ]
     },
     {
+      "slug": "living-architecture",
+      "path": "sites/living-architecture.md",
+      "title": "Living Architecture",
+      "description": "Vacation house rentals in Britain, each designed by a noted architect, on a black-ruled white site that reads like a drawing sheet.",
+      "url": "https://www.living-architecture.co.uk/",
+      "type": "website",
+      "formats": "holiday house rental website · house pages · availability list",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "navigation",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. Whole-house stays are paid; the Dune House page showed stays from £1,995 for four nights, for up to nine guests, at review. The terms cover bookings and no reuse licence was found, so treat house photography, plans and copy as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "raine-architects",
+        "siteinspire",
+        "minimal-gallery"
+      ]
+    },
+    {
       "slug": "loader-buttons",
       "path": "sites/loader-buttons.md",
       "title": "Loader Buttons",
@@ -18713,6 +18990,33 @@
         "shadcn-ui",
         "simple-icons",
         "tabler-icons"
+      ]
+    },
+    {
+      "slug": "lullula-music",
+      "path": "sites/lullula-music.md",
+      "title": "Lullula Music",
+      "description": "Berlin children's music school for ages 0 to 5, with ink-drawn birds, drifting notes and calm answers for new parents.",
+      "url": "https://www.lullula-music.com/",
+      "type": "website",
+      "formats": "children's music school website · course page · concerts · album shop",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "ux-patterns",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No course price was shown at review, when no courses were scheduled; the album page listed a vinyl edition at EUR 45. The legal page requires written consent for reuse beyond copyright limits, allows copies for private non-commercial use only, and credits the illustrations and photographs to named owners.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "studio-yukiko",
+        "luma-events",
+        "hoverstate"
       ]
     },
     {
@@ -19345,6 +19649,32 @@
         "thinkui",
         "uizze",
         "mobbin"
+      ]
+    },
+    {
+      "slug": "marque-lawyers",
+      "path": "sites/marque-lawyers.md",
+      "title": "Marque Lawyers",
+      "description": "Sydney law firm website led by inky blue and black figures, blunt headlines and a plain account of how fees are agreed.",
+      "url": "https://www.marquelawyers.com.au/",
+      "type": "website",
+      "formats": "law firm website · illustrated brand · practice area index · contact page",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. The firm explains its fee models (retainers, fixed fees, staged dispute fees) without publishing amounts. No reuse licence for the site, its illustrations or its text was found on the pages checked.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "studio-yukiko",
+        "siteinspire",
+        "awwwards"
       ]
     },
     {
@@ -21044,6 +21374,36 @@
       ]
     },
     {
+      "slug": "mugaritz",
+      "path": "sites/mugaritz.md",
+      "title": "Mugaritz",
+      "description": "Fine-dining restaurant near San Sebastián with a split-screen site, a vivid yellow panel to pull aside, and a plain FAQ on deposits and prices.",
+      "url": "https://www.mugaritz.com/",
+      "type": "website",
+      "formats": "restaurant site · reservations · shop · Spanish, Basque, English and French",
+      "topics": [
+        "inspiration",
+        "motion",
+        "typography-and-styles",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "The site is free to browse; the FAQ gives the 2026 tasting menu as €319 per guest without drinks at review. The legal notice we read covers data protection, and no reuse licence for the design, photos or text was found. Treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "contramar",
+        "experimental-jetset",
+        "awwwards"
+      ]
+    },
+    {
       "slug": "muuuuu",
       "path": "sites/muuuuu.md",
       "title": "MUUUUU.ORG",
@@ -21986,6 +22346,33 @@
         "3dicons",
         "iconoir",
         "phosphor"
+      ]
+    },
+    {
+      "slug": "nui-hostel",
+      "path": "sites/nui-hostel.md",
+      "title": "Nui. Hostel & Bar Lounge",
+      "description": "Tokyo hostel site with scattered photos, colour-coded sections, clear dorm and private room cards, and a hand-drawn rail map for arriving guests.",
+      "url": "https://backpackersjapan.co.jp/nuihostel/",
+      "type": "website",
+      "formats": "hostel website · room listing · access guide · café and bar pages",
+      "topics": [
+        "inspiration",
+        "ux-patterns",
+        "navigation",
+        "color"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. Extras such as laundry and bicycle hire show prices, but no room rate was visible on the hostel page, which refers guests to the booking page for the correct price. The footer carries a copyright line and no reuse licence was found, so treat photos and drawings as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "pop-is-you-sakae",
+        "siteinspire",
+        "httpster"
       ]
     },
     {
@@ -24072,6 +24459,33 @@
       ]
     },
     {
+      "slug": "piaule-catskill",
+      "path": "sites/piaule-catskill.md",
+      "title": "Piaule Catskill",
+      "description": "Landscape hotel with private cabins in Catskill, New York, whose home page is one full-screen photo and a booking form written as a sentence.",
+      "url": "https://www.piaule.com/",
+      "type": "website",
+      "formats": "boutique hotel website · cabin gallery · sentence-style booking form",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "ux-patterns",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. No nightly rates appear on the pages reviewed; reservations go to an external booking engine. No reuse licence was found on the home, cabins or FAQ pages, so treat photography and copy as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "toteme",
+        "minimal-gallery",
+        "siteinspire"
+      ]
+    },
+    {
       "slug": "piixpal",
       "path": "sites/piixpal.md",
       "title": "Piixpal",
@@ -25279,6 +25693,33 @@
       "related": [
         "devouring-details",
         "uiwtf"
+      ]
+    },
+    {
+      "slug": "raus",
+      "path": "sites/raus.md",
+      "title": "Raus",
+      "description": "Cabin rentals in nature near German and Austrian cities, with a chunky green logo, warm cards and travel time, price and privacy on each listing.",
+      "url": "https://www.raus.life/en",
+      "type": "website",
+      "formats": "cabin rental website · search and filters · cabin quiz · journal",
+      "topics": [
+        "inspiration",
+        "ux-patterns",
+        "landing-pages",
+        "color"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. Cabin stays are paid; listings seen started between €224 and €344 for two nights at review. The German-language imprint says copying or other use needs written consent and allows downloads only for private, non-commercial use, so treat everything as look-only.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "luma-events",
+        "siteinspire",
+        "land-book"
       ]
     },
     {
@@ -27530,6 +27971,33 @@
         "viewport-ui",
         "recent-design",
         "minimal-gallery"
+      ]
+    },
+    {
+      "slug": "self-space",
+      "path": "sites/self-space.md",
+      "title": "Self Space",
+      "description": "London therapy practice with shopfront photography, blunt headlines, pink and yellow bands, and separate routes to match with a therapist or book.",
+      "url": "https://theselfspace.com/",
+      "type": "website",
+      "formats": "therapy practice website · therapist matching · session booking · locations",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "ux-patterns",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. Individual sessions cost 65 to 90 pounds at review, according to the FAQ, and introductory sessions with some therapists are free. The footer reserves all rights and no reuse licence was found.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "the-urban-physio",
+        "creature-comforts",
+        "siteinspire"
       ]
     },
     {
@@ -31256,6 +31724,33 @@
       ]
     },
     {
+      "slug": "the-urban-physio",
+      "path": "sites/the-urban-physio.md",
+      "title": "The Urban Physio",
+      "description": "Auckland physiotherapy clinic with a page-wide wordmark, cool grey ground, sky-blue sport photography and fees by session length.",
+      "url": "https://www.theurbanphysio.co.nz/",
+      "type": "website",
+      "formats": "physiotherapy clinic website · fees page · online booking",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "typography-and-styles",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. Clinic services have listed fees, from 60 to 185 New Zealand dollars for physiotherapy at review. The site notice says content may not be modified and may be printed only for personal reference.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "self-space",
+        "clinica-dental-esteve",
+        "siteinspire"
+      ]
+    },
+    {
       "slug": "the-uxologist",
       "path": "sites/the-uxologist.md",
       "title": "The UXologist",
@@ -33213,6 +33708,32 @@
         "spline",
         "theatrejs",
         "threejs"
+      ]
+    },
+    {
+      "slug": "union-construction",
+      "path": "sites/union-construction.md",
+      "title": "UNION©",
+      "description": "Quebec tiler and bathroom renovation website on black, with a giant wordmark, close-up tile photos and a phone number as the finale.",
+      "url": "https://unionconstruction.ca/",
+      "type": "website",
+      "formats": "tiler website · bathroom and kitchen renovation · one-page site · French",
+      "topics": [
+        "inspiration",
+        "landing-pages",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site is free to browse. The business offers free estimates and publishes no rates. The footer reserves all rights and states no reuse licence for the design, photographs or text.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "experimental-jetset",
+        "siteinspire",
+        "awwwards"
       ]
     },
     {
@@ -35364,6 +35885,36 @@
         "kitbitz",
         "fffuel",
         "neaticons"
+      ]
+    },
+    {
+      "slug": "white-mausu",
+      "path": "sites/white-mausu.md",
+      "title": "White Mausu",
+      "description": "Irish chilli oil and sauce brand with an online shop in electric blue and pale yellow, ruled like a printed label with sunburst line patterns.",
+      "url": "https://www.whitemausu.com/",
+      "type": "website",
+      "formats": "packaged food brand · online shop · recipes · stockists",
+      "topics": [
+        "inspiration",
+        "color",
+        "landing-pages",
+        "typography-and-styles"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt",
+        "mcp"
+      ],
+      "pricing": "free",
+      "licence": "The site is free to browse; boxes of jars showed prices from $45 at review, with a currency selector. The terms forbid reproducing or copying any part of the service without written permission. Treat the design, patterns and photos as look-only.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "feastables",
+        "gut-oggau",
+        "snask"
       ]
     },
     {
