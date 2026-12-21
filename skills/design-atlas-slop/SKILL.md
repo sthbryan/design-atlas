@@ -22,12 +22,13 @@ Run every command from this skill folder. The scripts need Node 22 or newer and 
 ## 2. Layer one: mechanical scan
 
 ```sh
+mkdir -p <dir>
 node scripts/slop.mjs <url> --out <dir> > <dir>/scan.json
 ```
 
 Add `--local` for localhost or file previews.
 
-**Compare with the category.** A pattern that most sites in the page's sector use is a convention there, not a reflex. When the atlas or the user can name three or more peer pages (other rental sites for a rental site), capture each with `scripts/shot.mjs <url> --both --full --facts > <peers>/<name>.json` and add `--peers <peers>` to the scan. Signals that fire on half the peers or more are marked `convention` and count half. Pick peers that are good examples of the sector, not other generic pages, or the comparison excuses the slop.
+**Compare with the category.** A pattern that most sites in the page's sector use is a convention there, not a reflex. When the atlas or the user can name three or more peer pages (other rental sites for a rental site), create the folder, capture each with `scripts/shot.mjs <url> --both --full --facts > <peers>/<name>.json` and add `--peers <peers>` to the scan. Signals that fire on half the peers or more are marked `convention` and count half. Pick peers that are good examples of the sector, not other generic pages, or the comparison excuses the slop.
 
 It captures desktop and phone, reads the rendered page (fonts by share of text, colours, gradients, radii, hero, card rows, icons, copy, metadata, dead links, testimonials, scroll reveals, image sources) and scores the signals in [signals.json](references/signals.json). Each hit carries evidence and a fix. `--md` prints a readable table. Treat this layer as cheap and coarse: it finds tells, it cannot see taste.
 
@@ -66,7 +67,7 @@ Mark anything not run as `Not verified`. Present the score as describing one pag
 
 ## False positives
 
-Every signal can fire on a page someone designed with care. The scan measures how generic a page looks, never who or what made it: don't tell the user a page was built with AI. In calibration, Raycast scored 53 with high confidence and Linear 43, while two builder pages scored 6 and 12.
+Every signal can fire on a page someone designed with care. The scan measures how generic a page looks, never who or what made it: don't tell the user a page was built with AI. In [calibration](references/calibration.md), 7 of 35 designed sites got `high` confidence and scores up to 56, while builder pages went as low as 6. High confidence means many tells, not proof.
 
 - **Common on good sites too.** Inter or system fonts, a centred hero with two buttons, rounded cards, an arrow on every link and a headline that changes colour halfway all appear on designed sites. The arrow and two-colour headline are recorded for the jury but not scored for that reason.
 - **Deliberate choices.** A colourful brand, an editorial site with section labels, a docs page that follows convention: when the purpose explains a hit, say so and leave it out of the fixes.
