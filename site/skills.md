@@ -66,4 +66,4 @@ Each skill installs as its own folder, so you don't need a copy of this reposito
 
 ## Licence
 
-Skills and scripts are MIT, and each skill folder includes its own `LICENSE`. The writing in the atlas is CC BY 4.0: credit "Design Atlas contributors" and link this repository. The sites we review keep their own code, brand and images. The atlas gives you no rights to them.
+Skills and scripts are GPL-3.0, and each skill folder includes its own `LICENSE`. The writing in the atlas is CC BY-SA 4.0: credit "Design Atlas contributors", link this repository and share changes under the same licence. The sites we review keep their own code, brand and images. The atlas gives you no rights to them.

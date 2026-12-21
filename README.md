@@ -4,7 +4,7 @@
 
 Reviewed design references for websites and UI, and the agent skills that use them.
 
-![CI](https://github.com/sthbryan/design-atlas/actions/workflows/check.yml/badge.svg) ![Website](https://img.shields.io/badge/website-atlas.justcallmebryan.com-green) ![CC BY 4.0](https://img.shields.io/badge/license-CC--BY--4.0-lightgrey) ![MIT](https://img.shields.io/badge/license-MIT-blue) ![Agent Skills](https://img.shields.io/badge/agent--skills-purple)
+![CI](https://github.com/sthbryan/design-atlas/actions/workflows/check.yml/badge.svg) ![Website](https://img.shields.io/badge/website-atlas.justcallmebryan.com-green) ![CC BY-SA 4.0](https://img.shields.io/badge/content-CC_BY--SA_4.0-lightgrey) ![GPL-3.0](https://img.shields.io/badge/code-GPL--3.0-blue) ![Agent Skills](https://img.shields.io/badge/agent--skills-purple)
 
 [Website](https://atlas.justcallmebryan.com/) · [Browse](#browse) · [Skills](#skills) · [Development](#development) · [Contributing](#contributing)
 
@@ -86,6 +86,8 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md). To add a site, copy [`TEMPLATE.md`](TE
 
 ## Licence
 
-- Content (site pages, topic hubs, `site/DESIGN.md`, this README): [CC BY 4.0](LICENSE). Credit "Design Atlas contributors" and link here.
-- Scripts and skills: [MIT](LICENSE-CODE). Each skill ships its own `LICENSE`; generated catalog files inside `skills/design-atlas/` stay CC BY 4.0.
+- Content (site pages, topic hubs, `site/DESIGN.md`, this README): [CC BY-SA 4.0](LICENSE). Credit "Design Atlas contributors", link here and share changes under the same licence.
+- Scripts and skills: [GPL-3.0](LICENSE-CODE). Each skill ships its own `LICENSE`; generated catalog files inside `skills/design-atlas/` are CC BY-SA 4.0.
+- The name "Design Atlas" and its logo are not covered by either licence: see [TRADEMARK.md](TRADEMARK.md).
+- Releases up to 3.7.0 were published under MIT and CC BY 4.0 and stay available under those terms.
 - Site names, logos, trademarks, quotes and each reviewed site's content belong to their owners.

@@ -110,7 +110,7 @@ Rules for the file:
 - References are for ideas. Cite the atlas pages you used in References with what you took from each, their licence class and reviewed date, and record what you inspected live versus inferred.
 - Fonts and icons must allow web use. Prefer OFL or other open licences you have checked on the atlas page and the live source, and record the licence under Typography.
 - Keep uncertainty in the prose: write `not measured` or `inferred`, never a guessed number.
-- The file is published under CC BY 4.0 like the rest of the content.
+- The file is published under CC BY-SA 4.0 like the rest of the content.
 
 ## Edit the skills
 
@@ -151,4 +151,4 @@ They are welcome, but a person must have checked every fact against the live sit
 
 ## Licence of contributions
 
-By contributing you agree that your content is published under [CC BY 4.0](LICENSE) and your code under the [MIT licence](LICENSE-CODE).
+By contributing you agree that your content is published under [CC BY-SA 4.0](LICENSE) and your code under [GPL-3.0](LICENSE-CODE).
