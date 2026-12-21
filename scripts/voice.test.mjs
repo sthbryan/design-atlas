@@ -65,6 +65,11 @@ test('code, URLs and quotes are not scored', () => {
   assert.equal(r.hits.length, 0);
 });
 
+test('brand names, HTML comments and linked list separators are not tells', () => {
+  const r = scan(['--text', 'We compared Streamline with Figma.\n<!-- atlas:sources:start -->\n- [Footer Design](../sites/footer-design.md) — footers by look.']);
+  assert.equal(r.hits.length, 0, JSON.stringify(r.hits));
+});
+
 test('jury prepare hides which text is the rewrite and combine reads the key', () => {
   const dir = mkdtempSync(join(tmpdir(), 'voice-jury-'));
   const packet = join(dir, 'packet');
