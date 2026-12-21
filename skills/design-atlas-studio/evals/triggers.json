@@ -29,5 +29,14 @@
   {"query": "rename the variable userId to accountId across the repo", "should_trigger": false},
   {"query": "generate a logo image for my bakery brand", "should_trigger": false},
   {"query": "add a new site page to the design atlas repo and run the build", "should_trigger": false},
-  {"query": "set up Playwright end-to-end tests for the signup form", "should_trigger": false}
+  {"query": "set up Playwright end-to-end tests for the signup form", "should_trigger": false},
+  {"query": "this dashboard looks like every other shadcn app lol. can you give app/(dash)/overview some actual character without breaking the components", "should_trigger": true},
+  {"query": "critique the hero on localhost:3000, be harsh, the PM thinks it's fine and I don't", "should_trigger": true},
+  {"query": "need a landing page for my partner's ceramics studio in Porto, plain html/css, nothing fancy but it shouldnt look like a template", "should_trigger": true},
+  {"query": "the dropdowns feel janky and the modal takes forever to open in src/components/ui, fix the motion pls", "should_trigger": true},
+  {"query": "add dark mode to the settings pages, our tokens live in src/styles/tokens.css and marketing wants it to follow the OS", "should_trigger": true},
+  {"query": "is components/checkout/PaymentForm.tsx ready to ship? mostly worried about keyboard users and the error states", "should_trigger": true},
+  {"query": "the empty states and loading skeletons in the projects list look like placeholders, polish them", "should_trigger": true},
+  {"query": "redesign this settings page in a brutalist style; look at actual websites in the browser first, then adapt what works", "should_trigger": true},
+  {"query": "Build the order history screen from the attached Atlas brief and keep its type scale and spacing.", "should_trigger": false}
 ]
