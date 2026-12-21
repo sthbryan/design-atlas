@@ -4,7 +4,7 @@ description: Writes and edits copy that sounds like a person who knows the produ
 license: MIT
 compatibility: Node.js 22 or newer for the scripts. The optional jury needs a host that can start fresh-context agents or sessions.
 metadata:
-  version: "3.6.0"
+  version: "3.7.0"
 ---
 
 # Design Atlas Voice
