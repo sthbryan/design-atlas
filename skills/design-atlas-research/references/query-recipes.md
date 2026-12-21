@@ -137,6 +137,7 @@ Use the same command with `references/hub-map.md` swapped for a hub path, or lis
 node scripts/query.mjs --search "pricing page inspiration"
 node scripts/query.mjs --search "animated icons for react" --licence ship --agent any
 node scripts/query.mjs --search "shdcn charts" --limit 5
+node scripts/query.mjs --search "free icons" --explain --limit 3
 ```
 
 How it ranks:
@@ -150,3 +151,5 @@ How it ranks:
 - A query that names icons or fonts boosts the matching library type (`icon-library`, `font-library`) by 60%, so a style word such as `clay icons` or `free fonts` lands on its libraries first. A query that mentions MCP boosts sites with an `mcp` agent channel by 60% and adds `--agent mcp` to `search.suggest` when no agent filter is set.
 
 Each row adds `score` and `match`, a map from each matched term to the fields it hit. The header's `search` object lists `terms`, `expanded`, `corrected`, `unmatched` and, when present, `filter_words`, `auto_filters` and `suggest`. Terms appear stemmed, so `pricing` shows as `pric`. Scores compare rows within one query, not across queries.
+
+With `--explain`, each row also gets an `explain` object that shows how its score was built: `base` is the score before boosts; `boosts` holds only the factors that apply (`status` below 1 for stale or broken sites, `style_gallery` and `style_topic` for a named visual style, `type` for icon or font queries, `mcp` for MCP queries); `terms` lists each matched term with `via` (`query`, `synonym` or `typo`), `weight`, `fields`, its own `score` and `counted` (only the best term in each group adds to the score); and `auto_filters` repeats the filters the search applied. `score` equals `base` times the boosts.

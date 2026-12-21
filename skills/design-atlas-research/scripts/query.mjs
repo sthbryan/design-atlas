@@ -82,6 +82,12 @@ Options:
                        note and related slugs
   --no-auto-filter     with --search, do not apply the licence or pricing
                        filter implied by words such as ship or free
+  --explain            with --search, add an explain object to each row: the
+                       base score, the boosts applied (status, style_gallery,
+                       style_topic, type, mcp), each matched term with how it
+                       entered (query, synonym or typo), its weight, fields,
+                       score and whether it counted for its group, plus the
+                       auto filters applied
   --limit N            rows to print (default ${DEFAULT_LIMIT}, max ${MAX_LIMIT})
   --topics             list hubs with their site counts instead of sites
   --atlas DIR          read this local clone
@@ -108,7 +114,7 @@ function dieJson(code, head, message) {
 
 function parseArgs(argv) {
   const opts = { filters: {}, limit: DEFAULT_LIMIT };
-  const flags = new Set(['full', 'topics', 'offline', 'help', 'no-auto-filter']);
+  const flags = new Set(['full', 'topics', 'offline', 'help', 'no-auto-filter', 'explain']);
   const valued = new Set([...Object.keys(LIST_FILTERS), ...EXTRA_FILTERS, 'min-verdict', 'text', 'search', 'limit', 'atlas', 'location']);
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -408,7 +414,11 @@ if (opts.search !== undefined) {
     } else if (hints.some((h) => h === '--agent mcp')) process.stderr.write('add --agent mcp to keep only sites with an MCP channel.\n');
   }
   const scored = rank(searchable, plan, corpus).sort((a, b) => b.score - a.score || byDefault(a.site, b.site));
-  const extra = new Map(scored.map((r) => [r.site.slug, { score: Math.round(r.score * 100) / 100, match: r.match }]));
+  const extra = new Map(scored.map((r) => [r.site.slug, {
+    score: Math.round(r.score * 100) / 100,
+    match: r.match,
+    ...(opts.explain ? { explain: { ...r.explain, ...(autoApplied.length ? { auto_filters: autoApplied } : {}) } } : {}),
+  }]));
   hits = scored.map((r) => r.site);
   rows = (list) => list.map((s) => ({ ...shape(s, opts.full), ...extra.get(s.slug) }));
 }
