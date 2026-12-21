@@ -28,6 +28,7 @@ Chart components, dashboard building blocks and small data displays (spark chart
 - [D3](../sites/d3.md) — The library for bespoke data visualisation, with a gallery of notebook examples that doubles as a vocabulary of chart forms.
 - [Data Viz Project](../sites/dataviz-project.md) — A visual index of chart forms with small examples and filters for comparing shape, purpose and input before choosing a display.
 - [DataViz Inspiration](../sites/dataviz-inspiration.md) — A Pinterest-style gallery of hundreds of chart examples sorted by tool and chart type.
+- [Datawrapper](../sites/datawrapper.md) — Web app for publishing responsive charts, maps and tables, with accessible defaults, embeds, custom themes and an API.
 - [deck.gl](../sites/deckgl.md) — GPU-powered WebGL/WebGPU framework for large-scale spatial visualization with composable layers and views.
 - [Detail](../sites/detail.md) — A software-quality landing page built around a stark diagonal chart graphic and short product evidence.
 - [Estilo Mongarde](../sites/estilo-mongarde.md) — MIT agent skill that applies Matheus Mongarde's ZapFlow OS dashboard style, with light and dark CSS, React components, icons and examples.
@@ -40,6 +41,7 @@ Chart components, dashboard building blocks and small data displays (spark chart
 - [Ingot UI](../sites/ingotui.md) — 2,724 dashboard components across nine design systems for React, Figma and AI agents, with MCP and CLI access.
 - [Internet Artifacts](../sites/internet-artifacts-neal-fun.md) — Neal.fun's interactive timeline of early internet objects, built as a playful illustrated archive.
 - [Keel Workspace](../sites/keel-workspace.md) — A polished CRM workspace demo with dense pipeline metrics, source-backed agent decisions and keyboard-first review controls.
+- [MapTiler](../sites/maptiler.md) — Mapping platform with ready map styles, tiles, SDKs and APIs for web maps, plus an MCP server, llms.txt and CLI tools.
 - [Metabase](../sites/metabase.md) — Open source BI with explorable dashboards: a free AGPL edition with unlimited users and cloud plans that start as a trial.
 - [microcharts](../sites/microcharts.md) — MIT React charts sized for sentences, tables and KPI cards, with a catalog and seven live example apps.
 - [MLX.fast](../sites/mlx-fast.md) — Live MLX optimization challenge with a paired performance chart, model filters and a detailed contribution leaderboard.

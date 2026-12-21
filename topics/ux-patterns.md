@@ -48,6 +48,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [DesEngs](../sites/desengs.md) — Dated feed of about 106 design-engineering links (tools, libraries, essays, jobs) plus site, minimal-site and designer galleries; MIT source.
 - [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
 - [Design System Checklist](../sites/design-system-checklist.md) — 230 items across language, foundations, 29 components and maintenance, with shareable progress links.
+- [Designed.org](../sites/designed.md) — Nonprofit design learning community with learning paths, videos, exercises, mentors and an MCP server for assistants.
 - [DesignMD (designmd.co)](../sites/designmd-co.md) — Catalog of brand DESIGN.md files with an MCP server, so agents can search real design systems and pull blocks and motion per brand.
 - [DesignMe](../sites/designme-agency.md) — Startup design studio portfolio with a detailed N3XT case study and a live fintech site to inspect.
 - [Detail (detail.design)](../sites/detail-design.md) — About 130 curated interface details (interaction, copy, accessibility, motion) with an installable agent skill for polish.
@@ -61,6 +62,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Fillout](../sites/fillout.md) — Form builder with unlimited forms and seats on every plan, 50+ field types, and AI or drag-and-drop authoring; now presented as "by Zite".
 - [Firefly Builds](../sites/firefly-builds.md) — A personal developer portfolio with a command-palette prompt, a pull-cord motif and separate serious and playful projects.
 - [Flit](../sites/flit.md) — A polished macOS dictation product site with detailed interaction demos, feature explanations and a published voice-input workflow for coding agents.
+- [FlowMapp](../sites/flowmapp.md) — Website planning tool for sitemaps, user flows, wireframes, content and estimates, with a free project and paid plans.
 - [Ghost](../sites/ghost.md) — Open source publishing platform with a creator-discount pricing page, a member-count control and paid Ghost(Pro) hosting.
 - [Glisse](../sites/glisse.md) — MIT React components that reproduce Apple's Liquid Glass in the browser — switch, slider, tab bar, menu, input and the glass surface itself.
 - [Good UI](../sites/good-ui.md) — 141 conversion patterns backed by 642 shared A/B tests; the effect sizes are paywalled.
@@ -88,6 +90,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [laws-of-ux-lou](../sites/laws-of-ux-lou.md) — Agent skill that critiques a mockup, screen or flow through two to four Laws of UX, one reference file per law, and validates the written critique.
 - [Layers](../sites/layers.md) — Community where designers post product and web work, with profiles, teams and a job board; Plus from $6/month.
 - [Luma Events](../sites/luma-events.md) — Event platform with a Spanish-language landing page built around floating invitation cards, a centered headline and a clear create-event path.
+- [Lyssna](../sites/lyssna.md) — User research platform for usability tests, card sorts, surveys and interviews, with an MCP server on every plan including Free.
 - [Maze](../sites/maze.md) — User and market research platform for testing prototypes, live sites and mobile apps, with AI analysis and an MCP server.
 - [Metabase](../sites/metabase.md) — Open source BI with explorable dashboards: a free AGPL edition with unlimited users and cloud plans that start as a trial.
 - [Microsoft Writing Style Guide](../sites/microsoft-writing-style-guide.md) — Free Microsoft guide to voice, terminology and UI writing for apps and websites, with top tips, bias-free and global communication sections.
@@ -100,8 +103,10 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Nielsen Norman Group](../sites/nielsen-norman-group.md) — NN/g research articles, videos and study guides on usability and UX, plus paid courses and a $249/year membership for self-paced courses.
 - [Nitrosend Onboarding Email Examples](../sites/nitrosend-onboarding-emails.md) — Gallery of 205 real onboarding emails from 189 brands, with full-length views, filters, subject lines and statistics on the set.
 - [Notesnook](../sites/notesnook.md) — Note app page that argues privacy by building fake note cards, a publish dialog and a clipper, each labelled with its encrypted state.
+- [Octopus.do](../sites/octopus.md) — Visual sitemap builder for website structure and wireframes, with MCP, API and ChatGPT and Claude integrations.
 - [One Switch](../sites/oneswitch.md) — Mac utility that puts hide-desktop, dark mode, keep-awake, screen saver and AirPods toggles on one panel, sold with a lifetime licence.
 - [Open Paywall Gallery](../sites/open-paywall-gallery.md) — Open GitHub dataset of 1,796 iOS subscription app paywalls and onboarding flows, in machine-readable Markdown with pattern and pricing tags.
+- [Open UX Lab](../sites/open-ux-lab.md) — Free interactive UX lessons where you pick the better interface and read why, with nine learning paths and open lesson sources.
 - [OpnForm](../sites/opnform.md) — Open-source form builder with conversational and classic layouts, unlimited responses on the free plan, and a Docker route to self-hosting.
 - [Ossium](../sites/ossium.md) — Dark developer platform with a centered discovery hero, feature previews and a dashboard route for finding open-source contribution work.
 - [Oversight Supply](../sites/oversight-supply.md) — Paid library of Webflow and Framer templates plus standalone creative sections, with previews and prompt-based project handoff.
@@ -115,6 +120,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Proper UI](../sites/properui.md) — MIT web-app design references an agent can search and install: 233 full pages, 13 flows, 446 sections, MCP, CLI, skill and llms.txt.
 - [Rauno's Field Notes #5](../sites/rauno-field-notes-5.md) — A video-backed interaction study of stacked sidebar cards, hover cues, hit areas and dismissal motion.
 - [Reeoo](../sites/reeoo.md) — Searchable references for websites, apps, store screenshots, event cards, icons and tools, with filters for industry, colour, style and layout.
+- [Refactoring UI](../sites/refactoring-ui.md) — Practical interface design book by the Tailwind CSS creators, with two free chapters and tactic-led advice for developers.
 - [Refero](../sites/refero.md) — Search real web and app screens by page type, UX pattern, element, flow, company, colour or font.
 - [SaaS Boat](../sites/saas-boat.md) — SaaS UX library of 4,728 screenshots, 1,490 heuristic audits and 576 flows from 299 products; free tier and $149/year full access.
 - [SaasBites](../sites/saasbites.md) — 116 real SaaS UI components tagged by goal, section and style, each with a breakdown of why the design decisions work.
@@ -124,6 +130,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Snapzy](../sites/snapzy.md) — A macOS capture app whose landing page shows annotation, background presets and recording workflows in context.
 - [Sona UI](../sites/sona-ui.md) — Small MIT set of accessible animated React components with an agent manifest, catalog, skill and read-only API through shadcn.
 - [Spotted in Prod](../sites/spotted-in-prod.md) — Clips and stills of the best iOS app design in production, with leaderboards, staff picks and home setups.
+- [SpotTheUI](../sites/spottheui.md) — A/B interface challenges that train design judgment across 12 principles, with 60 free challenges and a $9.99 Pro tier at review.
 - [squig](../sites/squig.md) — A wireframing canvas where real UI components render as hand-drawn sketches, with an agent bridge into the open tab.
 - [Squints](../sites/squints.md) — Free Chrome extension that measures spacing, identifies type and colour, and slows or scrubs animations on any live page.
 - [Supaste](../sites/supaste.md) — A vivid product landing page that uses a simulated clipboard library to explain a native macOS utility.
@@ -148,10 +155,12 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [User Interface Wiki](../sites/user-interface-wiki.md) — Raphael Salaja's nine demo-rich articles on motion, sound and type, installable as a 152-rule agent skill.
 - [UserOnboard](../sites/useronboard.md) — Annotated onboarding teardowns presented as navigable screen sequences, useful for studying flow, hierarchy and progressive disclosure.
 - [UX Knowledge Base](../sites/ux-knowledge-base.md) — fuguUX knowledge base of 110 UX patterns, 31 principles, 23 processes and 10 standards, each tied to open sources; free.
+- [UX Metrics](../sites/uxmetrics.md) — Research platform for card sorts, tree tests, first-click tests and prototypes, with MCP, REST API and CLI access.
 - [UX Patterns for Developers](../sites/ux-patterns-for-developers.md) — 92+ UI patterns, 10 decision guides and a glossary for front-end devs, with an MCP server, WCAG checks and a free MIT licence.
 - [UX Patterns Guide](../sites/ux-patterns-guide.md) — 298 UX/UI patterns in 14 problem families, with 20 lessons, 14 principle chapters, practice cases and work tools; free in-browser.
 - [UX Writing Hub](../sites/ux-writing-hub.md) — UX writing and content design hub with a free blog, podcast, free courses and style guide roundups, plus paid academy training and agency work.
 - [ux.center](../sites/ux-center.md) — Free UX patterns, guides, a 20-example microcopy library and audit tools by a designer who also sells UX audits and sprints.
+- [UXPressia](../sites/uxpressia.md) — Customer journey mapping platform with persona and impact map tools, templates and a free plan with three maps of each type.
 - [VA Design System](../sites/va-design-system.md) — VA.gov design system with a content style guide, accessible components, patterns, templates and a Figma library for government services.
 - [Variant](../sites/variant.md) — Explore a prompt-led stream of live interface experiments, then use the examples as inspiration for your own visual direction.
 - [WebAIM](../sites/webaim.md) — WebAIM accessibility resources: WCAG checklist, WAVE, contrast checker, the WebAIM Million report, screen reader survey and training.

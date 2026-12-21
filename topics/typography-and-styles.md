@@ -46,6 +46,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Bethesda](../sites/bethesda.md) — A game studio hub with a dark theme, rounded cards, a franchise grid and a hidden navigation.
 - [Blizzard](../sites/blizzard.md) — A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
 - [Bounshy](../sites/bounshy.md) — A live Framer specimen for glitching text, particle trails and configurable colour treatments on hover.
+- [BP&O](../sites/bpando.md) — Independent reviews of brand identity and packaging projects, with a searchable archive, guides and a paid Plus membership.
 - [Browse.cool](../sites/browse-cool.md) — A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
 - [BRRRANDING](../sites/brrranding.md) — Human curated identity projects with filters for industry, colour, typography, medium and year, linked to original case studies.
 - [Bruno Tome](../sites/bruno-tome.md) — A brutalist site with decorative typography, hover animation and a raw, editorial feel.
@@ -217,6 +218,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Readymag](../sites/readymag.md) — Design-first website builder with a freeform canvas, scroll effects and templates, shown on a collage-led homepage with an orange CTA.
 - [Realtime Colors](../sites/realtime-colors.md) — Color and type visualizer that applies palette choices to a full responsive website-like sample.
 - [Rebrand Gallery](../sites/rebrand-gallery.md) — Brand identity launches with reveal videos, bento boards and applied shots, tagged by typeface and style.
+- [Refactoring UI](../sites/refactoring-ui.md) — Practical interface design book by the Tailwind CSS creators, with two free chapters and tactic-led advice for developers.
 - [Refero Styles](../sites/refero-styles.md) — 2,000+ real brand styles extracted into agent-readable DESIGN.md files, searchable by mood, with an MCP connection.
 - [Refs.Gallery](../sites/refs-gallery.md) — Dark 16:9 screenshot grid of 2,163 sites set entirely in a system stack, with display type tracked in at minus 0.06em.
 - [Riot Games](../sites/riot-games.md) — A studio site with a dark editorial grid where game-cover photography carries the colour and crimson acts as a text-and-border accent.
@@ -258,6 +260,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Too Much Type](../sites/too-much-type.md) — Experimental type foundry and specimen lab with interactive variable fonts, browser controls and downloadable font projects.
 - [Tooooools](../sites/tooooools.md) — Free lo-fi effects for photos and video: dithering, stippling, halftone, CRT, ASCII, with SVG export.
 - [Torph](../sites/torph.md) — Dependency-free text morphing for changing labels, with place-value number rolls and springs.
+- [Totally Type Lessons](../sites/totally-type.md) — Structured typography course in 17 lessons covering classification, anatomy, spacing, pairing, layout and accessibility.
 - [Toteme](../sites/toteme.md) — A fashion site built on a strict grid, where product imagery does all the work and text stays minimal.
 - [Trend List](../sites/trendlist.md) — Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
 - [Type Network Licensing Guide](../sites/type-network-licensing.md) — Plain guide to font licensing by use case: desktop, web, app, server, ebooks, video and agency work.

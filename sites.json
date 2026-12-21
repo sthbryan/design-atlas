@@ -4108,6 +4108,58 @@
       ]
     },
     {
+      "slug": "bpando",
+      "path": "sites/bpando.md",
+      "title": "BP&O",
+      "description": "Independent reviews of brand identity and packaging projects, with a searchable archive, guides and a paid Plus membership.",
+      "url": "https://bpando.org",
+      "type": "gallery",
+      "formats": "brand identity reviews · packaging reviews · archive · guides · Plus membership",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Articles are free to read; BP&O Plus costs £6 per month or £50 per year at review. Project imagery remains with its creators; no open reuse licence.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "the-brand-identity",
+        "brand-center-gallery",
+        "fes-brand-library",
+        "brandmd"
+      ]
+    },
+    {
+      "slug": "brand-center-gallery",
+      "path": "sites/brand-center-gallery.md",
+      "title": "Brand Center Gallery",
+      "description": "Gallery of real brand guidelines sites, portals and press kits with current screenshots and notes on what each does well.",
+      "url": "https://brandcenter.gallery",
+      "type": "gallery",
+      "formats": "brand guideline examples · brand portal examples · press kit examples · screenshots · notes",
+      "topics": [
+        "inspiration",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Browsing is free at review; no reuse licence is stated for screenshots or for the featured brands' assets.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "fes-brand-library",
+        "identity-designed",
+        "brandmd",
+        "fonts-in-use"
+      ]
+    },
+    {
       "slug": "brandmd",
       "path": "sites/brandmd.md",
       "title": "brandmd",
@@ -6612,6 +6664,33 @@
       ]
     },
     {
+      "slug": "datawrapper",
+      "path": "sites/datawrapper.md",
+      "title": "Datawrapper",
+      "description": "Web app for publishing responsive charts, maps and tables, with accessible defaults, embeds, custom themes and an API.",
+      "url": "https://www.datawrapper.de",
+      "type": "tool",
+      "formats": "charts · maps · tables · embeds · API · custom themes",
+      "topics": [
+        "data-viz"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Free plan creates and embeds charts, maps and tables with attribution; Pro costs $21 per user per month and Business $39 at review. Hosted commercial service with separate terms.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "dataviz-inspiration",
+        "dataviz-project",
+        "flourish",
+        "observable-plot"
+      ]
+    },
+    {
       "slug": "david-bagdasaryan",
       "path": "sites/david-bagdasaryan.md",
       "title": "David Bagdasaryan",
@@ -7292,6 +7371,35 @@
         "flowstep",
         "open-design",
         "dialkit"
+      ]
+    },
+    {
+      "slug": "designed",
+      "path": "sites/designed.md",
+      "title": "Designed.org",
+      "description": "Nonprofit design learning community with learning paths, videos, exercises, mentors and an MCP server for assistants.",
+      "url": "https://designed.org",
+      "type": "website",
+      "formats": "learning paths · videos · exercises · mentorship · jobs board · MCP server · search API",
+      "topics": [
+        "ux-patterns",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Free to join at review; the site is a 501(c)(3) nonprofit and does not state a reuse licence for lessons, videos or mentor materials.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "open-ux-lab",
+        "spottheui",
+        "laws-of-ux",
+        "refactoring-ui"
       ]
     },
     {
@@ -8381,6 +8489,36 @@
         "evil-buttons",
         "kinetics",
         "inkword"
+      ]
+    },
+    {
+      "slug": "drawio",
+      "path": "sites/drawio.md",
+      "title": "draw.io",
+      "description": "Free diagramming editor for flowcharts, architecture and wireframes, with an MCP server, agent skill and llms.txt.",
+      "url": "https://www.drawio.com",
+      "type": "tool",
+      "formats": "diagram editor · desktop app · MCP server · agent skill · llms.txt · embeds",
+      "topics": [
+        "documentation",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "llms-txt",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Free to use with no sign-up; the source code is Apache 2.0 at review. No paywalls or enterprise tier for SSO are claimed on the site.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "mermaid",
+        "diagram-design",
+        "flowmapp",
+        "octopus"
       ]
     },
     {
@@ -9869,6 +10007,31 @@
       ]
     },
     {
+      "slug": "flowmapp",
+      "path": "sites/flowmapp.md",
+      "title": "FlowMapp",
+      "description": "Website planning tool for sitemaps, user flows, wireframes, content and estimates, with a free project and paid plans.",
+      "url": "https://flowmapp.com",
+      "type": "tool",
+      "formats": "visual sitemaps · user flows · wireframes · content planning · estimates · briefs",
+      "topics": [
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free plan includes one project and 20 pages; Pro costs $15 per month or $8.25 billed annually at review. Hosted commercial service; detailed reuse terms were not checked.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "octopus",
+        "uxpressia",
+        "page-flows",
+        "flowstep"
+      ]
+    },
+    {
       "slug": "flowstep",
       "path": "sites/flowstep.md",
       "title": "Flowstep",
@@ -10625,6 +10788,36 @@
         "basement-studio",
         "tinloof",
         "brutalist-websites"
+      ]
+    },
+    {
+      "slug": "frontify",
+      "path": "sites/frontify.md",
+      "title": "Frontify",
+      "description": "Brand management platform for guidelines, assets and templates, with an MCP server and API for brand-aware agents.",
+      "url": "https://www.frontify.com",
+      "type": "tool",
+      "formats": "brand guidelines · digital asset management · templates · MCP server · API",
+      "topics": [
+        "documentation",
+        "design-tokens",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "paid",
+      "licence": "Commercial hosted service priced by monthly active users; no public price is listed at review. No reuse licence for the platform or brand content is stated on the pages checked.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "zeroheight",
+        "brandmd",
+        "fes-brand-library",
+        "design-tokens-community-group"
       ]
     },
     {
@@ -15615,6 +15808,37 @@
       ]
     },
     {
+      "slug": "leonardo",
+      "path": "sites/leonardo.md",
+      "title": "Adobe Leonardo",
+      "description": "Adobe open source colour tool for contrast-based themes and scales, with WCAG and APCA checks, MCP, llms.txt and an agent skill.",
+      "url": "https://leonardocolor.io",
+      "type": "tool",
+      "formats": "adaptive colour themes · colour scales · contrast tools · JavaScript API · MCP server · llms.txt · agent skill",
+      "topics": [
+        "color",
+        "accessibility",
+        "design-tokens"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "mcp",
+        "llms-txt",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Adobe open source project; the JavaScript package is Apache 2.0 at review. The colour tools are free to use.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "equinor-palette",
+        "apca-contrast-calculator",
+        "huetone",
+        "tokens-studio"
+      ]
+    },
+    {
       "slug": "letterform-archive",
       "path": "sites/letterform-archive.md",
       "title": "Letterform Archive",
@@ -16224,6 +16448,32 @@
       ]
     },
     {
+      "slug": "logosystem",
+      "path": "sites/logosystem.md",
+      "title": "Logosystem",
+      "description": "Free logo inspiration library of 1,600+ logos, wordmarks, symbols and animated logos, filterable by colour, style, industry and shape.",
+      "url": "https://logosystem.co",
+      "type": "gallery",
+      "formats": "logo library · wordmarks · symbols · animated logos · filters · designer profiles",
+      "topics": [
+        "inspiration",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse; the terms state that gallery marks belong to their brands and designers and are for inspiration and reference only, not reuse.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "fontinlogo",
+        "brandmd",
+        "identity-designed",
+        "brand-center-gallery"
+      ]
+    },
+    {
       "slug": "logotouse",
       "path": "sites/logotouse.md",
       "title": "Logo To Use",
@@ -16705,6 +16955,34 @@
       ]
     },
     {
+      "slug": "lyssna",
+      "path": "sites/lyssna.md",
+      "title": "Lyssna",
+      "description": "User research platform for usability tests, card sorts, surveys and interviews, with an MCP server on every plan including Free.",
+      "url": "https://www.lyssna.com",
+      "type": "tool",
+      "formats": "usability testing · card sorting · tree testing · first-click tests · five-second tests · surveys · interviews · MCP",
+      "topics": [
+        "ux-patterns",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Free plan includes 3 seats and 15 responses from your own participants; Growth costs $166 per month billed annually at review. Panel recruitment is extra. Hosted commercial service; reuse terms were not checked.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "maze",
+        "uxmetrics",
+        "octopus",
+        "nielsen-norman-group"
+      ]
+    },
+    {
       "slug": "made-in-webflow",
       "path": "sites/made-in-webflow.md",
       "title": "Made in Webflow",
@@ -16730,6 +17008,36 @@
         "css-nectar",
         "best-website-gallery",
         "awwwards"
+      ]
+    },
+    {
+      "slug": "madr",
+      "path": "sites/madr.md",
+      "title": "MADR",
+      "description": "Lightweight Markdown template for architectural decision records, useful for documenting design system and token decisions in git.",
+      "url": "https://adr.github.io/madr/",
+      "type": "template-library",
+      "formats": "Markdown templates · ADR guide · linting tools",
+      "topics": [
+        "documentation",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Dual-licensed under MIT and CC0 at review; you may choose either licence for the work.",
+      "licence_class": "open-source-permissive",
+      "licences": {
+        "code": "open-source-permissive",
+        "assets": "public-domain"
+      },
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "designmd",
+        "zeroheight",
+        "design-system-checklist",
+        "mintlify"
       ]
     },
     {
@@ -17008,6 +17316,37 @@
         "uiable",
         "21st-dev",
         "component-gallery"
+      ]
+    },
+    {
+      "slug": "maptiler",
+      "path": "sites/maptiler.md",
+      "title": "MapTiler",
+      "description": "Mapping platform with ready map styles, tiles, SDKs and APIs for web maps, plus an MCP server, llms.txt and CLI tools.",
+      "url": "https://www.maptiler.com",
+      "type": "tool",
+      "formats": "map styles · vector and raster tiles · SDKs · APIs · MCP server · llms.txt · CLI",
+      "topics": [
+        "data-viz",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "llms-txt",
+        "api",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "Free Cloud plan is limited to testing, proof of concept, personal and non-commercial use; Flex costs $30 per month at review. Commercial licence terms are linked from the pricing page.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "datawrapper",
+        "dataviz-inspiration",
+        "flourish",
+        "dataviz-project"
       ]
     },
     {
@@ -17426,6 +17765,37 @@
         "preline",
         "uiverse",
         "headless-ui"
+      ]
+    },
+    {
+      "slug": "mermaid",
+      "path": "sites/mermaid.md",
+      "title": "Mermaid",
+      "description": "Text based diagramming with Mermaid.js and an AI editor, plus an MCP server, llms.txt, API and agent skill for diagrams in docs.",
+      "url": "https://mermaid.ai",
+      "type": "tool",
+      "formats": "text based diagrams · visual editor · MCP server · API · llms.txt · agent skill",
+      "topics": [
+        "documentation",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "llms-txt",
+        "api",
+        "skill"
+      ],
+      "pricing": "freemium",
+      "licence": "Mermaid.js is open source; the hosted Mermaid editor has a free Basic plan, Plus at $10 per user per month and Premium at $20, billed annually at review. Hosted terms are separate.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "drawio",
+        "diagram-design",
+        "octopus",
+        "flowmapp"
       ]
     },
     {
@@ -19603,6 +19973,35 @@
       ]
     },
     {
+      "slug": "octopus",
+      "path": "sites/octopus.md",
+      "title": "Octopus.do",
+      "description": "Visual sitemap builder for website structure and wireframes, with MCP, API and ChatGPT and Claude integrations.",
+      "url": "https://octopus.do",
+      "type": "tool",
+      "formats": "visual sitemap builder · page content planning · wireframes · MCP server · REST API",
+      "topics": [
+        "ux-patterns",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Free plan includes 1 user and 1 project; Pro costs $14 per month billed yearly or $16 monthly and Team $20 per user per month billed yearly at review. Hosted commercial service.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "flowmapp",
+        "uxpressia",
+        "page-flows",
+        "flowstep"
+      ]
+    },
+    {
       "slug": "odyssey-ui",
       "path": "sites/odyssey-ui.md",
       "title": "Odyssey UI",
@@ -20170,6 +20569,36 @@
         "inclusive-components",
         "carbon-design-system",
         "design-system-checklist"
+      ]
+    },
+    {
+      "slug": "open-ux-lab",
+      "path": "sites/open-ux-lab.md",
+      "title": "Open UX Lab",
+      "description": "Free interactive UX lessons where you pick the better interface and read why, with nine learning paths and open lesson sources.",
+      "url": "https://openuxlab.com",
+      "type": "website",
+      "formats": "interactive lessons · design judgment exercises · learning paths · open source",
+      "topics": [
+        "ux-patterns",
+        "accessibility"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Lessons are licensed CC BY 4.0 and the code is MIT at review; source is linked on GitHub.",
+      "licence_class": "cc-attribution",
+      "licences": {
+        "code": "open-source-permissive",
+        "assets": "cc-attribution"
+      },
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "spottheui",
+        "designed",
+        "laws-of-ux",
+        "a11y-project"
       ]
     },
     {
@@ -22133,6 +22562,35 @@
       ]
     },
     {
+      "slug": "rainbrand",
+      "path": "sites/rainbrand.md",
+      "title": "Rainbrand Brand Guidelines",
+      "description": "Library of 200 brand guideline pages covering logos, colours, fonts and voice, each with a downloadable Brand Skill for agents.",
+      "url": "https://www.rainbrand.com/brand-guidelines/",
+      "type": "directory",
+      "formats": "brand guideline library · brand skills for agents",
+      "topics": [
+        "inspiration",
+        "agents-and-prompts",
+        "design-tokens"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "not-stated",
+      "licence": "The library and Brand Skill downloads are publicly accessible at review. Pricing for the wider Rainbrand product and a reuse licence for brand assets are not stated on the library page.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "brandmd",
+        "fes-brand-library",
+        "brand-center-gallery",
+        "design-tokens-community-group"
+      ]
+    },
+    {
       "slug": "raine-architects",
       "path": "sites/raine-architects.md",
       "title": "Raine Architects",
@@ -22740,6 +23198,33 @@
         "appinspo",
         "appshot-gallery",
         "a1-gallery"
+      ]
+    },
+    {
+      "slug": "refactoring-ui",
+      "path": "sites/refactoring-ui.md",
+      "title": "Refactoring UI",
+      "description": "Practical interface design book by the Tailwind CSS creators, with two free chapters and tactic-led advice for developers.",
+      "url": "https://refactoringui.com",
+      "type": "documentation",
+      "formats": "book · free chapters · video tutorials · component gallery · colour palettes",
+      "topics": [
+        "ux-patterns",
+        "color",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "paid",
+      "licence": "Two chapters are free; The Essentials costs $99 and The Complete Package $149 at review, with team pricing listed. No reuse licence is stated for the book files.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "spottheui",
+        "open-ux-lab",
+        "laws-of-ux",
+        "good-ui"
       ]
     },
     {
@@ -26326,6 +26811,31 @@
       ]
     },
     {
+      "slug": "spottheui",
+      "path": "sites/spottheui.md",
+      "title": "SpotTheUI",
+      "description": "A/B interface challenges that train design judgment across 12 principles, with 60 free challenges and a $9.99 Pro tier at review.",
+      "url": "https://www.spottheui.com",
+      "type": "website",
+      "formats": "A/B design challenges · explanations · progress tracking",
+      "topics": [
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "60 challenges are free and Pro costs $9.99 at review; the site does not state a reuse licence for challenges or mockups.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "open-ux-lab",
+        "designed",
+        "refactoring-ui",
+        "laws-of-ux"
+      ]
+    },
+    {
       "slug": "squarespace",
       "path": "sites/squarespace.md",
       "title": "Squarespace",
@@ -28357,6 +28867,31 @@
       ]
     },
     {
+      "slug": "totally-type",
+      "path": "sites/totally-type.md",
+      "title": "Totally Type Lessons",
+      "description": "Structured typography course in 17 lessons covering classification, anatomy, spacing, pairing, layout and accessibility.",
+      "url": "https://totallytype.com/lessons.php",
+      "type": "documentation",
+      "formats": "17 written lessons · interactive type settings · teaching resource",
+      "topics": [
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read at review; the site does not state a reuse licence for lesson text or examples.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "open-ux-lab",
+        "fluid-type-scale",
+        "mdn-opentype-features",
+        "typewolf"
+      ]
+    },
+    {
       "slug": "toteme",
       "path": "sites/toteme.md",
       "title": "Toteme",
@@ -30274,6 +30809,62 @@
       ]
     },
     {
+      "slug": "uxmetrics",
+      "path": "sites/uxmetrics.md",
+      "title": "UX Metrics",
+      "description": "Research platform for card sorts, tree tests, first-click tests and prototypes, with MCP, REST API and CLI access.",
+      "url": "https://uxmetrics.com",
+      "type": "tool",
+      "formats": "card sorts · tree tests · first-click tests · five-second tests · surveys · prototype tests · MCP · REST API · CLI",
+      "topics": [
+        "ux-patterns",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "Free plan includes one study per method and three responses; Pro costs $49 per seat per month or $499 per year at review. Hosted commercial service; content rights are not stated on the pricing page.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "maze",
+        "lyssna",
+        "octopus",
+        "ux-patterns-for-developers"
+      ]
+    },
+    {
+      "slug": "uxpressia",
+      "path": "sites/uxpressia.md",
+      "title": "UXPressia",
+      "description": "Customer journey mapping platform with persona and impact map tools, templates and a free plan with three maps of each type.",
+      "url": "https://uxpressia.com",
+      "type": "tool",
+      "formats": "customer journey maps · personas · impact maps · templates · CX repository",
+      "topics": [
+        "ux-patterns",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free plan includes three journey maps, personas and impact maps; Pro costs $36 per user per month at review. Hosted commercial service; reuse terms not stated on the pricing page.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "flowmapp",
+        "octopus",
+        "design4users",
+        "maze"
+      ]
+    },
+    {
       "slug": "v-fonts",
       "path": "sites/v-fonts.md",
       "title": "V-Fonts",
@@ -31855,6 +32446,37 @@
         "marathonthegame",
         "microsoft-flight-simulator",
         "firewatch"
+      ]
+    },
+    {
+      "slug": "zeplin",
+      "path": "sites/zeplin.md",
+      "title": "Zeplin",
+      "description": "Design delivery workspace for specs, annotations, flows and design system cataloguing, with MCP, API and CLI access.",
+      "url": "https://zeplin.io",
+      "type": "tool",
+      "formats": "design handoff · specs · annotations · flows · styleguides · MCP server · API · CLI",
+      "topics": [
+        "documentation",
+        "design-tokens",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "Free plan includes one project; paid plans list Advanced at $12 per seat per month billed annually and per-project tiers from $13.75 per month at review. Hosted commercial service.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "figma",
+        "zeroheight",
+        "mintlify",
+        "design-system-checklist"
       ]
     },
     {
