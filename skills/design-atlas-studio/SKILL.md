@@ -4,7 +4,7 @@ description: Designs web or product UI from mockups to a verified build, and cri
 license: GPL-3.0-only
 compatibility: Node.js 20 or newer for the scripts; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:
-  version: "4.0.0"
+  version: "4.1.0"
 ---
 
 # Design Atlas Studio
