@@ -1,7 +1,6 @@
 ---
 title: Agent skills
 description: Five skills for coding agents. Studio sketches and builds screens, Research searches the atlas, UI keeps a project to its DESIGN.md, Slop scores how generic a page looks, and Voice writes copy that sounds like a person.
-aside: false
 ---
 
 # Agent skills

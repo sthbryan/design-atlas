@@ -1,6 +1,6 @@
-import { readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readdirSync } from 'node:fs';
 import { defineConfig } from 'vitepress';
 import { GITHUB, ROUTES, atlasMarkdown, loadTopics, srcExclude } from './atlas.js';
 import { renderSearch } from './search.js';
@@ -85,13 +85,8 @@ export default defineConfig({
     if (reviewed instanceof Date) pageData.frontmatter.reviewed = reviewed.toISOString().slice(0, 10);
     const index = path === 'sites/index.md' || path === 'topics/index.md';
     if (path === 'site/home.md') pageData.frontmatter.pageClass = 'atlas-home';
-    else if (path.startsWith('sites/') && !index) {
-      pageData.frontmatter.pageClass = 'atlas-site';
-      pageData.frontmatter.outline = false;
-    } else if (path.startsWith('topics/') || index) {
-      pageData.frontmatter.pageClass = 'atlas-hub';
-      pageData.frontmatter.aside = false;
-    }
+    else if (path.startsWith('sites/') && !index) pageData.frontmatter.pageClass = 'atlas-site';
+    else if (path.startsWith('topics/') || index) pageData.frontmatter.pageClass = 'atlas-hub';
   },
   themeConfig: {
     logo: { src: '/favicon.svg', alt: '' },
@@ -123,7 +118,8 @@ export default defineConfig({
         items: topics.map((topic) => ({ text: topic.title, link: `/topics/${topic.slug}` })),
       },
     ],
-    outline: { level: 2, label: 'On this page' },
+    aside: false,
+    outline: false,
     search: { provider: 'local', options: { _render: renderSearch } },
     docFooter: { prev: false, next: false },
     externalLinkIcon: false,
