@@ -40,6 +40,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Bolderr](../sites/bolderr.md) — Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [Built for Mars](../sites/built-for-mars.md) — Annotated 404 examples from real companies: minigames, quizzes and in-jokes, inside a 1,517-example UX library.
 - [Call To Inspiration](../sites/call-to-inspiration.md) — Pattern gallery with thousands of real website and app UI examples, sorted by component from logins and pricing to dashboards and 404s.
+- [Chartability](../sites/chartability.md) — Heuristics and workbook for accessible data visualizations and data experiences, under CC BY-SA 3.0.
 - [Checklist Design](../sites/checklist-design.md) — 138 design checklists by screen, component and flow, plus an agent skill that reviews a screenshot against the matching list.
 - [closeit.fast](../sites/closeit-fast.md) — An e-signature product page with a clickable four-screen walkthrough and a step-by-step document lifecycle.
 - [Compresto](../sites/compresto.md) — A media-compression product page with clear before-and-after demos and measured output changes for each format.

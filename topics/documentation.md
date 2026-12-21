@@ -36,6 +36,7 @@ How sites document components, design systems and style — for human readers an
 - [Base UI](../sites/base-ui.md) — Unstyled, accessible React primitives from the Radix, Floating UI and MUI teams, now shadcn's default.
 - [Brand Center Gallery](../sites/brand-center-gallery.md) — Gallery of real brand guidelines sites, portals and press kits with current screenshots and notes on what each does well.
 - [Butterick's Practical Typography](../sites/practical-typography.md) — Online book of opinionated practical typography rules, with a ten-minute summary, key rules and advice on text, layout and page composition.
+- [Can I Email](../sites/can-i-email.md) — Support tables for HTML and CSS features across email clients, with client scores and test data on GitHub.
 - [Carbon Design System](../sites/carbon-design-system.md) — IBM's Apache-2.0 system: about 50 components, 2,775 icons and 1,576 pictograms, llms.txt, and an IBMid-gated MCP.
 - [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
 - [Claude Code](../sites/claude-code.md) — Anthropic's coding agent page, using a warm cream canvas, oversized serif title and a sidebar UI mockup.
@@ -63,9 +64,11 @@ How sites document components, design systems and style — for human readers an
 - [Factory](../sites/factory.md) — Enterprise AI coding agent site with a stark white brutalist hero, monospace subline and terminal download command.
 - [FES Brand Library](../sites/fes-brand-library.md) — Public brand library with rules, examples and downloadable templates for logo, colour, type, imagery, print and event media.
 - [Frame](../sites/framegui.md) — Free open-source native media workspace that converts video, audio and images with FFmpeg, processed locally.
+- [From Data to Viz](../sites/from-data-to-viz.md) — Decision tree that turns the shape of your data into suitable chart types, with caveats, stories and agent skills.
 - [Frontify](../sites/frontify.md) — Brand management platform for guidelines, assets and templates, with an MCP server and API for brand-aware agents.
 - [Fumadocs](../sites/fumadocs.md) — React documentation framework with llms.txt, MCP server, WebMCP and a CLI that installs UI as owned code.
 - [Ghostty](../sites/ghostty.md) — Terminal emulator homepage that puts one large ASCII ghost inside a minimal window frame on a near-black canvas.
+- [Good Email Code](../sites/good-email-code.md) — Library of email code patterns and accessibility notes by Mark Robbins, with copyable HTML and CSS.
 - [Google Antigravity](../sites/antigravity.md) — Google's agent platform site with an oversized headline, a product family for app, IDE, CLI and SDK, and use-case pages.
 - [Google DESIGN.md](../sites/google-design-md.md) — An alpha format from Google Labs pairing design tokens with written guidance for coding agents, plus a CLI to lint it.
 - [GOV.UK Design System](../sites/gov-uk-design-system.md) — GOV.UK styles, components and patterns for government services, with accessibility guidance and research notes; free under OGL v3.0.
@@ -93,6 +96,7 @@ How sites document components, design systems and style — for human readers an
 - [Morphrig](../sites/morphrig.md) — Interactive manual on how SVG icon morphing works, with measured browser findings and llms-full.txt.
 - [Mozaika](../sites/mozaika.md) — 588 real products decoded into measured design systems, screens and sections, queryable over MCP with DESIGN.md and token export.
 - [Needle Engine](../sites/needle-engine.md) — Ships 3D scenes to the web from Unity, Blender or code, with a product-led site that shows the editor as the interface.
+- [NHS Design System](../sites/nhs-design-system.md) — NHS styles, components and patterns for accessible health services, with code and research guidance under OGL v3.0.
 - [Nielsen Norman Group](../sites/nielsen-norman-group.md) — NN/g research articles, videos and study guides on usability and UX, plus paid courses and a $249/year membership for self-paced courses.
 - [Nitrosend Onboarding Email Examples](../sites/nitrosend-onboarding-emails.md) — Gallery of 205 real onboarding emails from 189 brands, with full-length views, filters, subject lines and statistics on the set.
 - [No AI Slop Manifesto](../sites/slop-manifesto.md) — The No AI Slop manifesto from the AIE Code Summit, a short set of principles for shipping designed interfaces.
@@ -104,6 +108,7 @@ How sites document components, design systems and style — for human readers an
 - [Pacdora](../sites/pacdora.md) — Packaging mockup and dieline template platform with AI packaging design, from boxes and bottles to pouches and cans.
 - [Pajamas Design System](../sites/pajamas.md) — GitLab's design system docs, which switch colour mode and five theme variants live, so the palette is proved rather than described.
 - [Particles UI](../sites/particles-ui.md) — Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.
+- [PatternFly](../sites/patternfly.md) — Red Hat's open-source enterprise design system with React and HTML/CSS components, patterns and guidelines.
 - [Pele](../sites/pele.md) — Renders Mermaid diagrams to SVG synchronously, themed through CSS variables, with no runtime dependencies.
 - [Primer](../sites/primer.md) — GitHub's design system, with tokens, primitives, component docs, UI patterns and an MCP server for agents.
 - [Radix](../sites/radix.md) — WorkOS-maintained primitives, Themes, 15px icons and the 12-step Radix Colors system.
@@ -151,6 +156,7 @@ How sites document components, design systems and style — for human readers an
 - [Vercel Agent Skills](../sites/vercel-agent-skills.md) — Vercel Labs skill collection, including a web design review that checks implemented UI against a broad interface guideline set.
 - [Visa Product Design System](../sites/visa-design-system.md) — Visa's chart guidance and examples for business dashboards, with llms.txt and accessibility notes.
 - [Visual Studio Code](../sites/visual-studio-code.md) — Microsoft's code editor site, leading with agent orchestration, dark editor mockups and a live open-source feed.
+- [Visualising Data Resources](../sites/visualising-data.md) — Curated directory of data visualisation tools and libraries by Andy Kirk, plus a chartmaker directory.
 - [vocab.design](../sites/vocab-design.md) — Visual dictionary of 1,124 design and UI terms with aliases, tags and a demo on every page, plus llms.txt and JSON endpoints.
 - [W3C WAI: Evaluating Web Accessibility](../sites/w3c-wai.md) — W3C WAI guide to evaluating web accessibility, with WCAG-EM methodology, report tools, ACT rules and a list of 100+ evaluation tools.
 - [Warp](../sites/warp.md) — Developer site built as a terminal, with bracketed nav keys, numbered figure captions and a YAML file annotated in the margin.
