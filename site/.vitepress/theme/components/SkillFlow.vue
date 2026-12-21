@@ -39,7 +39,7 @@ const stages = [
         <p class="skill-flow-step"><span>{{ stage.no }}</span> {{ stage.verb }}</p>
         <ul>
           <li v-for="s in stage.skills" :key="s.name + stage.no" :class="{ 'skill-flow-or': s.or }">
-            <a :href="`#${s.slug}`"><SkillIcon :slug="s.slug" />{{ s.name }}</a>
+            <a :href="`#${s.slug}`"><SkillIcon width="24" height="24" :slug="s.slug" />{{ s.name }}</a>
             <span>{{ s.note }}</span>
           </li>
         </ul>
