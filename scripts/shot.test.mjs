@@ -335,38 +335,55 @@ test('a redirect to a private address is refused and a loopback server still wor
   assert.match(away.stderr, /refusing 10\.255\.255\.1/);
 });
 
-const MOTION_FIXTURE = `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>motion fixture</title>
-<style>
-body { margin: 0; font: 16px/1.5 sans-serif; min-height: 2400px; }
-div { width: 80px; height: 40px; background: #333; margin: 20px; }
-@keyframes jump { 0% { transform: translateX(0); } 50% { transform: translateX(40px); } 100% { transform: translateX(40px); } }
+const MOTION_FIXTURE = `<style>
+body { margin: 0; min-height: 2400px; }
+div { position: absolute; left: 0; width: 80px; height: 30px; background: #333; }
+@keyframes hop { 0% { transform: translateX(0); } 50%, 100% { transform: translateX(40px); } }
 @keyframes glide { from { transform: translateX(0); } to { transform: translateX(300px); } }
-#snap { animation: jump 0.8s steps(1) infinite; }
-#smooth { animation: glide 3s linear infinite alternate; }
-</style>
-</head><body>
-<div id="snap"></div>
-<div id="smooth"></div>
-</body></html>`;
+#hop { animation: hop 0.8s steps(1) infinite; }
+#glide { top: 40px; animation: glide 3s linear infinite alternate; }
+#t60 { top: 80px; transition: transform 60ms linear; }
+#t100 { top: 120px; transition: transform 100ms ease-out; }
+#t200 { top: 160px; transition: transform 200ms ease-out; }
+#t300 { top: 200px; transition: left 300ms ease; }
+#hide { top: 240px; }
+</style><div id="hop"></div><div id="glide"></div><div id="t60"></div><div id="t100"></div><div id="t200"></div><div id="t300"></div><div id="hide"></div>
+<script>setInterval(() => {
+  for (const el of [t60, t100, t200]) el.style.transform = el.style.transform ? '' : 'translateX(12px)';
+  t300.style.left = t300.style.left ? '' : '12px';
+  hide.style.display = hide.style.display ? '' : 'none';
+}, 617);</script>`;
 
-test('--motion reports a stepped jump as a snap and ignores a smooth glide', { timeout: 120000 }, (t) => {
-  const dir = mkdtempSync(join(tmpdir(), 'design-atlas-shot-motion-'));
-  t.after(() => rmSync(dir, { recursive: true, force: true }));
-  const page = join(dir, 'motion.html');
-  writeFileSync(page, MOTION_FIXTURE);
-  const res = run(page, '--local', '--motion', '--wait', '0', '--timeout', '90000', '--out', join(dir, 'shots'));
-  if (res.status === 3) {
-    t.skip('no Chromium-based browser detected');
-    return;
-  }
-  assert.equal(res.status, 0, res.stderr);
-  const { motion } = JSON.parse(res.stdout).screenshots[0];
-  assert.ok(motion.frames > 20, JSON.stringify(motion));
-  const snap = motion.snaps.find((item) => item.selector === '#snap');
-  assert.ok(snap, JSON.stringify(motion));
-  assert.equal(Math.abs(snap.dx), 40);
-  assert.ok(!motion.snaps.some((item) => item.selector === '#smooth'), JSON.stringify(motion));
+test('--motion finds stepped jumps and leaves out transitions and hidden elements', { timeout: 90000 }, async (t) => {
+  const { capture } = workspace(t);
+  const shots = await capture(MOTION_FIXTURE, '--motion');
+  if (!shots) return t.skip('no Chromium-based browser detected');
+  const { motion } = shots[0];
+  const moved = [...motion.snaps, ...motion.unsure];
+  assert.deepEqual([...new Set(moved.map((item) => item.selector))], ['#hop'], JSON.stringify(motion));
+  assert.equal(Math.abs(moved[0].dx), 40);
+  assert.equal(motion.scrolled_px, 800);
+  assert.ok(motion.frame_gap_ms.max >= motion.frame_gap_ms.median);
+  assert.equal(typeof motion.low_confidence, 'boolean');
+});
+
+test('--motion reports a scripted jump, also beside a running animation', { timeout: 90000 }, async (t) => {
+  const { capture } = workspace(t);
+  const shots = await capture(`<style>body { margin: 0; } div { position: absolute; width: 80px; height: 30px; } #g { top: 50px; animation: g 3s linear infinite; } @keyframes g { to { transform: translateX(300px); } }</style><div id="j"></div><div id="g"></div>
+<script>setInterval(() => { j.style.left = j.style.left ? '' : '30px'; }, 700);</script>`, '--motion');
+  if (!shots) return t.skip('no Chromium-based browser detected');
+  const { snaps, unsure } = shots[0].motion;
+  assert.deepEqual([snaps.map((item) => item.selector), unsure], [['#j'], []]);
+});
+
+test('--motion scrolls an app shell and groups elements that jump together', { timeout: 90000 }, async (t) => {
+  const { capture } = workspace(t);
+  const shots = await capture('<style>body { margin: 0; } main { height: 100vh; overflow: auto; } p { margin: 0; height: 40px; }</style><main><p id="gap">a</p><p>b</p><p>c</p><div style="height: 3000px"></div></main><script>setTimeout(() => gap.remove(), 2300)</script>', '--motion');
+  if (!shots) return t.skip('no Chromium-based browser detected');
+  const { motion } = shots[0];
+  assert.equal(motion.scrolled_px, 800);
+  const [jump, ...rest] = [...motion.snaps, ...motion.unsure];
+  assert.deepEqual([jump?.dy, jump?.elements, rest.length], [-40, 3, 0], JSON.stringify(motion));
 });
 
 test('--help lists --motion', () => {

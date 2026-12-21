@@ -182,7 +182,7 @@ Before deleting an animation, check what depends on it: an element whose resting
 - Avoid scroll listeners for animation; use CSS scroll-driven animations or `IntersectionObserver` with `requestAnimationFrame` where supported. Any scroll work must not block the main thread. A reveal fires once, when a meaningful part of the element is in view (a root margin of about -100px), not at its first pixel.
 - Pause offscreen animations and loops; keep JS animation loops to a minimum; cancel `requestAnimationFrame` and timers on unmount.
 - Test animation on a real mobile device or with CPU throttling. A 60fps desktop monitor and fast laptop hide jank that appears on mid-range phones.
-- `node scripts/shot.mjs <url> --local --motion` flags elements that jump in a single frame and neighbours that drift apart while animating. It samples at about 10 frames a second, so a clean result is not proof of smoothness.
+- `node scripts/shot.mjs <url> --local --motion` flags elements that jump in a single frame; `unsure` entries may be script-driven tweens, so look at those. Headless capture often samples at about 10 frames a second, so a clean result is not proof of smoothness.
 - If motion feels wrong and you cannot name why, slow it down 2 to 5 times in DevTools or record and scrub it frame by frame. Check origin, coordinated properties and whether the exit is slower than the enter.
 
 ## Checklist

@@ -30,10 +30,10 @@ const MOBILE_UA = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (
 const CLICK_WAIT_MS = 300;
 const MAX_CLICKS = 30;
 const MAX_CONSOLE_ERRORS = 20;
-const PROBE_MIN_MS = 5000;
 const MAX_PIXEL_CONTRAST = 20;
 const MOTION_SCROLL_MS = 1500;
 const MOTION_IDLE_MS = 1000;
+const MOTION_SURE_GAP_MS = 34;
 const MAX_MOTION_ELEMENTS = 300;
 const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 
@@ -98,8 +98,7 @@ Options:
   --motion             after load, record the position of up to ${MAX_MOTION_ELEMENTS} visible elements on
                        every animation frame for about ${MOTION_SCROLL_MS / 1000} s while scrolling down one
                        viewport and back, then ${MOTION_IDLE_MS / 1000} s more without input, and add a
-                       motion object to each screenshot with frame jumps (snaps)
-                       and sibling gaps that change (drift)
+                       motion object to each screenshot with one-frame jumps
   --click-log          only with --local: after load, click each visible button,
                        summary, role=button element and in-page link (up to
                        ${MAX_CLICKS}), wait ${CLICK_WAIT_MS} ms, and record what changed. Adds clicks
@@ -158,12 +157,16 @@ Output JSON:
                         aria-labelledby, aria-describedby, aria-controls,
                         aria-owns, aria-activedescendant or label for points at
                         an id the page does not have
-  With --motion each screenshot also has motion: {frames, snaps, drift}.
-  snaps lists up to 10 {selector, dx, dy, frame} for an element that moved more
-  than 2px in one frame while still (under 0.5px) in the frames before and
-  after, with scrolling subtracted for elements that are not fixed. drift lists
-  up to 10 {a, b, gap_change} for adjacent siblings whose sizes stay constant
-  while the gap between them changes by more than 2px.
+  With --motion each screenshot also has motion: {frames, frame_gap_ms,
+  low_confidence, scrolled_px, snaps, unsure}. snaps lists up to 10 {selector,
+  dx, dy, elements, at_ms, gap_ms} for an element that moved more than 2px in
+  one frame while still (under 0.5px) in the frames before and after, with
+  scrolling subtracted; elements counts all that moved together. Movement a
+  running CSS or Web Animations animation explains is left out, unless it uses
+  steps() or lasts under one frame. unsure has the same shape for moves across
+  a frame gap over ${MOTION_SURE_GAP_MS} ms while the page runs requestAnimationFrame, where a
+  script-driven tween looks the same as a jump. frame_gap_ms is {median, max}; low_confidence is true when the median is
+  over 25 ms, so judge smoothness on a real device.
   With --click-log each screenshot also has clicks, a list of {selector, text,
   dom_changed, navigated, requests, dead, fake_success}. dead is true when
   the click changed nothing, did not navigate and sent no request.
@@ -1747,18 +1750,21 @@ function pageCountFrames() {
 function pageMotion(cssPath, max, scrollMs, idleMs, sureGap) {
   const viewH = window.innerHeight;
   const viewW = document.documentElement.clientWidth || window.innerWidth;
+  const all = document.body ? [...document.body.getElementsByTagName('*')] : [];
+  const room = (el) => el.scrollHeight - el.clientHeight;
+  const root = document.scrollingElement || document.documentElement;
+  const scroller = room(root) > 0 ? root : [document.body, ...all].filter((el) => el && room(el) > 0 && el.clientHeight >= viewH / 2 && el.clientWidth >= viewW / 2 && /auto|scroll/.test(getComputedStyle(el).overflowY))[0] ?? root;
   const tracked = [];
-  const all = document.body ? document.body.getElementsByTagName('*') : [];
-  for (let i = 0; i < all.length && tracked.length < max; i += 1) {
-    const el = all[i];
-    if (/^(script|style|noscript|template|head|meta|link)$/.test(el.localName)) continue;
+  for (const el of all) {
+    if (tracked.length >= max) break;
+    if (/^(script|style|noscript|template|link)$/.test(el.localName)) continue;
     const style = getComputedStyle(el);
     if (style.display === 'none' || style.visibility === 'hidden') continue;
     const r = el.getBoundingClientRect();
     if (r.width <= 0 || r.height <= 0 || r.bottom < 0 || r.top > viewH * 2 || r.right < 0 || r.left > viewW) continue;
-    let mode = 'flow';
-    for (let node = el; node && node.nodeType === 1; node = node.parentElement) {
-      const position = node === el ? style.position : getComputedStyle(node).position;
+    let mode = scroller.contains(el) && el !== scroller ? 'flow' : 'fixed';
+    for (let node = el; node && node !== scroller; node = node.parentElement) {
+      const { position } = getComputedStyle(node);
       if (position === 'fixed') {
         mode = 'fixed';
         break;
@@ -1767,74 +1773,123 @@ function pageMotion(cssPath, max, scrollMs, idleMs, sureGap) {
     }
     tracked.push({ el, mode });
   }
+  const MOVES = new Set(['transform', 'translate', 'rotate', 'scale', 'offset', 'offsetDistance', 'offsetPath']);
+  const PAINT = /^(opacity|visibility|color|fill|stroke|filter|boxShadow|textShadow|clipPath|cursor|zIndex|(background|mask|backdrop|outline|caret|accent|textDecoration).*|border.*(Color|Radius))$/;
+  const META = new Set(['offset', 'computedOffset', 'easing', 'composite']);
+  const flowReach = (el) => (/absolute|fixed/.test(getComputedStyle(el).position) ? el : document.documentElement);
+  const described = new WeakMap();
+  const describe = (animation) => {
+    if (described.has(animation)) return described.get(animation);
+    const effect = animation.effect;
+    const info = { smooth: null, jump: null };
+    if (effect?.target && effect.getKeyframes) {
+      const keys = effect.getKeyframes();
+      const timing = effect.getComputedTiming();
+      const duration = Number(timing.duration) || 0;
+      const stepped = [timing.easing, ...keys.map((k) => k.easing)].some((e) => /^steps/.test(e));
+      const sudden = duration < 17 || keys.some((k, i) => i > 0 && (k.computedOffset - keys[i - 1].computedOffset) * duration < 17);
+      const names = [...new Set(keys.flatMap((k) => Object.keys(k)))].filter((name) => !META.has(name));
+      const reach = names.every((name) => PAINT.test(name)) ? null : names.every((name) => MOVES.has(name) || PAINT.test(name)) ? effect.target : flowReach(effect.target);
+      info[stepped || sudden ? 'jump' : 'smooth'] = reach;
+    }
+    described.set(animation, info);
+    return info;
+  };
+  let ran = new Set();
+  const events = ['transitionrun', 'transitionend', 'transitioncancel', 'animationstart', 'animationend', 'animationcancel'];
+  let last = [];
+  let counted = window.__designAtlasFrames ?? 0;
+  const note = (event) => {
+    const animated = event.target?.getAnimations?.() ?? [];
+    for (const animation of animated) if (describe(animation).smooth) ran.add(describe(animation).smooth);
+    if (event.type.startsWith('transition') && event.type !== 'transitionrun' && event.elapsedTime >= 0.017) {
+      const name = event.propertyName.replace(/^-webkit-/, '').replace(/-([a-z])/g, (m, c) => c.toUpperCase());
+      if (MOVES.has(name)) ran.add(event.target);
+      else if (!PAINT.test(name)) ran.add(flowReach(event.target));
+    }
+  };
+  for (const name of events) document.addEventListener(name, note, true);
+  const startY = scroller.scrollTop;
+  const distance = Math.min(viewH, Math.max(0, room(scroller) - startY));
+  const scrollTo = (top) => scroller.scrollTo({ top, left: scroller.scrollLeft, behavior: 'instant' });
   const frames = [];
   const record = () => {
-    const sy = window.scrollY;
-    const sx = window.scrollX;
-    frames.push({ sy, boxes: tracked.map(({ el, mode }) => {
+    const sy = scroller.scrollTop;
+    const sx = scroller.scrollLeft;
+    const boxes = tracked.map(({ el, mode }) => {
       const r = el.getBoundingClientRect();
-      return mode === 'fixed' ? [r.left, r.top, r.width, r.height] : [r.left + sx, r.top + sy, r.width, r.height];
-    }) });
+      if (!el.isConnected || (r.width === 0 && r.height === 0)) return null;
+      return mode === 'fixed' ? [r.left, r.top] : [r.left + sx, r.top + sy];
+    });
+    const running = document.getAnimations().filter((a) => a.playState !== 'paused').map(describe);
+    const now = running.map((info) => info.smooth).filter(Boolean);
+    const calls = window.__designAtlasFrames ?? 0;
+    frames.push({ at: performance.now(), sy, boxes, moving: new Set([...ran, ...now, ...last]), jumping: running.map((info) => info.jump).filter(Boolean), scripted: calls - counted > 1 });
+    counted = calls;
+    last = now;
+    ran = new Set();
   };
-  const maxScroll = Math.max(0, document.documentElement.scrollHeight - viewH);
-  const distance = Math.min(viewH, maxScroll);
-  const startY = window.scrollY;
   return new Promise((resolve) => {
     const begin = performance.now();
-    const tick = (now) => {
-      const t = now - begin;
-      if (t < scrollMs) {
-        const half = scrollMs * 0.4;
-        let y = 0;
-        if (t < half) y = (t / half) * distance;
-        else if (t < half * 2) y = (1 - (t - half) / half) * distance;
-        window.scrollTo({ top: startY + Math.round(y), left: 0, behavior: 'instant' });
-      } else if (window.scrollY !== startY) {
-        window.scrollTo({ top: startY, left: 0, behavior: 'instant' });
-      }
+    const tick = () => {
+      const t = performance.now() - begin;
+      const half = scrollMs * 0.4;
+      const y = t < half ? t / half : t < half * 2 ? 2 - t / half : 0;
+      const top = startY + Math.round(y * distance);
+      if (scroller.scrollTop !== top) scrollTo(top);
       record();
       if (t < scrollMs + idleMs) requestAnimationFrame(tick);
       else finish();
     };
     const finish = () => {
-      const snaps = [];
-      const snapSeen = new Set();
+      for (const name of events) document.removeEventListener(name, note, true);
       const move = (i, k) => {
         const a = frames[i - 1].boxes[k];
         const b = frames[i].boxes[k];
-        return [b[0] - a[0], b[1] - a[1]];
+        return a && b ? [b[0] - a[0], b[1] - a[1]] : null;
       };
-      const size = (d) => Math.hypot(d[0], d[1]);
-      for (let k = 0; k < tracked.length && snaps.length < 10; k += 1) {
-        if (snapSeen.has(k)) continue;
-        for (let i = 2; i < frames.length - 1; i += 1) {
-          if (tracked[k].mode === 'sticky' && (frames[i].sy !== frames[i - 1].sy || frames[i - 1].sy !== frames[i - 2].sy || frames[i + 1].sy !== frames[i].sy)) continue;
+      const size = (d) => (d ? Math.hypot(d[0], d[1]) : Infinity);
+      const still = (i) => frames[i].sy === frames[i - 1].sy;
+      const sure = [];
+      const unsure = [];
+      const groups = new Map();
+      const seen = new Set();
+      for (let i = 2; i < frames.length - 1; i += 1) {
+        const gap = frames[i].at - frames[i - 1].at;
+        const moving = [...frames[i].moving, ...frames[i - 1].moving];
+        const jumping = [...frames[i].jumping, ...frames[i - 1].jumping];
+        const known = gap <= sureGap || ![i - 1, i, i + 1].some((n) => frames[n].scripted);
+        for (let k = 0; k < tracked.length; k += 1) {
+          if (seen.has(k)) continue;
+          const { el, mode } = tracked[k];
+          if (mode === 'sticky' && !(still(i - 1) && still(i) && still(i + 1))) continue;
           const d = move(i, k);
-          if (size(d) <= 2 || size(move(i - 1, k)) >= 0.5 || size(move(i + 1, k)) >= 0.5) continue;
-          snaps.push({ selector: cssPath(tracked[k].el), dx: Math.round(d[0] * 10) / 10, dy: Math.round(d[1] * 10) / 10, frame: i });
-          snapSeen.add(k);
-          break;
+          if (!d || size(d) <= 2 || size(move(i - 1, k)) >= 0.5 || size(move(i + 1, k)) >= 0.5) continue;
+          const declared = jumping.some((target) => target.contains(el));
+          if (moving.some((target) => target.contains(el) && !(declared && target === document.documentElement))) continue;
+          seen.add(k);
+          const dx = Math.round(d[0] * 10) / 10;
+          const dy = Math.round(d[1] * 10) / 10;
+          const key = `${i} ${dx} ${dy}`;
+          if (groups.has(key)) {
+            groups.get(key).elements += 1;
+            continue;
+          }
+          const entry = { selector: cssPath(el), dx, dy, elements: 1, at_ms: Math.round(frames[i].at - begin), gap_ms: Math.round(gap) };
+          groups.set(key, entry);
+          (declared || known ? sure : unsure).push(entry);
         }
       }
-      const index = new Map(tracked.map(({ el }, k) => [el, k]));
-      const drift = [];
-      const steady = (k) => frames.every((f) => Math.abs(f.boxes[k][2] - frames[0].boxes[k][2]) <= 0.5 && Math.abs(f.boxes[k][3] - frames[0].boxes[k][3]) <= 0.5);
-      for (let k = 0; k < tracked.length && drift.length < 10 && frames.length; k += 1) {
-        const next = tracked[k].el.nextElementSibling;
-        const j = next ? index.get(next) : undefined;
-        if (j === undefined || tracked[k].mode !== tracked[j].mode || !steady(k) || !steady(j)) continue;
-        const a0 = frames[0].boxes[k];
-        const b0 = frames[0].boxes[j];
-        const vertical = b0[1] >= a0[1] + a0[3] - 1;
-        const gaps = frames.map((f) => {
-          const a = f.boxes[k];
-          const b = f.boxes[j];
-          return vertical ? b[1] - (a[1] + a[3]) : b[0] - (a[0] + a[2]);
-        });
-        const change = Math.max(...gaps) - Math.min(...gaps);
-        if (change > 2) drift.push({ a: cssPath(tracked[k].el), b: cssPath(next), gap_change: Math.round(change * 10) / 10 });
-      }
-      resolve({ frames: frames.length, snaps, drift });
+      const gaps = frames.slice(1).map((f, i) => f.at - frames[i].at).sort((a, b) => a - b);
+      const median = gaps[Math.floor(gaps.length / 2)] ?? 0;
+      resolve({
+        frames: frames.length,
+        frame_gap_ms: { median: Math.round(median), max: Math.round(gaps.at(-1) ?? 0) },
+        low_confidence: gaps.length < 30 || median > 25,
+        scrolled_px: distance,
+        snaps: sure.slice(0, 10),
+        unsure: unsure.slice(0, 10),
+      });
     };
     requestAnimationFrame(tick);
   });
@@ -1909,6 +1964,7 @@ async function captureCdp(cdp, mainFrame, desktopUa, view, url, opts, dir, now) 
     if (opts.reducedMotion) features.push({ name: 'prefers-reduced-motion', value: 'reduce' });
     if (features.length) await cdp.send('Emulation.setEmulatedMedia', { features });
     check();
+    if (opts.motion) await cdp.send('Page.addScriptToEvaluateOnNewDocument', { source: pageCall(pageCountFrames) });
     await navigate(cdp, 'about:blank');
     state.pending.clear();
     consoleErrors.length = 0;
@@ -2022,7 +2078,7 @@ async function captureCdp(cdp, mainFrame, desktopUa, view, url, opts, dir, now) 
     }
     if (opts.motion) {
       try {
-        result.motion = await evaluateValue(cdp, pageCall(pageMotion, cssPath, MAX_MOTION_ELEMENTS, MOTION_SCROLL_MS, MOTION_IDLE_MS), Math.max(PROBE_MIN_MS, remaining()));
+        result.motion = await evaluateValue(cdp, pageCall(pageMotion, cssPath, MAX_MOTION_ELEMENTS, MOTION_SCROLL_MS, MOTION_IDLE_MS, MOTION_SURE_GAP_MS), remaining());
       } catch (error) {
         result.motion = { error: error.message };
       }
