@@ -61,49 +61,50 @@ Rules for the cells:
 
 ## Worked example, inspiration
 
-Request: "We're rebuilding our docs site, it's a developer tool. Want it to feel editorial but still fast to scan."
+Request: "Site for our surf school in El Salvador. People should book a lesson, we have good photos, no look yet."
+
+The atlas has no surf schools, so the on-topic row comes from outside it. Text in angle brackets is what you fill from the sites you opened.
 
 ```markdown
-# Reference brief: developer docs with an editorial feel
+# Reference brief: surf school site that books lessons
 
-Atlas: local clone at ~/code/design-atlas
+Atlas: local clone at ~/code/design-atlas. Sector missing: "surf school" returned no matching site.
 
 ## Task
-Docs site for a developer tool: reference pages, guides, changelog. Next.js, no design system yet.
+Marketing site with lesson booking, mostly read on a phone by travellers already near the beach. Plain HTML, no design system.
 
 ## References
 | Reference | Slot | What to borrow | Why it fits | Source |
 |---|---|---|---|---|
-| Stripe Docs | Lead, on topic | Two-column reading layout with a sticky right rail for anchors; body measure held to about 70 characters | The content is reference-heavy, so scanability beats storytelling | `sites/stripe.md` + URL |
-| Linear | Adjacent | Neutral surfaces with a single accent reserved for state, never for decoration | Keeps a dense tool from looking promotional | `styles/linear.md` |
-| Textile Hive | Wildcard | Catalogue records: every item has a number, a short title and the same set of labelled fields in the same order | Reference pages read like an archive the reader can scan and cite, which fits API entries | `sites/textile-hive.md` + URL |
+| Pop is You Sakae | Lead, adjacent | A calendar as the way into the site, with a filterable map of places | A lesson is an event with a date, a level and a beach | `sites/pop-is-you-sakae.md` + URL |
+| <surf school you opened> | On topic, outside the atlas | <how it states level, duration and what is included> | Travellers compare these before price | <URL> |
+| Snask | Wildcard | Full-bleed video with the headline in its calm centre and navigation at the edge | We have footage, and the water can carry the colour | `sites/snask.md` + URL |
 
-Wildcard seed: `devtool-docs 2026-12-21`, drawn with `--topic galleries,inspiration --not-topic documentation --min-verdict useful`
+Wildcard seed: `surf-school 2026-12-21`, drawn with `--topic inspiration --type website --not-topic landing-pages,page-sections --status active --min-verdict useful`
 
 ## Direction
-- Palette: white paper ground, graphite text, one cobalt accent for links and the current entry, taken from the catalogue labels.
-- Type: condensed display for h1 and pull quotes, system sans at 17/28 for body.
-- Spacing and shape: 8px base, generous vertical rhythm, 6px radius, 1px rules only.
-- Motion: 150ms fades on hover and on rail changes; nothing on page load.
-- Signature: a numbered section index in the left rail that tracks the reader.
+- Palette: full strategy. The sea in the school's own photos is the ground, board yellow marks what can be booked, wetsuit black is text.
+- Type: one wide rounded sans, very large for day and tide, 17px for reading.
+- Spacing and shape: photos edge to edge; the calendar is dense, everything else is loose.
+- Motion: the day strip follows the finger; the video stops under reduced motion.
+- Signature: a week strip where each lesson sits at its tide height.
 
 ## Live examples
 | Example URL | Observed design move | Adaptation for this project | Visual evidence |
 |---|---|---|---|
-| https://stripe.com/docs/payments | Sticky right rail with active-section marking, body capped at ~70ch | Same rail, but numbered and with our guide order | screenshot, desktop |
-| https://linear.app | Accent used only on the active item and the primary action | Reserve brass for links and current page | screenshot, desktop and 390px |
+| <each site opened> | <what the capture shows> | <the change for our content> | <PNG, desktop and 390px, or not visually verified> |
 
 ## Copying someone's code or assets
-None: structure and type pairings are adapted, no code, images or brand marks copied.
+None: ideas borrowed, no code or assets copied.
 
 ## Agent hand-off
-- Type: use the free substitute named in each style file rather than the commercial original.
+- None needed; every source was opened in a browser.
 
 ## Not checked
-- Pond Design was inspected at desktop only; mobile rhythm unverified.
+- Tide data source for the signature element.
 
 ## Next step
-Hand to design-atlas-ui to write DESIGN.md and build the shell.
+Hand to design-atlas-studio: new site, no strict DESIGN.md.
 ```
 
 ## Worked example, copying

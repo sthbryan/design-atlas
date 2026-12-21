@@ -24,6 +24,15 @@ Read back through the session and the diff for five kinds of evidence:
 
 ## Where it goes
 
-Add approved rules to DESIGN.md under Do and Don't, or to the project's existing design record in its own format. Make sure the agent instructions file (AGENTS.md, CLAUDE.md or equivalent) points to that record. If the user keeps a log of directions already used across projects, add to it, so a new brief does not quietly reuse the last palette, typeface pairing or hero structure.
+Add approved rules to DESIGN.md under Do and Don't, or to the project's existing design record in its own format. Make sure the agent instructions file (AGENTS.md, CLAUDE.md or equivalent) points to that record. 
+## The log of past directions
+
+The log stops a new brief from quietly reusing the last palette, type pairing or hero. It lives outside every project, in `$XDG_CONFIG_HOME/design-atlas/directions.md` (or `~/.config/design-atlas/directions.md`), one line per finished direction:
+
+```text
+2026-12-21 | climbing gym, booking page | drenched yellow | one rounded sans | route down the page
+```
+
+Read it before choosing a direction, and avoid matching the last few entries on more than one column unless the brief asks for it. When it doesn't exist, offer once to create it and write it only if the user agrees. Record the sector, never client names or private details.
 
 Propose the list, then stop. Write nothing to the record until the user approves each rule.

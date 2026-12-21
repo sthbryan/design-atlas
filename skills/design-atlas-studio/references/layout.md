@@ -50,7 +50,7 @@ Rules:
 - Empty space is a material. Generous whitespace makes a low-density surface feel confident; in a dense console, whitespace is used to separate groups, not to pad every row.
 - Asymmetry can be strong and memorable, but keep an axis and proportion. Random offsets and rotated cards without a grid read as broken.
 - Name the layout primitive before writing CSS: stack (vertical rhythm), cluster (wrapping inline group), sidebar (two columns that stack when the main side would drop below about half the width), switcher (row to column at a threshold), center (capped measure), cover (vertically centred hero), frame (fixed aspect ratio), reel (horizontal scroller). Each is a few lines of intrinsic CSS with no breakpoint.
-- Expressive page budgets (judgment): on marketing and launch pages aim for about 80 words per screen, a headline of about seven words and one supporting sentence that fit with the action inside 1280×800, and an accent covering about 10% of the viewport at most. On very wide screens let the gutters grow; the measure and grid stay fixed.
+- Expressive page budgets (judgment): on marketing and launch pages aim for about 80 words per screen, a headline of about seven words and one supporting sentence that fit with the action inside 1280×800. Under a restrained [colour strategy](direction.md#before-picking-colours-and-theme) the accent covers about 10% of the viewport at most; committed, full and drenched pages have no such cap, but the primary action still has to stand out from the ground. On very wide screens let the gutters grow; the measure and grid stay fixed.
 
 ## Cards and containment
 

@@ -50,7 +50,7 @@ When a default from this skill conflicts with a dial, the dial wins and you note
 - **Light or dark from the scene.** Write one sentence about where and when the product is used ("a dispatcher's counter under daylight, glanced at between customers"). Derive the theme from that sentence, never from the category.
 - **Working screens stay working screens.** For a dashboard or tool, the concept may set type, palette, density and one signature move. Do not dress the screen as the object that inspired it: no function-key bars, instrument bezels, ledger rules or terminal chrome unless the product is that thing.
 - **Empty character words do not count as direction.** Clean, modern, sleek, minimal and premium describe every stock template. Replace each with the decision it hides: which weight, which spacing, which material.
-- **Avoid repeating yourself.** If the user keeps a log of directions used in earlier work (see [taste](taste.md)), check it. If the same palette, pairing or hero structure keeps appearing, pick again. A similar prompt should not yield the same plan.
+- **Avoid repeating yourself.** Read the [log of past directions](taste.md#the-log-of-past-directions) if there is one. If the same palette, pairing or hero structure keeps appearing, pick again. A similar prompt should not yield the same plan.
 - **Show the plan concretely.** A pitch names four to six hex values with roles, the type roles with sizes, an ASCII wireframe of the first viewport and the one alignment rule that holds the page together.
 
 ## The direction record
@@ -58,11 +58,11 @@ When a default from this skill conflicts with a dial, the dial wins and you note
 Sketch before committing. Keep the proposed five lines in the preview until the choice is settled. Record adopted decisions in DESIGN.md and the handoff.
 
 ```text
-Audience and job: warehouse supervisors on a tablet, walking the floor, checking which deliveries are late.
-Subject world: the dispatch board and kraft shipping label, with stencil marks, grid paper and a red grease-pencil mark for late.
-Signature element: a time column that pairs each promised arrival with minutes overdue so the supervisor can prioritise exceptions.
-Will not: marketing hero, glass cards, rounded pill buttons, gradient KPI tiles, decorative truck illustrations.
-References: supplied dispatch sheet (retain the order of fields, omit the duplicate total). No live examples inspected.
+Audience and job: parents on a phone, choosing a first climbing session for a child this weekend.
+Subject world: the wall itself, with holds in five loud colours that already mean difficulty, chalk, and photos of real children mid-climb.
+Signature element: a route drawn in one hold colour that runs down the page and ends at the session that matches that level.
+Will not: mascot, confetti, pastel blobs, three equal cards for the three levels.
+References: the gym's own wall photos (take the hold colours, leave the sponsor banners). No live examples inspected.
 ```
 
 Rules for the record:
@@ -77,7 +77,7 @@ Rules for the record:
 
 Richness is a budget. Spend it where it carries meaning.
 
-- The chrome (navigation, buttons, surfaces, body copy, forms) stays quiet: tinted neutrals, one accent, controlled type, no glows, no effect stacking.
+- The chrome (navigation, buttons, forms, body copy) stays quiet for the strategy you chose. On a restrained page that means tinted neutrals and one accent; on a drenched one, one or two inks on the strong ground. Either way: controlled type, no glows, no effect stacking.
 - One or two content moments carry the craft: a rendered product object, a real photograph, a strong chart, an illustrated map, a crafted data view, a signature transition, an unusually good empty state.
 - A utility screen can be complete with plain controls and well organised data. Use contrast to reveal the next decision.
 - Real material beats decoration: show the product, the place, the data or the work with plausible content. Do not draw fake browser windows or abstract blobs to fill space.

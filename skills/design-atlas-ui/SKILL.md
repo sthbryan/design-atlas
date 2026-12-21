@@ -67,14 +67,14 @@ Skip this step if DESIGN.md already sets the direction and the request fits insi
 2. Reuse a supplied Atlas brief and its observations. For missing research, use the `design-atlas-research` skill if it is installed, or else the fallback in [references/direction.md](references/direction.md). Keep the design decision and the build yourself.
 3. Write the direction in five lines: audience and job, subject world, signature element, what it will not do, and the references that matter, within the limits in [references/direction.md](references/direction.md). For each reference, give the atlas page path (`sites/<slug>.md`), the style file if one exists, the example URL if it is visual, and what you saw and will adapt. A skill folder or gallery URL is not an atlas page path.
 
-The subject world is the product's own materials, words and data. Take it from the subject, not from how the category usually looks. The category look produces generic output.
+The subject world is the product's own materials, words and data. Take it from the subject, not from how the category usually looks. The category look produces generic output. The [worked excerpt](references/design-md-format.md#worked-excerpt) shows the lines filled in for one product; copy its level of detail, never its look.
 
 ```text
-Audience and job: library members on a phone, often on a bus, checking what is due and renewing it before a fine starts.
-Subject world: the date-due slip and the catalogue card, with stamped dates, call numbers and green ink that marks what is yours.
-Signature element: each loan drawn as a date-due slip, with the next due date stamped largest and renewals counted as stamps.
-Will not: marketing hero, cards around every block, star ratings, reading-streak badges, book-spine illustrations.
-References: sites/ramps.md (OKLCH ramps), sites/number-flow.md (days-left counter), sites/dark-mode-design.md (theme handling).
+Audience and job: <who, where they are, and the one thing they came to do>
+Subject world: <the product's materials, words or data this look comes from>
+Signature element: <one element only this product could have, and what it shows>
+Will not: <three to five specific defaults this direction rejects>
+References: sites/<slug>.md (<what you take from it>), <URL> (<what you saw>)
 ```
 
 Show the decision before production edits. For an open brief, sketch two different hierarchies with the same content. Describe the phone layout and one failure state. Recommend one and wait for a choice. Keep previews apart from project files. Reuse an earlier choice. If the user explicitly left the decision to you, show the chosen approach briefly and continue. If the user asked only to explore, stop after the previews.

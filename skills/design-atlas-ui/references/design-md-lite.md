@@ -9,12 +9,12 @@ The strict fifteen-section format in [design-md-format.md](design-md-format.md) 
 - Front matter keeps the eight Google spec keys (`version`, `name`, `description`, `colors`, `typography`, `rounded`, `spacing`, `components`) so existing parsers still read it. Keep it short: the tokens you actually use.
 - Colours are hex in the front matter, with the OKLCH value beside them in the table when you have it.
 - Every value that appears twice becomes a token. Components reference tokens, not raw values.
-- Measured values go in tokens; anything you guessed is written `inferred` in the prose.
-- Do's and Don'ts are checkable limits, not advice.
+- Measured values go in tokens; guesses are written `inferred` in the prose. Do's and Don'ts are checkable limits.
 - Name the references you adapted, with their source, so the design has a lineage.
 
 ## Template
 
+Every value in angle brackets is a decision for this project; none has a default here.
 ```markdown
 ---
 version: alpha
@@ -30,21 +30,21 @@ colors:
 typography:
   display:
     fontFamily: "<display stack>"
-    fontSize: 48px
-    fontWeight: 600
-    lineHeight: 1.05
+    fontSize: <px>
+    fontWeight: <weight>
+    lineHeight: <ratio>
   body:
     fontFamily: "<body stack>"
-    fontSize: 16px
-    fontWeight: 400
-    lineHeight: 1.55
+    fontSize: <px>
+    fontWeight: <weight>
+    lineHeight: <ratio>
 rounded:
-  sm: 4px
-  md: 6px
+  sm: <px>
+  md: <px>
 spacing:
-  sm: 8px
-  md: 16px
-  lg: 24px
+  sm: <px>
+  md: <px>
+  lg: <px>
 components: {}
 ---
 
@@ -64,8 +64,8 @@ Contrast: body text on bg <ratio>:1, muted text <ratio>:1, accent on bg <ratio>:
 ## 3. Type
 | Role | Family | Size / line | Weight | Why |
 |---|---|---|---|---|
-| display | <family> | 48 / 1.05 | 600 | <reason> |
-| body | <family> | 16 / 1.55 | 400 | <reason> |
+| display | <family> | <size / line> | <weight> | <reason> |
+| body | <family> | <size / line> | <weight> | <reason> |
 
 Licence of each face, and the free substitute when it is commercial.
 
@@ -75,7 +75,7 @@ Spacing base, container width, density, radius steps and where each is used.
 ## 5. Motion
 | Where | Duration | Easing | What moves |
 |---|---|---|---|
-| Hover | 150ms | ease-out | Colour and underline only |
+| <where> | <ms> | <curve> | <what moves> |
 
 Reduced motion: what stops.
 
