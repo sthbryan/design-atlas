@@ -114,10 +114,10 @@ Use springs where physics sells the interaction: drag, flick, sheets, reordering
 ## Popovers, tooltips and overlays
 
 - Popovers, dropdowns and tooltips animate origin-aware: scale and fade from the trigger side. Radix, Base UI and Floating UI expose the side or origin variable; use it. Modals stay centred.
-- Tooltips: first hover waits about 300 to 500ms, subsequent hovers within a short group skip the delay and animation. Show on hover and focus, dismiss on Escape, never contain interactive content, and never rely on them for essential information on touch. Do not attach a tooltip to a natively disabled control; use text beside it or `aria-disabled` so it is focusable.
+- Tooltips: first hover waits about 300 to 500ms; later hovers within a short group skip the delay and the animation. Behaviour lives in [interaction](interaction.md#tooltips).
 - Dropdowns and selects open quickly (150 to 250ms) with opacity and a small translate or scale. Keyboard-open menus should skip the entrance delay or use instant show.
-- Modals: backdrop fades, panel fades and scales 0.96 to 1 from centre, 200 to 300ms enter, faster exit. Escape closes, focus is trapped while open and returned to the trigger on close.
-- Toasts: enter with a short upward fade or slide, auto-dismiss around 4 to 5 seconds for informational messages, pause on hover and focus, and provide a manual dismiss. Do not stack more than a few; group or summarise urgent duplicates. Success toasts are `role="status"`, not alert.
+- Modals: backdrop fades, panel fades and scales 0.96 to 1 from centre, 200 to 300ms enter, faster exit. Focus and Escape rules live in [interaction](interaction.md#dialogs-drawers-and-sheets).
+- Toasts: enter with a short upward fade or slide. Dismiss timing and roles live in [interaction](interaction.md#toasts-and-notifications).
 - Overlays and drawers need a visible scroll lock or contained overscroll behaviour, and the page behind should not scroll-jack. Use native `<dialog>` or the project's accessible primitive before hand-rolling focus traps.
 
 ## Icons, tabs and layout changes

@@ -105,10 +105,9 @@ Shortcuts: single-character shortcuts are disabled inside text inputs and modals
 - Every control has a visible label. Use `label for` or wrapping label; group radio buttons and checkboxes in `fieldset` with `legend`. Placeholders are never labels.
 - Use accurate `type`, `inputmode` and `autocomplete` values so mobile keyboards and password managers work. Do not block paste in password or one-time-code fields. Allow password managers.
 - Do not use cognitive tests for login (puzzle solving, memory, transcription) without another option; WCAG 3.3.8 requires an accessible authentication method that does not rely on cognitive function tests. Email plus password, passkeys, email links and OTP with paste allowed are good. If a code is sent, allow pasted codes and show it clearly.
-- Announce errors with `role="alert"` or by moving focus to the error summary/first invalid field. Tie messages with `aria-describedby`. Do not remove the user's input on failure.
-- Keep submit enabled until request starts; after submit mark it busy, prevent double submit and keep feedback visible.
+- Validation, error messages and focus after a failed submit follow [interaction](interaction.md#validation-and-error-messages). Tie each message to its field with `aria-describedby`.
 - Checkboxes and radios share their label target. Toggle switches need `role="switch"` or a checkbox, an explicit label and visible on/off state that is not colour-only.
-- File uploads use a button input as well as drag-and-drop; announce accepted types, size, progress and errors; allow retry.
+- File uploads use a button input as well as drag and drop; announce accepted types, size, progress and errors.
 
 ## Screen readers and names
 

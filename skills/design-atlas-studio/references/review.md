@@ -233,31 +233,7 @@ A build task also ends with this report. If nothing is wrong, say so and stop.
 
 ## Fast code patterns to search
 
-`scripts/check-ui.mjs` checks most of these and lists its rules with `--help`; [tells](tells.md) maps each tell to its rule id. Use the project's search tooling for the rest. This list is a starting point, not a substitute for reading the code and rendering it.
-
-| Pattern | Why it matters |
-|---|---|
-| `outline:\s*(none|0)` or `outline-none` without a nearby `focus-visible` alternative | Removes keyboard focus |
-| `<div[^>]*(onClick|onclick)` or `<span[^>]*(onClick|onclick)` | Non-semantic control |
-| `transition:\s*all` or `transition-all` | Unintended animations and layout work |
-| `scale(0)` or `scale(0.0` in entrance | Elements appearing from nothing |
-| `ease-in\b` on UI transitions | Slow start feels sluggish |
-| `\b100vh\b` on mobile full-height sections | Browser chrome overlap; use `svh` for sections, `dvh` for app shells |
-| `href="#"`, empty `onClick`, `TODO` handlers | Dead controls |
-| `user-scalable=no` or `maximum-scale=1` | Blocks zoom |
-| `placeholder=` without a label nearby | Placeholder-only fields |
-| `disabled={` or `disabled=` on submit tied to validation | Hides error reasons |
-| `aria-live="assertive"` on success messages | Interrupts screen reader for routine updates |
-| `<img` without `alt` or explicit dimensions | Missing alternatives and layout shift |
-| `!important` on layout or colour as a pattern | Overrides token system |
-| Hex, rgb, hsl or oklch literals in components | Bypasses role tokens |
-| U+2014 (em dash) in UI copy or docs | Replace with comma, colon, parentheses or two sentences |
-| `console\.(log|warn|debug)` or `debugger` in diff | Leftover debugging |
-| `font-weight:\s*(100|200|300)` on small text | Light text below 18px is hard to read |
-| `background-clip:\s*text` or `text-fill-color` with gradient | Gradient headings look generated |
-| `backdrop-blur` or `backdrop-filter` on static cards | Decorative glass; verify necessity and fallback |
-| `transition.*scale` or `hover:scale-` on many elements | Hover entertainment on everything |
-| `animation:.*infinite` on decorative dots or glows | Fake live status |
+Run `scripts/check-ui.mjs --help` for the rules the script checks, and use [tells](tells.md) as the single list of tells and their rule ids. Read and render the code as well; a search is a starting point.
 
 ## When you cannot render
 

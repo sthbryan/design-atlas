@@ -19,7 +19,6 @@ This file covers how controls behave: states, forms, overlays, keyboard, touch a
 - [Touch and pointer](#touch-and-pointer)
 - [Libraries and platform features](#libraries-and-platform-features)
 - [URL and persistence](#url-and-persistence)
-- [Validation timing](#validation-timing)
 - [Checklist](#checklist)
 
 ## Interactive states
@@ -53,7 +52,7 @@ States are designed, not left to browser defaults. Theme selection highlight, ca
 - Never remove an outline without a replacement. `outline: none` with no `:focus-visible` style is a blocking issue. Do not animate focus in.
 - Do not put buttons inside links or links inside buttons. If a card is clickable, keep a single destination link; separate buttons sit beside the title link, not nested.
 - Destructive buttons use danger styling, a clear verb and either a confirmation or undo window. Do not make delete the default focused button in a destructive dialog.
-- Loading buttons keep their width, show pending status and block double submission. Skip buttons do not show a confirm dialog if the action can be undone.
+- Loading buttons keep their width, show pending status and block double submission. Do not ask for confirmation when the action can be undone.
 - Hover-only controls (row actions revealed on hover) must also be keyboard reachable and visible on focus; on touch, reveal them by default or behind an explicit menu.
 
 ## Fields and forms
@@ -68,19 +67,24 @@ States are designed, not left to browser defaults. Theme selection highlight, ca
 - Checkboxes and radios share one target with their label; the whole label row is clickable. Radios for two to four mutually exclusive options are easier than selects; segmented controls work for two or three short options with a non-colour selected state.
 - Toggles are immediate settings, not form submissions. They apply instantly, show current state by position and label, and avoid "Enable notifications" labels that become ambiguous. If the change requires a Save button, use a checkbox.
 - Keep a visible, sensible order. One column for most forms; two columns only for short paired fields such as city, state and zip. Do not use multi-column forms on mobile.
-- Submit stays enabled until submission has started. If validation fails, focus the first invalid field, show all errors inline and keep every valid value.
+- Submit stays enabled until submission has started. If validation fails, follow the focus rule in [validation](#validation-and-error-messages), show all errors inline and keep every valid value.
 - Do not reset or clear a form after an error. Do not lose input on back navigation without warning; add a before-leave warning for meaningful unsaved changes.
 - Long forms: break into logical steps with progress, save drafts if long or high-effort, allow back navigation without losing entries.
 - Grouped buttons (Save and Cancel) align in reading order; on mobile the primary action often spans the available width at the bottom, within thumb reach. Do not put a lone Cancel in the top corner.
 
 ## Validation and error messages
 
-- Validate on blur after the user touches the field, or on submit. Do not flag incomplete fields while the user is still typing them for the first time (unless checking availability or password strength with live, friendly feedback).
+This is the one full set of validation rules for the skill; other references point here.
+
+- Timing: in long forms, validate a field when the person leaves it after touching it. In short forms and one-question pages, validate when they press continue or submit. Do not flag a field while it is being typed for the first time, except live, friendly checks such as availability or password strength.
+- Clear an error as soon as the value becomes valid, and keep it visible until then.
+- Add `novalidate` and use your own messages, so browser bubbles do not compete with the design's errors.
+- Accept the formats people type. Ignore spaces, hyphens, brackets and full stops in phone numbers, card numbers and codes. Reject only values that cannot be right, such as month 13.
 - Error text says what is wrong and what to do: "Enter a date after today" beats "Invalid date". Place it below the field, pair with an icon and border, and link it with `aria-invalid` and `aria-describedby`.
-- On submit, show an error summary if the form is long or has many errors, with links to fields. Move focus to the first error or the summary.
-- Keep errors visible until fixed, and clear them as soon as the value becomes valid.
-- Never rely on colour alone; error borders need an icon or message. Never show an error in a toast only for a form field.
+- Focus after a failed submit, one rule: when the form has more than one error or does not fit on one screen, show an error summary at the top that links to each invalid field, move focus to the summary and prefix the page title with "Error: ". When a short form has a single error, move focus straight to that field. Either way, every error also shows inline.
+- Never rely on colour alone; error borders need an icon or message. Never show a field error only in a toast.
 - Server errors also say what failed and whether retry is safe. Distinguish field errors from form-wide errors.
+- Never clear the form on error; preserve every valid value and allow retry.
 - Placeholder-as-label, disabled submit with no explanation and clearing input on failure are blocking UX defects.
 
 ## Selects, comboboxes and pickers
@@ -89,14 +93,14 @@ States are designed, not left to browser defaults. Theme selection highlight, ca
 - For long or searchable lists, use a combobox with keyboard support: Arrow keys move through options, Enter selects, Escape closes, typing filters, Home and End move to ends, and selected state is announced. Use the project's accessible primitive rather than writing from scratch.
 - Do not hide required options in a dropdown when a short radio group or segmented control would show them directly.
 - Date pickers should allow typed entry, show the expected format beside the field, and support keyboard navigation. Avoid date pickers for birth dates and distant dates where typed input is faster.
-- File upload: a visible drop zone plus a button, accepted types and size limits before upload, per-file progress, cancel and retry, and clear errors. Do not rely on drag and drop alone.
+- File upload: a visible drop zone plus a picker button, accepted types and size limits before upload, per-file progress, a preview, cancel and retry, and each rejected file shown with its reason. Do not rely on drag and drop alone.
 - Multi-step controls and sliders need keyboard support and a visible current value. Sliders suit approximate values; exact values need a number input beside them.
 
 ## Dialogs, drawers and sheets
 
 - Use a dialog only when the task interrupts, needs focused attention or protects unsaved data. Inline editing, expanding rows and dedicated routes beat modals for simple tasks.
 - Structure a dialog: clear title tied to the dialog, short body, actions aligned at the bottom in reading order, cancel or close available. Destructive confirmation names the object and the consequence.
-- Focus moves into the dialog on open (to the first field or least destructive action), is trapped inside while open, and returns to the trigger on close. The trigger stays not reachable by keyboard while the overlay is open.
+- Focus moves into the dialog on open (to the first field or least destructive action), is trapped inside while open, and returns to the trigger on close. The page behind is inert while the dialog is open.
 - Escape closes non-destructive dialogs; backdrop click may close simple dialogs but not ones with entered data or destructive choices. Closing with unsaved changes asks before discarding.
 - Use native `<dialog>` where it fits, or the project's accessible headless component. Do not build a focus trap from scratch if a tested primitive exists.
 - Prevent background scroll with care: do not jump the page on open on iOS; use `overscroll-behavior: contain` and preserve scroll position. The backdrop dims the page enough to show focus without hiding context completely; verify contrast of dialog content.
@@ -115,8 +119,8 @@ States are designed, not left to browser defaults. Theme selection highlight, ca
 ## Tooltips
 
 - Tooltips describe an icon or truncated value briefly. Essential information, error messages and actions do not live only in a tooltip.
-- Show on hover after 300 to 500ms and immediately on keyboard focus (or after the same delay if consistent); hide on pointer leave, blur and Escape. Tooltip content never contains links, buttons or inputs.
-- Tooltips stay visible while the pointer is over them, are linked with `aria-describedby`, and do not replace accessible names. Icon-only buttons have a name and may also have a tooltip.
+- Show on hover after the delay in [motion](motion.md#popovers-tooltips-and-overlays) and immediately on keyboard focus (or after the same delay if consistent); hide on pointer leave, blur and Escape. Tooltip content never contains links, buttons or inputs.
+- Tooltips stay visible while the pointer is over them, are linked with `aria-describedby`, and do not replace accessible names. Icon-only buttons have a name and may also have a tooltip. Do not attach a tooltip to a natively disabled control; use text beside it or `aria-disabled` so it stays focusable.
 - On touch, tooltips are unavailable unless triggered by a long press or tap with an alternate path; do not hide important context there. Native `title` attributes are not a substitute for custom accessible tooltips, though they can help as a fallback for truncated text alongside visible affordance.
 
 ## Toasts and notifications
@@ -124,7 +128,7 @@ States are designed, not left to browser defaults. Theme selection highlight, ca
 - Use a toast for short-lived confirmation of something already done or a background event, not for errors that need action or for results already visible on screen.
 - Toast container is `role="status"` or polite live region for success and info; urgent errors that need immediate attention use `role="alert"` sparingly. Render the live region in the DOM before inserting content.
 - Auto-dismiss informational toasts after roughly 4 to 5 seconds; pause the timer on hover and focus; allow manual dismissal. Toasts with an Undo action need enough time to be reachable by keyboard and touch, typically 5 to 10 seconds or no auto-dismiss.
-- Position away from primary controls and mobile keyboards. Do not stack a tower of toasts; group or limit to 2 or 3 visible.
+- Position away from primary controls and mobile keyboards. Do not stack a tower of toasts; group duplicates and limit to 2 or 3 visible.
 - In-app notifications, banners and badges follow similar rules: name the event, allow dismissal where appropriate, do not nag, and never make a badge the only signal of something important.
 
 ## Tabs, accordions and disclosure
@@ -182,20 +186,12 @@ Check what the platform now does natively before writing a widget: `<dialog>` wi
 - Preferences such as theme or density persist per user in local storage with a system default; server-stored settings follow the project's auth and sync rules.
 - On reload, keep the user where they were: filter state, open panel where meaningful, scroll position after back navigation (unless content changed). Never lose work silently.
 
-## Validation timing
-
-- Long forms: validate a field when the person leaves it, and clear its error as soon as the value becomes valid.
-- Short forms and one-question pages: validate when they press continue. Add `novalidate` and use your own messages, so browser bubbles do not compete with the design's errors.
-- Accept the formats people type. Ignore spaces, hyphens, brackets and full stops in phone numbers, card numbers and codes. Reject only values that cannot be right, such as month 13.
-- On a failed submit, move focus to an error summary that links to each field, and prefix the page title with "Error: " so screen readers announce it first.
-- File uploads need drop zone, picker, rejected file with the reason, progress, preview and retry.
-
 ## Checklist
 
 - Every control has hover (pointer only), focus-visible, active, disabled and loading states as applicable.
 - Buttons are real buttons; links are real links; icon-only controls have names.
 - Labels visible and associated; placeholders are examples only; inputs 16px on iOS.
-- Validation on blur or submit, inline errors explain recovery, focus moves to first error.
+- Validation timing fits the form length, inline errors explain recovery, focus goes to the summary or the single invalid field.
 - Submit enabled until request starts; loading prevents double submit; no form clearing on error.
 - Dialogs trap and return focus, close on Escape, don't nest; destructive dialogs name consequence.
 - Menus, tabs and comboboxes use tested keyboard patterns.

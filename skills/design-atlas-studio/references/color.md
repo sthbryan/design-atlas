@@ -107,9 +107,8 @@ WCAG 2.2 AA is the floor:
 
 ## Surfaces, elevation and gradients
 
-- Shadows are for elevation, not decoration. Use a small set of levels (for example 1 for raised card, 2 for popover, 3 for modal) with an offset, soft blur and shadow colour tinted toward the ground hue rather than pure black.
+- Shadows are for elevation, not decoration. Levels, tinting and the one-cue rule live in [layout](layout.md#shape-borders-and-elevation).
 - Zero-offset coloured halos and glows are decoration. Remove them unless they mark live state or focus.
-- Declare elevation once: a border or a shadow, not a 1px border under a wide soft shadow by default. Dense product surfaces can use a hairline with no shadow; floating layers can use shadow without a heavy border.
 - Glass and blur only where content genuinely passes beneath, such as a sticky header, overlay or translucent material in a brand world. Static cards become glass only when the direction explicitly calls for it, with opaque fallback and checked contrast.
 - Gradients can carry depth, material, data or large background mood at section scale. Keep them in one hue family with controlled chroma; avoid purple-to-pink and blue-to-cyan as the default, gradient text, gradient orbs and gradient borders on every card.
 - Textured backgrounds (grain, noise, patterns) belong to a subject world that explains them. A grain overlay on a gradient is a trend, not a reason.
@@ -138,7 +137,7 @@ WCAG 2.2 AA is the floor:
 - One accent with assigned jobs; hover and pressed states still pass contrast.
 - Status colours paired with icon and label, tested without colour.
 - Data palette distinct in lightness, consistent across charts, with a non-visual alternative.
-- Shadows soft, offset, tinted and limited to elevation levels; no glows or gradient text.
+- Shadows soft, offset, tinted and limited to elevation levels; no glows or gradient text unless the brief or DESIGN.md asks for it.
 - Glass only where content scrolls beneath; fallback opaque; contrast verified.
 - Theme switching, `color-scheme`, `theme-color` and native controls checked.
 - No colour-only state, no pure-grey text on colour, no opacity text hacks.
