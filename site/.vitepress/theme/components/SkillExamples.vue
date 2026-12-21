@@ -131,14 +131,15 @@ const tells = [
           <p>Your shop already has a system that works: the paper tag on every bike, with the time you promised. The screen should be that rail of tags, so a missed pickup looks like a tag hanging past “now”.</p>
           <p>Two people read it for different reasons. The front desk wants the customer about to be let down; the mechanic wants the next job. Two sketches:</p>
           <div class="versions">
-            <div class="screen" role="img" aria-label="Version A: today's jobs sorted by pickup time. Ana Ruiz's 14:00 brake bleed is late by 25 minutes, with a Call Ana button">
-              <p class="screen-title">A · By pickup time <span>front desk first</span></p>
+            <div class="screen" role="img" aria-label="Sketch A: grey tags hung on a rail in pickup order, with a now line; the 14:00 tag hangs past it, marked late, with a call button">
+              <p class="screen-title">A · Tag rail <span>front desk first</span></p>
               <p class="screen-sub">Today · 1 pickup at risk</p>
-              <p v-for="r in versionA" :key="r.time" :class="['row', { 'row--risk': r.risk }]">
-                <span class="time">{{ r.time }}</span>
-                <span class="job"><strong>{{ r.job }}</strong><small>{{ r.who }}</small></span>
-                <span class="end"><span class="status">{{ r.status }}</span><span v-if="r.action" class="mini-button">{{ r.action }}</span></span>
-              </p>
+              <ol class="sketch-rail">
+                <li v-for="(r, n) in versionA" :key="r.time" :class="{ 'is-risk': r.risk }">
+                  <span v-if="n === 1" class="sketch-now" aria-hidden="true" />
+                  <b>{{ r.time }}</b><span>{{ r.job }}</span><small>{{ r.status }}</small><i v-if="r.action">{{ r.action }}</i>
+                </li>
+              </ol>
             </div>
             <div class="screen" role="img" aria-label="Version B: Sam's next job, a wheel true for Leo Park due 14:30, shown large with a Start button; Ana Ruiz's brake bleed sits last, waiting for a cable">
               <p class="screen-title">B · By what's ready <span>mechanic first</span></p>
@@ -150,7 +151,7 @@ const tells = [
               </p>
             </div>
           </div>
-          <p><strong>A</strong> makes the 14:00 brake job impossible to miss. <strong>B</strong> gets mechanics working sooner, but that brake job sinks to the bottom. You said the problem is missed pickups, so I'd go with <strong>A</strong>. Which one?</p>
+          <p><strong>A</strong> hangs the 14:00 brake job past “now”, where nobody can miss it. <strong>B</strong> gets mechanics working sooner, but that brake job sinks to the bottom. You said the problem is missed pickups, so I'd go with <strong>A</strong>. Which one?</p>
         </li>
         <li class="msg msg--you msg--short"><p class="who">You</p><p>A.</p></li>
         <li class="msg msg--skill">
@@ -174,16 +175,16 @@ const tells = [
               <span class="shop-alert">1 pickup will be missed</span>
             </div>
             <ol class="rail">
-              <li v-for="(a, n) in after" :key="a.time" :class="['peg', `tag--${a.state}`]">
+              <li v-for="(a, n) in after" :key="a.time" :class="['peg', `ticket--${a.state}`]">
                 <span v-if="n === 1" class="now-line" aria-hidden="true"><span>14:25</span></span>
-                <span class="tag">
-                <span class="tag-hole" aria-hidden="true" />
-                <span class="tag-time">{{ a.time }}</span>
-                <strong class="tag-name">{{ a.customer }}</strong>
-                <span class="tag-job">{{ a.job }} · {{ a.bike }}</span>
-                <span class="tag-stamp">{{ a.stamp }}</span>
-                <span class="tag-note">{{ a.note }}</span>
-                <span v-if="a.action" class="tag-btn">{{ a.action }}</span>
+                <span class="ticket">
+                <span class="ticket-hole" aria-hidden="true" />
+                <span class="ticket-time">{{ a.time }}</span>
+                <strong class="ticket-name">{{ a.customer }}</strong>
+                <span class="ticket-job">{{ a.job }} · {{ a.bike }}</span>
+                <span class="ticket-stamp">{{ a.stamp }}</span>
+                <span class="ticket-note">{{ a.note }}</span>
+                <span v-if="a.action" class="ticket-btn">{{ a.action }}</span>
                 </span>
               </li>
             </ol>
@@ -195,7 +196,7 @@ const tells = [
             <li><code>slop.mjs --local</code>: 9 out of 100</li>
           </ul>
           <ul class="checks"><li v-for="c in studioChecks" :key="c">{{ c }}</li></ul>
-          <p class="finding"><span class="severity">Fixed</span> At 320px the “At risk” label wrapped under the job name. It now has its own column, so the row keeps one line.</p>
+          <p class="finding"><span class="severity">Fixed</span> At 320px four tags in a row were too narrow to read. On phones they now hang two by two, with the late tag first.</p>
         </li>
       </ol>
 
@@ -450,6 +451,7 @@ const tells = [
 
 .versions {
   display: grid;
+  align-items: start;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
   gap: 0.75rem;
   margin: 0.875rem 0;
@@ -709,7 +711,6 @@ const tells = [
   font-weight: 400;
 }
 .window {
-  max-width: 46rem;
   overflow: hidden;
   border: 1px solid var(--color-border);
   border-radius: 0.875rem;
@@ -964,7 +965,7 @@ const tells = [
   background: #cfc6b2;
 }
 
-.tag {
+.ticket {
   position: relative;
   display: grid;
   align-content: start;
@@ -977,7 +978,7 @@ const tells = [
   clip-path: polygon(14% 0, 86% 0, 100% 10%, 100% 100%, 0 100%, 0 10%);
 }
 
-.tag-hole {
+.ticket-hole {
   position: absolute;
   top: 0.4375rem;
   left: 50%;
@@ -988,7 +989,7 @@ const tells = [
   background: #2b2925;
 }
 
-.tag-time {
+.ticket-time {
   font-family: var(--vp-font-family-mono);
   font-size: 1.25rem;
   font-weight: 700;
@@ -996,19 +997,19 @@ const tells = [
   line-height: 1.1;
 }
 
-.tag-name {
+.ticket-name {
   margin-top: 0.25rem;
   font-size: 0.875rem;
 }
 
-.tag-job,
-.tag-note {
+.ticket-job,
+.ticket-note {
   color: #6a604f;
   font-size: 0.6875rem;
   line-height: 1.35;
 }
 
-.tag-stamp {
+.ticket-stamp {
   justify-self: start;
   margin: 0.5rem 0 0.125rem;
   padding: 0.0625rem 0.375rem;
@@ -1022,7 +1023,7 @@ const tells = [
   letter-spacing: 0.06em;
 }
 
-.tag-btn {
+.ticket-btn {
   justify-self: start;
   margin-top: 0.5rem;
   padding: 0.3125rem 0.625rem;
@@ -1033,21 +1034,21 @@ const tells = [
   font-weight: 600;
 }
 
-.tag--late .tag {
+.ticket--late .ticket {
   transform: rotate(-2.5deg) translateY(4px);
 }
 
-.tag--late .tag-stamp {
+.ticket--late .ticket-stamp {
   color: #b3360f;
   transform: rotate(-4deg);
 }
 
-.tag--late .tag-time,
-.tag--late .tag-note {
+.ticket--late .ticket-time,
+.ticket--late .ticket-note {
   color: #b3360f;
 }
 
-.tag--ready .tag-stamp {
+.ticket--ready .ticket-stamp {
   color: #2f6b3a;
 }
 
@@ -1092,5 +1093,78 @@ const tells = [
     margin-left: 0;
     flex-basis: 100%;
   }
+}
+
+.sketch-rail {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.375rem;
+  margin: 0;
+  padding: 1.25rem 0.625rem 0.75rem;
+  list-style: none;
+}
+
+.sketch-rail::before {
+  content: '';
+  position: absolute;
+  top: 0.625rem;
+  right: 0.375rem;
+  left: 0.375rem;
+  height: 2px;
+  background: var(--color-border-control);
+}
+
+.sketch-rail li {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 0.125rem;
+  min-height: 7rem;
+  margin: 0 !important;
+  padding: 0.5rem 0.375rem;
+  border: 1px dashed var(--color-border-control);
+  border-radius: 0.25rem;
+  font-size: 0.6875rem;
+  line-height: 1.3;
+}
+
+.sketch-rail b {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.8125rem;
+}
+
+.sketch-rail small {
+  color: var(--color-text-muted);
+}
+
+.sketch-rail i {
+  justify-self: start;
+  margin-top: 0.25rem;
+  padding: 0 0.25rem;
+  border: 1px solid var(--color-text);
+  border-radius: 0.1875rem;
+  font-style: normal;
+  font-size: 0.625rem;
+}
+
+.sketch-rail .is-risk {
+  border-style: solid;
+  border-color: var(--color-warning);
+  transform: rotate(-2deg);
+}
+
+.sketch-rail .is-risk b,
+.sketch-rail .is-risk small {
+  color: var(--color-warning);
+}
+
+.sketch-now {
+  position: absolute;
+  top: -0.875rem;
+  bottom: -0.5rem;
+  left: -0.25rem;
+  width: 1px;
+  background: var(--color-warning);
 }
 </style>
