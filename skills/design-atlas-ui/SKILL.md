@@ -4,7 +4,7 @@ description: Writes, applies and validates the strict fifteen-section Atlas DESI
 license: GPL-3.0-only
 compatibility: Node.js 20 or newer for the validator; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:
-  version: "4.3.0"
+  version: "4.4.0"
 ---
 
 # Design Atlas UI
