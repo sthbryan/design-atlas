@@ -4,7 +4,7 @@ description: Builds or reviews UI from an Atlas brief, applies the project's Atl
 license: MIT
 compatibility: Node.js 20 or newer for the validator; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:
-  version: "3.6.0"
+  version: "3.7.0"
 ---
 
 # Design Atlas UI
