@@ -4,7 +4,7 @@ description: Digital museum of Frutiger Aero and 2000s styles, with wallpapers, 
 url: https://frutigeraeroarchive.org
 type: gallery
 formats: wallpapers · icons · resources · music and videos · history · forum
-topics: [inspiration, assets]
+topics: [inspiration, typography-and-styles, assets]
 verdict: useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-21
 status: active
 related: [internet-aesthetics, geocities-gallery, one-terabyte-of-kilobyte-age, gifcities]
 ---
-[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [assets](../topics/assets.md)
+[← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [assets](../topics/assets.md)
 
 # Frutiger Aero Archive
 

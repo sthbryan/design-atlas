@@ -11,11 +11,11 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 
 ## Start here
 
-- [Refero Styles](../sites/refero-styles.md) — real brand styles extracted into `DESIGN.md` files with searchable mood tags.
-- [DESIGN.md](../sites/designmd.md) — a community library of complete design systems as single markdown files.
-- [getdesign.md](../sites/getdesign-md.md) — about 73 free MIT brand style files with unusually specific Do's and Don'ts and light/dark previews.
-- [CSS Text Effects](../sites/css-text-effects.md) — 90 copy-ready CSS text effects with customizable colour tokens.
-- [Ramps](../sites/ramps.md) — a full OKLCH palette and light/dark semantic tokens from one brand colour, with enforced contrast; see the [Color](color.md) hub for more colour tools.
+- [Internet Aesthetics](../sites/internet-aesthetics.md): start with a named style and get its markers, palette, type and `DESIGN.md` rules, plus MCP and API access.
+- [CARI](../sites/cari.md): date and credit a revival look such as Y2K or Frutiger Aero from period galleries before adapting it.
+- [Design -isms](../sites/design-isms.md): break a movement such as Bauhaus or Memphis into effects, colour, type, layout and motion for UI.
+- [Aesthetics Wiki](../sites/aesthetics-wiki.md): decode obscure or community style names and find adjacent aesthetics by era or subculture.
+- [Refero Styles](../sites/refero-styles.md): pull real brand styles as `DESIGN.md` files searchable by mood, with an MCP connection.
 
 ## All sources
 
@@ -147,6 +147,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Framio](../sites/framio.md) — Full-page desktop and mobile captures of curated websites, with extracted palettes and filters for industry, style, colour and typeface.
 - [From Form](../sites/from-form.md) — A studio site with neo-brutalist styling, bold composition and an editorial feel.
 - [Frontend Design](../sites/anthropic-frontend-design.md) — Anthropic's Apache-2.0 agent skill that pushes generated UI toward a deliberate visual identity instead of defaults.
+- [Frutiger Aero Archive](../sites/frutiger-aero-archive.md) — Digital museum of Frutiger Aero and 2000s styles, with wallpapers, icons, resources, music, videos, history pages and a forum.
 - [Fusion Pixel Font](../sites/fusion-pixel-font.md) — Open pixel family in 8, 10 and 12px with pan-Latin and CJK coverage, built from six sources and shipped in eleven file formats.
 - [Gallereee](../sites/gallereee.md) — A portfolio gallery filterable by visual style, with individual records that link to the published sites.
 - [Galmuri](../sites/galmuri.md) — Pixel font family in six cuts covering all 11,172 Hangul syllables, installed via npm or one CSS link and licensed under the OFL.
@@ -216,6 +217,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Nacelle](../sites/nacelle.md) — Japanese type specimen pairing a quiet split layout and oversized word sample with named styles and an OFL licence.
 - [Naughty Dog](../sites/naughty-dog.md) — A game studio site with polished key art up front, news cards and press coverage.
 - [Nendo](../sites/nendo.md) — A Tokyo studio site that is nearly all white, with a lowercase wordmark and one clean product image above a concise label.
+- [Neocities](../sites/neocities.md) — Web hosting community of independent personal sites, with a tag browser where retro, 90s, Y2K and personal styles are easy to find.
 - [Neverhack](../sites/neverhack.md) — A cybersecurity group with a restrained cyber aesthetic, grey and black with one pulsing neon accent.
 - [Nike Why Do It?](../sites/nike-why-do-it.md) — A 2025 Nike campaign page documents its film, athlete photography and cinematic newsroom presentation as a dated brand example.
 - [Nikhil Rajpurohit](../sites/nikhil-rajpurohit.md) — A quiet editorial portfolio with a narrow text column, understated theme switch, compact project links and expandable experience.
@@ -224,6 +226,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [OGANNA®](../sites/oganna.md) — Taipei design studio portfolio spanning identity, illustration, web and motion work, with category-tagged projects and multilingual navigation.
 - [OKLCH](../sites/oklch.md) — Evil Martians' OKLCH picker and converter with P3/Rec. 2020 gamut views and sRGB fallbacks.
 - [Oldschool PC Font Pack](../sites/oldschool-pc-fonts.md) — The classic PC bitmap and text-mode typefaces, packaged as modern font files with a font index, readme and showcase.
+- [One Terabyte of Kilobyte Age Photo Op](../sites/one-terabyte-of-kilobyte-age.md) — Tumblr archive of screenshots generated from rescued GeoCities home pages, with original URLs, archive dates and RSS feed.
 - [Open Foundry](../sites/open-foundry.md) — A long-running curated catalogue of open source typefaces, with a specimen per face and the licence stated on the font page.
 - [Open Props](../sites/open-props.md) — Sub-atomic CSS custom properties for colour, type, spacing, shadows and easing, importable from a CDN as plain CSS.
 - [OpenDesign](../sites/open-design.md) — Apache-2.0 local design engine for coding agents, with 151 forkable DESIGN.md packages, a large skill catalogue and MCP.
@@ -285,6 +288,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Thaipography Archive](../sites/thaipography-archive.md) — Public visual archive of Thai letterforms with categories, timeline, contributor pages and a Thai script extension reference.
 - [The Anatomy of Type](../sites/type-anatomy.md) — Online companion to Stephen Coles's book, with excerpts, type tests and short phrases that reveal the distinguishing features of a typeface.
 - [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
+- [The Geocities Gallery](../sites/geocities-gallery.md) — Restored visual gallery of archived GeoCities sites sorted by neighborhood, with embedded sound flags and original page structure.
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
 - [The Neon Museum](../sites/neon-museum.md) — Las Vegas museum preserving iconic neon signs, with a collection, exhibitions and visits centred on sign design and typography.
 - [The Outline](../sites/the-outline.md) — A magazine site with a brutalist menu, bold typography and a raw, editorial feel.

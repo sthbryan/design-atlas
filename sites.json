@@ -12151,6 +12151,7 @@
       "formats": "wallpapers · icons · resources · music and videos · history · forum",
       "topics": [
         "inspiration",
+        "typography-and-styles",
         "assets"
       ],
       "verdict": "useful",
@@ -12472,7 +12473,8 @@
       "type": "gallery",
       "formats": "restored site archive · neighborhoods · embedded audio flags · changelog",
       "topics": [
-        "inspiration"
+        "inspiration",
+        "typography-and-styles"
       ],
       "verdict": "niche",
       "agent": [],
@@ -21352,7 +21354,8 @@
       "type": "gallery",
       "formats": "web hosting community · tag browser · activity feed · site profiles",
       "topics": [
-        "inspiration"
+        "inspiration",
+        "typography-and-styles"
       ],
       "verdict": "niche",
       "agent": [],
@@ -22542,7 +22545,8 @@
       "type": "gallery",
       "formats": "GeoCities screenshots · original URL and archive date · tags · RSS feed",
       "topics": [
-        "inspiration"
+        "inspiration",
+        "typography-and-styles"
       ],
       "verdict": "niche",
       "agent": [],

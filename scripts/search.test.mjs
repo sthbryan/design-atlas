@@ -101,6 +101,30 @@ test('other named styles also prioritize style-focused galleries', () => {
   assert.ok(out.sites.slice(0, 3).some((site) => site.type === 'gallery' && site.topics.includes('typography-and-styles')));
 });
 
+test('uncommon style searches keep style galleries and references near the top', () => {
+  const cases = [
+    ['acid graphics', 'rave'],
+    ['frutiger aero', 'skeuomorphic'],
+    ['bauhaus', 'modernist'],
+    ['y2k', 'retro'],
+    ['brutalismo', 'neobrutalism'],
+    ['vaporwave', 'glitch'],
+    ['swiss punk', 'zine'],
+    ['neobrutalism', 'brutalist'],
+    ['geocities', 'retro'],
+    ['glassmorphism', 'glass'],
+  ];
+  for (const [query, term] of cases) {
+    const { code, out } = run('--search', query);
+    assert.equal(code, 0, query);
+    assert.ok(out.search.expanded.includes(term), `${query}: expected ${term} in expanded: ${out.search.expanded.join(', ')}`);
+    assert.deepEqual(out.search.corrected, [], query);
+    const top5 = out.sites.slice(0, 5);
+    const styleRefs = top5.filter((s) => ['gallery', 'directory'].includes(s.type) && (s.topics ?? []).includes('typography-and-styles'));
+    assert.ok(styleRefs.length >= 2, `${query}: expected at least 2 style galleries or directories in top 5, got ${top5.map((s) => s.slug).join(', ')}`);
+  }
+});
+
 test('the default limit still applies', () => {
   const { out, stderr } = run('--search', 'components');
   assert.equal(out.shown, 12);
