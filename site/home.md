@@ -29,7 +29,7 @@ sidebar: false
   <a href="/skills#install">Setup guide →</a>
 </div>
 
-Four sets of instructions for Claude Code, Codex, Cursor and similar agents.
+Five skills for Claude Code, Codex, Cursor and similar agents.
 
 <AtlasSkillIndex />
 
