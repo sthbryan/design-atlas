@@ -21,6 +21,7 @@ Email is web design with a smaller feature set and worse clients. This hub cover
 - [Email Love](../sites/email-love.md) — Gallery of real brand emails with mobile and dark-mode views, journeys, and an MCP server and API for agents.
 - [Litmus](../sites/litmus.md) — +
 - [Mailviews](../sites/mailviews.md) — Paid library of email components and campaign kits in HTML, Maizzle, React Email and Tailwind, with an MCP server.
+- [Maizzle](../sites/maizzle.md) — Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.
 - [MJML](../sites/mjml.md) — +
 - [React Email](../sites/react-email.md) — Open-source React components for email, with a component catalogue, rendering to HTML and provider integrations.
 - [Really Good Emails](../sites/reallygood-emails.md) — Gallery of real brand email campaigns, browsable by category, with collections and an MCP server for agents.

@@ -50,7 +50,9 @@ Interfaces for AI products: chat and agent components, patterns for oversight an
 - [Cotool](../sites/cotool.md) — Security AI landing page with a saturated blue field, dotted terrain artwork and a highlighted phrase inside its hero headline.
 - [Croqui](../sites/croqui.md) — Design canvas for coding agents where every frame is a real React file, reviewed and approved in place.
 - [Cursor](../sites/cursor.md) — AI code editor landing page that turns an interactive product demo into the hero, making the coding workflow the visual story.
+- [DesignAgent](../sites/designagent.md) — Figma plugin and Claude Code bridge that lets Claude read, build and restyle real frames, components and variables on your canvas.
 - [Factory](../sites/factory.md) — Enterprise AI coding agent site with a stark white brutalist hero, monospace subline and terminal download command.
+- [Flowstep](../sites/flowstep.md) — Agent-ready design canvas that imports live components from code, lets agents propose real screens and ships kept changes as a PR.
 - [Fluid Functionalism](../sites/fluid-functionalism.md) — Spring-driven shadcn registry (Radix or Base UI) with proximity hover, AI chat parts and copy prompts.
 - [Fuser](../sites/fuser.md) — A polished recipe page explains an image workflow with a connected input, recipe and output diagram.
 - [GAIA UI](../sites/gaia-ui.md) — MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
@@ -75,6 +77,7 @@ Interfaces for AI products: chat and agent components, patterns for oversight an
 - [Lovable](../sites/lovable.md) — AI app builder landing page with the prompt box as the central call to action, so visitors try the core interaction immediately.
 - [Luma (AI)](../sites/luma-ai.md) — Creative AI product site with a dark, editorial hero, production-focused workflow examples and pricing for multimodal creative agents.
 - [MagicPath](../sites/magicpath.md) — Design interactive interfaces on a shared canvas, then browse live prototypes and bring selected designs into code with supported agents.
+- [Maze](../sites/maze.md) — User and market research platform for testing prototypes, live sites and mobile apps, with AI analysis and an MCP server.
 - [mcpcn](../sites/mcpcn.md) — Young MIT registry of 30 MCP App widget blocks (commerce, events, forms) with an optional ChatGPT Apps SDK theme.
 - [microcharts](../sites/microcharts.md) — MIT React charts sized for sentences, tables and KPI cards, with a catalog and seven live example apps.
 - [Modulify](../sites/modulify.md) — Prompt-to-website builder that ships a Postgres database, CMS, forms, analytics and hosting together, with an llms.txt that maps the whole product.

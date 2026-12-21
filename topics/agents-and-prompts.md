@@ -62,6 +62,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Design Lounge](../sites/designlounge.md) — Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
 - [design.dev](../sites/design-dev.md) — Free generators for DESIGN.md, AGENTS.md, CLAUDE.md and more, plus component prompts and style packs; strict terms.
 - [DESIGN.md](../sites/designmd.md) — Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
+- [DesignAgent](../sites/designagent.md) — Figma plugin and Claude Code bridge that lets Claude read, build and restyle real frames, components and variables on your canvas.
 - [DesignBookmark Motion](../sites/design-bookmark-motion.md) — Library of animated UI components with free live previews, code and prompts for Claude and Codex, plus a paid Pro tier.
 - [DesignMD (designmd.co)](../sites/designmd-co.md) — Catalog of brand DESIGN.md files with an MCP server, so agents can search real design systems and pull blocks and motion per brand.
 - [DesignMD (designmd.me)](../sites/designmd-me.md) — Credit-based URL-to-DESIGN.md generator with CLI, agent skill, Figma import and a free Discover gallery.
@@ -79,6 +80,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Evil Charts](../sites/evil-charts.md) — Animated shadcn chart components on Recharts or ECharts, with llms.txt, a skill and an MCP server.
 - [Figma](../sites/figma.md) — The default design canvas, with Dev Mode, Code Connect and a remote MCP server that reads designs and writes back to the canvas.
 - [Flowbite](../sites/flowbite.md) — Large MIT Tailwind library with data-attribute JS, React/Svelte/Vue ports, Figma kit, open-source MCP and paid Pro blocks.
+- [Flowstep](../sites/flowstep.md) — Agent-ready design canvas that imports live components from code, lets agents propose real screens and ships kept changes as a PR.
 - [Fluenticons](../sites/fluenticons.md) — Free MCP server, HTTP API and CLI for Microsoft Fluent UI icons; no API key, with llms.txt.
 - [FlyonUI](../sites/flyonui.md) — Semantic Tailwind classes plus bundled Preline JS plugins; MIT with Preline Fair Use terms inherited, paid Pro blocks and MCP builder.
 - [Fragiola](../sites/fragiola.md) — Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
@@ -98,6 +100,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [icons0 (broken)](../sites/icons0.md) — Hybrid search over roughly 200k Iconify icons with a licence filter, a shadcn registry and a token-gated MCP.
 - [Icons8 MCP](../sites/icons8-mcp.md) — Icons8's MCP server for AI agents: icon and illustration search with one style per project, PNG free (at review).
 - [Iconsax](../sites/iconsax.md) — Vuesax's six-style icon library with 40k+ icons, a free no-auth MCP server, a web component and a Pro sync CLI.
+- [IconScout](../sites/iconscout.md) — Marketplace of 15M+ icons, Lottie animations, illustrations and 3D assets, with AI generators, API and MCP for agent workflows.
 - [Ideogram](../sites/ideogram.md) — AI image, vector and video platform with a lavender editorial hero, plan cards, open weights, API, MCP and CLI access.
 - [Illos](../sites/illos.md) — Animated SVG illustrations that stay on-style, generated through skills for Claude Code, Cursor and Codex.
 - [Imageory](../sites/imageory.md) — Small personal gallery of 125 AI-generated backgrounds and textures, each with its full prompt ready to copy; no licence stated.
@@ -130,6 +133,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [mapcn](../sites/mapcn.md) — Map components distributed as a shadcn/ui registry, with a "copy prompt for your agent" button.
 - [marked.dev](../sites/marked.md) — Save interfaces, interactions and motion from the web into collections your coding agent can read over MCP.
 - [Mascofast](../sites/mascofast.md) — Paid AI tool that turns text or photos into mascots, exported as transparent GIF, WebM or Lottie.
+- [Maze](../sites/maze.md) — User and market research platform for testing prototypes, live sites and mobile apps, with AI analysis and an MCP server.
 - [mcpcn](../sites/mcpcn.md) — Young MIT registry of 30 MCP App widget blocks (commerce, events, forms) with an optional ChatGPT Apps SDK theme.
 - [Mintlify](../sites/mintlify.md) — Hosted documentation platform built for agents: MCP server, llms.txt, API playground and Git-based markdown.
 - [Mobbin](../sites/mobbin.md) — The biggest library of real app screens and flows, searchable by agents through its own MCP server; strict terms.

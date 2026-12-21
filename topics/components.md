@@ -93,6 +93,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Design Systems Repo](../sites/design-systems-repo.md) — An alphabetized catalog of public design systems, style guides and pattern libraries with direct links to their source sites.
 - [design.dev](../sites/design-dev.md) — Free generators for DESIGN.md, AGENTS.md, CLAUDE.md and more, plus component prompts and style packs; strict terms.
 - [design.how](../sites/design-how.md) — Free design systems for agents: four installable systems, nine skills, 75 visuals, Markdown docs and MIT source.
+- [DesignAgent](../sites/designagent.md) — Figma plugin and Claude Code bridge that lets Claude read, build and restyle real frames, components and variables on your canvas.
 - [DesignBookmark Motion](../sites/design-bookmark-motion.md) — Library of animated UI components with free live previews, code and prompts for Claude and Codex, plus a paid Pro tier.
 - [Designeer](../sites/designeer.md) — Curated directory of tools, components, galleries and assets for design engineers; a directory of directories.
 - [DesignEng](../sites/designeng-tools.md) — About 200 design-engineering links by category (component kits, icons, tools, agent skills, inspiration, people) with pricing filters and saves.
@@ -126,6 +127,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Fragiola](../sites/fragiola.md) — Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
 - [Frameblox](../sites/frameblox.md) — Paid Framer UI kit with 1,400+ sections, 130+ pages and a Framer plugin; one-time licence, no refunds, Framer only.
 - [framecn](../sites/framecn.md) — Editframe video scenes, captions, transitions and WebGL shader backdrops; Editframe itself is licensed by headcount.
+- [Funshader](../sites/funshader.md) — Nine animated WebGL shader components, four landing pages and five heroes installed as source with the shadcn CLI.
 - [GAIA UI](../sites/gaia-ui.md) — MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
 - [Gauge UI](../sites/gauge-ui.md) — Composable SVG gauge primitives for React, where arcs, zones, ticks and needles assemble from one shared context.
 - [Genially](../sites/genially.md) — Interactive content tool whose template gallery is a taxonomy lesson, organised by output type, audience and named game format.
@@ -186,6 +188,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Lume](../sites/lume.md) — HTML custom elements for 3D scenes, rendered with CSS3D, WebGL or both, from a small web graphics toolkit.
 - [Magic UI](../sites/magic-ui.md) — 150+ animated React and Tailwind components and effects that install like shadcn/ui, positioned as its companion.
 - [Mailviews](../sites/mailviews.md) — Paid library of email components and campaign kits in HTML, Maizzle, React Email and Tailwind, with an MCP server.
+- [Maizzle](../sites/maizzle.md) — Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.
 - [Mantine](../sites/mantine.md) — React component library with a cohesive, easy-to-browse docs site: abundant examples, hooks documentation and MCP access.
 - [mapcn](../sites/mapcn.md) — Map components distributed as a shadcn/ui registry, with a "copy prompt for your agent" button.
 - [Material Design 3](../sites/material-design-3.md) — Google's component and color system with role-based schemes, adaptive UI examples and expressive component patterns.
@@ -261,6 +264,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Salesforce Lightning Design System](../sites/salesforce-lightning.md) — Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.
 - [Saurabh Sharma](../sites/srbh-site.md) — A compact developer portfolio that turns contribution history, pull requests, components and a dated learning log into browsable sections.
 - [Screenshot to Code](../sites/screenshot-to-code.md) — MIT tool turning screenshots, recordings or text into HTML/Tailwind/React/Vue code; hosted or self-hosted.
+- [Selected Screens](../sites/selected-screens.md) — Curated archive of 433 credited projects and 1,529 screenshots, with editorial notes, measured colour data and JSON and CSV export.
 - [sensory-ui](../sites/sensory-ui.md) — Sound-enabled versions of 24 shadcn components with 17 semantic roles and nine synthesised packs.
 - [Sephiro](../sites/sephiro.md) — A React and Preact component catalogue that pairs live state examples with six built-in themes and a compact token system.
 - [Sera UI](../sites/sera-ui.md) — About 90 MIT animated React and Tailwind components via shadcn registry URLs; now owned by Pimjo, repo quiet since February 2026.
@@ -299,6 +303,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Tabler Icons](../sites/tabler-icons.md) — Over 6,200 MIT outline and filled icons on a 2px grid, with packages for every major framework and llms.txt docs.
 - [Tailark](../sites/tailark.md) — shadcn registry of marketing blocks, full pages and illustrations; free MIT kits plus a paid Quartz kit, in Base UI and Radix builds.
 - [TailGrids](../sites/tailgrids.md) — React and Tailwind library with blocks, Figma system, CLI, MCP server, llms.txt and a design.md; MIT core, paid Pro blocks.
+- [TanStack Charts](../sites/tanstack-charts.md) — Typed, tree-shakable chart grammar for SVG and Canvas, with 189 examples, accessible defaults and a stable 1.0 API.
 - [termcn](../sites/termcn.md) — Ink and OpenTUI terminal components via shadcn CLI, including agent chat, tool-approval and diff-review widgets.
 - [The Component Gallery](../sites/component-gallery.md) — Reference that compares how 95 design systems name, structure and document the same 60 components.
 - [Thinking Orbs](../sites/thinking-orbs.md) — Animated React and JavaScript status indicators for AI interfaces, with a live gallery of states, shapes and rendering styles.
@@ -326,6 +331,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [unstill](../sites/unstill.md) — Copy-paste React components, motion pieces, shaders and complete sites; free core, Pro prompts, Studio adds source and MCP.
 - [Untitled UI](../sites/untitled-ui.md) — Large Figma and React design system with a clean component browser and a clearly marked free subset alongside paid kits.
 - [v0](../sites/v0.md) — Vercel's prompt-to-app builder on Next.js and shadcn/ui, with an OAuth MCP server, a Platform API and full docs as llms.txt.
+- [VA Design System](../sites/va-design-system.md) — VA.gov design system with a content style guide, accessible components, patterns, templates and a Figma library for government services.
 - [Velora UI](../sites/velora-ui.md) — New MIT set of 100 animated shadcn components, 31 blocks and a free landing template, each with size and dependency counts.
 - [Vengeance UI](../sites/vengeance-ui.md) — MIT animated hover, text and scroll effects plus landing blocks for Next.js, installed with shadcn from a GitHub-hosted registry.
 - [Vesture](../sites/vesture.md) — Free MIT React library of 85 themeable components with an unusual depth in data components, charts, Gantt and schedulers.

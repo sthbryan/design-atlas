@@ -34,7 +34,9 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 - [Reka UI](../sites/reka-ui.md) — Unstyled, accessible Vue primitives: 40+ components, WAI-ARIA behaviour, keyboard and RTL support; free, open source, MIT.
 - [The A11Y Project](../sites/a11y-project.md) — Community accessibility reference with a WCAG-mapped checklist, posts on accessibility practice, and a resource list; free.
 - [UX Patterns for Developers](../sites/ux-patterns-for-developers.md) — 92+ UI patterns, 10 decision guides and a glossary for front-end devs, with an MCP server, WCAG checks and a free MIT licence.
+- [VA Design System](../sites/va-design-system.md) — VA.gov design system with a content style guide, accessible components, patterns, templates and a Figma library for government services.
 - [Vercel Agent Skills](../sites/vercel-agent-skills.md) — Vercel Labs skill collection, including a web design review that checks implemented UI against a broad interface guideline set.
+- [W3C WAI: Evaluating Web Accessibility](../sites/w3c-wai.md) — W3C WAI guide to evaluating web accessibility, with WCAG-EM methodology, report tools, ACT rules and a list of 100+ evaluation tools.
 - [WAVE](../sites/wave.md) — Page accessibility evaluator that overlays errors and alerts on the page, with contrast and structure panels.
 - [WebAIM](../sites/webaim.md) — WebAIM accessibility resources: WCAG checklist, WAVE, contrast checker, the WebAIM Million report, screen reader survey and training.
 - [WebAIM Contrast Checker](../sites/webaim-contrast-checker.md) — Free contrast calculator for a foreground and background pair, with WCAG AA and AAA results and a JSON endpoint.

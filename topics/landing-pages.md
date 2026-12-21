@@ -123,6 +123,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Frameblox](../sites/frameblox.md) — Paid Framer UI kit with 1,400+ sections, 130+ pages and a Framer plugin; one-time licence, no refunds, Framer only.
 - [Framer](../sites/framer.md) — Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.
 - [From Form](../sites/from-form.md) — A studio site with neo-brutalist styling, bold composition and an editorial feel.
+- [Funshader](../sites/funshader.md) — Nine animated WebGL shader components, four landing pages and five heroes installed as source with the shadcn CLI.
 - [Fuser](../sites/fuser.md) — A polished recipe page explains an image workflow with a connected input, recipe and output diagram.
 - [Gallereee](../sites/gallereee.md) — A portfolio gallery filterable by visual style, with individual records that link to the published sites.
 - [GetLayers](../sites/getlayers.md) — Paid library of WebGL scenes, gradients and cinematic templates, each copied as one prompt; MCP needs the top tier.

@@ -45,6 +45,7 @@ How sites document components, design systems and style — for human readers an
 - [Dembrandt](../sites/dembrandt.md) — Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
 - [Design System Checklist](../sites/design-system-checklist.md) — 230 items across language, foundations, 29 components and maintenance, with shareable progress links.
 - [Design System Gallery](../sites/design-system-gallery.md) — Reference that compares how public design systems build the same component, with navigation at 64 examples.
+- [Design Tokens Community Group](../sites/design-tokens-community-group.md) — W3C community group standardising design tokens and publishing the DTCG JSON format, now at its first stable version 2025.10.
 - [DESIGN.md](../sites/designmd.md) — Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
 - [Design.md Store](../sites/designmd-store.md) — 51 free brand-inspired DESIGN.md packs plus clear docs on the Google DESIGN.md format; strict reuse terms.
 - [Devouring Details](../sites/devouring-details.md) — Rauno Freiberg's paid interactive manual on interaction craft, with 23 chapters and downloadable React prototypes.
@@ -53,6 +54,7 @@ How sites document components, design systems and style — for human readers an
 - [dissolve](../sites/dissolve.md) — Open-source animated UI components for React Native and React, copied into your app with an agent prompt and CLI.
 - [Every Layout](../sites/every-layout.md) — Intrinsic CSS layout primitives with free visual examples, interactive demos and configurable generators.
 - [Factory](../sites/factory.md) — Enterprise AI coding agent site with a stark white brutalist hero, monospace subline and terminal download command.
+- [FES Brand Library](../sites/fes-brand-library.md) — Public brand library with rules, examples and downloadable templates for logo, colour, type, imagery, print and event media.
 - [Frame](../sites/framegui.md) — Free open-source native media workspace that converts video, audio and images with FFmpeg, processed locally.
 - [Fumadocs](../sites/fumadocs.md) — React documentation framework with llms.txt, MCP server, WebMCP and a CLI that installs UI as owned code.
 - [Ghostty](../sites/ghostty.md) — Terminal emulator homepage that puts one large ASCII ghost inside a minimal window frame on a near-black canvas.
@@ -70,6 +72,7 @@ How sites document components, design systems and style — for human readers an
 - [Laws of UX](../sites/laws-of-ux.md) — 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
 - [Linear](../sites/linear.md) — Issue tracking API developers hub: a compact GraphQL doc structure, an explorable schema and MCP access for agents.
 - [Litmus](../sites/litmus.md) — +
+- [Maizzle](../sites/maizzle.md) — Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.
 - [mdxcn](../sites/mdxcn.md) — Callouts, steps, terminals, timelines and charts for MDX, drawn with text and installed through the shadcn CLI.
 - [Mintlify](../sites/mintlify.md) — Hosted documentation platform built for agents: MCP server, llms.txt, API playground and Git-based markdown.
 - [model-viewer](../sites/model-viewer.md) — Web component documentation for showing interactive 3D models in a page or in AR, with a quick start, examples and FAQ.
@@ -110,6 +113,7 @@ How sites document components, design systems and style — for human readers an
 - [Supabase](../sites/supabase.md) — Open source Postgres platform docs: guide and reference paths organized by product, client libraries in many languages, MCP and llms.txt.
 - [Super](../sites/super.md) — Turns a Notion page into a website, sold on a themed layer — custom fonts, icons, illustrations and components over a plain document.
 - [T3 Code](../sites/t3-code.md) — Open-source control plane for coding agents, shown on a dark grid hero with floating provider icons and agent-ready docs.
+- [TanStack Charts](../sites/tanstack-charts.md) — Typed, tree-shakable chart grammar for SVG and Canvas, with 189 examples, accessible defaults and a stable 1.0 API.
 - [The Book of Shaders](../sites/book-of-shaders.md) — Classic step-by-step guide to fragment shaders with editable live examples; learning only, all rights reserved.
 - [The Component Gallery](../sites/component-gallery.md) — Reference that compares how 95 design systems name, structure and document the same 60 components.
 - [The Iconography Encyclopedia](../sites/iconography-encyclopedia.md) — An alphabetical field guide to icon design terms, from alignment and anatomy to stroke weight and wayfinding.
@@ -126,9 +130,11 @@ How sites document components, design systems and style — for human readers an
 - [UX Patterns Guide](../sites/ux-patterns-guide.md) — 298 UX/UI patterns in 14 problem families, with 20 lessons, 14 principle chapters, practice cases and work tools; free in-browser.
 - [UX Writing Hub](../sites/ux-writing-hub.md) — UX writing and content design hub with a free blog, podcast, free courses and style guide roundups, plus paid academy training and agency work.
 - [ux.center](../sites/ux-center.md) — Free UX patterns, guides, a 20-example microcopy library and audit tools by a designer who also sells UX audits and sprints.
+- [VA Design System](../sites/va-design-system.md) — VA.gov design system with a content style guide, accessible components, patterns, templates and a Figma library for government services.
 - [Vercel Agent Skills](../sites/vercel-agent-skills.md) — Vercel Labs skill collection, including a web design review that checks implemented UI against a broad interface guideline set.
 - [Visa Product Design System](../sites/visa-design-system.md) — Visa's chart guidance and examples for business dashboards, with llms.txt and accessibility notes.
 - [Visual Studio Code](../sites/visual-studio-code.md) — Microsoft's code editor site, leading with agent orchestration, dark editor mockups and a live open-source feed.
+- [W3C WAI: Evaluating Web Accessibility](../sites/w3c-wai.md) — W3C WAI guide to evaluating web accessibility, with WCAG-EM methodology, report tools, ACT rules and a list of 100+ evaluation tools.
 - [Warp](../sites/warp.md) — Developer site built as a terminal, with bracketed nav keys, numbered figure captions and a YAML file annotated in the margin.
 - [WAVE](../sites/wave.md) — Page accessibility evaluator that overlays errors and alerts on the page, with contrast and structure panels.
 - [Yaak](../sites/yaak.md) — API client page with a light and dark toggle in the hero preview, numbered capability lines and a versioned changelog used as proof.

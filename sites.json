@@ -2146,6 +2146,32 @@
       ]
     },
     {
+      "slug": "archives-design",
+      "path": "sites/archives-design.md",
+      "title": "Archives Design",
+      "description": "Deep archive of historic design books, type specimens, brand manuals and ephemera, filtered by period, language and topic.",
+      "url": "https://archives.design",
+      "type": "gallery",
+      "formats": "design archive · collection pages · digital lending",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free to browse. Some items are marked borrow-only or stream-only and may need a lending account. Rights vary per item; the site does not state a licence for reuse of scans.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "identity-designed",
+        "typewolf",
+        "fontshare",
+        "designspiration"
+      ]
+    },
+    {
       "slug": "are-na",
       "path": "sites/are-na.md",
       "title": "Are.na",
@@ -2257,6 +2283,32 @@
         "brutalist-websites",
         "studio-brot",
         "basement-studio"
+      ]
+    },
+    {
+      "slug": "artboard-studio",
+      "path": "sites/artboard-studio.md",
+      "title": "Artboard Studio",
+      "description": "Browser mockup editor with 5,000+ device, apparel, packaging, print and branding scenes, video mockups, a Figma plugin and AI generation.",
+      "url": "https://artboard.studio",
+      "type": "tool",
+      "formats": "mockup editor · 5,000+ mockup scenes · video mockups · Figma and Adobe Express plugins · AI generator",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free to start. Lite $9 a month, Pro $19 a month (billed annually) and a one-time Lifetime Mockup plan at $129, at review. The site does not state a licence for mockup images in commercial work beyond its plan terms.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "figma",
+        "unsplash",
+        "3dicons",
+        "minimal-gallery"
       ]
     },
     {
@@ -4392,6 +4444,32 @@
         "uisfx",
         "howlerjs",
         "dailysounds"
+      ]
+    },
+    {
+      "slug": "call-to-inspiration",
+      "path": "sites/call-to-inspiration.md",
+      "title": "Call To Inspiration",
+      "description": "Pattern gallery with thousands of real website and app UI examples, sorted by component from logins and pricing to dashboards and 404s.",
+      "url": "https://calltoinspiration.com",
+      "type": "gallery",
+      "formats": "UI pattern gallery · example collections",
+      "topics": [
+        "inspiration",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse with advertising; the site does not state a licence for reuse of screenshots, which belong to the original sites.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "saasframe",
+        "viewport-ui",
+        "recent-design",
+        "404s"
       ]
     },
     {
@@ -7081,6 +7159,32 @@
       ]
     },
     {
+      "slug": "design-tokens-community-group",
+      "path": "sites/design-tokens-community-group.md",
+      "title": "Design Tokens Community Group",
+      "description": "W3C community group standardising design tokens and publishing the DTCG JSON format, now at its first stable version 2025.10.",
+      "url": "https://www.designtokens.org",
+      "type": "guidelines",
+      "formats": "specification · technical reports · glossary · examples · living drafts",
+      "topics": [
+        "design-tokens",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site does not state a licence for the specification text at review; the community group repository reports no detected licence.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "tokens-studio",
+        "design-token-kit",
+        "zeroheight",
+        "penpot"
+      ]
+    },
+    {
       "slug": "design4users",
       "path": "sites/design4users.md",
       "title": "Design4Users",
@@ -7104,6 +7208,35 @@
         "http-cats",
         "colorlib",
         "internetdevels"
+      ]
+    },
+    {
+      "slug": "designagent",
+      "path": "sites/designagent.md",
+      "title": "DesignAgent",
+      "description": "Figma plugin and Claude Code bridge that lets Claude read, build and restyle real frames, components and variables on your canvas.",
+      "url": "https://designagent.dev",
+      "type": "tool",
+      "formats": "Figma plugin · Claude Code plugin · local agent bridge · DESIGN.md export",
+      "topics": [
+        "ai-interfaces",
+        "agents-and-prompts",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "The Figma plugin is free on Figma Community and the bridge runs through your own Claude Code plan. The site does not state a licence for the bridge code.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "figma",
+        "flowstep",
+        "open-design",
+        "dialkit"
       ]
     },
     {
@@ -9215,6 +9348,33 @@
       ]
     },
     {
+      "slug": "fes-brand-library",
+      "path": "sites/fes-brand-library.md",
+      "title": "FES Brand Library",
+      "description": "Public brand library with rules, examples and downloadable templates for logo, colour, type, imagery, print and event media.",
+      "url": "https://brandlibrary.fes.de/en",
+      "type": "design-system",
+      "formats": "brand guidelines · downloadable templates · media library",
+      "topics": [
+        "documentation",
+        "typography-and-styles",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site lets visitors download many design elements and templates. It does not state a licence for reuse beyond the organisation's own brand work.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "gov-uk-design-system",
+        "zeroheight",
+        "fontshare",
+        "va-design-system"
+      ]
+    },
+    {
       "slug": "fffuel",
       "path": "sites/fffuel.md",
       "title": "Fffuel",
@@ -9601,6 +9761,35 @@
       ]
     },
     {
+      "slug": "flowstep",
+      "path": "sites/flowstep.md",
+      "title": "Flowstep",
+      "description": "Agent-ready design canvas that imports live components from code, lets agents propose real screens and ships kept changes as a PR.",
+      "url": "https://flowstep.ai",
+      "type": "ai-builder",
+      "formats": "design canvas · MCP server · Claude and ChatGPT connectors · PR output",
+      "topics": [
+        "ai-interfaces",
+        "agents-and-prompts",
+        "design-tokens"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Free to start; paid plans are listed at /pricing (prices not checked at review). The site does not state a licence for exported code or files.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "figma",
+        "designagent",
+        "open-design",
+        "v0"
+      ]
+    },
+    {
       "slug": "fluent-2",
       "path": "sites/fluent-2.md",
       "title": "Fluent 2",
@@ -9683,6 +9872,32 @@
         "interior-dev",
         "motion-primitives",
         "rareui"
+      ]
+    },
+    {
+      "slug": "fluid-type-scale",
+      "path": "sites/fluid-type-scale.md",
+      "title": "Fluid Type Scale Calculator",
+      "description": "Calculator that generates fluid font size variables with CSS clamp, with preview, container units and rem output.",
+      "url": "https://www.fluid-type-scale.com",
+      "type": "tool",
+      "formats": "browser calculator · CSS custom property output · live preview",
+      "topics": [
+        "typography-and-styles",
+        "design-tokens"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free and open source. MIT (repo `AleksandrHovhannisyan/fluid-type-scale-calculator`, about 320 stars at review, version 2.1.0).",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "utopia",
+        "typewolf",
+        "fontshare",
+        "design-token-kit"
       ]
     },
     {
@@ -10330,6 +10545,37 @@
         "designmd",
         "component-gallery",
         "radix"
+      ]
+    },
+    {
+      "slug": "funshader",
+      "path": "sites/funshader.md",
+      "title": "Funshader",
+      "description": "Nine animated WebGL shader components, four landing pages and five heroes installed as source with the shadcn CLI.",
+      "url": "https://funshader.com",
+      "type": "component-registry",
+      "formats": "shader component registry (shadcn) · landing pages · hero sections",
+      "topics": [
+        "3d-and-shaders",
+        "components",
+        "landing-pages",
+        "motion"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "registry"
+      ],
+      "pricing": "not-stated",
+      "licence": "The site does not state a licence or price for the shader components and landing pages at review.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "shadertoy",
+        "shaders",
+        "paper-shaders",
+        "reactbits",
+        "shadercn"
       ]
     },
     {
@@ -13113,6 +13359,37 @@
       ]
     },
     {
+      "slug": "iconscout",
+      "path": "sites/iconscout.md",
+      "title": "IconScout",
+      "description": "Marketplace of 15M+ icons, Lottie animations, illustrations and 3D assets, with AI generators, API and MCP for agent workflows.",
+      "url": "https://iconscout.com",
+      "type": "asset-library",
+      "formats": "asset marketplace · 3D icons · Lottie · illustrations · SVG icons · API · MCP",
+      "topics": [
+        "icons",
+        "assets",
+        "motion",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Free plan with 250 API credits a month on free assets (no card); paid plans from $39 a month for 550 credits at review. Assets are licensed under the site's licence agreement, which varies by asset and plan.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "icons8-mcp",
+        "iconify",
+        "svgrepo",
+        "3dicons"
+      ]
+    },
+    {
       "slug": "icoon",
       "path": "sites/icoon.md",
       "title": "Icoon",
@@ -15628,6 +15905,33 @@
       ]
     },
     {
+      "slug": "loading-io",
+      "path": "sites/loading-io.md",
+      "title": "loading.io",
+      "description": "Generator for SVG, GIF, PNG and Lottie loaders, patterns, text animations and progress bars, with free CSS spinners under CC0.",
+      "url": "https://loading.io",
+      "type": "tool",
+      "formats": "animation generator · spinner gallery · icon and pattern library · CSS libraries",
+      "topics": [
+        "motion",
+        "assets",
+        "icons"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Mixed. Pure CSS spinners are CC0; static icons use the site's own Loading.io BY licence; premium animations, icons and patterns are sold by subscription or one-time purchase, with a 7-day refund guarantee.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "circle-loaders",
+        "css-gg",
+        "animated-icons",
+        "lucide-animated"
+      ]
+    },
+    {
       "slug": "loadmore",
       "path": "sites/loadmore.md",
       "title": "loadmo.re",
@@ -16353,6 +16657,33 @@
       ]
     },
     {
+      "slug": "maizzle",
+      "path": "sites/maizzle.md",
+      "title": "Maizzle",
+      "description": "Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.",
+      "url": "https://maizzle.com",
+      "type": "js-library",
+      "formats": "email framework · Vue components · Tailwind CSS · dev UI · paid template gallery",
+      "topics": [
+        "email",
+        "components",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "The framework is free and published as MIT on npm; the site's Mailviews template and component collection is a separate paid product (buy once).",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "react-email",
+        "mjml",
+        "email-love",
+        "reallygood-emails"
+      ]
+    },
+    {
       "slug": "make-design",
       "path": "sites/make-design.md",
       "title": "make.design",
@@ -16681,6 +17012,35 @@
         "sectionmaster",
         "lapa-ninja",
         "saaspo"
+      ]
+    },
+    {
+      "slug": "maze",
+      "path": "sites/maze.md",
+      "title": "Maze",
+      "description": "User and market research platform for testing prototypes, live sites and mobile apps, with AI analysis and an MCP server.",
+      "url": "https://maze.co",
+      "type": "tool",
+      "formats": "research platform · prototype and live-site tests · participant panel · MCP server",
+      "topics": [
+        "ux-patterns",
+        "ai-interfaces",
+        "agents-and-prompts"
+      ],
+      "verdict": "niche",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Free to start with paid plans and a demo; the site does not state prices on the home page at review. Maze says it does not use research data to train its AI.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "before-click",
+        "design-system-checklist",
+        "nielsen-norman-group",
+        "ux-patterns-for-developers"
       ]
     },
     {
@@ -23579,6 +23939,35 @@
       ]
     },
     {
+      "slug": "selected-screens",
+      "path": "sites/selected-screens.md",
+      "title": "Selected Screens",
+      "description": "Curated archive of 433 credited projects and 1,529 screenshots, with editorial notes, measured colour data and JSON and CSV export.",
+      "url": "https://selectedscreens.com",
+      "type": "gallery",
+      "formats": "curated design archive · editorial notes · structured JSON and CSV dataset",
+      "topics": [
+        "inspiration",
+        "components",
+        "assets"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "The archive claims its curation, measurements and writing, while the visual work belongs to the credited makers. Sponsor slots are labelled and separate from selection. Reuse terms for screenshots are not stated.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "saasframe",
+        "viewport-ui",
+        "recent-design",
+        "minimal-gallery"
+      ]
+    },
+    {
       "slug": "sensory-ui",
       "path": "sites/sensory-ui.md",
       "title": "sensory-ui",
@@ -26404,6 +26793,34 @@
       ]
     },
     {
+      "slug": "svgo",
+      "path": "sites/svgo.md",
+      "title": "SVGO",
+      "description": "MIT SVG optimizer for Node.js and the command line, with a JavaScript API and plugins for common build tools.",
+      "url": "https://svgo.dev",
+      "type": "tool",
+      "formats": "Node.js library · CLI · JavaScript API · build tool integrations",
+      "topics": [
+        "icons",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "cli"
+      ],
+      "pricing": "free",
+      "licence": "Free and open source. MIT for the source code (repo `svg/svgo`, about 22.9k stars at review; npm `svgo` 4.1.0); site content and assets under CC BY 4.0.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "svgrepo",
+        "iconify",
+        "svgl",
+        "icon-foundry"
+      ]
+    },
+    {
       "slug": "svgrepo",
       "path": "sites/svgrepo.md",
       "title": "SVG Repo",
@@ -26750,6 +27167,35 @@
       "status": "active",
       "related": [
         "typeform"
+      ]
+    },
+    {
+      "slug": "tanstack-charts",
+      "path": "sites/tanstack-charts.md",
+      "title": "TanStack Charts",
+      "description": "Typed, tree-shakable chart grammar for SVG and Canvas, with 189 examples, accessible defaults and a stable 1.0 API.",
+      "url": "https://tanstack.com/charts/latest",
+      "type": "js-library",
+      "formats": "TypeScript chart library · SVG and Canvas · examples catalogue · copyable prompt",
+      "topics": [
+        "data-viz",
+        "components",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "prompts"
+      ],
+      "pricing": "free",
+      "licence": "Free and open source. MIT (repo `tanstack/charts`, about 890 stars at review; npm `@tanstack/charts` 1.5.1, MIT).",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "evil-charts",
+        "microcharts",
+        "d3",
+        "ant-design-charts"
       ]
     },
     {
@@ -28690,6 +29136,32 @@
       ]
     },
     {
+      "slug": "undraw",
+      "path": "sites/undraw.md",
+      "title": "unDraw",
+      "description": "Free, constantly updated SVG illustrations whose main colour you can change live before download; no attribution required.",
+      "url": "https://undraw.co",
+      "type": "asset-library",
+      "formats": "illustration library · SVG and PNG · live colour customiser",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free for personal and commercial projects without attribution. The licence asks users not to copy or redistribute the unDraw library itself. A paid supporters option exists.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "3dicons",
+        "minimal-gallery",
+        "svgrepo",
+        "iconscout"
+      ]
+    },
+    {
       "slug": "unicorn-studio",
       "path": "sites/unicorn-studio.md",
       "title": "Unicorn Studio",
@@ -28857,6 +29329,34 @@
         "closeit-fast",
         "ai-ux-playground",
         "shape-of-ai"
+      ]
+    },
+    {
+      "slug": "unsplash",
+      "path": "sites/unsplash.md",
+      "title": "Unsplash",
+      "description": "Large library of free photos with Unsplash+ paid extras, collections, and an API; embed or download images for products and mockups.",
+      "url": "https://unsplash.com",
+      "type": "asset-library",
+      "formats": "photo library · curated collections · Unsplash+ subscription · API",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "The Unsplash licence covers free photos for commercial and non-commercial use; Unsplash+ is a paid subscription with its own terms and extra tools such as crop, resize and background removal. The API has separate terms and rate limits.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "artboard-studio",
+        "undraw",
+        "iconscout",
+        "3dicons"
       ]
     },
     {
@@ -29431,6 +29931,34 @@
         "screenshot-to-code",
         "kombai",
         "figma"
+      ]
+    },
+    {
+      "slug": "va-design-system",
+      "path": "sites/va-design-system.md",
+      "title": "VA Design System",
+      "description": "VA.gov design system with a content style guide, accessible components, patterns, templates and a Figma library for government services.",
+      "url": "https://design.va.gov",
+      "type": "design-system",
+      "formats": "design system · content style guide · components · patterns · templates · Figma library",
+      "topics": [
+        "ux-patterns",
+        "accessibility",
+        "documentation",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The site does not state a licence for its content or code at review.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "gov-uk-design-system",
+        "18f-ux-guide",
+        "webaim",
+        "fes-brand-library"
       ]
     },
     {
@@ -30053,6 +30581,32 @@
         "motion-zajno",
         "folios-gallery",
         "motion-dev"
+      ]
+    },
+    {
+      "slug": "w3c-wai",
+      "path": "sites/w3c-wai.md",
+      "title": "W3C WAI: Evaluating Web Accessibility",
+      "description": "W3C WAI guide to evaluating web accessibility, with WCAG-EM methodology, report tools, ACT rules and a list of 100+ evaluation tools.",
+      "url": "https://www.w3.org/WAI/test-evaluate/",
+      "type": "documentation",
+      "formats": "guidance · evaluation methodology (WCAG-EM) · report tools · tool directory",
+      "topics": [
+        "accessibility",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read on the W3C site. The page does not state a reuse licence for the documents or tools at review.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "webaim",
+        "apca-contrast-calculator",
+        "accessibility-insights",
+        "18f-ux-guide"
       ]
     },
     {
