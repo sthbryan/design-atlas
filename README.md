@@ -32,7 +32,7 @@ The agent gets back a shortlist, not a screenshot. Inspiration is the normal cas
 * **Topic hubs.** Curated entry points for inspiration, landing pages, components, motion, icons, colour, dashboards and agent workflows.
 * **Exported styles.** A curated corpus of `DESIGN.md` files with source URLs under `styles/`, indexed by `styles/index.json`. More brands are indexed inside the `design-atlas` skill.
 * **Machine-readable indexes.** `llms.txt` and `sites.json` carry the same metadata for filtering, and `query.mjs` filters by topic, licence, agent channel, verdict and freshness.
-* **Four agent skills.** `design-atlas` turns three to five references into one visual direction. `design-atlas-ui` builds and reviews UI from that direction with rendered evidence. `design-atlas-studio` is a standalone all-in-one design skill covering direction, UX, tokens, build, polish and review. `design-atlas-slop` scores how generic a page looks from 0 to 100 and says what to change first.
+* **Five agent skills.** `design-atlas` turns three to five references into one visual direction. `design-atlas-ui` builds and reviews UI from that direction with rendered evidence. `design-atlas-studio` is a standalone all-in-one design skill covering direction, UX, tokens, build, polish and review. `design-atlas-slop` scores how generic a page looks from 0 to 100 and says what to change first. `design-atlas-voice` writes and edits marketing and interface copy in plain words and checks that a rewrite keeps every fact.
 * **System theme website.** The VitePress site follows the reader's OS light or dark preference automatically, with no switch.
 
 > Atlas pages record what was reviewed. For visual work, inspect a few live examples in a browser before choosing a direction: the live site is the evidence.
@@ -57,14 +57,15 @@ See [AGENTS.md](AGENTS.md) for the full reading workflow.
 
 ## Agent skills
 
-Four installable skills in the open Agent Skills format:
+Five installable skills in the open Agent Skills format:
 
 - [`design-atlas`](skills/design-atlas/SKILL.md) (3.6.0) studies real designs and exported style files and turns three to five of them into one visual direction: query the index, read hubs, inspect live examples (in a browser or with its headless `shot.mjs` capture, including full-page, multi-width and themed shots of public sites or, with `--local`, your own preview), pull the style files for the shortlist, write a brief with a five-line direction. Licences only come up when you copy code, assets or fonts.
 - [`design-atlas-ui`](skills/design-atlas-ui/SKILL.md) (3.6.0) implements Atlas briefs and checks rendered UI against project tokens, with a bundled headless capture helper and worst-case data and layout-shift checks. It includes the validator for the strict fifteen-section Atlas `DESIGN.md` format.
 - [`design-atlas-studio`](skills/design-atlas-studio/SKILL.md) (3.6.0) explores UI alternatives, scores them against the stock plan, shows rendered mockups and waits for a choice on open briefs. It generates and tests colour roles locally, builds the chosen direction, stress-tests it with worst-case data, layout shift and phone checks captured headlessly, and turns the user's corrections into approved DESIGN.md rules. It works independently with optional Atlas research.
 - [`design-atlas-slop`](skills/design-atlas-slop/SKILL.md) (3.6.0) scores how generic, templated or AI-generated a page looks, from 0 (hand-made) to 100 (pure slop). A headless scan reads the rendered page for known tells (default fonts, gradients, card rows, stock copy), then a blind jury that your agent runs judges screenshots without reading code. The final score weighs the scan at 40% and the jury median at 60%, and comes with the few changes that would lower it most. It calls no model or service itself.
+- [`design-atlas-voice`](skills/design-atlas-voice/SKILL.md) (3.6.0) writes and edits copy so it sounds like a person who knows the product: landing pages, emails, launches, buttons, errors and empty states. It picks a depth from the job: short interface text gets the rules applied directly; longer copy gets an offline scan for AI tells (hype, filler, run-ups, "not X but Y", em dashes, length limits per kind of text) and a fact check that lists every number, name or quote a rewrite dropped or added; launches and campaigns can add a blind A/B jury. English and Spanish have full rules; other languages get the general ones.
 
-Install all four with the [skills CLI](https://github.com/vercel-labs/skills) for any compatible agent. Add `--agent <name>` to choose a target, or `--skill <name>` to install one skill:
+Install all five with the [skills CLI](https://github.com/vercel-labs/skills) for any compatible agent. Add `--agent <name>` to choose a target, or `--skill <name>` to install one skill:
 
 ```sh
 npx skills add sthbryan/design-atlas
