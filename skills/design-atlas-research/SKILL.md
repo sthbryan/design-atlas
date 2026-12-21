@@ -97,7 +97,7 @@ node "$SKILL_DIR/scripts/query.mjs" --topic icons --licence ship --asset code
 node "$SKILL_DIR/scripts/query.mjs" --slug iconoir,icons0 --full
 ```
 
-`--search` ranks results offline against `references/search-index.json`. It folds plurals, expands design synonyms and corrects typos. For a whole visual direction, start with `--type gallery,website` so tools and component kits do not push real websites out of the results. Widen the type only for a specific need.
+`--search` ranks results offline against `references/search-index.json`. It folds plurals, expands design synonyms and corrects typos. Licence and price words in the query, such as `free` or `commercial`, add their filter automatically unless you set that filter yourself; pass `--no-auto-filter` to rank every site. For a whole visual direction, start with `--type gallery,website` so tools and component kits do not push real websites out of the results. Widen the type only for a specific need.
 
 Without Node, filter `llms.txt` or the catalog with grep or jq. `references/query-recipes.md` has the commands.
 
