@@ -9,6 +9,8 @@
   --color-accent: #303134;
   --color-accent-strong: #101113;
   --color-accent-soft: #E8E8E9;
+  /* Engraving ink: the home plates and their catalogue marks only. */
+  --color-sepia: #8A5A2E;
   --color-focus: #13151D;
   --color-success: #2C6A3C;
   --color-success-soft: #E1F1E3;
@@ -83,6 +85,7 @@
   --color-accent: #ECECEC;
   --color-accent-strong: #FFFFFF;
   --color-accent-soft: #353535;
+  --color-sepia: #C99A6A;
   --color-focus: #F5F6FA;
   --color-success: #8FD09E;
   --color-success-soft: #1E3324;
@@ -466,20 +469,20 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 
 /* Figures beside the title are drawn in grey, a step back from it. */
 .atlas-plate--side {
-  --plate-art: color-mix(in srgb, var(--color-text) 58%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-sepia) 80%, var(--color-bg));
 }
 
 .dark .atlas-plate--side {
-  --plate-art: color-mix(in srgb, var(--color-text) 78%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-sepia) 85%, var(--color-bg));
 }
 
 /* Scenes behind the title are printed in a soft grey, a step under full ink. */
 .atlas-plate--band {
-  --plate-art: color-mix(in srgb, var(--color-text) 52%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-sepia) 62%, var(--color-bg));
 }
 
 .dark .atlas-plate--band {
-  --plate-art: color-mix(in srgb, var(--color-text) 56%, var(--color-bg));
+  --plate-art: color-mix(in srgb, var(--color-sepia) 66%, var(--color-bg));
 }
 
 .atlas-plate canvas {
@@ -560,6 +563,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 
 .atlas-plate-title em {
   font-style: italic;
+  color: var(--color-sepia);
 }
 
 .atlas-home .vp-doc .atlas-plate--band .atlas-plate-title {
@@ -625,7 +629,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 
 .vp-doc .atlas-plate-ways a:first-child {
   border-color: transparent;
-  background: var(--plate-ink);
+  background: var(--color-sepia);
   color: var(--plate-bg);
 }
 
@@ -644,7 +648,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 }
 
 .vp-doc .atlas-plate-ways a:first-child:hover {
-  background: color-mix(in srgb, var(--plate-ink) 85%, var(--plate-bg));
+  background: color-mix(in srgb, var(--color-sepia) 85%, var(--plate-ink));
 }
 
 .vp-doc .atlas-plate-ways a:focus-visible {
@@ -1656,4 +1660,8 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   font-size: var(--text-sm);
   letter-spacing: 0;
   text-transform: none;
+}
+
+.atlas-index-no {
+  color: var(--color-sepia);
 }
