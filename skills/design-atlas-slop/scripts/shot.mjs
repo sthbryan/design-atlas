@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, 
 import { homedir, tmpdir } from 'node:os';
 import { basename, delimiter, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { inflateSync } from 'node:zlib';
 
 const DEFAULT_WIDTH = 1280;
 const DEFAULT_HEIGHT = 800;
@@ -30,6 +31,10 @@ const CLICK_WAIT_MS = 300;
 const MAX_CLICKS = 30;
 const MAX_CONSOLE_ERRORS = 20;
 const PROBE_MIN_MS = 5000;
+const MAX_PIXEL_CONTRAST = 20;
+const MOTION_SCROLL_MS = 1500;
+const MOTION_IDLE_MS = 1000;
+const MAX_MOTION_ELEMENTS = 300;
 const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 
 const HELP = `Usage: node scripts/shot.mjs <url> [options]
@@ -124,9 +129,14 @@ Output JSON:
                         under_44 counts controls under 44x44 px
     covered_text        {count, samples} for text whose centre is covered by
                         another element
-    contrast            {measured, unknown, failures_count, failures} where
-                        each failure has selector, ratio, fg, bg; text over
-                        images or gradients counts as unknown
+    contrast            {measured, unknown, failures_count, failures, pixel}
+                        where each failure has selector, ratio, fg, bg; text
+                        over images or gradients counts as unknown. For up to
+                        20 unknown elements inside the viewport, pixel lists
+                        {selector, fg, bg_worst, ratio, required, pass} measured
+                        from a screenshot with the text hidden, against the
+                        darkest and lightest 10th percentile of the background;
+                        failures_count includes pixel failures
     placeholder_leaks   {count, samples} for visible text showing [object Object],
                         NaN, undefined, Invalid Date or unfilled {{templates}}
     input_zoom          {count, samples} at widths up to 480px for fields with
@@ -707,7 +717,7 @@ function cssPath(el) {
   return parts.join(' > ');
 }
 
-function pageProbe(cssPath) {
+function pageProbe(cssPath, MAX_PIXEL) {
   const started = performance.now();
   const budget = 4000;
   const outOfTime = () => performance.now() - started > budget;
@@ -896,6 +906,8 @@ function pageProbe(cssPath) {
   const hex = (c) => `#${c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
   const media = /^(img|video|canvas|picture|svg|iframe|object|embed)$/;
   const contrast = { measured: 0, unknown: 0, failures_count: 0, failures: [], unknown_samples: [] };
+  const pixelCandidates = [];
+  for (const old of document.querySelectorAll('[data-atlas-pixel]')) old.removeAttribute('data-atlas-pixel');
   for (const { el, style } of textEls.slice(0, 200)) {
     if (outOfTime()) break;
     const fg = parseColor(style.color);
@@ -928,6 +940,13 @@ function pageProbe(cssPath) {
     if (reason) {
       contrast.unknown += 1;
       if (contrast.unknown_samples.length < 5) contrast.unknown_samples.push({ selector: cssPath(el), ratio: 'unknown', reason });
+      const box = el.getBoundingClientRect();
+      if (fg && fg[3] > 0 && pixelCandidates.length < MAX_PIXEL && box.width >= 1 && box.height >= 1 && box.left >= 0 && box.top >= 0 && box.right <= viewW && box.bottom <= viewH) {
+        const fsize = parseFloat(style.fontSize);
+        const heavy = Number(style.fontWeight) >= 700 || style.fontWeight === 'bold';
+        el.setAttribute('data-atlas-pixel', String(pixelCandidates.length));
+        pixelCandidates.push({ selector: cssPath(el), fg: fg.slice(0, 3), required: fsize >= 24 || (fsize >= 18.66 && heavy) ? 3 : 4.5, box: { x: box.left, y: box.top, width: box.width, height: box.height } });
+      }
       continue;
     }
     let bg = [255, 255, 255, 1];
@@ -998,6 +1017,7 @@ function pageProbe(cssPath) {
     placeholder_leaks: leaks,
     input_zoom: inputZoom,
     broken_references: ariaRefs,
+    pixel_candidates: pixelCandidates,
     text_elements_scanned: textEls.length,
     truncated: outOfTime(),
   };
@@ -1446,6 +1466,139 @@ async function runClickLog(cdp, url, state, remaining) {
   return { clicks, skipped };
 }
 
+function decodePng(buf) {
+  if (buf.length < 8 || !buf.subarray(0, 8).equals(PNG_SIGNATURE)) throw new Error('not a PNG');
+  let offset = 8;
+  let width = 0;
+  let height = 0;
+  let channels = 0;
+  const parts = [];
+  while (offset + 8 <= buf.length) {
+    const length = buf.readUInt32BE(offset);
+    const type = buf.toString('latin1', offset + 4, offset + 8);
+    const body = buf.subarray(offset + 8, offset + 8 + length);
+    if (type === 'IHDR') {
+      width = body.readUInt32BE(0);
+      height = body.readUInt32BE(4);
+      const depth = body[8];
+      const colour = body[9];
+      if (depth !== 8 || (colour !== 2 && colour !== 6) || body[12] !== 0) throw new Error('unsupported PNG layout');
+      channels = colour === 6 ? 4 : 3;
+    } else if (type === 'IDAT') {
+      parts.push(body);
+    } else if (type === 'IEND') {
+      break;
+    }
+    offset += 12 + length;
+  }
+  if (!width || !height || !channels) throw new Error('PNG header missing');
+  const raw = inflateSync(Buffer.concat(parts));
+  const stride = width * channels;
+  const data = Buffer.alloc(stride * height);
+  for (let y = 0; y < height; y += 1) {
+    const filter = raw[y * (stride + 1)];
+    const line = y * (stride + 1) + 1;
+    const out = y * stride;
+    for (let x = 0; x < stride; x += 1) {
+      const value = raw[line + x];
+      const left = x >= channels ? data[out + x - channels] : 0;
+      const up = y > 0 ? data[out - stride + x] : 0;
+      const corner = y > 0 && x >= channels ? data[out - stride + x - channels] : 0;
+      let add = 0;
+      if (filter === 1) add = left;
+      else if (filter === 2) add = up;
+      else if (filter === 3) add = (left + up) >> 1;
+      else if (filter === 4) {
+        const guess = left + up - corner;
+        const pa = Math.abs(guess - left);
+        const pb = Math.abs(guess - up);
+        const pc = Math.abs(guess - corner);
+        add = pa <= pb && pa <= pc ? left : pb <= pc ? up : corner;
+      } else if (filter !== 0) throw new Error(`bad PNG filter ${filter}`);
+      data[out + x] = (value + add) & 255;
+    }
+  }
+  return { width, height, channels, data };
+}
+
+function relativeLuminance(rgb) {
+  const ch = rgb.map((v) => {
+    const x = v / 255;
+    return x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * ch[0] + 0.7152 * ch[1] + 0.0722 * ch[2];
+}
+
+const toHex = (rgb) => `#${rgb.map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
+
+function worstBackground(png, fg) {
+  const pixels = [];
+  for (let i = 0; i < png.data.length; i += png.channels) {
+    const rgb = [png.data[i], png.data[i + 1], png.data[i + 2]];
+    pixels.push({ rgb, lum: relativeLuminance(rgb) });
+  }
+  if (!pixels.length) return null;
+  pixels.sort((a, b) => a.lum - b.lum);
+  const dark = pixels[Math.floor((pixels.length - 1) * 0.1)];
+  const light = pixels[Math.ceil((pixels.length - 1) * 0.9)];
+  const fgLum = relativeLuminance(fg);
+  const ratioOf = (lum) => (Math.max(lum, fgLum) + 0.05) / (Math.min(lum, fgLum) + 0.05);
+  const darkRatio = ratioOf(dark.lum);
+  const lightRatio = ratioOf(light.lum);
+  return darkRatio <= lightRatio ? { bg: dark.rgb, ratio: darkRatio } : { bg: light.rgb, ratio: lightRatio };
+}
+
+function pageHideText(index, hide) {
+  const el = document.querySelector(`[data-atlas-pixel="${index}"]`);
+  if (!el) return false;
+  const nodes = [el, ...el.querySelectorAll('*')];
+  if (hide) {
+    window.__designAtlasPixel = nodes.map((node) => [node, node.getAttribute('style')]);
+    for (const node of nodes) {
+      node.style.setProperty('-webkit-text-fill-color', 'transparent', 'important');
+      node.style.setProperty('color', 'transparent', 'important');
+      node.style.setProperty('text-shadow', 'none', 'important');
+      node.style.setProperty('caret-color', 'transparent', 'important');
+    }
+    return true;
+  }
+  for (const [node, saved] of window.__designAtlasPixel || []) {
+    if (saved === null) node.removeAttribute('style');
+    else node.setAttribute('style', saved);
+  }
+  window.__designAtlasPixel = null;
+  el.removeAttribute('data-atlas-pixel');
+  return true;
+}
+
+async function measurePixelContrast(cdp, candidates, remaining) {
+  const results = [];
+  for (let index = 0; index < candidates.length; index += 1) {
+    const item = candidates[index];
+    if (remaining() < 2000) break;
+    const x = Math.max(0, Math.floor(item.box.x));
+    const y = Math.max(0, Math.floor(item.box.y));
+    const clip = { x, y, width: Math.max(1, Math.ceil(item.box.x + item.box.width) - x), height: Math.max(1, Math.ceil(item.box.y + item.box.height) - y), scale: 1 };
+    try {
+      await cdp.send('Page.captureScreenshot', { format: 'png', fromSurface: true, clip });
+      if (!(await evaluateValue(cdp, pageCall(pageHideText, index, true), 3000))) continue;
+      let shot;
+      try {
+        shot = await cdp.send('Page.captureScreenshot', { format: 'png', fromSurface: true, clip });
+      } finally {
+        await evaluateValue(cdp, pageCall(pageHideText, index, false), 3000).catch(() => {});
+      }
+      const worst = worstBackground(decodePng(Buffer.from(shot.data, 'base64')), item.fg);
+      if (!worst) continue;
+      const ratio = Math.round(worst.ratio * 100) / 100;
+      results.push({ selector: item.selector, fg: toHex(item.fg), bg_worst: toHex(worst.bg), ratio, required: item.required, pass: worst.ratio >= item.required });
+    } catch {
+      continue;
+    }
+  }
+  return results;
+}
+
 async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
   const start = Date.now();
   const remaining = () => opts.timeout - (Date.now() - start);
@@ -1587,11 +1740,15 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
     if (opts.probe) {
       let measured;
       try {
-        measured = await evaluateValue(cdp, pageCall(pageProbe, cssPath), Math.max(PROBE_MIN_MS, remaining()));
+        measured = await evaluateValue(cdp, pageCall(pageProbe, cssPath, MAX_PIXEL_CONTRAST), Math.max(PROBE_MIN_MS, remaining()));
       } catch (error) {
         measured = { error: error.message };
       }
-      const { overflow_elements: overflowElements = [], ...rest } = measured ?? {};
+      const { overflow_elements: overflowElements = [], pixel_candidates: pixelCandidates = [], ...rest } = measured ?? {};
+      if (rest.contrast) {
+        rest.contrast.pixel = pixelCandidates.length ? await measurePixelContrast(cdp, pixelCandidates, remaining) : [];
+        rest.contrast.failures_count += rest.contrast.pixel.filter((item) => !item.pass).length;
+      }
       result.probe = {
         overflow_elements: overflowPx > 0 || overflowElements.length ? overflowElements : [],
         console_errors: consoleErrors.slice(),

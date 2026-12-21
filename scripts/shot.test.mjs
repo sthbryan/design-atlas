@@ -106,3 +106,32 @@ test('--probe and --click-log find planted problems in a local page', { timeout:
   assert.equal(fake?.dom_changed, true, JSON.stringify(clicks));
   assert.equal(fake?.fake_success, true, JSON.stringify(clicks));
 });
+
+const PIXEL_FIXTURE = `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>pixel fixture</title>
+<style>body { margin: 0; font: 16px/1.5 sans-serif; } p { margin: 0; padding: 24px; color: #fff; }</style>
+</head><body>
+<p id="light" style="background: linear-gradient(90deg, #f4f4f4, #dcdcdc)">White text over a light gradient</p>
+<p id="dark" style="background: linear-gradient(90deg, #101820, #2a2a3a)">White text over a dark gradient</p>
+</body></html>`;
+
+test('--probe measures text over gradients from pixels', { timeout: 120000 }, (t) => {
+  const dir = mkdtempSync(join(tmpdir(), 'design-atlas-shot-pixel-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const page = join(dir, 'pixel.html');
+  writeFileSync(page, PIXEL_FIXTURE);
+  const res = run(page, '--local', '--probe', '--wait', '0', '--timeout', '90000', '--out', join(dir, 'shots'));
+  if (res.status === 3) {
+    t.skip('no Chromium-based browser detected');
+    return;
+  }
+  assert.equal(res.status, 0, res.stderr);
+  const { contrast } = JSON.parse(res.stdout).screenshots[0].probe;
+  const light = contrast.pixel.find((item) => item.selector === '#light');
+  const dark = contrast.pixel.find((item) => item.selector === '#dark');
+  assert.ok(light && dark, JSON.stringify(contrast));
+  assert.equal(light.pass, false);
+  assert.ok(light.ratio < 4.5, JSON.stringify(light));
+  assert.equal(dark.pass, true, JSON.stringify(dark));
+  assert.ok(contrast.failures_count >= 1);
+});
