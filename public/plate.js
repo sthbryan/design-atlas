@@ -314,7 +314,9 @@ function mountCanvas(canvas) {
   async function render() {
     const wide = d.srcWide && canvas.clientWidth > canvas.clientHeight * 1.3;
     const img = await load(wide ? d.srcWide : d.src).catch(() => null);
-    if (!img || disposed || !canvas.clientWidth) return;
+    if (disposed) return;
+    if (!img) canvas.dispatchEvent(new Event('plate-drawn'));
+    if (!img || !canvas.clientWidth) return;
     cancelAnimationFrame(raf);
     sample(img);
     if (revealed) {
@@ -324,6 +326,8 @@ function mountCanvas(canvas) {
       revealed = true;
       reveal();
     }
+    // Also sent when the image fails, so nobody waits for a drawing that won't come.
+    canvas.dispatchEvent(new Event('plate-drawn'));
   }
 
   let timer = 0;

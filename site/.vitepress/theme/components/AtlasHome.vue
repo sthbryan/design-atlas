@@ -1,5 +1,5 @@
 <script setup>
-import { computed, ref } from 'vue';
+import { computed, onBeforeUnmount, ref } from 'vue';
 import { withBase } from 'vitepress';
 import { data as topics } from '../topics.data.js';
 import { data as latest } from '../latest.data.js';
@@ -11,14 +11,39 @@ import AtlasPlate from './AtlasPlate.vue';
 
 const sorted = [...topics].sort((a, b) => a.title.localeCompare(b.title, 'en'));
 const current = ref('inspiration');
+// Prints stack like sheets: a new one is drawn unseen, fades in whole over the one below, and
+// then the sheets under it are taken away.
+let id = 0;
+const sheets = ref([{ id, slug: current.value, shown: true }]);
 let timer;
+
+function show(slug) {
+  if (slug === current.value) return;
+  current.value = slug;
+  sheets.value = [...sheets.value.filter((sheet) => sheet.shown), { id: ++id, slug, shown: false }];
+}
+
+function settle(sheet) {
+  const at = sheets.value.findIndex(({ id }) => id === sheet.id);
+  if (at > 0) sheets.value = sheets.value.slice(at);
+}
+
+function drawn(sheet) {
+  if (sheet.shown) return;
+  sheet.shown = true;
+  // The fade lasts 320ms; a timer also covers reduced motion, where no transition ends.
+  setTimeout(settle, 360, sheet);
+}
 
 function point(slug, event) {
   if (event.pointerType !== 'mouse') return;
+  if (slug !== current.value) new Image().src = `/plates/${slug}.webp`;
   clearTimeout(timer);
   // A short wait, so crossing the list doesn't draw every plate on the way.
-  timer = setTimeout(() => { current.value = slug; }, 90);
+  timer = setTimeout(show, 90, slug);
 }
+
+onBeforeUnmount(() => clearTimeout(timer));
 
 const LEAD = 8;
 const day = computed(() => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(latest.date)));
@@ -26,13 +51,21 @@ const day = computed(() => new Intl.DateTimeFormat('en-GB', { day: 'numeric', mo
 
 <template>
   <section class="home-topics" aria-labelledby="home-topics">
-    <figure class="home-plate" :style="plateStyle(current)">
-      <div class="home-plate-art"><AtlasPlate :name="current" /></div>
-      <figcaption>
-        <b>{{ PLATES[current].why }}</b>
-        <a class="atlas-credit" :href="PLATES[current].href">{{ plateCredit(current) }}</a>
-      </figcaption>
-    </figure>
+    <div class="home-plates">
+      <figure
+        v-for="sheet in sheets"
+        :key="sheet.id"
+        :class="['home-plate', { 'is-in': sheet.shown }]"
+        :style="plateStyle(sheet.slug)"
+        :inert="sheet.slug !== current"
+      >
+        <div class="home-plate-art"><AtlasPlate :name="sheet.slug" @drawn="drawn(sheet)" /></div>
+        <figcaption>
+          <b>{{ PLATES[sheet.slug].why }}</b>
+          <a class="atlas-credit" :href="PLATES[sheet.slug].href">{{ plateCredit(sheet.slug) }}</a>
+        </figcaption>
+      </figure>
+    </div>
     <div>
       <h2 id="home-topics">Index of topics</h2>
       <ul class="home-index" @pointerleave="timer && clearTimeout(timer)">
@@ -41,7 +74,7 @@ const day = computed(() => new Intl.DateTimeFormat('en-GB', { day: 'numeric', mo
           :key="topic.slug"
           :class="{ 'is-shown': topic.slug === current }"
           @pointerenter="point(topic.slug, $event)"
-          @focusin="current = topic.slug"
+          @focusin="show(topic.slug)"
         >
           <a class="home-index-topic" :href="withBase(`/topics/${topic.slug}`)">{{ topic.title }}</a>{{ ' ' }}
           <span class="home-index-count">{{ topic.count }}</span>{{ ' ' }}

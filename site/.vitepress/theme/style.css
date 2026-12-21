@@ -78,6 +78,7 @@
   --dur-press: 120ms;
   --scale-press: 0.97;
   --dur-hover: 150ms;
+  --dur-plate: 320ms;
   --dur-row-out: 100ms;
 }
 
@@ -1231,13 +1232,24 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   padding-block: var(--space-4xl) 6rem;
 }
 
-.vp-doc .home-plate {
+.home-plates {
   position: sticky;
   top: calc(var(--vp-nav-height) + var(--space-xl));
   display: grid;
-  grid-template-rows: minmax(0, 1fr) auto;
   height: min(40rem, 82svh);
+}
+
+.vp-doc .home-plate {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 0;
   margin: 0;
+  opacity: 0;
+}
+
+.vp-doc .home-plate.is-in {
+  opacity: 1;
 }
 
 .home-plate-art,
@@ -1933,9 +1945,8 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .home-plate,
-  .home-plate-art {
-    transition: background-color var(--dur-hover) ease;
+  .home-plate {
+    transition: opacity var(--dur-plate) ease;
   }
 
   .atlas-shelf a {
@@ -1960,7 +1971,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
     padding-block: 40px 4rem;
   }
 
-  .vp-doc .home-plate {
+  .home-plates {
     position: static;
     height: 32rem;
   }

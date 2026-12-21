@@ -4,6 +4,7 @@ import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { PLATES } from '../plates.js';
 
 const props = defineProps({ name: { type: String, required: true } });
+defineEmits(['drawn']);
 const canvas = ref(null);
 // Light ink on a dark paper draws the lights of the artwork; dark ink draws its shadows.
 const LIGHT_INK = ['green', 'ox', 'black', 'navy'];
@@ -44,6 +45,7 @@ onBeforeUnmount(() => {
     ref="canvas"
     class="atlas-print"
     aria-hidden="true"
+    @plate-drawn="$emit('drawn')"
     :data-src="`/plates/${name}.webp`"
     :data-src-wide="`/plates/${name}-wide.webp`"
     v-bind="art"

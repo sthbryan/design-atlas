@@ -356,7 +356,8 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | `--ease-out` | cubic-bezier(0.23, 1, 0.32, 1) | Button press |
 | `--dur-press` | 120ms | Button press, lifting a spine |
 | `--scale-press` | 0.97 | Button press |
-| `--dur-hover` | 150ms | Link, nav and control colour, home paper, wall description; page crossfade |
+| `--dur-hover` | 150ms | Link, nav and control colour, wall description; page crossfade |
+| `--dur-plate` | 320ms | The home print fading in whole over the last one, once it is drawn |
 | `--dur-row-out` | 100ms | Search result highlight fade-out; it appears at 0ms |
 
 - Filtering, search results and lists that open are instant. The plate resolves over 1.1s. Under reduced motion only colour changes remain.
