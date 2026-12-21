@@ -930,7 +930,11 @@ function pageProbe(cssPath, pageTools, MAX_PIXEL) {
     if (el.localName === 'p' || el.localName === 'li') {
       const normal = style.lineHeight === 'normal';
       const lh = normal ? fs * 1.2 : parseFloat(style.lineHeight);
-      const lines = Math.round(r.height / lh);
+      const range = document.createRange();
+      range.selectNodeContents(el);
+      const tops = [];
+      for (const box of range.getClientRects()) if (box.width > 1 && !tops.some((top) => Math.abs(top - box.top) < fs * 0.6)) tops.push(box.top);
+      const lines = tops.length;
       if (lh && lines > 1 && lh / fs < 1.3) {
         tight.count += 1;
         if (tight.samples.length < SAMPLES) tight.samples.push({ selector: cssPath(el), ratio: round(lh / fs), line_height: normal ? 'normal' : round(lh), font_size: round(fs), lines });

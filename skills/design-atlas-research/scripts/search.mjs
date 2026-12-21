@@ -207,12 +207,12 @@ function distance(a, b, max) {
 
 const derivedFrom = (word, term) => [`${term}y`, `${term}${term.at(-1)}y`, `${term}ish`].includes(word);
 
-function closest(word, candidates, df) {
+function closest(word, candidates, df, minimum) {
   if (word.length < 4 || /\d/.test(word)) return null;
   const max = word.length >= 6 ? 2 : 1;
   let best = null;
   for (const term of candidates) {
-    if (term.length < 3) continue;
+    if (term.length < 3 || (df.has(term) && df.get(term) < minimum)) continue;
     const d = distance(word, term, max);
     if (d > max) continue;
     const pick = !best || d < best.d || (d === best.d && ((df.get(term) ?? 0) > (df.get(best.term) ?? 0)
@@ -256,7 +256,7 @@ export function planQuery(query, corpus, { synonyms, filters, visualStyles = new
       base.push([word, 1]);
       continue;
     }
-    const found = closest(word, candidates, corpus.df);
+    const found = closest(word, candidates, corpus.df, realWords.has(word) ? 1 : 3);
     const fix = found && (!realWords.has(word) || derivedFrom(word, found.term)) ? found : null;
     if (fix && !base.some(([term]) => term === fix.term)) {
       base.push([fix.term, FUZZY_WEIGHT[fix.d]]);
