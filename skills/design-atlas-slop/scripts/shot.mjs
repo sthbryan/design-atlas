@@ -83,7 +83,8 @@ Options:
                        background colours, gradients, gradient text, corner radii,
                        shadows, blur, transitions, the hero (h1, alignment, calls
                        to action, pill above), rows of equal icon cards, emoji
-                       icons, icon sets, generator leftovers, em dashes and the
+                       icons, icon sets, generator leftovers, metadata, dead links, proof
+                       blocks, scroll reveals, image hosts, em dashes and the
                        visible headings, buttons and paragraphs
   --click-log          only with --local: after load, click each visible button,
                        summary, role=button element and in-page link (up to
@@ -1118,6 +1119,61 @@ function pageFacts(cssPath) {
     if (m) leftovers.push(m[0]);
   }
 
+  const metaContent = (sel) => document.querySelector(sel)?.getAttribute('content') || null;
+  const iconLink = document.querySelector('link[rel~="icon"]');
+  const meta = {
+    description: clip(metaContent('meta[name="description"]'), 200) || null,
+    og_image: metaContent('meta[property="og:image"]') || metaContent('meta[name="twitter:image"]'),
+    favicon: iconLink ? iconLink.getAttribute('href') : null,
+  };
+
+  const anchors = [...document.querySelectorAll('a, [role="button"], button')];
+  let deadLinks = 0;
+  const deadSamples = [];
+  for (const a of anchors) {
+    if (outOfTime()) break;
+    const href = a.localName === 'a' ? (a.getAttribute('href') ?? '') : null;
+    const dead = a.localName === 'a' && (href === '' || href === '#' || /^javascript:/i.test(href));
+    if (!dead || !visible(a, getComputedStyle(a)) || !(a.innerText || '').trim()) continue;
+    deadLinks += 1;
+    if (deadSamples.length < 5) deadSamples.push(clip(a.innerText, 40));
+  }
+
+  const quoteBlocks = [...document.querySelectorAll('blockquote, figure, [class*="testimonial" i], [class*="review" i], [class*="quote" i]')].filter((el) => !el.querySelector('blockquote, [class*="testimonial" i]') || el.localName === 'blockquote');
+  const testimonials = [];
+  for (const el of quoteBlocks.slice(0, 30)) {
+    if (outOfTime()) break;
+    const text = (el.closest('figure, li, article, [class*="testimonial" i], [class*="card" i]') || el).innerText || '';
+    if (text.length < 30 || text.length > 900) continue;
+    const lines = text.split('\n').map((l) => l.trim()).filter(Boolean);
+    const attribution = lines.slice(1).find((l) => l.length < 60) || '';
+    testimonials.push({ text: clip(lines[0], 80), attribution: clip(attribution, 60) });
+  }
+  const stars = (document.body?.innerText.match(/★{5}|⭐{5}|5\.0 ?(stars?|★)/g) || []).length;
+
+  const revealSelectors = '[data-aos], [data-sal], [data-scroll], [data-animate], [data-framer-appear-id], .wow, [class*="aos-" i], [class*="fade-up" i], [class*="fade-in" i], [class*="reveal" i], [class*="animate-on-scroll" i], [class*="motion-safe:animate" i], [class*="animate-fade" i], [class*="animate-slide" i]';
+  const reveals = document.querySelectorAll(revealSelectors).length;
+  let settledReveals = 0;
+  for (const el of document.querySelectorAll('[style*="opacity"]')) {
+    const st = el.getAttribute('style') || '';
+    if (/opacity:\s*1\b/.test(st) && /transform:\s*(none|translate[XY]?\(0(px)?\)|translateY\(0px\))/.test(st)) settledReveals += 1;
+    if (settledReveals > 500) break;
+  }
+  let hiddenBelow = 0;
+  for (const el of document.querySelectorAll('section, h2, h3, p, img, li')) {
+    if (outOfTime() || hiddenBelow > 200) break;
+    const r = el.getBoundingClientRect();
+    if (r.top + scrollY < viewH || r.height === 0) continue;
+    const st = getComputedStyle(el);
+    if (Number(st.opacity) === 0 && st.transform !== 'none') hiddenBelow += 1;
+  }
+
+  const images = [...document.querySelectorAll('img')].map((img) => ({ src: img.currentSrc || img.src || '', alt: img.alt || '' }));
+  const hostOf = (src) => { try { return new URL(src, location.href).hostname; } catch { return ''; } };
+  const imageHosts = {};
+  for (const img of images) { const h = hostOf(img.src); if (h) imageHosts[h] = (imageHosts[h] || 0) + 1; }
+  const generatedImages = images.filter((img) => /dall[-_ ]?e|midjourney|stable[-_ ]?diffusion|ai[-_ ]generated|generated[-_ ]image|leonardo\.ai|firefly/i.test(`${img.src} ${img.alt}`)).length;
+
   return {
     title: clip(document.title, 120),
     lang: document.documentElement.lang || null,
@@ -1141,6 +1197,17 @@ function pageFacts(cssPath) {
     emoji_icons: emojiIcons,
     icon_sets: iconSets,
     leftovers,
+    meta,
+    dead_links: deadLinks,
+    dead_link_samples: deadSamples,
+    testimonials,
+    five_star_marks: stars,
+    scroll_reveals: reveals,
+    hidden_below_fold: hiddenBelow,
+    settled_reveals: settledReveals,
+    image_count: images.length,
+    image_hosts: imageHosts,
+    generated_images: generatedImages,
     headings,
     h1,
     buttons,
