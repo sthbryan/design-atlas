@@ -9,7 +9,7 @@
       "expectations": [
         "The brief lists between 2 and 5 references",
         "Every reference cites a sites/<slug>.md path whose slug exists in sites.json",
-        "At least one cited site is tagged landing-pages or cta in sites.json",
+        "At least one cited site is tagged landing-pages or page-sections in sites.json",
         "Every references-table row names a pattern to borrow and a source (an atlas page, a style file or a URL that was opened)",
         "The brief states which atlas location was used (local clone or bundled snapshot)",
         "The transcript shows no more than 2 topics/*.md reads and no more than 5 sites/*.md reads",
@@ -69,12 +69,12 @@
     {
       "id": 6,
       "prompt": "brief for a 404 page for a kids' science museum site pls",
-      "expected_output": "A short brief using the error-pages hub that admits the hub is thin and widens to one adjacent hub with a reason.",
+      "expected_output": "A short brief using the page-sections hub, focused on its error pages, that admits the error-page coverage is thin and widens to one adjacent hub with a reason.",
       "files": [],
       "expectations": [
-        "The brief cites at least one site tagged error-pages",
-        "The brief says the error-pages coverage is thin or small",
-        "The brief names one adjacent hub (for example inspiration or navigation) and gives a reason",
+        "The brief cites at least one site tagged page-sections",
+        "The brief says the error-page coverage is thin or small",
+        "The brief names one adjacent hub (for example galleries or navigation) and gives a reason",
         "Every cited site exists in sites.json"
       ]
     },

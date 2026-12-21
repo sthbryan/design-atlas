@@ -6,12 +6,12 @@
     {
       "id": "pricing-hubs",
       "eval": 1,
-      "args": ["--topic", "landing-pages,cta", "--min-verdict", "useful", "--limit", "5"],
+      "args": ["--topic", "landing-pages,page-sections", "--min-verdict", "useful", "--limit", "5"],
       "assertions": [
         { "kind": "locationIs", "value": "bundled" },
         { "kind": "countRange", "min": 2, "max": 5 },
         { "kind": "totalMin", "min": 2 },
-        { "kind": "anyTopicIn", "values": ["landing-pages", "cta"] },
+        { "kind": "anyTopicIn", "values": ["landing-pages", "page-sections"] },
         { "kind": "allVerdictsIn", "values": ["useful", "very-useful"] },
         { "kind": "everyRowHasPath" }
       ]

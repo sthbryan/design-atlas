@@ -59,11 +59,11 @@ Map the request to one to three hubs.
 
 | The request is about | Hubs |
 |---|---|
-| A landing, launch or pricing page, a hero | `landing-pages`, `cta`, `inspiration` |
+| A landing, launch or pricing page, a hero | `landing-pages`, `page-sections`, `inspiration` |
 | A game launch, entertainment or cinematic site | `landing-pages`, `inspiration`, `motion` |
 | Brutalist, raw or neo-brutalist look | `inspiration`, `typography-and-styles` |
 | A consumer brand, product or youth-facing site | `landing-pages`, `inspiration`, `typography-and-styles` |
-| Navbars, menus, footers | `navigation`, `footers` |
+| Navbars, menus, footers | `navigation`, `page-sections` |
 | Dashboards, settings, tables, forms | `components`, `ux-patterns`, `data-viz` |
 | Charts, KPIs, small data displays | `data-viz`, `components` |
 | Chat or agent product UI | `ai-interfaces`, `components` |
@@ -74,7 +74,8 @@ Map the request to one to three hubs.
 | WebGL, shaders, 3D | `3d-and-shaders` |
 | Icons, illustrations, store visuals | `icons`, `assets` |
 | Interface sounds | `sound` |
-| 404 and other dead-end pages | `error-pages` |
+| Footers, calls to action, 404s and other dead ends | `page-sections` |
+| Many sites side by side by style or industry | `galleries` |
 | What to base a DESIGN.md on | `design-md` |
 | An MCP server, CLI, registry or prompt for the agent | `agents-and-prompts` |
 
