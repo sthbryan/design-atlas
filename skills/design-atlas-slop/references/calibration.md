@@ -17,6 +17,19 @@ How the mechanical layer was tuned, so later changes can be checked against the 
 
 A/B pair: plain prompt 27 mechanical, jury 30 to 38, final 34. Studio build 0 mechanical, jury 22 to 27, final 14. All six jurors flagged the same two gaps in both versions: every section opening with the same heading-and-grey-paragraph split, and no picture of the real product or place.
 
+## Result at catalogue 2026-12-21, second run
+
+Twenty-four fresh captures: twelve designed sites (Stripe, Linear, Vercel, Apple, Figma, Notion, Raycast, Arc, Are.na, GitHub, Basecamp, this site) and the same twelve builder pages.
+
+| Set | Before the new signals | After |
+|---|---|---|
+| Designed sites | mean 24, 0 to 53 | mean 24, 0 to 53 |
+| Builder output | mean 41, 17 to 75 | mean 50, 27 to 83 |
+
+No new signal fired on a designed site. Default metadata fired on nine of twelve builder pages, links to `#` on four, missing social cards on five, placeholder testimonials on two and scripted scroll reveals on one.
+
+Rejected in this run: a "trusted by" logo wall with unlinked logos fired on Figma and Raycast as often as on builder pages, and counting settled `opacity: 1; transform: none` styles below 20 fired on Stripe and Figma. Placeholder, stock and AI-generated images fired on neither set; they stay because each is a direct leftover, covered by tests.
+
 ## What the runs changed
 
 - Current builder output avoids the old tells (Inter, violet gradients) and lands on a newer default: a display serif over a grotesk with mono labels, cream with a rust accent, numbered steps and three price tiers. Signals `editorial-default-pairing`, `warm-editorial-palette` and `stock-sections` cover it.
