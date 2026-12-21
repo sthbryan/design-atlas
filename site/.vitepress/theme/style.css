@@ -1135,10 +1135,6 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   text-wrap: balance;
 }
 
-.vp-doc h2 .header-anchor {
-  top: 0;
-}
-
 .vp-doc > div > h2 {
   margin-top: var(--space-4xl);
 }
@@ -1245,7 +1241,12 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   grid-template-rows: minmax(0, 1fr) auto;
   min-height: 0;
   margin: 0;
-  opacity: 0;
+  /* Not 0: the browser skips painting what it can't show, and the fade would start with a jolt. */
+  opacity: 0.001;
+}
+
+.home-plate:not(:only-child) {
+  will-change: opacity;
 }
 
 .vp-doc .home-plate.is-in {
@@ -2133,8 +2134,18 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 }
 
 .vp-doc .skill-tabs a[aria-current] {
+  position: relative;
   color: var(--color-text);
-  box-shadow: inset 0 calc(-1 * var(--mark-width)) var(--color-text);
+}
+
+/* Named, so it slides from one tab to the other when the page changes. */
+.vp-doc .skill-tabs a[aria-current]::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: var(--mark-width);
+  background: var(--color-text);
+  view-transition-name: skill-tab;
 }
 
 .vp-doc .skill-tabs + h1 {
@@ -2296,7 +2307,50 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   outline: none;
 }
 
-/* A page title needs no link to itself. */
-.vp-doc h1 .header-anchor {
+/* The search index reads these links, so they stay in the markup, unseen. */
+.vp-doc .header-anchor {
   display: none;
+}
+
+/* Copy: a word in the corner of the block, always there. */
+.vp-doc [class*='language-'] > .lang {
+  display: none;
+}
+
+.vp-doc [class*='language-'] > pre {
+  padding-right: 6rem;
+}
+
+.vp-doc.vp-doc [class*='language-'] > button.copy {
+  top: 0.625rem;
+  right: 0.625rem;
+  width: auto;
+  height: 2.5rem;
+  padding: 0 0.875rem;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--color-night-muted);
+  font: var(--weight-strong) var(--text-sm)/1 var(--font-body);
+  opacity: 1;
+  transition: background-color var(--dur-hover) ease, color var(--dur-hover) ease, transform var(--dur-press) var(--ease-out);
+}
+
+.vp-doc.vp-doc [class*='language-'] > button.copy::before {
+  all: unset;
+  content: 'Copy';
+}
+
+.vp-doc.vp-doc [class*='language-'] > button.copy:hover,
+.vp-doc.vp-doc [class*='language-'] > button.copy.copied {
+  background: color-mix(in srgb, var(--color-night-text) 14%, transparent);
+  color: var(--color-night-text);
+}
+
+.vp-doc.vp-doc [class*='language-'] > button.copy:active {
+  transform: scale(var(--scale-press));
+}
+
+.vp-doc.vp-doc [class*='language-'] > button.copy.copied::before {
+  content: 'Copied';
 }

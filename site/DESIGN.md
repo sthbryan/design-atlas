@@ -315,7 +315,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 
 ## Shapes
 
-- Papers, prints, spines and rows are square. `sm` 4px on badges, inline code and keys; `md` 6px on every control (search field, filters, buttons, lists that open from them) and on code blocks; `lg` 10px on the home paths and the example session window.
+- Papers, prints, spines and rows are square. `sm` 4px on badges, inline code and keys; `md` 6px on every control (search field, filters, buttons, lists that open from them) and on code blocks; `lg` 10px on the home paths, the example session window and the terminal of the Studio demo.
 
 ## Components
 
@@ -338,16 +338,17 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Result count | body-sm, `role="status"` | "1,321 sites", "2 sites found" |
 | Gazetteer row | `gazetteer-row`: a bar in the paper of the first topic, name, description, then four slots in a fixed order: verdict, licence class, agent channels and reviewed date | Name underlines on hover; stale and broken rows add a badge |
 | Legend | Muted body-sm above each list | Explains the three licence glyphs |
-| Code | `code-block`, `code-inline` | VitePress copy button |
+| Code | `code-block`, `code-inline` | "Copy" in `night-muted` at the top right, always visible; a light ground on hover; reads "Copied" after a click |
 | Search palette | VitePress local search with `border-control` edges, no shadow | Results are ruled rows; selection on `accent-soft`; matches underlined, whole words only |
 | Button | `button`, `border-control` edge | `button-hover`; press scale; 44px on coarse pointers |
 | Home paths | `button-primary` and an outlined link, 48px | `button-primary-hover`; stretch on narrow screens |
 | Home plate | Full-bleed engraving drawn by `public/plate.js` with Atkinson dithering at device-pixel resolution; `side` or `band` layout; edges dissolve through the dither; caption like a wall label | Static under reduced motion; no pointer spotlight on touch |
 | Badge | `badge-ship`, `badge-conditional`, `badge-look-only`, `badge-broken`, glyph plus word | Static |
-| Example session | A window with a title bar on `surface`; your messages as `surface-raised` bubbles; steps as a ruled list in mono. The Studio session shows CC0 photographs of real ceramics on the example's own dark ground | Tabs per skill; Before and After toggle as a radio group |
+| Example session | A window with a title bar on `surface`; your messages as `surface-raised` bubbles; steps as a ruled list in mono. | Tabs per skill: the paper of the selected skill slides behind its name |
+| Studio demo | A terminal modelled on Lena, in its own dark colours in both themes, above the Studio session; tabs grouped by project, the one waiting first | Plays 18s in a loop while on screen, with Pause; Before and After; tabs and the answer button work; stops at the question under reduced motion |
 | Skill steps | A ruled table of one job; the skill that leads each step sits on its own paper, helpers in `text-muted` | Skill names link to their band; stacks under 768px |
 | Recommended skills | Ruled rows: name in Besley, what it does, install command | Stacks under 768px |
-| Skill tabs | "Ours" and "By other people" above the title of both skill pages; a 2px mark under the current one | Hover, current |
+| Skill tabs | "Ours" and "By other people" above the title of both skill pages; a 2px mark under the current one | Hover, current; the mark slides between the two pages |
 
 - Icons: Phosphor Regular, 16px, inline sprite.
 - Out of scope: sortable columns, a sticky table header, tooltips.
@@ -360,7 +361,8 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | `--dur-press` | 120ms | Button press, lifting a spine |
 | `--scale-press` | 0.97 | Button press |
 | `--dur-hover` | 150ms | Link, nav and control colour, wall description; page crossfade |
-| `--dur-plate` | 320ms | The home print fading in whole over the last one, once it is drawn |
+| `--dur-plate` | 320ms | The home print fading in whole over the last one, once it is drawn and painted |
+| Slide | 260 to 420ms, `--ease-out` | The ground behind a selected tab or toggle; a terminal tab changing place in the Studio demo |
 | `--dur-row-out` | 100ms | Search result highlight fade-out; it appears at 0ms |
 
 - Filtering, search results and lists that open are instant. The plate resolves over 1.1s. Under reduced motion only colour changes remain.

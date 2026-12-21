@@ -1,10 +1,11 @@
 <script setup>
 // One shortened session per Design Atlas skill, drawn as a chat and switched with tabs.
 import { nextTick, onMounted, ref, watch } from 'vue';
-import { withBase } from 'vitepress';
+import { plateStyle } from '../plates.js';
+import StudioDemo from './StudioDemo.vue';
 
 const tabs = [
-  { id: 'studio', skill: 'design-atlas-studio', label: 'Studio', scene: 'A pottery studio gets the same message all week: is my piece out of the kiln yet?' },
+  { id: 'studio', skill: 'design-atlas-studio', label: 'Studio', scene: 'Six terminal tabs, all called zsh, and an agent in one of them has been waiting for you for ten minutes.' },
   { id: 'research', skill: 'design-atlas-research', label: 'Research', scene: 'A team wants a better 404 page than the default “Not found”.' },
   { id: 'ui', skill: 'design-atlas-ui', label: 'UI', scene: 'A project that keeps its design in DESIGN.md needs a dark theme.' },
   { id: 'slop', skill: 'design-atlas-slop', label: 'Slop', scene: 'A founder worries their new landing page looks like every other startup site.' },
@@ -14,11 +15,11 @@ const active = ref('studio');
 const tablist = ref(null);
 const indicator = ref(null);
 
-// Slide the underline to the selected tab. Until this runs (before hydration) the selected tab keeps its own border.
+// Slide the paper to the selected tab. Until this runs (before hydration) the tab has its own.
 function moveIndicator() {
   const button = tablist.value?.querySelector('[aria-selected="true"]');
   if (!button) return;
-  indicator.value = { transform: `translateX(${button.offsetLeft}px)`, width: `${button.offsetWidth}px` };
+  indicator.value = { ...plateStyle(active.value), transform: `translateX(${button.offsetLeft}px)`, width: `${button.offsetWidth}px` };
 }
 onMounted(() => {
   moveIndicator();
@@ -37,23 +38,10 @@ function onKey(event, index) {
   document.getElementById(`skill-example-tab-${tabs[next].id}`)?.focus();
 }
 
-const before = [
-  { piece: 'Vase', made: '6 Dec', status: 'In progress' },
-  { piece: 'Tea bowl', made: '2 Dec', status: 'In progress' },
-  { piece: 'White bowl', made: '4 Dec', status: 'In progress' },
-  { piece: 'Plate', made: '10 Dec', status: 'In progress' },
-];
-const others = [
-  { name: 'Tea bowl', photo: 'tea-bowl', note: 'Ready to collect from shelf C3' },
-  { name: 'White bowl', photo: 'bowl', note: 'In the kiln until Friday at 10:00' },
-  { name: 'Plate', photo: 'plate', note: 'Drying. First firing on Monday' },
-];
-const photo = (name) => withBase(`/examples/${name}.webp`);
-const compare = ref('after');
 const studioChecks = [
-  'Works on a phone, a tablet and a desktop, in light and dark',
-  'Works with only a keyboard and with a screen reader',
-  'When the kiln log is late, the date says “waiting on the kiln log” instead of guessing',
+  'Every tab works with a keyboard, and its state is written out, not only coloured',
+  'It fits a window as narrow as 320 pixels',
+  'With reduced motion on, tabs change place without sliding',
 ];
 const finds = [
   { name: '404 Gallery', href: '/sites/404-gallery', take: 'Ninety 404s grouped by industry. Each joke is about what that company sells.', date: '30 Oct 2026' },
@@ -82,6 +70,7 @@ const tells = [
         :key="tab.id"
         type="button"
         role="tab"
+        :style="plateStyle(tab.id)"
         :aria-selected="active === tab.id"
         :aria-controls="`skill-example-${tab.id}`"
         :tabindex="active === tab.id ? 0 : -1"
@@ -102,76 +91,45 @@ const tells = [
     >
       <p class="scene"><span class="tag">Example</span>{{ tab.scene }}</p>
 
+      <StudioDemo v-if="tab.id === 'studio'" />
+
       <div class="window">
         <p class="window-bar"><span>Your agent</span><code>{{ tab.skill }}</code></p>
 
       <ol v-if="tab.id === 'studio'" class="chat">
         <li class="msg msg--you">
           <p class="who">You</p>
-          <p>Members of our pottery studio keep messaging to ask if their pieces are out of the kiln. Redesign the My pieces page in the members app. Show me options first.</p>
+          <p>I keep six tabs open in our terminal app and they're all called zsh. When an agent stops to ask me something, I find out ten minutes later. Show me options first.</p>
         </li>
         <li class="msg msg--skill">
           <p class="who">Studio</p>
           <ul class="steps">
-            <li>Read the My pieces page, <code>DESIGN.md</code> and three weeks of member messages: 58 of 71 asked when a piece would be ready</li>
-            <li>Read the kiln log: every piece goes through a bisque firing and a glaze firing, and each one ends at a known time</li>
+            <li>Read the tab bar, <code>DESIGN.md</code> and what each session reports about itself</li>
+            <li>The app already knows the project, the command and whether it is waiting. The tabs show none of it</li>
           </ul>
-          <p>Today the page says “In progress” for a bowl cooling in the kiln and for a vase nobody has glazed yet. Members can't tell which wait is theirs. Two ways to fix that:</p>
-          <div class="versions">
-            <div class="screen" role="img" aria-label="Sketch A: a large photo of the vase that needs glazing by Thursday, with the member's three other pieces in a row under it">
-              <p class="screen-title">A. Your shelf</p>
-              <div class="sketch-shelf">
-                <img :src="photo('vase')" alt="" width="900" height="1220" loading="lazy" />
-                <p><b>Needs you</b>Glaze by Thursday</p>
-                <img v-for="o in others" :key="o.photo" :src="photo(o.photo)" alt="" width="720" height="560" loading="lazy" />
-              </div>
+          <p>Three ways to show it:</p>
+          <div class="sketches">
+            <div role="img" aria-label="Sketch A: a sidebar with the tabs grouped by project; the one that needs you is first, in amber">
+              <div class="sketch sketch--list"><b /><i /><i /><i /><i /></div>
             </div>
-            <div class="screen" role="img" aria-label="Sketch B: the studio's kiln schedule, with the member's pieces listed under the firing they are in">
-              <p class="screen-title">B. Kiln schedule</p>
-              <ol class="sketch-kiln">
-                <li><b>Thursday 18:00, glaze firing</b>White bowl</li>
-                <li><b>Monday 09:00, first firing</b>Plate</li>
-                <li><b>Not in a firing</b>Tea bowl, on shelf C3<br>Vase, needs glaze</li>
-              </ol>
+            <div role="img" aria-label="Sketch B: all six sessions tiled in a grid, one with an amber edge">
+              <div class="sketch sketch--wall"><i /><i /><b /><i /><i /><i /></div>
             </div>
+            <div role="img" aria-label="Sketch C: one full terminal with an amber line at the bottom">
+              <div class="sketch sketch--line"><i /><b /></div>
+            </div>
+            <p><strong>A. Sidebar.</strong> Tabs by project, with what each one is doing.</p>
+            <p><strong>B. Wall.</strong> You see everything at once, and can read none of it.</p>
+            <p><strong>C. One line.</strong> It says something is waiting. You still have to find it.</p>
           </div>
-          <p><strong>A</strong> answers what members ask: where is my piece, and is it waiting for me? <strong>B</strong> is how the studio thinks, and the vase that needs them ends up last. I'd go with <strong>A</strong> and use B's firing times for its dates. Which one?</p>
+          <p>I'd go with <strong>A</strong>. It is the only one that says who needs you and takes you there. Which one?</p>
         </li>
-        <li class="msg msg--you msg--short"><p class="who">You</p><p>A.</p></li>
+        <li class="msg msg--you"><p class="who">You</p><p>A, and put the one waiting for me first.</p></li>
         <li class="msg msg--skill">
           <p class="who">Studio</p>
-          <p>Built A with your app's own components. Here it is next to the page you had:</p>
-          <div class="compare" role="radiogroup" aria-label="Compare the page">
-            <button type="button" role="radio" :aria-checked="compare === 'before'" @click="compare = 'before'">Before</button>
-            <button type="button" role="radio" :aria-checked="compare === 'after'" @click="compare = 'after'">After</button>
-          </div>
-          <div v-if="compare === 'before'" class="app" role="img" aria-label="Before: a table of four pieces by the date they were made, every one marked In progress">
-            <div class="app-bar"><strong>My pieces</strong><span>4 pieces</span></div>
-            <table class="app-table">
-              <thead><tr><th>Piece</th><th>Made</th><th>Status</th></tr></thead>
-              <tbody><tr v-for="b in before" :key="b.piece"><td>{{ b.piece }}</td><td>{{ b.made }}</td><td><span class="flat">{{ b.status }}</span></td></tr></tbody>
-            </table>
-          </div>
-          <div v-else class="studio" role="img" aria-label="After: a large photo of the vase with the words Your vase needs glazing, by Thursday at 18:00 to be ready on Friday, and a button to book a glazing slot. Below it, three photos: the tea bowl is ready on shelf C3, the white bowl is in the kiln until Friday at 10:00, and the plate is drying until Monday.">
-            <div class="studio-lead">
-              <img :src="photo('vase')" alt="" width="900" height="1220" loading="lazy" />
-              <div>
-                <strong>Your vase needs glazing</strong>
-                <p>Do it by Thursday at 18:00 and it goes in this week's firing. You can take it home on Friday.</p>
-                <span class="studio-button">Book a glazing slot</span>
-              </div>
-            </div>
-            <ul class="studio-others">
-              <li v-for="o in others" :key="o.photo">
-                <img :src="photo(o.photo)" alt="" width="720" height="560" loading="lazy" />
-                <strong>{{ o.name }}</strong><span>{{ o.note }}</span>
-              </li>
-            </ul>
-          </div>
-          <p>I checked it before handing it over:</p>
+          <p>Built. It is the window above, playing the same work before and after. I checked it before handing it over:</p>
           <ul class="checks"><li v-for="c in studioChecks" :key="c">{{ c }}</li></ul>
-          <p class="finding"><span class="severity">Fixed</span> On a phone, the photo pushed the button off the first screen. The photo is now shorter there, so the button shows without scrolling.</p>
-          <p class="photo-credit">Photos: <a href="https://clevelandart.org/art/2022.196">vase</a>, <a href="https://clevelandart.org/art/1942.132">tea bowl</a>, <a href="https://clevelandart.org/art/1918.457">white bowl</a> and <a href="https://clevelandart.org/art/1983.8">plate</a>, Cleveland Museum of Art, CC0</p>
+          <p class="finding"><span class="severity">Fixed</span> Tabs jumped when one started waiting, and you lost the one you were reading. Now they slide to their new place.</p>
         </li>
       </ol>
 
@@ -282,7 +240,6 @@ small {
   position: relative;
   display: flex;
   gap: 0.25rem;
-  border-bottom: 1px solid var(--color-border);
 }
 
 @media (max-width: 29.999rem) {
@@ -291,21 +248,14 @@ small {
     overflow-x: auto;
     scrollbar-width: none;
   }
-
-  .tabs button {
-    padding-inline: 0.625rem;
-  }
 }
 
 .tabs button {
-  margin-bottom: -1px;
-  padding: 0.5rem 1rem;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  background: none;
-  font: inherit;
-  font-size: 0.9375rem;
-  font-weight: 500;
+  position: relative;
+  min-height: 2.75rem;
+  padding: 0 1.125rem;
+  border-radius: 6px;
+  font: var(--weight-heading) 1.0625rem/1 var(--font-heading);
   color: var(--color-text-muted);
   cursor: pointer;
 }
@@ -315,8 +265,8 @@ small {
 }
 
 .tabs button[aria-selected='true'] {
-  border-bottom-color: var(--color-text);
-  color: var(--color-text);
+  background: var(--paper);
+  color: var(--ink);
 }
 
 .tabs button:focus-visible,
@@ -331,20 +281,21 @@ small {
 
 .tab-indicator {
   position: absolute;
-  bottom: -1px;
+  inset-block: 0;
   left: 0;
   width: 0;
-  height: 2px;
-  background: var(--color-text);
+  border-radius: 6px;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--color-border);
 }
 
 .tabs--measured button[aria-selected='true'] {
-  border-bottom-color: transparent;
+  background: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .tab-indicator {
-    transition: transform 240ms var(--ease-out), width 240ms var(--ease-out);
+    transition: transform 280ms var(--ease-out), width 280ms var(--ease-out), background-color 280ms ease;
   }
 
   .tabs button {
@@ -416,24 +367,12 @@ small {
   background: var(--color-accent-soft);
 }
 
-.msg--short {
-  max-width: none;
-}
-
 .msg--skill {
   justify-self: start;
   max-width: 90%;
   border: 1px solid var(--color-border);
   border-bottom-left-radius: 0.25rem;
   background: var(--color-surface);
-}
-
-.versions {
-  display: grid;
-  align-items: start;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: 0.75rem;
-  margin: 0.875rem 0;
 }
 
 .screen {
@@ -444,95 +383,9 @@ small {
   font-size: 0.8125rem;
 }
 
-.msg .screen-title {
-  display: flex;
-  justify-content: space-between;
-  gap: 0.5rem;
-  margin: 0;
-  padding: 0.5rem 0.75rem;
-  border-bottom: 1px solid var(--color-border);
-  font-weight: 600;
-}
-
-.screen-title span {
-  font-weight: 400;
-  color: var(--color-text-muted);
-}
-
-.msg .screen-sub {
-  margin: 0;
-  padding: 0.375rem 0.75rem;
-  border-bottom: 1px solid var(--color-border);
-  color: var(--color-text-muted);
-  font-size: 0.75rem;
-}
-
-.msg .row {
-  display: grid;
-  grid-template-columns: 2.75rem 1fr auto;
-  gap: 0.5rem;
-  align-items: center;
-  margin: 0;
-  padding: 0.5rem 0.75rem;
-  border-bottom: 1px solid var(--color-border);
-}
-
-.msg .row:last-child {
-  border-bottom: 0;
-}
-
-.time {
-  align-self: start;
-  padding-top: 0.0625rem;
-  font-variant-numeric: tabular-nums;
-  color: var(--color-text-muted);
-}
-
-.job {
-  display: grid;
-  min-width: 0;
-}
-
-.job strong {
-  font-weight: 600;
-}
-
-.job small,
 .next small {
   color: var(--color-text-muted);
   font-size: 0.75rem;
-}
-
-.end {
-  display: grid;
-  justify-items: end;
-  gap: 0.25rem;
-}
-
-.status {
-  color: var(--color-text-muted);
-  font-size: 0.75rem;
-  white-space: nowrap;
-}
-
-.mini-button {
-  padding: 0.125rem 0.5rem;
-  border-radius: 0.375rem;
-  background: var(--color-text);
-  color: var(--color-bg);
-  font-size: 0.75rem;
-  font-weight: 600;
-}
-
-.row--risk {
-  box-shadow: inset 3px 0 0 var(--color-warning);
-  background: var(--color-warning-soft);
-}
-
-.row--risk .time,
-.row--risk .status {
-  font-weight: 600;
-  color: var(--color-warning);
 }
 
 .next {
@@ -543,23 +396,8 @@ small {
   border-bottom: 1px solid var(--color-border);
 }
 
-.next-label {
-  font-size: 0.75rem;
-  color: var(--color-text-muted);
-}
-
 .next strong {
   font-size: 0.9375rem;
-}
-
-.fake-button {
-  margin-top: 0.375rem;
-  padding: 0.25rem 0.625rem;
-  border-radius: 0.375rem;
-  background: var(--color-text);
-  color: var(--color-bg);
-  font-size: 0.75rem;
-  font-weight: 600;
 }
 
 .checks,
@@ -761,33 +599,6 @@ small {
   flex-basis: 100%;
   color: var(--color-text-muted);
 }
-.compare {
-  display: inline-flex;
-  gap: 0.25rem;
-  margin: 0.25rem 0 0.75rem;
-  padding: 0.1875rem;
-  border: 1px solid var(--color-border);
-  border-radius: 0.5rem;
-}
-
-.compare button {
-  min-height: 2rem;
-  padding: 0 0.75rem;
-  border-radius: 0.375rem;
-  color: var(--color-text-muted);
-  font-size: 0.8125rem;
-}
-
-.compare button[aria-checked='true'] {
-  background: var(--color-text);
-  color: var(--color-bg);
-  font-weight: 600;
-}
-
-.compare button:focus-visible {
-  outline: 2px solid var(--color-focus);
-  outline-offset: 2px;
-}
 
 .app {
   overflow: hidden;
@@ -798,247 +609,83 @@ small {
   font-size: 0.8125rem;
 }
 
-.app-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.25rem 1rem;
-  padding: 0.75rem 1rem;
-  border-bottom: 1px solid #e3e3df;
-  background: #fff;
-}
-
-.app-bar strong {
-  font-size: 0.9375rem;
-}
-
-.app-bar span {
-  color: #6b6b66;
-}
-
-.app-bar em {
-  font-style: normal;
-  font-weight: 600;
-  color: #b4430f;
-}
-
-.app-table {
-  display: table;
-  width: 100%;
-  margin: 0;
-  border-collapse: collapse;
-}
-
-.app-table th,
-.app-table td {
-  padding: 0.5rem 1rem;
-  border: 0;
-  border-bottom: 1px solid #e3e3df;
-  background: transparent;
-  color: #1b1b1a;
-  text-align: left;
-  font-size: 0.8125rem;
-}
-
-.app-table th {
-  color: #6b6b66;
-  font-weight: 500;
-}
-
-.app-table tr {
-  background: transparent !important;
-  border: 0;
-}
-
-.flat {
-  color: #6b6b66;
-}
-
-@media (max-width: 40rem) {
-  .app-table th:nth-child(2),
-  .app-table td:nth-child(2) {
-    display: none;
-  }
-}
-
-
-.sketch-shelf {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 3px;
-  background: #26282b;
-  color: #f2f0ec;
-}
-
-.sketch-shelf img {
-  width: 100%;
-  height: 5rem;
-  object-fit: cover;
-}
-
-.sketch-shelf img:first-child {
-  height: 8.5rem;
-  object-position: 50% 80%;
-}
-
-.msg .sketch-shelf p {
-  grid-column: span 2;
-  align-self: center;
-  margin: 0;
-  padding: 0.75rem;
-}
-
-.sketch-shelf b {
-  display: block;
-  font-size: 1.125rem;
-}
-
-.sketch-kiln {
-  margin: 0;
-  padding: 0 0.75rem;
-  list-style: none;
-}
-
-.sketch-kiln li {
-  margin: 0;
-  padding: 0.75rem 0;
-}
-
-.sketch-kiln li + li {
-  border-top: 1px solid var(--color-border);
-}
-
-.sketch-kiln b {
-  display: block;
-}
-
 .msg--skill:has(.studio, .app) {
   width: 100%;
 }
 
-/* The finished page is the pottery studio's own, so it has its own colours in both themes. */
-.studio {
-  overflow: hidden;
-  border-radius: 0.5rem;
-  background: #26282b;
-  color: #f2f0ec;
+@media (max-width: 29.999rem) {
+  .tabs button {
+    padding-inline: 0.5rem;
+    font-size: 1rem;
+  }
 }
 
-.studio img {
-  display: block;
-  width: 100%;
-  object-fit: cover;
-}
-
-.studio-lead {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-}
-
-.studio-lead img {
-  height: 26rem;
-  object-position: 50% 70%;
-}
-
-.studio-lead > div {
-  align-self: end;
-  padding: 2rem;
-}
-
-.studio-lead strong {
-  display: block;
-  max-width: 9ch;
-  font-size: clamp(1.75rem, 4vw, 2.75rem);
-  font-weight: 500;
-  line-height: 1.05;
-  letter-spacing: -0.02em;
-}
-
-.msg .studio-lead p {
-  max-width: 34ch;
-  margin: 1rem 0 1.5rem;
-}
-
-.studio-button {
-  display: inline-block;
-  padding: 0.75rem 1.125rem;
-  border-radius: 0.25rem;
-  background: #f2f0ec;
-  color: #26282b;
-  font-weight: 600;
-}
-
-.studio-others {
+.sketches {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.25rem;
-  margin: 0.25rem 0 0;
-  padding: 0;
-  list-style: none;
+  gap: 0.5rem 1rem;
+  margin: 0.875rem 0;
 }
 
-.studio-others li {
+.msg .sketches p {
   margin: 0;
-  padding-bottom: 1.25rem;
-}
-
-.studio-others img {
-  height: 11rem;
-  margin-bottom: 0.75rem;
-}
-
-.studio-others :is(strong, span) {
-  display: block;
-  padding-inline: 1rem;
-}
-
-.studio-others span {
-  color: #c4c2bd;
   font-size: 0.875rem;
 }
 
-.msg .photo-credit {
-  color: var(--color-text-muted);
-  font-size: 0.75rem;
+.sketch {
+  display: grid;
+  gap: 0.375rem;
+  height: 9rem;
+  padding: 0.75rem;
+  border-radius: 6px;
+  background: #111214;
+}
+
+.sketch i {
+  border-radius: 2px;
+  background: #33363b;
+}
+
+.sketch b {
+  border-radius: 2px;
+  background: #e6b45e;
+}
+
+.sketch--list {
+  grid-template: repeat(5, 1fr) / 38% 1fr;
+  gap: 0.375rem 0.75rem;
+}
+
+.sketch--list::after {
+  content: '';
+  grid-area: 1 / 2 / -1;
+  border-radius: 2px;
+  background: #1f2124;
+}
+
+.sketch--list > * {
+  grid-column: 1;
+}
+
+.sketch--wall {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.sketch--line {
+  grid-template-rows: 1fr 0.75rem;
 }
 
 @media (max-width: 40rem) {
-  .studio-lead {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .studio-lead img {
-    height: 14rem;
-  }
-
-  .studio-lead > div {
-    padding: 1.25rem 1rem 1.5rem;
-  }
-
-  .studio-lead strong {
-    max-width: none;
-  }
-
-  .studio-others {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .studio-others li {
-    display: grid;
+  .sketches {
     grid-template-columns: 6rem minmax(0, 1fr);
-    align-content: center;
-    padding: 0;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(3, auto);
+    align-items: center;
   }
 
-  .studio-others img {
-    grid-row: 1 / 3;
-    height: 5rem;
-    margin: 0;
-  }
-
-  .studio-others strong {
-    align-self: end;
+  .sketch {
+    height: 5.5rem;
+    padding: 0.5rem;
   }
 }
 </style>
