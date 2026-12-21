@@ -50,9 +50,9 @@ const before = [
   { piece: 'Plate', made: '10 Dec', status: 'In progress' },
 ];
 const pieces = [
+  { name: 'Bud vase', shape: 'vase', stage: 1, clay: 'bisque', state: 'Waiting for your glaze', note: 'Glaze it by Thu 18:00 to make Friday', action: 'Book a slot', due: true },
   { name: 'Speckled mug', shape: 'mug', stage: 3, clay: 'glazed', state: 'Ready', note: 'On shelf C3 since Wed', action: 'Picked it up' },
   { name: 'Wide bowl', shape: 'bowl', stage: 2, clay: 'kiln', state: 'In the glaze firing', note: 'Out Fri 10:00' },
-  { name: 'Bud vase', shape: 'vase', stage: 1, clay: 'bisque', state: 'Waiting for your glaze', note: 'Glaze it by Thu 18:00 to make Friday', action: 'Book a slot', due: true },
   { name: 'Side plate', shape: 'plate', stage: 0, clay: 'raw', state: 'Drying on the rack', note: 'Bisque firing Mon' },
 ];
 const compare = ref('after');
@@ -164,7 +164,7 @@ const tells = [
               <tbody><tr v-for="b in before" :key="b.piece"><td>{{ b.piece }}</td><td>{{ b.made }}</td><td><span class="flat">{{ b.status }}</span></td></tr></tbody>
             </table>
           </div>
-          <div v-else class="studio" role="img" aria-label="After: four pieces standing on a shelf, each drawn in the colour of its clay. The speckled mug is glazed green and ready on shelf C3. The wide bowl is in the glaze firing, out Friday 10:00. The bud vase is pale bisque and waiting for glaze by Thursday 18:00, with a Book a slot button. The side plate is grey raw clay, drying, bisque firing Monday.">
+          <div v-else class="studio" role="img" aria-label="After: four pieces standing on a shelf, each drawn in the colour of its clay. The speckled mug is glazed green and ready on shelf C3. The wide bowl is in the glaze firing, out Friday 10:00. The bud vase comes first, larger and marked in cobalt: it is pale bisque and waiting for glaze by Thursday 18:00, with a Book a slot button. The side plate is grey raw clay, drying, bisque firing Monday.">
             <div class="studio-head">
               <strong>Your pieces</strong>
               <span class="studio-kiln"><i aria-hidden="true" />Kiln: glaze firing, out Fri 10:00</span>
@@ -973,14 +973,14 @@ const tells = [
 
 /* The built page: the studio's own light plaster palette in both themes, like a real screenshot. */
 .studio {
-  --plaster: #f4efe7;
-  --ink: #2b2620;
-  --ink-soft: #6b6258;
+  --plaster: #eceeeb;
+  --ink: #1f2321;
+  --ink-soft: #565d59;
   --raw: #a29b91;
   --bisque: #ead0b8;
   --glaze: #7fae9c;
   --kiln: #c9b8a6;
-  --due: #a2461f;
+  --due: #24479a;
   padding: 1.25rem 1.25rem 1.5rem;
   border-radius: 0.75rem;
   background: var(--plaster);
@@ -1018,7 +1018,7 @@ const tells = [
 
 .pots {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.7fr) repeat(3, minmax(0, 1fr));
   gap: 1.5rem 1rem;
   margin: 0;
   padding: 0;
@@ -1065,7 +1065,7 @@ const tells = [
   height: 0.375rem;
   margin: -0.125rem -0.5rem 0.5rem;
   border-radius: 2px;
-  background: #cdbfae;
+  background: #c9ccc8;
 }
 
 .pot-name {
@@ -1086,6 +1086,23 @@ const tells = [
   color: var(--due);
 }
 
+.pot.is-due {
+  padding: 0 1rem 1rem;
+  border-left: 3px solid var(--due);
+}
+
+.pot.is-due .pot-art {
+  height: 8.5rem;
+}
+
+.pot.is-due .pot-name {
+  font-size: 1.125rem;
+}
+
+.pot.is-due .pot-btn {
+  background: var(--due);
+}
+
 .pot-track {
   display: flex;
   gap: 3px;
@@ -1096,7 +1113,7 @@ const tells = [
   flex: 1;
   height: 4px;
   border-radius: 2px;
-  background: rgb(43 38 32 / 0.15);
+  background: rgb(31 35 33 / 0.15);
 }
 
 .pot-track .is-on {
@@ -1130,6 +1147,10 @@ const tells = [
   .pots,
   .sketch-shelf {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pot.is-due {
+    grid-column: 1 / -1;
   }
 }
 </style>
