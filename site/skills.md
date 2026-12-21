@@ -1,6 +1,6 @@
 ---
 title: Agent skills
-description: Four skills for coding agents. Studio sketches and builds screens, Research searches the atlas, UI keeps a project to its DESIGN.md, and Slop scores how generic a page looks.
+description: Five skills for coding agents. Studio sketches and builds screens, Research searches the atlas, UI keeps a project to its DESIGN.md, Slop scores how generic a page looks, and Voice writes copy that sounds like a person.
 ---
 
 # Agent skills
@@ -10,13 +10,13 @@ import SkillMap from "./.vitepress/theme/components/SkillMap.vue"
 import SkillExamples from "./.vitepress/theme/components/SkillExamples.vue"
 </script>
 
-A skill is a folder of instructions, sometimes with a script or two, that a coding agent such as Claude Code, Codex or Cursor reads when a task calls for it. Ask your agent to redesign a page and it follows the skill's steps. Design Atlas has four, and each one installs on its own.
+A skill is a folder of instructions, sometimes with a script or two, that a coding agent such as Claude Code, Codex or Cursor reads when a task calls for it. Ask your agent to redesign a page and it follows the skill's steps. Design Atlas has five, and each one installs on its own.
 
 Looking for skills made by other people? See [recommended skills](recommended-skills.md).
 
-## The four skills
+## The five skills
 
-Most people only need Studio. Add Research if you want examples from this atlas, and UI only if your project already keeps its design in a DESIGN.md file. Use Slop when you want an honest score for how generic a page looks.
+Most people only need Studio. Add Research if you want examples from this atlas, and UI only if your project already keeps its design in a DESIGN.md file. Use Slop when you want an honest score for how generic a page looks, and Voice when the words sound like a template or like AI.
 
 <SkillMap />
 
@@ -34,7 +34,7 @@ Most people start with Studio:
 npx skills add sthbryan/design-atlas --skill design-atlas-studio
 ```
 
-Or install all four:
+Or install all five:
 
 ```sh
 npx skills add sthbryan/design-atlas
