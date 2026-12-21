@@ -38,6 +38,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Ashutosh Tiwari](../sites/ashutosh-tiwari.md) — A long-form developer portfolio framed by a wide illustrated hero, dashed grid rules, project cards and a command palette.
 - [Athrix](../sites/athrix.md) — Developer portfolio with an editorial serif headline, dotted page grid and pale botanical accents.
 - [Atmos](../sites/atmos.md) — OKLCH palette workspace with shade, gamut and contrast tools for building UI color systems.
+- [Axis-Praxis](../sites/axis-praxis.md) — Browser playground for variable fonts, with sliders for axes, fit-to-width and layout demos for testing real fonts.
 - [Basement Studio](../sites/basement-studio.md) — A neo-brutalist studio site with hard edges, dark mode and bold motion, tagged across several style labels at once.
 - [Behance](../sites/behance.md) — Adobe's portfolio network of long-form case studies for branding, type and UI; blocks AI crawlers and scripted access.
 - [Best Designs on X](../sites/bestdesignsonx.md) — Hourly feed of 9,400+ credited design posts from X, plus Instagram, Dribbble, Behance, fonts, app icons and OG images; Panda Network, sponsor-funded.
@@ -158,6 +159,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Kristi Digital](../sites/kristi-digital.md) — A simple, straightforward portfolio that uses neo-brutalism with easy navigation and a neatly organised layout.
 - [Lab01](../sites/lab01.md) — Sebastiano Guerriero's 12 live web-app UI experiments, each with its icons, fonts and palette listed.
 - [Lando Norris](../sites/lando-norris.md) — An Awwwards Site of the Year and Users' Choice winner with a polished, motorsport-driven design.
+- [Letterform Archive](../sites/letterform-archive.md) — Special collections library of handmade letters, calligraphy, lettering and type history, with a free Online Archive and exhibitions.
 - [Linden Hill](../sites/linden-hill.md) — Serif font specimen with Regular and Italic switching, a detailed glyph map and visual examples of OpenType features.
 - [loadmo.re](../sites/loadmore.md) — Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
 - [Loewe Brutalist (broken)](../sites/loewe-brutalist.md) — A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
@@ -166,6 +168,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Marathon](../sites/marathonthegame.md) — Bungie's game launch site pairs cinematic footage with acid-lime typography and a dense, game-like navigation rail.
 - [Material Symbols](../sites/material-symbols.md) — Google's Apache 2.0 variable icon font: about 3,900 symbols in three styles with fill, weight, grade and optical size axes.
 - [McCafé Visual Identity Refresh](../sites/mccafe-visual-identity.md) — McCafé’s 2026 refresh in packaging and storefront signage, pairing a script wordmark with gold, coffee-cherry tones and colorful drink photography.
+- [MDN OpenType Font Features](../sites/mdn-opentype-features.md) — MDN reference on using OpenType features in CSS, with live examples for kerning, ligatures, small caps, numerals and alternates.
 - [Memorables](../sites/memorables.md) — Curated archive of web, interface, motion, 3D, branding and typography work, searchable by tool, style and colour, with an MCP for Pro.
 - [Metro Exodus](../sites/metro-exodus.md) — A post-apocalyptic game site with a dynamic dark background, screenshots linked to sections and a black colour scheme.
 - [Microsoft Flight Simulator](../sites/microsoft-flight-simulator.md) — A majestic, cinematic launch site with a full-bleed header video, large navigation and a dark, premium tone built around flight.
@@ -257,6 +260,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Torph](../sites/torph.md) — Dependency-free text morphing for changing labels, with place-value number rolls and springs.
 - [Toteme](../sites/toteme.md) — A fashion site built on a strict grid, where product imagery does all the work and text stays minimal.
 - [Trend List](../sites/trendlist.md) — Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
+- [Type Network Licensing Guide](../sites/type-network-licensing.md) — Plain guide to font licensing by use case: desktop, web, app, server, ebooks, video and agency work.
 - [Typeface.fyi](../sites/typeface-fyi.md) — Chrome extension that identifies any web font, its metrics, where it's served from and its foundry.
 - [TypeSafe](../sites/typesafe.md) — An AI product site that uses neo-brutalism with thick borders and bold type for a confident, technical feel.
 - [TypeUI](../sites/typeui.md) — Style-named design skills (SKILL.md + DESIGN.md) via an MIT CLI/registry and a paid hosted MCP.

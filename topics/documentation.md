@@ -52,6 +52,7 @@ How sites document components, design systems and style — for human readers an
 - [Diagram Design](../sites/diagram-design.md) — Agent skill that draws 45 editorial diagram types as self-contained HTML and SVG, brand-matched to your site, installed in one command.
 - [DialKit](../sites/dialkit.md) — MIT live control panel for tuning springs, easing, layout and timelines in React, Vue, Svelte, Solid and plain JS.
 - [dissolve](../sites/dissolve.md) — Open-source animated UI components for React Native and React, copied into your app with an agent prompt and CLI.
+- [Edge DevTools Color Blindness Test](../sites/edge-color-blindness.md) — Microsoft Edge guide to simulating colour vision deficiencies in DevTools Rendering to check pages that rely on colour alone.
 - [Every Layout](../sites/every-layout.md) — Intrinsic CSS layout primitives with free visual examples, interactive demos and configurable generators.
 - [Factory](../sites/factory.md) — Enterprise AI coding agent site with a stark white brutalist hero, monospace subline and terminal download command.
 - [FES Brand Library](../sites/fes-brand-library.md) — Public brand library with rules, examples and downloadable templates for logo, colour, type, imagery, print and event media.
@@ -73,7 +74,9 @@ How sites document components, design systems and style — for human readers an
 - [Linear](../sites/linear.md) — Issue tracking API developers hub: a compact GraphQL doc structure, an explorable schema and MCP access for agents.
 - [Litmus](../sites/litmus.md) — +
 - [Maizzle](../sites/maizzle.md) — Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.
+- [MDN OpenType Font Features](../sites/mdn-opentype-features.md) — MDN reference on using OpenType features in CSS, with live examples for kerning, ligatures, small caps, numerals and alternates.
 - [mdxcn](../sites/mdxcn.md) — Callouts, steps, terminals, timelines and charts for MDX, drawn with text and installed through the shadcn CLI.
+- [Microsoft Writing Style Guide](../sites/microsoft-writing-style-guide.md) — Free Microsoft guide to voice, terminology and UI writing for apps and websites, with top tips, bias-free and global communication sections.
 - [Mintlify](../sites/mintlify.md) — Hosted documentation platform built for agents: MCP server, llms.txt, API playground and Git-based markdown.
 - [model-viewer](../sites/model-viewer.md) — Web component documentation for showing interactive 3D models in a page or in AR, with a quick start, examples and FAQ.
 - [Modern CSS Solutions](../sites/modern-css.md) — Practical CSS references with rendered examples for responsive layouts, components, typography and interaction states.
@@ -81,6 +84,7 @@ How sites document components, design systems and style — for human readers an
 - [Mozaika](../sites/mozaika.md) — 588 real products decoded into measured design systems, screens and sections, queryable over MCP with DESIGN.md and token export.
 - [Needle Engine](../sites/needle-engine.md) — Ships 3D scenes to the web from Unity, Blender or code, with a product-led site that shows the editor as the interface.
 - [Nielsen Norman Group](../sites/nielsen-norman-group.md) — NN/g research articles, videos and study guides on usability and UX, plus paid courses and a $249/year membership for self-paced courses.
+- [Nitrosend Onboarding Email Examples](../sites/nitrosend-onboarding-emails.md) — Gallery of 205 real onboarding emails from 189 brands, with full-length views, filters, subject lines and statistics on the set.
 - [No AI Slop Manifesto](../sites/slop-manifesto.md) — The No AI Slop manifesto from the AIE Code Summit, a short set of principles for shipping designed interfaces.
 - [Nord Design System](../sites/nord-design-system.md) — Nordhealth's health-care design system, with 65 Web Components documented as contracts, status badges and installable agent skills.
 - [Oil UI](../sites/oiloil.md) — Open-source UI design skill for Claude Code and Codex that teaches agents to produce designed interfaces.
@@ -121,6 +125,7 @@ How sites document components, design systems and style — for human readers an
 - [Toolcraft](../sites/toolcraft.md) — Open-source MIT starter kit and UI library for building your own design apps with AI.
 - [Twentyfirst UI](../sites/twentyfirst-ui.md) — Two MIT-licensed React UI kits, Halo and Pro, sharing one component API so a product can swap its look without changing code.
 - [Two.js](../sites/two-js.md) — Renderer-agnostic 2D drawing API in JavaScript, with the same scene graph running in SVG, canvas or WebGL.
+- [Type Network Licensing Guide](../sites/type-network-licensing.md) — Plain guide to font licensing by use case: desktop, web, app, server, ebooks, video and agency work.
 - [Typographer](../sites/typographer.md) — Font discovery, testing and syncing tool with 10,000+ typefaces and a licence that covers small sites.
 - [Uber Base](../sites/uber-base.md) — Uber's design system: principles, design language, components and patterns, plus the open-source Base Web React library.
 - [UI Playbook (stale)](../sites/ui-playbook.md) — Rauno Freiberg's nine component "plays" listing the states, traps and ARIA rules each one needs.

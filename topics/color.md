@@ -39,6 +39,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [Dither Me This](../sites/doodad-dither-me-this.md) — Browser image dithering tool with retro palette presets and controls for diffusion, ordered and random patterns.
 - [Ditherland](../sites/ditherland.md) — Browser editor for dithering images and video, plus an animated generator with pixel, palette and tone-curve controls.
 - [Duolingo Art Style](../sites/duolingo-art-style.md) — Duolingo’s illustrated guide to readable vector shapes, expressive characters, negative space and playful visual storytelling.
+- [Equinor Palette Generator](../sites/equinor-palette.md) — OKLCH theme builder from Equinor's design system with editable palettes, a semantic token matrix and APCA and WCAG contrast tables.
 - [Fffuel](../sites/fffuel.md) — About 65 free SVG generators for grainy gradients, blobs, noise and patterns, plus simple palette tools.
 - [Fluent 2](../sites/fluent-2.md) — Microsoft design system: cross-platform guidance, Figma kits and code guidance with foundations and component docs in one place.
 - [Glin UI](../sites/glinui.md) — MIT React library of 142 accessible components with 8 surface variants, OKLCH tokens, a CLI and a Copy for AI prompt on every page.

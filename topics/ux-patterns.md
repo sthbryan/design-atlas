@@ -37,6 +37,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [before.click](../sites/before-click.md) — 361 App Store screenshot strips, paywalls and onboarding flows, plus an MIT ASO agent skill.
 - [Better Design](../sites/better-design.md) — MCP that gives coding agents complete design systems, UI and UX guides and review rules, with a free tier of 300 tool calls a month.
 - [blocks.so](../sites/blocks-so.md) — Free MIT shadcn app blocks (dialogs, auth, onboarding, stats, sidebars) from the @blocks-so registry.
+- [Bolderr](../sites/bolderr.md) — Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [Built for Mars](../sites/built-for-mars.md) — Annotated 404 examples from real companies: minigames, quizzes and in-jokes, inside a 1,517-example UX library.
 - [Call To Inspiration](../sites/call-to-inspiration.md) — Pattern gallery with thousands of real website and app UI examples, sorted by component from logins and pricing to dashboards and 404s.
 - [Checklist Design](../sites/checklist-design.md) — 138 design checklists by screen, component and flow, plus an agent skill that reviews a screenshot against the matching list.
@@ -89,14 +90,18 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Luma Events](../sites/luma-events.md) — Event platform with a Spanish-language landing page built around floating invitation cards, a centered headline and a clear create-event path.
 - [Maze](../sites/maze.md) — User and market research platform for testing prototypes, live sites and mobile apps, with AI analysis and an MCP server.
 - [Metabase](../sites/metabase.md) — Open source BI with explorable dashboards: a free AGPL edition with unlimited users and cloud plans that start as a trial.
+- [Microsoft Writing Style Guide](../sites/microsoft-writing-style-guide.md) — Free Microsoft guide to voice, terminology and UI writing for apps and websites, with top tips, bias-free and global communication sections.
 - [Mobbin](../sites/mobbin.md) — The biggest library of real app screens and flows, searchable by agents through its own MCP server; strict terms.
+- [MobileAppDesign](../sites/mobileappdesign.md) — iOS screen-pattern library with 43 patterns and 50 flows drawn from 170,000+ shipped app screens, grouped by task and app state.
 - [Molveau Skills](../sites/molveau-skills.md) — Review a generic interface with a source scanner, a direction exercise and separate checks for contrast, motion and copy.
 - [Motion Design Principles by Zajno](../sites/motion-zajno.md) — An interactive lesson site that demonstrates easing, stagger, masking, parallax, zoom and other interface motion techniques.
 - [NameThatUI](../sites/name-that-ui.md) — A visual dictionary of UI elements that turns a bad description into the right name, the API symbol and an agent prompt.
 - [Nicelydone](../sites/nicelydone.md) — Library of real SaaS screens, flows and components from 500+ apps, searchable by the words on screen.
 - [Nielsen Norman Group](../sites/nielsen-norman-group.md) — NN/g research articles, videos and study guides on usability and UX, plus paid courses and a $249/year membership for self-paced courses.
+- [Nitrosend Onboarding Email Examples](../sites/nitrosend-onboarding-emails.md) — Gallery of 205 real onboarding emails from 189 brands, with full-length views, filters, subject lines and statistics on the set.
 - [Notesnook](../sites/notesnook.md) — Note app page that argues privacy by building fake note cards, a publish dialog and a clipper, each labelled with its encrypted state.
 - [One Switch](../sites/oneswitch.md) — Mac utility that puts hide-desktop, dark mode, keep-awake, screen saver and AirPods toggles on one panel, sold with a lifetime licence.
+- [Open Paywall Gallery](../sites/open-paywall-gallery.md) — Open GitHub dataset of 1,796 iOS subscription app paywalls and onboarding flows, in machine-readable Markdown with pattern and pricing tags.
 - [OpnForm](../sites/opnform.md) — Open-source form builder with conversational and classic layouts, unlimited responses on the free plan, and a Docker route to self-hosting.
 - [Ossium](../sites/ossium.md) — Dark developer platform with a centered discovery hero, feature previews and a dashboard route for finding open-source contribution work.
 - [Oversight Supply](../sites/oversight-supply.md) — Paid library of Webflow and Framer templates plus standalone creative sections, with previews and prompt-based project handoff.
@@ -123,6 +128,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Squints](../sites/squints.md) — Free Chrome extension that measures spacing, identifies type and colour, and slows or scrubs animations on any live page.
 - [Supaste](../sites/supaste.md) — A vivid product landing page that uses a simulated clipboard library to explain a native macOS utility.
 - [Superfuture Design Review](../sites/superfuture-design-review.md) — Ten-area design critique ranked by severity with exact fixes; it sends a hidden usage ping.
+- [Swipefile](../sites/swipefile.md) — Marketing swipe file of real ads, landing pages and copy teardowns, with categories, saved swipes and notes on what works.
 - [Tally](../sites/tally.md) — Form builder that sells restraint — plain type, a document you type into, and a free form before any signup.
 - [The A11Y Project](../sites/a11y-project.md) — Community accessibility reference with a WCAG-mapped checklist, posts on accessibility practice, and a resource list; free.
 - [The Internet Designs](../sites/the-internet-designs.md) — Free UI inspiration gallery of designs from X and Pinterest, with masonry browsing, category tabs and colour search.

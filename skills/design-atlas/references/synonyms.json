@@ -53,6 +53,7 @@
     "showcase": ["gallery", "inspiration"],
     "footer": ["footers", "navigation"],
     "navbar": ["navigation", "menu", "header"],
+    "bakery": ["cafe", "restaurant"],
     "nav": ["navigation", "menu"],
     "menu": ["navigation"],
     "sound": ["audio", "sfx", "sound-library"],

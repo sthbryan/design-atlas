@@ -23,6 +23,7 @@ Email is web design with a smaller feature set and worse clients. This hub cover
 - [Mailviews](../sites/mailviews.md) — Paid library of email components and campaign kits in HTML, Maizzle, React Email and Tailwind, with an MCP server.
 - [Maizzle](../sites/maizzle.md) — Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.
 - [MJML](../sites/mjml.md) — +
+- [Nitrosend Onboarding Email Examples](../sites/nitrosend-onboarding-emails.md) — Gallery of 205 real onboarding emails from 189 brands, with full-length views, filters, subject lines and statistics on the set.
 - [React Email](../sites/react-email.md) — Open-source React components for email, with a component catalogue, rendering to HTML and provider integrations.
 - [Really Good Emails](../sites/reallygood-emails.md) — Gallery of real brand email campaigns, browsable by category, with collections and an MCP server for agents.
 <!-- atlas:sources:end -->
