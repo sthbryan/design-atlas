@@ -12,7 +12,7 @@ licence: The site is free to browse. No reuse licence for its design, code or br
 licence_class: not-stated
 reviewed: 2026-12-14
 status: broken
-note: The URL now redirects to glevsky.com, an unrelated Webflow developer site. The experiment is no longer online (checked 2026-12-15).
+note: The URL now redirects to glevsky.com, an unrelated Webflow developer site. The experiment is no longer online (checked 2026-12-15 and 2026-12-21).
 related: [brutalist-websites, studio-brot, basement-studio]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)

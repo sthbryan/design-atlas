@@ -58,7 +58,7 @@ Collections that gather hundreds or thousands of real sites so you can compare m
 - [Best Website Gallery](../sites/best-website-gallery.md): One curator's 2,640 noteworthy sites since 2008, tagged by colour, features and shipped libraries; updated irregularly.
 - [BestWebsiteTemplate.com](../sites/best-website-templates.md): Free template directory with filters, looping homepage previews and separate design and development scores; Aries is a detailed Webflow example.
 - [Billy Ireland Cartoon Library & Museum](../sites/billy-ireland.md): Ohio State museum and library holding the world's largest collection of cartoon and comics material, with digital collections and exhibits.
-- [Bolderr](../sites/bolderr.md): Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
+- [Bolderr (broken)](../sites/bolderr.md): Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [Book Cover Archive](../sites/book-cover-archive.md): Curated archive of book cover design, browsable by genre and designer, with an RSS feed and cover credits.
 - [BP&O](../sites/bpando.md): Independent reviews of brand identity and packaging projects, with a searchable archive, guides and a paid Plus membership.
 - [Brand Center Gallery](../sites/brand-center-gallery.md): Gallery of real brand guidelines sites, portals and press kits with current screenshots and notes on what each does well.
@@ -83,7 +83,7 @@ Collections that gather hundreds or thousands of real sites so you can compare m
 - [Cover Art Archive](../sites/cover-art-archive.md): Internet Archive and MusicBrainz project with a large community-curated archive of release cover art and a documented API.
 - [Covering Photography](../sites/covering-photography.md): Archive and resource on the relationship between photography history and book cover design, browsable by photographer, author, publisher and genre.
 - [coverjunkie](../sites/coverjunkie.md): Magazine cover archive celebrating creative covers and their designers since 2010, with categories, title search and llms.txt.
-- [Creatsly](../sites/creatsly.md): Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.
+- [Creatsly (broken)](../sites/creatsly.md): Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.
 - [CSS Crème](../sites/css-creme.md): Gallery that decodes real web interfaces into measured tokens, DESIGN.md files and installable design systems, with a free MCP server.
 - [CSS Design Awards](../sites/css-design-awards.md): A daily web-awards archive with jury ratings and links to featured sites, useful for current portfolio and campaign references.
 - [CSS Nectar](../sites/css-nectar.md): A tagged website gallery with nominees, winners and daily selections that link from showcase cards to the live sites.
@@ -158,7 +158,7 @@ Collections that gather hundreds or thousands of real sites so you can compare m
 - [IndexStyle](../sites/indexstyle.md): Sourced dictionary of 776 design styles with eras, comparisons, web and app style guides, JSON API and a read-only MCP server.
 - [India Street Lettering](../sites/india-street-lettering.md): Visual archive and book on Indian street lettering, with collections by script, city, lettering style and type of establishment.
 - [Indieseek](../sites/indieseek.md): Human-edited directory of independent websites and vintage HTML pages, with a retro web ring and indie web resources.
-- [Inspicado](../sites/inspicado.md): Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
+- [Inspicado (broken)](../sites/inspicado.md): Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
 - [Inspiration Grid](../sites/inspiration-grid.md): Daily art, illustration, branding and typography magazine since 2011; broad moodboard fuel, little interface content.
 - [Inspo](../sites/inspo.md): Searchable archive of production-site screens with live-source links, extracted design profiles and a free hosted MCP.
 - [Inspora](../sites/inspora.md): Small, fresh archive of recent design work tagged by industry, color and style.
@@ -281,7 +281,7 @@ Collections that gather hundreds or thousands of real sites so you can compare m
 - [ThinkUI](../sites/thinkui.md): Hosted MCP server giving coding agents screens, flows, components, animated icons and typefaces from shipped products.
 - [Tokyo TDC](../sites/tokyo-tdc.md): Tokyo Type Directors Club award archive from 1990 to today, with winning works, exhibitions and annual awards.
 - [TOOOLS.design](../sites/toools.md): A category-indexed directory that points designers to curated galleries, inspiration libraries, icon sets and other design resources.
-- [Trend List](../sites/trendlist.md): Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
+- [Trend List (broken)](../sites/trendlist.md): Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
 - [Type Specimens](../sites/type-specimens.md): Research and design project collecting curated type specimens with commentary, a weekly digest and a specimen builder tool.
 - [Typewolf](../sites/typewolf.md): Typography reference for the web, pairing real site screenshots with named fonts, alternatives, free picks and usage notes.
 - [typo/graphic posters](../sites/typographic-posters.md): An international archive of print posters with filters for composition, colour, print process and other visual qualities.

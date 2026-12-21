@@ -19,9 +19,11 @@ so sites.json holds every listed page.
 
 A page is "live" when it answers below 400 on its own host, "moved" when it now
 serves another host after normalising www and the scheme, "blocked" when the
-server gives no usable answer to an automated request (401, 403, 405, 429, a timeout
-or a reset, or a TLS verification failure the checker cannot tell apart from its own trust store, so the check proves nothing), and "dead" when it errors, cannot
-resolve or answers 400 or above. Network errors, 408, 429 and 5xx answers get one retry.
+server gives no usable answer to an automated request (401, 403, 405, 429, a timeout,
+a reset, a redirect to an access login page on another host, or a TLS verification
+failure the checker cannot tell apart from its own trust store, so the check proves
+nothing), and "dead" when it errors, cannot resolve or answers 400 or above.
+Network errors, 408, 429 and 5xx answers get one retry.
 Same-host redirects stay live, since sites move their own pages freely.
 
 Options:
@@ -66,6 +68,26 @@ const today = new Date().toISOString().slice(0, 10);
 
 const hostOf = (value) => new URL(value).hostname.toLowerCase().replace(/^www\./, '');
 
+const LOGIN_WALL_HOST = /(^|\.)cloudflareaccess\.com$/i;
+const LOGIN_WALL_PATH = /^\/cdn-cgi\/access\/login\//i;
+
+const isLoginWall = (value) => {
+  try {
+    const url = new URL(value);
+    return LOGIN_WALL_HOST.test(url.hostname) || LOGIN_WALL_PATH.test(url.pathname);
+  } catch {
+    return false;
+  }
+};
+
+const onOtherHost = (from, to) => {
+  try {
+    return hostOf(from) !== hostOf(to);
+  } catch {
+    return false;
+  }
+};
+
 async function attempt(url, timeout) {
   const res = await fetch(url, {
     redirect: 'follow',
@@ -81,7 +103,12 @@ async function probe(site, opts) {
   for (let i = 0; i < ATTEMPTS; i += 1) {
     try {
       const res = await attempt(site.url, opts.timeout);
-      if (res.http < 500 && res.http !== 408 && res.http !== 429) return { ...res, error: null };
+      if (res.http < 500 && res.http !== 408 && res.http !== 429) {
+        if (onOtherHost(site.url, res.final) && isLoginWall(res.final)) {
+          return { http: null, final: site.url, error: 'login wall', blocked: true };
+        }
+        return { ...res, error: null };
+      }
       last = { http: res.http, final: res.final, error: `HTTP ${res.http}` };
     } catch (error) {
       const code = error.name === 'TimeoutError' ? 'timeout' : (error.cause?.code ?? error.message);

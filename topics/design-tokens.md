@@ -20,9 +20,9 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 <!-- atlas:sources:start -->
 - [Adobe Leonardo](../sites/leonardo.md): Adobe open source colour tool for contrast-based themes and scales, with WCAG and APCA checks, MCP, llms.txt and an agent skill.
 - [Agent UI Atlas](../sites/agent-ui-atlas.md): CC-BY catalogue of 734 UI design languages, 36 image-layer and 18 motion-layer styles with visual cues and agent resources.
-- [Bolderr](../sites/bolderr.md): Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
+- [Bolderr (broken)](../sites/bolderr.md): Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [brandmd](../sites/brandmd.md): Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
-- [Chrono Skin](../sites/chrono-skin.md): Generates era-based web style packs with a .design folder, tokens and rules that coding agents follow for every screen.
+- [Chrono Skin (broken)](../sites/chrono-skin.md): Generates era-based web style packs with a .design folder, tokens and rules that coding agents follow for every screen.
 - [CSS Crème](../sites/css-creme.md): Gallery that decodes real web interfaces into measured tokens, DESIGN.md files and installable design systems, with a free MCP server.
 - [Dembrandt](../sites/dembrandt.md): Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
 - [Design Token Kit](../sites/design-token-kit.md): Open-source toolkit that validates, converts and previews DTCG tokens, with a CLI, API and a Figma plugin.
@@ -35,7 +35,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [Fluid Type Scale Calculator](../sites/fluid-type-scale.md): Calculator that generates fluid font size variables with CSS clamp, with preview, container units and rem output.
 - [Frontify](../sites/frontify.md): Brand management platform for guidelines, assets and templates, with an MCP server and API for brand-aware agents.
 - [Google DESIGN.md](../sites/google-design-md.md): An alpha format from Google Labs pairing design tokens with written guidance for coding agents, plus a CLI to lint it.
-- [Modular Scale](../sites/modularscale.md): Calculator for modular scales in typography, with ratios, target sizes, plugins and reference results.
+- [Modular Scale (broken)](../sites/modularscale.md): Calculator for modular scales in typography, with ratios, target sizes, plugins and reference results.
 - [Particles UI](../sites/particles-ui.md): Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.
 - [Rainbrand Brand Guidelines](../sites/rainbrand.md): Library of 200 brand guideline pages covering logos, colours, fonts and voice, each with a downloadable Brand Skill for agents.
 - [Salesforce Lightning Design System](../sites/salesforce-lightning.md): Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.

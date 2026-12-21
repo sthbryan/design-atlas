@@ -1,7 +1,7 @@
 ---
 title: PANO
 description: Searchable design reference library of 70,000+ described and tagged examples, with a Figma moodboard plugin and hosted MCP server.
-url: https://inspiration.vasa.works
+url: https://pano.vasa.works/
 type: gallery
 formats: described design references · structured filters · Figma moodboard plugin · MCP server
 topics: [galleries, agents-and-prompts]
@@ -12,6 +12,7 @@ licence: Browsing and search are free at review; new accounts get a 14-day Pro t
 licence_class: proprietary-paid
 reviewed: 2026-12-21
 status: active
+note: Moved from inspiration.vasa.works; the library now serves at pano.vasa.works (checked 2026-12-21).
 related: [memorables, refero-styles, uitaste-dev, gradientdeck]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [agents-and-prompts](../topics/agents-and-prompts.md)

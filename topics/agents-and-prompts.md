@@ -55,11 +55,11 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Boxicons](../sites/boxicons.md): Rounded UI icons with a free core, paid Pro packs and weights, framework packages, an MCP server and a SKILL.md for agents.
 - [Brilliant](../sites/brilliant.md): Figma-class vector canvas where agents edit the same file, with a free MCP server and a $0 plan.
 - [Carbon Design System](../sites/carbon-design-system.md): IBM's Apache-2.0 system: about 50 components, 2,788 icons and 1,584 pictograms at review, llms.txt, and an IBMid-gated MCP.
-- [Chrono Skin](../sites/chrono-skin.md): Generates era-based web style packs with a .design folder, tokens and rules that coding agents follow for every screen.
+- [Chrono Skin (broken)](../sites/chrono-skin.md): Generates era-based web style packs with a .design folder, tokens and rules that coding agents follow for every screen.
 - [coss ui](../sites/coss-ui.md): Cal.com's Base UI design system with composed particles and agent skills; mixed MIT/AGPL repo.
 - [Craftwork](../sites/craftwork.md): 40,000+ illustrations, mockups, fonts and templates; the Pro plan adds an OAuth MCP server and an agent setup wizard.
 - [Creatica](../sites/creatica.md): Open source generator with 59 SVG and PNG background styles, deterministic seeds, CLI, MCP and Figma or code export.
-- [Creatsly](../sites/creatsly.md): Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.
+- [Creatsly (broken)](../sites/creatsly.md): Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.
 - [Croqui](../sites/croqui.md): Design canvas for coding agents where every frame is a real React file, reviewed and approved in place.
 - [CSS Crème](../sites/css-creme.md): Gallery that decodes real web interfaces into measured tokens, DESIGN.md files and installable design systems, with a free MCP server.
 - [Cuelume](../sites/cuelume.md): Seventeen synthesised interaction cues wired by data attributes and bind(), with a full agents.md guide.
@@ -118,7 +118,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Illos](../sites/illos.md): Animated SVG illustrations that stay on-style, generated through skills for Claude Code, Cursor and Codex.
 - [Imageory](../sites/imageory.md): Small personal gallery of 125 AI-generated backgrounds and textures, each with its full prompt ready to copy; no licence stated.
 - [IndexStyle](../sites/indexstyle.md): Sourced dictionary of 776 design styles with eras, comparisons, web and app style guides, JSON API and a read-only MCP server.
-- [Inspicado](../sites/inspicado.md): Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
+- [Inspicado (broken)](../sites/inspicado.md): Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
 - [Inspo](../sites/inspo.md): Searchable archive of production-site screens with live-source links, extracted design profiles and a free hosted MCP.
 - [Interface Lineage](../sites/interface-lineage.md): Library of 500+ interface dissections, patterns and principles with demos, a lineage graph, Markdown pages and a paid MCP.
 - [interior.dev](../sites/interior-dev.md): 54 carefully finished React micro-interactions with headless hooks, shadcn registry and llms-full.txt.

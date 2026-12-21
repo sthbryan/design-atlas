@@ -11,7 +11,8 @@ pricing: free
 licence: "Free to browse at review; the pricing page says the public library is free and the site is sponsor-supported. MCP and skills are free with an Inspicado account and no API key. The terms, effective 29 December 2024, say site content is the intellectual property of Inspicado or its contributors and may not be reproduced, distributed, modified or used for derivative works without written consent. Screens and ads show third-party apps."
 licence_class: proprietary-free
 reviewed: 2026-12-15
-status: active
+status: broken
+note: The site answers HTTP 503 with a "we'll be back" page (checked 2026-12-21).
 related: [refero, mobbin, appinspo]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md), [agents-and-prompts](../topics/agents-and-prompts.md)

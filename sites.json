@@ -4386,7 +4386,8 @@
       "licence": "Free to browse. Editable Figma packs are $39 each; the site does not state a reuse licence for screens or token exports at review.",
       "licence_class": "proprietary-paid",
       "reviewed": "2026-12-21",
-      "status": "active",
+      "status": "broken",
+      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED), so the site serves a plain-text error (checked 2026-12-21).",
       "related": [
         "mobileappdesign",
         "before-click",
@@ -4722,7 +4723,7 @@
       "path": "sites/british-cartoon-archive.md",
       "title": "British Cartoon Archive",
       "description": "University of Kent archive of 200,000+ British editorial, political and pocket cartoons from the 19th century to today.",
-      "url": "https://cartoons.ac.uk/",
+      "url": "https://www.kent.ac.uk/library/special-collections/british-cartoon-archive",
       "type": "gallery",
       "formats": "cartoon archive · editorial and political cartoons · comic strips · newspaper cuttings · books and magazines",
       "topics": [
@@ -4736,6 +4737,7 @@
       "licence_class": "proprietary-free",
       "reviewed": "2026-12-21",
       "status": "active",
+      "note": "Moved from cartoons.ac.uk; the archive now serves under kent.ac.uk (checked 2026-12-21).",
       "related": [
         "billy-ireland",
         "v-and-a-illustration",
@@ -5746,7 +5748,8 @@
       "licence": "Free to access at review; the site does not state a reuse licence for generated styles. Source is linked on GitHub.",
       "licence_class": "not-stated",
       "reviewed": "2026-12-21",
-      "status": "active",
+      "status": "broken",
+      "note": "The site answers HTTP 522 (Cloudflare connection timed out) (checked 2026-12-21).",
       "related": [
         "retro-design-system",
         "internet-aesthetics",
@@ -6841,7 +6844,8 @@
       "licence": "Six samples are free at review; other reference files require paid membership. The site says its guidance can be used in projects; third-party brands, media, fonts and code keep their own rights.",
       "licence_class": "proprietary-paid",
       "reviewed": "2026-12-21",
-      "status": "active",
+      "status": "broken",
+      "note": "The site answers HTTP 503 with a \"website under construction\" page (checked 2026-12-21).",
       "related": [
         "css-creme",
         "pano",
@@ -8653,7 +8657,8 @@
       "licence": "the 51 packs are free (the Terms say downloading may require registration). A Pro subscription is mentioned, but no price is published. The Terms grant a non-exclusive, non-transferable licence for personal and commercial projects. They forbid reselling or sublicensing packs, republishing the raw files on other platforms without permission, and removing copyright notices.",
       "licence_class": "proprietary-paid",
       "reviewed": "2026-09-25",
-      "status": "active",
+      "status": "broken",
+      "note": "The site returns 404 on both designmd-store.com and www.designmd-store.com (checked 2026-12-21).",
       "related": [
         "getdesign-md",
         "designmd",
@@ -14027,7 +14032,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-12-14",
       "status": "broken",
-      "note": "The original site is gone. The domain now redirects to a 2019 It's Nice That article about the studio's closure (checked 2026-12-15).",
+      "note": "The original site is gone. The domain now redirects to a 2019 It's Nice That article about the studio's closure (checked 2026-12-15 and 2026-12-21).",
       "related": [
         "brutalist-websites",
         "basement-studio",
@@ -15790,7 +15795,8 @@
       "licence": "Free to browse at review; the pricing page says the public library is free and the site is sponsor-supported. MCP and skills are free with an Inspicado account and no API key. The terms, effective 29 December 2024, say site content is the intellectual property of Inspicado or its contributors and may not be reproduced, distributed, modified or used for derivative works without written consent. Screens and ads show third-party apps.",
       "licence_class": "proprietary-free",
       "reviewed": "2026-12-15",
-      "status": "active",
+      "status": "broken",
+      "note": "The site answers HTTP 503 with a \"we'll be back\" page (checked 2026-12-21).",
       "related": [
         "refero",
         "mobbin",
@@ -18301,7 +18307,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-12-14",
       "status": "broken",
-      "note": "The URL now redirects to glevsky.com, an unrelated Webflow developer site. The experiment is no longer online (checked 2026-12-15).",
+      "note": "The URL now redirects to glevsky.com, an unrelated Webflow developer site. The experiment is no longer online (checked 2026-12-15 and 2026-12-21).",
       "related": [
         "brutalist-websites",
         "studio-brot",
@@ -18548,7 +18554,7 @@
       "path": "sites/lounchpad.md",
       "title": "Lounchpad",
       "description": "Site selling reusable AI skills and prompt templates that claim to cut token costs; sparse landing with no public catalogue.",
-      "url": "https://lounchpad.com",
+      "url": "https://recordmee.com/",
       "type": "tool",
       "formats": "AI skill generator · prompt templates · design systems",
       "topics": [
@@ -18560,8 +18566,9 @@
       "pricing": "not-stated",
       "licence": "The page title calls it a free design tool, but no pricing page was reachable at review and the terms say some features may need a paid subscription. The footer says all tools are Lounchpad's intellectual property, and the terms forbid reproducing or distributing the content without permission.",
       "licence_class": "proprietary-free",
-      "reviewed": "2026-12-15",
+      "reviewed": "2026-12-21",
       "status": "active",
+      "note": "Moved from lounchpad.com and rebranded as RecordMee; the same skill listings now serve at recordmee.com (checked 2026-12-21).",
       "related": [
         "better-design",
         "lovable-prompts",
@@ -20420,7 +20427,8 @@
       "licence": "Free to use at review; plugin and code output have their own terms, not stated on the page.",
       "licence_class": "not-stated",
       "reviewed": "2026-12-21",
-      "status": "active",
+      "status": "broken",
+      "note": "The site answers HTTP 503 with a usage_exceeded error from its host (checked 2026-12-21).",
       "related": [
         "typescale",
         "fluid-type-scale",
@@ -21013,7 +21021,7 @@
       "path": "sites/mucha.md",
       "title": "Mucha Foundation",
       "description": "The Mucha Foundation archive site with sinuous organic linework, floral panels, and Belle Époque palette.",
-      "url": "https://muchafoundation.org/",
+      "url": "https://mucha.eu/",
       "type": "website",
       "formats": "museum site · art nouveau · archive",
       "topics": [
@@ -21026,8 +21034,9 @@
       "pricing": "free",
       "licence": "The site is free to browse. No reuse licence for its design, code or branding was stated at review; treat them as look-only.",
       "licence_class": "not-stated",
-      "reviewed": "2026-12-14",
+      "reviewed": "2026-12-21",
       "status": "active",
+      "note": "Moved from muchafoundation.org; the Mucha Foundation site now serves at mucha.eu (checked 2026-12-21).",
       "related": [
         "poklonnaya9",
         "chrissie-abbott",
@@ -21461,7 +21470,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-11-26",
       "status": "broken",
-      "note": "The site returns 404 on both nexui.dev and www.nexui.dev (checked twice, 2026-11-26; still 404 on 2026-12-06 and 2026-12-15).",
+      "note": "The site returns 404 on both nexui.dev and www.nexui.dev (checked twice, 2026-11-26; still 404 on 2026-12-06, 2026-12-15 and 2026-12-21).",
       "related": [
         "shadcn-ui",
         "tremor",
@@ -23576,7 +23585,7 @@
       "path": "sites/pano.md",
       "title": "PANO",
       "description": "Searchable design reference library of 70,000+ described and tagged examples, with a Figma moodboard plugin and hosted MCP server.",
-      "url": "https://inspiration.vasa.works",
+      "url": "https://pano.vasa.works/",
       "type": "gallery",
       "formats": "described design references · structured filters · Figma moodboard plugin · MCP server",
       "topics": [
@@ -23592,6 +23601,7 @@
       "licence_class": "proprietary-paid",
       "reviewed": "2026-12-21",
       "status": "active",
+      "note": "Moved from inspiration.vasa.works; the library now serves at pano.vasa.works (checked 2026-12-21).",
       "related": [
         "memorables",
         "refero-styles",
@@ -24874,7 +24884,7 @@
       "licence_class": "mixed",
       "reviewed": "2026-09-30",
       "status": "broken",
-      "note": "The site answers HTTP 503 (flagged dead by the 2026-12-06 URL health report and re-checked the same day; still 503 on 2026-12-15).",
+      "note": "The site answers HTTP 503 (flagged dead by the 2026-12-06 URL health report and re-checked the same day; still 503 on 2026-12-15 and 2026-12-21).",
       "related": [
         "motionwiki",
         "motion-dev",
@@ -31985,7 +31995,8 @@
       "licence": "No licence is stated for the images or the site's own text at review. Each entry credits its designer, country and year and links to the original source",
       "licence_class": "not-stated",
       "reviewed": "2026-11-11",
-      "status": "active",
+      "status": "broken",
+      "note": "The site answers HTTP 502 with an Internal Server Error page (checked 2026-12-21).",
       "related": [
         "fonts-in-use",
         "typewolf",
@@ -32544,7 +32555,7 @@
       "licence_class": "not-stated",
       "reviewed": "2026-11-26",
       "status": "broken",
-      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06 and 2026-12-15).",
+      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06, 2026-12-15 and 2026-12-21).",
       "related": [
         "awwwards",
         "siteinspire",
