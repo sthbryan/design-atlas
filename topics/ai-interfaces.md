@@ -62,6 +62,7 @@ Interfaces for AI products: chat and agent components, patterns for oversight an
 - [Handy](../sites/handy.md) — Open-source speech-to-text app that pastes what you say into the focused field, sold on privacy and a single push-to-talk shortcut.
 - [HAX Toolkit](../sites/hax-toolkit.md) — Interactive library connecting Microsoft's 18 Guidelines for Human-AI Interaction to patterns and examples.
 - [HextaUI](../sites/hexta-ui.md) — shadcn/ui blocks for AI chat interfaces, covering streaming, tool calls, voice and agent states, with an MCP server and Markdown docs.
+- [HUDS+GUIS](../sites/huds-and-guis.md) — Editorial archive of fictional interfaces from film, TV, games and concepts, with articles, interviews, podcasts and design insights.
 - [IconMind](../sites/iconmind.md) — 5,287 open-source icons for AI-era software, in outline and duotone across three weights.
 - [Illos](../sites/illos.md) — Animated SVG illustrations that stay on-style, generated through skills for Claude Code, Cursor and Codex.
 - [Ingot UI](../sites/ingotui.md) — 2,724 dashboard components across nine design systems for React, Figma and AI agents, with MCP and CLI access.

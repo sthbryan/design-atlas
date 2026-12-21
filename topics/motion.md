@@ -44,6 +44,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Apex Legends](../sites/apex-legends.md) — A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
 - [Arc](../sites/arc-ui.md) — React components and interactive blocks with motion and live examples.
 - [Armin Unruh](../sites/armin-unruh.md) — An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
+- [Art of the Title](../sites/art-of-the-title.md) — Archive and editorial site about title sequences, with films, interviews, designer and studio credits and an RSS feed.
 - [ASCII Magic](../sites/ascii-magic.md) — Browser image and video studio for ASCII, dithering, mosaics and visual effects, with an MCP server for agents.
 - [ASCII Studio](../sites/ascii-studio.md) — Turns images, GIFs and video into ASCII animation and exports a self-contained React component.
 - [Astra Nova](../sites/astranova.md) — A sci-fi game ecosystem site with portal-entry interaction and layered lore panels over Unreal-style key art.
@@ -53,6 +54,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Awwwards](../sites/awwwards.md) — Paid-entry web design awards with jury-scored winners, interaction clips and studio credits; llms.txt plus a small awards API.
 - [Axis-Praxis](../sites/axis-praxis.md) — Browser playground for variable fonts, with sliders for axes, fit-to-width and layout demos for testing real fonts.
 - [Basement Studio](../sites/basement-studio.md) — A neo-brutalist studio site with hard edges, dark mode and bold motion, tagged across several style labels at once.
+- [BBC Motion Graphics Archive](../sites/bbc-motion-graphics-archive.md) — Ravensbourne archive of BBC motion graphics from the 1940s to early 2000s, searchable by programme, designer, genre and decade.
 - [Beamline UI](../sites/beamline-ui.md) — 240+ polished React components and 340+ complete product screens with real motion, sold once, wired for MCP.
 - [Bencho](../sites/bencho.md) — 38 live, tunable React blocks whose "Copy prompt" hands an agent full source plus token-mapping instructions.
 - [benday](../sites/benday.md) — An MIT React component that turns a logo into a halftone mark with 21 controllable loading and agent-state animations.
@@ -152,6 +154,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [HEX Swipe File](../sites/hex-swipe-file.md) — Agency-maintained reference wall of brand, web, motion and product work, filterable by tag and presented in varied image sizes.
 - [Higgsfield](../sites/higgsfield.md) — A dark, media-led creative-suite landing page with chartreuse controls, cinematic previews and a compact product navigation.
 - [Hover States](../sites/hover-states.md) — An archive of about 1,775 experimental sites since 2012, each with a short note on its interaction and credits.
+- [HUDS+GUIS](../sites/huds-and-guis.md) — Editorial archive of fictional interfaces from film, TV, games and concepts, with articles, interviews, podcasts and design insights.
 - [Huxley Saga](../sites/huxley-saga.md) — A cinematic sci-fi site with scroll-driven title sequences and full-bleed 3D character renders.
 - [IconScout](../sites/iconscout.md) — Marketplace of 15M+ icons, Lottie animations, illustrations and 3D assets, with AI generators, API and MCP for agent workflows.
 - [Igloo Inc](../sites/igloo.md) — An Awwwards Site of the Year winner with an immersive 3D experience and scroll-driven interaction.
@@ -268,6 +271,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [React Bits](../sites/reactbits.md) — Large catalogue of animated React components and WebGL backgrounds (GSAP, three.js, Framer Motion) with an llms.txt index.
 - [ReactDrops](../sites/reactdrops.md) — React components, animations and effects to preview live and bring into your next project.
 - [Reelfolio](../sites/reelfolio.md) — A showreel maker whose template previews demonstrate ways to stage interface screenshots as short motion sequences.
+- [Refs](../sites/refs-video.md) — Motion design video archive with 615 films, filters by shape and length, shot breakdowns and an MCP server for agents.
 - [Remocn](../sites/remocn.md) — 308 Remotion video components plus an agent skill that composes launch and demo videos from them.
 - [Remotion](../sites/remotion.md) — React framework for making videos and motion graphics as code, with Studio preview and rendering.
 - [Remotion Agent Skills](../sites/remotion-skills.md) — Official agent skills for Remotion video projects, covering creation, markup, maps, captions, rendering and upgrades.

@@ -21,6 +21,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [Adobe Leonardo](../sites/leonardo.md) — Adobe open source colour tool for contrast-based themes and scales, with WCAG and APCA checks, MCP, llms.txt and an agent skill.
 - [Bolderr](../sites/bolderr.md) — Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [brandmd](../sites/brandmd.md) — Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
+- [Chrono Skin](../sites/chrono-skin.md) — Generates era-based web style packs with a .design folder, tokens and rules that coding agents follow for every screen.
 - [CSS Crème](../sites/css-creme.md) — Gallery that decodes real web interfaces into measured tokens, DESIGN.md files and installable design systems, with a free MCP server.
 - [Dembrandt](../sites/dembrandt.md) — Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
 - [Design Token Kit](../sites/design-token-kit.md) — Open-source toolkit that validates, converts and previews DTCG tokens, with a CLI, API and a Figma plugin.
@@ -38,6 +39,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [shadcn Design DS Manager](../sites/shadcndesign-ds-manager.md) — Visual editor for shadcn/ui design systems: tune tokens on a live component canvas and install changes by CLI or MCP.
 - [Specimen](../sites/specimen.md) — Archive of 1,290 design systems measured from live product sites, with DESIGN.md, CSS variables, Tailwind themes and JSON exports.
 - [Style Dictionary Configurator](../sites/style-dictionary-configurator.md) — Browser tool for trying Style Dictionary token transforms and seeing platform output without a local build.
+- [StyleKit](../sites/stylekit.md) — Library of 154 visual UI styles with tokens, component recipes, Tailwind constraints, prompts, MCP server, skill and CLI.
 - [StyleMoth](../sites/stylemoth.md) — Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.
 - [Tokens Studio](../sites/tokens-studio.md) — Figma plugin and token platform for authoring, theming, syncing and exporting design tokens in the W3C DTCG format.
 - [ui taste (uitaste.dev)](../sites/uitaste-dev.md) — Library of 1,350 measured web pages, captured on desktop and mobile with fonts, colours, spacing and an agent skill for Claude Code.

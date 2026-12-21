@@ -21,6 +21,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 
 <!-- atlas:sources:start -->
 - [100,000 Stars](../sites/100000-stars.md) — Interactive Chrome Experiment that turns nearby stellar data into a navigable, cinematic star map.
+- [1000 Posters 1000 Trends](../sites/1000-posters-1000-trends.md) — Analyses about 1,000 film posters from 100 Films 100 Posters by graphic technique, showing technique usage and logo placement by year.
 - [10xShivam](../sites/10xshivam.md) — Dark developer portfolio using dashed outlines, serif headings and expandable work entries to structure a long page.
 - [21st.dev](../sites/21st-dev.md) — Community registry of 12,000+ React and Tailwind components, templates and themes, with many variants per pattern, CLI, MCP and llms.txt.
 - [404 Gallery](../sites/404-gallery.md) — About ninety 404 screenshots from Russian sites, each joke built around the business; no links to the live pages.
@@ -28,8 +29,10 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [60fps](../sites/60fps.md) — 2,000+ real iOS interaction recordings with storyboards, a glossary, llms.txt and a paid MCP that returns motion breakdowns.
 - [81-web](../sites/81-web.md) — A Japanese web design archive with filters for type, category, color, font, tags, studio and date, plus desktop/mobile and cover/masonry views.
 - [8bit.ai](../sites/8bit.md) — Enterprise AI site that turns a dark 3D logo and streaking light into a scroll-led introduction to its services.
+- [98.css](../sites/98-css.md) — CSS library that styles semantic HTML to look like Windows 98, with no JavaScript and accessible markup as a primary goal.
 - [a-fresh](../sites/a-fresh.md) — A categorized website and component archive with previews, desktop and mobile views, and filters for design traits.
 - [A1](../sites/a1-gallery.md) — A curated gallery of live websites, full pages and individual sections, with visual filters and measured design details.
+- [AAL Poster Archive](../sites/aal-poster-archive.md) — Digitized collection of 4,000+ posters from the Art Academy of Latvia, printed between 1899 and 1989, with search and an Explore Lab.
 - [Abeto](../sites/abeto.md) — An interactive studio portfolio pairing a warm, illustrated botanical hero with realtime digital experiences.
 - [abtest.design](../sites/abtest-design.md) — Curated index of A/B tests from real apps, each card naming the change, the company and the measured lift.
 - [Aceternity UI](../sites/aceternity-ui.md) — 200+ React and Tailwind landing-page components, blocks and templates; 118+ components free, All-Access paid from $169 one-time.
@@ -54,10 +57,12 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Appinspo](../sites/appinspo.md) — A curated feed of about 760 app shots by device, plus a tool that turns a screenshot into an AI style brief.
 - [Appllama](../sites/appllama.md) — iOS app screen and flow archive with recorded walkthroughs, screen details and cross-app comparisons.
 - [AppShot Gallery](../sites/appshot-gallery.md) — 828 real App Store listing screenshot sets and icons, filterable by genre, style and tone, plus an MCP for search and screenshot generation.
+- [Arabic Design Archive](../sites/arabic-design-archive.md) — Documentary archive of Arabic design and visual culture, filterable by material and creator, with high-resolution requests and donations.
 - [Arche Directory](../sites/arche-directory.md) — Hand-picked sites, 11,219 sections and web-app flows and UI elements, free to browse; Arche MCP and web apps in Pro at $7/month.
 - [Archives Design](../sites/archives-design.md) — Deep archive of historic design books, type specimens, brand manuals and ephemera, filtered by period, language and topic.
 - [Are.na](../sites/are-na.md) — Independent research-style bookmarking in connected channels, with a v3 REST API, llms.txt, official OAuth MCP server and CLI.
 - [Armin Unruh](../sites/armin-unruh.md) — An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
+- [Art of the Title](../sites/art-of-the-title.md) — Archive and editorial site about title sequences, with films, interviews, designer and studio credits and an RSS feed.
 - [Artboard Studio](../sites/artboard-studio.md) — Browser mockup editor with 5,000+ device, apparel, packaging, print and branding scenes, video mockups, a Figma plugin and AI generation.
 - [ArtCenter Spring 2025 Grad Show](../sites/artcenter-grad-show-spring-2025.md) — A clean, searchable graduate portfolio catalogue with department routes, term filters and individual project pages.
 - [Ashish Gogula](../sites/ashish-gogula.md) — A restrained design engineer portfolio that presents a short profile beside a row of live media and visual widgets.
@@ -74,6 +79,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [BaseFrame](../sites/baseframe-design.md) — A product designer's portfolio with detailed operational-software case studies, useful for studying dense workflows across desktop and mobile.
 - [Basement Studio](../sites/basement-studio.md) — A neo-brutalist studio site with hard edges, dark mode and bold motion, tagged across several style labels at once.
 - [Baymard Ecommerce Design Examples](../sites/baymard-ecommerce-design-examples.md) — Ecommerce page gallery with desktop, mobile and app captures annotated with research-based UX findings.
+- [BBC Motion Graphics Archive](../sites/bbc-motion-graphics-archive.md) — Ravensbourne archive of BBC motion graphics from the 1940s to early 2000s, searchable by programme, designer, genre and decade.
 - [before.click](../sites/before-click.md) — 361 App Store screenshot strips, paywalls and onboarding flows, plus an MIT ASO agent skill.
 - [Behance](../sites/behance.md) — Adobe's portfolio network of long-form case studies for branding, type and UI; blocks AI crawlers and scripted access.
 - [Bencho](../sites/bencho.md) — 38 live, tunable React blocks whose "Copy prompt" hands an agent full source plus token-mapping instructions.
@@ -86,6 +92,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Blizzard](../sites/blizzard.md) — A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
 - [BlueCanvas](../sites/bluecanvas.md) — Seoul digital studio showing live motion experiments, interactive web craft and selected client projects alongside its service work.
 - [Bolderr](../sites/bolderr.md) — Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
+- [Book Cover Archive](../sites/book-cover-archive.md) — Curated archive of book cover design, browsable by genre and designer, with an RSS feed and cover credits.
 - [Boring Notch (broken)](../sites/boringnotch.md) — Free Mac app that turns the MacBook notch into a hover panel for music, calendar, battery and a drag-and-drop file shelf.
 - [BP&O](../sites/bpando.md) — Independent reviews of brand identity and packaging projects, with a searchable archive, guides and a paid Plus membership.
 - [Brand Center Gallery](../sites/brand-center-gallery.md) — Gallery of real brand guidelines sites, portals and press kits with current screenshots and notes on what each does well.
@@ -114,6 +121,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Chrome Experiments](../sites/chrome-experiments.md) — Google's archive of creative browser experiments, with WebGL, sound and motion collections linked to their live demos.
 - [Chrome Music Lab](../sites/chrome-music-lab.md) — Google's hands-on music experiments, useful for studying playful grids, musical controls and sound-led visual interaction.
 - [Chronicle](../sites/chronicle.md) — AI deck builder on a freeform canvas, sold on brand rules and designer-made templates rather than on generating slides from nothing.
+- [Chrono Skin](../sites/chrono-skin.md) — Generates era-based web style packs with a .design folder, tokens and rules that coding agents follow for every screen.
 - [CIRKA®](../sites/cirka.md) — Singapore creative portfolio pairing extreme condensed display type and compact project metadata with a cream canvas and full case studies.
 - [closeit.fast](../sites/closeit-fast.md) — An e-signature product page with a clickable four-screen walkthrough and a step-by-step document lifecycle.
 - [Coca-Cola Visual System](../sites/coca-cola-visual-system.md) — Coca-Cola’s 2026 identity announcement and embedded film show how its signature assets extend across packaging, retail and digital work.
@@ -131,6 +139,8 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Cosmos](../sites/cosmos.md) — Ad-free mood-board platform with hex-colour and visual-similarity search, AI-image filtering and source captions; Premium $8/month.
 - [Cotool](../sites/cotool.md) — Security AI landing page with a saturated blue field, dotted terrain artwork and a highlighted phrase inside its hero headline.
 - [Cover Art Archive](../sites/cover-art-archive.md) — Internet Archive and MusicBrainz project with a large community-curated archive of release cover art and a documented API.
+- [Covering Photography](../sites/covering-photography.md) — Archive and resource on the relationship between photography history and book cover design, browsable by photographer, author, publisher and genre.
+- [coverjunkie](../sites/coverjunkie.md) — Magazine cover archive celebrating creative covers and their designers since 2010, with categories, title search and llms.txt.
 - [Craft](../sites/craft-gustavo-fior.md) — Short design-engineering notes pair practical interface principles with small live demos and before-and-after comparisons.
 - [Creatsly](../sites/creatsly.md) — Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.
 - [CRETE](../sites/crete.md) — A biopunk roguelite site with fleshy mutation stills, organic plate frames, and DNA-rewriting copy.
@@ -155,6 +165,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Deck.Gallery](../sites/deck-gallery.md) — Curated gallery of 240+ real presentation decks and 14,000+ slides, with an MCP connector and llms.txt for agents.
 - [Der Baukasten](../sites/der-baukasten.md) — A concept page that commits to Bauhaus rules with primary colors, Futura type, and WebGL toy blocks.
 - [DesEngs](../sites/desengs.md) — Dated feed of about 106 design-engineering links (tools, libraries, essays, jobs) plus site, minimal-site and designer galleries; MIT source.
+- [Design -isms](../sites/design-isms.md) — Visual reference board of 49 design movements with effects, colour, typography, layout and motion references plus implementation guides.
 - [Design Academy Eindhoven Graduation Show 2025](../sites/design-academy-eindhoven-graduation-show-2025.md) — DAE's 2025 graduate exhibition page links its visual show presentation to a filterable archive of individual BA and MA projects.
 - [Design Engineer Tools](../sites/designengineer-tools.md) — One-page list of about 128 apps and sites a web design engineer uses, from galleries and component kits to 3D, capture and motion tools.
 - [Design Reviewed](../sites/design-reviewed.md) — Independent graphic design archive of 11,000+ artefacts, filterable by format, designer, date and movement, with occasional paid articles.
@@ -176,6 +187,8 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Dhruv Deora](../sites/dhruv-deora.md) — A playful portfolio pairing editorial typography and colorful project tiles with small pixel-art interactions.
 - [Dhruv Jaradi](../sites/dhruv-jaradi.md) — A portfolio framed by a dotted banner, hairline grid, hatched section breaks and small interactive profile details.
 - [DIA Studio](../sites/dia-studio.md) — A design studio archive with a dense monochrome work mosaic, compact filters and individual project overlays.
+- [Diseño Nacional](../sites/diseno-nacional.md) — Free graphic design archive of Chile with about 5,000 images from 1840 to 2000 across posters, editorial, advertising, brands and illustration.
+- [DNP Foundation Collection Database](../sites/dnp-collection-database.md) — Japanese collection database with the DNP Graphic Design Archive, Ikko Tanaka Archive and Tyler Graphics Archive, searchable in English and Japanese.
 - [Dribbble](../sites/dribbble.md) — Huge shot-sharing community and designer marketplace for fast visual and motion exploration; mostly concepts, no agent access.
 - [Droppy Code](../sites/droppy-code.md) — A native Mac coding-agent app presented through detailed interface walkthroughs and a Liquid Glass visual system.
 - [Dune: Spice Wars](../sites/dune-spice-wars.md) — A strategy game site with a sci-fi theme, scrollytelling and large fonts on a dark base.
@@ -205,9 +218,12 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Frameset](../sites/frameset.md) — Search film and advertising frames by text or image, then open individual references to study composition, colour and camera treatment.
 - [Framio](../sites/framio.md) — Full-page desktop and mobile captures of curated websites, with extracted palettes and filters for industry, style, colour and typeface.
 - [From Form](../sites/from-form.md) — A studio site with neo-brutalist styling, bold composition and an editorial feel.
+- [Frutiger Aero Archive](../sites/frutiger-aero-archive.md) — Digital museum of Frutiger Aero and 2000s styles, with wallpapers, icons, resources, music, videos, history pages and a forum.
 - [FWA](../sites/fwa.md) — Digital design awards showcase and archive of standout websites, apps and interactive projects since 2000.
 - [Gallereee](../sites/gallereee.md) — A portfolio gallery filterable by visual style, with individual records that link to the published sites.
+- [Game UI Database](../sites/game-ui-database.md) — Searchable library of 2,040 games and 80,799 screens, with categories for HUDs, maps, menus, tutorials and controls.
 - [Genially](../sites/genially.md) — Interactive content tool whose template gallery is a taxonomy lesson, organised by output type, audience and named game format.
+- [GifCities](../sites/gifcities.md) — Internet Archive search engine over millions of animated GIFs saved from GeoCities pages, with semantic search for visual motifs.
 - [Gil Huybrecht](../sites/gil-huybrecht.md) — Art director portfolio using a black canvas, dense project thumbnails and a compact service and recognition index.
 - [Glow UI](../sites/glowui.md) — Figma UI kit and design system for SaaS and web apps: 6,500 components and variants, 40 templates, dark mode and a wireframe mode.
 - [GOATED UI](../sites/goated-ui.md) — Free gallery of live websites and Open Graph cards, with category pages and detail records linking to original sites.
@@ -241,6 +257,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Hover States](../sites/hover-states.md) — An archive of about 1,775 experimental sites since 2012, each with a short note on its interaction and credits.
 - [Hoverstate](../sites/hoverstate.md) — Curated gallery of real website and landing page designs, filterable by category, industry, style and technology.
 - [Httpster](../sites/httpster.md) — A large gallery of website captures with separate filters for visual styles and site types, linking each reference to its live source.
+- [HUDS+GUIS](../sites/huds-and-guis.md) — Editorial archive of fictional interfaces from film, TV, games and concepts, with articles, interviews, podcasts and design insights.
 - [Huemint](../sites/huemint.md) — Palette generator that previews generated colors in brand, website, gradient and illustration templates.
 - [Huxley Saga](../sites/huxley-saga.md) — A cinematic sci-fi site with scroll-driven title sequences and full-bleed 3D character renders.
 - [IBM Design Language color](../sites/ibm-design-language-color.md) — IBM's color reference shows palette families, accepted gradients, UI themes, accessibility rules and examples in use.
@@ -359,6 +376,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [OKOK Services](../sites/okok-services.md) — Singapore and Amsterdam studio portfolio with a black chrome hero and links to interactive client experiences.
 - [on.design](../sites/on-design.md) — Design community gallery and feed with debuts, collections, jobs and a hire page for designers.
 - [One Page Love](../sites/one-page-love.md) — One-page sites and section examples; filter by style and page type, or query its free MCP for screenshots and live references.
+- [One Terabyte of Kilobyte Age Photo Op](../sites/one-terabyte-of-kilobyte-age.md) — Tumblr archive of screenshots generated from rescued GeoCities home pages, with original URLs, archive dates and RSS feed.
 - [OnePromptDesign](../sites/onepromptdesign.md) — Dark editorial prompt gallery with image examples, searchable categories and editable color palettes for visual exploration.
 - [Open Paywall Gallery](../sites/open-paywall-gallery.md) — Open GitHub dataset of 1,796 iOS subscription app paywalls and onboarding flows, in machine-readable Markdown with pattern and pricing tags.
 - [Ossium](../sites/ossium.md) — Dark developer platform with a centered discovery hero, feature previews and a dashboard route for finding open-source contribution work.
@@ -383,6 +401,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Poetic](../sites/poetic.md) — Enterprise AI landing page with oversized type, proof metrics, a product walkthrough and a recovery example for evolving workflows.
 - [Poklonnaya 9](../sites/poklonnaya9.md) — An Awwwards Site of the Day for an Art Deco façade tower with gold-on-dark ornamental geometry.
 - [POP IS YOU SAKAE](../sites/pop-is-you-sakae.md) — A Nagoya event microsite that links pop-culture listings to a calendar and a filterable map of Sakae venues.
+- [Poster House Online Collection](../sites/poster-house.md) — Online collection of 15,000+ posters from Poster House, searchable by keyword, time period, country of origin and designer.
 - [posts.design](../sites/posts-design.md) — Real company social posts, headers and OG images by post purpose, with a public JSON search API.
 - [Prezi](../sites/prezi.md) — Presentation tool whose page is organised around the room rather than the slides, with a QR join, live polls and a per-question results panel.
 - [Problem Studio](../sites/problem-studio.md) — A studio site with complex distortion effects, oversized typography and a purposefully broken grid.
@@ -396,6 +415,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Raine Architects](../sites/raine-architects.md) — An architecture studio site with a full-width 3D project viewer and a restrained editorial frame.
 - [Ratnesh Chipre (broken)](../sites/ratnesh-chipre.md) — A restrained design engineer portfolio with a small shadcn-compatible component registry and interactive demos.
 - [Rave Preservation Project](../sites/rave-preservation-project.md) — Archive of about 40,000 scanned rave flyers, posters and tickets from the mid-1980s to the early 2000s, grouped by country, region and city.
+- [React95](../sites/react95.md) — React component library recreating Windows 95 controls, with a Storybook, npm package and MIT-licensed software.
 - [Readymag](../sites/readymag.md) — Design-first website builder with a freeform canvas, scroll effects and templates, shown on a collage-led homepage with an orange CTA.
 - [Really Good Emails](../sites/reallygood-emails.md) — Gallery of real brand email campaigns, browsable by category, with collections and an MCP server for agents.
 - [Rebrand Gallery](../sites/rebrand-gallery.md) — Brand identity launches with reveal videos, bento boards and applied shots, tagged by typeface and style.
@@ -404,8 +424,10 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Reelfolio](../sites/reelfolio.md) — A showreel maker whose template previews demonstrate ways to stage interface screenshots as short motion sequences.
 - [Reeoo](../sites/reeoo.md) — Searchable references for websites, apps, store screenshots, event cards, icons and tools, with filters for industry, colour, style and layout.
 - [Refero](../sites/refero.md) — Search real web and app screens by page type, UX pattern, element, flow, company, colour or font.
+- [Refs](../sites/refs-video.md) — Motion design video archive with 615 films, filters by shape and length, shot breakdowns and an MCP server for agents.
 - [Refs.Gallery](../sites/refs-gallery.md) — Dark 16:9 screenshot grid of 2,163 sites set entirely in a system stack, with display type tracked in at minus 0.06em.
 - [Regene Office — NOSIGNER](../sites/regene-office.md) — NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.
+- [Retro Design System](../sites/retro-design-system.md) — Fifty-three retro HTML and CSS themes for agents, from Windows 95 and CRT to vaporwave, GeoCities, Risograph and Bauhaus.
 - [Retrowave](../sites/retrowave.md) — A synthwave site with scroll-to-accelerate neon night drive, grid horizon, striped sun, and chrome lettering.
 - [Riot Games](../sites/riot-games.md) — A studio site with a dark editorial grid where game-cover photography carries the colour and crimson acts as a text-and-border accent.
 - [Ripplix](../sites/ripplix.md) — Real-app UI microinteractions and motion clips, searchable by product, interaction and platform.
@@ -466,6 +488,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Studio Dumbar](../sites/studio-dumbar.md) — Rotterdam studio portfolio for bold visual identities, motion systems and expressive typography.
 - [Studio Job](../sites/studio-job.md) — A studio site with unusual search and a brutalist layout that breaks conventional navigation.
 - [Studio Yukiko](../sites/studio-yukiko.md) — Berlin studio portfolio pairing a condensed display face with a varied project grid, category filters and editorial case studies.
+- [StyleKit](../sites/stylekit.md) — Library of 154 visual UI styles with tokens, component recipes, Tailwind constraints, prompts, MCP server, skill and CLI.
 - [Subframe Motion](../sites/subframe-motion.md) — 309 MIT React and WebGL motion examples you can copy out, exposed to agents through a Motion MCP server.
 - [Supahero](../sites/supahero.md) — About 570 real website hero sections on one page, searchable by name but with no filters.
 - [Supaste](../sites/supaste.md) — A vivid product landing page that uses a simulated clipboard library to explain a native macOS utility.
@@ -475,8 +498,10 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Tails Noir](../sites/tails-noir.md) — A post-noir detective game site set in dystopian Vancouver with a raccoon private eye.
 - [TakayuStudio](../sites/takayu-studio.md) — Game UI designer's studio site connecting a motion portfolio, game UI references, browser tools and a structured course path.
 - [Terra Nil](../sites/terranil.md) — Free Lives' eco-reclamation game site with lush biomes, hand-drawn field-guide motif, and real conservation partnership.
+- [Thaipography Archive](../sites/thaipography-archive.md) — Public visual archive of Thai letterforms with categories, timeline, contributor pages and a Thai script extension reference.
 - [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
 - [THE FINALS](../sites/the-finals.md) — Embark's game-show shooter site with Vectorheart graphics, saturated blocks, broadcast-style modular sections.
+- [The Geocities Gallery](../sites/geocities-gallery.md) — Restored visual gallery of archived GeoCities sites sorted by neighborhood, with embedded sound flags and original page structure.
 - [The Gilded Bog](../sites/gildedbog.md) — An artist-made site with field-guide specimens, trinket guardians, and a damp-forest taxonomy.
 - [The Internet Designs](../sites/the-internet-designs.md) — Free UI inspiration gallery of designs from X and Pinterest, with masonry browsing, category tabs and colour search.
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
@@ -504,6 +529,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [UI Labs](../sites/uilabs.md) — Mariana Castilho's dozen live Framer Motion experiments with morphing toolbars, popovers and widgets; demo-only.
 - [UI Lane](../sites/ui-lane.md) — Screen-by-screen flows from 1,835 Android apps, covering onboarding, sign-in, paywalls, search and settings; free to browse, with MCP.
 - [UI Sections](../sites/uisections.md) — A gallery of 2,111 real website sections from 305 companies, including 194 footer sections with pattern statistics.
+- [UI Style Guide](../sites/ui-style-guide.md) — Free reference of 67 UI design styles in 10 categories, each with a live demo, palette, CSS notes and a prompt for coding agents.
 - [ui taste (uitaste.dev)](../sites/uitaste-dev.md) — Library of 1,350 measured web pages, captured on desktop and mobile with fonts, colours, spacing and an agent skill for Claude Code.
 - [UI Taste by Uizze](../sites/ui-taste.md) — Short product-first playbooks for web and iOS UI, with an optional paid MCP of real screens.
 - [ui-design.studio](../sites/ui-design-studio.md) — A free interface gallery with credited shots, designer pages and tags for patterns such as settings, forms and navigation.
@@ -539,6 +565,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Wavelength](../sites/wavelength.md) — A customer-success SaaS landing page with bright route graphics framing a working account dashboard.
 - [Web Design Clip](../sites/web-design-clip.md) — A Japanese website gallery with separate Japan, world, landing-page and smartphone collections plus color, layout, category and technology filters.
 - [Web Design Museum](../sites/webdesign-museum.md) — Archive of screenshots and videos of sites, apps, software and Flash games from the 1990s to the late 2000s, grouped by year and exhibition.
+- [Website Designs by Chris Lemke](../sites/chris-lemke-website-designs.md) — Collection of 314 web design aesthetics, each with a design guide and a standalone HTML and CSS example page, plus an agent skill.
 - [Websites on Display](../sites/on-display.md) — A searchable web design archive with filters for style, type, typeface, color, technology and performance.
 - [Websitevice](../sites/websitevice.md) — A website inspiration directory organized by industry and site purpose, with short notes on why each example is notable.
 - [Webzooo](../sites/webzooo.md) — Browse live website captures by colour, industry and palette, then inspect a site's screenshot, colours and type.

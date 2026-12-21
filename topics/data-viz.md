@@ -18,6 +18,7 @@ Chart components, dashboard building blocks and small data displays (spark chart
 
 <!-- atlas:sources:start -->
 - [100,000 Stars](../sites/100000-stars.md) — Interactive Chrome Experiment that turns nearby stellar data into a navigable, cinematic star map.
+- [1000 Posters 1000 Trends](../sites/1000-posters-1000-trends.md) — Analyses about 1,000 film posters from 100 Films 100 Posters by graphic technique, showing technique usage and logo placement by year.
 - [Ant Design Charts](../sites/ant-design-charts.md) — The AntV chart gallery: React components and examples for dashboards, free and MIT-licensed (at review).
 - [Arc](../sites/arc-ui.md) — React components and interactive blocks with motion and live examples.
 - [Atomic Tessellator](../sites/atomic-tessellator.md) — Critical-minerals landing page with a charcoal canvas, measured serif headline and a dynamic scientific point-and-line visualization.
