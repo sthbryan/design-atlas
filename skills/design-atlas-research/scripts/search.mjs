@@ -182,7 +182,8 @@ export function prepareSynonyms(raw) {
   }
   const visualStyles = new Set((raw?.visual_styles ?? []).flatMap((style) => tokenize(style)));
   const realWords = new Set(Object.values(raw?.real_words ?? {}).flatMap((list) => tokenize(String(list))));
-  return { synonyms, filters, visualStyles, realWords };
+  const sectors = new Set(tokenize(String(raw?.real_words?.sectors ?? '')));
+  return { synonyms, filters, visualStyles, realWords, sectors };
 }
 
 function distance(a, b, max) {
@@ -279,6 +280,12 @@ export function planQuery(query, corpus, { synonyms, filters, visualStyles = new
   }
   const expanded = [...new Set(groups.flatMap((g) => [...g.keys()]).filter((t) => !terms.has(t)))];
   return { terms, expanded, groups, corrected, unmatched, hints: [...hints], dropped, visualStyle: hasVisualStyle, styleTerms, typeIntents: typeIntentFor(queryWords), mcpIntent: queryWords.includes('mcp') };
+}
+
+export function sectorsMissing(query, sites, corpus, { sectors = new Set(), synonyms = new Map() }) {
+  const websites = sites.filter((site) => site.type === 'website').map((site) => corpus.docs.get(site.slug)).filter(Boolean);
+  const about = (doc, term) => doc.title.tf.has(term) || doc.description.tf.has(term) || (doc.body.tf.get(term) ?? 0) > 2;
+  return words(query).filter((word) => sectors.has(stem(word)) && ![stem(word), ...(synonyms.get(stem(word)) ?? [])].some((term) => websites.some((doc) => about(doc, term))));
 }
 
 export function styleCoverage(plan, corpus) {

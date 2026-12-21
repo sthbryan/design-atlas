@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildCorpus, planQuery, prepareSynonyms, rank, styleCoverage } from './search.mjs';
+import { buildCorpus, planQuery, prepareSynonyms, rank, sectorsMissing, styleCoverage } from './search.mjs';
 
 const DEFAULT_LIMIT = 12;
 const MAX_LIMIT = 50;
@@ -387,6 +387,8 @@ if (opts.search !== undefined) {
     corrected: plan.corrected,
     unmatched: plan.unmatched,
   };
+  const sectorMissing = sectorsMissing(opts.search, sites, corpus, synonyms);
+  if (sectorMissing.length) header.search.sector_missing = sectorMissing;
   const coverage = styleCoverage(plan, corpus);
   if (coverage?.level === 'limited') {
     const sources = styleSources(sites, synonymsRaw?.style_sources);

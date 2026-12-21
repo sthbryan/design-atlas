@@ -523,6 +523,13 @@ test('--not-topic holds when a search word sets a filter, and --sample prints ev
   assert.equal(run('--topic', 'galleries', '--seed', 'x', '--sample', '20').out.sites.length, 20);
 });
 
+test('a sector no reviewed website is about is named, a covered one is not', () => {
+  assert.deepEqual(run('--search', 'pharmacy funeral website').out.search.sector_missing, ['funeral']);
+  assert.equal(run('--search', 'dental clinic').out.search.sector_missing, undefined);
+  assert.equal(run('--search', 'dentist attorney').out.search.sector_missing, undefined);
+  assert.equal(run('--search', 'law firm').out.search.sector_missing, undefined);
+});
+
 test('sector words the atlas lacks are reported as unmatched, not corrected', () => {
   for (const word of ['hotel', 'insurance', 'accountant', 'funeral']) {
     const { search } = run('--search', word).out;
