@@ -6,7 +6,7 @@ Commands for filtering the atlas without `scripts/query.mjs`, and for reading pa
 
 - [Field values](#field-values)
 - [jq over sites.json or the catalog](#jq-over-sitesjson-or-the-catalog)
-- [grep over llms.txt](#grep-over-llmstxt)
+- [grep over llms-full.txt](#grep-over-llms-fulltxt)
 - [grep over the catalog](#grep-over-the-catalog)
 - [Reading a page](#reading-a-page)
 - [Reading a hub without its All sources](#reading-a-hub-without-its-all-sources)
@@ -65,14 +65,14 @@ Licence text for a few picks:
 jq -r '.sites[] | select(.slug|IN("iconoir","icons0")) | "\(.slug): \(.licence)"' sites.json
 ```
 
-## grep over llms.txt
+## grep over llms-full.txt
 
 Each site line ends with `type: …; topics: …; verdict: …; agent: …; licence: …; reviewed: …`. Anchor on the field name, because a bare word also matches descriptions.
 
 ```sh
-grep 'topics: [^;]*icons' llms.txt | grep -E 'licence: (public-domain|open-source-permissive|cc-attribution);'
-grep 'topics: [^;]*components' llms.txt | grep 'agent: [^;]*mcp'
-grep 'topics: [^;]*motion' llms.txt | grep -v 'agent: none;' | grep -v 'verdict: niche'
+grep 'topics: [^;]*icons' llms-full.txt | grep -E 'licence: (public-domain|open-source-permissive|cc-attribution);'
+grep 'topics: [^;]*components' llms-full.txt | grep 'agent: [^;]*mcp'
+grep 'topics: [^;]*motion' llms-full.txt | grep -v 'agent: none;' | grep -v 'verdict: niche'
 ```
 
 ## grep over the catalog
