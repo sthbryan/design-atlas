@@ -85,7 +85,7 @@ This table is the single list of tells. The other references point here.
 | Headings at weight 800 to 900 by default; several near-identical greys for text | Two or three text weights and two text colours with distinct roles | judgement | polish |
 | Logo as a gradient tile with a sparkle; robots, brains or circuits for "AI" | The product's real mark; show what the AI produces | judgement | with reason |
 | Three or more hero actions; chips and avatars stacked under the buttons | One primary action and at most one secondary | judgement | with reason |
-| A visual in every section; text baked into images; grain or `feTurbulence` noise; grid or stripe backgrounds with no map behind them | Images where they explain something, live text, plain surfaces | judgement | with reason |
+| A visual in every section; text baked into images; grain or `feTurbulence` noise that no brief, material or dealt hand asked for; grid or stripe backgrounds with no map behind them | Images where they explain something, live text, plain surfaces | judgement | with reason |
 | Spacing values off the scale (13px, 27px); trailing periods on short labels; "Search anything…" | Scale steps only; bare labels; a placeholder that names what can be found | judgement | polish |
 | `console.log`, `console.debug` or `debugger` left in the diff | Remove it | `debug-leftover` | polish |
 | A modal for a task that needs no interruption | Inline editing, a side panel or a new page | judgement | with reason |

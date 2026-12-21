@@ -35,11 +35,19 @@ When the direction is open, look at real designs before sketching: two from the 
 
 ## 2. Show versions before committing
 
-When the problem is open, ask how many versions the user wants to compare, anywhere from one to as many as they like, unless the brief already says. Put this in the same message as any other question you need to ask. If they leave it to you, or you can't ask, make two, or three if there is a genuinely different idea to test. A tightly scoped brief can have one. All versions use the same realistic content and differ in structure, not just in styling. If two end up alike, say so and replace one instead of padding the count. With more than four, put them in one preview the user can switch through, then shortlist up to three with reasons.
+When the problem is open, ask how many versions the user wants to compare, anywhere from one to as many as they like, unless the brief already says. Put this in the same message as any other question you need to ask. If someone is there but leaves the number to you, make two, or three if there is a genuinely different idea to test. When nobody can answer, compare two plans in words and build the one you recommend. A tightly scoped brief can have one. All versions use the same realistic content and differ in structure, not just in styling. If two end up alike, say so and replace one instead of padding the count. With more than four, put them in one preview the user can switch through, then shortlist up to three with reasons.
 
 Build mockups as temporary preview files, inline wireframes or rendered pages. Don't touch production files, tokens or DESIGN.md while exploring. When the question is how something feels, build [interactive variants](references/exploration.md#interactive-variants) in one switchable preview. Capture each mockup with `node scripts/shot.mjs <file-or-localhost-url> --local --widths 390,1280` and show the images, so the user compares rendered options and you don't need to drive a visible browser.
 
 Each mockup shows the first screen people see, the main action and the phone layout. For an interaction, also show what happens on success or failure. Label sample data as sample data. For visual identity work, show type, images and colour together on a real screen. [Worked mockups](references/exploration.md) has examples.
+
+**Deal a starting point.** The same agent with the same rules reaches the same page: in a [test](references/direction.md#working-from-a-dealt-hand), six unrelated briefs all came back as a flat colour ground, a heavy sans headline and an explanatory drawing. So for an open direction, draw where to start instead of choosing it:
+
+```sh
+node scripts/deal.mjs --seed "<project or sector> <date>"
+```
+
+It returns one option each for ground, type, opening, composition and treatment. At least one version follows the whole hand; the subject and the references decide how. Redeal an axis (two at most) only when the brief, the brand, accessibility or the content you really have rules it out, and write the reason in one line. "It feels odd for this sector" isn't a reason. Skip the deal when the user or the project already fixed the direction. [How to use a hand](references/direction.md#working-from-a-dealt-hand).
 
 Before you show them, write down the plan a generic prompt would produce, and make sure none of your versions is that plan. Score each version from 1 to 5 on [argument, hierarchy, specificity, restraint, execution risk and variety](references/review.md#score-the-plan-before-building) and rework anything under 3. For each one, say what it makes easier and what it costs. Recommend one, based on the task. Then ask the user to choose or adjust, and stop until they answer. "Build me a design" with nothing more specific still leaves the choice to them. When someone is there to answer, silence is not a yes.
 
