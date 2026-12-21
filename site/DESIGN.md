@@ -13,6 +13,7 @@ colors:
   accent: "#303134"
   accent-strong: "#101113"
   accent-soft: "#E8E8E9"
+  sepia: "#8A5A2E"
   focus: "#13151D"
   success: "#2C6A3C"
   success-soft: "#E1F1E3"
@@ -246,6 +247,7 @@ Graphite uses charcoal accents on off-white surfaces in light mode and near-whit
 | accent | #303134 | #ECECEC | 0.313 0.006 271 | Links, current-page mark, sidebar indicator | text on bg 12.68:1 / 15.86:1; text on surface 11.72:1 / 14.73:1; text on surface-raised 13.01:1 / 13.47:1 |
 | accent-strong | #101113 | #FFFFFF | 0.177 0.004 264 | Link hover, search-match text | text on bg 18.41:1 / 18.73:1; text on accent-soft 15.43:1 / 12.27:1 |
 | accent-soft | #E8E8E9 | #353535 | 0.931 0.001 286 | Button hover, search-match highlight |  |
+| sepia | #8A5A2E | #C99A6A | 0.511 0.087 61 | Home only: plate engravings, italic title word, the main hero action and catalogue numbers | text on bg 5.71:1 / 7.41:1 |
 | focus | #13151D | #F5F6FA | 0.197 0.016 274 | Focus ring only | ui on bg 17.76:1 / 17.35:1; ui on surface 16.42:1 / 16.12:1; ui on surface-raised 18.22:1 / 14.73:1 |
 | success | #2C6A3C | #8FD09E | 0.471 0.098 150 | Ship licence badge | text on bg 6.33:1 / 10.42:1; text on success-soft 5.53:1 / 7.52:1 |
 | success-soft | #E1F1E3 | #1E3324 | 0.942 0.025 149 | Ship badge fill |  |
