@@ -59,7 +59,6 @@
   --row-min-height: 48px;
   --target-min: 24px;
   --icon-size: 16px;
-  --rail-width: 280px;
   --measure: 68ch;
   --ring-width: 2px;
   --ring-offset: 2px;
@@ -284,18 +283,6 @@ body {
 :root .VPSidebarItem.is-active > .item .indicator {
   left: var(--rule-width);
   background-color: var(--color-accent);
-}
-
-:root .VPDoc .aside {
-  max-width: calc(var(--rail-width) + var(--space-2xl));
-}
-
-:root .VPDoc .aside-container {
-  width: var(--rail-width);
-}
-
-:root .VPDoc .aside-curtain {
-  display: none;
 }
 
 :root .VPLocalSearchBox .shell {
