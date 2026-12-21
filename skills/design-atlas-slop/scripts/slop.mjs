@@ -235,6 +235,42 @@ const DETECTORS = {
   },
   'emoji-icons': (f) => (f.emoji_icons?.length >= 3 ? `${f.emoji_icons.length} emoji used as icons: ${f.emoji_icons.slice(0, 6).map((e) => e.text).join(' ')}` : null),
   'stock-icon-set': (f, found) => (f.icon_sets?.includes('lucide') && found.has('equal-icon-cards') ? 'Lucide icons on templated feature cards' : null),
+  'default-metadata': (f) => {
+    if (!f.meta) return null;
+    const found = [];
+    const title = String(f.title || '').trim().toLowerCase();
+    if (!title) found.push('no title');
+    else if (LISTS.default_titles.includes(title)) found.push(`title "${f.title}"`);
+    const desc = String(f.meta?.description || '').toLowerCase();
+    if (desc && LISTS.default_descriptions.some((d) => desc.includes(d))) found.push(`description "${f.meta.description.slice(0, 60)}"`);
+    const icon = String(f.meta?.favicon || '').toLowerCase();
+    if (icon && LISTS.default_favicons.some((d) => icon.includes(d))) found.push(`favicon ${f.meta.favicon}`);
+    return found.length ? found.join(', ') : null;
+  },
+  'missing-social-card': (f) => (f.meta && !f.meta.og_image ? 'no og:image or twitter:image' : null),
+  'dead-links': (f) => (f.dead_links >= 3 ? `${f.dead_links} visible links go to "#" or nowhere, e.g. ${f.dead_link_samples.slice(0, 3).join(' / ')}` : null),
+  'fake-proof': (f) => {
+    const placeholder = /client name|customer name|your name|john doe|jane doe|lorem|^\p{Lu}\p{Ll}+ \p{Lu}\.$|^(ceo|cto|founder|co-founder|manager|marketing manager|designer|developer|happy customer|verified (buyer|customer|client))(,| at| @)?\s*(company|startup|acme|techcorp|inc\.?)?$|^★+$/iu;
+    const anon = (f.testimonials || []).filter((t) => placeholder.test((t.attribution || '').trim()));
+    const parts = [];
+    if (anon.length >= 2) parts.push(`${anon.length} testimonials signed with a placeholder, e.g. "${anon[0].attribution}"`);
+    if (f.five_star_marks >= 3) parts.push(`${f.five_star_marks} five-star marks`);
+    return parts.length ? parts.join('; ') : null;
+  },
+  'scroll-reveal-everywhere': (f) => {
+    const marked = Math.max(f.scroll_reveals || 0, f.hidden_below_fold || 0);
+    if (marked >= 8) return `${marked} elements wait to fade or slide in on scroll`;
+    return f.settled_reveals >= 20 ? `${f.settled_reveals} elements were faded and slid in by script` : null;
+  },
+  'placeholder-images': (f) => {
+    const hits = Object.entries(f.image_hosts || {}).filter(([h]) => LISTS.placeholder_image_hosts.some((p) => h === p || h.endsWith(`.${p}`)));
+    return hits.length ? hits.map(([h, n]) => `${n} from ${h}`).join(', ') : null;
+  },
+  'stock-photos': (f) => {
+    const n = Object.entries(f.image_hosts || {}).filter(([h]) => LISTS.stock_image_hosts.includes(h)).reduce((a, [, c]) => a + c, 0);
+    return n >= 2 ? `${n} images from free stock libraries` : null;
+  },
+  'generated-imagery': (f) => (f.generated_images >= 1 ? `${f.generated_images} image(s) named or described as AI generated` : null),
   'transition-all': (f) => (f.transition_all >= 5 ? `${f.transition_all} elements transition all properties` : null),
   'infinite-motion': (f) => (f.infinite_animations >= 3 ? `${f.infinite_animations} endless animations` : null),
 };
