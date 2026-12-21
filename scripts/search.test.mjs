@@ -14,7 +14,7 @@ function run(...args) {
 }
 
 const CASES = [
-  { query: 'animated icons for React I can ship commercially', top: ['heroicons-animated', 'lucide-animated'], within: 4, suggest: '--licence ship' },
+  { query: 'animated icons for React I can ship commercially', top: ['heroicons-animated'], within: 4, autoFilter: '--licence ship' },
   { query: 'pricing page inspiration', anyOf: ['saasframe', 'saaspo', 'cta-gallery', 'saasinterface'] },
   { query: 'shdcn charts', first: 'evil-charts', corrected: 'shdcn→shadcn' },
   { query: 'lotie loaders', present: ['lottiefiles'], corrected: 'lotie→lottie' },
@@ -42,6 +42,7 @@ for (const c of CASES) {
     if (c.present) for (const slug of c.present) assert.ok(slugs.includes(slug), `${slug} not in results: ${slugs.slice(0, 8).join(', ')}`);
     if (c.corrected) assert.ok(out.search.corrected.includes(c.corrected), `corrected: ${out.search.corrected.join(', ')}`);
     if (c.suggest) assert.ok(out.search.suggest?.includes(c.suggest));
+    if (c.autoFilter) assert.ok(out.search.auto_filters?.includes(c.autoFilter), JSON.stringify(out.search.auto_filters));
     const scores = out.sites.map((s) => s.score);
     assert.deepEqual(scores, [...scores].sort((a, b) => b - a));
     for (const row of out.sites) assert.ok(Object.keys(row.match).length > 0);
@@ -197,6 +198,29 @@ test('resource-type searches promote their own libraries and Spanish words are n
   const mcp = run('--search', 'mcp server for figma');
   assert.equal(mcp.code, 0);
   assert.ok(mcp.out.search.suggest?.includes('--agent mcp'), JSON.stringify(mcp.out.search.suggest));
+});
+
+test('licence and price words in a search apply their filter unless told not to', () => {
+  const free = run('--search', 'free icons', '--limit', '50');
+  assert.equal(free.code, 0);
+  assert.deepEqual(free.out.search.auto_filters, ['--pricing free,freemium']);
+  assert.ok(!free.out.search.suggest?.includes('--pricing free,freemium'));
+  assert.ok(free.out.sites.length > 0);
+  for (const row of free.out.sites) assert.ok(['free', 'freemium'].includes(row.pricing), `${row.slug}: ${row.pricing}`);
+  const ship = run('--search', 'animated icons for React I can ship commercially', '--limit', '50');
+  assert.equal(ship.code, 0);
+  assert.deepEqual(ship.out.search.auto_filters, ['--licence ship']);
+  const shippable = ['public-domain', 'open-source-permissive', 'cc-attribution'];
+  for (const row of ship.out.sites) assert.ok(shippable.includes(row.licence_class), `${row.slug}: ${row.licence_class}`);
+  const off = run('--search', 'free icons', '--no-auto-filter');
+  assert.equal(off.code, 0);
+  assert.equal(off.out.search.auto_filters, undefined);
+  assert.ok(off.out.search.suggest?.includes('--pricing free,freemium'));
+  assert.ok(off.out.total > free.out.total, `${off.out.total} vs ${free.out.total}`);
+  const explicit = run('--search', 'free icons', '--pricing', 'paid', '--limit', '50');
+  assert.equal(explicit.code, 0);
+  assert.equal(explicit.out.search.auto_filters, undefined);
+  for (const row of explicit.out.sites) assert.equal(row.pricing, 'paid', row.slug);
 });
 
 test('the default limit still applies', () => {

@@ -44,7 +44,11 @@ Search:
                        Each row gains score and match (term -> fields); the
                        header's search object lists terms, expanded, corrected.
                        Licence and price words ("ship", "commercial", "free")
-                       are not ranked; the header's suggest names the filter.
+                       are not ranked; their filter (--licence ship,
+                       --pricing free,freemium) is applied unless that filter
+                       is already set, --no-auto-filter is given, or it leaves
+                       no sites. The header's auto_filters and suggest record
+                       what was applied and what to add yourself.
 
 Filters (comma-separated values):
   --topic a,b          sites tagged with any of these hub slugs
@@ -71,6 +75,8 @@ Filters (comma-separated values):
 Options:
   --full               add url, licence text, per-asset licences, stale_after,
                        note and related slugs
+  --no-auto-filter     with --search, do not apply the licence or pricing
+                       filter implied by words such as ship or free
   --limit N            rows to print (default ${DEFAULT_LIMIT}, max ${MAX_LIMIT})
   --topics             list hubs with their site counts instead of sites
   --atlas DIR          read this local clone
@@ -97,7 +103,7 @@ function dieJson(code, head, message) {
 
 function parseArgs(argv) {
   const opts = { filters: {}, limit: DEFAULT_LIMIT };
-  const flags = new Set(['full', 'topics', 'offline', 'help']);
+  const flags = new Set(['full', 'topics', 'offline', 'help', 'no-auto-filter']);
   const valued = new Set([...Object.keys(LIST_FILTERS), ...EXTRA_FILTERS, 'min-verdict', 'text', 'search', 'limit', 'atlas', 'location']);
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -337,14 +343,43 @@ if (opts.search !== undefined) {
     corrected: plan.corrected,
     unmatched: plan.unmatched,
   };
-  const hints = plan.hints.filter((h) => !(h.split(' ')[0].slice(2) in opts.filters));
+  const auto = opts['no-auto-filter'] ? [] : plan.hints
+    .map((hint) => ({ hint, key: hint.split(' ')[0].slice(2), value: hint.split(' ').slice(1).join(' ') }))
+    .filter(({ key }) => ['pricing', 'licence'].includes(key) && !(key in opts.filters)
+      && !(key === 'licence' && opts.filters.asset));
+  let searchable = filtered;
+  const autoApplied = [];
+  const autoSkipped = [];
+  if (auto.length) {
+    const filters = { ...opts.filters };
+    for (const { key, value } of auto) filters[key] = value.split(',').map((v) => v.trim());
+    const narrowed = sites.filter((s) => matches(s, { ...opts, filters }, health));
+    if (narrowed.length) {
+      for (const { hint } of auto) autoApplied.push(hint);
+      searchable = narrowed;
+    } else for (const { hint } of auto) autoSkipped.push(hint);
+  }
+  const appliedKeys = new Set(autoApplied.map((h) => h.split(' ')[0].slice(2)));
+  const hints = [...plan.hints, ...autoSkipped].filter((h) => {
+    const key = h.split(' ')[0].slice(2);
+    return !appliedKeys.has(key) && !(key in opts.filters);
+  });
   if (/\bmcp\b/i.test(opts.search) && !opts.filters.agent) hints.push('--agent mcp');
   if (plan.dropped.length) header.search.filter_words = plan.dropped;
+  if (autoApplied.length) {
+    header.search.auto_filters = autoApplied;
+    process.stderr.write(`"${plan.dropped.join(' ')}" set ${autoApplied.join(' ')}; pass --no-auto-filter to rank every site.\n`);
+  }
+  if (autoSkipped.length) {
+    process.stderr.write(`auto filter ${autoSkipped.join(' ')} matched no sites; ranked every site instead.\n`);
+  }
   if (hints.length) {
     header.search.suggest = hints;
-    process.stderr.write(`"${plan.dropped.join(' ')}" is a filter, not a ranking term; add ${hints.join(' ')}.\n`);
+    if (!autoApplied.length && !autoSkipped.length) {
+      process.stderr.write(`"${plan.dropped.join(' ')}" is a filter, not a ranking term; add ${hints.join(' ')}.\n`);
+    } else if (hints.some((h) => h === '--agent mcp')) process.stderr.write('add --agent mcp to keep only sites with an MCP channel.\n');
   }
-  const scored = rank(filtered, plan, corpus).sort((a, b) => b.score - a.score || byDefault(a.site, b.site));
+  const scored = rank(searchable, plan, corpus).sort((a, b) => b.score - a.score || byDefault(a.site, b.site));
   const extra = new Map(scored.map((r) => [r.site.slug, { score: Math.round(r.score * 100) / 100, match: r.match }]));
   hits = scored.map((r) => r.site);
   rows = (list) => list.map((s) => ({ ...shape(s, opts.full), ...extra.get(s.slug) }));
