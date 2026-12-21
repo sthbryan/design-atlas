@@ -125,9 +125,14 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onOutside));
   position: relative;
   display: inline-flex;
   align-items: stretch;
-  border: 1px solid var(--color-border-control);
-  border-radius: 999px;
-  background: var(--color-surface-raised);
+  border: var(--rule-width) solid var(--color-border-control);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-raised);
+  transition: background-color var(--dur-hover) ease;
+}
+
+.facet:hover {
+  background-color: var(--color-accent-soft);
 }
 
 .facet.is-set {
@@ -137,18 +142,19 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onOutside));
 .facet-trigger {
   display: inline-flex;
   align-items: center;
-  gap: 0.375rem;
-  min-height: 2.75rem;
-  padding: 0 0.75rem 0 1rem;
-  border-radius: 999px;
+  gap: var(--space-xs);
+  min-height: calc(var(--control-height) - 2 * var(--rule-width));
+  padding: 0 var(--space-sm) 0 var(--space-md);
+  border-radius: var(--radius-md);
   color: var(--color-text);
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
+  line-height: var(--leading-label);
   white-space: nowrap;
   cursor: pointer;
 }
 
 .facet.is-set .facet-trigger {
-  padding-right: 0.25rem;
+  padding-right: var(--space-xs);
 }
 
 .facet-label {
@@ -156,25 +162,24 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onOutside));
 }
 
 .facet-value {
-  font-weight: 600;
+  font-weight: var(--weight-strong);
 }
 
 .facet-chevron {
   width: 1rem;
   height: 1rem;
   color: var(--color-text-muted);
-  transition: transform 120ms ease;
 }
 
-.facet.is-open .facet-chevron {
-  transform: rotate(180deg);
+.facet.is-set .facet-chevron {
+  display: none;
 }
 
 .facet-clear {
   display: grid;
   place-items: center;
-  width: 2.25rem;
-  border-radius: 999px;
+  width: 1.75rem;
+  margin-right: 2px;
   color: var(--color-text-muted);
   cursor: pointer;
 }
@@ -190,24 +195,23 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onOutside));
 
 .facet-trigger:focus-visible,
 .facet-clear:focus-visible {
-  outline: 2px solid var(--color-focus);
-  outline-offset: 2px;
+  outline: var(--ring-width) solid var(--color-focus);
+  outline-offset: var(--ring-offset);
 }
 
 .facet-list {
   position: absolute;
   z-index: 20;
-  top: calc(100% + 0.375rem);
-  left: 0;
-  min-width: max(100%, 13rem);
+  top: calc(100% + var(--space-xs));
+  left: calc(-1 * var(--rule-width));
+  min-width: max(100%, 14rem);
   max-height: 18rem;
   margin: 0;
-  padding: 0.25rem;
+  padding: var(--space-xs) 0;
   overflow-y: auto;
-  border: 1px solid var(--color-border);
-  border-radius: 0.75rem;
-  background: var(--color-surface-raised);
-  box-shadow: 0 12px 32px rgb(0 0 0 / 0.28);
+  border: var(--rule-width) solid var(--color-border-control);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-raised);
   list-style: none;
 }
 
@@ -218,40 +222,37 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onOutside));
 .facet-list li {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 2.5rem;
+  gap: var(--space-md);
+  min-height: var(--control-height);
   margin: 0;
-  padding: 0 0.75rem;
-  border-radius: 0.5rem;
-  font-size: 0.875rem;
+  padding: 0 var(--space-md);
+  font-size: var(--text-sm);
   cursor: pointer;
 }
 
 .facet-list li.is-active {
-  background: var(--color-accent-soft);
+  background-color: var(--color-accent-soft);
 }
 
 .facet-list li[aria-selected='true'] {
-  font-weight: 600;
-}
-
-.facet-list li[aria-selected='true']::after {
-  content: '';
-  order: 3;
-  width: 0.375rem;
-  height: 0.375rem;
-  border-radius: 50%;
-  background: currentColor;
+  font-weight: var(--weight-strong);
 }
 
 .facet-list:focus-visible li.is-active {
-  box-shadow: inset 0 0 0 2px var(--color-focus);
+  outline: var(--ring-width) solid var(--color-focus);
+  outline-offset: calc(-1 * var(--ring-width));
 }
 
 .facet-count {
   margin-left: auto;
   color: var(--color-text-muted);
+  font-weight: 400;
   font-variant-numeric: tabular-nums;
+}
+
+@media (forced-colors: active) {
+  .facet-list li.is-active {
+    outline: var(--ring-width) solid Highlight;
+  }
 }
 </style>
