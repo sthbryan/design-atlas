@@ -37,9 +37,9 @@ If none exists, say so and write `Atlas not available` in the References section
 
 ## Look up references
 
-Read the index before pages. Read at most two hubs and five site pages, and cite at most five atlas sources, unless the user asks for more. These are the same limits the `design-atlas` skill uses.
+Read the index before pages. Read at most two hubs and five site pages, and cite at most five atlas sources, unless the user asks for more. These are the same limits the `design-atlas-research` skill uses.
 
-1. **Query the index.** When the `design-atlas` skill sits beside this skill folder, or the atlas root has `skills/design-atlas/`, run its query script and follow the offline rule in that skill's "Find the atlas" section. The examples below are the offline form, which reads a local clone or that skill's bundled catalog and nothing else:
+1. **Query the index.** When the `design-atlas-research` skill sits beside this skill folder, or the atlas root has `skills/design-atlas-research/`, run its query script and follow the offline rule in that skill's "Find the atlas" section. The examples below are the offline form, which reads a local clone or that skill's bundled catalog and nothing else:
 
    ```sh
    Q=path/to/design-atlas/scripts/query.mjs
@@ -88,7 +88,7 @@ The main agent opens the shared screenshots before using the findings, checks th
 
 ## Inspect live examples
 
-For a new visual direction, the atlas is a map to examples, not the visual evidence itself. The `design-atlas` skill owns source roles, discovery routes and direction options; carry its brief and the user's choice into the direction record. Use the browser tools available in the host to open one to three individual sites from the shortlisted galleries or direct references. A gallery's own interface can be a direct reference when relevant to the task; label those observations separately from its featured sites. A screenshot tile does not establish a featured site's current design. Choose sites that fit the requested surface and audience, then:
+For a new visual direction, the atlas is a map to examples, not the visual evidence itself. The `design-atlas-research` skill owns source roles, discovery routes and direction options; carry its brief and the user's choice into the direction record. Use the browser tools available in the host to open one to three individual sites from the shortlisted galleries or direct references. A gallery's own interface can be a direct reference when relevant to the task; label those observations separately from its featured sites. A screenshot tile does not establish a featured site's current design. Choose sites that fit the requested surface and audience, then:
 
 1. Capture and look at the rendered page at desktop and narrow widths when possible. Check at least the first screen and one lower section; inspect an interaction or motion if it is part of the idea. Prefer the bundled headless helper so no browser window opens: when a local Chromium-based browser is present, run this skill's `scripts/shot.mjs` with `--both`, adding `--full` for the whole scrollable page, to capture desktop and phone widths headlessly into the OS temp folder; add `--wait-for <selector>` when the page renders after load. Use the host's browser tools when the helper cannot run or the idea depends on an interaction. Keep working screenshots outside the atlas repository.
 2. Record the exact live URL and the evidence you saw: composition, hierarchy, typography, spacing, colour roles, imagery, motion or interaction. Separate measured values from visual estimates and atlas prose. If the page is unavailable, try another candidate rather than treating an old gallery thumbnail as the current design.
@@ -100,7 +100,7 @@ If no visual browser is available, use supplied screenshots if any and label the
 
 This section applies only when the user will paste someone's code, assets or fonts into the product. Borrowing a look needs none of it: describe the pattern and attribute it.
 
-- The `design-atlas` skill owns the table that turns a `licence_class` into ship, conditional or ideas-only. Read its `references/licence-guide.md` before copying anything. In a clone it is `skills/design-atlas/references/licence-guide.md`.
+- The `design-atlas-research` skill owns the table that turns a `licence_class` into ship, conditional or ideas-only. Read its `references/licence-guide.md` before copying anything. In a clone it is `skills/design-atlas-research/references/licence-guide.md`.
 - If that guide is unavailable, ship only `public-domain`, `open-source-permissive` and `cc-attribution` material, keeping notices or credit. Treat every other class as ideas-only and say so in one line.
 - When anything with an attribution duty ships, add an entry to the project's credits or NOTICE file and to the References table in DESIGN.md.
 - From a style file, take structure and role naming only: never its brand marks, images or text, and never republish the file as the brand's own document.

@@ -5,9 +5,9 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SKILLS = ['design-atlas', 'design-atlas-ui', 'design-atlas-studio', 'design-atlas-slop', 'design-atlas-voice'];
+const SKILLS = ['design-atlas-research', 'design-atlas-ui', 'design-atlas-studio', 'design-atlas-slop', 'design-atlas-voice'];
 const SKILL_ENTRY = {
-  'design-atlas': 'scripts/query.mjs',
+  'design-atlas-research': 'scripts/query.mjs',
   'design-atlas-ui': 'scripts/validate-design-md.mjs',
   'design-atlas-studio': 'scripts/check-ui.mjs',
   'design-atlas-slop': 'scripts/slop.mjs',
@@ -79,7 +79,7 @@ const FIXTURE_ASSERTIONS = {
 function runFixtureScenario(scenario) {
   const failures = [];
   const args = ['--offline', '--location', 'bundled', ...(scenario.args ?? [])];
-  const res = spawnSync(process.execPath, [join(ROOT, 'skills', 'design-atlas', 'scripts', 'query.mjs'), ...args], { encoding: 'utf8', timeout: 15000 });
+  const res = spawnSync(process.execPath, [join(ROOT, 'skills', 'design-atlas-research', 'scripts', 'query.mjs'), ...args], { encoding: 'utf8', timeout: 15000 });
   const expectedExit = scenario.expectExit ?? 0;
   if (res.status !== expectedExit) failures.push(`exit ${res.status}, expected ${expectedExit}`);
   if (expectedExit !== 0 && scenario.stderrIncludes && !res.stderr.includes(scenario.stderrIncludes)) {
@@ -107,7 +107,7 @@ function runFixtureScenario(scenario) {
 }
 
 function runFixtures() {
-  const path = join(ROOT, 'skills', 'design-atlas', 'evals', 'fixtures.json');
+  const path = join(ROOT, 'skills', 'design-atlas-research', 'evals', 'fixtures.json');
   if (!existsSync(path)) return { mode: 'bundled', cases: [], problems: ['fixtures.json missing'] };
   const fixtures = readJson(path);
   const cases = (fixtures.scenarios ?? []).map(runFixtureScenario);
@@ -115,7 +115,7 @@ function runFixtures() {
 }
 
 function smokeWithSkill(name) {
-  if (name === 'design-atlas') {
+  if (name === 'design-atlas-research') {
     const res = spawnSync(process.execPath, [join(ROOT, 'skills', name, 'scripts', 'query.mjs'), '--offline', '--topics'], { encoding: 'utf8' });
     let location = null;
     try { location = JSON.parse(res.stdout).location; } catch {}
@@ -182,7 +182,7 @@ function smokeWithSkill(name) {
 
 function main() {
   if (process.argv.includes('--help')) {
-    console.log('Usage: node scripts/evals.mjs [--json]\n\nValidates eval and trigger definitions, runs deterministic smoke checks with the skill present, verifies the same checks are unavailable without it, runs the design-atlas bundled fixtures (skills/design-atlas/evals/fixtures.json) against the real catalog, and marks transcript-dependent cases as skipped.');
+    console.log('Usage: node scripts/evals.mjs [--json]\n\nValidates eval and trigger definitions, runs deterministic smoke checks with the skill present, verifies the same checks are unavailable without it, runs the design-atlas-research bundled fixtures (skills/design-atlas-research/evals/fixtures.json) against the real catalog, and marks transcript-dependent cases as skipped.');
     return;
   }
   const definitions = SKILLS.map(checkSkill);

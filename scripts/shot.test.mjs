@@ -6,14 +6,14 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 const ROOT = new URL('..', import.meta.url).pathname;
-const OWNER = join(ROOT, 'skills', 'design-atlas', 'scripts', 'shot.mjs');
+const OWNER = join(ROOT, 'skills', 'design-atlas-research', 'scripts', 'shot.mjs');
 const COPIES = ['design-atlas-ui', 'design-atlas-studio', 'design-atlas-slop'].map((name) => join(ROOT, 'skills', name, 'scripts', 'shot.mjs'));
 
 const run = (...args) => spawnSync(process.execPath, [OWNER, ...args], { encoding: 'utf8', timeout: 110000 });
 
-test('bundled copies match the design-atlas helper byte for byte', () => {
+test('bundled copies match the design-atlas-research helper byte for byte', () => {
   const owner = readFileSync(OWNER);
-  for (const copy of COPIES) assert.ok(readFileSync(copy).equals(owner), `${copy} is out of date; copy skills/design-atlas/scripts/shot.mjs over it`);
+  for (const copy of COPIES) assert.ok(readFileSync(copy).equals(owner), `${copy} is out of date; copy skills/design-atlas-research/scripts/shot.mjs over it`);
 });
 
 test('loopback and files need --local, private networks stay blocked', () => {

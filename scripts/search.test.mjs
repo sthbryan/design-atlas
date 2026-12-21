@@ -3,10 +3,10 @@ import { spawnSync } from 'node:child_process';
 import { dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { stem, tokenize } from '../skills/design-atlas/scripts/search.mjs';
+import { stem, tokenize } from '../skills/design-atlas-research/scripts/search.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const QUERY = join(ROOT, 'skills/design-atlas/scripts/query.mjs');
+const QUERY = join(ROOT, 'skills/design-atlas-research/scripts/query.mjs');
 
 function run(...args) {
   const res = spawnSync(process.execPath, [QUERY, '--atlas', ROOT, '--offline', ...args], { encoding: 'utf8' });

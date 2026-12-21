@@ -5,7 +5,7 @@ defineProps({ slug: { type: String, required: true } });
 <template>
   <svg width="40" height="40" viewBox="0 0 32 32" fill="none" stroke="currentColor"
     stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false">
-    <g v-if="slug === 'design-atlas'">
+    <g v-if="slug === 'design-atlas-research'">
       <path d="m2 16 8-7 6-2 7 3 7 6-8 7-6 2-7-3Z M2 16h7l5-8 M30 16h-7l-5 8" />
       <path d="m16 10 6 6-6 6-6-6Z" />
       <path d="m16 13 3 3-3 3-3-3Z" fill="currentColor" stroke="none" />

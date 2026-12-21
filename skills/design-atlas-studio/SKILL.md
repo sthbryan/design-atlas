@@ -1,6 +1,6 @@
 ---
 name: design-atlas-studio
-description: Designs web or product UI from mockups to a verified build, and critiques existing screens. Use for generic-looking screens, redesigns, flows, palettes, DESIGN.md, accessibility and web performance reviews. Research goes to design-atlas, strict Atlas DESIGN.md work to design-atlas-ui, slop scoring to design-atlas-slop, copy to design-atlas-voice.
+description: Designs web or product UI from mockups to a verified build, and critiques existing screens. Use for generic-looking screens, redesigns, flows, palettes, DESIGN.md, accessibility and web performance reviews. Research goes to design-atlas-research, strict Atlas DESIGN.md work to design-atlas-ui, slop scoring to design-atlas-slop, copy to design-atlas-voice.
 license: GPL-3.0-only
 compatibility: Node.js 20 or newer for the scripts; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:

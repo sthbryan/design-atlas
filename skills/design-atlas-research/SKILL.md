@@ -1,5 +1,5 @@
 ---
-name: design-atlas
+name: design-atlas-research
 description: Finds real designs and exported DESIGN.md styles in the Design Atlas, studies three to five of them and turns them into one visual direction for the user's own design. Use when the user wants inspiration, references or a direction, or asks which library, icon set, font or tool to use. Research only; building goes to design-atlas-studio, Atlas DESIGN.md work to design-atlas-ui, slop scoring to design-atlas-slop.
 license: GPL-3.0-only
 compatibility: Node.js 20 or newer for the query scripts; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.

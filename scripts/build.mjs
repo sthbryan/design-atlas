@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync, writeSync } from 
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
-import { searchDoc, searchIndexJson } from '../skills/design-atlas/scripts/search.mjs';
+import { searchDoc, searchIndexJson } from '../skills/design-atlas-research/scripts/search.mjs';
 import { parseMotionTokens, validateDesignMd } from './design-md.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -238,7 +238,7 @@ outputs.set('sites.json', `${JSON.stringify({
 
 outputs.set('skills/design-atlas-ui/scripts/validate-design-md.mjs', read('scripts/design-md.mjs'));
 
-const SKILL_REFS = 'skills/design-atlas/references';
+const SKILL_REFS = 'skills/design-atlas-research/references';
 const CATALOG_FIELDS = [
   'slug', 'path', 'title', 'description', 'url', 'type', 'topics', 'verdict', 'agent',
   'pricing', 'licence_class', 'licences', 'licence', 'reviewed', 'stale_after', 'status', 'note',
@@ -312,7 +312,7 @@ outputs.set('llms.txt', [
   '- [Contributing](CONTRIBUTING.md): how sites are added, reviewed and removed, and the allowed frontmatter values',
   '- [AGENTS.md](AGENTS.md): how agents should read and edit this repository',
   '- [DESIGN.md](site/DESIGN.md): the visual identity for the atlas website, in the DESIGN.md format the design-atlas-ui skill reads',
-  '- [design-atlas skill](skills/design-atlas/SKILL.md): an agent skill that queries this atlas and writes a cited, licence-checked brief',
+  '- [design-atlas-research skill](skills/design-atlas-research/SKILL.md): an agent skill that queries this atlas and writes a cited, licence-checked brief',
   '- [design-atlas-ui skill](skills/design-atlas-ui/SKILL.md): an agent skill that builds and reviews UI from a DESIGN.md, using this atlas for references',
   '- [design-atlas-studio skill](skills/design-atlas-studio/SKILL.md): a standalone all-in-one design skill for direction, UX, tokens, build, polish and evidence-based review',
   '- [design-atlas-slop skill](skills/design-atlas-slop/SKILL.md): an agent skill that scores how generic or AI-looking a page is, from 0 to 100, with a headless scan and a blind jury',

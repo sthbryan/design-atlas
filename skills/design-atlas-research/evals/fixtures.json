@@ -1,7 +1,7 @@
 {
-  "skill": "design-atlas",
+  "skill": "design-atlas-research",
   "mode": "bundled",
-  "note": "Each scenario runs skills/design-atlas/scripts/query.mjs with --offline --location bundled against the real bundled catalog (references/catalog.json). Assertions are property-based so catalog growth does not break them. The runner adds --offline --location bundled itself; args here are only the scenario filters. A scenario with expectExit non-zero asserts on the exit code and stderr instead of JSON.",
+  "note": "Each scenario runs skills/design-atlas-research/scripts/query.mjs with --offline --location bundled against the real bundled catalog (references/catalog.json). Assertions are property-based so catalog growth does not break them. The runner adds --offline --location bundled itself; args here are only the scenario filters. A scenario with expectExit non-zero asserts on the exit code and stderr instead of JSON.",
   "scenarios": [
     {
       "id": "pricing-hubs",
