@@ -10,6 +10,9 @@ same shall she should so some something such than that the their theirs them the
 through to too under until up upon us very via vs want wants was we were what when where which while who whom why
 will with within without would yet you your yours looking find show give idea ideas example examples
 reference references recommend suggest stuff thing things help pls lot lots kind sort
+para por con sin sobre entre del los las una unos unas que como cuando donde este esta estos estas
+esos esas otro otra otros otras todo toda todos todas algo nada cada tambien aun pero muy mas
+de la el un en al se mi mis tu tus su sus lo le les me te nos os ya si
 `.trim().split(/\s+/));
 
 export function stem(word) {
