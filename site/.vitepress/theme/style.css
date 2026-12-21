@@ -2317,8 +2317,9 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   display: none;
 }
 
-.vp-doc [class*='language-'] > pre {
-  padding-right: 6rem;
+/* A margin, not padding: long commands scroll beside the button, never under it. */
+.vp-doc.vp-doc [class*='language-'] > pre {
+  margin-right: 5.25rem;
 }
 
 .vp-doc.vp-doc [class*='language-'] > button.copy {
