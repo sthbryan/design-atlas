@@ -191,7 +191,7 @@
   --vp-local-search-result-border: var(--color-border);
   --vp-local-search-result-selected-bg: var(--color-surface-raised);
   --vp-local-search-result-selected-border: var(--color-accent);
-  --vp-local-search-highlight-bg: var(--color-accent-soft);
+  --vp-local-search-highlight-bg: transparent;
   --vp-local-search-highlight-text: var(--color-accent-strong);
 }
 
@@ -297,6 +297,95 @@ body {
 
 :root .VPLocalSearchBox .search-input:focus-visible {
   outline: none;
+}
+
+/* Search palette: the gazetteer row, not a stack of boxed cards. */
+:root .VPLocalSearchBox .shell {
+  border-color: var(--color-border-control);
+  border-radius: var(--radius-md);
+  box-shadow: none;
+}
+
+:root .VPLocalSearchBox .search-bar {
+  border-color: var(--color-border-control);
+  border-radius: var(--radius-md);
+}
+
+:root .VPLocalSearchBox .results {
+  border-top: var(--rule-width) solid var(--color-border);
+}
+
+:root .VPLocalSearchBox .results > li {
+  margin: 0;
+}
+
+:root .VPLocalSearchBox .result {
+  gap: 0;
+  border: 0;
+  border-bottom: var(--rule-width) solid var(--color-border);
+  border-radius: 0;
+  background-color: transparent;
+  transition: background-color var(--dur-row-out) ease;
+}
+
+:root .VPLocalSearchBox .result.selected {
+  border-color: var(--color-border);
+  background-color: var(--color-accent-soft);
+  transition-duration: 0ms;
+}
+
+:root .VPLocalSearchBox .result > div {
+  margin: 0;
+}
+
+:root .VPLocalSearchBox .result .titles {
+  padding: var(--space-md);
+  font-size: var(--text-sm);
+}
+
+:root .VPLocalSearchBox .result .title-icon {
+  display: none;
+}
+
+:root .VPLocalSearchBox .result .title {
+  gap: 0;
+  color: var(--color-text-muted);
+}
+
+:root .VPLocalSearchBox .result .title.main {
+  color: var(--color-text);
+  font-weight: var(--weight-strong);
+}
+
+:root .VPLocalSearchBox .result .title + .title::before,
+:root .VPLocalSearchBox .result .local-search-icon {
+  color: var(--color-text-muted);
+}
+
+:root .VPLocalSearchBox mark,
+:root .VPLocalSearchBox .result .title mark {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+:root .VPLocalSearchBox .excerpt-wrapper {
+  margin: 0 var(--space-md) var(--space-md);
+}
+
+:root .VPLocalSearchBox .search-keyboard-shortcuts {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+:root .VPLocalSearchBox .search-keyboard-shortcuts kbd {
+  border-color: var(--color-border-control);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-raised);
 }
 
 .vp-doc {
@@ -1207,7 +1296,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 }
 
 .atlas-facet-reset {
-  min-height: 2.75rem;
+  min-height: var(--control-height);
   padding: 0 var(--space-sm);
   color: var(--color-text-muted);
   font-size: var(--text-sm);

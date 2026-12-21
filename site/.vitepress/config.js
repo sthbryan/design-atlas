@@ -139,7 +139,15 @@ export default defineConfig({
     ],
     aside: false,
     outline: false,
-    search: { provider: 'local', options: { _render: renderSearch } },
+    search: {
+      provider: 'local',
+      options: {
+        _render: renderSearch,
+        // Whole-word prefix matches only, so results never light up stray letters inside other words.
+        miniSearch: { searchOptions: { fuzzy: false, prefix: true, boost: { title: 4, text: 2, titles: 1 } } },
+        translations: { button: { buttonText: 'Search', buttonAriaLabel: 'Search the atlas' }, modal: { displayDetails: 'Show excerpts', resetButtonTitle: 'Clear the search', noResultsText: 'Nothing matches', footer: { selectText: 'open', navigateText: 'move', closeText: 'close' } } },
+      },
+    },
     docFooter: { prev: false, next: false },
     externalLinkIcon: false,
   },
