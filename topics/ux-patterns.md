@@ -84,6 +84,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Interface Design](../sites/interface-design.md) — Craft skill for dashboards and SaaS UI that saves design decisions to system.md across sessions.
 - [Interface Lineage](../sites/interface-lineage.md) — Library of 500+ interface dissections, patterns and principles with demos, a lineage graph, Markdown pages and a paid MCP.
 - [Interfaces](../sites/interfaces.md) — Design-engineering magazine whose issues pair writing on type, motion and colour with interactive demos, source code and agent skills.
+- [Interfaces Institute](../sites/interfaces-institute.md) — Cross-referenced dictionary of 787 UI, interaction and accessibility terms tied to pattern pages, an RSS feed and CC BY 4.0 text.
 - [interior.dev](../sites/interior-dev.md) — 54 carefully finished React micro-interactions with headless hooks, shadcn registry and llms-full.txt.
 - [Kando](../sites/kando.md) — Cross-platform pie menu whose page argues for radial selection, gesture memory and a dedicated menu per application.
 - [Laws of UX](../sites/laws-of-ux.md) — 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
@@ -113,6 +114,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Page Flows](../sites/page-flows.md) — Recorded web and app journeys with annotated steps, screen references and UI examples.
 - [Pairfect](../sites/pairfect.md) — Relationship activity app landing page with a two-person demo, activity previews and a free-plus-paid pricing ladder.
 - [PATTTTERNS](../sites/patttterns.md) — Open catalog of 356 real UX flows and UI components in 22 categories, captured from shipped products; free to browse.
+- [Pimp My Type](../sites/pimp-my-type.md) — Typography advice for product and UX designers, with a free type check, font reviews, Font Friday picks and guides on pairing and design systems.
 - [Plausible Analytics](../sites/plausible.md) — Privacy-first web analytics: a pageview slider for pricing, a compact one-page dashboard and an AGPL self-hosted edition.
 - [Playwright CLI](../sites/playwright-cli.md) — Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.
 - [PostHog](../sites/posthog.md) — Product analytics suite where dashboards combine trends, funnels and retention, with a free tier generous enough to start from.
@@ -163,6 +165,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [UXPressia](../sites/uxpressia.md) — Customer journey mapping platform with persona and impact map tools, templates and a free plan with three maps of each type.
 - [VA Design System](../sites/va-design-system.md) — VA.gov design system with a content style guide, accessible components, patterns, templates and a Figma library for government services.
 - [Variant](../sites/variant.md) — Explore a prompt-led stream of live interface experiments, then use the examples as inspiration for your own visual direction.
+- [vocab.design](../sites/vocab-design.md) — Visual dictionary of 1,124 design and UI terms with aliases, tags and a demo on every page, plus llms.txt and JSON endpoints.
 - [WebAIM](../sites/webaim.md) — WebAIM accessibility resources: WCAG checklist, WAVE, contrast checker, the WebAIM Million report, screen reader survey and training.
 - [Websitevice](../sites/websitevice.md) — A website inspiration directory organized by industry and site purpose, with short notes on why each example is notable.
 <!-- atlas:sources:end -->

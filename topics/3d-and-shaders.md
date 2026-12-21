@@ -22,6 +22,7 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 <!-- atlas:sources:start -->
 - [100,000 Stars](../sites/100000-stars.md) — Interactive Chrome Experiment that turns nearby stellar data into a navigable, cinematic star map.
 - [23rd](../sites/23rd.md) — 20 showpiece shader, ASCII and interactive components for React via the shadcn CLI, with an agent skill; no licence file.
+- [3D Valley](../sites/3d-valley.md) — Free library of CC0 3D models, textures, HDRIs, skyboxes, sprites, animations, sounds and music, with MCP and REST API.
 - [A-Frame](../sites/aframe.md) — An HTML-first framework for interactive WebXR scenes, with live 3D examples and a visual inspector.
 - [Aave Design & Engineering](../sites/aave-design.md) — Aave Labs’ engineering article pairs live glass-effect controls with a cross-browser SVG displacement and WebGL implementation.
 - [Abeto](../sites/abeto.md) — An interactive studio portfolio pairing a warm, illustrated botanical hero with realtime digital experiences.
@@ -40,6 +41,7 @@ GPU effects for the web: shader libraries and registries, WebGL and WebGPU playg
 - [Codrops](../sites/codrops.md) — Creative web demos, interaction tutorials and a handpicked site exhibition for expressive frontend design.
 - [Componentry](../sites/componentry.md) — 53 animated React effects, from text and WebGL hero backgrounds to image effects, installed through the shadcn CLI.
 - [compute.toys](../sites/compute-toys.md) — Browser playground for WebGPU compute shaders in WGSL or Slang: simulations, particles and path tracers to fork.
+- [Creatica](../sites/creatica.md) — Open source generator with 59 SVG and PNG background styles, deterministic seeds, CLI, MCP and Figma or code export.
 - [Cyberpunk.net](../sites/cyberpunknet.md) — CD Projekt Red's dark-future site with neon-on-black modules and glitch/terminal-style labels.
 - [deck.gl](../sites/deckgl.md) — GPU-powered WebGL/WebGPU framework for large-scale spatial visualization with composable layers and views.
 - [Der Baukasten](../sites/der-baukasten.md) — A concept page that commits to Bauhaus rules with primary colors, Futura type, and WebGL toy blocks.

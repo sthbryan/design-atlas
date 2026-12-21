@@ -26,6 +26,8 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [a-fresh](../sites/a-fresh.md) — A categorized website and component archive with previews, desktop and mobile views, and filters for design traits.
 - [A1](../sites/a1-gallery.md) — A curated gallery of live websites, full pages and individual sections, with visual filters and measured design details.
 - [Aditya Logs](../sites/adityalogs.md) — Monospace portfolio with inline emphasis, an activity sidebar and a compact, terminal-like visual language.
+- [Aesthetics Wiki](../sites/aesthetics-wiki.md) — Community wiki listing hundreds of named aesthetics across internet culture, fashion, eras and subcultures, with visual indexes and comparisons.
+- [AIGA Design Archives](../sites/aiga-design-archives.md) — AIGA archive of 20,000+ communication design selections since 1924, browsable by colour, year, format and keyword.
 - [AKU](../sites/aku.md) — Tallinn studio portfolio with spacious project listings, expressive typography and colorful visual identity case pages.
 - [Alicia Mersy](../sites/alicia-mersy.md) — A personal brutalist site with a raw, experimental layout and bold typography.
 - [Animesh Thakur](../sites/animesh-thakur.md) — A grid-based portfolio with offset display lettering, diagonal section dividers, project cards and a compact music player.
@@ -55,6 +57,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Brutalist Websites](../sites/brutalist-websites.md) — Gallery of brutalist sites, with the style defined up front as a reaction against comfortable, polished web design.
 - [Bungie](../sites/bungie.md) — A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
 - [Business Cards on the Web — STstudio](../sites/business-cards-on-the-web.md) — A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
+- [Butterick's Practical Typography](../sites/practical-typography.md) — Online book of opinionated practical typography rules, with a ten-minute summary, key rules and advice on text, layout and page composition.
 - [CARI](../sites/cari.md) — The Consumer Aesthetics Research Institute: dated, credited pages on consumer-era looks such as Y2K, Neo-Y2K and Frutiger Aero, each with a gallery.
 - [Case Study Club](../sites/case-study-club.md) — A weekly design publication with a restrained, print-like layout for long-form notes, portfolios and design links.
 - [CD Projekt Red](../sites/cd-projekt-red.md) — A studio site with a giant centered wordmark, a manifesto statement and a culture block.
@@ -83,6 +86,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Departure Mono](../sites/departure-mono.md) — Free OFL pixel monospace font by Helena Zhang with box drawing, Cyrillic and Greek.
 - [Design Academy Eindhoven Graduation Show 2025](../sites/design-academy-eindhoven-graduation-show-2025.md) — DAE's 2025 graduate exhibition page links its visual show presentation to a filterable archive of individual BA and MA projects.
 - [Design Minis](../sites/design-minis.md) — Directory of small design tools filtered by category and price, including effects, backgrounds, motion, type and image editors.
+- [Design Reviewed](../sites/design-reviewed.md) — Independent graphic design archive of 11,000+ artefacts, filterable by format, designer, date and movement, with occasional paid articles.
 - [DESIGN.md](../sites/designmd.md) — Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
 - [Design.md Store](../sites/designmd-store.md) — 51 free brand-inspired DESIGN.md packs plus clear docs on the Google DESIGN.md format; strict reuse terms.
 - [DesignMD (designmd.me)](../sites/designmd-me.md) — Credit-based URL-to-DESIGN.md generator with CLI, agent skill, Figma import and a free Discover gallery.
@@ -147,10 +151,12 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Hyperbrowser DESIGNMD](../sites/hyperbrowser-design-md.md) — Paste a domain, get a basic Google-style DESIGN.md via Hyperbrowser's branding API (bring your own key).
 - [Ichiban Motorcycle](../sites/ichiban-bike.md) — A single-site visual reference for restrained product storytelling with oversized color, a centered object and tightly ordered labels.
 - [Identity Designed](../sites/identity-designed.md) — Index of brand identity projects with the studios credited, presented as case studies rather than screenshots.
+- [IndexStyle](../sites/indexstyle.md) — Sourced dictionary of 776 design styles with eras, comparisons, web and app style guides, JSON API and a read-only MCP server.
 - [Inspiration Grid](../sites/inspiration-grid.md) — Daily art, illustration, branding and typography magazine since 2011; broad moodboard fuel, little interface content.
 - [Inspora](../sites/inspora.md) — Small, fresh archive of recent design work tagged by industry, color and style.
 - [Interface Design](../sites/interface-design.md) — Craft skill for dashboards and SaaS UI that saves design decisions to system.md across sessions.
 - [Interfaces](../sites/interfaces.md) — Design-engineering magazine whose issues pair writing on type, motion and colour with interactive demos, source code and agent skills.
+- [Internet Aesthetics](../sites/internet-aesthetics.md) — Reference for 168 named visual styles with origins, palettes, type, visual markers, real examples, DESIGN.md files and MCP access.
 - [iPhone](../sites/iphone.md) — Apple’s current iPhone lineup page shows product storytelling through large photography, spacious type, horizontal navigation and feature cards.
 - [Japan Web Design Gallery](../sites/japan-web-design.md) — An English-language gallery of Japanese websites with visual mood filters and short editorial commentary on individual picks.
 - [Juliette](../sites/juliette.md) — A designer’s portfolio pairing restrained editorial typography with a playful, layered collage of personal and project imagery.
@@ -205,6 +211,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Pentagram](../sites/pentagram.md) — A design studio site with editorial restraint, a fixed white header and a work grid that alternates image sizes.
 - [People's Graphic Design Archive](../sites/peoples-graphic-design-archive.md) — Crowd-sourced archive of graphic design at least ten years old, from posters and magazines to game covers, browsable by type, tag and date.
 - [Pepsi visual identity 2023](../sites/pepsi-visual-identity-2023.md) — A 2023 Pepsi identity announcement pairs a bold wordmark and electric blue pulse with can, fleet and digital applications.
+- [Pimp My Type](../sites/pimp-my-type.md) — Typography advice for product and UX designers, with a free type check, font reviews, Font Friday picks and guides on pairing and design systems.
 - [Pinterest](../sites/pinterest.md) — The mass-market mood-board network, with visual search and AI-image labels; API v5 needs review, official MCP not yet public.
 - [Pixel Perfect UI](../sites/pixel-perfect.md) — A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
 - [Playdead](../sites/playdead.md) — Game studio site with a spare dark layout, narrow uppercase typography and cinematic LIMBO and INSIDE project pages.
@@ -250,6 +257,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Studio Yukiko](../sites/studio-yukiko.md) — Berlin studio portfolio pairing a condensed display face with a varied project grid, category filters and editorial case studies.
 - [StyleX](../sites/stylex.md) — Meta's open-source styling compiler for JavaScript apps: typed styles in code, compiled to small atomic CSS files.
 - [Taste Skill](../sites/taste-skill.md) — Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
+- [The Anatomy of Type](../sites/type-anatomy.md) — Online companion to Stephen Coles's book, with excerpts, type tests and short phrases that reveal the distinguishing features of a typeface.
 - [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
 - [The Outline](../sites/the-outline.md) — A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
@@ -264,6 +272,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Toteme](../sites/toteme.md) — A fashion site built on a strict grid, where product imagery does all the work and text stays minimal.
 - [Trend List](../sites/trendlist.md) — Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
 - [Type Network Licensing Guide](../sites/type-network-licensing.md) — Plain guide to font licensing by use case: desktop, web, app, server, ebooks, video and agency work.
+- [Type Specimens](../sites/type-specimens.md) — Research and design project collecting curated type specimens with commentary, a weekly digest and a specimen builder tool.
 - [Typeface.fyi](../sites/typeface-fyi.md) — Chrome extension that identifies any web font, its metrics, where it's served from and its foundry.
 - [TypeSafe](../sites/typesafe.md) — An AI product site that uses neo-brutalism with thick borders and bold type for a confident, technical feel.
 - [TypeUI](../sites/typeui.md) — Style-named design skills (SKILL.md + DESIGN.md) via an MIT CLI/registry and a paid hosted MCP.
@@ -281,10 +290,12 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Valorant](../sites/valorant.md) — A tactical shooter site with a dark base, neon accents and sharp, angular UI elements.
 - [Velvetyne (broken)](../sites/velvetyne.md) — French libre collective with 41 experimental display faces, mostly OFL; credit requested, don't crawl it.
 - [Vessa](../sites/vessa.md) — Paid hosted brand guidelines with motion tokens, a public brand.json and llms.txt per brand, and an OAuth MCP.
+- [vocab.design](../sites/vocab-design.md) — Visual dictionary of 1,124 design and UI terms with aliases, tags and a demo on every page, plus llms.txt and JSON endpoints.
 - [Wakamai Fondue](../sites/wakamai-fondue.md) — Drop in a font to see its OpenType features, variable axes and glyphs, then get ready-made CSS, all in-browser.
 - [Wall of Portfolios](../sites/wall-of-portfolios.md) — Curated product-designer portfolios filterable by company, role, experience and country, plus case studies and monthly picks.
 - [Web Design Clip](../sites/web-design-clip.md) — A Japanese website gallery with separate Japan, world, landing-page and smartphone collections plus color, layout, category and technology filters.
 - [Web Design Museum](../sites/webdesign-museum.md) — Archive of screenshots and videos of sites, apps, software and Flash games from the 1990s to the late 2000s, grouped by year and exhibition.
+- [Web Typography](../sites/web-typography.md) — Practical guide that applies classic typographic principles to CSS and web pages, from choosing typefaces to responsive text and layout.
 - [Websites on Display](../sites/on-display.md) — A searchable web design archive with filters for style, type, typeface, color, technology and performance.
 - [Wuchang: Fallen Feathers](../sites/wuchang-fallen-feathers.md) — An action game site with a dark theme, rounded cards, a grid layout and hidden navigation.
 - [YouTube Rewind](../sites/youtube-rewind.md) — A mosaic grid of memories with neo-brutalist styling, letting users explore the past through a collection of clips.

@@ -37,7 +37,9 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Active Theory](../sites/active-theory.md) — A creative studio portfolio built around a dark, animated particle scene and a compact route into its project work.
 - [Aditya Logs](../sites/adityalogs.md) — Monospace portfolio with inline emphasis, an activity sidebar and a compact, terminal-like visual language.
 - [Admire The Web](../sites/admire-the-web.md) — Long-running web design gallery with counted categories, a colour filter and an interactions section, running to 76 pages of indexed sites.
+- [Aesthetics Wiki](../sites/aesthetics-wiki.md) — Community wiki listing hundreds of named aesthetics across internet culture, fashion, eras and subcultures, with visual indexes and comparisons.
 - [AIDesigner](../sites/aidesigner.md) — 368 footer references from live websites, tagged by 17 industries and 5 styles, plus a 707-item CTA collection.
+- [AIGA Design Archives](../sites/aiga-design-archives.md) — AIGA archive of 20,000+ communication design selections since 1924, browsable by colour, year, format and keyword.
 - [AKU](../sites/aku.md) — Tallinn studio portfolio with spacious project listings, expressive typography and colorful visual identity case pages.
 - [Alicia Mersy](../sites/alicia-mersy.md) — A personal brutalist site with a raw, experimental layout and bold typography.
 - [Alpine Bio](../sites/alpine-bio.md) — Biotech brand landing page by Resn with ingredient macro imagery, oversized sans type and floating navigation.
@@ -128,8 +130,11 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Coolors](../sites/coolors.md) — Palette generator and visualizer for trying color sets on UI, branding, typography and pattern mockups.
 - [Cosmos](../sites/cosmos.md) — Ad-free mood-board platform with hex-colour and visual-similarity search, AI-image filtering and source captions; Premium $8/month.
 - [Cotool](../sites/cotool.md) — Security AI landing page with a saturated blue field, dotted terrain artwork and a highlighted phrase inside its hero headline.
+- [Cover Art Archive](../sites/cover-art-archive.md) — Internet Archive and MusicBrainz project with a large community-curated archive of release cover art and a documented API.
 - [Craft](../sites/craft-gustavo-fior.md) — Short design-engineering notes pair practical interface principles with small live demos and before-and-after comparisons.
+- [Creatsly](../sites/creatsly.md) — Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.
 - [CRETE](../sites/crete.md) — A biopunk roguelite site with fleshy mutation stills, organic plate frames, and DNA-rewriting copy.
+- [CSS Crème](../sites/css-creme.md) — Gallery that decodes real web interfaces into measured tokens, DESIGN.md files and installable design systems, with a free MCP server.
 - [CSS Design Awards](../sites/css-design-awards.md) — A daily web-awards archive with jury ratings and links to featured sites, useful for current portfolio and campaign references.
 - [CSS Nectar](../sites/css-nectar.md) — A tagged website gallery with nominees, winners and daily selections that link from showcase cards to the live sites.
 - [CSSline](../sites/cssline.md) — A long-running web design gallery with tagged site previews, a tag browser and direct links to current sites.
@@ -152,6 +157,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [DesEngs](../sites/desengs.md) — Dated feed of about 106 design-engineering links (tools, libraries, essays, jobs) plus site, minimal-site and designer galleries; MIT source.
 - [Design Academy Eindhoven Graduation Show 2025](../sites/design-academy-eindhoven-graduation-show-2025.md) — DAE's 2025 graduate exhibition page links its visual show presentation to a filterable archive of individual BA and MA projects.
 - [Design Engineer Tools](../sites/designengineer-tools.md) — One-page list of about 128 apps and sites a web design engineer uses, from galleries and component kits to 3D, capture and motion tools.
+- [Design Reviewed](../sites/design-reviewed.md) — Independent graphic design archive of 11,000+ artefacts, filterable by format, designer, date and movement, with occasional paid articles.
 - [Design Spells](../sites/design-spells.md) — 337 hand-picked recordings of micro-interactions and easter eggs; llms.txt plus a Markdown homepage via Accept header.
 - [Design Systems Repo](../sites/design-systems-repo.md) — An alphabetized catalog of public design systems, style guides and pattern libraries with direct links to their source sites.
 - [Design4Users](../sites/design4users.md) — Focused 404 design roundup spanning playful, minimal and interactive approaches, free to read.
@@ -214,6 +220,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Google Evolving Identity](../sites/google-evolving-identity.md) — Google's 2015 identity story, with visual studies of its logotype, animated dots, compact G, color and product applications.
 - [Google Pixel design story](../sites/google-pixel-design-story.md) — A current Google Store story showing Pixel product photography, materials and editorial layout across the Pixel 11 range.
 - [GPUI Kit](../sites/gpui-kit.md) — A Rust desktop UI framework showcase with component examples, theme controls, docking, data tables and application stories.
+- [GradientDeck UI](../sites/gradientdeck.md) — Free library of 1,295 DESIGN.md files extracted from real websites, with Markdown pages, JSON index and llms.txt for agents.
 - [Great Apps](../sites/great-apps.md) — A small, opinionated gallery of about 216 well-crafted indie iOS apps, from the curator of Sections.wtf.
 - [GreatStuff](../sites/greatstuff.md) — Framer-built archive of about 600 links for designers (tools, assets, galleries, AI, Mac apps), filterable by type, with a shuffle button.
 - [Grimdark Magazine](../sites/grimdarkmagazine.md) — A dark SFF magazine with issue storefront and review-driven editorial on a black surface.
@@ -243,6 +250,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Identity Designed](../sites/identity-designed.md) — Index of brand identity projects with the studios credited, presented as case studies rather than screenshots.
 - [Ideogram](../sites/ideogram.md) — AI image, vector and video platform with a lavender editorial hero, plan cards, open weights, API, MCP and CLI access.
 - [Igloo Inc](../sites/igloo.md) — An Awwwards Site of the Year winner with an immersive 3D experience and scroll-driven interaction.
+- [IndexStyle](../sites/indexstyle.md) — Sourced dictionary of 776 design styles with eras, comparisons, web and app style guides, JSON API and a read-only MCP server.
 - [Indieseek](../sites/indieseek.md) — Human-edited directory of independent websites and vintage HTML pages, with a retro web ring and indie web resources.
 - [Inkword](../sites/inkword.md) — Turns one word into a small editable SVG editorial drawing in six fixed styles; private beta.
 - [Inspicado](../sites/inspicado.md) — Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
@@ -251,6 +259,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Inspora](../sites/inspora.md) — Small, fresh archive of recent design work tagged by industry, color and style.
 - [Insposite](../sites/insposite.md) — Hand-picked list of 70 inspiration sites, designer portfolios and tools for design engineers, with its data file public on GitHub.
 - [Interact Gallery](../sites/interact-gallery.md) — Screenshot-backed reviews of browser 3D configurators, virtual tours and interactive product experiences, sortable by UX and performance.
+- [Internet Aesthetics](../sites/internet-aesthetics.md) — Reference for 168 named visual styles with origins, palettes, type, visual markers, real examples, DESIGN.md files and MCP access.
 - [Internet Artifacts](../sites/internet-artifacts-neal-fun.md) — Neal.fun's interactive timeline of early internet objects, built as a playful illustrated archive.
 - [InternetDevels](../sites/internetdevels.md) — Compact roundup of 10 creative 404 pages: animation, illustration, humour and a playable game, free to read.
 - [iPhone](../sites/iphone.md) — Apple’s current iPhone lineup page shows product storytelling through large photography, spacious type, horizontal navigation and feature cards.
@@ -361,6 +370,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [PaceUI](../sites/paceui.md) — React components, animated crafts, page blocks and app templates with live previews and a shadcn-compatible registry.
 - [Page Flows](../sites/page-flows.md) — Recorded web and app journeys with annotated steps, screen references and UI examples.
 - [Pairfect](../sites/pairfect.md) — Relationship activity app landing page with a two-person demo, activity previews and a free-plus-paid pricing ladder.
+- [PANO](../sites/pano.md) — Searchable design reference library of 70,000+ described and tagged examples, with a Figma moodboard plugin and hosted MCP server.
 - [Patatap](../sites/patatap.md) — A keyboard-driven sound and shape toy where each letter triggers a brief animated mark against a quiet canvas.
 - [PATTTTERNS](../sites/patttterns.md) — Open catalog of 356 real UX flows and UI components in 22 categories, captured from shipped products; free to browse.
 - [Pentagram](../sites/pentagram.md) — A design studio site with editorial restraint, a fixed white header and a work grid that alternates image sizes.
@@ -423,6 +433,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [sectionmaster](../sites/sectionmaster.md) — A curated gallery of real website footer sections, with an llms.txt for agents.
 - [Sections.wtf](../sites/sections-wtf.md) — Short recordings of individual website sections, filterable by 22 block types with source-site and same-site links.
 - [SEESAW](../sites/seesaw.md) — About 860 hand-picked live sites, each tagged with its typefaces, plus a 630-font index.
+- [SEGD](../sites/segd.md) — Project gallery from the Society for Experiential Graphic Design, covering wayfinding, signage, exhibition graphics and placemaking.
 - [Selected Screens](../sites/selected-screens.md) — Curated archive of 433 credited projects and 1,529 screenshots, with editorial notes, measured colour data and JSON and CSV export.
 - [Sephiro](../sites/sephiro.md) — A React and Preact component catalogue that pairs live state examples with six built-in themes and a compact token system.
 - [Sevalla](../sites/sevalla.md) — Cloud hosting landing page that explains apps, databases, storage and static sites through product previews, location data and MCP workflows.
@@ -483,6 +494,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Toukana Interactive](../sites/toukana-interactive.md) — Indie studio site with a split game carousel, numbered project stories and colorful game art framing clear platform links.
 - [Trend List](../sites/trendlist.md) — Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
 - [Turion Space](../sites/turion-space.md) — A space-infrastructure brand with dark orbital 3D visuals and oversized technical display type.
+- [Type Specimens](../sites/type-specimens.md) — Research and design project collecting curated type specimens with commentary, a weekly digest and a specimen builder tool.
 - [Typeface.fyi](../sites/typeface-fyi.md) — Chrome extension that identifies any web font, its metrics, where it's served from and its foundry.
 - [TypeSafe](../sites/typesafe.md) — An AI product site that uses neo-brutalism with thick borders and bold type for a confident, technical feel.
 - [Typewolf](../sites/typewolf.md) — Typography reference for the web, pairing real site screenshots with named fonts, alternatives, free picks and usage notes.
@@ -492,6 +504,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [UI Labs](../sites/uilabs.md) — Mariana Castilho's dozen live Framer Motion experiments with morphing toolbars, popovers and widgets; demo-only.
 - [UI Lane](../sites/ui-lane.md) — Screen-by-screen flows from 1,835 Android apps, covering onboarding, sign-in, paywalls, search and settings; free to browse, with MCP.
 - [UI Sections](../sites/uisections.md) — A gallery of 2,111 real website sections from 305 companies, including 194 footer sections with pattern statistics.
+- [ui taste (uitaste.dev)](../sites/uitaste-dev.md) — Library of 1,350 measured web pages, captured on desktop and mobile with fonts, colours, spacing and an agent skill for Claude Code.
 - [UI Taste by Uizze](../sites/ui-taste.md) — Short product-first playbooks for web and iOS UI, with an optional paid MCP of real screens.
 - [ui-design.studio](../sites/ui-design-studio.md) — A free interface gallery with credited shots, designer pages and tags for patterns such as settings, forms and navigation.
 - [UI-Patterns.com](../sites/ui-patterns.md) — A reference library that explains recurring interface and persuasion patterns with usage notes and screenshot examples.

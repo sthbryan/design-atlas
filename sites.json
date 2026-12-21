@@ -293,6 +293,36 @@
       ]
     },
     {
+      "slug": "3d-valley",
+      "path": "sites/3d-valley.md",
+      "title": "3D Valley",
+      "description": "Free library of CC0 3D models, textures, HDRIs, skyboxes, sprites, animations, sounds and music, with MCP and REST API.",
+      "url": "https://3dvalley.com/library",
+      "type": "asset-library",
+      "formats": "3D models · textures · HDRIs · skyboxes · sprites · animations · sounds · music · MCP · REST API",
+      "topics": [
+        "assets",
+        "3d-and-shaders",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Assets are described as CC0 at review, with no attribution required; check individual asset records before bulk use.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "sketchfab",
+        "tripo",
+        "creatica",
+        "spline"
+      ]
+    },
+    {
       "slug": "3dicons",
       "path": "sites/3dicons.md",
       "title": "3dicons",
@@ -852,6 +882,32 @@
       ]
     },
     {
+      "slug": "aesthetics-wiki",
+      "path": "sites/aesthetics-wiki.md",
+      "title": "Aesthetics Wiki",
+      "description": "Community wiki listing hundreds of named aesthetics across internet culture, fashion, eras and subcultures, with visual indexes and comparisons.",
+      "url": "https://aesthetics.fandom.com/wiki/List_of_Aesthetics",
+      "type": "directory",
+      "formats": "aesthetic index · categories by type and decade · visual index · image finder · community wiki",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Community content on Fandom is generally available under CC BY-SA; the site's wiki pages and images may mix licences, so check each page before reuse.",
+      "licence_class": "cc-attribution",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "internet-aesthetics",
+        "indexstyle",
+        "vocab-design",
+        "are-na"
+      ]
+    },
+    {
       "slug": "affectui",
       "path": "sites/affectui.md",
       "title": "affectUI",
@@ -1108,6 +1164,33 @@
         "details",
         "unsection",
         "cta-gallery"
+      ]
+    },
+    {
+      "slug": "aiga-design-archives",
+      "path": "sites/aiga-design-archives.md",
+      "title": "AIGA Design Archives",
+      "description": "AIGA archive of 20,000+ communication design selections since 1924, browsable by colour, year, format and keyword.",
+      "url": "https://designarchives.aiga.org",
+      "type": "gallery",
+      "formats": "design archive · curated collections · filters by colour, year and format · search",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Public online access is free at review; AIGA terms prohibit data mining, robots or similar extraction without consent. Works belong to their creators.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "design-reviewed",
+        "archives-design",
+        "letterform-archive",
+        "identity-designed"
       ]
     },
     {
@@ -5881,6 +5964,34 @@
       ]
     },
     {
+      "slug": "cover-art-archive",
+      "path": "sites/cover-art-archive.md",
+      "title": "Cover Art Archive",
+      "description": "Internet Archive and MusicBrainz project with a large community-curated archive of release cover art and a documented API.",
+      "url": "https://coverartarchive.org",
+      "type": "gallery",
+      "formats": "cover art archive · MusicBrainz API · client libraries · community review",
+      "topics": [
+        "inspiration",
+        "documentation"
+      ],
+      "verdict": "niche",
+      "agent": [
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Free to browse and query at review; images come from users and their reuse rights vary, so check each image before using it.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "design-reviewed",
+        "type-specimens",
+        "fonts-in-use",
+        "archives-design"
+      ]
+    },
+    {
       "slug": "craft-gustavo-fior",
       "path": "sites/craft-gustavo-fior.md",
       "title": "Craft",
@@ -5967,6 +6078,65 @@
       ]
     },
     {
+      "slug": "creatica",
+      "path": "sites/creatica.md",
+      "title": "Creatica",
+      "description": "Open source generator with 59 SVG and PNG background styles, deterministic seeds, CLI, MCP and Figma or code export.",
+      "url": "https://creatica.app",
+      "type": "tool",
+      "formats": "SVG background generators · PNG export · CLI · MCP · Figma and code export",
+      "topics": [
+        "assets",
+        "3d-and-shaders",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "cli"
+      ],
+      "pricing": "freemium",
+      "licence": "Editor and local generation are free; the engine and packages are MIT at review. Hosted rendering is listed at $7 per month.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "haikei",
+        "backgrounds-supply",
+        "pattterns",
+        "svgbackgrounds"
+      ]
+    },
+    {
+      "slug": "creatsly",
+      "path": "sites/creatsly.md",
+      "title": "Creatsly",
+      "description": "Catalogue of 521 website references with colours, typography and downloadable DESIGN.md, CSS and token files for members.",
+      "url": "https://creatsly.com/design",
+      "type": "gallery",
+      "formats": "website references · style files · DESIGN.md · CSS variables · Tailwind and tokens · MCP",
+      "topics": [
+        "inspiration",
+        "design-md",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Six samples are free at review; other reference files require paid membership. The site says its guidance can be used in projects; third-party brands, media, fonts and code keep their own rights.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "css-creme",
+        "pano",
+        "refero-styles",
+        "gradientdeck"
+      ]
+    },
+    {
       "slug": "crete",
       "path": "sites/crete.md",
       "title": "CRETE",
@@ -6020,6 +6190,36 @@
         "kite",
         "brilliant",
         "stitch"
+      ]
+    },
+    {
+      "slug": "css-creme",
+      "path": "sites/css-creme.md",
+      "title": "CSS Crème",
+      "description": "Gallery that decodes real web interfaces into measured tokens, DESIGN.md files and installable design systems, with a free MCP server.",
+      "url": "https://csscreme.com",
+      "type": "gallery",
+      "formats": "decoded websites · DESIGN.md files · tokens · shadcn installs · page-type gallery · MCP · agent skill",
+      "topics": [
+        "inspiration",
+        "design-tokens",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Free to use at review; terms give a limited licence to use the service for reference. Featured sites remain their owners' property; downloadable resources may have their own terms.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "gradientdeck",
+        "refero-styles",
+        "uitaste-dev",
+        "pano"
       ]
     },
     {
@@ -7125,6 +7325,33 @@
         "fffuel",
         "everywhere-tools",
         "ascii-studio"
+      ]
+    },
+    {
+      "slug": "design-reviewed",
+      "path": "sites/design-reviewed.md",
+      "title": "Design Reviewed",
+      "description": "Independent graphic design archive of 11,000+ artefacts, filterable by format, designer, date and movement, with occasional paid articles.",
+      "url": "https://designreviewed.com/archive/",
+      "type": "gallery",
+      "formats": "design archive · scans · format and designer filters · articles · membership",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Archive and scans are free at review; paid articles and membership are optional. The archive does not necessarily own reproduction rights, so ask before reuse.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "aiga-design-archives",
+        "archives-design",
+        "letterform-archive",
+        "segd"
       ]
     },
     {
@@ -11147,6 +11374,36 @@
       ]
     },
     {
+      "slug": "getillustrations",
+      "path": "sites/getillustrations.md",
+      "title": "GetIllustrations",
+      "description": "Library of 130,000+ vector illustrations and icons in many styles, with free assets, paid licences, MCP and a REST API.",
+      "url": "https://getillustrations.com",
+      "type": "asset-library",
+      "formats": "illustration packs · icons · SVG, PNG and AI files · MCP · REST API",
+      "topics": [
+        "assets",
+        "icons",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Free illustrations require attribution; paid packs and All Access listed at $195 per year at review come with commercial licences. Check the specific licence for your use.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "undraw",
+        "storyset",
+        "iconscout",
+        "streamline"
+      ]
+    },
+    {
       "slug": "getlayers",
       "path": "sites/getlayers.md",
       "title": "GetLayers",
@@ -11916,6 +12173,35 @@
         "circle-loaders",
         "oklch",
         "gradient-buttons"
+      ]
+    },
+    {
+      "slug": "gradientdeck",
+      "path": "sites/gradientdeck.md",
+      "title": "GradientDeck UI",
+      "description": "Free library of 1,295 DESIGN.md files extracted from real websites, with Markdown pages, JSON index and llms.txt for agents.",
+      "url": "https://ui.gradientdeck.com",
+      "type": "directory",
+      "formats": "DESIGN.md library · Markdown files · JSON index · llms.txt",
+      "topics": [
+        "design-md",
+        "inspiration",
+        "agents-and-prompts"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "Free with no account at review; the site says designs belong to the source websites and should be used as references, not passed off as those brands.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "css-creme",
+        "refero-styles",
+        "pano",
+        "designmd"
       ]
     },
     {
@@ -13943,6 +14229,36 @@
       ]
     },
     {
+      "slug": "indexstyle",
+      "path": "sites/indexstyle.md",
+      "title": "IndexStyle",
+      "description": "Sourced dictionary of 776 design styles with eras, comparisons, web and app style guides, JSON API and a read-only MCP server.",
+      "url": "https://indexstyle.org",
+      "type": "directory",
+      "formats": "style dictionary · guides · comparisons · JSON API · Markdown design specs · MCP",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "agents-and-prompts"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "Original text and structured data are CC BY 4.0 with attribution at review; reference images and quoted works are excluded.",
+      "licence_class": "cc-attribution",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "internet-aesthetics",
+        "aesthetics-wiki",
+        "vocab-design",
+        "stylemoth"
+      ]
+    },
+    {
       "slug": "indieseek",
       "path": "sites/indieseek.md",
       "title": "Indieseek",
@@ -14278,6 +14594,33 @@
       ]
     },
     {
+      "slug": "interfaces-institute",
+      "path": "sites/interfaces-institute.md",
+      "title": "Interfaces Institute",
+      "description": "Cross-referenced dictionary of 787 UI, interaction and accessibility terms tied to pattern pages, an RSS feed and CC BY 4.0 text.",
+      "url": "https://interfaces.institute/dictionary",
+      "type": "documentation",
+      "formats": "dictionary · interaction patterns · accessibility terms · RSS feed",
+      "topics": [
+        "documentation",
+        "ux-patterns",
+        "accessibility"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "The Institute says its own work is CC BY 4.0 at review; reproduced collections keep their upstream terms.",
+      "licence_class": "cc-attribution",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "vocab-design",
+        "ux-patterns-for-developers",
+        "a11y-project",
+        "laws-of-ux"
+      ]
+    },
+    {
       "slug": "interfaces",
       "path": "sites/interfaces.md",
       "title": "Interfaces",
@@ -14335,6 +14678,43 @@
         "motion-primitives",
         "rareui",
         "bencho"
+      ]
+    },
+    {
+      "slug": "internet-aesthetics",
+      "path": "sites/internet-aesthetics.md",
+      "title": "Internet Aesthetics",
+      "description": "Reference for 168 named visual styles with origins, palettes, type, visual markers, real examples, DESIGN.md files and MCP access.",
+      "url": "https://internetaesthetics.com",
+      "type": "directory",
+      "formats": "style dictionary · palettes and type cues · DESIGN.md files · public domain images · prompts · JSON API · MCP",
+      "topics": [
+        "inspiration",
+        "typography-and-styles",
+        "color",
+        "agents-and-prompts"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "mcp",
+        "llms-txt",
+        "api",
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Writing is CC BY 4.0 with attribution and code is MIT at review; featured images and fonts keep their creators' rights and licences.",
+      "licence_class": "cc-attribution",
+      "licences": {
+        "code": "open-source-permissive",
+        "assets": "cc-attribution"
+      },
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "indexstyle",
+        "aesthetics-wiki",
+        "vocab-design",
+        "gradientdeck"
       ]
     },
     {
@@ -20635,6 +21015,32 @@
       ]
     },
     {
+      "slug": "openmoji",
+      "path": "sites/openmoji.md",
+      "title": "OpenMoji",
+      "description": "Open source emoji family with colour and outline styles, a consistent grid, guidelines and CC BY-SA 4.0 artwork on GitHub.",
+      "url": "https://openmoji.org",
+      "type": "icon-library",
+      "formats": "emoji set · colour and black styles · SVG and PNG · font · GitHub source and API notes",
+      "topics": [
+        "icons",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "CC BY-SA 4.0 at review; attribution is required and share-alike applies to adaptations you distribute.",
+      "licence_class": "cc-attribution",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "streamline",
+        "iconscout",
+        "undraw",
+        "iconoir"
+      ]
+    },
+    {
       "slug": "openmotion",
       "path": "sites/openmotion.md",
       "title": "OpenMotion",
@@ -21246,6 +21652,34 @@
       ]
     },
     {
+      "slug": "pano",
+      "path": "sites/pano.md",
+      "title": "PANO",
+      "description": "Searchable design reference library of 70,000+ described and tagged examples, with a Figma moodboard plugin and hosted MCP server.",
+      "url": "https://inspiration.vasa.works",
+      "type": "gallery",
+      "formats": "described design references · structured filters · Figma moodboard plugin · MCP server",
+      "topics": [
+        "inspiration",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Browsing and search are free at review; new accounts get a 14-day Pro trial. Imagery remains the property of its rights holders; the library is a study and reference tool.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "memorables",
+        "refero-styles",
+        "uitaste-dev",
+        "gradientdeck"
+      ]
+    },
+    {
       "slug": "paper-shaders",
       "path": "sites/paper-shaders.md",
       "title": "Paper Shaders",
@@ -21377,6 +21811,35 @@
       "status": "active",
       "related": [
         "chrome-music-lab"
+      ]
+    },
+    {
+      "slug": "pattterns",
+      "path": "sites/pattterns.md",
+      "title": "Pattterns",
+      "description": "Animated seamless background generator with 23 patterns, 160+ styles, cursor reactions, code exports and an MCP server on Pro.",
+      "url": "https://pattterns.app",
+      "type": "tool",
+      "formats": "animated patterns · CSS and SVG export · PNG and video · MCP server",
+      "topics": [
+        "assets",
+        "motion",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp"
+      ],
+      "pricing": "freemium",
+      "licence": "Free tier covers HD exports; Pro adds 8K, video and MCP at review. The site describes free exports as usable commercially without a watermark; confirm current terms.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "creatica",
+        "haikei",
+        "backgrounds-supply",
+        "grainient"
       ]
     },
     {
@@ -21625,6 +22088,32 @@
         "magic-ui",
         "reactbits",
         "stick-it-up"
+      ]
+    },
+    {
+      "slug": "pimp-my-type",
+      "path": "sites/pimp-my-type.md",
+      "title": "Pimp My Type",
+      "description": "Typography advice for product and UX designers, with a free type check, font reviews, Font Friday picks and guides on pairing and design systems.",
+      "url": "https://pimpmytype.com",
+      "type": "website",
+      "formats": "articles · font reviews · free type check · newsletter · YouTube videos",
+      "topics": [
+        "typography-and-styles",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Articles, font reviews and the type check are free at review; the site does not state a reuse licence for its content.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "totally-type",
+        "practical-typography",
+        "typewolf",
+        "fontshare"
       ]
     },
     {
@@ -22113,6 +22602,32 @@
         "inspora",
         "appshot-gallery",
         "collect-ui"
+      ]
+    },
+    {
+      "slug": "practical-typography",
+      "path": "sites/practical-typography.md",
+      "title": "Butterick's Practical Typography",
+      "description": "Online book of opinionated practical typography rules, with a ten-minute summary, key rules and advice on text, layout and page composition.",
+      "url": "https://practicaltypography.com",
+      "type": "documentation",
+      "formats": "online book · summary of key rules · ten-minute introduction · fonts",
+      "topics": [
+        "typography-and-styles",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Readable without a paywall; the author asks for voluntary payment of $19 to $49 at review. All rights reserved, and reproduction needs written permission.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "totally-type",
+        "web-typography",
+        "pimp-my-type",
+        "typewolf"
       ]
     },
     {
@@ -24769,6 +25284,33 @@
       ]
     },
     {
+      "slug": "segd",
+      "path": "sites/segd.md",
+      "title": "SEGD",
+      "description": "Project gallery from the Society for Experiential Graphic Design, covering wayfinding, signage, exhibition graphics and placemaking.",
+      "url": "https://segd.org/projects/",
+      "type": "gallery",
+      "formats": "wayfinding projects · signage · exhibition graphics · placemaking · case studies",
+      "topics": [
+        "inspiration",
+        "navigation",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Public projects are browseable free at review; some member resources need paid membership. Project images and work belong to their creators.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "design-reviewed",
+        "brand-center-gallery",
+        "identity-designed",
+        "aiga-design-archives"
+      ]
+    },
+    {
       "slug": "selected-screens",
       "path": "sites/selected-screens.md",
       "title": "Selected Screens",
@@ -27163,6 +27705,36 @@
       ]
     },
     {
+      "slug": "streamline",
+      "path": "sites/streamline.md",
+      "title": "Streamline",
+      "description": "Icon, illustration and element library with coordinated styles, free tier with credit, paid plans, MCP and API access.",
+      "url": "https://streamlinehq.com",
+      "type": "icon-library",
+      "formats": "icon families and sets · illustrations · elements and patterns · MCP · API · plugins",
+      "topics": [
+        "icons",
+        "assets",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "mcp",
+        "api"
+      ],
+      "pricing": "freemium",
+      "licence": "Free assets require a credit at review; paid plans allow commercial use without attribution according to the site, with plan prices listed on the pricing page.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "iconoir",
+        "iconify",
+        "iconscout",
+        "getillustrations"
+      ]
+    },
+    {
       "slug": "stripe",
       "path": "sites/stripe.md",
       "title": "Stripe",
@@ -29208,6 +29780,31 @@
       ]
     },
     {
+      "slug": "type-anatomy",
+      "path": "sites/type-anatomy.md",
+      "title": "The Anatomy of Type",
+      "description": "Online companion to Stephen Coles's book, with excerpts, type tests and short phrases that reveal the distinguishing features of a typeface.",
+      "url": "https://typeanatomy.com",
+      "type": "website",
+      "formats": "excerpts · type tests and specimen phrases · further reading · RSS feed",
+      "topics": [
+        "typography-and-styles"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Online excerpts are readable at review; the signed book is listed at $25 plus shipping. The site does not state a reuse licence for its text or images.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "totally-type",
+        "pimp-my-type",
+        "type-specimens",
+        "fontinlogo"
+      ]
+    },
+    {
       "slug": "type-network-licensing",
       "path": "sites/type-network-licensing.md",
       "title": "Type Network Licensing Guide",
@@ -29231,6 +29828,32 @@
         "fontsource",
         "typewolf",
         "fluid-type-scale"
+      ]
+    },
+    {
+      "slug": "type-specimens",
+      "path": "sites/type-specimens.md",
+      "title": "Type Specimens",
+      "description": "Research and design project collecting curated type specimens with commentary, a weekly digest and a specimen builder tool.",
+      "url": "https://typespecimens.xyz",
+      "type": "gallery",
+      "formats": "curated specimens · commentary · journal · newsletter · specimen builder · RSS feed",
+      "topics": [
+        "typography-and-styles",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Specimen browsing and articles are free at review; the site does not state a reuse licence for featured specimens or its own content.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "type-anatomy",
+        "totally-type",
+        "fontshare",
+        "typewolf"
       ]
     },
     {
@@ -29957,6 +30580,35 @@
         "animated-icons",
         "kinetics",
         "vibeprompts"
+      ]
+    },
+    {
+      "slug": "uitaste-dev",
+      "path": "sites/uitaste-dev.md",
+      "title": "ui taste (uitaste.dev)",
+      "description": "Library of 1,350 measured web pages, captured on desktop and mobile with fonts, colours, spacing and an agent skill for Claude Code.",
+      "url": "https://uitaste.dev",
+      "type": "gallery",
+      "formats": "measured page references · desktop and mobile captures · design tokens · agent skill",
+      "topics": [
+        "inspiration",
+        "design-tokens",
+        "agents-and-prompts"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "not-stated",
+      "licence": "Pricing was not verified at review. The site does not state a reuse licence for captures or measured data; treat references as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "css-creme",
+        "pano",
+        "refero-styles",
+        "gradientdeck"
       ]
     },
     {
@@ -31549,6 +32201,35 @@
       ]
     },
     {
+      "slug": "vocab-design",
+      "path": "sites/vocab-design.md",
+      "title": "vocab.design",
+      "description": "Visual dictionary of 1,124 design and UI terms with aliases, tags and a demo on every page, plus llms.txt and JSON endpoints.",
+      "url": "https://vocab.design",
+      "type": "documentation",
+      "formats": "dictionary · aliases and tags · demos · llms.txt · JSON terms",
+      "topics": [
+        "documentation",
+        "ux-patterns",
+        "typography-and-styles"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "Publicly accessible at review; the site does not state a content reuse licence. Treat text as reference unless a licence is shown.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "interfaces-institute",
+        "ux-patterns-for-developers",
+        "totally-type",
+        "practical-typography"
+      ]
+    },
+    {
       "slug": "vucko",
       "path": "sites/vucko.md",
       "title": "Vucko",
@@ -31896,6 +32577,32 @@
         "sensory-ui",
         "soundcn",
         "dialkit"
+      ]
+    },
+    {
+      "slug": "web-typography",
+      "path": "sites/web-typography.md",
+      "title": "Web Typography",
+      "description": "Practical guide that applies classic typographic principles to CSS and web pages, from choosing typefaces to responsive text and layout.",
+      "url": "https://webtypography.net",
+      "type": "documentation",
+      "formats": "online guide · CSS examples · table of contents",
+      "topics": [
+        "typography-and-styles",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read at review; the site does not state a reuse licence for the guide text.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "practical-typography",
+        "totally-type",
+        "mdn-opentype-features",
+        "fluid-type-scale"
       ]
     },
     {
