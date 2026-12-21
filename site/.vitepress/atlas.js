@@ -131,7 +131,10 @@ export function atlasMarkdown(md) {
     if (dirname(source) !== join(REPO, 'topics')) return;
     const topic = source.split('/').pop().replace(/\.md$/, '');
     if (sites.filter((site) => site.topics?.includes(topic)).length <= 50) return;
-    state.src = state.src.replace(/<!-- atlas:sources:start -->[\s\S]*?<!-- atlas:sources:end -->/, `<AtlasSiteIndex topic="${topic}" />`);
+    state.src = state.src.replace(/<!-- atlas:sources:start -->[\s\S]*?<!-- atlas:sources:end -->/, `<AtlasSiteIndex topic="${topic}" />`)
+      // Imported by the page, not registered as an async component: the router then waits for it
+      // and retries after a new deploy, instead of leaving the list blank.
+      + '\n\n<script setup>\nimport AtlasSiteIndex from "../site/.vitepress/theme/components/AtlasSiteIndex.vue"\n</script>\n';
   });
   md.core.ruler.push('atlas_gazetteer', (state) => gazetteer(state, sites));
   md.core.ruler.push('atlas_repo_links', rewriteLinks);

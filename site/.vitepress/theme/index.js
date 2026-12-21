@@ -1,4 +1,3 @@
-import { defineAsyncComponent } from 'vue';
 import DefaultTheme from 'vitepress/theme-without-fonts';
 import './style.css';
 import Layout from './Layout.vue';
@@ -17,6 +16,5 @@ export default {
     app.component('AtlasPlate', AtlasPlate);
     app.component('AtlasTopicWall', AtlasTopicWall);
     app.component('AtlasSiteFacts', AtlasSiteFacts);
-    app.component('AtlasSiteIndex', defineAsyncComponent(() => import('./components/AtlasSiteIndex.vue')));
   },
 };
