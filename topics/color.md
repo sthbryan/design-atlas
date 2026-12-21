@@ -58,6 +58,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [Material Design 3](../sites/material-design-3.md) — Google's component and color system with role-based schemes, adaptive UI examples and expressive component patterns.
 - [McCafé Visual Identity Refresh](../sites/mccafe-visual-identity.md) — McCafé’s 2026 refresh in packaging and storefront signage, pairing a script wordmark with gold, coffee-cherry tones and colorful drink photography.
 - [Mesh](../sites/mesh-noman.md) — A full-screen mesh-gradient maker with prompt entry, a few named starting points and a large PNG export.
+- [Meshy](../sites/meshgradient.md) — Free mesh gradient generator with four-colour palettes, presets and PNG export at custom resolution.
 - [Noise & Gradient](../sites/noiseandgradient.md) — A p5.js canvas generator for textured color gradients with editable palettes, chaos and grain controls.
 - [OKLCH](../sites/oklch.md) — Evil Martians' OKLCH picker and converter with P3/Rec. 2020 gamut views and sRGB fallbacks.
 - [OnePromptDesign](../sites/onepromptdesign.md) — Dark editorial prompt gallery with image examples, searchable categories and editable color palettes for visual exploration.

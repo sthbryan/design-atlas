@@ -23,6 +23,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [3D Valley](../sites/3d-valley.md) — Free library of CC0 3D models, textures, HDRIs, skyboxes, sprites, animations, sounds and music, with MCP and REST API.
 - [3dicons](../sites/3dicons.md) — Open-source and premium 3D icons: the site says 1,500+ renders, with a CC0 V1 set, an online Pro editor and a Figma plugin.
 - [Abstract by Wannathis](../sites/abstract-by-wannathis.md) — A pack of sculptural abstract 3D objects in fuzzy, metallic, glass, and gradient finishes for expressive hero art and backgrounds.
+- [Absurd.Design](../sites/absurd-design.md) — Hand-drawn illustration universe by Diana Valeanu, with a membership for expressive, non-AI artwork.
 - [AI-AP](../sites/ai-ap.md) — Archive and annual books for American Illustration and American Photography, with artist portfolios and competition-winner galleries.
 - [ambientCG](../sites/ambientcg.md) — Free CC0 PBR textures, HDRIs, substances and 3D models for rendering, with direct downloads and an API.
 - [Anim8](../sites/anim8.md) — Browser editor that traces video into editable animated SVG and Lottie; MCP and CLI on Pro.
@@ -37,15 +38,18 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Best Free Fonts](../sites/best-free-fonts.md) — A searchable font catalog with live specimens, variable-font details and license information on each font page.
 - [Blender](../sites/blender.md) — Free GPL 3D suite for making and baking web assets, with glTF export and an official MCP server.
 - [Blobmaker](../sites/blobmaker.md) — Free generator for random organic SVG blob shapes with complexity and contrast controls; now folded into Haikei.
+- [Blush](../sites/blush.md) — Illustration tool for customising artist-made collections, with randomise, PNG and SVG export and free and Pro access.
 - [Bootstrap Icons](../sites/bootstrap-icons.md) — Bootstrap's official MIT set of 2,078 icons on a 16px grid, delivered as SVG, sprite, icon font, npm, Composer and Figma.
 - [Boxicons](../sites/boxicons.md) — Rounded UI icons with a free core, paid Pro packs and weights, framework packages, a CLI and a SKILL.md for coding agents.
 - [brandmd](../sites/brandmd.md) — Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
 - [Circle Loaders](../sites/circle-loaders.md) — 24 standalone animated SVG loading spinners.
 - [Cleveland Museum of Art Open Access](../sites/cleveland-open-access.md) — Open Access programme of the Cleveland Museum of Art with CC0 images of public-domain works and metadata for the whole collection.
 - [Collletttivo](../sites/collletttivo.md) — Independent open-source type foundry with 16 OFL typefaces, specimens and downloads, free for personal and commercial work.
+- [Cool Backgrounds](../sites/coolbackgrounds.md) — Collection of browser tools for generating colourful backgrounds, gradients, particles and images for blogs, social and websites.
 - [Cooper Hewitt Collection](../sites/cooper-hewitt.md) — Smithsonian Design Museum collection of 215,000+ objects across 30 centuries of design, searchable online with images and some open data.
 - [Craftwork](../sites/craftwork.md) — 40,000+ illustrations, mockups, fonts and templates; the Pro plan adds an OAuth MCP server and an agent setup wizard.
 - [Creatica](../sites/creatica.md) — Open source generator with 59 SVG and PNG background styles, deterministic seeds, CLI, MCP and Figma or code export.
+- [CSS Pattern](../sites/css-pattern.md) — Collection of 157 CSS-only background patterns built with gradients and optimised with CSS variables, by Temani Afif.
 - [css.gg (stale)](../sites/css-gg.md) — 704 icons drawn in pure CSS, also as SVG and TSX; relicensed in 2024 to personal non-commercial use, so pin MIT v2.1.1.
 - [Curations Supply](../sites/curations-supply.md) — Panda Network's directory of about 290 curated galleries, type, colour, UX and component sites, each with a logo, screenshot and one-line summary.
 - [DailySounds](../sites/dailysounds.md) — A daily-published free sound library with 76 UI and game sounds, downloadable as MP3, WAV or OGG.
@@ -65,6 +69,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Ditther](../sites/ditther.md) — A browser editor and effect gallery for pixel, dither, ASCII and print-like treatments across still images and motion.
 - [DjectStudio](../sites/djectstudio.md) — Design store of Framer and Next.js website templates, Figma UI kits, decks, icons and mockups, with free assets and an All-Access pass.
 - [DotForge](../sites/dotforge.md) — Browser tool with 51 animated effects, dither patterns and post-FX; exports PNG, video or an HTML embed.
+- [DrawKit](../sites/drawkit.md) — 2D and 3D illustration and icon packs, with free and premium collections in Figma, SVG and PNG.
 - [Efecto](../sites/efecto.md) — Browser canvas your agent drives through MCP tools, plus an FX engine for dither, ASCII and halftone posters.
 - [everywhere.tools](../sites/everywhere-tools.md) — Small hand-picked set of 20 experimental type tools, open-source foundries, generative image tools and portfolio builders for designers.
 - [Feather (stale)](../sites/feather.md) — The original 287-icon minimal stroke set that Lucide forked. MIT, still usable, but no new icons since 2022.
@@ -89,6 +94,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [GreatStuff](../sites/greatstuff.md) — Framer-built archive of about 600 links for designers (tools, assets, galleries, AI, Mac apps), filterable by type, with a shuffle button.
 - [Haikei](../sites/haikei.md) — Free SVG generator for unique backgrounds and decorative visuals: waves, blobs, grids and gradients, exportable as SVG or PNG.
 - [Halftone Maker](../sites/halftone-maker.md) — Browser studio for vector halftone and stipple images, with shape, grid, colour and sampling controls.
+- [Hero Patterns](../sites/heropatterns.md) — Free repeatable SVG background patterns by Steve Schoger, with foreground, background and opacity controls and copyable CSS.
 - [Heroicons (stale)](../sites/heroicons.md) — Tailwind Labs' MIT set of 316 icons, each drawn in outline, solid, mini and micro sizes, with React and Vue packages.
 - [Historic New England Wallpaper](../sites/historic-new-england-wallpaper.md) — Collection of historic wallpapers at Historic New England, documenting patterns, colours and production from the 18th to 20th centuries.
 - [History of Advertising Trust](../sites/history-of-advertising-trust.md) — UK archive of British advertising heritage with commercials, print ads, brand archaeology and research services.
@@ -136,6 +142,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Mascofast](../sites/mascofast.md) — Paid AI tool that turns text or photos into mascots, exported as transparent GIF, WebM or Lottie.
 - [Material Symbols](../sites/material-symbols.md) — Google's Apache 2.0 variable icon font: about 3,900 symbols in three styles with fill, weight, grade and optical size axes.
 - [Mesh](../sites/mesh-noman.md) — A full-screen mesh-gradient maker with prompt entry, a few named starting points and a large PNG export.
+- [Meshy](../sites/meshgradient.md) — Free mesh gradient generator with four-colour palettes, presets and PNG export at custom resolution.
 - [MetalForge](../sites/metalforge.md) — Gallery and live editor for shader animations, with SwiftUI, React Native and web outputs and an MCP beta.
 - [Mixkit Sound Effects](../sites/mixkit-sound-effects.md) — Free .wav and .mp3 sound effects with no sign-up and no attribution, under Envato's Mixkit Free License.
 - [monogram](../sites/monogram.md) — CC0 monospace bitmap font five pixels wide, shipped as TTF, bitmap PNG and JSON, and a PICO-8 font, with an extended family.
@@ -145,6 +152,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [MX Icons](../sites/mx-icons.md) — About 2,200 soft React icons in six styles labelled MIT; sources not credited.
 - [Nacelle](../sites/nacelle.md) — Japanese type specimen pairing a quiet split layout and oversized word sample with named styles and an OFL licence.
 - [Noise & Gradient](../sites/noiseandgradient.md) — A p5.js canvas generator for textured color gradients with editable palettes, chaos and grain controls.
+- [Notioly](../sites/notioly.md) — Paid collection of 500+ Notion-style vector illustrations, customisable in colour and size, updated monthly.
 - [Nucleo](../sites/nucleo.md) — A polished SVG icon system with sharply differentiated families, a desktop editor, and an agent workflow for licensed icons.
 - [OGimage.gallery](../sites/ogimage-gallery.md) — A hand-picked gallery of Open Graph images, filtered by category and browsable by the site that made them.
 - [ogimagecn](../sites/ogimagecn.md) — 22 Satori Open Graph card templates plus a free checker previewing links on seven platforms.
@@ -152,6 +160,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [One Design](../sites/one-design.md) — Browser studio for bento grids, App Store screenshots, device frames, backdrops and social sizes, with an MCP server.
 - [OnePromptDesign](../sites/onepromptdesign.md) — Dark editorial prompt gallery with image examples, searchable categories and editable color palettes for visual exploration.
 - [Open Foundry](../sites/open-foundry.md) — A long-running curated catalogue of open source typefaces, with a specimen per face and the licence stated on the font page.
+- [Open Peeps](../sites/open-peeps.md) — CC0 hand-drawn illustration library of mix-and-match people by Pablo Stanley, with SVG, PNG and GIF downloads.
 - [OpenMoji](../sites/openmoji.md) — Open source emoji family with colour and outline styles, a consistent grid, guidelines and CC BY-SA 4.0 artwork on GitHub.
 - [OpenShaderLibrary](../sites/openshader-library.md) — 117 shader effects written once and exported for React, React Native and SwiftUI, so web and native apps share the same visuals.
 - [Opensource UI](../sites/opensource-ui.md) — MIT React and Tailwind catalogue of about 190 copy-paste pieces, including device mockups and widgets, with llms.txt and an agent skill.
@@ -159,6 +168,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Pacdora](../sites/pacdora.md) — Packaging mockup and dieline template platform with AI packaging design, from boxes and bottles to pouches and cans.
 - [Painting Loaders](../sites/painterly.md) — Slow p5.brush loaders that paint Monet-style scenes; each copies out as one standalone HTML file.
 - [Paper Animation](../sites/paperanimation.md) — Browser tool that turns one image or word into paper-fold and newspaper-clipping motion clips, exported as MP4 or GIF with a green screen.
+- [PatternPad](../sites/patternpad.md) — Online editor for creating patterns for presentations, social media and branding, with random generation and export.
 - [Pattterns](../sites/pattterns.md) — Animated seamless background generator with 23 patterns, 160+ styles, cursor reactions, code exports and an MCP server on Pro.
 - [Phosphor](../sites/phosphor.md) — MIT icon family of about 1,500 glyphs in six weights, from thin to duotone, with React, Vue, Flutter, Swift and web font packages.
 - [Piixpal](../sites/piixpal.md) — 300+ free MIT animated UI components and templates, from pixel characters that live on the page to WebGL hero sections.
@@ -202,6 +212,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Stick It Up](../sites/stick-it-up.md) — Free UI sticker component library for React and Next.js with 65+ interactive vinyl-style stickers.
 - [Storyset](../sites/storyset.md) — Freepik illustration library with editable colours, layers and simple animations; free with attribution, premium removes the credit.
 - [Streamline](../sites/streamline.md) — Icon, illustration and element library with coordinated styles, free tier with credit, paid plans, MCP and API access.
+- [Subtle Patterns](../sites/subtlepatterns.md) — Toptal-hosted library of free subtle background textures and repeating patterns, with downloads and pattern uploads.
 - [SVG Backgrounds](../sites/svgbackgrounds.md) — Customizable SVG backgrounds, patterns and graphics for websites, copied as CSS, inline SVG or files, free with attribution.
 - [SVG Repo](../sites/svgrepo.md) — Large searchable SVG vector and icon catalog with basic editing and a free MCP server that returns author and licence per asset.
 - [SVG Shapes](../sites/shapes-gallery.md) — Copy-first gallery of 70+ hand-drawn SVG shapes, one click to the clipboard, with a download-all option and no account.

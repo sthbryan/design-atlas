@@ -754,6 +754,31 @@
       ]
     },
     {
+      "slug": "absurd-design",
+      "path": "sites/absurd-design.md",
+      "title": "Absurd.Design",
+      "description": "Hand-drawn illustration universe by Diana Valeanu, with a membership for expressive, non-AI artwork.",
+      "url": "https://absurd.design/",
+      "type": "asset-library",
+      "formats": "hand-drawn illustrations · chapters · membership · newsletter",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Membership is paid at review with monthly and yearly options; some artwork is viewable freely, and commercial use depends on membership terms.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "blush",
+        "drawkit",
+        "open-peeps",
+        "illustrationx"
+      ]
+    },
+    {
       "slug": "abtest-design",
       "path": "sites/abtest-design.md",
       "title": "abtest.design",
@@ -1067,6 +1092,36 @@
       "related": [
         "21st-dev",
         "shadcn-ui"
+      ]
+    },
+    {
+      "slug": "agent-ui-atlas",
+      "path": "sites/agent-ui-atlas.md",
+      "title": "Agent UI Atlas",
+      "description": "CC-BY catalogue of 734 UI design languages, 36 image-layer and 18 motion-layer styles with visual cues and agent resources.",
+      "url": "https://github.com/starvingarc/agent-ui-atlas",
+      "type": "directory",
+      "formats": "734 UI styles · 36 image-layer styles · 18 motion-layer styles · catalog.yaml · AGENTS.md · skills",
+      "topics": [
+        "inspiration",
+        "agents-and-prompts",
+        "design-tokens"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "skill",
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "CC-BY-4.0 at review for the atlas.",
+      "licence_class": "cc-attribution",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "duply",
+        "designmd-me",
+        "stylekit",
+        "design-isms"
       ]
     },
     {
@@ -4258,6 +4313,31 @@
       ]
     },
     {
+      "slug": "blush",
+      "path": "sites/blush.md",
+      "title": "Blush",
+      "description": "Illustration tool for customising artist-made collections, with randomise, PNG and SVG export and free and Pro access.",
+      "url": "https://blush.design/",
+      "type": "tool",
+      "formats": "illustration collections · customise and randomise · PNG and SVG export · artist profiles",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free and Pro plans at review; each collection has its own licence set by the artist, so check before commercial use.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "open-peeps",
+        "undraw",
+        "drawkit",
+        "notioly"
+      ]
+    },
+    {
       "slug": "boardui",
       "path": "sites/boardui.md",
       "title": "BoardUI",
@@ -6256,6 +6336,32 @@
       ]
     },
     {
+      "slug": "coolbackgrounds",
+      "path": "sites/coolbackgrounds.md",
+      "title": "Cool Backgrounds",
+      "description": "Collection of browser tools for generating colourful backgrounds, gradients, particles and images for blogs, social and websites.",
+      "url": "https://coolbackgrounds.io/",
+      "type": "tool",
+      "formats": "background generators · gradient and particle tools · Unsplash image option · free downloads",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use at review; generated images are yours to use, but each tool has its own source and terms.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "meshgradient",
+        "haikei",
+        "svgbackgrounds",
+        "coolors"
+      ]
+    },
+    {
       "slug": "coolors",
       "path": "sites/coolors.md",
       "title": "Coolors",
@@ -6783,6 +6889,32 @@
         "best-website-gallery",
         "made-in-webflow",
         "the-brand-identity"
+      ]
+    },
+    {
+      "slug": "css-pattern",
+      "path": "sites/css-pattern.md",
+      "title": "CSS Pattern",
+      "description": "Collection of 157 CSS-only background patterns built with gradients and optimised with CSS variables, by Temani Afif.",
+      "url": "https://css-pattern.com/",
+      "type": "asset-library",
+      "formats": "157 CSS-only patterns · gradient code · CSS variables · copyable snippets",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse and copy patterns at review; Temani Afif does not state a specific reuse licence on the page, so verify terms before redistribution.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "heropatterns",
+        "subtlepatterns",
+        "css-text-effects",
+        "haikei"
       ]
     },
     {
@@ -9369,6 +9501,31 @@
       ]
     },
     {
+      "slug": "drawkit",
+      "path": "sites/drawkit.md",
+      "title": "DrawKit",
+      "description": "2D and 3D illustration and icon packs, with free and premium collections in Figma, SVG and PNG.",
+      "url": "https://www.drawkit.com/",
+      "type": "asset-library",
+      "formats": "illustration packs · 2D and 3D styles · icons · animations · Figma, SVG, PNG",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free and paid packs at review; each pack's licence varies, and paid packs include commercial use. Check the licence on each download.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "blush",
+        "open-peeps",
+        "streamline",
+        "storyset"
+      ]
+    },
+    {
       "slug": "drei",
       "path": "sites/drei.md",
       "title": "Drei",
@@ -9500,6 +9657,35 @@
       "note": "The article was published in 2020; use it as a dated explanation of the art system and check current brand guidelines for present-day rules.",
       "related": [
         "the-brand-identity"
+      ]
+    },
+    {
+      "slug": "duply",
+      "path": "sites/duply.md",
+      "title": "Duply",
+      "description": "Library of 311 real product design systems as ready-to-use DESIGN.md files, with previews, copy buttons and raw Markdown endpoints.",
+      "url": "https://duply.ai/",
+      "type": "prompt-library",
+      "formats": "311 DESIGN.md files · previews · copy and raw Markdown · launch kits · category filters",
+      "topics": [
+        "agents-and-prompts",
+        "design-tokens",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "prompts"
+      ],
+      "pricing": "freemium",
+      "licence": "Browsing and copying DESIGN.md files is free at review; additional kits are paid, and the repository's reuse terms were not verified.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "designmd-me",
+        "agent-ui-atlas",
+        "designmd-co",
+        "designmd-supply"
       ]
     },
     {
@@ -11185,6 +11371,58 @@
         "typewolf",
         "typeface-fyi",
         "best-free-fonts"
+      ]
+    },
+    {
+      "slug": "fontjoy",
+      "path": "sites/fontjoy.md",
+      "title": "Fontjoy",
+      "description": "Tool that generates balanced font pairings with one click, from a curated Google Fonts list, using deep learning.",
+      "url": "https://fontjoy.com/",
+      "type": "tool",
+      "formats": "font pairing generator · Google Fonts list · one-click pairs · pin and compare",
+      "topics": [
+        "typography-and-styles",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use at review; font licences follow each font's own terms, mostly open source or Google Fonts.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "fontpair",
+        "typescale",
+        "fontshare",
+        "fontsource"
+      ]
+    },
+    {
+      "slug": "fontpair",
+      "path": "sites/fontpair.md",
+      "title": "Fontpair",
+      "description": "Browser for 3,000+ curated Google Fonts pairings, with live previews using your own content and saved favourites.",
+      "url": "https://fontpair.co/",
+      "type": "tool",
+      "formats": "3,000+ font pairings at review · live preview · save favourites · CSS font pairings · pricing",
+      "topics": [
+        "typography-and-styles",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free to browse and preview pairings at review; some features require a free account or paid plan, and fonts keep their own licences.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "fontjoy",
+        "typescale",
+        "fontshare",
+        "fontsource"
       ]
     },
     {
@@ -13703,6 +13941,32 @@
       ]
     },
     {
+      "slug": "heropatterns",
+      "path": "sites/heropatterns.md",
+      "title": "Hero Patterns",
+      "description": "Free repeatable SVG background patterns by Steve Schoger, with foreground, background and opacity controls and copyable CSS.",
+      "url": "https://heropatterns.com/",
+      "type": "asset-library",
+      "formats": "SVG background patterns · colour controls · opacity control · copyable CSS",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Described as free at review; the site does not state a specific licence on the page, so verify terms before commercial redistribution.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "subtlepatterns",
+        "css-pattern",
+        "haikei",
+        "svgbackgrounds"
+      ]
+    },
+    {
       "slug": "heroui",
       "path": "sites/heroui.md",
       "title": "HeroUI",
@@ -15416,6 +15680,32 @@
         "impeccable",
         "hallmark",
         "ui-skills"
+      ]
+    },
+    {
+      "slug": "interface-in-game",
+      "path": "sites/interface-in-game.md",
+      "title": "Interface In Game",
+      "description": "Collection of video game interface screenshots and videos, filterable by genre and game, for UI and UX reference.",
+      "url": "https://interfaceingame.com/",
+      "type": "gallery",
+      "formats": "game UI screenshots · videos · genres · game pages",
+      "topics": [
+        "inspiration",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "not-stated",
+      "licence": "Free to browse at review; pricing terms were not stated and game screenshots belong to their studios.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "game-ui-database",
+        "huds-and-guis",
+        "refs-video",
+        "ux-patterns-for-developers"
       ]
     },
     {
@@ -19163,6 +19453,32 @@
       ]
     },
     {
+      "slug": "meshgradient",
+      "path": "sites/meshgradient.md",
+      "title": "Meshy",
+      "description": "Free mesh gradient generator with four-colour palettes, presets and PNG export at custom resolution.",
+      "url": "https://meshgradient.in/",
+      "type": "tool",
+      "formats": "mesh gradient generator · four-colour palettes · presets · PNG export",
+      "topics": [
+        "assets",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use and export PNGs at review; a reuse licence for the generated gradients is not stated on the page.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "coolbackgrounds",
+        "gradientdeck",
+        "haikei",
+        "coolors"
+      ]
+    },
+    {
       "slug": "messenger",
       "path": "sites/messenger.md",
       "title": "Messenger",
@@ -19701,6 +20017,32 @@
       "related": [
         "ishadeed",
         "every-layout"
+      ]
+    },
+    {
+      "slug": "modularscale",
+      "path": "sites/modularscale.md",
+      "title": "Modular Scale",
+      "description": "Calculator for modular scales in typography, with ratios, target sizes, plugins and reference results.",
+      "url": "https://www.modularscale.com/",
+      "type": "tool",
+      "formats": "scale calculator · ratios · target values · Sass, JS and web output · plugin",
+      "topics": [
+        "typography-and-styles",
+        "design-tokens"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use at review; plugin and code output have their own terms, not stated on the page.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "typescale",
+        "fluid-type-scale",
+        "web-typography",
+        "type-anatomy"
       ]
     },
     {
@@ -21148,6 +21490,31 @@
       ]
     },
     {
+      "slug": "notioly",
+      "path": "sites/notioly.md",
+      "title": "Notioly",
+      "description": "Paid collection of 500+ Notion-style vector illustrations, customisable in colour and size, updated monthly.",
+      "url": "https://www.notioly.com/",
+      "type": "asset-library",
+      "formats": "500+ vector illustrations · customisable SVG · monthly additions · Figma preview",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "niche",
+      "agent": [],
+      "pricing": "paid",
+      "licence": "Paid illustration pack at review, listed at $39; buying grants use in websites, apps, decks and templates, with terms set by Notioly.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "blush",
+        "open-peeps",
+        "drawkit",
+        "storyset"
+      ]
+    },
+    {
       "slug": "nous-portal",
       "path": "sites/nous-portal.md",
       "title": "Nous Portal",
@@ -21910,6 +22277,31 @@
         "bolderr",
         "saasframe",
         "before-click"
+      ]
+    },
+    {
+      "slug": "open-peeps",
+      "path": "sites/open-peeps.md",
+      "title": "Open Peeps",
+      "description": "CC0 hand-drawn illustration library of mix-and-match people by Pablo Stanley, with SVG, PNG and GIF downloads.",
+      "url": "https://www.openpeeps.com/",
+      "type": "asset-library",
+      "formats": "mix-and-match illustration parts · SVG · PNG · GIF · editable in Blush",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "CC0 at review, free for commercial and personal use.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "blush",
+        "drawkit",
+        "notioly",
+        "undraw"
       ]
     },
     {
@@ -22850,6 +23242,32 @@
       "status": "active",
       "related": [
         "chrome-music-lab"
+      ]
+    },
+    {
+      "slug": "patternpad",
+      "path": "sites/patternpad.md",
+      "title": "PatternPad",
+      "description": "Online editor for creating patterns for presentations, social media and branding, with random generation and export.",
+      "url": "https://patternpad.com/",
+      "type": "tool",
+      "formats": "pattern editor · random generation · colour and shape controls · exports",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free to use at review with paid options; licence terms for exported patterns were not stated on the page.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "css-pattern",
+        "heropatterns",
+        "magicpattern",
+        "svgbackgrounds"
       ]
     },
     {
@@ -25753,6 +26171,32 @@
         "best-saas-web-designs",
         "land-book",
         "sections-wtf"
+      ]
+    },
+    {
+      "slug": "saasinterface",
+      "path": "sites/saasinterface.md",
+      "title": "SaaS Interface",
+      "description": "Paid gallery of SaaS app UI and UX examples, organized by pages such as dashboard, pricing, billing and checkout.",
+      "url": "https://saasinterface.com/",
+      "type": "gallery",
+      "formats": "SaaS app UI gallery · pages · patterns · pricing plans",
+      "topics": [
+        "inspiration",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "paid",
+      "licence": "Gallery access requires a paid plan at review; screenshots belong to the SaaS products shown.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "saas-landing-page",
+        "nicelydone",
+        "mobbin",
+        "screensdesign"
       ]
     },
     {
@@ -29210,6 +29654,32 @@
       ]
     },
     {
+      "slug": "subtlepatterns",
+      "path": "sites/subtlepatterns.md",
+      "title": "Subtle Patterns",
+      "description": "Toptal-hosted library of free subtle background textures and repeating patterns, with downloads and pattern uploads.",
+      "url": "https://subtlepatterns.com/",
+      "type": "asset-library",
+      "formats": "free repeatable patterns · PNG downloads · pattern uploads",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use at review; Toptal does not state a single reuse licence on the page, and individual patterns credit their makers, so check terms for each.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "heropatterns",
+        "css-pattern",
+        "patternpad",
+        "svgbackgrounds"
+      ]
+    },
+    {
       "slug": "supabase",
       "path": "sites/supabase.md",
       "title": "Supabase",
@@ -31243,6 +31713,32 @@
         "basement-studio",
         "tinloof",
         "brutalist-websites"
+      ]
+    },
+    {
+      "slug": "typescale",
+      "path": "sites/typescale.md",
+      "title": "Typescale",
+      "description": "Typography tool for building responsive type scales with classic ratios, live preview and CSS export.",
+      "url": "https://typescale.com/",
+      "type": "tool",
+      "formats": "type scale calculator · responsive settings · body and heading preview · CSS export",
+      "topics": [
+        "typography-and-styles",
+        "design-tokens"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Free to use at review with some pro ratios; licence terms for exported CSS not stated.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "modularscale",
+        "fluid-type-scale",
+        "web-typography",
+        "type-anatomy"
       ]
     },
     {
