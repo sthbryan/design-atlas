@@ -55,10 +55,10 @@ const before = [
   { id: '#1185', bike: 'Cannondale', job: 'Tune-up', status: 'In progress' },
 ];
 const after = [
-  { time: '14:00', customer: 'Ana Ruiz', bike: 'Brompton C', job: 'Brake bleed', note: 'Cable arrives 15:10', state: 'late', label: 'Late 25 min', action: 'Call Ana', mech: 'SM' },
-  { time: '14:30', customer: 'Leo Park', bike: 'Giant Escape', job: 'Wheel true', note: 'Done 13:52', state: 'ready', label: 'Ready', action: 'Text Leo', mech: 'SM' },
-  { time: '15:00', customer: 'Mia Chen', bike: 'Cannondale', job: 'Tune-up', note: '40 min left', state: 'work', label: 'In repair', mech: 'JL' },
-  { time: '16:00', customer: 'Tom Gil', bike: 'Trek FX 2', job: 'Chain swap', note: 'Starts 15:15', state: 'wait', label: 'On time', mech: 'JL' },
+  { time: '14:00', customer: 'Ana Ruiz', job: 'Brake bleed', bike: 'Brompton C', state: 'late', stamp: 'Late 25 min', note: 'Cable arrives 15:10', action: 'Call Ana' },
+  { time: '14:30', customer: 'Leo Park', job: 'Wheel true', bike: 'Giant Escape', state: 'ready', stamp: 'Ready', note: 'Done 13:52 · Sam', action: 'Text Leo' },
+  { time: '15:00', customer: 'Mia Chen', job: 'Tune-up', bike: 'Cannondale', state: 'work', stamp: 'On the stand', note: '40 min left · Jo' },
+  { time: '16:00', customer: 'Tom Gil', job: 'Chain swap', bike: 'Trek FX 2', state: 'wait', stamp: 'On time', note: 'Starts 15:15 · Jo' },
 ];
 const studioChecks = [
   'On a phone, a tablet and a desktop',
@@ -124,10 +124,12 @@ const tells = [
         <li class="msg msg--skill">
           <p class="who">Studio</p>
           <ul class="steps">
-            <li>Read the queue screen, <code>DESIGN.md</code> and last month's job data</li>
+            <li>Read the queue screen, <code>DESIGN.md</code> and last month's jobs: 31 of 212 pickups were missed, 24 of them waiting on a part</li>
             <li>Looked at three dispatch boards in the atlas, at phone and desktop size</li>
+            <li>Wrote down the stock answer, a kanban of coloured cards, so neither sketch is it</li>
           </ul>
-          <p>Two people read this screen for different reasons. The mechanic wants the next job. The front desk wants to know which customer is about to be let down. The stock answer is a kanban of coloured cards; neither version is that.</p>
+          <p>Your shop already has a system that works: the paper tag on every bike, with the time you promised. The screen should be that rail of tags, so a missed pickup looks like a tag hanging past “now”.</p>
+          <p>Two people read it for different reasons. The front desk wants the customer about to be let down; the mechanic wants the next job. Two sketches:</p>
           <div class="versions">
             <div class="screen" role="img" aria-label="Version A: today's jobs sorted by pickup time. Ana Ruiz's 14:00 brake bleed is late by 25 minutes, with a Call Ana button">
               <p class="screen-title">A · By pickup time <span>front desk first</span></p>
@@ -165,15 +167,24 @@ const tells = [
               <tbody><tr v-for="b in before" :key="b.id"><td>{{ b.id }}</td><td>{{ b.bike }}</td><td>{{ b.job }}</td><td><span class="flat">{{ b.status }}</span></td></tr></tbody>
             </table>
           </div>
-          <div v-else class="app" role="img" aria-label="After: today's pickups in time order. Ana Ruiz's brake bleed at 14:00 is late by 25 minutes because the cable arrives at 15:10, with a Call Ana button. Leo Park's wheel is ready with a Text Leo button.">
-            <div class="app-bar"><strong>Pickups today</strong><span>Sat 12 Dec · 4 bikes · <em>1 late</em></span></div>
-            <ol class="app-list">
-              <li v-for="a in after" :key="a.time" :class="['app-row', `is-${a.state}`]">
-                <span class="app-time">{{ a.time }}</span>
-                <span class="app-main"><strong>{{ a.customer }}</strong><span>{{ a.job }} · {{ a.bike }}</span></span>
-                <span class="app-note">{{ a.note }}</span>
-                <span class="app-mech" aria-hidden="true">{{ a.mech }}</span>
-                <span class="app-end"><span class="app-chip">{{ a.label }}</span><span v-if="a.action" class="app-btn">{{ a.action }}</span></span>
+          <div v-else class="shop" role="img" aria-label="After: a rail of paper repair tags in pickup order, with a now line at 14:25. Ana Ruiz's 14:00 brake bleed tag hangs past now, stamped Late 25 min, with the cable arriving 15:10 and a Call Ana button. Leo Park's wheel is stamped Ready with a Text Leo button.">
+            <div class="shop-head">
+              <span class="shop-day">Saturday 12 Dec</span>
+              <span class="shop-now"><small>now</small>14:25</span>
+              <span class="shop-alert">1 pickup will be missed</span>
+            </div>
+            <ol class="rail">
+              <li v-for="(a, n) in after" :key="a.time" :class="['peg', `tag--${a.state}`]">
+                <span v-if="n === 1" class="now-line" aria-hidden="true"><span>14:25</span></span>
+                <span class="tag">
+                <span class="tag-hole" aria-hidden="true" />
+                <span class="tag-time">{{ a.time }}</span>
+                <strong class="tag-name">{{ a.customer }}</strong>
+                <span class="tag-job">{{ a.job }} · {{ a.bike }}</span>
+                <span class="tag-stamp">{{ a.stamp }}</span>
+                <span class="tag-note">{{ a.note }}</span>
+                <span v-if="a.action" class="tag-btn">{{ a.action }}</span>
+                </span>
               </li>
             </ol>
           </div>
@@ -864,123 +875,222 @@ const tells = [
   color: #6b6b66;
 }
 
-.app-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
+@media (max-width: 40rem) {
+  .app-table th:nth-child(2),
+  .app-table td:nth-child(2) {
+    display: none;
+  }
 }
 
-.app-row {
-  display: grid;
-  grid-template-columns: 3rem minmax(0, 1fr) auto 1.75rem auto;
-  gap: 0.75rem;
-  align-items: center;
-  margin: 0 !important;
-  padding: 0.625rem 1rem;
-  border-bottom: 1px solid #e3e3df;
-  background: #fff;
+.shop {
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background-color: #2b2925;
+  background-image: radial-gradient(#3b3833 1.5px, transparent 1.6px);
+  background-size: 18px 18px;
+  color: #f1ead9;
 }
 
-.app-row:last-child {
-  border-bottom: 0;
+.shop-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  padding: 0.875rem 1rem 0;
 }
 
-.app-time {
+.shop-day {
+  color: #b9b09c;
+  font-size: 0.8125rem;
+}
+
+.shop-now {
+  font-family: var(--vp-font-family-mono);
+  font-size: 1.375rem;
+  font-weight: 700;
   font-variant-numeric: tabular-nums;
+}
+
+.shop-now small {
+  margin-right: 0.375rem;
+  color: #b9b09c;
+  font-size: 0.6875rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.shop-alert {
+  margin-left: auto;
+  color: #ff9a6b;
+  font-size: 0.8125rem;
   font-weight: 600;
 }
 
-.app-main {
+.rail {
+  position: relative;
   display: grid;
-  min-width: 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 2.25rem 1rem 1.25rem;
+  list-style: none;
 }
 
-.app-main span,
-.app-note {
-  color: #6b6b66;
-  font-size: 0.75rem;
+.rail::before {
+  content: '';
+  position: absolute;
+  top: 1rem;
+  right: 0.5rem;
+  left: 0.5rem;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(#8d8676, #5d584e);
 }
 
-.app-mech {
+.peg {
+  position: relative;
   display: grid;
-  place-items: center;
-  width: 1.75rem;
+  margin: 0 !important;
+}
+
+.peg::before {
+  content: '';
+  position: absolute;
+  top: -1.25rem;
+  left: 50%;
+  width: 1px;
   height: 1.75rem;
+  background: #cfc6b2;
+}
+
+.tag {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 0.125rem;
+  padding: 1.375rem 0.75rem 0.75rem;
+  border-radius: 0.25rem 0.25rem 0.375rem 0.375rem;
+  background: #ecdfc1;
+  color: #2a241b;
+  box-shadow: 0 6px 12px rgb(0 0 0 / 0.35);
+  clip-path: polygon(14% 0, 86% 0, 100% 10%, 100% 100%, 0 100%, 0 10%);
+}
+
+.tag-hole {
+  position: absolute;
+  top: 0.4375rem;
+  left: 50%;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-left: -0.25rem;
   border-radius: 50%;
-  background: #ecebe6;
-  color: #4a4a46;
+  background: #2b2925;
+}
+
+.tag-time {
+  font-family: var(--vp-font-family-mono);
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.tag-name {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.tag-job,
+.tag-note {
+  color: #6a604f;
+  font-size: 0.6875rem;
+  line-height: 1.35;
+}
+
+.tag-stamp {
+  justify-self: start;
+  margin: 0.5rem 0 0.125rem;
+  padding: 0.0625rem 0.375rem;
+  border: 1.5px solid currentColor;
+  border-radius: 0.1875rem;
+  color: #6a604f;
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.625rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.tag-btn {
+  justify-self: start;
+  margin-top: 0.5rem;
+  padding: 0.3125rem 0.625rem;
+  border-radius: 0.25rem;
+  background: #2a241b;
+  color: #ecdfc1;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.tag--late .tag {
+  transform: rotate(-2.5deg) translateY(4px);
+}
+
+.tag--late .tag-stamp {
+  color: #b3360f;
+  transform: rotate(-4deg);
+}
+
+.tag--late .tag-time,
+.tag--late .tag-note {
+  color: #b3360f;
+}
+
+.tag--ready .tag-stamp {
+  color: #2f6b3a;
+}
+
+.now-line {
+  position: absolute;
+  top: -2.25rem;
+  bottom: -1.25rem;
+  left: -0.4375rem;
+  width: 2px;
+  background: #ff9a6b;
+}
+
+.now-line span {
+  position: absolute;
+  top: 0.125rem;
+  left: 0.375rem;
+  color: #ff9a6b;
+  font-family: var(--vp-font-family-mono);
   font-size: 0.625rem;
   font-weight: 700;
 }
 
-.app-end {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 0.5rem;
-  min-width: 9.5rem;
-}
-
-.app-chip {
-  padding: 0.125rem 0.5rem;
-  border-radius: 999px;
-  background: #ecebe6;
-  color: #4a4a46;
-  font-size: 0.6875rem;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.app-btn {
-  padding: 0.3125rem 0.625rem;
-  border-radius: 0.375rem;
-  background: #1b1b1a;
-  color: #fff;
-  font-size: 0.75rem;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.is-late {
-  box-shadow: inset 3px 0 0 #c2410c;
-  background: #fff4ec;
-}
-
-.is-late .app-time,
-.is-late .app-note {
-  color: #b4430f;
-}
-
-.is-late .app-chip {
-  background: #c2410c;
-  color: #fff;
-}
-
-.is-ready .app-chip {
-  background: #e3f1e6;
-  color: #1f6b35;
-}
-
 @media (max-width: 40rem) {
-  .app-row {
-    grid-template-columns: 2.75rem minmax(0, 1fr) auto;
+  .rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 2.25rem;
   }
 
-  .app-note,
-  .app-mech {
+  .rail::before {
     display: none;
   }
 
-  .app-end {
-    min-width: 0;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 0.25rem;
+  .peg::before {
+    display: none;
   }
 
-  .app-table th:nth-child(2),
-  .app-table td:nth-child(2) {
+  .now-line {
     display: none;
+  }
+
+  .shop-alert {
+    margin-left: 0;
+    flex-basis: 100%;
   }
 }
 </style>
