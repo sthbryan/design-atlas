@@ -364,6 +364,15 @@ test('--explain shows base score, terms, synonyms, auto filters and boosts', () 
     JSON.stringify(typo.out.sites[0].explain.terms));
 });
 
+test('--explain without --search is a usage error', () => {
+  for (const args of [['--explain'], ['--topic', 'galleries', '--explain']]) {
+    const res = spawnSync(process.execPath, [QUERY, '--atlas', ROOT, '--offline', ...args], { encoding: 'utf8' });
+    assert.equal(res.status, 2, args.join(' '));
+    assert.equal(res.stdout, '');
+    assert.match(res.stderr, /--explain needs --search/);
+  }
+});
+
 test('the default limit still applies', () => {
   const { out, stderr } = run('--search', 'components');
   assert.equal(out.shown, 12);

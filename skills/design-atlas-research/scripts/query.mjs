@@ -87,7 +87,7 @@ Options:
                        note and related slugs
   --no-auto-filter     with --search, do not apply the licence or pricing
                        filter implied by words such as ship or free
-  --explain            with --search, add an explain object to each row: the
+  --explain            needs --search; adds an explain object to each row: the
                        base score, the boosts applied (status, style_gallery,
                        style_topic, type, mcp), each matched term with how it
                        entered (query, synonym or typo), its weight, fields,
@@ -156,6 +156,7 @@ function parseArgs(argv) {
   if (opts.seed !== undefined && opts.sample === undefined) opts.sample = 1;
   if (opts.sample !== undefined && opts.search !== undefined) die(2, '--seed and --sample draw from filters, not from --search; drop one of them.');
   if (opts.filters.asset && !opts.filters.licence) die(2, '--asset narrows --licence; add a class or a group such as ship.');
+  if (opts.explain && opts.search === undefined) die(2, '--explain needs --search; it shows how a search query ranks each row.');
   return opts;
 }
 
