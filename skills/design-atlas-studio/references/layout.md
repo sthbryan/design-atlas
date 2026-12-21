@@ -77,17 +77,17 @@ Rules:
 ## Responsive behaviour
 
 - Start at 320px width. Nothing should require horizontal page scrolling at 320px (except deliberate data tables or canvases inside their own scroll container). Test 320, 360, 390, 768, 1024, 1280 and your widest layout.
-- Set breakpoints by content, not by device brands. Common places are 36rem, 48rem, 64rem, 80rem and 96rem. Add a breakpoint only where the layout breaks, and let components use container queries so they respond to their own space.
+- Set breakpoints by content, not by device brands. Measure the break: add the minimum widths of the parts that sit side by side, the gaps and the padding, and round up (three 160px columns, two 16px gaps and 24px padding each side break below 560px, so 35rem). Let an outer layout change a little before the layout inside it needs to. Components use container queries so they respond to their own space; keep media queries for the page shell. Write both in rem or em so they follow the user's text size.
 - Test the actual switch. For a 640px container query, resize the component’s parent through 639, 640 and 641px with the sidebar open. Try a fresh load at the boundary as well as resizing. A viewport screenshot alone can miss a broken panel.
 - Mobile-first CSS: base styles for the smallest layout, enhance with `min-width` queries. Avoid hiding essential functionality on mobile; restructure it into accessible navigation, tabs or stacked sections.
-- Fluid type and spacing with `clamp()` reduces breakpoint jumps, but test extremes. Do not let body text drop below 15px or headings become giant on ultrawide screens.
+- Fluid type and spacing with `clamp()` reduces breakpoint jumps, but test extremes. Do not let body text drop below 15px or headings become giant on ultrawide screens. Make page gutters and section spacing fluid; keep what is inside a component (control padding, icon size, radius, row height) fixed, so a button looks the same in every column.
 - Stacked layouts must keep the logical reading and DOM order. Do not use `order` to rearrange content visually in a way that breaks keyboard and screen reader order.
 - Two texts or controls side by side need a minimum width derived from their content, not a fixed column count. Long values wrap, truncate with a way back, or move to a second row before they collide.
 - Grids: cards wrap with `repeat(auto-fit, minmax(min(100%, 280px), 1fr))` or explicit breakpoints. Avoid fixed heights on cards whose text wraps. Images and media use `width: 100%`, height auto or aspect ratio.
 - Toolbars and filter bars wrap or move into a sheet on small screens. Keep the search field and primary action visible; secondary filters can live behind a Filters button with an active count.
 - Full-height mobile sections use `min-height: 100svh`, not `100vh` alone; keep `dvh` for app shells and overlays because it changes while the toolbar moves, and respect `env(safe-area-inset-*)` for notched devices. Avoid fixed backgrounds on iOS where scrolling breaks them.
-- Tables: let wide tables scroll inside a labelled container with visible affordance; freeze key columns only if needed and accessible; on phones consider a compact row layout that keeps the primary field and primary action, with a detail expansion for the rest.
-- Touch layouts: 44px minimum for primary touch controls, 24px absolute floor with spacing, hover-only affordances never required. Do not put a primary action in a bottom corner where the thumb or notch obscures it. Test landscape phones.
+- Tables: let wide tables scroll inside a labelled container with visible affordance; freeze key columns only if needed and accessible. Switch to cards when the container is narrower than the columns' minimum widths, not at a device width. Each card keeps the row's name, its two or three deciding values and its status in the same order, the list keeps its sort, and the rest goes behind a detail expansion.
+- Touch layouts: 44px minimum for primary touch controls, 24px absolute floor with spacing, hover-only affordances never required. Put hover reveals inside `@media (hover: hover) and (pointer: fine)` and open menus on click or tap, not on mouseenter. Do not put a primary action in a bottom corner where the thumb or notch obscures it. Test landscape phones.
 - Zoom to 200% and text resize: content must reflow without overlapping or horizontal scroll at 320 CSS pixels equivalent. Use rem, flex-wrap and max-widths rather than fixed pixel boxes.
 
 ## Layout stability and performance
@@ -113,7 +113,7 @@ Rules:
 
 - One spacing scale, consistent sibling gaps, stronger space between groups.
 - Heading spacing and proximity correct; hierarchy readable in grayscale.
-- No nested cards; cards used for real items, not every section.
+- No nested cards unless the brief asks; cards used for real items, not every section.
 - Three or four radius roles, one border and shadow language, elevation declared once.
 - Z-index scale defined; sticky elements do not cover focused targets.
 - Layout tested at 320, 390, 768, 1280 and widest width; no page-level horizontal scroll at 320px unless a contained data region.

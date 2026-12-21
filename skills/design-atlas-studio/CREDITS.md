@@ -21,7 +21,7 @@ This skill was written from scratch after studying the skills and standards belo
 | finesse | Arjun Lohan | MIT | Motion tokens, interaction states, surfaces, gestures, performance |
 | dembrandt-skills | deBrandt | MIT | System-level rules for colour, type, elevation, buttons and dark mode |
 | AccessLint skills | AccessLint | MIT stated in README, no licence file at check | Evidence grades, accessibility audit severity, never certifying untested coverage |
-| design-review-skills (Dieter Rams review, UI craft review) | Nightingale | MIT | Product-judgement and craft-review lenses |
+| design-review-skills (Dieter Rams review, UI craft review) | Nightingall | MIT | Product-judgement and craft-review lenses |
 | extract-taste and UI skills | ibelick | MIT | Taste extraction through palette, type, elements and application |
 | create-design-md and DESIGN.md conventions | ibelick, Google Labs Stitch skills | MIT, Apache-2.0 | Design records as an agent memory, role-based tokens |
 
@@ -62,11 +62,11 @@ These decisions document where the sources agree and where we chose a narrower r
 
 ## Second research pass, 2026-12-15
 
-Version 1.1.0 added worst-case data and layout-shift testing, a phone baseline, interactive variants, plan scoring, a finish pass, taste capture, perceptual colour checks, validation timing and more slop tells. These sources informed it. Ideas were restated; no sentences, code or tables were copied. Thresholds marked as judgment in the references come from a single source.
+The second pass added worst-case data and layout-shift testing, a phone baseline, interactive variants, plan scoring, a finish pass, taste capture, perceptual colour checks, validation timing and more slop tells. These sources informed it. Ideas were restated; no sentences, code or tables were copied. Thresholds marked as judgment in the references come from a single source.
 
 | Source | Author | Licence | What informed this skill |
 |---|---|---|---|
-| [break-ui, mobile-native](https://github.com/emilkowalski/skill/tree/64eb3de), [fix-layout-shift, learn-taste, pick-ui-library, prototype](https://github.com/emilkowalski/skills/tree/f2a50de), choreograph, remove-animations | Emil Kowalski | MIT | Worst-case fixtures and grading, layout-shift protocol and fixes, `svh` over `dvh` for sections, phone baseline, taste capture, library choice, interactive variant picker, choreography roles, removal checks |
+| [break-ui, mobile-native](https://github.com/emilkowalski/skills/tree/64eb3de), [fix-layout-shift, learn-taste, pick-ui-library, prototype](https://github.com/emilkowalski/skills/tree/f2a50de), choreograph, remove-animations | Emil Kowalski | MIT | Worst-case fixtures and grading, layout-shift protocol and fixes, `svh` over `dvh` for sections, phone baseline, taste capture, library choice, interactive variant picker, choreography roles, removal checks |
 | [Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | Anthropic | Apache-2.0 | Additional slop tells: middle-dot meta strings, arrows everywhere, cream and clay palettes, reflexive numbering |
 | [unslop](https://github.com/heydamir/unslop/tree/620163e) | Damir Sokolovsky | CC BY 4.0 | Additional tells for dashboards, logos, AI imagery and post-cleanup fallbacks |
 | [impeccable](https://github.com/pbakaus/impeccable/tree/9e460a8) 4.11 and [taste-skill](https://github.com/Leonxlnx/taste-skill/tree/6c0b5c7) 2.5.1 | Paul Bakaus; Leon Lin | Apache-2.0; MIT | Colour strategy before colours, theme from the scene of use, ghost-card and shadow tells, finish gate and memory test |
@@ -89,6 +89,7 @@ Version 1.1.0 added worst-case data and layout-shift testing, a phone baseline, 
 | [no-ai-design-slop](https://github.com/MengTo/Skills/tree/e822e1e) | Meng To | MIT | Slop as a choice made by reflex; any tell is legitimate when the brief earns it |
 | [tactile-design](https://github.com/kosta4a/tactile-design/tree/30495a2) | kosta4a | MIT | Considered; its behaviour rules were already covered, and its surfaces would be a house look |
 | [Baymard checkout research](https://baymard.com/blog/current-state-of-checkout-ux) | Baymard Institute | Research summary, concepts only | Delivery dates instead of speeds, cutoffs in the buyer's time zone, account creation after the order |
+| [responsive-strategy](https://github.com/batuhankarasakal/Skills/tree/a52552a/skills/responsive-strategy) | Batuhan Karasakal | MIT | Breakpoints measured from content, container queries for components and media queries for the shell, fluid space with fixed component internals, table-to-card content rule, hover reveals gated by input type |
 | [GOV.UK Design System validation pattern](https://design-system.service.gov.uk/patterns/validation/) | Government Digital Service | OGL v3 (docs), MIT (code) | Error title prefix, `novalidate`, forgiving input formats |
 
 Foundations cited as concepts: Every Layout (Heydon Pickering, Andy Bell), Utopia fluid type, Material 3 shape and elevation, Apple Human Interface Guidelines, Baymard Institute form research, and Maxwell Barvian's fluid type and zoom analysis.
