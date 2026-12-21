@@ -250,7 +250,7 @@ const catalogAbout = {
   repository: 'https://github.com/sthbryan/design-atlas',
   snapshot_of: 'main',
   latest_review: listed.map((s) => s.reviewed).sort().at(-1),
-  content_licence: 'CC BY 4.0, Design Atlas contributors',
+  content_licence: 'CC BY-SA 4.0, Design Atlas contributors',
 };
 outputs.set(`${SKILL_REFS}/catalog.json`, [
   '{',
