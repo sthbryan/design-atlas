@@ -13,7 +13,7 @@ const stages = [
     verb: 'Design and build',
     skills: [
       { name: 'Studio', slug: 'design-atlas-studio', note: 'Decides the design, shows options, builds the one you pick.' },
-      { name: 'UI', slug: 'design-atlas-ui', note: 'Builds to a DESIGN.md you already have, and flags anything outside it.', or: true },
+      { name: 'UI', slug: 'design-atlas-ui', note: 'Builds from your Atlas brief or follows your project’s DESIGN.md.', or: true },
     ],
   },
   {
@@ -130,7 +130,7 @@ const stages = [
 }
 
 .skill-flow-or::before {
-  content: 'or, with a DESIGN.md';
+  content: 'or, with a brief or DESIGN.md';
   display: block;
   margin-bottom: 0.125rem;
   font: 500 0.6875rem/1.4 var(--vp-font-family-mono);

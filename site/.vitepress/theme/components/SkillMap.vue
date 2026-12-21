@@ -32,8 +32,8 @@ const skills = [
     version: '3.6.0',
     short: 'UI',
     role: 'Stick to the plan',
-    when: 'The design is already written down in a DESIGN.md and you want every screen to match it.',
-    gives: 'Screens that only use what the file allows. Anything else gets flagged.',
+    when: 'You have an Atlas brief ready to build or a project DESIGN.md to follow.',
+    gives: 'Screens built to your brief or your project’s design rules.',
     ask: 'Add a dark theme without leaving DESIGN.md.',
   },
   {
@@ -44,7 +44,7 @@ const skills = [
     short: 'Slop',
     role: 'Check for slop',
     when: 'You suspect your site looks like every other template, or like an AI made it.',
-    gives: 'A score from 0 to 100, what gave it away and the few changes that would help most.',
+    gives: 'A 0–100 score and the first changes to make. The score includes a blind jury when available. Otherwise it comes from the automated scan alone.',
     ask: 'How generic does our landing page look?',
   },
   {
