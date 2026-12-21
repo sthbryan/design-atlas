@@ -122,6 +122,14 @@ Use the same command with `references/hub-map.md` swapped for a hub path, or lis
 
 `--freshness`, `--after-use` and `--asset` read the fields above. `--link live,moved,blocked,dead` reads `url-health.json`, which `scripts/check-urls.mjs` writes in a local clone, so it does not work from the bundled snapshot.
 
+`--not-topic` leaves out sites tagged with a hub. `--seed TEXT` replaces the ranking with a repeatable pseudo-random draw from the matches, and `--sample N` sets how many to draw (default 1). The wildcard slot of a visual brief uses it:
+
+```sh
+node scripts/query.mjs --topic galleries,inspiration --not-topic landing-pages --min-verdict useful --seed "acme-cars 2026-12-21"
+```
+
+The same seed returns the same site, so the brief can be reproduced. `--seed` cannot be combined with `--search`.
+
 | Exit code | Meaning |
 |---|---|
 | 0 | At least one match |

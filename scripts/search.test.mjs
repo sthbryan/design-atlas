@@ -428,3 +428,17 @@ test('print, map and style words expand to terms the atlas uses', () => {
     assert.deepEqual(out.search.corrected, [], query);
   }
 });
+
+test('--seed draws a repeatable sample and --not-topic leaves topics out', () => {
+  const args = ['--topic', 'galleries', '--not-topic', 'landing-pages', '--seed', 'brief-2026-12-21', '--sample', '2'];
+  const a = run(...args);
+  const b = run(...args);
+  assert.equal(a.code, 0);
+  assert.equal(a.out.sites.length, 2);
+  assert.deepEqual(a.out.sites.map((s) => s.slug), b.out.sites.map((s) => s.slug));
+  for (const row of a.out.sites) assert.ok(!row.topics.includes('landing-pages'), row.slug);
+  const seeds = new Set(['a', 'b', 'c', 'd', 'e', 'f'].map((seed) => run('--topic', 'galleries', '--seed', seed).out.sites[0].slug));
+  assert.ok(seeds.size > 1, 'different seeds should not always pick the same site');
+  assert.equal(run('--topic', 'galleries', '--sample', '2').code, 2);
+  assert.equal(run('--search', 'icons', '--seed', 'x').code, 2);
+});
