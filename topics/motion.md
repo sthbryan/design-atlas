@@ -127,6 +127,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Framer](../sites/framer.md) — Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.
 - [Frameset](../sites/frameset.md) — Search film and advertising frames by text or image, then open individual references to study composition, colour and camera treatment.
 - [FreeFrontend 404 Templates](../sites/freefrontend-404.md) — Coded 404 page examples with demos and source links, useful for interaction and markup ideas rather than visuals alone.
+- [Funshader](../sites/funshader.md) — Nine animated WebGL shader components, four landing pages and five heroes installed as source with the shadcn CLI.
 - [GetLayers](../sites/getlayers.md) — Paid library of WebGL scenes, gradients and cinematic templates, each copied as one prompt; MCP needs the top tier.
 - [gifenc](../sites/gifenc.md) — Small, fast pure-JavaScript GIF encoder with a color quantizer and palette mapping, for canvas frames in browser or Node.
 - [Gil Huybrecht](../sites/gil-huybrecht.md) — Art director portfolio using a black canvas, dense project thumbnails and a compact service and recognition index.
@@ -151,6 +152,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Higgsfield](../sites/higgsfield.md) — A dark, media-led creative-suite landing page with chartreuse controls, cinematic previews and a compact product navigation.
 - [Hover States](../sites/hover-states.md) — An archive of about 1,775 experimental sites since 2012, each with a short note on its interaction and credits.
 - [Huxley Saga](../sites/huxley-saga.md) — A cinematic sci-fi site with scroll-driven title sequences and full-bleed 3D character renders.
+- [IconScout](../sites/iconscout.md) — Marketplace of 15M+ icons, Lottie animations, illustrations and 3D assets, with AI generators, API and MCP for agent workflows.
 - [Igloo Inc](../sites/igloo.md) — An Awwwards Site of the Year winner with an immersive 3D experience and scroll-driven interaction.
 - [Inspira UI](../sites/inspira-ui.md) — MIT animated component collection for Vue and Nuxt: 150 components for text effects, backgrounds, cards and visualizations, copied as source.
 - [Interfaces](../sites/interfaces.md) — Design-engineering magazine whose issues pair writing on type, motion and colour with interactive demos, source code and agent skills.
@@ -181,6 +183,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Liten UI](../sites/liten-ui.md) — Dark, depth-focused React component library with 46 documented examples, live previews and copyable implementation notes.
 - [Loader Buttons](../sites/loader-buttons.md) — 25 experimental loading-state buttons in WebGL, SVG, Canvas and CSS; no licence published.
 - [loading.dev](../sites/loading-dev.md) — 27 small React 19 spinners that inherit currentColor, with a Markdown page per spinner.
+- [loading.io](../sites/loading-io.md) — Generator for SVG, GIF, PNG and Lottie loaders, patterns, text animations and progress bars, with free CSS spinners under CC0.
 - [loadmo.re](../sites/loadmore.md) — Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
 - [Locomotive](../sites/locomotive.md) — Montreal studio portfolio pairing an audiovisual hero with a filterable work archive and detailed project pages.
 - [Loewe Brutalist (broken)](../sites/loewe-brutalist.md) — A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
