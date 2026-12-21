@@ -278,11 +278,13 @@ test('--probe skips visually hidden text and label controls, and scales SVG text
 <div class="box"><span style="position: absolute; clip-path: inset(50%)">Clip path</span><div class="cover"></div></div>
 <label><input type="radio" class="cover">Choice</label>
 <div class="box"><span id="under">Really covered</span><div class="cover"></div></div>
+<div class="box"><span>Card text</span><a href="#x" class="cover" style="opacity: 1"></a></div>
+<div class="box"><span id="painted">Under a painted link</span><a href="#x" class="cover" style="opacity: 1; background: #fff"></a></div>
 <svg width="100" height="50" viewBox="0 0 400 200"><text id="shrunk" x="0" y="40" font-size="20">Small</text></svg>
 <svg width="400" height="200" viewBox="0 0 100 50"><text id="grown" x="0" y="20" font-size="8">Large</text></svg>`, '--probe');
   if (!shots) return t.skip('no Chromium-based browser detected');
   const { covered_text: covered, small_text: small } = shots[0].probe;
-  assert.deepEqual(covered.samples.map((item) => item.selector), ['#under']);
+  assert.deepEqual(covered.samples.map((item) => item.selector), ['#under', '#painted']);
   assert.deepEqual(small.samples.map((item) => [item.selector, item.font_size]), [['#shrunk', 5]]);
 });
 
@@ -333,6 +335,33 @@ test('a redirect to a private address is refused and a loopback server still wor
   const away = await go('/away');
   assert.equal(away.status, 4);
   assert.match(away.stderr, /refusing 10\.255\.255\.1/);
+});
+
+test('blocked pages and covering panels are reported, fixed page parts are not', { timeout: 90000 }, async (t) => {
+  const { dir, tmp } = workspace(t);
+  const page = (inner) => `<!doctype html><title>Shop</title><style>body { margin: 0 } .over { position: fixed; inset: 20% 10%; background: #fff }</style><h1>Shop</h1><p>${'Bread and cakes. '.repeat(80)}</p>${inner}`;
+  const pages = {
+    '/plain': [200, page('<div style="position: fixed; inset: 0; z-index: -1; background: #eee"></div><div style="position: fixed; inset: 0 0 auto; height: 200px">Menu</div>')],
+    '/denied': [403, '<title>Shop</title>no'],
+    '/check': [200, '<title>Just a moment...</title><p>Please wait</p>'],
+    '/cookies': [200, page('<div id="notice" class="over">We use cookies <button>Accept</button></div>')],
+    '/modal': [200, page('<div id="modal" role="dialog" class="over">Hello</div>')],
+  };
+  const server = createServer((req, res) => {
+    const [status, body] = pages[req.url] ?? [404, ''];
+    res.writeHead(status, { 'content-type': 'text/html' });
+    res.end(body);
+  });
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  t.after(() => server.close());
+  const results = await Promise.all(Object.keys(pages).map((path) => start([`http://localhost:${server.address().port}${path}`, '--local', '--wait', '0', '--out', join(dir, `shots${path.slice(1)}`)], tmp).done));
+  if (results[0].status === 3) return t.skip('no Chromium-based browser detected');
+  const [plain, denied, check, cookies, modal] = results.map((res) => JSON.parse(res.stdout).screenshots[0]);
+  assert.deepEqual([plain.http_status, plain.blocked, plain.overlay], [200, undefined, undefined]);
+  assert.match(denied.blocked, /403/);
+  assert.match(check.blocked, /bot check/);
+  assert.deepEqual([cookies.overlay.selector, cookies.blocked], ['#notice', undefined]);
+  assert.equal(modal.overlay.selector, '#modal');
 });
 
 const MOTION_FIXTURE = `<style>

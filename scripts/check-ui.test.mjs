@@ -50,7 +50,7 @@ const TRAPS = {
   'emoji-icon': { hit: ['a.html', '<li>🚀 Fast deploys</li>'], miss: ['a.html', '<li>Fast deploys</li>\n<p>© 2026 Ledger™</p>'] },
   'generic-claim': { hit: ['a.html', '<h1>Supercharge your workflow</h1>'], miss: ['a.html', '<h1>Send invoices in two clicks</h1>'] },
   'disabled-submit': { hit: ['a.jsx', '<button type="submit" disabled={!isValid}>Send</button>'], miss: ['a.jsx', '<button type="submit" disabled={isSubmitting}>Send</button>'] },
-  'light-small-text': { hit: ['a.jsx', '<p className="font-light text-sm">x</p>'], miss: ['a.jsx', '<h1 className="font-light text-5xl">x</h1>'] },
+  'light-small-text': { hit: ['a.jsx', '<p className="font-light text-sm">x</p>'], miss: ['a.jsx', '<h1 className="font-light text-5xl">x</h1><style>{`h1 span { font-weight: 300; font-size: .56em }`}</style>'] },
   'mixed-icon-sets': { hit: ['a.jsx', "import { X } from 'lucide-react';\nimport { CheckIcon } from '@heroicons/react/24/solid';"], miss: ['a.jsx', "import { X } from 'lucide-react';\nimport { Check } from 'lucide-react';"] },
   'assertive-live': { hit: ['a.html', '<div aria-live="assertive">Saved</div>'], miss: ['a.html', '<div aria-live="polite">Saved</div>'] },
   'ease-in': { hit: ['a.css', '.a { transition: opacity 200ms ease-in; }'], miss: ['a.css', '.a { transition: opacity 200ms ease-in-out; }'] },
