@@ -19,6 +19,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 ## All sources
 
 <!-- atlas:sources:start -->
+- [Adobe Leonardo](../sites/leonardo.md) — Adobe open source colour tool for contrast-based themes and scales, with WCAG and APCA checks, MCP, llms.txt and an agent skill.
 - [Adobe Spectrum](../sites/adobe-spectrum.md) — Adobe's Spectrum design system pairs visual foundations, components and patterns with separate open-source implementations.
 - [APCA Contrast Calculator](../sites/apca-contrast-calculator.md) — APCA contrast calculator for light-on-dark and dark-on-light text, with Lc values, font weight and size tables and WCAG 2 bridge levels.
 - [Apple Human Interface Guidelines](../sites/apple-human-interface-guidelines.md) — Apple platform UI reference with concrete examples for color, navigation, controls and adaptive interface states.
@@ -63,6 +64,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [Radix](../sites/radix.md) — WorkOS-maintained primitives, Themes, 15px icons and the 12-step Radix Colors system.
 - [Ramps](../sites/ramps.md) — One brand hex becomes OKLCH ramps and light/dark semantic tokens with enforced AA/AAA, via llms.txt and a JSON API.
 - [Realtime Colors](../sites/realtime-colors.md) — Color and type visualizer that applies palette choices to a full responsive website-like sample.
+- [Refactoring UI](../sites/refactoring-ui.md) — Practical interface design book by the Tailwind CSS creators, with two free chapters and tactic-led advice for developers.
 - [Regene Office — NOSIGNER](../sites/regene-office.md) — NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.
 - [SakaniUI](../sites/sakaniui.md) — Token-driven React design system with a Liquid Glass surface layer, 130+ components, 42 blocks and Figma parity.
 - [Sephiro](../sites/sephiro.md) — A React and Preact component catalogue that pairs live state examples with six built-in themes and a compact token system.

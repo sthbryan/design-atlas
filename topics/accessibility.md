@@ -19,6 +19,7 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 
 <!-- atlas:sources:start -->
 - [Accessibility Insights](../sites/accessibility-insights.md) — Microsoft's free accessibility testing tools: browser extension for web and desktop app for Windows, with FastPass, Live Inspect and contrast checks.
+- [Adobe Leonardo](../sites/leonardo.md) — Adobe open source colour tool for contrast-based themes and scales, with WCAG and APCA checks, MCP, llms.txt and an agent skill.
 - [APCA Contrast Calculator](../sites/apca-contrast-calculator.md) — APCA contrast calculator for light-on-dark and dark-on-light text, with Lc values, font weight and size tables and WCAG 2 bridge levels.
 - [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md) — +
 - [Ark UI](../sites/ark-ui.md) — Headless library of 45+ accessible components for React, Solid, Vue and Svelte, built on state machines; MIT, with MCP and llms.txt.
@@ -30,6 +31,7 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 - [Fragiola](../sites/fragiola.md) — Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
 - [GOV.UK Design System](../sites/gov-uk-design-system.md) — GOV.UK styles, components and patterns for government services, with accessibility guidance and research notes; free under OGL v3.0.
 - [Nuxt UI](../sites/nuxt-ui.md) — Free Vue UI library of 125+ accessible components on Reka UI and Tailwind CSS, with MCP, agent skill and an llms.txt family.
+- [Open UX Lab](../sites/open-ux-lab.md) — Free interactive UX lessons where you pick the better interface and read why, with nine learning paths and open lesson sources.
 - [Pa11y](../sites/pa11y.md) — Open-source CLI and Node library for accessibility scans, with a CI runner and a choice of rule engines.
 - [Playwright CLI](../sites/playwright-cli.md) — Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.
 - [React Aria](../sites/react-aria.md) — Adobe's unstyled React components and hooks with ARIA semantics, focus management, keyboard behaviour and i18n built in.

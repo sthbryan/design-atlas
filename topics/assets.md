@@ -111,6 +111,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Liten UI](../sites/liten-ui.md) — Dark, depth-focused React component library with 46 documented examples, live previews and copyable implementation notes.
 - [loading.io](../sites/loading-io.md) — Generator for SVG, GIF, PNG and Lottie loaders, patterns, text animations and progress bars, with free CSS spinners under CC0.
 - [Logo To Use](../sites/logotouse.md) — Library of premium brand logos in coloured, black and white versions as SVG, PNG and editable Figma, with a commercial licence on the paid tier.
+- [Logosystem](../sites/logosystem.md) — Free logo inspiration library of 1,600+ logos, wordmarks, symbols and animated logos, filterable by colour, style, industry and shape.
 - [Lottie](../sites/lottiefiles.md) — Huge Lottie library, Creator editor with an MIT MCP, and dotLottie players; its licence and terms conflict.
 - [Lottie Web](../sites/lottie-web.md) — Airbnb's original Lottie player for the web, rendering After Effects JSON exports in SVG, canvas or HTML.
 - [Lottielab](../sites/lottielab.md) — Lottie editor for product teams, from Figma or After Effects imports to one animation file that ships to iOS, Android and web.

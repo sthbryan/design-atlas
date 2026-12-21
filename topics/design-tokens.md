@@ -18,6 +18,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 ## All sources
 
 <!-- atlas:sources:start -->
+- [Adobe Leonardo](../sites/leonardo.md) — Adobe open source colour tool for contrast-based themes and scales, with WCAG and APCA checks, MCP, llms.txt and an agent skill.
 - [Bolderr](../sites/bolderr.md) — Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [brandmd](../sites/brandmd.md) — Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
 - [Dembrandt](../sites/dembrandt.md) — Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
@@ -28,8 +29,10 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [Equinor Palette Generator](../sites/equinor-palette.md) — OKLCH theme builder from Equinor's design system with editable palettes, a semantic token matrix and APCA and WCAG contrast tables.
 - [Flowstep](../sites/flowstep.md) — Agent-ready design canvas that imports live components from code, lets agents propose real screens and ships kept changes as a PR.
 - [Fluid Type Scale Calculator](../sites/fluid-type-scale.md) — Calculator that generates fluid font size variables with CSS clamp, with preview, container units and rem output.
+- [Frontify](../sites/frontify.md) — Brand management platform for guidelines, assets and templates, with an MCP server and API for brand-aware agents.
 - [Google DESIGN.md](../sites/google-design-md.md) — An alpha format from Google Labs pairing design tokens with written guidance for coding agents, plus a CLI to lint it.
 - [Particles UI](../sites/particles-ui.md) — Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.
+- [Rainbrand Brand Guidelines](../sites/rainbrand.md) — Library of 200 brand guideline pages covering logos, colours, fonts and voice, each with a downloadable Brand Skill for agents.
 - [Salesforce Lightning Design System](../sites/salesforce-lightning.md) — Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.
 - [shadcn Design DS Manager](../sites/shadcndesign-ds-manager.md) — Visual editor for shadcn/ui design systems: tune tokens on a live component canvas and install changes by CLI or MCP.
 - [Specimen](../sites/specimen.md) — Archive of 1,290 design systems measured from live product sites, with DESIGN.md, CSS variables, Tailwind themes and JSON exports.
@@ -37,6 +40,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [StyleMoth](../sites/stylemoth.md) — Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.
 - [Tokens Studio](../sites/tokens-studio.md) — Figma plugin and token platform for authoring, theming, syncing and exporting design tokens in the W3C DTCG format.
 - [Winden Tokens](../sites/winden-tokens.md) — Free MIT Figma token manager with spreadsheet and graph views, plus palette and scale generation.
+- [Zeplin](../sites/zeplin.md) — Design delivery workspace for specs, annotations, flows and design system cataloguing, with MCP, API and CLI access.
 - [zeroheight](../sites/zeroheight.md) — Design system management platform: connect Figma, Storybook and code, publish docs, manage tokens and give agents context over MCP.
 <!-- atlas:sources:end -->
 

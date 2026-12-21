@@ -33,6 +33,7 @@ How sites document components, design systems and style — for human readers an
 - [axe-core](../sites/axe-core.md) — +
 - [Babylon.js](../sites/babylonjs.md) — Apache-2.0 WebGL and WebGPU engine from Microsoft, with a playground, node editors, sandbox and inspector for building 3D in the browser.
 - [Base UI](../sites/base-ui.md) — Unstyled, accessible React primitives from the Radix, Floating UI and MUI teams, now shadcn's default.
+- [Brand Center Gallery](../sites/brand-center-gallery.md) — Gallery of real brand guidelines sites, portals and press kits with current screenshots and notes on what each does well.
 - [Carbon Design System](../sites/carbon-design-system.md) — IBM's Apache-2.0 system: about 50 components, 2,775 icons and 1,576 pictograms, llms.txt, and an IBMid-gated MCP.
 - [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
 - [Claude Code](../sites/claude-code.md) — Anthropic's coding agent page, using a warm cream canvas, oversized serif title and a sidebar UI mockup.
@@ -52,11 +53,13 @@ How sites document components, design systems and style — for human readers an
 - [Diagram Design](../sites/diagram-design.md) — Agent skill that draws 45 editorial diagram types as self-contained HTML and SVG, brand-matched to your site, installed in one command.
 - [DialKit](../sites/dialkit.md) — MIT live control panel for tuning springs, easing, layout and timelines in React, Vue, Svelte, Solid and plain JS.
 - [dissolve](../sites/dissolve.md) — Open-source animated UI components for React Native and React, copied into your app with an agent prompt and CLI.
+- [draw.io](../sites/drawio.md) — Free diagramming editor for flowcharts, architecture and wireframes, with an MCP server, agent skill and llms.txt.
 - [Edge DevTools Color Blindness Test](../sites/edge-color-blindness.md) — Microsoft Edge guide to simulating colour vision deficiencies in DevTools Rendering to check pages that rely on colour alone.
 - [Every Layout](../sites/every-layout.md) — Intrinsic CSS layout primitives with free visual examples, interactive demos and configurable generators.
 - [Factory](../sites/factory.md) — Enterprise AI coding agent site with a stark white brutalist hero, monospace subline and terminal download command.
 - [FES Brand Library](../sites/fes-brand-library.md) — Public brand library with rules, examples and downloadable templates for logo, colour, type, imagery, print and event media.
 - [Frame](../sites/framegui.md) — Free open-source native media workspace that converts video, audio and images with FFmpeg, processed locally.
+- [Frontify](../sites/frontify.md) — Brand management platform for guidelines, assets and templates, with an MCP server and API for brand-aware agents.
 - [Fumadocs](../sites/fumadocs.md) — React documentation framework with llms.txt, MCP server, WebMCP and a CLI that installs UI as owned code.
 - [Ghostty](../sites/ghostty.md) — Terminal emulator homepage that puts one large ASCII ghost inside a minimal window frame on a near-black canvas.
 - [Google Antigravity](../sites/antigravity.md) — Google's agent platform site with an oversized headline, a product family for app, IDE, CLI and SDK, and use-case pages.
@@ -73,9 +76,11 @@ How sites document components, design systems and style — for human readers an
 - [Laws of UX](../sites/laws-of-ux.md) — 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
 - [Linear](../sites/linear.md) — Issue tracking API developers hub: a compact GraphQL doc structure, an explorable schema and MCP access for agents.
 - [Litmus](../sites/litmus.md) — +
+- [MADR](../sites/madr.md) — Lightweight Markdown template for architectural decision records, useful for documenting design system and token decisions in git.
 - [Maizzle](../sites/maizzle.md) — Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.
 - [MDN OpenType Font Features](../sites/mdn-opentype-features.md) — MDN reference on using OpenType features in CSS, with live examples for kerning, ligatures, small caps, numerals and alternates.
 - [mdxcn](../sites/mdxcn.md) — Callouts, steps, terminals, timelines and charts for MDX, drawn with text and installed through the shadcn CLI.
+- [Mermaid](../sites/mermaid.md) — Text based diagramming with Mermaid.js and an AI editor, plus an MCP server, llms.txt, API and agent skill for diagrams in docs.
 - [Microsoft Writing Style Guide](../sites/microsoft-writing-style-guide.md) — Free Microsoft guide to voice, terminology and UI writing for apps and websites, with top tips, bias-free and global communication sections.
 - [Mintlify](../sites/mintlify.md) — Hosted documentation platform built for agents: MCP server, llms.txt, API playground and Git-based markdown.
 - [model-viewer](../sites/model-viewer.md) — Web component documentation for showing interactive 3D models in a page or in AR, with a quick start, examples and FAQ.
@@ -135,6 +140,7 @@ How sites document components, design systems and style — for human readers an
 - [UX Patterns Guide](../sites/ux-patterns-guide.md) — 298 UX/UI patterns in 14 problem families, with 20 lessons, 14 principle chapters, practice cases and work tools; free in-browser.
 - [UX Writing Hub](../sites/ux-writing-hub.md) — UX writing and content design hub with a free blog, podcast, free courses and style guide roundups, plus paid academy training and agency work.
 - [ux.center](../sites/ux-center.md) — Free UX patterns, guides, a 20-example microcopy library and audit tools by a designer who also sells UX audits and sprints.
+- [UXPressia](../sites/uxpressia.md) — Customer journey mapping platform with persona and impact map tools, templates and a free plan with three maps of each type.
 - [VA Design System](../sites/va-design-system.md) — VA.gov design system with a content style guide, accessible components, patterns, templates and a Figma library for government services.
 - [Vercel Agent Skills](../sites/vercel-agent-skills.md) — Vercel Labs skill collection, including a web design review that checks implemented UI against a broad interface guideline set.
 - [Visa Product Design System](../sites/visa-design-system.md) — Visa's chart guidance and examples for business dashboards, with llms.txt and accessibility notes.
@@ -144,6 +150,7 @@ How sites document components, design systems and style — for human readers an
 - [WAVE](../sites/wave.md) — Page accessibility evaluator that overlays errors and alerts on the page, with contrast and structure panels.
 - [Yaak](../sites/yaak.md) — API client page with a light and dark toggle in the hero preview, numbered capability lines and a versioned changelog used as proof.
 - [Zed](../sites/zed.md) — Rust code editor site with a blueprint grid, oversized serif headline and paired mockups for Zed and Delta.
+- [Zeplin](../sites/zeplin.md) — Design delivery workspace for specs, annotations, flows and design system cataloguing, with MCP, API and CLI access.
 - [zeroheight](../sites/zeroheight.md) — Design system management platform: connect Figma, Storybook and code, publish docs, manage tokens and give agents context over MCP.
 <!-- atlas:sources:end -->
 
