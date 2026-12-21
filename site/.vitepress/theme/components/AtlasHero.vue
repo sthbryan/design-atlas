@@ -134,7 +134,7 @@ onBeforeUnmount(() => {
       <p v-else :id="`atlas-plate-${plate.name}`" class="atlas-plate-title" role="heading" aria-level="1">The library of <em>design</em></p>
       <p class="atlas-plate-lede">Websites, interface patterns, tools and agent skills, each reviewed for what works, where it falls short and what you can reuse.</p>
       <div class="atlas-plate-ways">
-        <a href="/sites/">Explore sites <span aria-hidden="true">→</span></a>
+        <a href="/sites/">Explore sites</a>
         <a href="/topics/">Browse topics</a>
       </div>
     </div>

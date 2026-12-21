@@ -1,9 +1,7 @@
 <script setup>
 import { computed } from 'vue';
 import { useData } from 'vitepress';
-import { VERDICTS, agentText, licenceBadge, statusBadge, words } from '../legend.js';
-
-defineProps({ placement: { type: String, default: 'rail' } });
+import { VERDICTS, agentText, licenceGroup, words } from '../legend.js';
 
 const { frontmatter } = useData();
 const host = computed(() => {
@@ -17,7 +15,7 @@ const plain = (text) => String(text ?? '').replace(/`([^`]*)`/g, '$1');
 </script>
 
 <template>
-  <section :class="['atlas-facts', `atlas-facts-${placement}`]" aria-label="Site facts">
+  <section class="atlas-facts" aria-label="Site facts">
     <dl>
       <div>
         <dt>Site</dt>
@@ -29,13 +27,12 @@ const plain = (text) => String(text ?? '').replace(/`([^`]*)`/g, '$1');
       </div>
       <div>
         <dt>Verdict</dt>
-        <dd>{{ VERDICTS[frontmatter.verdict] ?? words(frontmatter.verdict) }} <span v-if="frontmatter.status !== 'active'" v-html="statusBadge(frontmatter.status)"></span></dd>
+        <dd>{{ VERDICTS[frontmatter.verdict] ?? words(frontmatter.verdict) }} <span v-if="frontmatter.status !== 'active'">({{ frontmatter.status }})</span></dd>
       </div>
       <div>
         <dt>Licence</dt>
         <dd>
-          <span v-html="licenceBadge(frontmatter.licence_class)"></span>
-          <code class="atlas-facts-class">{{ frontmatter.licence_class }}</code>
+          {{ licenceGroup(frontmatter.licence_class).label }}: {{ words(frontmatter.licence_class) }}
           <span class="atlas-facts-text">{{ plain(frontmatter.licence) }}</span>
         </dd>
       </div>

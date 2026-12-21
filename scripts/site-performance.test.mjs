@@ -16,7 +16,7 @@ test('large hubs paginate while small hubs retain their complete source list', (
     const html = md.render(readFileSync(path, 'utf8'), { path });
     const count = sites.filter((site) => site.topics?.includes(topic)).length;
     assert.equal(html.includes(`<AtlasSiteIndex topic="${topic}"`), count > 50);
-    if (count <= 50) assert.equal((html.match(/class="gz-row"/g) ?? []).length, count);
+    if (count <= 50) assert.equal((html.match(/class="gz-row /g) ?? []).length, count);
     assert.ok(html.includes('Patterns worth reusing'));
   }
 });

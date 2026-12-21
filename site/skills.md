@@ -3,25 +3,28 @@ title: Agent skills
 description: Five skills for coding agents. Studio sketches and builds screens, Research searches the atlas, UI keeps a project to its DESIGN.md, Slop scores how generic a page looks, and Voice writes copy that sounds like a person.
 ---
 
-# Agent skills
-
 <script setup>
+import SkillBands from "./.vitepress/theme/components/SkillBands.vue"
 import SkillFlow from "./.vitepress/theme/components/SkillFlow.vue"
 import SkillMap from "./.vitepress/theme/components/SkillMap.vue"
 import SkillExamples from "./.vitepress/theme/components/SkillExamples.vue"
 </script>
 
-A skill is a folder of instructions, sometimes with a script or two, that a coding agent such as Claude Code, Codex or Cursor reads when a task calls for it. Ask your agent to redesign a page and it follows the skill's steps. Design Atlas has five, and each one installs on its own.
+# Five skills for your coding agent
 
-Looking for skills made by other people? See [recommended skills](recommended-skills.md).
+A skill is a folder of instructions, sometimes with a script or two, that a coding agent such as Claude Code, Codex or Cursor reads when a task calls for it. Ask your agent to redesign a page and it follows the skill's steps. Each one installs on its own.
+
+```sh
+npx skills add sthbryan/design-atlas
+```
+
+<SkillBands />
 
 ## How they fit together
 
-<SkillFlow />
-
-## The five skills
-
 Most people only need Studio. Studio helps you choose a design and builds the version you pick. Use UI when your project keeps the strict fifteen-section Atlas DESIGN.md. Add Research for examples from this atlas, Voice for the words, and Slop for an honest score of how generic the page looks.
+
+<SkillFlow />
 
 <SkillMap />
 
@@ -67,3 +70,5 @@ Each skill installs as its own folder, so you don't need a copy of this reposito
 ## Licence
 
 Skills and scripts are GPL-3.0, and each skill folder includes its own `LICENSE`. The writing in the atlas is CC BY-SA 4.0: credit "Design Atlas contributors", link this repository and share changes under the same licence. The sites we review keep their own code, brand and images. The atlas gives you no rights to them.
+
+Looking for skills made by other people? See [recommended skills](recommended-skills.md).

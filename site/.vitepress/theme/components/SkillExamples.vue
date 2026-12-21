@@ -292,6 +292,10 @@ const tells = [
 </template>
 
 <style scoped>
+small {
+  font-size: 0.75rem;
+}
+
 .skill-examples {
   margin: 1.5rem 0 2rem;
 }
@@ -538,7 +542,7 @@ const tells = [
   border-radius: 0.375rem;
   background: var(--color-text);
   color: var(--color-bg);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -895,7 +899,7 @@ const tells = [
   justify-items: center;
   gap: 0.125rem;
   margin: 0 !important;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   line-height: 1.3;
   text-align: center;
 }
@@ -953,7 +957,7 @@ const tells = [
 .sketch-kiln b {
   flex-basis: 100%;
   font-family: var(--vp-font-family-mono);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 

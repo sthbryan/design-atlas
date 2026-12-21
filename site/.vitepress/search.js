@@ -9,6 +9,6 @@ export function renderSearch(src, env, md) {
   if (env.relativePath?.startsWith('sites/') && env.relativePath !== 'sites/index.md') {
     source = source.replace(/^## (.+)$/gm, '**$1**');
   }
-  const html = md.render(source, env);
+  const html = md.render(source, Object.assign(env, { plain: true }));
   return env.frontmatter?.search === false ? '' : html;
 }

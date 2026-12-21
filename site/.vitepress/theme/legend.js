@@ -55,8 +55,6 @@ export function statusBadge(status) {
 
 export const agentText = (agent) => (agent?.length ? agent.join(', ') : 'none');
 
-export const gazetteerHeaderHtml = '<span>Reference</span><span>Verdict</span><span>Licence</span><span>Agent channels</span><span>Reviewed</span>';
-
 export function slotsHtml(site) {
   return [
     `<span class="gz-slot gz-verdict"><span class="gz-key">Verdict </span>${escapeHtml(VERDICTS[site.verdict] ?? words(site.verdict))}${statusBadge(site.status)}</span>`,
@@ -65,6 +63,12 @@ export function slotsHtml(site) {
     `<span class="gz-slot gz-reviewed"><span class="gz-key">Reviewed </span><time datetime="${escapeHtml(site.reviewed)}">${escapeHtml(site.reviewed)}</time></span>`,
   ].join('');
 }
+
+// A few pages have "+" for a description; their type says more.
+export const describe = (site) => (site.description === '+' ? words(site.type) : site.description);
+
+export const rowHtml = (site) =>
+  `<span class="gz-name"><a href="/sites/${escapeHtml(site.slug)}">${escapeHtml(site.title)}</a></span><span class="gz-desc">${escapeHtml(describe(site))}</span><span class="gz-slots">${slotsHtml(site)}</span>`;
 
 export function legendHtml() {
   const groups = Object.values(LICENCE_GROUPS)

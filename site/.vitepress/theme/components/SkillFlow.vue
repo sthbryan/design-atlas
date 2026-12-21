@@ -133,7 +133,7 @@ const stages = [
   content: 'or, with a brief or DESIGN.md';
   display: block;
   margin-bottom: 0.125rem;
-  font: 500 0.6875rem/1.4 var(--vp-font-family-mono);
+  font: 500 0.75rem/1.4 var(--vp-font-family-mono);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--color-text-muted);
