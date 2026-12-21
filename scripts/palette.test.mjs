@@ -107,6 +107,11 @@ test('extract finds the dominant colours of a PNG and suggests seeds', async () 
     assert.equal(out.colours[0].share, 60);
     assert.ok(out.colours.some((c) => c.hex === '#f4f4f4'));
     assert.deepEqual(out.seeds, ['#2f6b4f']);
+    const indexed = Buffer.from(ihdr);
+    indexed[9] = 3;
+    const cells = Buffer.concat(Array.from({ length: h }, () => Buffer.from([0, ...Array.from({ length: w }, (_, x) => (x < 45 ? 0 : 1))])));
+    writeFileSync(join(dir, 'indexed.png'), Buffer.concat([Buffer.from('89504e470d0a1a0a', 'hex'), chunk('IHDR', indexed), chunk('PLTE', Buffer.from([0xff, 0, 0xff, 0x2f, 0x6b, 0x4f])), chunk('tRNS', Buffer.from([0])), chunk('IDAT', deflateSync(cells)), chunk('IEND', Buffer.alloc(0))]));
+    assert.deepEqual(read('extract', join(dir, 'indexed.png'), '3').colours.map((c) => c.hex), ['#2f6b4f']);
     writeFileSync(join(dir, 'not.png'), 'hello');
     assert.equal(invoke('extract', join(dir, 'not.png')).status, 1);
   } finally {
