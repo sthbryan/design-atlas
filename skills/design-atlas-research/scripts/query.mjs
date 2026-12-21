@@ -47,8 +47,10 @@ Search:
                        are not ranked; their filter (--licence ship,
                        --pricing free,freemium) is applied unless that filter
                        is already set, --no-auto-filter is given, or it leaves
-                       no sites. The header's auto_filters and suggest record
-                       what was applied and what to add yourself.
+                       no sites. A query that mentions MCP ranks sites with
+                       an mcp channel first and suggests --agent mcp. The
+                       header's auto_filters and suggest record what was
+                       applied and what to add yourself.
 
 Filters (comma-separated values):
   --topic a,b          sites tagged with any of these hub slugs
@@ -375,7 +377,7 @@ if (opts.search !== undefined) {
   }
   if (hints.length) {
     header.search.suggest = hints;
-    if (!autoApplied.length && !autoSkipped.length) {
+    if (!autoApplied.length && !autoSkipped.length && plan.dropped.length) {
       process.stderr.write(`"${plan.dropped.join(' ')}" is a filter, not a ranking term; add ${hints.join(' ')}.\n`);
     } else if (hints.some((h) => h === '--agent mcp')) process.stderr.write('add --agent mcp to keep only sites with an MCP channel.\n');
   }
