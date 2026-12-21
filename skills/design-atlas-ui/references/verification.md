@@ -28,9 +28,11 @@ Some hosts show a screenshot to the agent but cannot write it to disk or pass it
 1. **A described observation**, written right after looking at the capture: route, width, theme and what is on screen, specific enough for someone else to check. "390px, light: the nav wraps to two rows and the first heading breaks after its third word" is evidence; "looks good at 390px" is not.
 2. **Measured values from the DOM** for the same state, from the probes below: overflow, target sizes, computed colours and the focus ring.
 
-Such a row reads `PASS (inline, not saved)`, never a bare `PASS`, and its Evidence cell says the capture was not saved. A capture you did not look at is no evidence, and a description with no capture behind it is `Not verified`. Say in the report's coverage that the screenshots were inline only.
+Such a row reads `Pass (inline, not saved)`, never a bare `Pass`, and its Evidence cell says the capture was not saved. A capture you did not look at is no evidence, and a description with no capture behind it is `Not verified`. Say in the report's coverage that the screenshots were inline only.
 
 ## Tools, in order of preference
+
+Use `scripts/shot.mjs` for captures and the host's browser tool for keys, focus and states.
 
 1. A browser tool the host already provides, such as a DevTools, Playwright or browser-pane MCP server.
 2. The bundled headless helper, `scripts/shot.mjs` in this skill folder, when a local Chromium-based browser is installed. It opens no window and installs nothing. Run `node scripts/shot.mjs http://127.0.0.1:8000/ --local --widths 320,390,768,1280 --full` once per theme with `--theme light` or `--theme dark`, add `--reduced-motion` for the settled capture and `--wait-for <selector>` for client-rendered pages, then read every PNG it lists. Each capture reports `overflow_x`, which answers the 320px reflow probe. It cannot press keys or force states, so keyboard, focus and state checks still need tool 1, 3 or a manual note.
@@ -137,21 +139,21 @@ Copy this, fill every row and attach it to the report. Add rows for anything the
 ```markdown
 | Check | Result | Evidence |
 |---|---|---|
-| Screenshots, 1280 / 390 / 320, each theme | PASS | .design-check/2026-09-25/pricing/*.png, 6 files viewed |
-| Screenshots, 768, light | PASS (inline, not saved) | host could not save captures; 768px light: tiers sit two over one, no clipping; overflow probe false |
-| Automated audit, each theme | PASS | axe 4.x (project devDependency): 0 violations light, 0 dark |
-| Keyboard walk | PASS | 23 stops, order matches layout, ring visible at each |
-| Overlays by keyboard | PASS | menu and dialog open, Escape closes, focus returns to trigger |
-| Contrast | PASS | 14 pairs measured, lowest 4.62:1 (text-muted on surface, light) |
-| Targets | PASS | probe at 390px: 0 below 24px, 0 below 44px under coarse pointer |
-| Reflow at 320px | PASS | overflow probe: false |
-| Reduced motion | PASS | emulated reduce: no transforms observed; fades 150ms |
-| Motion tokens | PASS | 9 transitions read, all use token durations and curves |
-| Empty, loading, error states | PASS | three captures in .design-check/2026-09-25/projects/ |
-| Numbers add up | PASS | 4 KPIs traced to fixtures/data.json; segments sum to 100% |
-| Console and network | PASS | 0 errors, 0 failed requests |
-| Ban list | PASS | every ban-list pattern searched in changed files, 0 hits |
+| Screenshots, 1280 / 390 / 320, each theme | Pass | .design-check/2026-09-25/pricing/*.png, 6 files viewed |
+| Screenshots, 768, light | Pass (inline, not saved) | host could not save captures; 768px light: tiers sit two over one, no clipping; overflow probe false |
+| Automated audit, each theme | Pass | axe 4.x (project devDependency): 0 violations light, 0 dark |
+| Keyboard walk | Pass | 23 stops, order matches layout, ring visible at each |
+| Overlays by keyboard | Pass | menu and dialog open, Escape closes, focus returns to trigger |
+| Contrast | Pass | 14 pairs measured, lowest 4.62:1 (text-muted on surface, light) |
+| Targets | Pass | probe at 390px: 0 below 24px, 0 below 44px under coarse pointer |
+| Reflow at 320px | Pass | overflow probe: false |
+| Reduced motion | Pass | emulated reduce: no transforms observed; fades 150ms |
+| Motion tokens | Pass | 9 transitions read, all use token durations and curves |
+| Empty, loading, error states | Pass | three captures in .design-check/2026-09-25/projects/ |
+| Numbers add up | Pass | 4 KPIs traced to fixtures/data.json; segments sum to 100% |
+| Console and network | Pass | 0 errors, 0 failed requests |
+| Ban list | Pass | every ban-list pattern searched in changed files, 0 hits |
 | Screen reader | Not verified | no screen reader available in this session |
 ```
 
-A row reading PASS with an empty Evidence cell is a failed checklist, and so is a bare PASS whose only evidence is an unsaved capture.
+A row reading `Pass` with an empty Evidence cell is a failed checklist, and so is a bare `Pass` whose only evidence is an unsaved capture.

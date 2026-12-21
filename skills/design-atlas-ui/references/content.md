@@ -7,7 +7,6 @@ Rules for every visible string, number, chart title and image. Case, dashes and 
 - [Never invent proof](#never-invent-proof)
 - [Placeholders that say so](#placeholders-that-say-so)
 - [Interface copy](#interface-copy)
-- [Headlines](#headlines)
 - [Numbers and charts](#numbers-and-charts)
 - [Imagery](#imagery)
 - [Before you finish](#before-you-finish)
@@ -34,22 +33,11 @@ When a page asks for sign-ups or payment, the Terms and Privacy pages must exist
 
 ## Interface copy
 
-- Buttons start with a verb and name the result: "Save changes", "Delete project", "Send invite". Never "Submit", "OK" or "Yes" on a consequential action.
-- An action keeps one name through the flow. A "Publish" button leads to a "Published" toast, not "Your post is live".
-- One label per intent across the page. "Get started" and "Start free" side by side ask users whether they differ.
-- Errors say what happened and how to fix it, beside the field that failed. No blame, no "Oops" and no exclamation marks.
-- Toggles describe the ON state: "Send read receipts", not "Don't send read receipts".
-- Link text names the destination: "Read the billing docs", not "Click here".
-- Product surfaces use utility copy about status, scope and actions. A sentence that could be an ad gets rewritten.
-- Write "you" for the reader. Keep the product's existing terms and voice.
+Copy rules (buttons, errors, headlines, link text, banned words) belong to the `design-atlas-voice` skill: when it is installed, write and check copy with it. The structural rules this skill checks are:
 
-## Headlines
-
-- Say one concrete thing about this product that a competitor could not print unchanged.
-- No imperative triplets ("Plan less. Ship more. Sleep better.").
-- No "not just X, it's Y" framing, and no headline stacked from two-word fragments.
-- No filler superlatives: "seamless", "cutting-edge", "next-generation", "revolutionary".
-- Section headings say what the section is or what the user can do there.
+- An action keeps one name through the flow, and one label serves one intent per page.
+- An error sits beside the field that failed and says how to fix it.
+- Product surfaces use utility copy about status, scope and actions. Keep the product's existing terms.
 
 ## Numbers and charts
 

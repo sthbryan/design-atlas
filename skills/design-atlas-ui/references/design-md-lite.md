@@ -1,8 +1,8 @@
 # DESIGN.md, short form
 
-One file at the project root that records the look you are building, in enough detail that the next agent does not reinvent it. Seven sections, about 80 lines. Use it by default.
+One file at the project root that records the look you are building, in enough detail that the next agent does not reinvent it. Seven sections, about 80 lines, for projects that do not need the strict format.
 
-The strict fifteen-section format in [design-md-format.md](design-md-format.md) is for work that has to survive an audit: a design system, a marketing site with many hands, or the atlas's own site. Do not impose it on a product page because a document exists.
+The strict fifteen-section format in [design-md-format.md](design-md-format.md) is the one this skill owns and validates. Use it when the project already has one or needs an auditable system: a design system, a marketing site with many hands, or the atlas's own site.
 
 ## Rules
 

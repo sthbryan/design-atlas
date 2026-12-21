@@ -67,7 +67,7 @@ Useful atlas hubs: `typography-and-styles` for faces and treatments, `design-md`
 
 ## Wrapping and truncation
 
-- `text-wrap: balance` on headings, `text-wrap: pretty` on short descriptions, neither on long-form text.
+- `text-wrap: balance` on headings and other short text, `text-wrap: pretty` on paragraphs and long-form text.
 - `overflow-wrap: anywhere` and `min-width: 0` wherever a URL, ID or long word could escape its box.
 - `white-space: nowrap` on badges and short labels where a break looks broken.
 - Truncate with `text-overflow: ellipsis` or `line-clamp` only when the full value stays reachable in a tooltip, a title attribute or an expanded view.
