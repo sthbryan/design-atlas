@@ -23,6 +23,7 @@ How sites document components, design systems and style — for human readers an
 - [18F UX Guide](../sites/18f-ux-guide.md) — 18F's practical UX guide: research planning, interviews, prototypes and design systems, with templates; public domain (CC0), archived in 2025.
 - [Adobe Spectrum](../sites/adobe-spectrum.md) — Adobe's Spectrum design system pairs visual foundations, components and patterns with separate open-source implementations.
 - [Ahmad Shadeed](../sites/ishadeed.md) — Hands-on CSS layout articles and an interactive lab for inspecting modern selectors, grids and container queries.
+- [AIGA Design Archives](../sites/aiga-design-archives.md) — AIGA archive of 20,000+ communication design selections since 1924, browsable by colour, year, format and keyword.
 - [Amp](../sites/amp.md) — Coding agent site with an opinionated manifesto, a chronological changelog and dark app vignettes built around cloud orbs.
 - [Angular Native](../sites/angular-native.md) — Alpha MIT framework for building native iOS and Android apps with Angular, Expo and React Native's rendering layer.
 - [Anime.js](../sites/animejs.md) — JavaScript animation engine (v4) with timelines, scroll, SVG, draggable, springs and WAAPI, a modular API and an easing editor.
@@ -34,6 +35,7 @@ How sites document components, design systems and style — for human readers an
 - [Babylon.js](../sites/babylonjs.md) — Apache-2.0 WebGL and WebGPU engine from Microsoft, with a playground, node editors, sandbox and inspector for building 3D in the browser.
 - [Base UI](../sites/base-ui.md) — Unstyled, accessible React primitives from the Radix, Floating UI and MUI teams, now shadcn's default.
 - [Brand Center Gallery](../sites/brand-center-gallery.md) — Gallery of real brand guidelines sites, portals and press kits with current screenshots and notes on what each does well.
+- [Butterick's Practical Typography](../sites/practical-typography.md) — Online book of opinionated practical typography rules, with a ten-minute summary, key rules and advice on text, layout and page composition.
 - [Carbon Design System](../sites/carbon-design-system.md) — IBM's Apache-2.0 system: about 50 components, 2,775 icons and 1,576 pictograms, llms.txt, and an IBMid-gated MCP.
 - [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
 - [Claude Code](../sites/claude-code.md) — Anthropic's coding agent page, using a warm cream canvas, oversized serif title and a sidebar UI mockup.
@@ -42,8 +44,10 @@ How sites document components, design systems and style — for human readers an
 - [Cloudscape Data Visualization](../sites/cloudscape-data-visualization.md) — Amazon's data-vis pattern page: charts for cloud consoles, an open-source system and a full llms.txt.
 - [Codex](../sites/codex.md) — OpenAI's coding agent product page, pairing a text-led tour with plan cards and Markdown docs for agents.
 - [ColorBox](../sites/colorbox.md) — Palette generator built on OKLCH and OKLAB, checking WCAG contrast as you edit and exporting CSS, Tailwind, Figma tokens or JSON.
+- [Cover Art Archive](../sites/cover-art-archive.md) — Internet Archive and MusicBrainz project with a large community-curated archive of release cover art and a documented API.
 - [D3](../sites/d3.md) — The library for bespoke data visualisation, with a gallery of notebook examples that doubles as a vocabulary of chart forms.
 - [Dembrandt](../sites/dembrandt.md) — Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
+- [Design Reviewed](../sites/design-reviewed.md) — Independent graphic design archive of 11,000+ artefacts, filterable by format, designer, date and movement, with occasional paid articles.
 - [Design System Checklist](../sites/design-system-checklist.md) — 230 items across language, foundations, 29 components and maintenance, with shareable progress links.
 - [Design System Gallery](../sites/design-system-gallery.md) — Reference that compares how public design systems build the same component, with navigation at 64 examples.
 - [Design Tokens Community Group](../sites/design-tokens-community-group.md) — W3C community group standardising design tokens and publishing the DTCG JSON format, now at its first stable version 2025.10.
@@ -72,6 +76,7 @@ How sites document components, design systems and style — for human readers an
 - [IBM Design Language color](../sites/ibm-design-language-color.md) — IBM's color reference shows palette families, accepted gradients, UI themes, accessibility rules and examples in use.
 - [Inclusive Components](../sites/inclusive-components.md) — Heydon Pickering's 11 in-depth posts on making common components accessible, each ending in a checklist.
 - [Interface Lineage](../sites/interface-lineage.md) — Library of 500+ interface dissections, patterns and principles with demos, a lineage graph, Markdown pages and a paid MCP.
+- [Interfaces Institute](../sites/interfaces-institute.md) — Cross-referenced dictionary of 787 UI, interaction and accessibility terms tied to pattern pages, an RSS feed and CC BY 4.0 text.
 - [Josh W. Comeau](../sites/josh-w-comeau.md) — Interactive CSS guides where you can resize layouts, change rules and inspect the resulting interface.
 - [Laws of UX](../sites/laws-of-ux.md) — 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
 - [Linear](../sites/linear.md) — Issue tracking API developers hub: a compact GraphQL doc structure, an explorable schema and MCP access for agents.
@@ -108,6 +113,7 @@ How sites document components, design systems and style — for human readers an
 - [SakaniUI](../sites/sakaniui.md) — Token-driven React design system with a Liquid Glass surface layer, 130+ components, 42 blocks and Figma parity.
 - [Salesforce Lightning Design System](../sites/salesforce-lightning.md) — Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.
 - [Scottish Government Design System](../sites/gov-scot-design-system.md) — Scotland's charts guidance: how to present numerical data accessibly, under the Open Government Licence.
+- [SEGD](../sites/segd.md) — Project gallery from the Society for Experiential Graphic Design, covering wayfinding, signage, exhibition graphics and placemaking.
 - [Sent](../sites/sent.md) — Developer-tool landing page for one SMS, WhatsApp and RCS API, with a cost estimator and a per-country rate sheet instead of plan cards.
 - [Shadcn Labs](../sites/shadcn-labs.md) — Index of the independent Shadcn Labs registries: termcn, pdfcn, emailcn, ogimagecn, shadercn and more.
 - [shadcn/ui](../sites/shadcn-ui.md) — Accessible React components copied into your repo and edited freely, with llms.txt, a CLI and an MCP registry.
@@ -145,9 +151,11 @@ How sites document components, design systems and style — for human readers an
 - [Vercel Agent Skills](../sites/vercel-agent-skills.md) — Vercel Labs skill collection, including a web design review that checks implemented UI against a broad interface guideline set.
 - [Visa Product Design System](../sites/visa-design-system.md) — Visa's chart guidance and examples for business dashboards, with llms.txt and accessibility notes.
 - [Visual Studio Code](../sites/visual-studio-code.md) — Microsoft's code editor site, leading with agent orchestration, dark editor mockups and a live open-source feed.
+- [vocab.design](../sites/vocab-design.md) — Visual dictionary of 1,124 design and UI terms with aliases, tags and a demo on every page, plus llms.txt and JSON endpoints.
 - [W3C WAI: Evaluating Web Accessibility](../sites/w3c-wai.md) — W3C WAI guide to evaluating web accessibility, with WCAG-EM methodology, report tools, ACT rules and a list of 100+ evaluation tools.
 - [Warp](../sites/warp.md) — Developer site built as a terminal, with bracketed nav keys, numbered figure captions and a YAML file annotated in the margin.
 - [WAVE](../sites/wave.md) — Page accessibility evaluator that overlays errors and alerts on the page, with contrast and structure panels.
+- [Web Typography](../sites/web-typography.md) — Practical guide that applies classic typographic principles to CSS and web pages, from choosing typefaces to responsive text and layout.
 - [Yaak](../sites/yaak.md) — API client page with a light and dark toggle in the hero preview, numbered capability lines and a versioned changelog used as proof.
 - [Zed](../sites/zed.md) — Rust code editor site with a blueprint grid, oversized serif headline and paired mockups for Zed and Delta.
 - [Zeplin](../sites/zeplin.md) — Design delivery workspace for specs, annotations, flows and design system cataloguing, with MCP, API and CLI access.

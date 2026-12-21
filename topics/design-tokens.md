@@ -21,6 +21,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [Adobe Leonardo](../sites/leonardo.md) — Adobe open source colour tool for contrast-based themes and scales, with WCAG and APCA checks, MCP, llms.txt and an agent skill.
 - [Bolderr](../sites/bolderr.md) — Mobile app library of 31 real flows with screens, design systems, tokens, design.md specs and paid editable Figma packs.
 - [brandmd](../sites/brandmd.md) — Local CLI that measures a live site and writes a DESIGN.md, CSS, Tailwind, JSON or HTML, checked with Google's linter.
+- [CSS Crème](../sites/css-creme.md) — Gallery that decodes real web interfaces into measured tokens, DESIGN.md files and installable design systems, with a free MCP server.
 - [Dembrandt](../sites/dembrandt.md) — Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
 - [Design Token Kit](../sites/design-token-kit.md) — Open-source toolkit that validates, converts and previews DTCG tokens, with a CLI, API and a Figma plugin.
 - [Design Tokens Community Group](../sites/design-tokens-community-group.md) — W3C community group standardising design tokens and publishing the DTCG JSON format, now at its first stable version 2025.10.
@@ -39,6 +40,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [Style Dictionary Configurator](../sites/style-dictionary-configurator.md) — Browser tool for trying Style Dictionary token transforms and seeing platform output without a local build.
 - [StyleMoth](../sites/stylemoth.md) — Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.
 - [Tokens Studio](../sites/tokens-studio.md) — Figma plugin and token platform for authoring, theming, syncing and exporting design tokens in the W3C DTCG format.
+- [ui taste (uitaste.dev)](../sites/uitaste-dev.md) — Library of 1,350 measured web pages, captured on desktop and mobile with fonts, colours, spacing and an agent skill for Claude Code.
 - [Winden Tokens](../sites/winden-tokens.md) — Free MIT Figma token manager with spreadsheet and graph views, plus palette and scale generation.
 - [Zeplin](../sites/zeplin.md) — Design delivery workspace for specs, annotations, flows and design system cataloguing, with MCP, API and CLI access.
 - [zeroheight](../sites/zeroheight.md) — Design system management platform: connect Figma, Storybook and code, publish docs, manage tokens and give agents context over MCP.
