@@ -3,7 +3,7 @@
     "--licence ship": ["ship", "shippable", "commercial", "commercially", "licence", "license", "licensed", "royalty free", "open source", "open-source"],
     "--pricing free,freemium": ["free", "gratis", "no budget"]
   },
-  "visual_styles": ["brutalism", "brutalist", "brutalismo", "brutalista", "neobrutalism", "editorial", "swiss", "minimal", "minimalist", "maximalism", "maximalist", "retro", "futuristic", "cyberpunk", "glassmorphism", "skeuomorphic", "skeuomorphism", "neumorphism", "bento", "y2k", "acid", "vaporwave", "synthwave", "risograph", "riso", "pixel", "dither", "packaging", "bauhaus", "frutiger aero", "webcore", "geocities", "punk", "deco", "steampunk", "solarpunk"],
+  "visual_styles": ["brutalism", "brutalist", "brutalismo", "brutalista", "neobrutalism", "editorial", "swiss", "minimal", "minimalist", "maximalism", "maximalist", "retro", "futuristic", "cyberpunk", "glassmorphism", "claymorphism", "clay", "caustic", "cottagecore", "wabi", "sabi", "kawaii", "skeuomorphic", "skeuomorphism", "neumorphism", "bento", "y2k", "acid", "vaporwave", "synthwave", "risograph", "riso", "pixel", "dither", "packaging", "bauhaus", "frutiger aero", "webcore", "geocities", "punk", "deco", "steampunk", "solarpunk"],
   "synonyms": {
     "brutalismo": ["brutalism", "brutalist", "neobrutalism"],
     "brutalista": ["brutalism", "brutalist", "neobrutalism"],
@@ -127,6 +127,14 @@
     "chrome lettering": ["metallic", "reflective", "holographic", "y2k"],
     "liquid chrome": ["metallic", "reflective", "liquid", "y2k"],
     "glassmorphism": ["glass", "frosted", "blur", "translucent", "backdrop"],
+    "claymorphism": ["clay", "soft", "3d", "blob", "rounded"],
+    "clay": ["claymorphism", "soft", "3d", "blob", "illustration"],
+    "caustic": ["shader", "light", "refraction", "water", "glow"],
+    "cottagecore": ["cozy", "whimsical", "floral", "garden", "pastoral", "rustic", "countryside"],
+    "wabi sabi": ["zen", "muted", "organic", "rustic", "japanese", "imperfect"],
+    "wabi": ["wabi sabi", "zen", "muted", "organic"],
+    "sabi": ["wabi sabi", "zen", "muted", "organic"],
+    "kawaii": ["cute", "pastel", "sanrio", "japan"],
     "liquid glass": ["glassmorphism", "glass", "frosted", "translucent", "blur"],
     "frosted glass": ["glassmorphism", "glass", "frosted", "translucent", "blur"],
     "glass": ["glassmorphism", "frosted", "translucent"],
@@ -148,7 +156,7 @@
   "real_words": {
     "print and craft": "overprint overprinting risograph letterpress linocut woodcut screenprint stencil engraving etching lithograph lithography zine flyer collage scrapbook gouache watercolour watercolor charcoal crayon calligraphy signage embroidery knitting weaving pottery ceramics kiln glaze bookbinding papercraft origami",
     "materials": "kraft cardboard newsprint linen leather wood timber marble concrete brick stone slate granite copper brass bronze velvet denim canvas felt cork rattan bamboo terracotta porcelain enamel",
-    "styles and moods": "moody gritty cozy cosy rustic vintage earthy austere cluttered chaotic kitsch kitschy bauhaus memphis noir western cowboy psychedelic surreal whimsical dreamy grungy grunge punk goth gothic baroque rococo victorian nouveau utilitarian industrial pastoral nostalgic quirky cheeky sleek glossy matte rugged lush sombre somber serene tranquil vibrant muted faded weathered distressed hazy smoky maximalism steampunk solarpunk synthwave skeuomorphism neumorphism art deco",
+    "styles and moods": "moody gritty cozy cosy rustic vintage earthy austere cluttered chaotic kitsch kitschy bauhaus memphis noir western cowboy psychedelic surreal whimsical dreamy grungy grunge punk goth gothic baroque rococo victorian nouveau utilitarian industrial pastoral nostalgic quirky cheeky sleek glossy matte rugged lush sombre somber serene tranquil vibrant muted faded weathered distressed hazy smoky maximalism steampunk solarpunk synthwave skeuomorphism neumorphism art deco claymorphism caustic cottagecore wabi sabi kawaii afrofuturism",
     "subjects": "rave desert forest mountain floral farm bakery bookshop bookstore florist winery brewery vineyard orchard greenhouse kindergarten clinic hospital pharmacy dentist veterinary atelier boutique museum theatre theater opera ballet circus carnival festival wedding funeral church temple harbour harbor lighthouse nautical maritime sailing yacht fishing surf surfing skate skateboard ski climbing hiking camping cycling bicycle motorcycle garage mechanic plumber carpenter butcher grocer deli cafe coffee wine beer cocktail manga anime superhero comic cartoon television cinema radio vinyl cassette",
     "effects": "glitter melt drip speckle shimmer sheen lustre luster glint"
   }

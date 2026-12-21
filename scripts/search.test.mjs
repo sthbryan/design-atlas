@@ -152,6 +152,32 @@ test('second batch of uncommon styles ranks style references and avoids wrong co
   }
 });
 
+test('third batch of uncommon styles ranks style references and avoids wrong corrections', () => {
+  const cases = [
+    { query: 'glassmorphism', expanded: ['glass'], top: ['a-fresh', 'saved', 'ui-style-guide'], styleRefs: 2 },
+    { query: 'claymorphism', expanded: ['clay', 'soft'], top: ['typeui'], styleRefs: 2 },
+    { query: 'brutalismo', expanded: ['neobrutalism'], top: ['curated-design', 'brutalist-garden'], styleRefs: 2 },
+    { query: 'y2k', expanded: ['retro'], top: ['cari', 'neocities', 'frutiger-aero-archive'], styleRefs: 2 },
+    { query: 'vaporwave', expanded: ['y2k'], top: ['neocities', 'cari', 'webdesign-museum'], styleRefs: 2 },
+    { query: 'cottagecore', expanded: ['cozy'], top: ['aesthetics-wiki', 'gildedbog'], styleRefs: 0 },
+    { query: 'caustic', expanded: ['refraction'], top: ['neon-museum', 'design-sorcery'], styleRefs: 2 },
+    { query: 'wabi-sabi', terms: ['wabi', 'sabi'], expanded: ['zen'], styleRefs: 0 },
+    { query: 'kawaii', expanded: ['pastel'], top: ['japan-web-design', 'web-design-clip'], styleRefs: 2 },
+  ];
+  for (const c of cases) {
+    const { code, out } = run('--search', c.query);
+    assert.equal(code, 0, c.query);
+    assert.deepEqual(out.search.corrected, [], c.query);
+    if (c.terms) assert.deepEqual(out.search.terms, c.terms, c.query);
+    for (const term of c.expanded ?? []) assert.ok(out.search.expanded.includes(term), `${c.query}: expected ${term} in expanded: ${out.search.expanded.join(', ')}`);
+    if (c.first) assert.equal(out.sites[0].slug, c.first, c.query);
+    const top5 = out.sites.slice(0, 5);
+    for (const slug of c.top ?? []) assert.ok(top5.some((s) => s.slug === slug), `${c.query}: ${slug} not in top 5: ${top5.map((s) => s.slug).join(', ')}`);
+    const styleRefs = top5.filter((s) => ['gallery', 'directory'].includes(s.type) && (s.topics ?? []).includes('typography-and-styles'));
+    assert.ok(styleRefs.length >= (c.styleRefs ?? 0), `${c.query}: expected at least ${c.styleRefs} style galleries or directories in top 5, got ${top5.map((s) => s.slug).join(', ')}`);
+  }
+});
+
 test('the default limit still applies', () => {
   const { out, stderr } = run('--search', 'components');
   assert.equal(out.shown, 12);
