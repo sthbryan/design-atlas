@@ -60,6 +60,7 @@
   --target-min: 24px;
   --icon-size: 16px;
   --measure: 68ch;
+  --page-width: 56rem;
   --ring-width: 2px;
   --ring-offset: 2px;
   --rule-width: 1px;
@@ -303,20 +304,9 @@ body {
   line-height: var(--leading-body);
 }
 
-.vp-doc p,
-.vp-doc li {
-  max-width: var(--measure);
-}
-
-.atlas-site .vp-doc p,
-.atlas-site .vp-doc li,
-.atlas-hub .vp-doc p,
-.atlas-hub .vp-doc li {
-  max-width: none;
-}
-
-:root .atlas-hub .VPDoc:not(.has-aside) .content-container {
-  max-width: 56rem;
+/* One column width for every page: text, rules, tables and figures share it. */
+:root .VPDoc:not(.has-aside) .content-container {
+  max-width: var(--page-width);
 }
 
 :root .atlas-site .VPDoc .aside-curtain {
