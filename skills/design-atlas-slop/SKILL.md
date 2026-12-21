@@ -27,7 +27,7 @@ node scripts/slop.mjs <url> --out <dir> > <dir>/scan.json
 
 Add `--local` for localhost or file previews.
 
-It captures desktop and phone, reads the rendered page (fonts by share of text, colours, gradients, radii, hero, card rows, icons, copy) and scores the signals in [signals.json](references/signals.json). Each hit carries evidence and a fix. `--md` prints a readable table. Treat this layer as cheap and coarse: it finds tells, it cannot see taste.
+It captures desktop and phone, reads the rendered page (fonts by share of text, colours, gradients, radii, hero, card rows, icons, copy, metadata, dead links, testimonials, scroll reveals, image sources) and scores the signals in [signals.json](references/signals.json). Each hit carries evidence and a fix. `--md` prints a readable table. Treat this layer as cheap and coarse: it finds tells, it cannot see taste.
 
 ## 3. Layer two: blind jury
 
