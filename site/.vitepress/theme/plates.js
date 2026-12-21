@@ -2,7 +2,7 @@
 // AtlasPlate.vue draws them through public/plate.js, which documents the art options. Images live
 // in public/plates: <name>.webp is the standard crop, <name>-wide.webp the one for bands.
 // The default style is "line", the engraver's own strokes in one ink. Woodcuts and flat colour
-// are dithered ("fine"); chalk and drypoint tones are cross-hatched ("hatch").
+// are dithered ("fine"); chalk is cross-hatched ("hatch").
 export const PAPERS = {
   blue: { paper: '#B7C9D6', ink: '#17283A' },
   green: { paper: '#1D3B30', ink: '#DBE8D6' },
@@ -38,7 +38,7 @@ export const PLATES = {
   'design-tokens': { paper: 'green', why: 'One pattern, used everywhere', title: 'Panel of Ornament', artist: 'Lucas van Leyden', date: '1528', href: 'https://clevelandart.org/art/1922.499' },
   'email': { paper: 'ox', why: 'Mercury, the messenger', title: 'Mercury', artist: 'Master of the E-Series Tarocchi', date: 'before 1467', href: 'https://clevelandart.org/art/1924.432.42', art: { focus: '0.35 0', 'focus-wide': '0.4 0' } },
   'accessibility': { paper: 'blue', why: 'Start with the hands', title: 'Study of Hands', artist: 'Alphonse Legros', date: 'c. 1857–1911', href: 'https://clevelandart.org/art/1947.466', art: { style: 'hatch' } },
-  'studio': { paper: 'black', why: 'Rembrandt, drawing himself at work', title: 'Self-Portrait Drawing at a Window', artist: 'Rembrandt van Rijn', date: '1648', href: 'https://clevelandart.org/art/1934.350', art: { style: 'hatch', pitch: '3', focus: '0.5 0.3', 'focus-wide': '0.5 0.4' } },
+  'studio': { paper: 'black', why: 'A print workshop, everyone busy', title: 'Sculptura in Aes, The Workshop of an Engraver', artist: 'Johannes Stradanus', date: 'c. 1591', href: 'https://clevelandart.org/art/2019.33', art: { focus: '0.3 0.4', 'focus-wide': '0.5 0.4' } },
   'research': { paper: 'blue', why: 'Everyone brought a book', title: 'An Assembly of Scholars', artist: 'Marco Dente', date: 'c. 1515/1527', href: 'https://clevelandart.org/art/1926.441' },
   'ui': { paper: 'ox', why: 'Everything fits the frame', title: 'No. 1: Title Page', artist: 'Gabriel Huquier', date: 'c. 1736', href: 'https://clevelandart.org/art/1953.671' },
   'slop': { paper: 'ochre', why: 'The ox-elephant, a very promising breed', title: 'The ox-elephant, a new and very promising breed', artist: 'Honoré Daumier', date: '1856', href: 'https://clevelandart.org/art/2009.505', art: { focus: '0.55 0.2', 'focus-wide': '0.9 0.2' } },
