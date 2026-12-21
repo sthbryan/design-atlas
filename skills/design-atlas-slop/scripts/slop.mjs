@@ -172,6 +172,17 @@ const DETECTORS = {
     const neon = (f.text_colours || []).map(rgb).filter(Boolean).map(hsl).filter((c) => c.s > 0.6 && c.l > 0.45 && ((c.h >= 170 && c.h <= 200) || (c.h >= 70 && c.h <= 100)));
     return neon.length ? 'near-black page with cyan or lime text accents' : null;
   },
+  'dark-acid-accent': (f, seen) => {
+    if (seen?.has('neon-on-dark')) return null;
+    const page = rgb(f.background_colours?.[0]?.colour);
+    if (!page || hsl(page).l > 0.12) return null;
+    const all = [...(f.background_colours || []).map((b) => b.colour), ...(f.text_colours || [])].map(rgb).filter(Boolean).map(hsl);
+    const chromatic = all.filter((c) => c.s > 0.45 && c.l > 0.3 && c.l < 0.75);
+    const acid = chromatic.filter((c) => c.s > 0.7 && ((c.h >= 70 && c.h <= 105) || (c.h >= 5 && c.h <= 40)));
+    if (!acid.length) return null;
+    const families = new Set(chromatic.map((c) => Math.round(c.h / 30) % 12));
+    return families.size <= 2 ? 'near-black page with a single acid green, orange or vermilion accent' : null;
+  },
   'warm-editorial-palette': (f) => {
     const cols = [...(f.background_colours || []).map((b) => b.colour), ...(f.text_colours || [])].map(rgb).filter(Boolean).map(hsl);
     const cream = cols.some((c) => c.h >= 25 && c.h <= 55 && c.s >= 0.15 && c.s <= 0.7 && c.l >= 0.8 && c.l <= 0.96);

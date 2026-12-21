@@ -201,3 +201,24 @@ test('calibrate reuses saved captures and reports hits and precision per signal'
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('dark-acid-accent fires on near black with one acid accent and not on a varied palette', async () => {
+  const { mkdtempSync, writeFileSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const dir = mkdtempSync(join(tmpdir(), 'slop-acid-'));
+  const shot = (facts) => ({ screenshots: [{ viewport: 'desktop', facts: { boxes: 0, headings: [], buttons: [], ...facts } }] });
+  const ids = (file) => JSON.parse(node('slop.mjs', ['--from', file]).stdout).signals.map((s) => s.id);
+  try {
+    const acid = join(dir, 'acid.json');
+    const varied = join(dir, 'varied.json');
+    const light = join(dir, 'light.json');
+    writeFileSync(acid, JSON.stringify(shot({ background_colours: [{ colour: '#0b0b0c', area: 9 }, { colour: '#ff5a1f', area: 1 }], text_colours: ['#f2f2f2', '#9a9a9a'] })));
+    writeFileSync(varied, JSON.stringify(shot({ background_colours: [{ colour: '#0b0b0c', area: 9 }], text_colours: ['#ff5a1f', '#2f7fd8', '#9b4fd1', '#f2f2f2'] })));
+    writeFileSync(light, JSON.stringify(shot({ background_colours: [{ colour: '#fafafa', area: 9 }], text_colours: ['#ff5a1f', '#1d1d1d'] })));
+    assert.ok(ids(acid).includes('dark-acid-accent'));
+    assert.ok(!ids(varied).includes('dark-acid-accent'));
+    assert.ok(!ids(light).includes('dark-acid-accent'));
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

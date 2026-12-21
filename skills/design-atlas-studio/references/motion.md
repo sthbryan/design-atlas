@@ -72,7 +72,7 @@ Built-in `ease-out` is weak and can feel mechanical. Use the stronger curve abov
 | Hover, focus colour, icon tint | 100 to 150ms |
 | Tooltips and small popovers | 125 to 200ms |
 | Dropdowns, selects, small reveals | 150 to 250ms |
-| Modals, drawers, sheets, toasts | 200 to 300ms; large full-screen transitions up to 450ms |
+| Modals, drawers, sheets, toasts | 200 to 300ms; large full-screen transitions up to 450ms; a phone sheet that covers most of the screen may take about 500ms to match the platform's own sheets |
 | Marketing or explanatory scenes | Longer is allowed; keep controls responsive |
 
 Rules:
@@ -124,7 +124,8 @@ Use springs where physics sells the interaction: drag, flick, sheets, reordering
 
 - Icon swaps on infrequent state changes (play to pause, copy to check) can cross-fade with scale from about 0.25 to 1, opacity 0 to 1 and blur 4px to 0, over about 300ms. Frequent icon states change instantly.
 - Shared-element transitions, where a card expands into a detail view, should preserve the element's identity with a matching layout container or `view-transition-name`. Keep the transition short (200 to 300ms) and make the target the same content, not a different page.
-- Tabs with an animated indicator: keep the transition on transform and colour, origin from the previously active tab, and update content without delay. Never block tab switching for the underline animation.
+- Tabs with an animated indicator: keep the transition on transform and colour, origin from the previously active tab, and update content without delay. Never block tab switching for the underline animation. For a filled active tab whose label changes colour, render a second, styled copy of the tab row on top and animate its `clip-path: inset(... round <radius>)` to the new tab, so the colour change and the pill move as one shape.
+- Reveals and comparisons with `clip-path`: an image or a new theme can wipe in from `inset(0 0 100% 0)` to `inset(0)`, and a before and after slider clips the top image instead of changing its width. Clipping animates without reflowing anything around it.
 - Reordering lists or layout animations use transforms, not animating `top`, `left`, `height` or `margin`. Framer Motion's `layout` prop or CSS `view-transition-name` can handle simple cases; keep the number of items moving small.
 - Lists that add or remove rows can fade and shift height, but keep focus and scroll stable. Do not collapse rows with an animated height if it jumps surrounding content; prefer a simple fade or instant removal for frequent operations.
 
@@ -157,9 +158,9 @@ Before deleting an animation, check what depends on it: an element whose resting
 
 ## Drawers, sheets and drag
 
-- Drag tracking is direct manipulation: the element follows the pointer 1:1 during the drag phase with no transition while the finger is down. Disable transitions on the dragging element or its transform will lag.
-- On release, hand off to a spring or animation carrying the release velocity. Compute projected position from velocity, not just distance. A flick should dismiss; do not require crossing a large distance.
-- Boundary drag uses resistance or rubber-banding, easing back softly to the limit. Native scrolling and horizontal chips should still work; set `touch-action` for the axis your gesture owns, scope it to the gesture surface, and use `overscroll-behavior: contain` inside sheets and modals.
+- Drag tracking is direct manipulation: the element follows the pointer 1:1 during the drag phase with no transition while the finger is down. Disable transitions on the dragging element or its transform will lag. Write the offset straight to the dragged element's `transform`; a CSS variable set on a parent restyles every child and starts to lag once the sheet holds a few dozen items.
+- On release, hand off to a spring or animation carrying the release velocity. Compute projected position from velocity, not just distance. A flick should dismiss; do not require crossing a large distance. Dismiss when either the distance passes the threshold or the release speed passes about 0.1 px/ms, and let a fast fling skip intermediate snap points.
+- Boundary drag uses resistance or rubber-banding, easing back softly to the limit. Native scrolling and horizontal chips should still work; set `touch-action` for the axis your gesture owns, scope it to the gesture surface, and use `overscroll-behavior: contain` inside sheets and modals. A sheet with scrolling content starts a dismiss drag only when its content is at the top, and ignores drags for about 100ms after scrolling reaches the top, so leftover momentum doesn't close it.
 - Spatial consistency: an element dismisses along the same axis it entered. A bottom sheet dragged down closes in the direction it came from; a side sheet closes sideways. A dismiss direction that contradicts the entrance has to be learned.
 - Momentum flings and bouncy springs belong to gesture releases. Drag-and-drop reorder needs keyboard and single-pointer alternatives, not only mouse dragging.
 - Hold-to-confirm (delete, record, emergency stop) uses linear progress during the hold, because it represents real time. Releasing early cancels quickly with ease-out. Completion fires once, with a clear state change and undo where possible.
@@ -178,7 +179,7 @@ Before deleting an animation, check what depends on it: an element whose resting
 
 - Animate `transform` and `opacity` first. `filter`, `clip-path` and `backdrop-filter` are acceptable when smooth, but test on lower-end phones; `width`, `height`, `top`, `left`, `margin`, `box-shadow` and background-position trigger layout or paint and should not run continuously.
 - Use `will-change` only while an animation is about to run and remove it after; leaving it on many elements wastes memory and can blur text on some browsers.
-- Avoid scroll listeners for animation; use CSS scroll-driven animations or `IntersectionObserver` with `requestAnimationFrame` where supported. Any scroll work must not block the main thread.
+- Avoid scroll listeners for animation; use CSS scroll-driven animations or `IntersectionObserver` with `requestAnimationFrame` where supported. Any scroll work must not block the main thread. A reveal fires once, when a meaningful part of the element is in view (a root margin of about -100px), not at its first pixel.
 - Pause offscreen animations and loops; keep JS animation loops to a minimum; cancel `requestAnimationFrame` and timers on unmount.
 - Test animation on a real mobile device or with CPU throttling. A 60fps desktop monitor and fast laptop hide jank that appears on mid-range phones.
 - If motion feels wrong and you cannot name why, slow it down 2 to 5 times in DevTools or record and scrub it frame by frame. Check origin, coordinated properties and whether the exit is slower than the enter.
