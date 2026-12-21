@@ -107,6 +107,21 @@ const FUZZY_WEIGHT = { 1: 0.7, 2: 0.5 };
 const STATUS_FACTOR = { active: 1, stale: 0.85, broken: 0.7 };
 const MIN_SHARE_OF_BEST = 0.25;
 const STYLE_QUERY_FILLER = new Set(['site', 'sites', 'websit', 'websites', 'web', 'design', 'graphic', 'aesthetic', 'style', 'art']);
+const TYPE_INTENTS = [
+  { types: ['icon-library'], words: ['icon', 'icons', 'icono', 'iconos', 'glyph', 'glyphs'] },
+  { types: ['font-library'], words: ['font', 'fonts', 'typeface', 'typefaces', 'fuente', 'fuentes', 'tipografia', 'tipografias'] },
+];
+
+function typeIntentFor(queryWords) {
+  const wanted = new Set();
+  for (const { types, words } of TYPE_INTENTS) {
+    for (const raw of queryWords) {
+      const word = stem(raw);
+      if (words.includes(raw) || words.includes(word)) for (const type of types) wanted.add(type);
+    }
+  }
+  return wanted;
+}
 
 function unpack(packed) {
   const tf = new Map();
@@ -257,7 +272,7 @@ export function planQuery(query, corpus, { synonyms, filters, visualStyles = new
     if (group.size) groups.push(group);
   }
   const expanded = [...new Set(groups.flatMap((g) => [...g.keys()]).filter((t) => !terms.has(t)))];
-  return { terms, expanded, groups, corrected, unmatched, hints: [...hints], dropped, visualStyle: hasVisualStyle };
+  return { terms, expanded, groups, corrected, unmatched, hints: [...hints], dropped, visualStyle: hasVisualStyle, typeIntents: typeIntentFor(queryWords) };
 }
 
 export function rank(sites, plan, corpus) {
@@ -293,7 +308,8 @@ export function rank(sites, plan, corpus) {
       const styleFactor = plan.visualStyle
         ? (isStyleGallery ? 1.6 : 1) * (site.topics?.includes('typography-and-styles') ? 1.6 : 1)
         : 1;
-      out.push({ site, score: score * (STATUS_FACTOR[site.status] ?? 1) * styleFactor, match });
+      const typeFactor = plan.typeIntents?.has(site.type) ? 1.6 : 1;
+      out.push({ site, score: score * (STATUS_FACTOR[site.status] ?? 1) * styleFactor * typeFactor, match });
     }
   }
   const best = Math.max(0, ...out.map((r) => r.score));

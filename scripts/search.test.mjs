@@ -178,6 +178,27 @@ test('third batch of uncommon styles ranks style references and avoids wrong cor
   }
 });
 
+test('resource-type searches promote their own libraries and Spanish words are not corrected', () => {
+  const cases = [
+    { query: 'font library free for branding', expanded: ['typefac'], top: ['font-squirrel', 'font-library'], type: 'font-library' },
+    { query: 'fuentes gratis', expanded: ['font'], top: ['collletttivo'], type: 'font-library' },
+    { query: 'iconos gratis', expanded: ['icon'], top: ['trazo', 'ikonik'], type: 'icon-library' },
+    { query: 'clay icons', top: ['mx-icons', '3dicons'], type: 'icon-library' },
+  ];
+  for (const c of cases) {
+    const { code, out } = run('--search', c.query);
+    assert.equal(code, 0, c.query);
+    assert.deepEqual(out.search.corrected, [], c.query);
+    for (const term of c.expanded ?? []) assert.ok(out.search.expanded.includes(term), `${c.query}: expected ${term} in expanded: ${out.search.expanded.join(', ')}`);
+    const top5 = out.sites.slice(0, 5);
+    for (const slug of c.top) assert.ok(top5.some((s) => s.slug === slug), `${c.query}: ${slug} not in top 5: ${top5.map((s) => s.slug).join(', ')}`);
+    assert.ok(top5.slice(0, 3).every((s) => s.type === c.type), `${c.query}: expected ${c.type} in top 3: ${top5.map((s) => `${s.slug}[${s.type}]`).join(', ')}`);
+  }
+  const mcp = run('--search', 'mcp server for figma');
+  assert.equal(mcp.code, 0);
+  assert.ok(mcp.out.search.suggest?.includes('--agent mcp'), JSON.stringify(mcp.out.search.suggest));
+});
+
 test('the default limit still applies', () => {
   const { out, stderr } = run('--search', 'components');
   assert.equal(out.shown, 12);
