@@ -1,6 +1,6 @@
 {
   "name": "design-atlas",
-  "version": "4.1.0",
+  "version": "4.2.0",
   "description": "Five design skills: find reviewed references, build UI from a DESIGN.md, design end to end, score how generic a page looks and edit copy without losing facts.",
   "author": {
     "name": "Bryan Villafuerte"

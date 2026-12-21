@@ -4,7 +4,7 @@ description: Writes and edits copy that sounds like a person who knows the produ
 license: GPL-3.0-only
 compatibility: Node.js 22 or newer for the scripts. The optional jury needs a host that can start fresh-context agents or sessions.
 metadata:
-  version: "4.1.0"
+  version: "4.2.0"
 ---
 
 # Design Atlas Voice
