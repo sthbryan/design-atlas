@@ -154,7 +154,7 @@ function parseArgs(argv) {
   if (opts.sample !== undefined && (!Number.isInteger(opts.sample) || opts.sample < 1)) die(2, `--sample must be a positive integer.`);
   if (opts.sample !== undefined && opts.seed === undefined) die(2, '--sample needs --seed, so the pick can be repeated; use the project name and today\'s date.');
   if (opts.seed !== undefined && opts.sample === undefined) opts.sample = 1;
-  if (opts.sample !== undefined && opts.search !== undefined) die(2, '--sample draws from filters, not from --search; drop one of them.');
+  if (opts.sample !== undefined && opts.search !== undefined) die(2, '--seed and --sample draw from filters, not from --search; drop one of them.');
   if (opts.filters.asset && !opts.filters.licence) die(2, '--asset narrows --licence; add a class or a group such as ship.');
   return opts;
 }

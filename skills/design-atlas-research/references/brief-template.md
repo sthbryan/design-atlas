@@ -47,7 +47,7 @@ Wildcard seed: <project and date passed to --seed, or "none: convention requeste
 - <pages, styles or sites not read, and what would settle them>
 
 ## Next step
-<one line: hand to design-atlas-ui, ask the user a question, or done>
+<one line: hand to the builder skill (`design-atlas-studio` or `design-atlas-ui`), ask the user a question, or done>
 ```
 
 Rules for the cells:
@@ -121,5 +121,4 @@ The same template, with the "References" table describing the sets and the "Copy
 ## Copying someone's code or assets
 - Iconoir: MIT, ship it and keep the notice.
 - icons0: each collection keeps its own licence; filter to MIT or Apache before fetching.
-- Carbon: Apache-2.0, ship it, but no IBM marks or name.
 ```

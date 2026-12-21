@@ -60,7 +60,7 @@ Useful atlas hubs: `typography-and-styles` for faces and treatments, `design-md`
 | Any text that wraps to three or more lines | at least 1.4 |
 
 - Use unitless line heights so they scale with the size.
-- Below 18px, use weight 400 or heavier. Weights under 300 are for display sizes of 28px and up.
+- Light weights (300 and under) only at 28px and up; 400 or heavier below.
 - Use three weights or fewer across the product, and build hierarchy from size and spacing before weight.
 - Never change weight on hover or selection. The width change reflows neighbouring text, so change colour or underline instead.
 - Light text on dark grounds looks heavier. Keep the weight, and tighten tracking slightly on display lines if needed.
@@ -97,7 +97,7 @@ Useful atlas hubs: `typography-and-styles` for faces and treatments, `design-md`
 |---|---|
 | A font size that is not a scale step | Snap it to the nearest step |
 | A heading visually larger than its parent heading | Re-map that section to descending steps |
-| `font-weight` below 400 on text under 18px | Weight 400 or more |
+| `font-weight` below 400 on text under 28px | Weight 400 or more |
 | A weight change on `:hover` or a selected state | Change colour or underline instead |
 | Changing numbers without `tabular-nums` | Add it |
 | `leading-none` or `line-height: 1` on text that wraps | At least 1.4 |

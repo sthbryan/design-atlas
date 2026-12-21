@@ -27,7 +27,7 @@ Find out who uses the screen, where they are, what they need to decide and what 
 
 List the least information the person needs at that moment. Order it: what they need to recognise first, compare second and act on third. Decide what can wait. Look for one detail from the product that can organise the whole screen, such as a promised pickup time, a fabric repeat or a reader's saved passage.
 
-When seeing other designs would help, use Design Atlas if it is installed. Search for the decision you haven't settled, look at a few real examples and reuse any brief that already exists. Judge the rendered page, not the catalogue text: `node scripts/shot.mjs <url> --both --full` captures desktop and phone with a local Chromium-based browser and no visible window, waits for scripts and fonts, and prints the PNG paths to open. Add `--wait-for <selector>` for pages that draw late. Write down the source, what you saw, what carries over and what would fail here. A catalogue entry alone doesn't prove how a site looks. Without Atlas, work from the user's examples, the project's own screens, public sources you can open or the task itself. Never require another skill or an install. Check the licence before reusing anyone's assets or code.
+When seeing other designs would help, use `design-atlas-research` if it is installed. Search for the decision you haven't settled, look at a few real examples and reuse any brief that already exists. Judge the rendered page, not the catalogue text: `node scripts/shot.mjs <url> --both --full` captures desktop and phone with a local Chromium-based browser and no visible window, waits for scripts and fonts, and prints the PNG paths to open. Add `--wait-for <selector>` for pages that draw late. Write down the source, what you saw, what carries over and what would fail here. A catalogue entry alone doesn't prove how a site looks. Without Atlas, work from the user's examples, the project's own screens, public sources you can open or the task itself. Never require another skill or an install. Check the licence before reusing anyone's assets or code.
 
 ## 2. Show versions before committing
 
@@ -57,15 +57,19 @@ Start from a brand rule, a material from the product or an image the user gave y
 These scripts run from this skill's folder, need only Node and work offline:
 
 ```sh
+node scripts/palette.mjs extract /absolute/path/photo.png
 node scripts/palette.mjs generate '#b7492e'
+node scripts/palette.mjs generate '#b7492e' '#2f6b4f'
 node scripts/palette.mjs check '#717783' '#fff'
 ```
+
+`extract` pulls candidate seeds from a PNG the product owns (a photo, packaging, a reference capture), so the palette starts from the subject instead of a fashionable default. `generate` takes one seed, or two for a two-colour palette.
 
 Read the checks they print. WCAG AA asks for 4.5:1 for normal text, 3:1 for large text and 3:1 for non-text cues people need, where those apply. Compare the exact ratios, not rounded ones. Check colours over images and layered surfaces in the browser. See [palette examples](references/palette.md) and [colour systems](references/color.md).
 
 ## 5. Build the chosen version
 
-For a new design system, write [DESIGN.md](references/design-md.md) and the semantic tokens before any component. When the project already has a record, update it in place, and only for changes the user adopted. Keep the project's format and run its validator if it has one. Mark values you inferred. Don't replace a strict Atlas record with a different template.
+For a new design system, write [DESIGN.md](references/design-md.md) and the semantic tokens before any component. When the project already has a record, update it in place, and only for changes the user adopted. Keep the project's format and run its validator if it has one. Mark values you inferred. Don't replace a strict Atlas record with a different template. When `design-atlas-ui` is in use, its resolved values replace the ranges in these references.
 
 Walk through the [task flow](references/ux.md) from the first screen to recovering from an error. Keep the user's place visible. Show which filters are on, keep what they typed when something fails, block double submissions and make success visible. Offer undo for changes that can be reversed, and ask for confirmation before serious ones that can't. Design first use, no results, loading, partial data, error and success as separate states when each needs a different next step.
 
@@ -77,7 +81,7 @@ Use [motion](references/motion.md) to show cause and effect. A panel opens from 
 
 Run `node scripts/check-ui.mjs <file-or-folder>` from this folder with absolute paths. It prints JSON and exits 1 when it finds something. Each rule maps to a row in the [common tells](references/tells.md); `--help` lists them. If a hit is intended, add `design-atlas-ignore <rule>: <reason>` in a comment on that line; accessibility and honesty rules can't be ignored. On a project with existing debt, save counts once with `--write-baseline` and check later runs with `--baseline` so the numbers only go down. `--design DESIGN.md` also flags colours and fonts the design system doesn't declare. Confirm each hit on the real screen before fixing it. Fix the order of importance and the flow before surface details. Remove feedback that repeats itself before adding another effect. Done when `check-ui.mjs` exits 0, or every remaining hit has an ignore comment or sits under the baseline.
 
-When design-atlas-slop is installed, score the rendered preview before you report: run its `slop.mjs --local` and its blind jury, fix what both layers agree on, then run it again with `--compare` and report the before and after. Treat a page with a delegated direction as unfinished while its score sits in the slop skill's "Shows a little" band or higher. When design-atlas-voice is installed, write and check the page copy with it.
+When `design-atlas-slop` is installed, score the rendered preview before you report: run its `slop.mjs --local` and its blind jury, fix what both layers agree on, then run it again with `--compare` and report the before and after. Treat a page with a delegated direction as unfinished while its score sits in the slop skill's "Shows a little" band or higher. When `design-atlas-voice` is installed, write and check the page copy with it.
 
 Render the widths and themes you changed. For a full screen that means 320px plus a phone, a tablet and a desktop. If the host has no browser tools, capture the preview once per theme and open every PNG:
 

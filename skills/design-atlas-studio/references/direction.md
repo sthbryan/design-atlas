@@ -50,7 +50,7 @@ When a default from this skill conflicts with a dial, the dial wins and you note
 - **Light or dark from the scene.** Write one sentence about where and when the product is used ("a dispatcher's counter under daylight, glanced at between customers"). Derive the theme from that sentence, never from the category.
 - **Working screens stay working screens.** For a dashboard or tool, the concept may set type, palette, density and one signature move. Do not dress the screen as the object that inspired it: no function-key bars, instrument bezels, ledger rules or terminal chrome unless the product is that thing.
 - **Empty character words do not count as direction.** Clean, modern, sleek, minimal and premium describe every stock template. Replace each with the decision it hides: which weight, which spacing, which material.
-- **Avoid repeating yourself.** Check the log of directions used in earlier work (see [taste](taste.md)). If the same palette, pairing or hero structure keeps appearing, pick again. A similar prompt should not yield the same plan.
+- **Avoid repeating yourself.** If the user keeps a log of directions used in earlier work (see [taste](taste.md)), check it. If the same palette, pairing or hero structure keeps appearing, pick again. A similar prompt should not yield the same plan.
 - **Show the plan concretely.** A pitch names four to six hex values with roles, the type roles with sizes, an ASCII wireframe of the first viewport and the one alignment rule that holds the page together.
 
 ## The direction record

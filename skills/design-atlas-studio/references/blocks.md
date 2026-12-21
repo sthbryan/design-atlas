@@ -1,6 +1,6 @@
 # Page blocks
 
-The [surface defaults](direction.md#surface-defaults-to-beat) list the plan a generic prompt produces for each block. This guide is the other half: what each block has to do, the sizes that usually work and how to check it. The numbers are starting points measured on real pages, not a template. Change them when the brief gives a reason, and say what the reason was.
+The [surface defaults](direction.md#surface-defaults-to-beat) list the plan a generic prompt produces for each block. This guide is the other half: what each block has to do, the sizes that usually work and how to check it. The numbers are starting points that usually work, not a template. Change them when the brief gives a reason, and say what the reason was.
 
 Every block answers one question for the reader. If you can't write that question down, the block is probably filler: cut it or merge it with a neighbour.
 
@@ -50,7 +50,7 @@ Question: what can I do with it, and how?
 Question: which plan do I pick, and what will I pay?
 
 - Lead with the difference between plans, not the full feature list. Three to five lines per plan that change the decision; the full comparison goes in a table below.
-- The price is the largest number in the card. Show the currency, the period and whether tax is included. Precision follows the currency: whole amounts often need no decimals, and any decimals use the currency's standard (two for USD and EUR). Never show unit prices with four decimals unless the product bills that way and says so.
+- The price is the largest number in the card. Show the currency, the period and whether tax is included. Precision follows [content](content.md#numbers-dates-and-units).
 - If there is a monthly and yearly toggle, show the yearly saving as an amount or a percentage that matches the two prices exactly. Check the arithmetic.
 - Highlight a recommended plan only when there is a real recommendation, and say who it is for. The highlight comes from content (who it suits), not just a badge and a border.
 - Cards sit in one row from about 1024px. Below that, stack them, with the recommended plan first or with plan tabs. Never let pricing cards scroll sideways without a visible hint.
@@ -62,7 +62,7 @@ Question: what is stopping me?
 
 - Answer real objections taken from support, sales or reviews: pricing, data, cancelling, migration. "What is X?" questions belong higher up the page.
 - Five to eight questions. More than that, link to docs or group them under headings.
-- Accordions use `<details>` and `<summary>` or a button with `aria-expanded`. The full question is the trigger. Expanding one answer doesn't close the others unless the list is long.
+- Accordions use `<details>` and `<summary>` or a button with `aria-expanded`. The full question is the trigger. Expanding one answer doesn't close the others.
 - Answers are short, start with yes or no when the question allows it, and link to the detail.
 
 ## Checkout

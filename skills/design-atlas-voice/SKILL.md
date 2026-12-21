@@ -60,7 +60,7 @@ node scripts/jury.mjs prepare rewrite.md --before draft.md --purpose "<who reads
 
 The packet holds the two versions as A and B in random order and `JUROR.md` (a copy of [the juror brief](references/juror.md)). The command prints a `key` path outside the packet; keep it for combine and never show it to a juror.
 
-Check `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors and which agents or sessions their host can start, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'`. Default to three. Start each juror in a fresh context with only: "Read JUROR.md in <packet> and follow it. Write your answer to <packet>/verdict-<n>.json." Spread jurors across different models when the host offers them. Never judge yourself after writing the copy. If the host cannot start a fresh context, skip the jury and say so.
+Check `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors and which agents or sessions their host can start, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'` (written to `$XDG_CONFIG_HOME/design-atlas/`, or `~/.config/design-atlas/`). Default to three. Start each juror in a fresh context with only: "Read JUROR.md in <packet> and follow it. Write your answer to <packet>/verdict-<n>.json." Spread jurors across different models when the host offers them. Never judge yourself after writing the copy. If the host cannot start a fresh context, skip the jury and say so.
 
 ```sh
 node scripts/voice.mjs rewrite.md --before draft.md > scan.json

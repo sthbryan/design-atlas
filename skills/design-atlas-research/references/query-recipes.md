@@ -19,7 +19,7 @@ Commands for filtering the atlas without `scripts/query.mjs`, and for reading pa
 |---|---|
 | `type` | `gallery`, `component-library`, `component-registry`, `design-system`, `js-library`, `icon-library`, `font-library`, `asset-library`, `sound-library`, `style-library`, `prompt-library`, `template-library`, `pattern-library`, `documentation`, `guidelines`, `directory`, `tool`, `design-workspace`, `browser-extension`, `ai-builder`, `agent-skill`, `agent-skill-collection` |
 | `verdict` | `very-useful`, `useful`, `niche` |
-| `agent` | a list from `mcp`, `llms-txt`, `cli`, `registry`, `api`, `prompts`, `skill`; empty (`none` in `llms.txt`) when an agent has nothing to call |
+| `agent` | a list from `mcp`, `llms-txt`, `cli`, `registry`, `api`, `prompts`, `skill`; empty (`none` in `llms-full.txt`) when an agent has nothing to call |
 | `pricing` | `free`, `freemium`, `paid`, `not-stated` |
 | `licence_class` | see `licence-guide.md` |
 | `status` | `active`, `stale`, `broken`; removed sites are left out of every index |
@@ -114,7 +114,7 @@ Hub files grow with every reviewed site. `All sources` is the long generated lis
 awk '/^## (Start here|Patterns worth reusing|Pitfalls)$/{f=1;print;next} /^## /{f=0} f' topics/inspiration.md
 ```
 
-Use the same command with `references/hub-map.md` swapped for a hub path, or list hubs and counts with `node scripts/query.mjs --topics`.
+Run it from the atlas root. From this skill folder, swap the hub path for `references/hub-map.md`, or list hubs and counts with `node scripts/query.mjs --topics`.
 
 ## Script flags
 
@@ -151,12 +151,8 @@ node scripts/query.mjs --search "free icons" --explain --limit 3
 How it ranks:
 
 - `references/search-index.json` holds each site's terms from its title, description, type and formats, topics, licence text, and the "What it is", "Most useful", "Using it with agents" and "Reusable ideas" sections. `bun run build` writes it. A local clone's own index wins over the bundled one; sites missing from the index are ranked on their metadata only, and stderr says how many.
-- Scoring is BM25F: the title weighs most, then the description, type and topics, then the body and licence text. Stopwords drop, and plurals and endings fold (`libraries` and `library`, `animated` and `animation`).
-- `references/synonyms.json` expands terms at a lower weight, such as `spinner` to `loader` and `pricing page` to `landing-pages`, `page-sections`, `tiers` and `plans`. Spanish words and phrases expand too (`fuentes` to font terms, `iconos` to icon terms, `modo oscuro` to `dark` and `theme`, `colores de marca` to `brand` and `palette`), and common Spanish words such as `de`, `para` and `con` are dropped as stopwords. Expansions that occur in more than a quarter of the sites are skipped. Each query term counts once, through its best-matching synonym. Its `filters` list maps words such as `ship`, `commercial`, `open source` and `free` to a filter instead of ranking them. The licence or pricing filter implied by the query is applied automatically, so `free icons` returns only `free` and `freemium` sites; `search.auto_filters` names what was applied. It is skipped when that filter is already set, when `--no-auto-filter` is given, or when it leaves no sites; then the header's `search.suggest` names the filter to add.
-- A word missing from the index is matched to the closest indexed term within one edit (two for words of six letters or more) at a penalty, and reported in `search.corrected` and on stderr, such as `shdcn→shadcn`. Real words listed under `real_words` in `references/synonyms.json` are never corrected into a different word, so `overprint` stays `overprint` and lands in `search.unmatched` when nothing matches it. The one exception is the word they are formed from, such as `moody→mood`.
-- Stale sites score 15% lower and broken ones 30% lower, but still appear. Rows scoring under a quarter of the best row are dropped.
+- Scoring weighs the title most, then the description, type and topics, then the body. Synonyms in `references/synonyms.json` widen the query, near-miss words are corrected (see `search.corrected`), stale and broken sites rank lower, and icon, font and MCP queries boost matching sites. `--explain` shows the exact factors.
 - A named visual style with fewer than two reviewed sites that mention that style in their page text is limited coverage. The script warns on stderr, lists the style sources to check in `search.style_sources` (the slugs in `style_sources` in `references/synonyms.json`, such as Aesthetics Wiki, Internet Aesthetics and Design -isms), and records `search.coverage` (`level: limited`, `styles`, `exact`). Synonyms can still return related sites, so read the warning before you trust the matches.
-- A query that names icons or fonts boosts the matching library type (`icon-library`, `font-library`) by 60%, so a style word such as `clay icons` or `free fonts` lands on its libraries first. A query that mentions MCP boosts sites with an `mcp` agent channel by 60% and adds `--agent mcp` to `search.suggest` when no agent filter is set.
 
 Each row adds `score` and `match`, a map from each matched term to the fields it hit. The header's `search` object lists `terms`, `expanded`, `corrected`, `unmatched` and, when present, `filter_words`, `auto_filters` and `suggest`. Terms appear stemmed, so `pricing` shows as `pric`. Scores compare rows within one query, not across queries.
 

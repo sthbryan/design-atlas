@@ -110,7 +110,7 @@ node scripts/shot.mjs http://127.0.0.1:5173/ --local --widths 320,390,768,1280 -
 node scripts/shot.mjs /abs/path/mockup-a.html --local --widths 390,1280 --wait-for "main"
 ```
 
-For a full responsive pass, sweep 360, 390, 430, 600, 768, 820, 1024, 1366, 1440 and 1920 in two runs (the script takes six widths at a time). Copy that sits over artwork breaks at the widths and heights between the obvious ones. For full-bleed heroes also capture a tablet and a short wide screen, and reload once with the cache disabled to see the first paint before media arrives:
+For a full responsive pass, sweep 320, 360, 390, 430, 600, 768, 820, 1024, 1366, 1440 and 1920 in two runs (the script takes six widths at a time). Copy that sits over artwork breaks at the widths and heights between the obvious ones. For full-bleed heroes also capture a tablet and a short wide screen, and reload once with the cache disabled to see the first paint before media arrives:
 
 ```sh
 node scripts/shot.mjs http://127.0.0.1:5173/ --local --widths 768,1024 --theme light --reduced-motion

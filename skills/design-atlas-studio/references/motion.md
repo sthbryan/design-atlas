@@ -93,10 +93,10 @@ Use springs where physics sells the interaction: drag, flick, sheets, reordering
 
 ## Entrances and exits
 
-- Never animate from `scale(0)`. Start from `scale(0.95 to 0.97)` with `opacity: 0`, or from `translateY(8 to 12px)` with opacity. Small travel shows direction; large travel looks theatrical.
+- Never animate from `scale(0)`. Start from `scale(0.95 to 0.97)` with `opacity: 0`, or from `translateY(8 to 12px)` with opacity. Small travel shows direction; large travel looks theatrical. Icon swaps are the exception (below).
 - Text swaps move about 4px; page or section transitions 8 to 12px; dropdowns and tooltips 8 to 24px; sheets and side panels may travel up to about 70% of their own size.
 - `transform-origin` points toward the trigger for popovers, menus, tooltips and badges. A modal centred on the screen scales and fades from centre. A corner badge scales from its corner.
-- Exits are shorter and smaller: usually `opacity` with a fixed offset such as `translateY(-8px)` or `scale(0.98)` and negative blur, rather than sliding the whole container out. Slide fully out only where the destination matters, such as a closed drawer.
+- Exits are shorter and smaller: usually `opacity` with a fixed offset such as `translateY(-8px)` or `scale(0.98)` and a small blur, rather than sliding the whole container out. Slide fully out only where the destination matters, such as a closed drawer.
 - Where a crossfade between two states shows ghosting, a small `filter: blur(2px)` during the transition can blend them into one perceived transformation. Keep blur modest (under 20px); heavy blur is expensive, especially in Safari.
 - Enter states can use modern CSS such as `@starting-style` and `transition-behavior: allow-discrete` for popovers and dialogs; use progressive enhancement so unsupported browsers simply show content.
 - Do not animate on initial page load for state that was already there (for example a ready tab panel or default filter). Animate changes, not the first render of the default state.
@@ -145,7 +145,7 @@ When several elements move together, plan it as one motion before writing code.
 - A leaving element leaves the layout at once so its siblings close the gap while it fades.
 - Sub-animations inside one component share one curve and duration family.
 - Forward navigation moves content toward the start edge; going back reverses it.
-- Scale duration with the size of the change, for example `clamp(150ms, distance / 500, 270ms)`.
+- Scale duration with the size of the change, from about 150ms for short moves up to about 270ms for long ones.
 - Attention loops start after about 2.5s, repeat at most every 6s and stop while the person interacts.
 - Deliberate actions (hold to confirm, destructive press) may animate slowly; the system's answer arrives fast.
 - Under reduced motion the whole group appears together.

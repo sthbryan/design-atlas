@@ -37,7 +37,7 @@ node scripts/jury.mjs prepare <dir>/scan.json --purpose "<purpose>" --out <packe
 
 The packet holds the screenshots and `JUROR.md` (a copy of [juror.md](references/juror.md) with the purpose filled in), nothing else: no code, no scan results, no catalogue. That keeps jurors from being anchored on layer one or on the brand.
 
-Check the saved preference with `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors to use and which agents, models or sessions their host can start, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'`. Default to three.
+Check the saved preference with `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors to use and which agents, models or sessions their host can start, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'` (written to `$XDG_CONFIG_HOME/design-atlas/`, or `~/.config/design-atlas/`). Default to three.
 
 Run each juror with the least context the host allows:
 

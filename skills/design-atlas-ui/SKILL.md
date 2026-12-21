@@ -83,7 +83,7 @@ Show the decision before production edits. For an open brief, sketch two differe
 
 Write or update DESIGN.md before you build. Edit the existing file and keep one DESIGN.md per project. Put measured values in tokens. Put anything uncertain in prose and mark it `inferred`.
 
-This skill owns and validates the strict fifteen-section Atlas format in [references/design-md-format.md](references/design-md-format.md). Use it when the project already has an Atlas DESIGN.md or needs an auditable system: a design system with several consumers, a site that many people edit, or the atlas's own site. Run `node scripts/validate-design-md.mjs <path>/DESIGN.md` from this skill folder, fix every error it prints and rerun until it exits 0. A project that does not need that format gets the seven-section short form in [references/design-md-lite.md](references/design-md-lite.md), checked by hand.
+This skill owns and validates the strict fifteen-section Atlas format in [references/design-md-format.md](references/design-md-format.md). Use it when the project already has an Atlas DESIGN.md or needs an auditable system: a design system with several consumers, a site that many people edit, or the atlas's own site. Run `node scripts/validate-design-md.mjs <path>/DESIGN.md` from this skill folder, fix every error it prints and rerun until it exits 0. A project that does not need that format gets the seven-section short form in [references/design-md-lite.md](references/design-md-lite.md), checked by hand. When `design-atlas-studio` is installed, use its nine-section record instead, so one project never gets two short formats.
 
 If the user left the direction to you and has not reviewed it, label the report `Direction not reviewed`.
 

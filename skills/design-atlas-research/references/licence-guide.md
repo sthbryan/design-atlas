@@ -60,7 +60,7 @@ In this order, stopping once the answer is clear:
 
 ## Wording in the brief
 
-Write the class, then the consequence, in one cell:
+Write the class, then the consequence:
 
 - `open-source-permissive: ship, keep the MIT notice`
 - `cc-attribution: ship with visible credit to the author`

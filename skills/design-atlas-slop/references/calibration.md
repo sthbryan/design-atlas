@@ -19,7 +19,7 @@ A/B pair: plain prompt 27 mechanical, jury 30 to 38, final 34. Studio build 0 me
 
 ## Result at catalogue 2026-12-21, second run
 
-Twenty-four fresh captures: twelve designed sites (Stripe, Linear, Vercel, Apple, Figma, Notion, Raycast, Arc, Are.na, GitHub, Basecamp, this site) and the same twelve builder pages.
+Twenty-four fresh captures: twelve designed sites (Stripe, Linear, Vercel, Apple, Figma, Notion, Raycast, Arc, Are.na, GitHub, Basecamp, the Design Atlas website) and the same twelve builder pages.
 
 | Set | Before the new signals | After |
 |---|---|---|

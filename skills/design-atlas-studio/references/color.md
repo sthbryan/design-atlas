@@ -81,7 +81,7 @@ WCAG 2.2 AA is the floor:
 
 ## Accent discipline
 
-- One accent per view by default, visible in at most two places on first sight (the primary action and one signature moment). Use it for the primary action, links, focus, active selection and one signature moment. Once the accent appears on every icon, badge, border and heading emphasis, it stops meaning anything.
+- One accent per view by default. With a restrained strategy, keep it to the primary action, links, focus, active selection and one signature moment. Once the accent appears on every icon, badge, border and heading emphasis, it stops meaning anything.
 - Large brand-colour surfaces can work for marketing or brand surfaces, but product screens usually keep the accent for controls and state, with quiet tinted neutrals around.
 - Accent on text requires 4.5:1 on its background, or 3:1 for large text. Accent on a soft tint needs checking too.
 - Hover and pressed states move one step in lightness or chroma, not to an unrelated colour. Keep pair contrast valid in each state.

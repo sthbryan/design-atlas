@@ -34,7 +34,7 @@ This table is the single list of tells. The other references point here.
 | Fonts picked by category reflex | Values chosen from the dials and subject world | judgement | with reason |
 | Colour literals or font families that DESIGN.md does not declare | A role token, or add the value to the system on purpose | `off-system-colour`, `off-system-font` | with reason |
 | Hex, rgb, hsl or oklch literals inside components | Role tokens | `colour-literal` | polish |
-| Serif italic accent words in headings; Space Grotesk with Instrument Serif by reflex | Emphasis by weight or colour; type chosen for this product | judgement | with reason |
+| Space Grotesk with Instrument Serif by reflex | Type chosen for this product | judgement | with reason |
 | Monospace as a technical costume outside code, data or measurement | The body face, or monospace with a real job | judgement | with reason |
 | Light weights (100 to 300) below 18px | Weight 400 or more at small sizes | `light-small-text` | with reason |
 | Grey body text on coloured surfaces | Secondary colour tinted toward its surface | render | never |

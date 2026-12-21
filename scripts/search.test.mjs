@@ -442,3 +442,9 @@ test('--seed draws a repeatable sample and --not-topic leaves topics out', () =>
   assert.equal(run('--topic', 'galleries', '--sample', '2').code, 2);
   assert.equal(run('--search', 'icons', '--seed', 'x').code, 2);
 });
+
+test('--seed with --search names both draw flags in its error', () => {
+  const res = spawnSync(process.execPath, [QUERY, '--atlas', ROOT, '--seed', 'x', '--search', 'icons'], { encoding: 'utf8' });
+  assert.equal(res.status, 2);
+  assert.match(res.stderr, /--seed and --sample draw from filters/);
+});

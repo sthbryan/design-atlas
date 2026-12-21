@@ -29,7 +29,7 @@ done
 printf '%s\n' "$reports"
 ```
 
-Check that the final URL and rendered content match the requested page. Discard failed runs and redirects to login. Compare medians per metric and profile under matching browser, throttling and cache settings. Keep the range if results vary. Use existing project budgets. Investigate the largest content element for slow LCP, the shifting element for CLS and long tasks during the actual interaction for sluggish input. [Total Blocking Time](https://web.dev/articles/inp) is a lab clue, never a measured INP.
+Check that the final URL and rendered content match the requested page. Discard failed runs and redirects to login. Compare medians per metric and profile under matching browser, throttling and cache settings. Keep the range if results vary. Use existing project budgets. Investigate the largest content element for slow LCP, the shifting element for CLS and long tasks during the actual interaction for sluggish input. Total Blocking Time is a lab clue, never a measured [INP](https://web.dev/articles/inp).
 
 ## Field evidence with PageSpeed Insights
 

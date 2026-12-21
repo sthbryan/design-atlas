@@ -977,7 +977,7 @@ function pageProbe(cssPath) {
   for (const el of document.querySelectorAll('[aria-labelledby], [aria-describedby], [aria-controls], [aria-owns], [aria-activedescendant], label[for]')) {
     for (const attr of ['aria-labelledby', 'aria-describedby', 'aria-controls', 'aria-owns', 'aria-activedescendant', 'for']) {
       const value = el.getAttribute(attr);
-      if (!value) continue;
+      if (!value || (attr === 'aria-controls' && el.getAttribute('aria-expanded') === 'false')) continue;
       for (const id of value.split(/\s+/).filter(Boolean)) {
         if (!document.getElementById(id) && ariaRefs.length < SAMPLES) ariaRefs.push({ selector: cssPath(el), attribute: attr, missing_id: id });
       }
