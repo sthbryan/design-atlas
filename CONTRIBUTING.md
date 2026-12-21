@@ -17,7 +17,7 @@ Open an issue with the [Suggest a site](.github/ISSUE_TEMPLATE/suggest-a-site.ym
 1. Pick a slug: the product name in kebab-case (`magic-ui`, `laws-of-ux`). If the name is generic, use the domain without its TLD. Never rename an existing page.
 2. Copy `TEMPLATE.md` to `sites/<slug>.md`.
 3. Fill in the frontmatter (fields below) and write the seven sections in order: What it is, When to open it, Most useful, Using it with agents, Watch out for, Reusable ideas, Related. Leave the Related section empty; the build writes it from `related`.
-4. Run `bun install` once, then `bun run build`. The build adds the breadcrumb line, writes the Related line, and updates every hub's "All sources" list, the hub source lists inside `skills/design-atlas-research/references/`, `llms.txt` and `sites.json`.
+4. Run `bun install` once, then `bun run build`. The build adds the breadcrumb line, writes the Related line, and updates every hub's "All sources" list, the hub source lists inside `skills/design-atlas-research/references/`, `llms.txt`, `llms-full.txt` and `sites.json`.
 5. Run `bun run check` and fix anything it reports. `bun run site:build` also checks that every link on the website resolves.
 6. Commit with a conventional message, for example `docs(sites): add <name>`, and open a pull request.
 
@@ -28,7 +28,7 @@ To feature the site in a hub's "Start here" list, edit that hub by hand. Keep th
 | Field | Required | Allowed values |
 |---|---|---|
 | `title` | yes | The site's name, identical to the page's H1. If another entry has the same name, add the domain in parentheses to distinguish them in lists. |
-| `description` | yes | One line, at most 160 characters, in your own words. Used in hubs, the README, `llms.txt` and `sites.json`. |
+| `description` | yes | One line, at most 160 characters, in your own words. Used in hubs, the README, `llms-full.txt` and `sites.json`. |
 | `url` | yes | The canonical `https://` address. |
 | `type` | yes | One of: `gallery`, `website`, `component-library`, `component-registry`, `design-system`, `js-library`, `icon-library`, `font-library`, `asset-library`, `sound-library`, `style-library`, `prompt-library`, `template-library`, `pattern-library`, `documentation`, `guidelines`, `directory`, `tool`, `design-workspace`, `browser-extension`, `ai-builder`, `agent-skill`, `agent-skill-collection`. Use `gallery` for a collection of others' work and `website` for one live site reviewed as a visual example. |
 | `formats` | no | Free text with more detail on what the site offers, for example `component library · shadcn registry · MCP server`. |
@@ -67,7 +67,7 @@ Re-check the live site, its `llms.txt`, any MCP, CLI or API docs, its pricing pa
 
 ## Remove a site
 
-Don't delete the file. Set `status` to `removed` and give the reason in `note`. The build then leaves the page out of the README, the hubs, `llms.txt` and `sites.json`, and other pages can no longer list it in `related` without the check failing, so update those pages too.
+Don't delete the file. Set `status` to `removed` and give the reason in `note`. The build then leaves the page out of the README, the hubs, `llms-full.txt` and `sites.json`, and other pages can no longer list it in `related` without the check failing, so update those pages too.
 
 ## Freshness policy
 

@@ -59,7 +59,7 @@ onBeforeUnmount(() => {
         <a href="/">Design Atlas</a>
         <a href="/readme">Guide</a>
         <a href="/contributing">Contribute</a>
-        <a href="https://github.com/sthbryan/design-atlas/blob/main/llms.txt">llms.txt</a>
+        <a href="/llms.txt" target="_self">llms.txt</a>
         <a href="https://github.com/sthbryan/design-atlas/blob/main/sites.json">sites.json</a>
       </footer>
     </template>

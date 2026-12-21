@@ -13,7 +13,7 @@ Reviewed design references for websites and UI, and the agent skills that use th
 Design Atlas is a wiki of galleries, component libraries, design systems, icon sets, fonts and creative tools. Each site page records a verdict, licence class, agent channels and review date. Topic hubs shortlist the best entries, `styles/` holds exported `DESIGN.md` files, and `llms.txt` and `sites.json` let an agent filter everything before reading a page.
 
 ```sh
-grep 'topics: [^;]*motion' llms.txt
+grep 'topics: [^;]*motion' llms-full.txt
 node skills/design-atlas-research/scripts/query.mjs --search "editorial portfolio with oversized serif" --type gallery,website
 ```
 

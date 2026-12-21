@@ -24,7 +24,7 @@ Defaults:
 
 Keep the bundled data files out of context. `references/catalog.json`, `references/search-index.json` and `references/styles-index.json` are lookup tables of hundreds of kilobytes; never open them whole. Query them with `scripts/query.mjs` or the filtered `jq` commands in `references/query-recipes.md`, so only matching rows reach the conversation.
 
-- **Index**: `sites.json`, `llms.txt` or the bundled `references/catalog.json`, one record per reviewed site.
+- **Index**: `sites.json`, `llms-full.txt` or the bundled `references/catalog.json`, one record per reviewed site.
 - **Hub**: `topics/<slug>.md`, a curated entry point with "Start here", "Patterns worth reusing" and "Pitfalls".
 - **Site page**: `sites/<slug>.md`, one reviewed reference with frontmatter and seven fixed sections.
 - **Style file**: an exported DESIGN.md from a real brand: mood line, colour tokens with roles, type scale with weights and a free substitute, spacing, radius, components, surfaces, elevation and a do's and don'ts list. This skill's `references/styles-index.json` indexes many more brands. A clone has a curated set in `styles/` with `styles/index.json`. Use the index to find brands, and open the files only for your shortlist.
@@ -99,7 +99,7 @@ node "$SKILL_DIR/scripts/query.mjs" --slug iconoir,icons0 --full
 
 `--search` ranks results offline against `references/search-index.json`. It folds plurals, expands design synonyms and corrects typos. For a whole visual direction, start with `--type gallery,website` so tools and component kits do not push real websites out of the results. Widen the type only for a specific need.
 
-Without Node, filter `llms.txt` or the catalog with grep or jq. `references/query-recipes.md` has the commands.
+Without Node, filter `llms-full.txt` or the catalog with grep or jq. `references/query-recipes.md` has the commands.
 
 **Styles.** When the shortlist has brands whose look you want to study, start with the bundled index. It always ships with this skill:
 

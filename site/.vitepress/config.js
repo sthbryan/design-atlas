@@ -71,6 +71,8 @@ export default defineConfig({
     })],
   ],
   async buildEnd({ outDir }) {
+    // Agents look for these at the site root.
+    for (const name of ['llms.txt', 'llms-full.txt', 'sites.json']) writeFileSync(join(outDir, name), readFileSync(join(HERE, '../..', name)));
     const file = join(outDir, 'plate.js');
     if (!existsSync(file)) return;
     const { code } = await transformWithEsbuild(readFileSync(file, 'utf8'), file, { minify: true, format: 'esm' });

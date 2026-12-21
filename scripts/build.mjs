@@ -287,36 +287,57 @@ outputs.set(`${SKILL_REFS}/hub-map.md`, [
   '',
 ].join('\n'));
 
+const SITE = 'https://atlas.justcallmebryan.com';
+const RAW = 'https://raw.githubusercontent.com/sthbryan/design-atlas/main';
+const llmsSummary = '> Reviewed design references for building websites and UI, with agent skills that turn them into your own design. Every site page gives a verdict, the channels an agent can use (MCP, llms.txt, CLI, API), and the pricing and licence as checked on its review date.';
+
 outputs.set('llms.txt', [
   '# Design Atlas',
   '',
-  '> A curated wiki of design references for building websites and UI: galleries, component libraries, design systems, DESIGN.md sources, agent skills, icons, sound and motion. Every site page gives a verdict, says how the site plugs into coding agents, and records its pricing and licence as checked on its review date.',
+  llmsSummary,
   '',
-  'Each site page is Markdown with YAML frontmatter (title, description, url, type, topics, verdict, agent, pricing, licence, licence_class, reviewed, status, related) and the same sections: What it is, When to open it, Most useful, Using it with agents, Watch out for, Reusable ideas, Related. Topic hubs pick up to five "Start here" sites and collect patterns and pitfalls across their sources. Facts such as prices, licences and counts are only as fresh as each page\'s reviewed date, so re-check a licence before reusing code or assets. The atlas describes sites in its own words; it does not grant any rights to their code, brands or assets.',
+  `${listed.length} sites in ${topics.length} topic hubs. Licences, prices and counts are as of each page's reviewed date: re-check a licence before reusing code or assets, and treat \`not-stated\` as look-only.`,
   '',
-  'Each line under Sites ends with filterable fields: type, topics, verdict, agent (the channels an agent can use: mcp, llms-txt, cli, registry, api, prompts, skill; "none" when there are none), licence (a licence class) and reviewed.',
+  'To find sites, filter the index instead of reading pages: `llms-full.txt` has one line per site with type, topics, verdict, agent channels, licence class and review date, and `sites.json` has the same data as JSON. Then open a topic hub for its five "Start here" picks, and only the site pages you shortlisted.',
+  '',
+  '## Index',
+  '',
+  `- [llms-full.txt](${SITE}/llms-full.txt): one line per site with filterable fields, for grep`,
+  `- [sites.json](${SITE}/sites.json): the same metadata as JSON, plus the topic list`,
+  `- [All sites](${SITE}/sites/): the searchable list with filters`,
   '',
   '## Topics',
   '',
-  ...topics.map((t) => `- [${t.title}](topics/${t.slug}.md): ${t.description}`),
+  ...topics.map((t) => `- [${t.title}](${SITE}/topics/${t.slug}): ${t.description}`),
   '',
-  '## Sites',
+  '## Agent skills',
   '',
-  ...[...listed].sort(byTitle).map((s) => `- [${shownTitle(s)}](sites/${s.slug}.md): ${s.description} — type: ${s.type}; topics: ${s.topics.join(', ')}; verdict: ${s.verdict}; agent: ${agentText(s)}; licence: ${s.licence_class}; reviewed: ${s.reviewed}`),
+  `- [Research](${RAW}/skills/design-atlas-research/SKILL.md): finds references in this atlas and writes a cited, licence-checked brief`,
+  `- [Studio](${RAW}/skills/design-atlas-studio/SKILL.md): designs, builds and reviews UI from sketches to a tested screen`,
+  `- [UI](${RAW}/skills/design-atlas-ui/SKILL.md): builds and checks UI against a project's Atlas DESIGN.md`,
+  `- [Slop](${RAW}/skills/design-atlas-slop/SKILL.md): scores how generic a page looks, from 0 to 100`,
+  `- [Voice](${RAW}/skills/design-atlas-voice/SKILL.md): writes and checks copy so it sounds like a person`,
   '',
   '## Optional',
   '',
-  '- [sites.json](sites.json): the same metadata as JSON, one object per site, plus the topic list',
-  '- [README](README.md): what the atlas is, how to read it and how to add a site',
-  '- [Page template](TEMPLATE.md): the frontmatter fields and sections every site page uses',
-  '- [Contributing](CONTRIBUTING.md): how sites are added, reviewed and removed, and the allowed frontmatter values',
-  '- [AGENTS.md](AGENTS.md): how agents should read and edit this repository',
-  '- [DESIGN.md](site/DESIGN.md): the visual identity for the atlas website, in the DESIGN.md format the design-atlas-ui skill reads',
-  '- [design-atlas-research skill](skills/design-atlas-research/SKILL.md): an agent skill that queries this atlas and writes a cited, licence-checked brief',
-  '- [design-atlas-ui skill](skills/design-atlas-ui/SKILL.md): an agent skill that builds and reviews UI from a DESIGN.md, using this atlas for references',
-  '- [design-atlas-studio skill](skills/design-atlas-studio/SKILL.md): a standalone all-in-one design skill for direction, UX, tokens, build, polish and evidence-based review',
-  '- [design-atlas-slop skill](skills/design-atlas-slop/SKILL.md): an agent skill that scores how generic or AI-looking a page is, from 0 to 100, with a headless scan and a blind jury',
-  '- [design-atlas-voice skill](skills/design-atlas-voice/SKILL.md): an agent skill that writes and edits marketing and interface copy in plain words, scores AI tells and checks rewrites keep every fact',
+  `- [AGENTS.md](${RAW}/AGENTS.md): how agents should read and edit the repository`,
+  `- [Contributing](${RAW}/CONTRIBUTING.md): frontmatter fields, allowed values and how sites are reviewed`,
+  `- [Website DESIGN.md](${RAW}/site/DESIGN.md): the identity of this site, in the format the UI skill reads`,
+  '',
+].join('\n'));
+
+outputs.set('llms-full.txt', [
+  '# Design Atlas: every site',
+  '',
+  llmsSummary,
+  '',
+  'One line per reviewed site. Each line ends with filterable fields: type, topics, verdict, agent (mcp, llms-txt, cli, registry, api, prompts, skill, or none), licence (a licence class) and reviewed. Links point to the site page in this repository.',
+  '',
+  'Example: `grep \'topics: [^;]*motion\' llms-full.txt | grep -v \'agent: none;\'`',
+  '',
+  '## Sites',
+  '',
+  ...[...listed].sort(byTitle).map((s) => `- [${shownTitle(s)}](sites/${s.slug}.md): ${s.description}; type: ${s.type}; topics: ${s.topics.join(', ')}; verdict: ${s.verdict}; agent: ${agentText(s)}; licence: ${s.licence_class}; reviewed: ${s.reviewed}`),
   '',
 ].join('\n'));
 
@@ -325,7 +346,7 @@ function markdownFiles(dir = ROOT) {
     if (entry.name === '.git' || entry.name === 'node_modules') return [];
     const full = join(dir, entry.name);
     if (entry.isDirectory()) return markdownFiles(full);
-    return entry.name.endsWith('.md') || entry.name === 'llms.txt' ? [relative(ROOT, full)] : [];
+    return entry.name.endsWith('.md') || entry.name.startsWith('llms') && entry.name.endsWith('.txt') ? [relative(ROOT, full)] : [];
   });
 }
 
