@@ -125,15 +125,15 @@ Run it from the atlas root. From this skill folder, swap the hub path for `refer
 `--not-topic` leaves out sites tagged with a hub. `--seed TEXT` replaces the ranking with a repeatable pseudo-random draw from the matches, and `--sample N` sets how many to draw (default 1). The wildcard slot of a visual brief uses it:
 
 ```sh
-node scripts/query.mjs --topic galleries,inspiration --not-topic landing-pages --min-verdict useful --seed "acme-cars 2026-12-21"
+node scripts/query.mjs --topic inspiration --type website --not-topic landing-pages,page-sections --status active --min-verdict useful --seed "acme-cars 2026-12-21"
 ```
 
-The same seed returns the same site, so the brief can be reproduced. `--seed` cannot be combined with `--search`.
+Keep `--type website`: without it most draws are galleries and tools, which are catalogues, not designs. The same seed returns the same site, so the brief can be reproduced. `--seed` cannot be combined with `--search`.
 
 | Exit code | Meaning |
 |---|---|
 | 0 | At least one match |
-| 1 | No match; widen one filter |
+| 1 | No match; widen one filter. With `--link moved,dead` it means no pick is recorded as moved or dead |
 | 2 | Bad argument; the message names the fix |
 | 3 | No index reachable (clone the atlas, pass `--atlas DIR`), or a filter needs data the location does not hold; the error is JSON on stdout |
 

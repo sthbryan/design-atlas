@@ -8,7 +8,7 @@ Write a sentence with a person, moment, decision and consequence. Name the riski
 
 Example brief: “Modernise the repair desk.” A mechanic returning from lunch needs to find the next useful job before the afternoon pickups. If assignments are fixed, availability outweighs the whole queue. If staff allocate work together, comparison across jobs matters more. Ask which situation is real.
 
-Gather different kinds of inspiration. A paper job ticket can suggest which details stay together. A station departure board can suggest alignment for deadlines. A colleague's current workflow can reveal the need to retain a filter after opening a job. Label analogies as hypotheses. Cite a URL only for a source actually visited. Keep a short note on the useful move and the aspect to reject, such as the departure board's distance-oriented text size.
+Gather different kinds of inspiration. A climbing wall can suggest colour as the way to show difficulty. A station departure board can suggest alignment for deadlines. A colleague's current workflow can reveal the need to retain a filter after opening a job. Label analogies as hypotheses. Cite a URL only for a source actually visited. Keep a short note on the useful move and the aspect to reject, such as the departure board's distance-oriented text size.
 
 When inspiration is vague, inventory the things people handle, the terms they use and the constraints that shape their work. Turn one relationship into a layout. A harbour crew needs berth length and the next safe tide window together. A schedule aligned to the tide is more useful than a generic dashboard in maritime colours. If replacing the dashboard with an editorial poster or terminal still leaves that question unanswered, the alternative is another template.
 
@@ -58,7 +58,7 @@ When the question is about feel (density, motion, an interaction model), static 
 - Every variant works, with the same realistic content, at full size in its real surroundings. No thumbnail grid.
 - Switching is instant: number keys and arrows, with the current variant in the URL so a link reproduces it. Add a replay key when a variant moves.
 - The switcher is small, neutral and fixed; move it to the top if a variant uses the bottom edge.
-- Capture each variant headlessly for the comparison: `node scripts/shot.mjs <preview-url>?v=2 --local --widths 390,1280`.
+- Capture each variant headlessly for the comparison: `node scripts/shot.mjs '<preview-url>?v=2' --local --widths 390,1280`.
 - Make as many variants as the user asked for. If two converge, replace one instead of keeping a near-duplicate. After a choice, offer one short round of refinements around the winner.
 - Delete the prototype once the winner moves into production, and check nothing imports from it.
 

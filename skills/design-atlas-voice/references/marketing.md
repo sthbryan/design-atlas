@@ -13,7 +13,7 @@ Landing pages, ads, launch emails, pricing and release notes. Write it the way y
 - The headline says what the product does or what changes for the reader, in plain words. Test it: could a competitor use the same line? Then it says nothing yet.
 - One idea per sentence. One job per section. Cut the sentence that repeats the heading.
 - One concrete number or outcome beats three adjectives. "Send invoices in 30 seconds" beats "Fast, powerful, effortless invoicing".
-- Features are things a person does: "Saved filters. Shared views. CSV export." Not "AI-driven insights that empower your workflow".
+- Features are things a person does: "Save a filter, share the view, export it to CSV." Not "AI-driven insights that empower your workflow".
 - Proof sits next to the claim it supports: the number, the customer quote with a real name, the logo. Never invent any of them.
 - Pricing says the price, what it includes, how billing works and how to leave. Discounts and deadlines only if real, with the date.
 - The call to action names what happens next: "Start a 14-day trial", "Book a 20-minute demo". Not "Get started" when a specific verb is available.
@@ -28,7 +28,7 @@ Nielsen Norman Group tested the same tourism site written five ways: concise tex
 | Generic | Respectful |
 |---|---|
 | Revolutionize how your team collaborates with our cutting-edge platform! | Plan, track and ship work in one place. |
-| Seamlessly empower your workflow with powerful AI-driven insights. | Saved filters. Shared views. CSV export. |
+| Seamlessly empower your workflow with powerful AI-driven insights. | Save filters, share views and export to CSV. |
 | Unlock unlimited possibilities! Limited-time offer, act now! | $12 per user a month. Annual billing saves 20%. Cancel any time. |
 | We're excited to announce our amazing new feature! | Scheduled exports: pick a time and a format, and the file arrives in your inbox. |
 | Join thousands of happy customers who love our solution. | [fact: number of customers] teams use it, including [fact: two named customers who agreed]. |

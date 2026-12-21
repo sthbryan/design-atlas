@@ -128,15 +128,17 @@ For a visual direction, the same query always returns the same sites, and the sa
 
 | Slot | How to find it | What it gives |
 |---|---|---|
-| 2 on topic | `--search` or `--topic` for the brief's own sector and surface | What the audience already expects; the conventions worth keeping |
+| 2 on topic | `--search` for the sector, then `--topic <brief hubs> --type website --status active --seed "<project> <date>" --sample 2` when the search has several good matches | What the audience already expects; the conventions worth keeping |
 | 1 or 2 adjacent | A sector that shares the user's job but not the product: a bike shop for a car dealer, a bank statement for a billing tool | Moves the sector hasn't worn out yet |
-| 1 wildcard | `query.mjs --topic galleries,inspiration --not-topic <brief hubs, minus these two> --status active --min-verdict useful --seed "<project> <date>"` | One idea from outside the field, such as a rhythm, a material, a way to frame an image |
+| 1 wildcard | `query.mjs --topic inspiration --type website --not-topic <brief hubs, minus inspiration> --status active --min-verdict useful --seed "<project> <date>"` | One idea from outside the field, such as a rhythm, a material, a way to frame an image |
 
 Use the project name and today's date as the seed, write the seed in the brief, and keep what it draws. Don't keep redrawing until you like the result: a wildcard is useful because you didn't pick it. If the draw can't open or is broken, draw again with the seed plus `-2` and say so. Shrink the mix when the brief is regulated or the user asked for convention, and say why.
 
-From each source, take a move ("long captions set under every photo, like a museum label"), never the look itself. Keep one source as the lead and let the others change details: an average of five references reads like none of them.
+**When the atlas lacks the sector.** It holds few sites for hotels, clinics, restaurants and most local businesses. Treat a term under `search.unmatched`, or rows that belong to another field (a neon museum for "hotel"), as "sector missing": don't fill the slot with generic landing-page galleries, because every brief would get the same ones. Find two or three live sites in the sector instead, through a gallery's industry filter opened in a browser, your host's own search tool or names the user gives you. Capture them like any other source and label them `outside the atlas`. If none of those is possible, leave the slot empty, say so, and give the user two or three image searches to open, such as `<sector> website design` and `<sector> signage`. Search engines and most galleries don't allow automated queries, so don't fetch or scrape result pages. Screenshots the user pastes or saves count as sources: cite them as "provided by the user".
 
-When the atlas is thin for the sector, give the user two or three image-search queries to open in the search engine they use, for example `<sector> website design`, `<sector> landing page` and one off-topic query such as `<sector> packaging` or `<sector> signage`. Search engines and most galleries don't allow automated queries, so don't fetch or scrape result pages. If the user pastes screenshots or saves images to a folder, read those and cite them as "provided by the user".
+**Pick the lead on purpose.** The lead sets the structure, so an on-topic lead makes the page look like its sector. Prefer an adjacent source as lead unless the brief needs convention, and give the reason in one line.
+
+From each source, take a move ("long captions set under every photo, like a museum label"), never the look itself. Keep one source as the lead and let the others change details: an average of five references reads like none of them.
 
 Read "When to open it", "Using it with agents", "Watch out for" and "Reusable ideas" (`grep -n '^## ' sites/<slug>.md` lists the sections). If the user has no direction yet, offer two or three distinct options. Give each one a reference, the reason it fits and a tradeoff, and recommend one. If the user already chose a direction, use it.
 
@@ -148,7 +150,7 @@ Before you finalise the shortlist, run it through the index again and check the 
 node "$SKILL_DIR/scripts/query.mjs" --slug slug-a,slug-b,slug-c --full
 ```
 
-Read `status`, `freshness` and `verdict_after_use` on every row. With a local clone, also run `--link moved,dead` over the shortlist. `references/query-recipes.md` lists the flags. The bundled snapshot has no `url-health.json`, so `--link` does not work in bundled mode. In that case, write `URL health not checked (bundled snapshot)` under "Not checked".
+Read `status`, `freshness` and `verdict_after_use` on every row. With a local clone, also run `--link moved,dead` over the shortlist. No rows and exit code 1 is the good result there: none of the picks is recorded as moved or dead. `references/query-recipes.md` lists the flags. The bundled snapshot has no `url-health.json`, so `--link` does not work in bundled mode. In that case, write `URL health not checked (bundled snapshot)` under "Not checked".
 
 - **Discard** a source that is `status: broken`, link-dead, or `verdict_after_use: let-down`, unless the user named it.
 - If the user named an unhealthy source, keep it only as a declared entry. State its status in "Not checked" and what would revalidate it (a re-review, a working URL, a re-test after use).
@@ -166,7 +168,7 @@ node "$SKILL_DIR/scripts/shot.mjs" https://example.com --full
 node "$SKILL_DIR/scripts/shot.mjs" https://example.com --wait-for "main h1" --wait 3000
 ```
 
-`shot.mjs` looks for Chrome, Chromium, Edge or Brave in standard locations and in the Playwright and Puppeteer browser caches. It refuses local and private hosts By default it saves the files to the OS temp folder, outside the repository. If it does not find your browser, pass `--browser PATH` or set `CHROME_PATH`. `--help` lists the options.
+`shot.mjs` looks for Chrome, Chromium, Edge or Brave in standard locations and in the Playwright and Puppeteer browser caches. It refuses local and private hosts unless you pass `--local`. By default it saves the files to the OS temp folder, outside the repository. If it does not find your browser, pass `--browser PATH` or set `CHROME_PATH`. `--help` lists the options.
 
 Useful flags: `--full`, `--wait-for <selector>`, `--widths 320,390,768,1280`, `--theme dark`, `--reduced-motion`, and `--local` for the user's own preview; `--help` lists the rest. Each capture prints JSON with PNG paths and `overflow_x`. Open the PNG before you describe the page.
 

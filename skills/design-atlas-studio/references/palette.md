@@ -15,14 +15,16 @@ Run from the Design Atlas Studio folder with Node. Quote hex values to keep the 
 
 ```sh
 node scripts/palette.mjs extract /absolute/path/product-photo.png
-node scripts/palette.mjs generate '#b7492e'
-node scripts/palette.mjs generate '#2f6b4f' '#b7492e'
-node scripts/palette.mjs check '#b7492e' '#fff' '#717783' '#fff'
+node scripts/palette.mjs generate '#2b59c3'
+node scripts/palette.mjs generate '#2b59c3' '#e9b44c'
+node scripts/palette.mjs check '#2b59c3' '#fff' '#717783' '#fff'
 ```
 
 **Where the seed comes from.** Not from what is fashionable: cream, near-black with one acid accent and the framework indigo are all defaults. Take it from something the product owns or the brief names: a product photo, the packaging, the shopfront, a material, a place, or one of the brief's references captured with `shot.mjs`. `extract` reads a PNG (8-bit, not interlaced) and returns its dominant colours with their share, OKLCH lightness and chroma, plus `seeds`: the coloured, mid-light areas that work as an accent. A near-neutral image returns no seeds and says so; take the accent from a second source. Run `extract` on two or three sources and compare before choosing. Two seeds give a two-colour palette: `generate` fits the second as a `secondary` role and checks it on both grounds.
 
-`generate` returns JSON for light and dark themes. It tints the ground from one seed, then mixes toward black or white in sRGB until the accent works on both backgrounds. It also checks the button label, primary and muted text, and control edge. Each theme lists the exact pairs tested. Preserve a locked brand value separately if the generated accent changes. For a full perceptual scale or additional semantic roles, use [colour](color.md).
+`generate` covers one strategy, restrained: a pale or near-black ground with one or two accents. If the [colour strategy](direction.md#before-picking-colours-and-theme) is committed, full or drenched, don't start here: put the strong colour on the ground yourself and run `check` on each pair. With a warm seed, look at the light ground before keeping it, because rust on cream is a stock look.
+
+It returns JSON for light and dark themes. It tints the ground from one seed, then mixes toward black or white in sRGB until the accent works on both backgrounds. It also checks the button label, primary and muted text, and control edge. Each theme lists the exact pairs tested. Preserve a locked brand value separately if the generated accent changes. For a full perceptual scale or additional semantic roles, use [colour](color.md).
 
 `check` accepts one or more pairs of opaque three- or six-digit sRGB hex values. It returns the ratio and separate AA results for normal text, large text and required non-text visuals. Evaluate the relevant boolean in JSON. A successful command only means the inputs were processed. For example, `#717783` against white rounds to 4.50 but fails the unrounded 4.5 threshold.
 

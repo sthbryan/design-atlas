@@ -27,7 +27,7 @@ Find out who uses the screen, where they are, what they need to decide and what 
 
 List the least information the person needs at that moment. Order it: what they need to recognise first, compare second and act on third. Decide what can wait. Look for one detail from the product that can organise the whole screen, such as a promised pickup time, a fabric repeat or a reader's saved passage.
 
-When seeing other designs would help, use `design-atlas-research` if it is installed. Search for the decision you haven't settled, look at a few real examples and reuse any brief that already exists. Judge the rendered page, not the catalogue text: `node scripts/shot.mjs <url> --both --full` captures desktop and phone with a local Chromium-based browser and no visible window, waits for scripts and fonts, and prints the PNG paths to open. Add `--wait-for <selector>` for pages that draw late. Write down the source, what you saw, what carries over and what would fail here. A catalogue entry alone doesn't prove how a site looks. Without Atlas, work from the user's examples, the project's own screens, public sources you can open or the task itself. Never require another skill or an install. Check the licence before reusing anyone's assets or code.
+When the direction is open, look at real designs before sketching: two from the sector, one or two from an adjacent one and one picked at random from outside it, so the page doesn't start from the same place as the last. Take one move from each and let one lead. `design-atlas-research` finds them when it is installed; reuse any brief that already exists. For a settled direction, search only for the decision you haven't made. Judge the rendered page, not the catalogue text: `node scripts/shot.mjs <url> --both --full` captures desktop and phone with a local Chromium-based browser and no visible window, waits for scripts and fonts, and prints the PNG paths to open. Add `--wait-for <selector>` for pages that draw late. Write down the source, what you saw, what carries over and what would fail here. A catalogue entry alone doesn't prove how a site looks. Without Atlas, work from the user's examples, the project's own screens, public sources you can open or the task itself. Never require another skill or an install. Check the licence before reusing anyone's assets or code.
 
 ## 2. Show versions before committing
 
@@ -58,12 +58,12 @@ These scripts run from this skill's folder, need only Node and work offline:
 
 ```sh
 node scripts/palette.mjs extract /absolute/path/photo.png
-node scripts/palette.mjs generate '#b7492e'
-node scripts/palette.mjs generate '#b7492e' '#2f6b4f'
+node scripts/palette.mjs generate '#2b59c3'
+node scripts/palette.mjs generate '#2b59c3' '#e9b44c'
 node scripts/palette.mjs check '#717783' '#fff'
 ```
 
-`extract` pulls candidate seeds from a PNG the product owns (a photo, packaging, a reference capture), so the palette starts from the subject instead of a fashionable default. `generate` takes one seed, or two for a two-colour palette.
+`extract` pulls candidate seeds from a PNG the product owns (a photo, packaging, a reference capture), so the palette starts from the subject instead of a fashionable default. `generate` takes one seed, or two for a two-colour palette, and always returns the restrained strategy: a near-white or near-black ground with an accent. For a committed, full or drenched palette, choose the ground yourself and use `check` on every pair.
 
 Read the checks they print. WCAG AA asks for 4.5:1 for normal text, 3:1 for large text and 3:1 for non-text cues people need, where those apply. Compare the exact ratios, not rounded ones. Check colours over images and layered surfaces in the browser. See [palette examples](references/palette.md) and [colour systems](references/color.md).
 

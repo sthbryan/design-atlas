@@ -206,7 +206,6 @@ components:
 ## References
 | Atlas page (`sites/<slug>.md`) | Live example and visual evidence | What we adapted | Source |
 |---|---|---|---|
-|---|---|---|---|---|
 
 ## Agent guide
 - To add a component: <steps>
@@ -326,7 +325,6 @@ components:
 ## References
 | Atlas page (`sites/<slug>.md`) | Live example and visual evidence | What we adapted | Source |
 |---|---|---|---|
-|---|---|---|---|---|
 | sites/ramps.md | none, tool | Built the green and red ramps in OKLCH | `sites/ramps.md`, 2026-09-25 |
 | sites/number-flow.md | none, code library | Days-left counter with stable digit widths | `sites/number-flow.md`, 2026-09-25 |
 | sites/dark-mode-design.md | not visually verified | No visual decision taken yet | `sites/dark-mode-design.md`, 2026-09-25 |

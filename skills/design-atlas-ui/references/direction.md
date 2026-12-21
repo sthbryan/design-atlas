@@ -39,7 +39,7 @@ Fallback when it is not installed:
    ```
 
    Without it, filter `sites.json` with `jq` on `type`, `topics`, `verdict` and `agent`.
-3. Read one to three hubs and at most five site pages, and cite at most five sources. Record each page's `sites/<slug>.md` path exactly.
+3. Mix the sources so two briefs don't share a look: two from the sector, one or two adjacent, and one drawn at random with `--topic inspiration --type website --seed "<project> <date>"`. Read one to three hubs and at most five site pages, and cite at most five sources. Record each page's `sites/<slug>.md` path exactly.
 4. Open one to three individual live sites with the bundled `scripts/shot.mjs --both` and look at the captures. Record the URL, what you saw and the move you will adapt. Without a browser, label the view `not visually verified`.
 
 ## Copying, not borrowing

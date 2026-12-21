@@ -53,38 +53,38 @@ Direction: one-line description of this product's look and its source.
 ## 3. Typography
 | Role | Family | Size | Line height | Weight | Tracking | Use |
 |---|---|---|---|---|---|---|
-| body | system sans stack | 16px | 1.5 | 400 | 0 | Default text |
-| h2 | system sans stack | 32px | 1.2 | 600 | -0.015em | Section titles |
+| body | <family and fallback> | <size> | <line height> | <weight> | <tracking> | Default text |
+| h2 | <family and fallback> | <size> | <line height> | <weight> | <tracking> | Section titles |
 | ... | | | | | | |
 
 ## 4. Space and shape
-- Spacing scale: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64 (describe use per step)
-- Radius: sm 4px controls, md 8px inputs, lg 12px cards, pill for badges only
-- Container: 1200px max, content measure 65ch
-- Breakpoints: 36rem, 48rem, 64rem, 80rem
+- Spacing scale: <steps, with the use of each>
+- Radius: <value per role, or none>
+- Container: <max width>, content measure <in ch>
+- Breakpoints: <where the content breaks>
 
 ## 5. Elevation and surfaces
 | Level | Token | Value | Use |
 |---|---|---|---|
 | 0 | --surface-flat | none | Page sections |
-| 1 | --shadow-raised | 0 1px 2px ... | Popover, menu |
+| 1 | --shadow-raised | <value, or border instead> | Popover, menu |
 
 ## 6. Motion
 | Token | Value | Use |
 |---|---|---|
-| --dur-fast | 150ms | Hover, press |
-| --dur-base | 200ms | Toggles, tabs |
-| --dur-slow | 300ms | Dialogs, drawers |
-| --ease-out | cubic-bezier(0.23, 1, 0.32, 1) | Enter and exit |
-| --ease-in-out | cubic-bezier(0.77, 0, 0.175, 1) | On-screen movement |
+| --dur-fast | <ms> | Hover, press |
+| --dur-base | <ms> | Toggles, tabs |
+| --dur-slow | <ms> | Dialogs, drawers |
+| --ease-out | <curve> | Enter and exit |
+| --ease-in-out | <curve> | On-screen movement |
 
-Reduced motion: remove transforms and springs, keep a 100ms opacity change.
+Reduced motion: <what stops and what replaces it>.
 
 ## 7. Components and states
 | Component | Tokens | States |
 |---|---|---|
-| Primary button | accent bg, on-accent text, radius sm, 44px height | hover accent-hover, active scale 0.97, focus ring 3:1, disabled text-disabled, loading spinner |
-| Input | surface, border-strong, radius md | focus ring, invalid danger border + message, disabled |
+| Primary button | <colours, radius, height> | <hover, active, focus ring at 3:1, disabled, loading> |
+| Input | <colours, border, radius> | <focus ring, invalid with message, disabled> |
 | Data table | ... | empty, loading, error, stale row tint |
 
 ## 8. Do and Don't
@@ -97,7 +97,7 @@ Reduced motion: remove transforms and springs, keep a 100ms opacity change.
 - Rejected options:
 ```
 
-Use real values if the project already has them; use placeholders only while designing and replace them before implementation is called done.
+Every value in angle brackets is a decision for this project. Take it from the project or the chosen direction, never from another example in these files; replace every placeholder before implementation is called done.
 
 ## Section guide
 
@@ -135,62 +135,38 @@ Keep token names stable once code uses them. If a role is renamed, update code, 
 
 ## Compact example
 
-A shortened record for a ward shift-swap board:
+A shortened record for a climbing gym's booking page, a loud one on purpose. A dense tool or a law firm would look nothing like it.
 
 ```markdown
 # DESIGN.md
-Direction: A hospital shift board built from the paper roster grid and whiteboard markers; calm, dense, legible under bad lighting.
+Direction: the climbing wall as the page; hold colours carry difficulty, photos of real sessions carry the rest.
 
 ## 1. Essence
-- Audience and job: charge nurses on a desktop or tablet at the nurses' station, swapping shifts in under a minute.
-- Dials: Expression 3, Density 8, Motion 2.
-- Subject world: printed roster grid, ward whiteboard, colour-coded staff bands updated with a marker.
-- Signature element: the shift row as a ruled roster line with a clear swap mark, not a rounded card.
-- Will not do: marketing hero, rounded cards around every section, green/red alone for status, playful spring motion.
+- Audience and job: parents on a phone booking a child's first session.
+- Dials: Expression 8, Density 3, Motion 5.
+- Signature element: one route in a single hold colour that runs down the page to the matching session.
+- Will not do: mascot, confetti, pastel blobs, three equal level cards.
 
-## 2. Colour
-| Role | Token | Light | Dark | Use | Pair |
-|---|---|---|---|---|---|
-| ground | --color-ground | #f4f2ec | #15171a | Page | text 14.0:1 / 15.8:1 |
-| surface | --color-surface | #fffdf8 | #1f2429 | Rows, panels | text 15.4:1 / 13.8:1 |
-| text | --color-text | #1e2428 | #edf1f4 | Body | ground, surface |
-| text-muted | --color-text-muted | #56616a | #a9b4bd | Metadata | surface 6.2:1 / 7.4:1 |
-| accent | --color-accent | #155e75 | #5ec5e3 | Primary action, selected shift | on-accent #ffffff 7.3:1 / dark text #0b1a20 8.9:1 |
-| danger | --color-danger | #a12a1f | #ff8a7a | Conflict and missing cover | with surface 7.2:1 / 6.8:1, always with icon and label |
+## 2. Colour (drenched, one theme)
+| Role | Token | Value | Use | Pair |
+|---|---|---|---|---|
+| ground | --color-ground | #ffd23f | Page | text 11.9:1 |
+| text | --color-text | #1b1440 | Everything read | ground, panel |
+| panel | --color-panel | #ffffff | Booking form only | text 17.2:1 |
+| action | --color-action | #5b2be0 | Book, selected day | white label 7.3:1, on ground 5.1:1 |
+| danger | --color-danger | #b3123c | Form errors, on panel | 6.8:1, with icon and words |
 
 ## 3. Typography
-| Role | Size / line-height | Weight | Tracking | Use |
-|---|---|---|---|---|
-| body | 16px / 24px | 400 | 0 | Default |
-| label | 13px / 16px | 500 | 0.01em | Column headers, staff role tags |
-| h2 | 28px / 34px | 600 | -0.015em | Ward name and sections |
-| mono | 14px / 20px | 500 | 0 | Shift codes and timestamps |
-
-## 4. Space and shape
-- Spacing: 4, 8, 12, 16, 24, 32, 48; rows use 12px vertical, 16px horizontal.
-- Radius: 2px inputs and buttons, 0 rows, 999px status chips only.
-- Breakpoints: 48rem two-pane collapses to stacked; 64rem maximum table width 1120px.
+One heavy rounded family: 17px/1.5 for reading, day and level names as large as the photo allows. <family and licence>
 
 ## 5. Elevation
-Flat surfaces and 1px border-strong dividers. Popover uses one soft shadow with 8px blur. No shadows on rows.
+None. Photos overlap the route; nothing casts a shadow.
 
 ## 6. Motion
---dur-fast 120ms press, --dur-base 180ms row select, --dur-slow 240ms drawer, --ease-out cubic-bezier(0.23, 1, 0.32, 1). No entrance on load; reduced motion keeps opacity only.
-
-## 7. Components and states
-- Primary button: accent, on-accent, 44px, radius 2px; hover accent-strong, focus ring 2px offset 2px, loading spinner + label, disabled text-disabled.
-- Shift row: surface, selected accent-soft with left rule removed; conflict shows danger icon + "Needs cover" text.
-- Swap panel: side drawer 360px; focus trapped, Escape closes without saving.
-
-## 8. Do and Don't
-- Do keep staff codes and names in tabular columns.
-- Do show conflicts with icon, text and tint.
-- Don't use rounded cards for rows or nest panels in panels.
-- Don't use colour alone for understaffed, conflict or locked shifts.
+The route draws itself as the page scrolls. Reduced motion: it is already drawn.
 
 ## 9. Open decisions
-- Inferred: tablet landscape breakpoint from 1024px; verify on ward tablets.
-- Not verified: contrast of warning tint over dark surface on low-brightness screens.
+- Not verified: route legibility over the two darkest photos.
 ```
 
 ## Deciding what belongs in the system
