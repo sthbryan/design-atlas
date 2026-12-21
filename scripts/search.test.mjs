@@ -179,6 +179,29 @@ test('third batch of uncommon styles ranks style references and avoids wrong cor
   }
 });
 
+test('styles without real coverage warn and list style sources', () => {
+  const cases = [
+    { query: 'afrofuturism', exact: 0, code: 0 },
+    { query: 'solarpunk', exact: 1, code: 0 },
+    { query: 'wabi-sabi', exact: 0, code: 0 },
+  ];
+  for (const c of cases) {
+    const { code, out, stderr } = run('--search', c.query);
+    assert.equal(code, c.code, c.query);
+    assert.deepEqual(out.search.corrected, [], c.query);
+    assert.equal(out.search.coverage?.level, 'limited', c.query);
+    assert.equal(out.search.coverage?.exact, c.exact, c.query);
+    assert.ok(out.search.style_sources?.includes('aesthetics-wiki'), c.query);
+    assert.ok(out.search.style_sources?.includes('internet-aesthetics'), c.query);
+    assert.match(stderr, /limited style coverage/, c.query);
+  }
+  const afro = run('--search', 'afrofuturism');
+  assert.ok(afro.out.search.expanded.includes('futuristic'), afro.out.search.expanded.join(', '));
+  const covered = run('--search', 'brutalism');
+  assert.equal(covered.out.search.coverage, undefined);
+  assert.doesNotMatch(covered.stderr, /limited style coverage/);
+});
+
 test('resource-type searches promote their own libraries and Spanish words are not corrected', () => {
   const cases = [
     { query: 'font library free for branding', expanded: ['typefac'], top: ['font-squirrel', 'font-library'], type: 'font-library' },

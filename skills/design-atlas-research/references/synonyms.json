@@ -3,7 +3,8 @@
     "--licence ship": ["ship", "shippable", "commercial", "commercially", "licence", "license", "licensed", "royalty free", "open source", "open-source"],
     "--pricing free,freemium": ["free", "gratis", "no budget"]
   },
-  "visual_styles": ["brutalism", "brutalist", "brutalismo", "brutalista", "neobrutalism", "editorial", "swiss", "minimal", "minimalist", "maximalism", "maximalist", "retro", "futuristic", "cyberpunk", "glassmorphism", "claymorphism", "clay", "caustic", "cottagecore", "wabi", "sabi", "kawaii", "skeuomorphic", "skeuomorphism", "neumorphism", "bento", "y2k", "acid", "vaporwave", "synthwave", "risograph", "riso", "pixel", "dither", "packaging", "bauhaus", "frutiger aero", "webcore", "geocities", "punk", "deco", "steampunk", "solarpunk"],
+  "style_sources": ["aesthetics-wiki", "cari", "design-isms", "internet-aesthetics", "refero-styles"],
+  "visual_styles": ["brutalism", "brutalist", "brutalismo", "brutalista", "neobrutalism", "editorial", "swiss", "minimal", "minimalist", "maximalism", "maximalist", "retro", "futuristic", "cyberpunk", "glassmorphism", "claymorphism", "clay", "caustic", "cottagecore", "wabi", "sabi", "kawaii", "skeuomorphic", "skeuomorphism", "neumorphism", "bento", "y2k", "acid", "vaporwave", "synthwave", "risograph", "riso", "pixel", "dither", "packaging", "bauhaus", "frutiger aero", "webcore", "geocities", "punk", "deco", "steampunk", "solarpunk", "afrofuturism", "afrofuturismo"],
   "synonyms": {
     "brutalismo": ["brutalism", "brutalist", "neobrutalism"],
     "brutalista": ["brutalism", "brutalist", "neobrutalism"],
@@ -20,6 +21,8 @@
     "neumorphism": ["skeuomorphism", "skeuomorphic", "neumorphic", "soft ui", "texture"],
     "steampunk": ["dieselpunk", "industrial", "brass", "sepia", "vintage"],
     "solarpunk": ["eco", "ecological", "biome"],
+    "afrofuturism": ["african", "futuristic", "cosmic", "gold"],
+    "afrofuturismo": ["afrofuturism", "african", "futuristic", "cosmic"],
     "frutiger aero": ["y2k", "2000s", "skeuomorphic", "glossy", "webcore"],
     "geocities": ["webcore", "retro", "y2k", "old web"],
     "swiss": ["editorial", "poster", "typographic", "zine", "movement"],
