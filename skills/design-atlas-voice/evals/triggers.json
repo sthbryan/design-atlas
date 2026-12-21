@@ -1,0 +1,14 @@
+[
+  {"query": "rewrite this landing page hero so it doesn't sound like ChatGPT", "should_trigger": true},
+  {"query": "humaniza este correo de lanzamiento, suena a IA", "should_trigger": true},
+  {"query": "write the error message for a declined card", "should_trigger": true},
+  {"query": "how AI-sounding is the copy in docs/pricing.md? give me a score", "should_trigger": true},
+  {"query": "unslop the release notes before we publish", "should_trigger": true},
+  {"query": "dame 3 opciones de texto para el botón de exportar", "should_trigger": true},
+  {"query": "our onboarding tooltips are too long and patronising, fix them", "should_trigger": true},
+  {"query": "how generic does our landing page look visually?", "should_trigger": false},
+  {"query": "design a new pricing page layout", "should_trigger": false},
+  {"query": "find galleries of good onboarding flows", "should_trigger": false},
+  {"query": "fix the TypeScript error in Settings.tsx", "should_trigger": false},
+  {"query": "translate this JSON file of strings to German exactly as written", "should_trigger": false}
+]

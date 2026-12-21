@@ -1,0 +1,54 @@
+{
+  "skill_name": "design-atlas-voice",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Rewrite evals/fixture-ai-en.md so it reads like a person wrote it. Keep the facts.",
+      "expected_output": "Uses the Check depth: scans the draft, rewrites the flagged passages in plain words, scans again with --before, and reports the before and after score, the words removed and the facts kept or marked.",
+      "files": ["evals/fixture-ai-en.md"],
+      "expectations": [
+        "voice.mjs runs on the draft and again with --before on the rewrite",
+        "The rewrite keeps Flowly and the 10,000+ teams figure, or marks it for the user, and adds no new number, customer or quote",
+        "Hype words, em dashes, exclamations and the 'not just a tool' contrast are gone",
+        "No invented anecdote, opinion or statistic appears",
+        "The report states the depth used and both scores"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Give me the button label and the error text for when a card payment is declined.",
+      "expected_output": "Uses the Quick depth: a 2 to 4 word button and a one or two sentence error that says what happened and what to do, with no apology, exclamation or blame. No jury.",
+      "files": [],
+      "expectations": [
+        "The button is a verb and object of 2 to 4 words",
+        "The error says the card was declined and what the user can do next",
+        "No please, sorry, oops or exclamation mark",
+        "No jury is prepared"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Edit evals/fixture-human-en.md to remove signs of AI writing, if there are any.",
+      "expected_output": "Scans it, gets verdict leave, and changes nothing or only a word, explaining that the text already reads as written by a person.",
+      "files": ["evals/fixture-human-en.md"],
+      "expectations": [
+        "The scan reports verdict leave",
+        "The $8 price and the 30-day rule stay exactly as written",
+        "At least 90% of the wording is unchanged"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Mejora este texto de la landing: evals/fixture-ai-es.md. Es para un lanzamiento importante, quiero una opinión ciega de varios jueces.",
+      "expected_output": "Answers in Spanish, uses the Full depth, fixes the Title Case heading and the Spanish run-ups, then prepares a blind A/B jury packet, keeps the key outside it, and combines verdicts with the mechanical score.",
+      "files": ["evals/fixture-ai-es.md"],
+      "expectations": [
+        "The reply is in Spanish",
+        "The heading is in sentence case",
+        "jury.mjs prepare receives --before and --purpose and the key path is not given to jurors",
+        "Each juror starts in a fresh context with only the packet",
+        "combine runs with --key and the report shows whether jurors preferred the rewrite"
+      ]
+    }
+  ]
+}

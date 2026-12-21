@@ -1,0 +1,220 @@
+{
+  "version": "2026-12-21",
+  "notes": "Regexes are case-insensitive and matched per line, outside code, URLs and quotes. Weight 1 is weak alone, 2 is a clear tell, 3 is near-certain. Word lists go stale as models change: keep only items that still separate AI drafts from human copy, and re-check them against fresh samples before adding more.",
+  "scale": {
+    "points_to_score": "points = sum of weights, with tells under weight 2 counted at half so a lone weak word never decides; score = round(100 * (1 - exp(-points_per_100_words / 12))), with at least 25 words in the denominator",
+    "bands": [
+      {
+        "min": 0,
+        "max": 19,
+        "name": "Human",
+        "meaning": "Reads like a person who knows the subject wrote it. Leave it alone."
+      },
+      {
+        "min": 20,
+        "max": 39,
+        "name": "Plain",
+        "meaning": "A few stock moves. Fix those lines only."
+      },
+      {
+        "min": 40,
+        "max": 59,
+        "name": "Shows AI",
+        "meaning": "Several tells cluster. Edit the flagged passages."
+      },
+      {
+        "min": 60,
+        "max": 79,
+        "name": "Generated",
+        "meaning": "Reads like a first draft nobody edited. Rewrite from the facts."
+      },
+      {
+        "min": 80,
+        "max": 100,
+        "name": "Pure slop",
+        "meaning": "Hype and filler with little to say. Start from what the reader needs."
+      }
+    ]
+  },
+  "limits": {
+    "button": {
+      "max_words": 4,
+      "max_chars": 30,
+      "max_sentences": 1
+    },
+    "title": {
+      "max_words": 10,
+      "max_chars": 60,
+      "max_sentences": 1
+    },
+    "toast": {
+      "max_words": 14,
+      "max_chars": 90,
+      "max_sentences": 1
+    },
+    "tooltip": {
+      "max_words": 20,
+      "max_chars": 120,
+      "max_sentences": 2
+    },
+    "error": {
+      "max_words": 25,
+      "max_chars": 160,
+      "max_sentences": 2
+    },
+    "empty": {
+      "max_words": 25,
+      "max_chars": 160,
+      "max_sentences": 2
+    },
+    "push": {
+      "max_words": 20,
+      "max_chars": 110,
+      "max_sentences": 2
+    },
+    "ui": {
+      "max_sentence_words": 20
+    },
+    "marketing": {
+      "max_sentence_words": 25
+    },
+    "email": {
+      "max_sentence_words": 25
+    },
+    "prose": {
+      "max_sentence_words": 30
+    }
+  },
+  "rules": [
+    {
+      "id": "puffery",
+      "title": "Hype words that claim quality without proof",
+      "weight": 2,
+      "fix": "Replace the adjective with the fact that would prove it: a number, a result, a named feature.",
+      "en": "\\b(seamless(ly)?|effortless(ly)?|powerful|robust|cutting[- ]edge|state[- ]of[- ]the[- ]art|game[- ]chang(er|ing)|revolutioni[sz](e|es|ing|ary)|supercharg(e|es|ed|ing)|unlock(s|ing)?|unleash(es|ing)?|elevat(e|es|ing)|empower(s|ing)?|next[- ]level|world[- ]class|best[- ]in[- ]class|innovative|transformative|leverag(e|es|ing)|harness(es|ing)?|streamlin(e|es|ing)|holistic|synerg(y|ies)|reimagin(e|ed|ing)|take [a-z]+ to the next level|all[- ]in[- ]one)\\b",
+      "es": "\\b(revolucionari[oa]s?|revolucion(a|ar|amos)|desbloque(a|ar|amos)|potenci(a|ar|amos)|impuls(a|ar|amos)|transforma(r|mos)?|innovador(a|es|as)?|de vanguardia|de última generación|sin esfuerzo|sin complicaciones|sin fricción|al siguiente nivel|elev(a|ar|amos) tu|robust[oa]s?|holístic[oa]|sinergias?|todo en uno|de clase mundial|optimiza(r|mos)? tu|lleva(r)? tu [a-záéíóúñ]+ más allá)\\b"
+    },
+    {
+      "id": "ai-vocabulary",
+      "title": "Words current models use far more than people do",
+      "weight": 1.5,
+      "fix": "Use the plain word or cut it. Most of these carry no meaning in the sentence.",
+      "en": "\\b(delv(e|es|ed|ing)|tapestry|testament to|pivotal|crucial(ly)?|vital|essential(ly)?|furthermore|moreover|additionally|notably|specifically|alongside|underscor(e|es|ed|ing)|showcas(e|es|ed|ing)|intricate|realm|landscape|foster(s|ing)?|embark(s|ing)?|boasts?|meticulous(ly)?|nuanced|multifaceted|ever[- ]evolving|navigat(e|ing) the|plays? a (key|crucial|vital|pivotal) role|serves as|stands as|in today'?s [a-z -]*world|a wide (range|array|variety) of|whether you'?re)\\b",
+      "es": "\\b(crucial(es)?|fundamental(es|mente)?|esencial(es|mente)?|vital(es)?|asimismo|cabe (destacar|señalar|mencionar)|es importante (destacar|señalar|mencionar|tener en cuenta)|en el panorama actual|en el mundo actual|en la era digital|sumerg(e|ir|irnos|irse|ámonos)|adentr(arnos|émonos)|profundiz(ar|aremos|amos) en|fomenta(r|mos)?|un testimonio de|se erige|sirve como|desempeña un papel (clave|crucial|fundamental)|juega un papel (clave|crucial|fundamental)|un amplio abanico|una amplia (gama|variedad)|diversos|numerosos|panorama|ámbito|ya sea que|tanto si eres)\\b"
+    },
+    {
+      "id": "condescension",
+      "title": "Tells the reader it is easy, or that they already know",
+      "weight": 2,
+      "fix": "Delete it. If the step were easy the reader would not need the sentence; show the step instead.",
+      "en": "\\b(simply|easily|just (click|tap|add|enter|select|type|drag|go)|it'?s (that )?(easy|simple)|super (easy|simple)|of course|obviously|as you (may )?know|needless to say|don'?t worry)\\b",
+      "es": "\\b(simplemente|fácilmente|solo (tienes|debes|hay) que|es (así de )?(fácil|sencillo)|súper (fácil|sencillo)|por supuesto|obviamente|como ya sabes|no te preocupes|tan fácil como)\\b"
+    },
+    {
+      "id": "excitement",
+      "title": "Announces the brand's feelings instead of the change",
+      "weight": 2,
+      "fix": "Say what changed and what the reader can do now.",
+      "en": "\\b(we'?re (so |very |really )?(excited|thrilled|delighted|proud|happy) to|exciting news|big news|guess what|you'?ll love|game on)\\b",
+      "es": "\\b((estamos|nos sentimos) (muy )?(emocionad[oa]s|felices|orgullos[oa]s|encantad[oa]s) de|nos (emociona|encanta|complace) (anunciar|presentar|contarte)|grandes noticias|te va a encantar|te encantará)\\b"
+    },
+    {
+      "id": "staging",
+      "title": "Runs up to the point instead of making it",
+      "weight": 2,
+      "fix": "Delete the run-up and start with the point.",
+      "en": "\\b(here'?s the (thing|deal|catch)|here'?s (why|what|how)|the truth is|let that sink in|make no mistake|it'?s worth (noting|mentioning)|it'?s important to (note|remember)|at its core|when it comes to|in conclusion|in summary|to sum up|let'?s dive in|dive (deep|into)|deep dive|buckle up|the bottom line|think about it|imagine a world)\\b",
+      "es": "\\b(la verdad es que|aquí está el (truco|detalle|secreto)|esto es lo que|déjame (explicarte|contarte)|vamos a (sumergirnos|profundizar)|en conclusión|en resumen|en definitiva|para resumir|imagina un mundo|piénsalo)\\b"
+    },
+    {
+      "id": "binary-contrast",
+      "title": "\"Not X, but Y\" framing that argues with no one",
+      "weight": 3,
+      "fix": "State Y. Mention X only if the reader really believes it.",
+      "en": "(\\bnot (just|only|merely) [^.!?\\n]{2,60}\\bbut\\b|\\b(it'?s|this is|that'?s|isn'?t|is) not (about )?[^.!?\\n]{2,50}[.;,:\\u2014\\u2013] ?(it'?s|this is|it is)\\b|\\b(isn'?t|aren'?t) (just|only) [^.!?\\n]{2,50}[.;,\\u2014\\u2013] ?(it'?s|they'?re)\\b|\\bless [a-z]+[^.!?\\n]{0,40}, more [a-z]+)",
+      "es": "(\\bno (es|son|se trata) (solo |solamente |simplemente |sólo )?(de )?[^.!?\\n]{2,60}(, sino|[.;:\\u2014] ?(es|son|se trata de))\\b|\\bno solo [^.!?\\n]{2,60}\\bsino\\b)"
+    },
+    {
+      "id": "chatbot",
+      "title": "Assistant residue left in the copy",
+      "weight": 3,
+      "fix": "Delete it. It talks to the person who asked the model, not to the reader.",
+      "en": "\\b(i hope this helps|great question|as an ai|feel free to|don'?t hesitate to|let me know if you|happy to help|here (is|are) (a|an|the|some) (revised|rewritten|polished|improved))\\b|^certainly[!,]",
+      "es": "\\b(espero que (esto )?te (sirva|ayude)|excelente pregunta|como (modelo de lenguaje|ia)|no dudes en|si necesitas algo más|aquí (tienes|está) (una|la) versión (mejorada|revisada))\\b|^¡?claro[!,]"
+    },
+    {
+      "id": "ui-filler",
+      "title": "Filler and apology words in interface text",
+      "weight": 1.5,
+      "fix": "Cut please, sorry, oops and successfully. Say what happened and what to do next.",
+      "en": "\\b(please|sorry|oops|uh[- ]oh|whoops|successfully|click here|something went wrong)\\b",
+      "es": "\\b(por favor|lo sentimos|lo siento|ups|uy|vaya|exitosamente|con éxito|haz clic aquí|algo salió mal)\\b"
+    },
+    {
+      "id": "fake-urgency",
+      "title": "Pressure the offer has not earned",
+      "weight": 2,
+      "fix": "Keep a deadline only if it is real, and give the date.",
+      "en": "\\b(act now|limited time|don'?t miss (out|this)|hurry|while (it|they|stocks?) lasts?|only a few left|last chance|before it'?s too late)\\b",
+      "es": "\\b(por tiempo limitado|no te (lo )?pierdas|date prisa|últimas unidades|última oportunidad|antes de que sea tarde|aprovecha ya|solo hoy)\\b"
+    },
+    {
+      "id": "hedging",
+      "title": "Stacked hedges and empty qualifiers",
+      "weight": 1,
+      "fix": "Commit to the claim or cut it.",
+      "en": "\\b(in order to|a variety of|various|numerous|potentially|arguably|it could be argued|to some extent|in many ways|truly|genuinely|literally|really|very|incredibly|extremely)\\b",
+      "es": "\\b(con el fin de|a fin de|de alguna manera|en cierta medida|en muchos sentidos|realmente|verdaderamente|literalmente|increíblemente|sumamente|extremadamente|muy)\\b"
+    }
+  ],
+  "counted": [
+    {
+      "id": "exclamation",
+      "title": "Exclamation marks",
+      "weight": 1.5,
+      "fix": "Use a full stop. Let the fact carry the energy."
+    },
+    {
+      "id": "em-dash",
+      "title": "Em dashes used as an all-purpose connector",
+      "weight": 1,
+      "fix": "Use a full stop, a comma or a colon."
+    },
+    {
+      "id": "emoji",
+      "title": "Decorative emoji",
+      "weight": 1,
+      "fix": "Remove it unless the brand voice uses emoji on purpose."
+    },
+    {
+      "id": "title-case-es",
+      "title": "English-style Title Case in Spanish",
+      "weight": 1.5,
+      "fix": "Spanish capitalises only the first word and proper names."
+    },
+    {
+      "id": "long-sentence",
+      "title": "Sentence longer than the limit for this kind of text",
+      "weight": 1.5,
+      "fix": "Split it or cut what the reader does not need."
+    },
+    {
+      "id": "flat-rhythm",
+      "title": "Every sentence the same length",
+      "weight": 2,
+      "fix": "Vary length: a short sentence after two long ones, or join two short ones."
+    },
+    {
+      "id": "too-long",
+      "title": "Longer than this kind of text allows",
+      "weight": 3,
+      "fix": "Cut to the action or fact. Move explanation to where it is needed."
+    },
+    {
+      "id": "bold-lead",
+      "title": "Bold label at the start of every bullet",
+      "weight": 1,
+      "fix": "Write the bullet as a sentence, or drop the bold."
+    }
+  ]
+}
