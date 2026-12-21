@@ -135,3 +135,41 @@ test('--probe measures text over gradients from pixels', { timeout: 120000 }, (t
   assert.equal(dark.pass, true, JSON.stringify(dark));
   assert.ok(contrast.failures_count >= 1);
 });
+
+const MOTION_FIXTURE = `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>motion fixture</title>
+<style>
+body { margin: 0; font: 16px/1.5 sans-serif; min-height: 2400px; }
+div { width: 80px; height: 40px; background: #333; margin: 20px; }
+@keyframes jump { 0% { transform: translateX(0); } 50% { transform: translateX(40px); } 100% { transform: translateX(40px); } }
+@keyframes glide { from { transform: translateX(0); } to { transform: translateX(300px); } }
+#snap { animation: jump 0.8s steps(1) infinite; }
+#smooth { animation: glide 3s linear infinite alternate; }
+</style>
+</head><body>
+<div id="snap"></div>
+<div id="smooth"></div>
+</body></html>`;
+
+test('--motion reports a stepped jump as a snap and ignores a smooth glide', { timeout: 120000 }, (t) => {
+  const dir = mkdtempSync(join(tmpdir(), 'design-atlas-shot-motion-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const page = join(dir, 'motion.html');
+  writeFileSync(page, MOTION_FIXTURE);
+  const res = run(page, '--local', '--motion', '--wait', '0', '--timeout', '90000', '--out', join(dir, 'shots'));
+  if (res.status === 3) {
+    t.skip('no Chromium-based browser detected');
+    return;
+  }
+  assert.equal(res.status, 0, res.stderr);
+  const { motion } = JSON.parse(res.stdout).screenshots[0];
+  assert.ok(motion.frames > 20, JSON.stringify(motion));
+  const snap = motion.snaps.find((item) => item.selector === '#snap');
+  assert.ok(snap, JSON.stringify(motion));
+  assert.equal(Math.abs(snap.dx), 40);
+  assert.ok(!motion.snaps.some((item) => item.selector === '#smooth'), JSON.stringify(motion));
+});
+
+test('--help lists --motion', () => {
+  assert.match(run('--help').stdout, /--motion\s/);
+});

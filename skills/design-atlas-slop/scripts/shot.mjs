@@ -91,6 +91,11 @@ Options:
                        icons, icon sets, generator leftovers, metadata, dead links, proof
                        blocks, scroll reveals, image hosts, em dashes and the
                        visible headings, buttons and paragraphs
+  --motion             after load, record the boxes of up to ${MAX_MOTION_ELEMENTS} visible elements on
+                       every animation frame for about ${MOTION_SCROLL_MS / 1000} s while scrolling down one
+                       viewport and back, then ${MOTION_IDLE_MS / 1000} s more without input, and add a
+                       motion object to each screenshot with frame jumps (snaps)
+                       and sibling gaps that change (drift)
   --click-log          only with --local: after load, click each visible button,
                        summary, role=button element and in-page link (up to
                        ${MAX_CLICKS}), wait ${CLICK_WAIT_MS} ms, and record what changed. Adds clicks
@@ -145,6 +150,12 @@ Output JSON:
                         aria-labelledby, aria-describedby, aria-controls,
                         aria-owns, aria-activedescendant or label for points at
                         an id the page does not have
+  With --motion each screenshot also has motion: {frames, snaps, drift}.
+  snaps lists up to 10 {selector, dx, dy, frame} for an element that moved more
+  than 2px in one frame while still (under 0.5px) in the frames before and
+  after, with scrolling subtracted for elements that are not fixed. drift lists
+  up to 10 {a, b, gap_change} for adjacent siblings whose sizes stay constant
+  while the gap between them changes by more than 2px.
   With --click-log each screenshot also has clicks, a list of {selector, text,
   dom_changed, navigated, requests, dead, fake_success}. dead is true when
   the click changed nothing, did not navigate and sent no request.
@@ -152,9 +163,9 @@ Output JSON:
   without sending a request. The page is reloaded after a click navigates.
 
 Full-page capture, --wait-for, --theme, --reduced-motion, --probe, --facts,
---click-log, overflow_x and network settling need Node.js 22 or newer, which provides the built-in
-WebSocket client. Older Node falls back to a viewport capture with virtual
-time.
+--motion, --click-log, overflow_x and network settling need Node.js 22 or
+newer, which provides the built-in WebSocket client. Older Node falls back to
+a viewport capture with virtual time.
 
 Exit codes: 0 captured, 2 bad arguments or URL, 3 no browser found,
 4 capture failed. Errors go to stderr.`;
@@ -192,8 +203,9 @@ function parseArgs(argv) {
     probe: false,
     facts: false,
     'click-log': false,
+    motion: false,
   };
-  const flags = new Set(['help', 'mobile', 'both', 'full', 'local', 'reduced-motion', 'probe', 'facts', 'click-log']);
+  const flags = new Set(['help', 'mobile', 'both', 'full', 'local', 'reduced-motion', 'probe', 'facts', 'click-log', 'motion']);
   const valued = new Set(['out', 'width', 'height', 'wait', 'wait-for', 'timeout', 'browser', 'widths', 'theme']);
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -1372,7 +1384,7 @@ const pageCall = (fn, ...args) => `(${fn.toString()})(${args.map((arg) => (typeo
 async function evaluateValue(cdp, expression, budget) {
   let timer;
   const result = await Promise.race([
-    cdp.send('Runtime.evaluate', { expression, returnByValue: true }),
+    cdp.send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true }),
     new Promise((resolve, reject) => {
       timer = setTimeout(() => reject(new Error('page script timed out')), budget);
     }),
@@ -1599,6 +1611,102 @@ async function measurePixelContrast(cdp, candidates, remaining) {
   return results;
 }
 
+function pageMotion(cssPath, max, scrollMs, idleMs) {
+  const viewH = window.innerHeight;
+  const viewW = document.documentElement.clientWidth || window.innerWidth;
+  const tracked = [];
+  const all = document.body ? document.body.getElementsByTagName('*') : [];
+  for (let i = 0; i < all.length && tracked.length < max; i += 1) {
+    const el = all[i];
+    if (/^(script|style|noscript|template|head|meta|link)$/.test(el.localName)) continue;
+    const style = getComputedStyle(el);
+    if (style.display === 'none' || style.visibility === 'hidden') continue;
+    const r = el.getBoundingClientRect();
+    if (r.width <= 0 || r.height <= 0 || r.bottom < 0 || r.top > viewH * 2 || r.right < 0 || r.left > viewW) continue;
+    let mode = 'flow';
+    for (let node = el; node && node.nodeType === 1; node = node.parentElement) {
+      const position = node === el ? style.position : getComputedStyle(node).position;
+      if (position === 'fixed') {
+        mode = 'fixed';
+        break;
+      }
+      if (position === 'sticky') mode = 'sticky';
+    }
+    tracked.push({ el, mode });
+  }
+  const frames = [];
+  const record = () => {
+    const sy = window.scrollY;
+    const sx = window.scrollX;
+    frames.push({ sy, boxes: tracked.map(({ el, mode }) => {
+      const r = el.getBoundingClientRect();
+      return mode === 'fixed' ? [r.left, r.top, r.width, r.height] : [r.left + sx, r.top + sy, r.width, r.height];
+    }) });
+  };
+  const maxScroll = Math.max(0, document.documentElement.scrollHeight - viewH);
+  const distance = Math.min(viewH, maxScroll);
+  const startY = window.scrollY;
+  return new Promise((resolve) => {
+    const begin = performance.now();
+    const tick = (now) => {
+      const t = now - begin;
+      if (t < scrollMs) {
+        const half = scrollMs * 0.4;
+        let y = 0;
+        if (t < half) y = (t / half) * distance;
+        else if (t < half * 2) y = (1 - (t - half) / half) * distance;
+        window.scrollTo({ top: startY + Math.round(y), left: 0, behavior: 'instant' });
+      } else if (window.scrollY !== startY) {
+        window.scrollTo({ top: startY, left: 0, behavior: 'instant' });
+      }
+      record();
+      if (t < scrollMs + idleMs) requestAnimationFrame(tick);
+      else finish();
+    };
+    const finish = () => {
+      const snaps = [];
+      const snapSeen = new Set();
+      const move = (i, k) => {
+        const a = frames[i - 1].boxes[k];
+        const b = frames[i].boxes[k];
+        return [b[0] - a[0], b[1] - a[1]];
+      };
+      const size = (d) => Math.hypot(d[0], d[1]);
+      for (let k = 0; k < tracked.length && snaps.length < 10; k += 1) {
+        if (snapSeen.has(k)) continue;
+        for (let i = 2; i < frames.length - 1; i += 1) {
+          if (tracked[k].mode === 'sticky' && (frames[i].sy !== frames[i - 1].sy || frames[i - 1].sy !== frames[i - 2].sy || frames[i + 1].sy !== frames[i].sy)) continue;
+          const d = move(i, k);
+          if (size(d) <= 2 || size(move(i - 1, k)) >= 0.5 || size(move(i + 1, k)) >= 0.5) continue;
+          snaps.push({ selector: cssPath(tracked[k].el), dx: Math.round(d[0] * 10) / 10, dy: Math.round(d[1] * 10) / 10, frame: i });
+          snapSeen.add(k);
+          break;
+        }
+      }
+      const index = new Map(tracked.map(({ el }, k) => [el, k]));
+      const drift = [];
+      const steady = (k) => frames.every((f) => Math.abs(f.boxes[k][2] - frames[0].boxes[k][2]) <= 0.5 && Math.abs(f.boxes[k][3] - frames[0].boxes[k][3]) <= 0.5);
+      for (let k = 0; k < tracked.length && drift.length < 10 && frames.length; k += 1) {
+        const next = tracked[k].el.nextElementSibling;
+        const j = next ? index.get(next) : undefined;
+        if (j === undefined || tracked[k].mode !== tracked[j].mode || !steady(k) || !steady(j)) continue;
+        const a0 = frames[0].boxes[k];
+        const b0 = frames[0].boxes[j];
+        const vertical = b0[1] >= a0[1] + a0[3] - 1;
+        const gaps = frames.map((f) => {
+          const a = f.boxes[k];
+          const b = f.boxes[j];
+          return vertical ? b[1] - (a[1] + a[3]) : b[0] - (a[0] + a[2]);
+        });
+        const change = Math.max(...gaps) - Math.min(...gaps);
+        if (change > 2) drift.push({ a: cssPath(tracked[k].el), b: cssPath(next), gap_change: Math.round(change * 10) / 10 });
+      }
+      resolve({ frames: frames.length, snaps, drift });
+    };
+    requestAnimationFrame(tick);
+  });
+}
+
 async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
   const start = Date.now();
   const remaining = () => opts.timeout - (Date.now() - start);
@@ -1762,6 +1870,13 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
         result.facts = { error: error.message };
       }
     }
+    if (opts.motion) {
+      try {
+        result.motion = await evaluateValue(cdp, pageCall(pageMotion, cssPath, MAX_MOTION_ELEMENTS, MOTION_SCROLL_MS, MOTION_IDLE_MS), Math.max(PROBE_MIN_MS, remaining()));
+      } catch (error) {
+        result.motion = { error: error.message };
+      }
+    }
     if (opts.clickLog) {
       try {
         const { clicks, skipped } = await runClickLog(cdp, url, state, remaining);
@@ -1864,8 +1979,8 @@ try {
 const browser = findBrowser(opts);
 const now = new Date();
 const hasCdp = typeof WebSocket === 'function';
-if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion || opts.probe || opts.facts || opts.clickLog)) {
-  const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : opts.reducedMotion ? '--reduced-motion' : opts.probe ? '--probe' : opts.facts ? '--facts' : '--click-log';
+if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion || opts.probe || opts.facts || opts.motion || opts.clickLog)) {
+  const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : opts.reducedMotion ? '--reduced-motion' : opts.probe ? '--probe' : opts.facts ? '--facts' : opts.motion ? '--motion' : '--click-log';
   die(4, `${flag} needs Node.js 22 or newer, which provides the built-in WebSocket client. Update Node or capture without ${flag}.`);
 }
 let launched = null;
