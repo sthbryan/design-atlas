@@ -101,6 +101,8 @@ Matching one axis is normal. Matching two is acceptable when the product genuine
 
 ## Surface defaults to beat
 
+The table lists the plan to avoid. [Page blocks](blocks.md) says what each block has to do and which sizes usually work.
+
 | Surface | The predictable plan |
 |---|---|
 | Landing page | Centred hero with a pill badge, two-line headline, two buttons over a soft glow. Logo strip, three icon cards, alternating image and text rows, three testimonials, three pricing tiers with the middle highlighted, FAQ accordion, four-column footer. Indigo accent, fade-up on every section. |

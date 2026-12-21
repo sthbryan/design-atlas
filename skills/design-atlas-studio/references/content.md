@@ -117,6 +117,8 @@ Rules:
 - Use realistic content in design work: plausible names from the audience, real-looking invoice numbers, representative dates and domain-specific labels. "Lorem ipsum" and "John Doe" hide hierarchy problems and look unfinished.
 - Use varied content lengths to test layout: a long name with accents or a hyphen, a short one, a two-line title, a very long email. Do not rely on one short sample.
 - Do not ship placeholder copy, stock names, "Acme" or "Company Name" to users unless it is clearly a template the user is meant to replace, with a label that says so.
+- Sample data adds up. Compute totals, percentages, savings and counts from the sample rows instead of typing them, so a KPI card, its table and its chart agree. Percentages of a whole sum to 100, a yearly price matches the stated saving, and a badge that says "3 new" sits over three new rows.
+- Money uses the currency's standard precision (two decimals for USD and EUR, none for JPY) and the same precision across a list. Show extra decimals only for unit rates the product actually bills that way.
 - Charts and dashboards in demos: real or clearly labelled illustrative data, never fabricated trends presented as real. Avoid random chart values that contradict the headline number.
 - For empty or loading screenshots meant for documentation, mark them as examples and do not mix them with live product claims.
 
