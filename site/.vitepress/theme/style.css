@@ -2290,3 +2290,8 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
     padding: var(--space-xs) 0;
   }
 }
+
+/* VitePress focuses a heading after an anchor jump; it is not a control, so it gets no ring. */
+:root .vp-doc :is(h1, h2, h3)[tabindex='-1']:focus-visible {
+  outline: none;
+}
