@@ -47,7 +47,7 @@ Tell the user which location you used. A snapshot is current only up to its `abo
 - [ ] 1. Task classified into hubs and constraints
 - [ ] 2. Index queried
 - [ ] 3. Hubs read, within the limits
-- [ ] 4. Three to five sources shortlisted and read
+- [ ] 4. Up to five sources shortlisted and read (on topic, adjacent and a seeded wildcard for a visual direction)
 - [ ] 5. A PNG opened for each visual source, or the claim marked `not visually verified`
 - [ ] 6. Style files pulled for the shortlist
 - [ ] 7. Patterns extracted into one direction, brief written, handoff made
@@ -121,7 +121,21 @@ If a hub has fewer than three matching sites, tell the user it is thin and widen
 
 ### 4. Shortlist and read
 
-Rank by "Start here" membership, then verdict, then fit. Pick three to five sources, and no more than five. For a visual direction, prefer sources that lead to real websites. For implementation choices, mix galleries, libraries and assets.
+For implementation choices (a library, an icon set, a font), rank by "Start here" membership, then verdict, then fit, and pick three to five.
+
+For a visual direction, the same query always returns the same sites, and the same sites lead to the same page. Mix the shortlist on purpose so two briefs in one sector don't end up alike. Five sources, at most:
+
+| Slot | How to find it | What it gives |
+|---|---|---|
+| 2 on topic | `--search` or `--topic` for the brief's own sector and surface | What the audience already expects; the conventions worth keeping |
+| 1 or 2 adjacent | A sector that shares the user's job but not the product: a bike shop for a car dealer, a bank statement for a billing tool | Moves the sector hasn't worn out yet |
+| 1 wildcard | `query.mjs --topic galleries,inspiration --not-topic <brief hubs> --min-verdict useful --seed "<project> <date>"` | One idea from outside the field, such as a rhythm, a material, a way to frame an image |
+
+Use the project name and today's date as the seed, write the seed in the brief, and keep what it draws. Don't redraw until you like the result: a wildcard is useful because you didn't pick it. If the draw can't open or is broken, draw again with the seed plus `-2` and say so. Shrink the mix when the brief is regulated or the user asked for convention, and say why.
+
+From each source, take a move ("long captions set under every photo, like a museum label"), never the look itself. Keep one source as the lead and let the others change details: an average of five references reads like none of them.
+
+When the atlas is thin for the sector, give the user two or three image-search links they can open themselves, for example `https://www.google.com/search?tbm=isch&q=<sector>+website+design` and the same with `landing page` or `packaging`. Search engines and most galleries don't allow automated queries, so don't fetch or scrape result pages. If the user pastes screenshots or saves images to a folder, read those and cite them as "provided by the user".
 
 Read "When to open it", "Using it with agents", "Watch out for" and "Reusable ideas" (`grep -n '^## ' sites/<slug>.md` lists the sections). If the user has no direction yet, offer two or three distinct options. Give each one a reference, the reason it fits and a tradeoff, and recommend one. If the user already chose a direction, use it.
 

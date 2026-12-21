@@ -19,9 +19,11 @@ Atlas: <local clone at PATH | bundled snapshot, latest review DATE>
 <goal, surface, audience and stack, in one to three lines>
 
 ## References
-| Reference | What to borrow | Why it fits | Source |
-|---|---|---|---|
-| <title> | <the specific pattern: palette roles, type pairing, spacing, motion> | <one line tying it to this project> | `sites/<slug>.md` + `styles/<slug>.md` or a URL |
+| Reference | Slot | What to borrow | Why it fits | Source |
+|---|---|---|---|---|
+| <title> | <lead, on topic, adjacent or wildcard> | <the specific move: palette roles, type pairing, spacing, motion> | <one line tying it to this project> | `sites/<slug>.md` + `styles/<slug>.md` or a URL |
+
+Wildcard seed: <project and date passed to --seed, or "none: convention requested">. Drop the Slot column and this line for library, icon or font picks.
 
 ## Direction
 - Palette: <roles and the accent>
@@ -70,11 +72,13 @@ Atlas: local clone at ~/code/design-atlas
 Docs site for a developer tool: reference pages, guides, changelog. Next.js, no design system yet.
 
 ## References
-| Reference | What to borrow | Why it fits | Source |
-|---|---|---|---|
-| Stripe Docs | Two-column reading layout with a sticky right rail for anchors; body measure held to about 70 characters | The content is reference-heavy, so scanability beats storytelling | `sites/stripe.md` + URL |
-| Linear | Neutral surfaces with a single accent reserved for state, never for decoration | Keeps a dense tool from looking promotional | `styles/linear.md` |
-| Pond Design | Editorial headline pairing: high-contrast display over a quiet text face | Gives the changelog and guides a voice without slowing the reference pages | `sites/pond-design.md` + URL |
+| Reference | Slot | What to borrow | Why it fits | Source |
+|---|---|---|---|---|
+| Stripe Docs | Lead, on topic | Two-column reading layout with a sticky right rail for anchors; body measure held to about 70 characters | The content is reference-heavy, so scanability beats storytelling | `sites/stripe.md` + URL |
+| Linear | Adjacent | Neutral surfaces with a single accent reserved for state, never for decoration | Keeps a dense tool from looking promotional | `styles/linear.md` |
+| Pond Design | Wildcard | Editorial headline pairing: high-contrast display over a quiet text face | Gives the changelog and guides a voice without slowing the reference pages | `sites/pond-design.md` + URL |
+
+Wildcard seed: `devtool-docs 2026-12-21`
 
 ## Direction
 - Palette: bone surface, ink text, one brass accent for links and current state.
@@ -104,7 +108,7 @@ Hand to design-atlas-ui to write DESIGN.md and build the shell.
 
 ## Worked example, copying
 
-Request: "Need an icon set I can ship in a commercial React app, ideally one Claude Code can fetch over MCP."
+Request: "Need an icon set I can ship in a commercial React app, ideally one my coding agent can fetch over MCP."
 
 The same template, with the "References" table describing the sets and the "Copying someone's code or assets" section carrying the licence conditions:
 
