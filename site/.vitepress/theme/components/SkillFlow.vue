@@ -1,4 +1,6 @@
 <script setup>
+import SkillIcon from './SkillIcon.vue';
+
 // How the five Design Atlas skills hand work to each other on one design job.
 const stages = [
   {
@@ -37,7 +39,7 @@ const stages = [
         <p class="skill-flow-step"><span>{{ stage.no }}</span> {{ stage.verb }}</p>
         <ul>
           <li v-for="s in stage.skills" :key="s.name + stage.no" :class="{ 'skill-flow-or': s.or }">
-            <a :href="`#${s.slug}`">{{ s.name }}</a>
+            <a :href="`#${s.slug}`"><SkillIcon :slug="s.slug" />{{ s.name }}</a>
             <span>{{ s.note }}</span>
           </li>
         </ul>
@@ -114,6 +116,8 @@ const stages = [
 
 .skill-flow ul a {
   display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
   min-height: 2rem;
   align-items: center;
   font-size: 1.0625rem;
