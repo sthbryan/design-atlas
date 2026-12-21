@@ -1,6 +1,6 @@
 ---
 title: Carbon Design System
-description: "IBM's Apache-2.0 system: about 50 components, 2,775 icons and 1,576 pictograms, llms.txt, and an IBMid-gated MCP."
+description: "IBM's Apache-2.0 system: about 50 components, 2,788 icons and 1,584 pictograms at review, llms.txt, and an IBMid-gated MCP."
 url: https://carbondesignsystem.com
 type: design-system
 formats: design system · icon library · MCP
@@ -8,9 +8,9 @@ topics: [components, icons, documentation, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, llms-txt, skill]
 pricing: free
-licence: Free. The main monorepo (`carbon-design-system/carbon`) and the npm packages, including `@carbon/icons` and `@carbon/pictograms`, are Apache-2.0. The Carbon MCP server is a free public preview, but it needs an IBMid, and people outside IBM have to request access. Apache-2.0 grants no trademark rights, so keep the IBM name and logo out of your product.
+licence: Free. The main monorepo (`carbon-design-system/carbon`) and the npm packages, including `@carbon/icons` and `@carbon/pictograms`, are Apache-2.0. The Carbon MCP server needs an IBMid (w3id for IBMers) for OAuth. Apache-2.0 grants no trademark rights, so keep the IBM name and logo out of your product.
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [iconoir, astryx, shadcn-ui, component-gallery, design-system-checklist]
 ---
@@ -20,7 +20,7 @@ related: [iconoir, astryx, shadcn-ui, component-gallery, design-system-checklist
 
 ## What it is
 
-Carbon is IBM's open-source design system, built on the IBM Design Language and maintained by a core team at IBM. The docs cover foundations (colour, 2x grid, typography, spacing, shape, motion and four themes: White, G10, G90 and G100), about 50 components, from accordion and data table to UI shell and the newer AI label and AI skeleton, and 15 patterns such as empty states, filtering, forms, loading, login and status indicators. There are also data-visualisation guidelines. Code ships as `@carbon/react`, `@carbon/web-components` and an Angular version, with a community Vue port. There are also Carbon Charts, Carbon for IBM Products and a Carbon AI Chat library. Design kits are in Figma. The icon package holds 2,775 icons and the pictogram package 1,576, according to their metadata files.
+Carbon is IBM's open-source design system, built on the IBM Design Language and maintained by a core team at IBM. The docs cover foundations (colour, 2x grid, typography, spacing, shape, motion and four themes: White, G10, G90 and G100), about 50 components, from accordion and data table to UI shell and the newer AI label and AI skeleton, and 15 patterns such as empty states, filtering, forms, loading, login and status indicators. There are also data-visualisation guidelines. Code ships as `@carbon/react`, `@carbon/web-components` and an Angular version, with a community Vue port. There are also Carbon Charts, Carbon for IBM Products and a Carbon AI Chat library. Design kits are in Figma. The icon package holds 2,788 icons and the pictogram package 1,584, according to their metadata files.
 
 ## When to open it
 
@@ -40,7 +40,7 @@ Carbon is IBM's open-source design system, built on the IBM Design Language and 
 ## Using it with agents
 
 - `/llms.txt` is a clean index of every foundation, component, pattern, framework and source package. It is the easiest free way to ground an agent.
-- Carbon MCP (`https://mcp.carbondesignsystem.com/mcp`) has four tools: `docs_search`, `code_search`, `get_charts` and `labs_search`. It sits behind IBMid OAuth and gives you a bearer token and session header, and Carbon adds a `carbon-builder` skill for Bob and other clients. It is in public preview, and people outside IBM must request access first.
+- Carbon MCP (`https://mcp.carbondesignsystem.com/mcp`) has five tools: `code_audit`, `code_search`, `docs_search`, `get_charts` and `labs_search`. It uses IBMid OAuth (w3id for IBMers) and gives you a bearer token and session header, and Carbon adds a `carbon-builder` skill for Bob and other clients. People without an IBMid can create one.
 - Without MCP, `npm i @carbon/react @carbon/icons-react` and the React Storybook are enough for an agent to generate valid Carbon code.
 
 ## Watch out for

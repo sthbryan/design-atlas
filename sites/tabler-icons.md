@@ -1,6 +1,6 @@
 ---
 title: Tabler Icons
-description: Over 6,200 MIT outline and filled icons on a 2px grid, with packages for every major framework and llms.txt docs.
+description: 7,009 MIT outline and filled icons at review on a 2px grid, with packages for every major framework and llms.txt docs.
 url: https://tabler.io/icons
 type: icon-library
 formats: icon library
@@ -10,7 +10,7 @@ agent: [llms-txt]
 pricing: freemium
 licence: Free. The icon source is MIT for personal and commercial use. Optional paid bundles ($9 for compiled PNG, PDF and web font files; $69 for an all-products package with premium templates and illustrations) are one-time payments that support the project
 licence_class: open-source-permissive
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [lucide, feather, iconify, hugeicons, shadcn-ui]
 ---
@@ -20,7 +20,7 @@ related: [lucide, feather, iconify, hugeicons, shadcn-ui]
 
 ## What it is
 
-Tabler Icons is one of the largest free outline icon sets, made by Paweł Kuna (codecalm) as part of the Tabler open-source products alongside a Bootstrap admin kit. At review the site listed 6,220 icons in version 3.48.0 (released 22 September 2026): 5,166 outline icons and a smaller filled set. Every icon sits on a 24×24 grid with a 2px stroke. The GitHub repository `tabler/tabler-icons` has about 21,800 stars, and `@tabler/icons-react` was downloaded about 11 million times in the month before review.
+Tabler Icons is one of the largest free outline icon sets, made by Paweł Kuna (codecalm) as part of the Tabler open-source products alongside a Bootstrap admin kit. At review the site listed 7,009 icons in version 3.60.0, in outline and filled styles. Every icon sits on a 24×24 grid with a 2px stroke. The GitHub repository `tabler/tabler-icons` has about 23,100 stars, and `@tabler/icons-react` was downloaded about 24 million times in the month before review.
 
 ## When to open it
 
@@ -40,8 +40,8 @@ Tabler has good agent support at the docs level. `docs.tabler.io/llms.txt` index
 
 ## Watch out for
 
-- Counts disagree: the icon site says 6,220 while the docs still say "over 5,000"
-- Only about a sixth of the icons have a filled version, so a design that relies on filled active states will run into gaps
+- Counts differ across pages: the icon site listed 7,009 at review while some older docs and posts give lower numbers
+- Filled variants exist for only a fraction of the set, so a design that relies on filled active states will run into gaps
 - The page carries promotions, including a link to a third-party paid icon library. That is advertising, not part of the free set
 - The full web font is large; use tree-shaken components or a subset for production
 - Svelte has two packages (`@tabler/icons-svelte` for Svelte 4 and `@tabler/icons-svelte-runes` for Svelte 5); pick the right one

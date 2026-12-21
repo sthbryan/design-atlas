@@ -37,7 +37,7 @@ How sites document components, design systems and style — for human readers an
 - [Brand Center Gallery](../sites/brand-center-gallery.md) — Gallery of real brand guidelines sites, portals and press kits with current screenshots and notes on what each does well.
 - [Butterick's Practical Typography](../sites/practical-typography.md) — Online book of opinionated practical typography rules, with a ten-minute summary, key rules and advice on text, layout and page composition.
 - [Can I Email](../sites/can-i-email.md) — Support tables for HTML and CSS features across email clients, with client scores and test data on GitHub.
-- [Carbon Design System](../sites/carbon-design-system.md) — IBM's Apache-2.0 system: about 50 components, 2,775 icons and 1,576 pictograms, llms.txt, and an IBMid-gated MCP.
+- [Carbon Design System](../sites/carbon-design-system.md) — IBM's Apache-2.0 system: about 50 components, 2,788 icons and 1,584 pictograms at review, llms.txt, and an IBMid-gated MCP.
 - [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md) — Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.
 - [Claude Code](../sites/claude-code.md) — Anthropic's coding agent page, using a warm cream canvas, oversized serif title and a sidebar UI mockup.
 - [Clerk](../sites/clerk.md) — User management API reference: frontend, backend and platform APIs separated by intended use, with llms.txt published.

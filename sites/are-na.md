@@ -8,9 +8,9 @@ topics: [inspiration, agents-and-prompts]
 verdict: very-useful
 agent: [mcp, llms-txt, cli, api]
 pricing: freemium
-licence: "Free Guest plan up to 200 blocks; Premium $7/month or $70/year; Supporter $120/year; students get 50% off for two years. Proprietary terms (effective 8 November 2023): personal, non-commercial viewing licence, no scraping or crawling, no abusive API use. Its robots.txt signals search yes, AI training no. The SDK repo is MIT; the MCP and CLI repos carried no licence file at review"
+licence: "Free Guest plan up to 200 blocks; Premium $7/month or $70/year; Plus Plus $150/year; students get 50% off for two years. Proprietary terms (effective 8 November 2023): personal, non-commercial viewing licence, no scraping or crawling, no abusive API use. Its robots.txt signals search yes, AI training no. The SDK repo is MIT; the MCP and CLI repos carried no licence file at review"
 licence_class: proprietary-paid
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [cosmos, pinterest, designspiration, posts-design]
 ---
@@ -20,7 +20,7 @@ related: [cosmos, pinterest, designspiration, posts-design]
 
 ## What it is
 
-Are.na is an independent platform, running for about 15 years at review, for collecting images, text, links and files into "channels" and linking ideas over time, alone or with others. Each saved item is a "block", and one block can sit in many channels, so collections connect across users. A small core team runs it (Charles Broskoski, Daniel Pianetti, Damon Zucconi and Meg Miller), and it publishes a printed Annual. Designers, artists, students and researchers use it for slow, research-style mood boards rather than feeds.
+Are.na is an independent platform, running for 15 years and 117 days at review, for collecting images, text, links and files into "channels" and linking ideas over time, alone or with others. Each saved item is a "block", and one block can sit in many channels, so collections connect across users. A small core team runs it (Charles Broskoski, Daniel Pianetti, Damon Zucconi and Meg Miller), and it publishes a printed Annual. Designers, artists, students and researchers use it for slow, research-style mood boards rather than feeds.
 
 ## When to open it
 

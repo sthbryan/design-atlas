@@ -10,7 +10,7 @@ agent: [mcp]
 pricing: free
 licence: free; GNU GPL (source GPL v2 or later, binaries distributed under GPL v3; Cycles is Apache-2.0). What you make, including `.blend` files, belongs to you. Published add-ons must be GPL-compatible
 licence_class: open-source-copyleft
-reviewed: 2026-09-25
+reviewed: 2026-12-21
 status: active
 related: [poly-haven, gltf-report, threejs, spline, 3dicons]
 ---
@@ -20,7 +20,7 @@ related: [poly-haven, gltf-report, threejs, spline, 3dicons]
 
 ## What it is
 
-Blender is the free, open-source 3D suite developed by the Blender Foundation and its community. It covers modelling, sculpting, UV unwrapping, texture painting, rigging, animation, simulation, Geometry Nodes, compositing, video editing, and two renderers: Cycles, a path tracer, and EEVEE, a real-time engine. The current release at review was 5.2.2 LTS. The site highlights Geometry Nodes physics, remote asset libraries and a more memory-efficient Cycles texture cache among recent development work. The official extensions platform listed 1,187 add-ons and 267 themes. Blender runs without registration, and the foundation is funded by donations and corporate members.
+Blender is the free, open-source 3D suite developed by the Blender Foundation and its community. It covers modelling, sculpting, UV unwrapping, texture painting, rigging, animation, simulation, Geometry Nodes, compositing, video editing, and two renderers: Cycles, a path tracer, and EEVEE, a real-time engine. The current release at review was 5.3. The official extensions platform lists more than a thousand add-ons and a few hundred themes. Blender runs without registration, and the foundation is funded by donations and corporate members.
 
 ## When to open it
 

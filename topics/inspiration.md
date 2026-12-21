@@ -145,7 +145,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Cool Backgrounds](../sites/coolbackgrounds.md) — Collection of browser tools for generating colourful backgrounds, gradients, particles and images for blogs, social and websites.
 - [Coolors](../sites/coolors.md) — Palette generator and visualizer for trying color sets on UI, branding, typography and pattern mockups.
 - [Cooper Hewitt Collection](../sites/cooper-hewitt.md) — Smithsonian Design Museum collection of 215,000+ objects across 30 centuries of design, searchable online with images and some open data.
-- [Cosmos](../sites/cosmos.md) — Ad-free mood-board platform with hex-colour and visual-similarity search, AI-image filtering and source captions; Premium $8/month.
+- [Cosmos](../sites/cosmos.md) — Ad-free mood-board platform with hex-colour and visual-similarity search, AI-image filtering and source captions; Plus $8/month.
 - [Cotool](../sites/cotool.md) — Security AI landing page with a saturated blue field, dotted terrain artwork and a highlighted phrase inside its hero headline.
 - [Cover Art Archive](../sites/cover-art-archive.md) — Internet Archive and MusicBrainz project with a large community-curated archive of release cover art and a documented API.
 - [Covering Photography](../sites/covering-photography.md) — Archive and resource on the relationship between photography history and book cover design, browsable by photographer, author, publisher and genre.
@@ -160,7 +160,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [CSSline](../sites/cssline.md) — A long-running web design gallery with tagged site previews, a tag browser and direct links to current sites.
 - [CTA Gallery](../sites/cta-gallery.md) — Calls-to-action pulled from real sites and classified by business function, with copywriting tips alongside.
 - [Cue](../sites/cue-design.md) — Hand-picked web interaction and UI component references with motion demos and prompts for recreating them.
-- [Curated](../sites/curated-design.md) — Live-site gallery filtered by industry and style, with a separate section library for comparing page blocks.
+- [Curated](../sites/curated-design.md) — Live-site gallery of 2,946 websites filtered by industry and style, with a section library for comparing page blocks.
 - [Curations Supply](../sites/curations-supply.md) — Panda Network's directory of about 290 curated galleries, type, colour, UX and component sites, each with a logo, screenshot and one-line summary.
 - [CyberBrokers](../sites/cyberbrokers.md) — A sci-fi IP site built as a fictional futuristic OS, with holographic interfaces and glitchy components.
 - [Cyberpunk 2077](../sites/cyberpunk-2077.md) — The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.
@@ -192,7 +192,7 @@ Galleries of real interfaces, sites and components to look at before designing y
 - [Destiny](../sites/destiny.md) — Bungie's sci-fi shooter site pairs a dark, immersive palette with large-scale world imagery and a dense interface.
 - [Detail](../sites/detail.md) — A software-quality landing page built around a stark diagonal chart graphic and short product evidence.
 - [Detail (detail.design)](../sites/detail-design.md) — About 130 curated interface details (interaction, copy, accessibility, motion) with an installable agent skill for polish.
-- [Details](../sites/details.md) — About 3,155 hand-tagged captures of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.
+- [Details](../sites/details.md) — About 3,784 hand-tagged captures at review of website heroes, loaders, transitions and scroll effects, plus a paid code Vault and MCP.
 - [Devault ASCII](../sites/devault-ascii.md) — Browser generator that redraws an image or video as ASCII, braille, halftone dots or dither, with CRT-style finishing controls and a hold-to-compare toggle.
 - [DevDojo](../sites/devdojo.md) — Inspiration library of 3,960 real website sections with a public JSON API, plus fonts and design styles.
 - [Dhruv Deora](../sites/dhruv-deora.md) — A playful portfolio pairing editorial typography and colorful project tiles with small pixel-art interactions.
