@@ -26,6 +26,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Anim8](../sites/anim8.md) — Browser editor that traces video into editable animated SVG and Lottie; MCP and CLI on Pro.
 - [Animated Icons](../sites/animated-icons.md) — 4,000+ recolourable Lottie/SVG/GIF icons; free tier plus one-time All-Access, no attribution needed.
 - [AppShot Gallery](../sites/appshot-gallery.md) — 828 real App Store listing screenshot sets and icons, filterable by genre, style and tone, plus an MCP for search and screenshot generation.
+- [Arabic Design Archive](../sites/arabic-design-archive.md) — Documentary archive of Arabic design and visual culture, filterable by material and creator, with high-resolution requests and donations.
 - [Artboard Studio](../sites/artboard-studio.md) — Browser mockup editor with 5,000+ device, apparel, packaging, print and branding scenes, video mockups, a Figma plugin and AI generation.
 - [ASCII Magic](../sites/ascii-magic.md) — Browser image and video studio for ASCII, dithering, mosaics and visual effects, with an MCP server for agents.
 - [ASCII Studio](../sites/ascii-studio.md) — Turns images, GIFs and video into ASCII animation and exports a self-contained React component.
@@ -52,6 +53,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [DesignEng](../sites/designeng-tools.md) — About 200 design-engineering links by category (component kits, icons, tools, agent skills, inspiration, people) with pricing filters and saves.
 - [Devault ASCII](../sites/devault-ascii.md) — Browser generator that redraws an image or video as ASCII, braille, halftone dots or dither, with CRT-style finishing controls and a hold-to-compare toggle.
 - [Devicon](../sites/devicon.md) — MIT set of language and dev-tool logos as SVG and a font, made for tech-stack rows.
+- [Diseño Nacional](../sites/diseno-nacional.md) — Free graphic design archive of Chile with about 5,000 images from 1840 to 2000 across posters, editorial, advertising, brands and illustration.
 - [Dither Garden](../sites/dither-garden.md) — Browser dithering studio with classic diffusion, ordered and noise-based patterns, plus text export.
 - [Dither Me This](../sites/doodad-dither-me-this.md) — Browser image dithering tool with retro palette presets and controls for diffusion, ordered and random patterns.
 - [Ditherland](../sites/ditherland.md) — Browser editor for dithering images and video, plus an animated generator with pixel, palette and tone-curve controls.
@@ -70,9 +72,11 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Fontsource](../sites/fontsource.md) — 2,100 open fonts packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.
 - [Frame](../sites/framegui.md) — Free open-source native media workspace that converts video, audio and images with FFmpeg, processed locally.
 - [Freesound](../sites/freesound.md) — 738,000+ Creative Commons sounds with a v2 API, per-file licences and Gen AI opt-out preferences; downloads need an account.
+- [Frutiger Aero Archive](../sites/frutiger-aero-archive.md) — Digital museum of Frutiger Aero and 2000s styles, with wallpapers, icons, resources, music, videos, history pages and a forum.
 - [Fusion Pixel Font](../sites/fusion-pixel-font.md) — Open pixel family in 8, 10 and 12px with pan-Latin and CJK coverage, built from six sources and shipped in eleven file formats.
 - [Galmuri](../sites/galmuri.md) — Pixel font family in six cuts covering all 11,172 Hangul syllables, installed via npm or one CSS link and licensed under the OFL.
 - [GetIllustrations](../sites/getillustrations.md) — Library of 130,000+ vector illustrations and icons in many styles, with free assets, paid licences, MCP and a REST API.
+- [GifCities](../sites/gifcities.md) — Internet Archive search engine over millions of animated GIFs saved from GeoCities pages, with semantic search for visual motifs.
 - [gifenc](../sites/gifenc.md) — Small, fast pure-JavaScript GIF encoder with a color quantizer and palette mapping, for canvas frames in browser or Node.
 - [gltf.report](../sites/gltf-report.md) — Drop in a GLB to inspect, validate, script and Draco/Meshopt-compress it locally, built on glTF Transform.
 - [GOATED UI](../sites/goated-ui.md) — Free gallery of live websites and Open Graph cards, with category pages and detail records linking to original sites.

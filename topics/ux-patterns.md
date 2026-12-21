@@ -63,6 +63,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Firefly Builds](../sites/firefly-builds.md) — A personal developer portfolio with a command-palette prompt, a pull-cord motif and separate serious and playful projects.
 - [Flit](../sites/flit.md) — A polished macOS dictation product site with detailed interaction demos, feature explanations and a published voice-input workflow for coding agents.
 - [FlowMapp](../sites/flowmapp.md) — Website planning tool for sitemaps, user flows, wireframes, content and estimates, with a free project and paid plans.
+- [Game UI Database](../sites/game-ui-database.md) — Searchable library of 2,040 games and 80,799 screens, with categories for HUDs, maps, menus, tutorials and controls.
 - [Ghost](../sites/ghost.md) — Open source publishing platform with a creator-discount pricing page, a member-count control and paid Ghost(Pro) hosting.
 - [Glisse](../sites/glisse.md) — MIT React components that reproduce Apple's Liquid Glass in the browser — switch, slider, tab bar, menu, input and the glass surface itself.
 - [Good UI](../sites/good-ui.md) — 141 conversion patterns backed by 642 shared A/B tests; the effect sizes are paywalled.
@@ -90,6 +91,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Laws of UX](../sites/laws-of-ux.md) — 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
 - [laws-of-ux-lou](../sites/laws-of-ux-lou.md) — Agent skill that critiques a mockup, screen or flow through two to four Laws of UX, one reference file per law, and validates the written critique.
 - [Layers](../sites/layers.md) — Community where designers post product and web work, with profiles, teams and a job board; Plus from $6/month.
+- [Legible London](../sites/legible-london.md) — TfL's pedestrian wayfinding system page, showing maps, 5 and 15 minute walking maps and monolith, midilith and digilith formats.
 - [Luma Events](../sites/luma-events.md) — Event platform with a Spanish-language landing page built around floating invitation cards, a centered headline and a clear create-event path.
 - [Lyssna](../sites/lyssna.md) — User research platform for usability tests, card sorts, surveys and interviews, with an MCP server on every plan including Free.
 - [Maze](../sites/maze.md) — User and market research platform for testing prototypes, live sites and mobile apps, with AI analysis and an MCP server.
