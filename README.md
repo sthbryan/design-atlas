@@ -42,7 +42,7 @@ Five skills (4.2.0) in the open Agent Skills format:
 | Skill | What it does |
 |---|---|
 | [`design-atlas-research`](skills/design-atlas-research/SKILL.md) | Studies three to five references and style files and writes one visual direction. Can capture public pages headlessly with `shot.mjs`. |
-| [`design-atlas-ui`](skills/design-atlas-ui/SKILL.md) | Builds and reviews UI from an Atlas brief and validates the fifteen-section Atlas `DESIGN.md`. |
+| [`design-atlas-ui`](skills/design-atlas-ui/SKILL.md) | Writes, applies and validates the strict fifteen-section Atlas `DESIGN.md`, and builds or reviews UI in projects that use it. |
 | [`design-atlas-studio`](skills/design-atlas-studio/SKILL.md) | Standalone design skill: mockups, colour roles, build, stress tests and review. |
 | [`design-atlas-slop`](skills/design-atlas-slop/SKILL.md) | Scores how generic a page looks from 0 to 100: a headless scan (40%) and a blind jury your agent runs (60%). |
 | [`design-atlas-voice`](skills/design-atlas-voice/SKILL.md) | Writes and edits marketing and interface copy, flags AI tells and checks that a rewrite keeps every fact. English and Spanish. |

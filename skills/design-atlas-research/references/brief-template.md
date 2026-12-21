@@ -26,7 +26,8 @@ Atlas: <local clone at PATH | bundled snapshot, latest review DATE>
 Wildcard seed: <project and date passed to --seed, or "none: convention requested">. Drop the Slot column and this line for library, icon or font picks.
 
 ## Direction
-- Palette: <roles and the accent>
+<when the user hasn't chosen yet: two or three options, one line each, with the lead reference and the tradeoff, instead of the lines below>
+- Palette: <strategy, roles and the main colour>
 - Type: <display and body pairing>
 - Spacing and shape: <density, radius>
 - Motion: <timing and what moves>
@@ -47,7 +48,7 @@ Wildcard seed: <project and date passed to --seed, or "none: convention requeste
 - <pages, styles or sites not read, and what would settle them>
 
 ## Next step
-<one line: hand to the builder skill (`design-atlas-studio` or `design-atlas-ui`), ask the user a question, or done>
+<one line: hand to `design-atlas-studio`, or to `design-atlas-ui` when the project uses the strict fifteen-section DESIGN.md, ask the user a question, or done>
 ```
 
 Rules for the cells:

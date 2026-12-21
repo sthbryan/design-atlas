@@ -14,7 +14,6 @@ Colour is a role system, not a palette of pretty hex values. Define what each co
 - [Surfaces, elevation and gradients](#surfaces-elevation-and-gradients)
 - [Accessibility details](#accessibility-details)
 - [Perceptual checks](#perceptual-checks)
-- [Checklist](#checklist)
 
 ## Roles before values
 
@@ -128,16 +127,3 @@ WCAG 2.2 AA is the floor:
 - **Ramps.** Build a shade ramp from its middle step first, then the two ends, then fill between. A good ramp has even perceptual steps between neighbours, in colour and in greyscale.
 - **Derive, do not hard-code.** Record how roles are produced (text is the best-contrast option on its surface, hover is the accent mixed toward the text colour with `color-mix()`, ramp roles are pinned by step) so regenerating the palette keeps every mapping.
 - **APCA as a second opinion.** WCAG 2 ratios remain the compliance answer. APCA predicts readability better in two known places: it rates light text on dark grounds lower than WCAG 2 does, and white text on saturated mid-tones such as orange higher. Useful starting floors are Lc 90 preferred and 75 minimum for body text, 60 for other content text, 45 for large headings, and 30 for placeholder and disabled text. When the two disagree, meet WCAG 2 and treat the APCA result as a reason to adjust weight, size or tone. The APCA constants carry their own licence, so do not copy its implementation into a project.
-
-## Checklist
-
-- Roles named by purpose with light and dark values.
-- Neutrals tinted toward the brand; secondary text on coloured surfaces tinted from that surface.
-- Contrast measured for text (4.5:1), large text (3:1), control edges (3:1) and focus (3:1) in every theme and over images.
-- One accent with assigned jobs; hover and pressed states still pass contrast.
-- Status colours paired with icon and label, tested without colour.
-- Data palette distinct in lightness, consistent across charts, with a non-visual alternative.
-- Shadows soft, offset, tinted and limited to elevation levels; no glows or gradient text unless the brief or DESIGN.md asks for it.
-- Glass only where content scrolls beneath; fallback opaque; contrast verified.
-- Theme switching, `color-scheme`, `theme-color` and native controls checked.
-- No colour-only state, no pure-grey text on colour, no opacity text hacks.

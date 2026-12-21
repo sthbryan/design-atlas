@@ -13,7 +13,6 @@ Typography carries most of the interface. Get the scale, line-height, weight and
 - [Truncation and overflow](#truncation-and-overflow)
 - [Links, punctuation and detail](#links-punctuation-and-detail)
 - [Accessibility and performance](#accessibility-and-performance)
-- [Checklist](#checklist)
 
 ## Families and loading
 
@@ -127,16 +126,3 @@ Rules:
 - Preload the primary font, avoid loading fonts below the fold, use `font-display: swap`, and measure CLS from font swap. A flash of unstyled text is better than invisible text for seconds.
 - A wall of text with no headings, lists or spacing needs structure before font changes.
 - Report typography evidence at its real level: written in source, computed in the browser (including which font actually loaded), or seen in the rendered glyphs.
-
-## Checklist
-
-- One to three families, every used weight loaded, fallbacks defined.
-- Semantic role scale, heading levels descend, no random sizes.
-- Line-height unitless and adequate for wrapping text.
-- Measure capped, headings balanced, no orphans or widows at target widths.
-- Light weights only at 28px and above; 400 or heavier below.
-- Tracking by size; body tracking zero; natural case in source.
-- Numerals tabular where values change or compare.
-- Truncation has a way back; long words and URLs break; no overflow at 320px or 200% zoom.
-- Links underlined in prose; focus visible; contrast measured.
-- Inputs at 16px on iOS; fonts preloaded and swapped; CLS checked.

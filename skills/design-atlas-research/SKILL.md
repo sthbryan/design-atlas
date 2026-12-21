@@ -22,7 +22,7 @@ Defaults:
 
 ## What is in the atlas
 
-Keep the bundled data files out of context. `references/catalog.json`, `references/search-index.json` and `references/styles-index.json` are lookup tables of hundreds of kilobytes; never open them whole. Query them with `scripts/query.mjs` or the filtered `jq` commands in `references/query-recipes.md`, so only matching rows reach the conversation.
+Keep the bundled data files out of context. `references/catalog.json`, `references/search-index.json` and `references/styles-index.json` are lookup tables of hundreds of kilobytes; never open them whole. Query them with `scripts/query.mjs`, so only matching rows reach the conversation.
 
 - **Index**: `sites.json`, `llms-full.txt` or the bundled `references/catalog.json`, one record per reviewed site.
 - **Hub**: `topics/<slug>.md`, a curated entry point with "Start here", "Patterns worth reusing" and "Pitfalls".
@@ -100,7 +100,7 @@ node "$SKILL_DIR/scripts/query.mjs" --slug iconoir,icons0 --full
 
 `--search` ranks results offline against `references/search-index.json`. It folds plurals, expands design synonyms and corrects typos. Licence and price words in the query, such as `free` or `commercial`, add their filter automatically unless you set that filter yourself; pass `--no-auto-filter` to rank every site. Add `--explain` with `--search` to see how each row scored: base score, boosts, matched terms and synonyms, and auto filters. For a whole visual direction, start with `--type gallery,website` so tools and component kits do not push real websites out of the results. Widen the type only for a specific need. A named style with fewer than two reviewed sites that mention it gets a limited-coverage warning on stderr; the header's `search.coverage` and `search.style_sources` name the style sources to check instead.
 
-Without Node, filter `llms-full.txt` or the catalog with grep or jq. `references/query-recipes.md` has the commands.
+`references/query-recipes.md` lists the field values, the remaining flags and cheap ways to read a page.
 
 **Styles.** When the shortlist has brands whose look you want to study, start with the bundled index. It always ships with this skill:
 
@@ -140,7 +140,7 @@ Use the project name and today's date as the seed, write the seed in the brief, 
 
 From each source, take a move ("long captions set under every photo, like a museum label"), never the look itself. Keep one source as the lead and let the others change details: an average of five references reads like none of them.
 
-Read "When to open it", "Using it with agents", "Watch out for" and "Reusable ideas" (`grep -n '^## ' sites/<slug>.md` lists the sections). If the user has no direction yet, offer two or three distinct options. Give each one a reference, the reason it fits and a tradeoff, and recommend one. If the user already chose a direction, use it.
+Read "When to open it", "Using it with agents", "Watch out for" and "Reusable ideas" (`grep -n '^## ' sites/<slug>.md` lists the sections). If the user has no direction yet, prepare two or three distinct options, each with its lead reference, the reason it fits and a tradeoff, and recommend one. Who asks depends on who called: for a builder skill, put the options in the brief and don't ask, because the builder shows them as mockups and gets the one approval. For a user who only wants research, show the options and let them choose. If the user already chose a direction, use it.
 
 #### Health gate: check the shortlist before you close it
 
@@ -192,13 +192,13 @@ Fill `references/brief-template.md`. Its main parts are the references table and
 |---|---|---|---|
 | Linear | Restrained neutral palette with one accent per state | The product is a dense working tool | `sites/linear.md`, style file |
 
-Then write a short **Direction** of five lines at most. Name the palette, the type pairing, the spacing feel, the motion feel and the one signature element. The user builds from this direction.
+Then write a short **Direction** of five lines at most: the palette, the type pairing, the spacing feel, the motion feel and the one signature element. When the choice is still open, write one line per option instead, so the builder's versions can differ in more than structure.
 
 Add a licence line only when the user will paste code, assets or fonts. Name what they may take and what is ideas-only. Otherwise write one sentence: "ideas borrowed, no code or assets copied".
 
 Paraphrase every pattern and name its source. Do not copy install commands from reviewed pages; describe access and gates instead. If another agent asked for the research, return one to three examples, each with its atlas path, live URL, observed pattern, proposed adaptation and source date.
 
-Return the brief to the active workflow. If `design-atlas-studio` or `design-atlas-ui` called this skill, stop here. If the user asked for research and a build and no builder is active, use the skill they named. Otherwise, use `design-atlas-ui` for the Atlas format and `design-atlas-studio` for standalone work. If only one is available, use it where it fits. If neither is available, continue from the brief yourself. Before you make production changes on an open design, show alternative sketches, recommend one and wait for the user's choice, unless the user explicitly leaves the choice to you.
+Return the brief to the active workflow. If `design-atlas-studio` or `design-atlas-ui` called this skill, stop here. If the user asked for research and a build and no builder is active, use the skill they named. Otherwise, use `design-atlas-ui` only when the project has or wants the strict fifteen-section DESIGN.md, and `design-atlas-studio` for everything else. If only one is available, use it where it fits. If neither is available, continue from the brief yourself. Before you make production changes on an open design, show alternative sketches, recommend one and wait for the user's choice, unless the user explicitly leaves the choice to you.
 
 ## Licences for copied code, assets or fonts
 

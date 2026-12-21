@@ -19,7 +19,6 @@ This file covers how controls behave: states, forms, overlays, keyboard, touch a
 - [Touch and pointer](#touch-and-pointer)
 - [Libraries and platform features](#libraries-and-platform-features)
 - [URL and persistence](#url-and-persistence)
-- [Checklist](#checklist)
 
 ## Interactive states
 
@@ -195,18 +194,3 @@ Check what the platform now does natively before writing a widget: `<dialog>` wi
 - Restore form drafts when safe and expected (long forms, checkout); do not restore stale data after explicit clear. Respect privacy when storing drafts.
 - Preferences such as theme or density persist per user in local storage with a system default; server-stored settings follow the project's auth and sync rules.
 - On reload, keep the user where they were: filter state, open panel where meaningful, scroll position after back navigation (unless content changed). Never lose work silently.
-
-## Checklist
-
-- Every control has hover (pointer only), focus-visible, active, disabled and loading states as applicable.
-- Buttons are real buttons; links are real links; icon-only controls have names.
-- Labels visible and associated; placeholders are examples only; inputs 16px on iOS.
-- Validation timing fits the form length, inline errors explain recovery, focus goes to the summary or the single invalid field.
-- Submit enabled until request starts; loading prevents double submit; no form clearing on error.
-- Dialogs trap and return focus, close on Escape, don't nest; destructive dialogs name consequence.
-- Menus, tabs and comboboxes use tested keyboard patterns.
-- Tooltips work on hover and focus, Escape closes, no interactive content.
-- Toasts are non-blocking, pausable, not the only feedback; status announcements use polite live regions.
-- Touch targets adequate, no hover-only functionality, gestures have alternatives.
-- URL reflects shareable view state; back and refresh work.
-- Focus never hidden by sticky elements or overlays; skip link present where useful.

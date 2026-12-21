@@ -18,7 +18,6 @@ Motion is feedback, explanation and continuity. It is not a finishing layer spri
 - [Drawers, sheets and drag](#drawers-sheets-and-drag)
 - [Reduced motion](#reduced-motion)
 - [Performance](#performance)
-- [Checklist](#checklist)
 
 ## Decision gate
 
@@ -165,7 +164,8 @@ Before deleting an animation, check what depends on it: an element whose resting
 - Momentum flings and bouncy springs belong to gesture releases. Drag-and-drop reorder needs keyboard and single-pointer alternatives, not only mouse dragging.
 - Hold-to-confirm (delete, record, emergency stop) uses linear progress during the hold, because it represents real time. Releasing early cancels quickly with ease-out. Completion fires once, with a clear state change and undo where possible.
 - Gesture-only controls need an equivalent visible or keyboard path under WCAG 2.2. Do not hide the only action behind a swipe.
-- Test gestures on a real phone, not a trackpad simulation. Hit targets stay at least 44px on touch; enlarge the invisible hit area of small visual controls with a pseudo-element on the label or button.
+- Drive the sheet and its backdrop from the same progress, so reversing halfway reverses the dimming too. On cancellation restore both layers and the original focus target.
+- Test gestures on a real phone, not a trackpad simulation: drag slowly, reverse halfway and release. Hit targets stay at least 44px on touch; enlarge the invisible hit area of small visual controls with a pseudo-element on the label or button.
 
 ## Reduced motion
 
@@ -184,22 +184,3 @@ Before deleting an animation, check what depends on it: an element whose resting
 - Test animation on a real mobile device or with CPU throttling. A 60fps desktop monitor and fast laptop hide jank that appears on mid-range phones.
 - `node scripts/shot.mjs <url> --local --motion` flags elements that jump in a single frame; `unsure` entries may be script-driven tweens, so look at those. Headless capture often samples at about 10 frames a second, so a clean result is not proof of smoothness.
 - If motion feels wrong and you cannot name why, slow it down 2 to 5 times in DevTools or record and scrub it frame by frame. Check origin, coordinated properties and whether the exit is slower than the enter.
-
-## Checklist
-
-- Every animation passes the frequency and purpose gate; keyboard-initiated actions do not animate.
-- Durations and curves come from tokens; no one-off timings or built-in weak ease-out.
-- Enter and exit use ease-out; move on screen uses ease-in-out; loops use linear; no ease-in on UI.
-- No scale(0); entrances use opacity with 0.95 to 0.97 scale or 8 to 12px travel.
-- Exits are faster and smaller than enters.
-- Popovers scale from trigger; modals from centre.
-- Press feedback exists on pressable controls; disabled controls do not move.
-- Hover effects gated to fine pointers; hover changes use tokens, not opacity-only buttons.
-- Tooltips keyboard accessible, Escape closes, no interactive content inside.
-- Focus is not animated slowly; focus ring immediate.
-- Springs default to no bounce; bounce only after momentum.
-- Stagger 30 to 80ms, one group per view, non-blocking.
-- Gestures track 1:1, preserve velocity, have keyboard/tap alternative, respect touch-action.
-- Drag slowly, reverse halfway and release. Drive the sheet and its backdrop from the same progress so the dimming reverses immediately. On cancellation restore both layers and the original focus target.
-- `prefers-reduced-motion` path exists and keeps the interface usable.
-- Transform and opacity animation only for continuous motion; measured jank on mobile is fixed or the animation removed.

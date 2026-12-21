@@ -1,13 +1,10 @@
 # Query recipes
 
-Commands for filtering the atlas without `scripts/query.mjs`, and for reading pages cheaply. Run them from the atlas root, or swap `sites.json` for this skill's `references/catalog.json`, which has the same shape.
+Field values, script flags and cheap ways to read a page. Run the page commands from the atlas root.
 
 ## Contents
 
 - [Field values](#field-values)
-- [jq over sites.json or the catalog](#jq-over-sitesjson-or-the-catalog)
-- [grep over llms-full.txt](#grep-over-llms-fulltxt)
-- [grep over the catalog](#grep-over-the-catalog)
 - [Reading a page](#reading-a-page)
 - [Reading a hub without its All sources](#reading-a-hub-without-its-all-sources)
 - [Script flags](#script-flags)
@@ -31,59 +28,6 @@ Commands for filtering the atlas without `scripts/query.mjs`, and for reading pa
 The vocabularies live in the atlas's `scripts/build.mjs` and `CONTRIBUTING.md`. When a value here is missing from the data, or the data has one not listed, trust the data.
 
 `licence` is free text with the details behind `licence_class`. `reviewed` is the date every fact on the page was checked, and `stale_after` moves the due date earlier or later than 180 days after it.
-
-## jq over sites.json or the catalog
-
-Shippable icon sets, with channels and dates:
-
-```sh
-jq -r '.sites[] | select(.topics|index("icons"))
-  | select(.licence_class|IN("public-domain","open-source-permissive","cc-attribution"))
-  | [.path,.verdict,(.agent|join(",")),.licence_class,.reviewed] | @tsv' sites.json
-```
-
-Swap in these selectors as needed:
-
-| Need | Selector |
-|---|---|
-| Any agent channel | `select(.agent|length>0)` |
-| An MCP server | `select(.agent|index("mcp"))` |
-| Free to start | `select(.pricing|IN("free","freemium"))` |
-| Useful or better | `select(.verdict!="niche")` |
-| Look-only | `select(.licence_class=="not-stated")` |
-| Keyword in the description | `select(.description|test("oklch";"i"))` |
-
-Site counts per hub, to spot thin hubs:
-
-```sh
-jq -r '[.sites[].topics[]] | group_by(.) | map("\(.[0]) \(length)")[]' sites.json
-```
-
-Licence text for a few picks:
-
-```sh
-jq -r '.sites[] | select(.slug|IN("iconoir","icons0")) | "\(.slug): \(.licence)"' sites.json
-```
-
-## grep over llms-full.txt
-
-Each site line ends with `type: …; topics: …; verdict: …; agent: …; licence: …; reviewed: …`. Anchor on the field name, because a bare word also matches descriptions.
-
-```sh
-grep 'topics: [^;]*icons' llms-full.txt | grep -E 'licence: (public-domain|open-source-permissive|cc-attribution);'
-grep 'topics: [^;]*components' llms-full.txt | grep 'agent: [^;]*mcp'
-grep 'topics: [^;]*motion' llms-full.txt | grep -v 'agent: none;' | grep -v 'verdict: niche'
-```
-
-## grep over the catalog
-
-The catalog holds one site per line, so grep works on it too:
-
-```sh
-grep '"topics":\[[^]]*"icons"' references/catalog.json \
-  | grep -E '"licence_class":"(public-domain|open-source-permissive|cc-attribution)"' \
-  | grep -o '"path":"[^"]*"'
-```
 
 ## Reading a page
 
