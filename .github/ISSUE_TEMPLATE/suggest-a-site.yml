@@ -54,9 +54,7 @@ body:
         - label: inspiration
         - label: landing-pages
         - label: navigation
-        - label: footers
-        - label: cta
-        - label: error-pages
+        - label: page-sections
         - label: ux-patterns
         - label: components
         - label: ai-interfaces

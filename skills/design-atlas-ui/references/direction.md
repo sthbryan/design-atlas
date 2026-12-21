@@ -44,7 +44,7 @@ Read the index before pages. Read at most two hubs and five site pages, and cite
    ```sh
    Q=path/to/design-atlas/scripts/query.mjs
    node "$Q" --offline --topics
-   node "$Q" --offline --topic landing-pages,cta --min-verdict useful
+   node "$Q" --offline --topic landing-pages,page-sections --min-verdict useful
    node "$Q" --offline --topic icons --full
    ```
 
