@@ -1,11 +1,13 @@
 ---
 title: Agent skills
 description: Five skills for coding agents. Studio sketches and builds screens, Research searches the atlas, UI keeps a project to its DESIGN.md, Slop scores how generic a page looks, and Voice writes copy that sounds like a person.
+aside: false
 ---
 
 # Agent skills
 
 <script setup>
+import SkillFlow from "./.vitepress/theme/components/SkillFlow.vue"
 import SkillMap from "./.vitepress/theme/components/SkillMap.vue"
 import SkillExamples from "./.vitepress/theme/components/SkillExamples.vue"
 </script>
@@ -14,9 +16,13 @@ A skill is a folder of instructions, sometimes with a script or two, that a codi
 
 Looking for skills made by other people? See [recommended skills](recommended-skills.md).
 
+## How they fit together
+
+<SkillFlow />
+
 ## The five skills
 
-Most people only need Studio. Add Research if you want examples from this atlas, and UI only if your project already keeps its design in a DESIGN.md file. Use Slop when you want an honest score for how generic a page looks, and Voice when the words sound like a template or like AI.
+Most people only need Studio. Studio decides what the design should be and builds it; UI does the building when that decision is already written down in a DESIGN.md. Add Research for examples from this atlas, Voice for the words, and Slop for an honest score of how generic the page looks.
 
 <SkillMap />
 
