@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { lstatSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { lstatSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { basename, extname, join } from 'node:path';
 
 const USAGE = 'node scripts/check-ui.mjs <file-or-dir>... [--baseline FILE] [--write-baseline FILE] [--design DESIGN.md] [--help]';
@@ -558,7 +558,7 @@ function isMinified(name, raw) {
 }
 
 function walk(path, files, explicit) {
-  const stat = lstatSync(path);
+  const stat = explicit ? statSync(path) : lstatSync(path);
   if (stat.isSymbolicLink()) return;
   if (stat.isDirectory()) {
     const name = basename(path);
@@ -628,6 +628,8 @@ function main() {
   } catch (error) {
     return fail(error.message);
   }
+
+  if (!sources.length) return fail(`no files to scan in ${opts.paths.join(', ')}`);
 
   const candidates = [];
   const ignored = [];

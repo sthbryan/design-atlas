@@ -48,7 +48,7 @@ node scripts/voice.mjs rewrite.md --before draft.md --kind marketing
 
 `--kind` is one of button, title, toast, tooltip, error, empty, push, ui, marketing, email or prose; short kinds are also checked against length limits. `--lang` is detected (English and Spanish have full rules; other languages get the counted checks and you apply the rest). Each hit gives the line, the words and a fix. `verdict: leave` means the text already reads as written by a person: change nothing unless the user asks.
 
-With `--before`, `facts.added` must be empty and every item in `facts.dropped` must be either restated or cut on purpose; say which in the report. The scan matches surface patterns only. It cannot see whether the copy is true, useful or right for the reader; you judge that.
+With `--before`, `facts.added` must be empty and every item in `facts.dropped` must be either restated or cut on purpose; say which in the report. `facts.check` lists new words that open a sentence, where a capital can hide a new name: read them, and treat any name as added. The scan matches surface patterns only. It cannot see whether the copy is true, useful or right for the reader; you judge that.
 
 ## Jury
 

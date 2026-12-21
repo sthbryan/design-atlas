@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { spawn } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { scoreShots } from './slop.mjs';
@@ -22,7 +23,7 @@ Options:
   --jobs N           captures at a time (default 4)
   --help             show this text
 
-Output JSON: sets {name: {pages, captured, failed, mean, high_confidence}},
+Output JSON: sets {name: {pages, captured, failed [{url, error}], mean, high_confidence}},
 signals [{id, designed, builder, designed_rate, builder_rate, precision}], pages [{set, url, score,
 confidence, signals}]. Rates are hits divided by the pages captured in that role; precision is the
 builder rate divided by both rates, so set sizes do not skew it. A signal under
@@ -58,17 +59,28 @@ try { set = JSON.parse(readFileSync(opts.set, 'utf8')); } catch (error) { die(2,
 const groups = Object.entries(set.sets || {});
 if (!groups.length) die(2, 'the set file has no sets.');
 
-const slug = (url) => url.replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/[^a-z0-9]+/gi, '-').replace(/-+$/, '').toLowerCase();
+const slug = (url) => url.replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/[^a-z0-9]+/gi, '-').replace(/-+$/, '').toLowerCase().slice(0, 80) + '-' + createHash('sha256').update(url).digest('hex').slice(0, 8);
+const errors = new Map();
 
 function captureOne(url, file) {
+  rmSync(file, { force: true });
   return new Promise((done) => {
-    const child = spawn(process.execPath, [join(HERE, 'shot.mjs'), url, '--both', '--full', '--facts', '--out', join(dirname(file), 'png')], { stdio: ['ignore', 'pipe', 'ignore'] });
+    const child = spawn(process.execPath, [join(HERE, 'shot.mjs'), url, '--both', '--full', '--facts', '--out', join(dirname(file), 'png')], { stdio: ['ignore', 'pipe', 'pipe'] });
     let out = '';
-    const timer = setTimeout(() => child.kill('SIGKILL'), 240000);
+    let err = '';
+    let hard;
+    const timer = setTimeout(() => {
+      err += ' stopped after 240 s';
+      child.kill('SIGTERM');
+      hard = setTimeout(() => child.kill('SIGKILL'), 5000);
+    }, 240000);
+    child.stderr.on('data', (d) => { err = (err + d).slice(-500); });
     child.stdout.on('data', (d) => { out += d; });
     child.on('close', (code) => {
       clearTimeout(timer);
+      clearTimeout(hard);
       if (code === 0 && out.trim()) writeFileSync(file, out);
+      else errors.set(url, err.trim() || `exit ${code}`);
       done();
     });
   });
@@ -108,7 +120,7 @@ for (const [name, group] of groups) {
     role,
     pages: rows.length,
     captured: ok.length,
-    failed: rows.filter((r) => r.failed).map((r) => r.url),
+    failed: rows.filter((r) => r.failed).map((r) => ({ url: r.url, error: errors.get(r.url) ?? 'no usable facts in the capture' })),
     mean: ok.length ? Math.round(ok.reduce((n, r) => n + r.score, 0) / ok.length) : null,
     high_confidence: ok.filter((r) => r.confidence === 'high').length,
   };

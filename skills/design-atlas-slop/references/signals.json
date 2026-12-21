@@ -86,6 +86,13 @@
       "fix": "Use tinted dark neutrals and one accent with a role; drop glows that do not carry state."
     },
     {
+      "id": "dark-acid-accent",
+      "category": "colour",
+      "severity": 1,
+      "title": "Near-black page with one acid green, orange or vermilion accent",
+      "fix": "Take the dark ground and the accent from the product's material or brand; if the page stays dark, give the accent a job (state, selection) instead of decoration."
+    },
+    {
       "id": "warm-editorial-palette",
       "category": "colour",
       "severity": 2,

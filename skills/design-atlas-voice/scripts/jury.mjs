@@ -91,7 +91,7 @@ const median = (xs) => {
   return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
 };
 const band = (score) => BANDS.find((b) => score >= b.min && score <= b.max)?.name ?? BANDS.at(-1).name;
-const validScore = (x) => Number.isFinite(Number(x)) && Number(x) >= 0 && Number(x) <= 100;
+const validScore = (x) => typeof x === 'number' && x >= 0 && x <= 100;
 
 function parseVerdict(path) {
   const raw = readFileSync(path, 'utf8');
@@ -119,6 +119,7 @@ function combine(args) {
   } catch (error) {
     die(`cannot parse ${scanPath}: ${error.message}`);
   }
+  if (!keyFile && existsSync(join(dir, 'B.txt'))) die('this packet has two texts; pass --key with the key file prepare printed.');
   const key = keyFile ? JSON.parse(read(keyFile)) : null;
   const rewrite = key?.rewrite ?? 'A';
   const original = key ? (rewrite === 'A' ? 'B' : 'A') : null;

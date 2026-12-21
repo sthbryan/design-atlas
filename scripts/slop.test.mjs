@@ -157,6 +157,9 @@ test('confidence is low for a lone tell and high for a cluster across categories
   const r = JSON.parse(node('slop.mjs', ['--from', FIXTURE]).stdout);
   assert.equal(r.confidence, 'high');
   assert.ok(r.confidence_meaning);
+  const file = join(mkdtempSync(join(tmpdir(), 'slop-lone-')), 'lone.json');
+  writeFileSync(file, JSON.stringify({ screenshots: [{ name: 'desktop', facts: { eyebrows: 7 } }] }));
+  assert.equal(JSON.parse(node('slop.mjs', ['--from', file]).stdout).confidence, 'low');
 });
 
 test('--peers marks signals shared by most of the category as convention and halves them', async () => {
@@ -171,6 +174,7 @@ test('--peers marks signals shared by most of the category as convention and hal
     assert.ok(withPeers.signals.every((s) => s.convention));
     assert.equal(withPeers.points, alone.points / 2);
     assert.ok(withPeers.score < alone.score);
+    assert.equal(withPeers.confidence, 'low');
     rmSync(join(dir, 'peer-3.json'));
     assert.equal(node('slop.mjs', ['--from', FIXTURE, '--peers', dir]).status, 2);
   } finally {
@@ -181,14 +185,16 @@ test('--peers marks signals shared by most of the category as convention and hal
 test('calibrate reuses saved captures and reports hits and precision per signal', async () => {
   const { mkdtempSync, mkdirSync, copyFileSync, writeFileSync, rmSync } = await import('node:fs');
   const { tmpdir } = await import('node:os');
+  const { createHash } = await import('node:crypto');
+  const saved = (url, name) => `${name}-${createHash('sha256').update(url).digest('hex').slice(0, 8)}.json`;
   const dir = mkdtempSync(join(tmpdir(), 'slop-calibrate-'));
   try {
     const set = { sets: { good: { role: 'designed', pages: ['https://good.example'] }, made: { role: 'builder', pages: ['https://made.example'] } } };
     writeFileSync(join(dir, 'set.json'), JSON.stringify(set));
     mkdirSync(join(dir, 'out', 'good'), { recursive: true });
     mkdirSync(join(dir, 'out', 'made'), { recursive: true });
-    writeFileSync(join(dir, 'out', 'good', 'good-example.json'), JSON.stringify({ screenshots: [{ name: 'desktop', facts: { boxes: 0, headings: [], buttons: [] } }] }));
-    copyFileSync(FIXTURE, join(dir, 'out', 'made', 'made-example.json'));
+    writeFileSync(join(dir, 'out', 'good', saved('https://good.example', 'good-example')), JSON.stringify({ screenshots: [{ name: 'desktop', facts: { boxes: 0, headings: [], buttons: [] } }] }));
+    copyFileSync(FIXTURE, join(dir, 'out', 'made', saved('https://made.example', 'made-example')));
     const res = node('calibrate.mjs', ['--out', join(dir, 'out'), '--set', join(dir, 'set.json')]);
     assert.equal(res.status, 0, res.stderr);
     const r = JSON.parse(res.stdout);
@@ -200,4 +206,50 @@ test('calibrate reuses saved captures and reports hits and precision per signal'
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
+});
+
+test('dark-acid-accent fires on near black with one acid accent and not on a varied palette', async () => {
+  const { mkdtempSync, writeFileSync, rmSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const dir = mkdtempSync(join(tmpdir(), 'slop-acid-'));
+  const shot = (facts) => ({ screenshots: [{ viewport: 'desktop', facts: { boxes: 0, headings: [], buttons: [], ...facts } }] });
+  const ids = (file) => JSON.parse(node('slop.mjs', ['--from', file]).stdout).signals.map((s) => s.id);
+  try {
+    const acid = join(dir, 'acid.json');
+    const varied = join(dir, 'varied.json');
+    const light = join(dir, 'light.json');
+    writeFileSync(acid, JSON.stringify(shot({ page_background: '#0b0b0c', background_colours: [{ colour: '#ff5a1f', area: 1 }], text_colours: ['#f2f2f2', '#9a9a9a'] })));
+    writeFileSync(varied, JSON.stringify(shot({ page_background: '#0b0b0c', background_colours: [], text_colours: ['#ff5a1f', '#2f7fd8', '#f2f2f2'] })));
+    writeFileSync(light, JSON.stringify(shot({ page_background: '#ffffff', background_colours: [{ colour: '#0b0b0c', area: 9 }], text_colours: ['#ff5a1f', '#1d1d1d'] })));
+    assert.ok(ids(acid).includes('dark-acid-accent'));
+    assert.ok(!ids(varied).includes('dark-acid-accent'));
+    assert.ok(!ids(light).includes('dark-acid-accent'));
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('a capture without usable facts is an error, and a cut-short one is marked incomplete', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'slop-failed-'));
+  const write = (name, shots) => {
+    writeFileSync(join(dir, name), JSON.stringify({ screenshots: shots }));
+    return node('slop.mjs', ['--from', join(dir, name)]);
+  };
+  assert.equal(write('error.json', [{ name: 'desktop', facts: { error: 'timed out' } }]).status, 4);
+  assert.equal(write('none.json', [{ name: 'desktop' }]).status, 4);
+  assert.deepEqual(JSON.parse(write('cut.json', [{ name: 'desktop', facts: { truncated: true } }, { name: 'phone', facts: {} }]).stdout).incomplete.viewports, ['desktop']);
+  assert.equal(node('slop.mjs', ['--from', join(dir, 'missing.json')]).status, 2);
+});
+
+test('steel blue with tan is a palette, not mixed greys', () => {
+  const file = join(mkdtempSync(join(tmpdir(), 'slop-greys-')), 'a.json');
+  writeFileSync(file, JSON.stringify({ screenshots: [{ name: 'desktop', facts: { text_colours: ['#5a7fa5', '#a6875a'] } }] }));
+  assert.ok(!JSON.parse(node('slop.mjs', ['--from', file]).stdout).signals.some((s) => s.id === 'mixed-greys'));
+});
+
+test('jury combine rejects a null score', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'slop-null-'));
+  writeFileSync(join(dir, 'scan.json'), JSON.stringify({ score: 40, band: 'x' }));
+  writeFileSync(join(dir, 'verdict-1.json'), '{"score":null}');
+  assert.equal(JSON.parse(node('jury.mjs', ['combine', dir, join(dir, 'scan.json')]).stdout).jurors, 0);
 });

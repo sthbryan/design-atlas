@@ -104,7 +104,7 @@ This is the one full set of validation rules for the skill; other references poi
 - Escape closes non-destructive dialogs; backdrop click may close simple dialogs but not ones with entered data or destructive choices. Closing with unsaved changes asks before discarding.
 - Use native `<dialog>` where it fits, or the project's accessible headless component. Do not build a focus trap from scratch if a tested primitive exists.
 - Prevent background scroll with care: do not jump the page on open on iOS; use `overscroll-behavior: contain` and preserve scroll position. The backdrop dims the page enough to show focus without hiding context completely; verify contrast of dialog content.
-- Drawers and sheets slide from an edge that matches their trigger and role: navigation from the side it belongs to, quick details from the right, mobile filters from the bottom or side with scroll inside. On mobile, sheets have drag handles only when gesture dismissal is supported; always provide a close button.
+- Drawers and sheets slide from an edge that matches their trigger and role: navigation from the side it belongs to, quick details from the right, mobile filters from the bottom or side with scroll inside. On mobile, sheets have drag handles only when gesture dismissal is supported; always provide a close button. When a sheet holds inputs, lift it above the on-screen keyboard: listen to `visualViewport` resize and offset the sheet by the layout height minus the visual viewport height, so the focused field stays visible.
 - Nested dialogs are a smell. Use sequential steps in one dialog or replace the inner dialog with inline content. If stacking overlays is unavoidable, manage focus stack and Escape order explicitly.
 - Size dialog content for the viewport: max-height with internal scroll, safe margins on small screens, no clipped action buttons.
 
@@ -138,7 +138,7 @@ This is the one full set of validation rules for the skill; other references poi
 - Whatever the preset, a toast stays at least as long as it takes to read: about 1 s plus 0.3 s per word, so a twelve-word message gets at least 4.6 s even under Brisk.
 - Rules for every preset: pause the timer on hover, on keyboard focus and while the window is hidden; always allow manual dismissal; toasts with an action (Undo, Retry, View) or an error stay until dismissed, because a timed toast can vanish before a keyboard, screen reader or slow reader reaches it. If an action must be timed, offer the same action somewhere that stays (an Undo in the row, a history list).
 - Entry and exit motion follows [motion](motion.md); the preset only sets how long the toast stays.
-- Position away from primary controls and mobile keyboards. Do not stack a tower of toasts; group duplicates and limit to 2 or 3 visible.
+- Position away from primary controls and mobile keyboards. Do not stack a tower of toasts; group duplicates and limit to 2 or 3 visible. In a collapsed stack, each toast behind the front one sits a fixed step higher, shrinks a little (about 5% per position) and takes the front toast's height; on hover the stack expands, with an invisible filler between toasts so moving the pointer across the gaps doesn't collapse it.
 - In-app notifications, banners and badges follow similar rules: name the event, allow dismissal where appropriate, do not nag, and never make a badge the only signal of something important.
 
 ## Tabs, accordions and disclosure

@@ -26,6 +26,8 @@ Options:
   --before FILE     The original text. Adds the original score, the change,
                     and every number, name, date, URL or quote that was
                     dropped or added (facts.added must be empty).
+                    facts.check lists new words that open a sentence: the
+                    capital hides whether each is a name, so read them.
   --md              Print a readable table instead of JSON.
   --help            Show this help.
 
@@ -210,7 +212,15 @@ function compareFacts(before, after) {
   const norm = (s) => s.toLowerCase().replace(/\s+/g, '');
   const inAfter = new Set(b.map(norm));
   const inBefore = new Set(a.map(norm));
-  return { dropped: a.filter((x) => !inAfter.has(norm(x))), added: b.filter((x) => !inBefore.has(norm(x))) };
+  const words = (s) => s.match(/[\p{L}\p{N}]+/gu) ?? [];
+  const wordsBefore = new Set(words(before).map(norm));
+  const wordsAfter = new Set(words(after).map(norm));
+  const starts = after.split(/(?<=[.!?:;—])\s+|\n/).map((s) => words(s)[0]).filter((w) => w && /^\p{Lu}[\p{L}\p{N}]{2,}$/u.test(w));
+  return {
+    dropped: a.filter((x) => !inAfter.has(norm(x)) && !wordsAfter.has(norm(x))),
+    added: b.filter((x) => !inBefore.has(norm(x)) && !wordsBefore.has(norm(x))),
+    check: [...new Set(starts)].filter((w) => !wordsBefore.has(norm(w)) && !b.includes(w)),
+  };
 }
 
 function markdown(r) {
@@ -223,7 +233,7 @@ function markdown(r) {
     for (const h of r.hits) out.push(`| ${h.line} | ${h.id} | ${h.match.replace(/\|/g, '\\|')} | ${h.fix} |`);
   } else out.push('No tells found.');
   if (r.facts) {
-    out.push('', `Facts dropped: ${r.facts.dropped.join(', ') || 'none'}`, `Facts added: ${r.facts.added.join(', ') || 'none'}`);
+    out.push('', `Facts dropped: ${r.facts.dropped.join(', ') || 'none'}`, `Facts added: ${r.facts.added.join(', ') || 'none'}`, `Sentence openers to check for new names: ${r.facts.check.join(', ') || 'none'}`);
   }
   return out.join('\n');
 }

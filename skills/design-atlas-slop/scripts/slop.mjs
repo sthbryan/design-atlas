@@ -31,10 +31,11 @@ Options:
 
 Output JSON: url, score (0 to 100, higher is more generic), band, points,
 signals [{id, category, severity, title, evidence, fix}], categories,
-screenshots [{name, file}], summary. With --compare also delta
+screenshots [{name, file}], summary, and incomplete {viewports, note} when a
+viewport has missing or cut-short facts. With --compare also delta
 {before, after, change, fixed, added, remaining}.
 
-Exit codes: 0 scored, 2 bad arguments, 3 to 4 capture failed (from shot.mjs).`;
+Exit codes: 0 scored, 2 bad arguments, 3 to 4 capture failed or has no usable facts.`;
 
 function die(code, message) {
   process.stderr.write(`slop: ${message}\n`);
@@ -62,7 +63,9 @@ function parseArgs(argv) {
 }
 
 function capture(opts) {
-  if (opts.from) return JSON.parse(readFileSync(opts.from, 'utf8'));
+  if (opts.from) {
+    try { return JSON.parse(readFileSync(opts.from, 'utf8')); } catch (error) { die(2, `cannot read ${opts.from}: ${error.message}`); }
+  }
   const args = [join(HERE, 'shot.mjs'), opts.url, '--both', '--full', '--facts', '--wait', opts.wait];
   if (opts.local) args.push('--local');
   if (opts.out) args.push('--out', opts.out);
@@ -112,6 +115,19 @@ function hsl([r, g, b]) {
   return { h, s, l };
 }
 
+function chroma(channels) {
+  const [r, g, b] = channels.map((v) => (v / 255 <= 0.04045 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4));
+  const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b);
+  const m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b);
+  const s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+  return Math.hypot(1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s);
+}
+
+const hueGap = (a, b) => Math.min(Math.abs(a - b), 360 - Math.abs(a - b));
+const nearBlack = (f) => {
+  const page = rgb(f.page_background);
+  return Boolean(page) && hsl(page).l <= 0.12;
+};
 const near = (a, b) => a && b && Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) < 18;
 const coloursIn = (text) => (String(text).match(/(?:rgba?|oklch|oklab)\([^)]+\)|#[0-9a-f]{6}\b/gi) || []).map(rgb).filter(Boolean);
 const lower = (list) => list.map((s) => String(s).toLowerCase());
@@ -159,18 +175,26 @@ const DETECTORS = {
     return hit ? `rgb(${hit.join(', ')}) matches a framework default accent` : null;
   },
   'mixed-greys': (f) => {
-    const cols = [...(f.background_colours || []).map((b) => b.colour), ...(f.text_colours || [])].map(rgb).filter(Boolean).map(hsl)
-      .filter((c) => c.s >= 0.06 && c.s <= 0.3 && c.l > 0.08 && c.l < 0.95);
+    const cols = [...(f.background_colours || []).map((b) => b.colour), ...(f.text_colours || [])].map(rgb).filter(Boolean)
+      .filter((c) => chroma(c) >= 0.006 && chroma(c) <= 0.035).map(hsl).filter((c) => c.l > 0.08 && c.l < 0.95);
     const warm = cols.some((c) => c.h >= 20 && c.h <= 70);
     const cool = cols.some((c) => c.h >= 190 && c.h <= 250);
     return warm && cool ? 'warm and cool tinted greys used side by side' : null;
   },
   'eyebrow-everywhere': (f) => (f.eyebrows >= 6 ? `${f.eyebrows} small uppercase labels sit above headings` : null),
   'neon-on-dark': (f) => {
-    const page = rgb(f.background_colours?.[0]?.colour);
-    if (!page || hsl(page).l > 0.12) return null;
+    if (!nearBlack(f)) return null;
     const neon = (f.text_colours || []).map(rgb).filter(Boolean).map(hsl).filter((c) => c.s > 0.6 && c.l > 0.45 && ((c.h >= 170 && c.h <= 200) || (c.h >= 70 && c.h <= 100)));
     return neon.length ? 'near-black page with cyan or lime text accents' : null;
+  },
+  'dark-acid-accent': (f, seen) => {
+    if (seen?.has('neon-on-dark')) return null;
+    if (!nearBlack(f)) return null;
+    const all = [...(f.background_colours || []).map((b) => b.colour), ...(f.text_colours || [])].map(rgb).filter(Boolean).map(hsl);
+    const chromatic = all.filter((c) => c.s > 0.45 && c.l > 0.3 && c.l < 0.75);
+    const acid = chromatic.filter((c) => c.s > 0.7 && ((c.h >= 70 && c.h <= 105) || (c.h >= 5 && c.h <= 40)));
+    if (!acid.length) return null;
+    return chromatic.every((c) => hueGap(c.h, acid[0].h) <= 25) ? 'near-black page with a single acid green, orange or vermilion accent' : null;
   },
   'warm-editorial-palette': (f) => {
     const cols = [...(f.background_colours || []).map((b) => b.colour), ...(f.text_colours || [])].map(rgb).filter(Boolean).map(hsl);
@@ -309,14 +333,16 @@ export function scoreShots(shots, peerShots = []) {
       }
     }
   }
+  if (found.has('neon-on-dark')) found.delete('dark-acid-accent');
   const signals = [...found.values()].map((s) => (convention.has(s.id) ? { ...s, convention: true } : s)).sort((a, b) => b.severity - a.severity);
   const points = signals.reduce((n, s) => n + (s.convention ? s.severity / 2 : s.severity), 0);
   const score = Math.round(100 * (1 - Math.exp(-points / 16)));
   const categories = {};
   for (const s of signals) categories[s.category] = (categories[s.category] || 0) + s.severity;
   const b = band(score);
-  const spread = Object.keys(categories).length;
-  const confidence = signals.length >= 6 && spread >= 3 ? 'high' : signals.length >= 3 && spread >= 2 ? 'medium' : 'low';
+  const own = signals.filter((s) => !s.convention);
+  const spread = new Set(own.map((s) => s.category)).size;
+  const confidence = own.length >= 6 && spread >= 3 ? 'high' : own.length >= 3 && spread >= 2 ? 'medium' : 'low';
   return {
     url: shots.url ?? null,
     layer: 'deterministic',
@@ -326,7 +352,7 @@ export function scoreShots(shots, peerShots = []) {
     band_meaning: b.meaning,
     points,
     confidence,
-    confidence_meaning: confidence === 'low' ? 'one or two tells, or all in one category: could be chance or a deliberate choice; confirm on screen before calling the page generic' : confidence === 'medium' ? 'a few tells across categories: likely a pattern, still confirm each on screen' : 'many tells across several categories: a clear cluster',
+    confidence_meaning: confidence === 'low' ? !signals.length ? 'no mechanical tells; the scan cannot see everything, so confirm on screen' : 'few tells of its own, or all in one category: could be chance or a deliberate choice; confirm on screen before calling the page generic' : confidence === 'medium' ? 'a few tells across categories: likely a pattern, still confirm each on screen' : 'many tells across several categories: a clear cluster',
     signals: signals.map(({ id, category, severity, title, evidence, fix, viewport, convention: conv }) => ({ id, category, severity, title, evidence, fix, viewport, ...(conv ? { convention: true } : {}) })),
     ...(peerShots.length ? { peers: { count: peerShots.length, convention: [...convention] } } : {}),
     categories,
@@ -360,7 +386,12 @@ if (process.argv[1] && realpathSync(fileURLToPath(import.meta.url)) === realpath
     peers = files.map((f) => { try { return JSON.parse(readFileSync(join(opts.peers, f), 'utf8')); } catch { return null; } }).filter((p) => p?.screenshots?.some((s) => s.facts && !s.facts.error));
     if (peers.length < 3) die(2, `--peers needs at least three readable shot.mjs --facts captures; found ${peers.length}.`);
   }
-  const result = scoreShots(capture(opts), peers);
+  const shots = capture(opts);
+  const usable = (shots.screenshots ?? []).filter((s) => s.facts && !s.facts.error);
+  if (!usable.length) die(4, `no viewport has usable facts: ${shots.screenshots?.map((s) => s.facts?.error).filter(Boolean).join('; ') || 'capture with shot.mjs --facts'}.`);
+  const result = scoreShots(shots, peers);
+  const partial = (shots.screenshots ?? []).filter((s) => !s.facts || s.facts.error || s.facts.truncated).map((s) => s.name);
+  if (partial.length) result.incomplete = { viewports: partial, note: 'facts are missing or cut short here, so signals can be missed and the score can read low' };
   if (opts.compare) {
     let before;
     try { before = JSON.parse(readFileSync(opts.compare, 'utf8')); } catch (error) { die(2, `cannot read ${opts.compare}: ${error.message}`); }

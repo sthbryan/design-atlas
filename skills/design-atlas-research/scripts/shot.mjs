@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, 
 import { homedir, tmpdir } from 'node:os';
 import { basename, delimiter, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { inflateSync } from 'node:zlib';
 
 const DEFAULT_WIDTH = 1280;
 const DEFAULT_HEIGHT = 800;
@@ -29,7 +30,11 @@ const MOBILE_UA = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (
 const CLICK_WAIT_MS = 300;
 const MAX_CLICKS = 30;
 const MAX_CONSOLE_ERRORS = 20;
-const PROBE_MIN_MS = 5000;
+const MAX_PIXEL_CONTRAST = 20;
+const MOTION_SCROLL_MS = 1500;
+const MOTION_IDLE_MS = 1000;
+const MOTION_SURE_GAP_MS = 34;
+const MAX_MOTION_ELEMENTS = 300;
 const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 
 const HELP = `Usage: node scripts/shot.mjs <url> [options]
@@ -44,7 +49,8 @@ Defaults to one desktop capture at ${DEFAULT_WIDTH}x${DEFAULT_HEIGHT}, saved in 
 under design-atlas-shots/. Only public http and https URLs are accepted;
 localhost, private networks and single-label hosts are refused unless --local
 is given, which also allows loopback (localhost, 127.0.0.1, ::1) and file://
-URLs. Private network addresses stay blocked.
+URLs. Private network addresses stay blocked, also when a redirect, a frame or
+a public name leads to one. JavaScript dialogs are dismissed.
 
 After the load event, the script waits for network requests to go quiet (up to
 ${NETWORK_IDLE_MS} ms), then for web fonts, then for --wait-for when given, and
@@ -71,7 +77,9 @@ Options:
   --wait MS            settle time in real milliseconds after load (default ${DEFAULT_WAIT}, ${MIN_WAIT}-${MAX_WAIT})
   --wait-for SELECTOR  wait until a CSS selector matches in the page before the
                        settle time; useful for apps that render after load
-  --timeout MS         maximum time per capture (default ${DEFAULT_TIMEOUT}, ${MIN_TIMEOUT}-${MAX_TIMEOUT})
+  --timeout MS         hard limit per capture, measurements included; a page that
+                       hangs ends with an error, or with an error in the
+                       measurement that was cut short (default ${DEFAULT_TIMEOUT}, ${MIN_TIMEOUT}-${MAX_TIMEOUT})
   --probe              measure the rendered page after it settles and add a probe
                        object to each screenshot: elements wider than the
                        viewport, console errors, broken images, text under
@@ -79,13 +87,18 @@ Options:
                        levels, click targets under 24x24 px, text covered by
                        other elements, and text contrast
   --facts              record design facts from the rendered page and add a facts
-                       object to each screenshot: fonts by share of text, text and
-                       background colours, gradients, gradient text, corner radii,
+                       object to each screenshot: fonts by share of text, the page
+                       background, text and background colours (all as sRGB hex,
+                       alpha blended with what is behind), gradients, gradient text, corner radii,
                        shadows, blur, transitions, the hero (h1, alignment, calls
                        to action, pill above), rows of equal icon cards, emoji
                        icons, icon sets, generator leftovers, metadata, dead links, proof
                        blocks, scroll reveals, image hosts, em dashes and the
                        visible headings, buttons and paragraphs
+  --motion             after load, record the position of up to ${MAX_MOTION_ELEMENTS} visible elements on
+                       every animation frame for about ${MOTION_SCROLL_MS / 1000} s while scrolling down one
+                       viewport and back, then ${MOTION_IDLE_MS / 1000} s more without input, and add a
+                       motion object to each screenshot with one-frame jumps
   --click-log          only with --local: after load, click each visible button,
                        summary, role=button element and in-page link (up to
                        ${MAX_CLICKS}), wait ${CLICK_WAIT_MS} ms, and record what changed. Adds clicks
@@ -113,7 +126,8 @@ Output JSON:
     overflow_elements   up to 10 {selector, right, width} past the right edge
     console_errors      up to ${MAX_CONSOLE_ERRORS} console errors and uncaught exceptions
     broken_images       {src, selector} for images that failed to load
-    small_text          {count, samples} for visible text under 12px
+    small_text          {count, samples} for visible text under 12px as
+                        rendered, so SVG text counts after viewBox scaling
     tight_line_height   {count, samples} for multi-line p and li with line
                         height under 1.3 times the font size
     long_lines          {count, samples} for text blocks wider than about 80
@@ -123,10 +137,18 @@ Output JSON:
     small_targets       {count, under_44, samples} for controls under 24x24 px;
                         under_44 counts controls under 44x44 px
     covered_text        {count, samples} for text whose centre is covered by
-                        another element
-    contrast            {measured, unknown, failures_count, failures} where
-                        each failure has selector, ratio, fg, bg; text over
-                        images or gradients counts as unknown
+                        another element, except a label's own control. Visually
+                        hidden text is left out of the text checks
+    contrast            {measured, unknown, failures_count, failures, pixel}
+                        where each failure has selector, ratio, fg, bg, with
+                        alpha and opacity blended in; disabled controls are
+                        skipped. Text over images, gradients or other elements
+                        counts as unknown. For up to ${MAX_PIXEL_CONTRAST} of those, pixel lists
+                        {selector, fg, bg_worst, ratio, required, pass} from a
+                        screenshot of the text area with the text hidden, at
+                        the lowest tenth of the contrast ratios; the page is
+                        scrolled to reach them. failures_count includes pixel
+                        failures
     placeholder_leaks   {count, samples} for visible text showing [object Object],
                         NaN, undefined, Invalid Date or unfilled {{templates}}
     input_zoom          {count, samples} at widths up to 480px for fields with
@@ -135,6 +157,16 @@ Output JSON:
                         aria-labelledby, aria-describedby, aria-controls,
                         aria-owns, aria-activedescendant or label for points at
                         an id the page does not have
+  With --motion each screenshot also has motion: {frames, frame_gap_ms,
+  low_confidence, scrolled_px, snaps, unsure}. snaps lists up to 10 {selector,
+  dx, dy, elements, at_ms, gap_ms} for an element that moved more than 2px in
+  one frame while still (under 0.5px) in the frames before and after, with
+  scrolling subtracted; elements counts all that moved together. Movement a
+  running CSS or Web Animations animation explains is left out, unless it uses
+  steps() or lasts under one frame. unsure has the same shape for moves across
+  a frame gap over ${MOTION_SURE_GAP_MS} ms while the page runs requestAnimationFrame, where a
+  script-driven tween looks the same as a jump. frame_gap_ms is {median, max}; low_confidence is true when the median is
+  over 25 ms, so judge smoothness on a real device.
   With --click-log each screenshot also has clicks, a list of {selector, text,
   dom_changed, navigated, requests, dead, fake_success}. dead is true when
   the click changed nothing, did not navigate and sent no request.
@@ -142,9 +174,9 @@ Output JSON:
   without sending a request. The page is reloaded after a click navigates.
 
 Full-page capture, --wait-for, --theme, --reduced-motion, --probe, --facts,
---click-log, overflow_x and network settling need Node.js 22 or newer, which provides the built-in
-WebSocket client. Older Node falls back to a viewport capture with virtual
-time.
+--motion, --click-log, overflow_x and network settling need Node.js 22 or
+newer, which provides the built-in WebSocket client. Older Node falls back to
+a viewport capture with virtual time.
 
 Exit codes: 0 captured, 2 bad arguments or URL, 3 no browser found,
 4 capture failed. Errors go to stderr.`;
@@ -182,8 +214,9 @@ function parseArgs(argv) {
     probe: false,
     facts: false,
     'click-log': false,
+    motion: false,
   };
-  const flags = new Set(['help', 'mobile', 'both', 'full', 'local', 'reduced-motion', 'probe', 'facts', 'click-log']);
+  const flags = new Set(['help', 'mobile', 'both', 'full', 'local', 'reduced-motion', 'probe', 'facts', 'click-log', 'motion']);
   const valued = new Set(['out', 'width', 'height', 'wait', 'wait-for', 'timeout', 'browser', 'widths', 'theme']);
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -281,6 +314,15 @@ function isPublicHost(hostname) {
   }
   return parts.length >= 2;
 }
+
+function isAllowedUrl(href, local) {
+  const url = new URL(href);
+  if (url.protocol === 'file:') return local;
+  if (url.protocol !== 'http:' && url.protocol !== 'https:') return true;
+  return (local && isLoopbackHost(url.hostname)) || isPublicHost(url.hostname);
+}
+
+const refusal = (href, ip) => `refusing ${new URL(href).host}${ip ? ` at ${ip}` : ''}: the page led to a private or local address. A local proxy or DNS filter can also cause this.`;
 
 function isLoopbackHost(hostname) {
   const host = hostname.replace(/^\[|\]$/g, '').toLowerCase().replace(/\.$/, '');
@@ -479,8 +521,9 @@ function pngSize(buf) {
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 class Cdp {
-  constructor(socket) {
+  constructor(socket, deadline) {
     this.socket = socket;
+    this.deadline = deadline;
     this.nextId = 0;
     this.pending = new Map();
     this.listeners = new Map();
@@ -508,16 +551,27 @@ class Cdp {
     }
   }
 
-  send(method, params = {}) {
+  send(method, params = {}, budget = Infinity) {
+    const ms = Math.min(budget, this.deadline - Date.now());
+    const late = () => new Error(`${method} got no answer from the page before the time limit; it may be busy in a script. Raise --timeout or check the page.`);
+    if (ms <= 0) return Promise.reject(late());
     return new Promise((resolve, reject) => {
       const id = this.nextId + 1;
       this.nextId = id;
-      this.pending.set(id, { resolve, reject });
+      const timer = setTimeout(() => {
+        this.pending.delete(id);
+        reject(late());
+      }, ms);
+      const settle = (fn) => (value) => {
+        clearTimeout(timer);
+        fn(value);
+      };
+      this.pending.set(id, { resolve: settle(resolve), reject: settle(reject) });
       try {
         this.socket.send(JSON.stringify({ id, method, params }));
       } catch (error) {
         this.pending.delete(id);
-        reject(error);
+        settle(reject)(error);
       }
     });
   }
@@ -531,21 +585,6 @@ class Cdp {
     };
   }
 
-  once(method, timeout) {
-    return new Promise((resolve, reject) => {
-      let off = () => {};
-      const timer = setTimeout(() => {
-        off();
-        reject(new Error(`timed out waiting for ${method}`));
-      }, timeout);
-      off = this.on(method, (params) => {
-        clearTimeout(timer);
-        off();
-        resolve(params);
-      });
-    });
-  }
-
   close() {
     try {
       this.socket.close();
@@ -557,6 +596,8 @@ class Cdp {
     this.pending.clear();
   }
 }
+
+let running = null;
 
 function launchBrowser(browser, timeout) {
   return new Promise((resolve, reject) => {
@@ -576,7 +617,8 @@ function launchBrowser(browser, timeout) {
       `--window-size=${DEFAULT_WIDTH},${DEFAULT_HEIGHT}`,
       'about:blank',
     ];
-    const proc = spawn(browser.path, args, { stdio: ['ignore', 'ignore', 'pipe'] });
+    const proc = spawn(browser.path, args, { stdio: ['ignore', 'ignore', 'pipe'], detached: process.platform !== 'win32' });
+    running = { proc, profile };
     let err = '';
     let settled = false;
     let timer;
@@ -587,16 +629,13 @@ function launchBrowser(browser, timeout) {
       fn(value);
     };
     timer = setTimeout(() => {
-      try {
-        proc.kill();
-      } catch {}
       finish(reject, new Error(`browser did not open its debugging port within ${timeout} ms. Some desktop browser builds stall in headless mode; try --browser with another Chromium-based binary, or raise --timeout.`));
     }, timeout);
     proc.stderr.setEncoding('utf8');
     proc.stderr.on('data', (chunk) => {
       err += chunk;
       const match = err.match(/DevTools listening on (ws:\/\/\S+)/);
-      if (match) finish(resolve, { proc, profile, wsUrl: match[1] });
+      if (match) finish(resolve, match[1]);
     });
     proc.on('error', (error) => finish(reject, new Error(`could not start ${browser.path}: ${error.message}`)));
     proc.on('exit', (code, signal) => {
@@ -606,10 +645,33 @@ function launchBrowser(browser, timeout) {
   });
 }
 
-async function stopBrowser(launched) {
-  if (!launched) return;
-  const { proc, profile } = launched;
-  if (proc.exitCode === null && proc.signalCode === null) {
+function killBrowser(proc, signal) {
+  try {
+    if (process.platform === 'win32') proc.kill(signal);
+    else process.kill(-proc.pid, signal);
+  } catch {}
+}
+
+function removeProfile(profile) {
+  try {
+    rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
+  } catch {}
+}
+
+function stopOnSignal(signal, code) {
+  process.on(signal, () => {
+    if (running) {
+      killBrowser(running.proc, 'SIGKILL');
+      removeProfile(running.profile);
+    }
+    process.exit(code);
+  });
+}
+
+async function stopBrowser() {
+  if (!running) return;
+  const { proc, profile } = running;
+  if (proc.pid && proc.exitCode === null && proc.signalCode === null) {
     await new Promise((resolve) => {
       let done = false;
       const finish = () => {
@@ -619,22 +681,15 @@ async function stopBrowser(launched) {
         resolve();
       };
       const timer = setTimeout(() => {
-        try {
-          proc.kill('SIGKILL');
-        } catch {}
         finish();
       }, 2000);
       proc.once('exit', finish);
-      try {
-        proc.kill();
-      } catch {
-        finish();
-      }
+      killBrowser(proc, 'SIGTERM');
     });
   }
-  try {
-    rmSync(profile, { recursive: true, force: true });
-  } catch {}
+  if (proc.pid) killBrowser(proc, 'SIGKILL');
+  removeProfile(profile);
+  running = null;
 }
 
 async function pageSocketUrl(browserWsUrl, timeout) {
@@ -707,7 +762,67 @@ function cssPath(el) {
   return parts.join(' > ');
 }
 
-function pageProbe(cssPath) {
+function pageTools() {
+  const probe = document.createElement('i');
+  probe.style.cssText = 'display:none!important;transition:none!important;animation:none!important';
+  const cache = new Map();
+  const read = (text) => {
+    const m = /^(rgba?|color)\((?:srgb\s)?([^)]*)\)$/.exec(text);
+    if (!m || (m[1] === 'color' && !text.startsWith('color(srgb '))) return null;
+    const n = m[2].split(/[\s,/]+/).filter(Boolean).map((part) => (part === 'none' ? 0 : parseFloat(part) / (part.endsWith('%') ? 100 : 1)));
+    if (n.length < 3 || n.some((v) => !Number.isFinite(v))) return null;
+    const scale = m[1] === 'color' ? 255 : 1;
+    return [...n.slice(0, 3).map((v) => Math.min(255, Math.max(0, v * scale))), n[3] ?? 1];
+  };
+  const resolve = (value) => {
+    document.documentElement.append(probe);
+    probe.style.setProperty('color', 'rgb(1, 2, 3)', 'important');
+    probe.style.setProperty('color', value, 'important');
+    const text = getComputedStyle(probe).color;
+    probe.remove();
+    return text;
+  };
+  const parse = (value) => {
+    if (!cache.has(value)) cache.set(value, read(value) ?? read(resolve(`color-mix(in srgb, ${value}, ${value})`)));
+    return cache.get(value);
+  };
+  const over = (top, bottom) => {
+    const a = top[3] + bottom[3] * (1 - top[3]);
+    if (a === 0) return [0, 0, 0, 0];
+    return [0, 1, 2].map((i) => (top[i] * top[3] + bottom[i] * bottom[3] * (1 - top[3])) / a).concat(a);
+  };
+  const canvas = read(resolve('Canvas')) ?? [255, 255, 255, 1];
+  const composite = (el, start, withOpacity) => {
+    let colour = start;
+    for (let node = el; node && (withOpacity || colour[3] < 1); node = node.parentElement) {
+      const s = getComputedStyle(node);
+      colour = over(colour, parse(s.backgroundColor) ?? [0, 0, 0, 0]);
+      if (withOpacity) colour = [...colour.slice(0, 3), colour[3] * Number(s.opacity)];
+    }
+    return over(colour, canvas);
+  };
+  const opacity = (el) => {
+    let value = 1;
+    for (let node = el; node; node = node.parentElement) value *= Number(getComputedStyle(node).opacity);
+    return value;
+  };
+  const hex = (c) => `#${c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
+  const textRects = (el) => [...el.childNodes].filter((node) => node.nodeType === 3 && node.data.trim()).flatMap((node) => {
+    const range = document.createRange();
+    range.selectNodeContents(node);
+    return [...range.getClientRects()].filter((r) => r.width > 0 && r.height > 0);
+  });
+  const bring = (el, saved) => {
+    for (let node = el.parentElement; node; node = node.parentElement) if (!saved.has(node)) saved.set(node, [node.scrollLeft, node.scrollTop]);
+    el.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' });
+  };
+  const putBack = (saved) => {
+    for (const [node, [left, top]] of saved) if (node.scrollLeft !== left || node.scrollTop !== top) node.scrollTo({ left, top, behavior: 'instant' });
+  };
+  return { parse, over, composite, opacity, hex, textRects, bring, putBack };
+}
+
+function pageProbe(cssPath, pageTools, MAX_PIXEL) {
   const started = performance.now();
   const budget = 4000;
   const outOfTime = () => performance.now() - started > budget;
@@ -755,6 +870,23 @@ function pageProbe(cssPath) {
     if (img.complete && img.naturalWidth === 0 && src) brokenImages.push({ src: clip(src, 200), selector: cssPath(img) });
   }
 
+  const hiddenFromSight = (el) => {
+    for (let node = el; node && node !== document.body; node = node.parentElement) {
+      const s = getComputedStyle(node);
+      const r = node.getBoundingClientRect();
+      if ((r.width <= 1 || r.height <= 1) && s.overflow !== 'visible') return true;
+      if (/^inset\((50|100)%/.test(s.clipPath)) return true;
+      const c = /absolute|fixed/.test(s.position) && /^rect\(([^)]*)\)$/.exec(s.clip);
+      const [top, right, bottom, left] = c ? c[1].split(/[\s,]+/).map(parseFloat) : [];
+      if (right - left <= 1 || bottom - top <= 1) return true;
+    }
+    return false;
+  };
+  const renderedSize = (el, style) => {
+    const m = (el.getScreenCTM ? el : el.closest('foreignObject'))?.getScreenCTM?.();
+    return parseFloat(style.fontSize) * (m ? Math.sqrt(Math.abs(m.a * m.d - m.b * m.c)) : 1);
+  };
+
   const textEls = [];
   const seen = new Set();
   if (document.body) {
@@ -769,14 +901,14 @@ function pageProbe(cssPath) {
       seen.add(el);
       if (/^(script|style|noscript|template|option|title)$/.test(el.localName)) continue;
       const style = getComputedStyle(el);
-      if (!visible(el, style)) continue;
+      if (!visible(el, style) || hiddenFromSight(el)) continue;
       textEls.push({ el, style });
     }
   }
 
   const small = { count: 0, samples: [] };
   for (const { el, style } of textEls) {
-    const fs = parseFloat(style.fontSize);
+    const fs = renderedSize(el, style);
     if (fs < 12) {
       small.count += 1;
       if (small.samples.length < SAMPLES) small.samples.push({ selector: cssPath(el), font_size: round(fs), text: clip(el.textContent) });
@@ -798,7 +930,11 @@ function pageProbe(cssPath) {
     if (el.localName === 'p' || el.localName === 'li') {
       const normal = style.lineHeight === 'normal';
       const lh = normal ? fs * 1.2 : parseFloat(style.lineHeight);
-      const lines = Math.round(r.height / lh);
+      const range = document.createRange();
+      range.selectNodeContents(el);
+      const tops = [];
+      for (const box of range.getClientRects()) if (box.width > 1 && !tops.some((top) => Math.abs(top - box.top) < fs * 0.6)) tops.push(box.top);
+      const lines = tops.length;
       if (lh && lines > 1 && lh / fs < 1.3) {
         tight.count += 1;
         if (tight.samples.length < SAMPLES) tight.samples.push({ selector: cssPath(el), ratio: round(lh / fs), line_height: normal ? 'normal' : round(lh), font_size: round(fs), lines });
@@ -852,40 +988,12 @@ function pageProbe(cssPath) {
     if (x < 0 || y < 0 || x >= viewW || y >= viewH) continue;
     const hit = document.elementFromPoint(x, y);
     if (!hit || hit === el || el.contains(hit) || hit.contains(el)) continue;
+    if ([...(hit.labels ?? [])].some((label) => label.contains(el))) continue;
     covered.count += 1;
     if (covered.samples.length < SAMPLES) covered.samples.push({ selector: cssPath(el), covered_by: cssPath(hit), text: clip(el.textContent) });
   }
 
-  let canvasCtx = null;
-  const parseColor = (value) => {
-    const m = /^rgba?\(\s*([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)(?:\s*[,/]\s*([\d.]+%?))?\s*\)$/.exec(value);
-    if (m) {
-      let a = m[4] === undefined ? 1 : m[4].endsWith('%') ? parseFloat(m[4]) / 100 : parseFloat(m[4]);
-      return [Number(m[1]), Number(m[2]), Number(m[3]), a];
-    }
-    if (value === 'transparent') return [0, 0, 0, 0];
-    try {
-      if (!canvasCtx) {
-        const canvas = document.createElement('canvas');
-        canvas.width = 1;
-        canvas.height = 1;
-        canvasCtx = canvas.getContext('2d', { willReadFrequently: true });
-      }
-      canvasCtx.clearRect(0, 0, 1, 1);
-      canvasCtx.fillStyle = 'rgba(0,0,0,0)';
-      canvasCtx.fillStyle = value;
-      canvasCtx.fillRect(0, 0, 1, 1);
-      const d = canvasCtx.getImageData(0, 0, 1, 1).data;
-      return [d[0], d[1], d[2], d[3] / 255];
-    } catch {
-      return null;
-    }
-  };
-  const over = (top, bottom) => {
-    const a = top[3] + bottom[3] * (1 - top[3]);
-    if (a === 0) return [0, 0, 0, 0];
-    return [0, 1, 2].map((i) => (top[i] * top[3] + bottom[i] * bottom[3] * (1 - top[3])) / a).concat(a);
-  };
+  const { parse, composite, opacity, hex, textRects, bring, putBack } = pageTools();
   const luminance = (c) => {
     const ch = c.slice(0, 3).map((v) => {
       const x = v / 255;
@@ -893,59 +1001,68 @@ function pageProbe(cssPath) {
     });
     return 0.2126 * ch[0] + 0.7152 * ch[1] + 0.0722 * ch[2];
   };
-  const hex = (c) => `#${c.slice(0, 3).map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
-  const media = /^(img|video|canvas|picture|svg|iframe|object|embed)$/;
   const contrast = { measured: 0, unknown: 0, failures_count: 0, failures: [], unknown_samples: [] };
+  const pixelTargets = [];
+  const pixelCandidates = [];
+  const scrolled = new Map();
+  const sheet = new CSSStyleSheet();
+  sheet.replaceSync('*, *::before, *::after { pointer-events: auto !important; }');
+  document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
+  const stackAt = (el) => {
+    const r = textRects(el)[0];
+    const stack = r ? document.elementsFromPoint(r.left + r.width / 2, r.top + r.height / 2) : [];
+    return stack.includes(el) ? stack.slice(stack.indexOf(el)) : null;
+  };
+  const backdropIssue = (el) => {
+    let stack = stackAt(el);
+    if (!stack) {
+      bring(el, scrolled);
+      stack = stackAt(el);
+    }
+    if (!stack) return { reason: 'clipped or outside the visible page' };
+    for (const node of stack) {
+      const own = node.contains(el);
+      const s = getComputedStyle(node);
+      if (own && /text/.test(s.webkitBackgroundClip || s.backgroundClip)) return { reason: 'text filled with a background' };
+      if (s.backgroundImage !== 'none') return { reason: 'background image or gradient', pixel: true };
+      const bg = parse(s.backgroundColor);
+      if (!bg) return { reason: 'unreadable background colour', pixel: true };
+      if (!own && !el.contains(node) && (bg[3] > 0 || node.closest('img, video, canvas, svg, iframe, object, embed'))) return { reason: 'over another element or an image', pixel: true };
+      if (own && bg[3] >= 1) return null;
+    }
+    return null;
+  };
   for (const { el, style } of textEls.slice(0, 200)) {
     if (outOfTime()) break;
-    const fg = parseColor(style.color);
-    let reason = null;
-    const layers = [];
-    for (let node = el; node && node.nodeType === 1; node = node.parentElement) {
-      const s = node === el ? style : getComputedStyle(node);
-      if (s.backgroundImage && s.backgroundImage !== 'none') {
-        reason = 'background image or gradient';
-        break;
-      }
-      const bg = parseColor(s.backgroundColor);
-      if (!bg) {
-        reason = 'unreadable background colour';
-        break;
-      }
-      if (bg[3] > 0) layers.push(bg);
-      if (bg[3] >= 1) break;
-    }
-    if (!reason && !fg) reason = 'unreadable text colour';
-    if (!reason) {
-      const r = el.getBoundingClientRect();
-      const x = r.left + r.width / 2;
-      const y = r.top + r.height / 2;
-      if (x >= 0 && y >= 0 && x < viewW && y < viewH && document.elementsFromPoint) {
-        const stack = document.elementsFromPoint(x, y);
-        if (stack.some((node) => media.test(node.localName) && !el.contains(node) && !node.contains(el))) reason = 'over an image or media element';
-      }
-    }
-    if (reason) {
+    if (el.closest(':disabled, [aria-disabled="true"]')) continue;
+    const fg = parse(style.webkitTextFillColor || style.color);
+    const issue = el.getScreenCTM ? { reason: 'text inside an svg' } : fg ? backdropIssue(el) : { reason: 'unreadable text colour' };
+    const fs = parseFloat(style.fontSize);
+    const large = fs >= 24 || (fs >= 18.66 && Number(style.fontWeight) >= 700);
+    const min = large ? 3 : 4.5;
+    if (issue) {
       contrast.unknown += 1;
-      if (contrast.unknown_samples.length < 5) contrast.unknown_samples.push({ selector: cssPath(el), ratio: 'unknown', reason });
+      if (contrast.unknown_samples.length < 5) contrast.unknown_samples.push({ selector: cssPath(el), ratio: 'unknown', reason: issue.reason });
+      if (issue.pixel && fg[3] > 0 && pixelCandidates.length < MAX_PIXEL) {
+        pixelTargets.push(el);
+        pixelCandidates.push({ selector: cssPath(el), fg: [...fg.slice(0, 3), fg[3] * opacity(el)], required: min });
+      }
       continue;
     }
-    let bg = [255, 255, 255, 1];
-    for (let i = layers.length - 1; i >= 0; i -= 1) bg = over(layers[i], bg);
-    const fgSolid = over(fg, bg);
+    const bg = composite(el, [0, 0, 0, 0], true);
+    const fgSolid = composite(el, fg, true);
     const l1 = luminance(fgSolid);
     const l2 = luminance(bg);
     const ratio = (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
     contrast.measured += 1;
-    const fs = parseFloat(style.fontSize);
-    const bold = Number(style.fontWeight) >= 700 || style.fontWeight === 'bold';
-    const large = fs >= 24 || (fs >= 18.66 && bold);
-    const min = large ? 3 : 4.5;
     if (ratio < min) {
       contrast.failures_count += 1;
       if (contrast.failures.length < 20) contrast.failures.push({ selector: cssPath(el), ratio: round(ratio), fg: hex(fgSolid), bg: hex(bg), font_size: round(fs), large, required: min, text: clip(el.textContent, 40) });
     }
   }
+  document.adoptedStyleSheets = document.adoptedStyleSheets.filter((item) => item !== sheet);
+  putBack(scrolled);
+  window.__designAtlasPixel = pixelTargets;
   if (!contrast.unknown_samples.length) delete contrast.unknown_samples;
 
   const leaks = { count: 0, samples: [] };
@@ -953,7 +1070,7 @@ function pageProbe(cssPath) {
   const walker = document.createTreeWalker(document.body || document.documentElement, NodeFilter.SHOW_TEXT);
   for (let node = walker.nextNode(); node && !outOfTime(); node = walker.nextNode()) {
     const host = node.parentElement;
-    if (!host || /^(script|style|noscript|code|pre|kbd|samp|textarea)$/.test(host.localName)) continue;
+    if (!host || host.closest('script, style, noscript, code, pre, kbd, samp, textarea')) continue;
     const text = node.textContent;
     const hit = text && text.match(LEAK);
     if (!hit || !visible(host)) continue;
@@ -998,12 +1115,13 @@ function pageProbe(cssPath) {
     placeholder_leaks: leaks,
     input_zoom: inputZoom,
     broken_references: ariaRefs,
+    pixel_candidates: pixelCandidates,
     text_elements_scanned: textEls.length,
     truncated: outOfTime(),
   };
 }
 
-function pageFacts(cssPath) {
+function pageFacts(cssPath, pageTools) {
   const started = performance.now();
   const budget = 5000;
   const outOfTime = () => performance.now() - started > budget;
@@ -1023,7 +1141,31 @@ function pageFacts(cssPath) {
   const firstFamily = (stack) => String(stack || '').split(',')[0].replace(/["']/g, '').trim();
   const bump = (map, key, n = 1) => { if (key) map.set(key, (map.get(key) || 0) + n); };
   const ranked = (map, limit = 12) => [...map.entries()].sort((a, b) => b[1] - a[1]).slice(0, limit);
-  const clear = (c) => !c || c === 'transparent' || /rgba?\([^)]*[,/]\s*0\)$/.test(c);
+  const { parse, composite, hex } = pageTools();
+  const clear = (c) => parse(c)?.[3] === 0;
+  const pageBackground = () => {
+    const root = document.documentElement;
+    const body = document.body;
+    let page = composite(clear(getComputedStyle(root).backgroundColor) && body ? body : root, [0, 0, 0, 0]);
+    if (!body) return hex(page);
+    const pageH = Math.max(root.scrollHeight, viewH);
+    const textLength = body.innerText.length;
+    const covers = (el) => {
+      const s = getComputedStyle(el);
+      const r = el.getBoundingClientRect();
+      if (!visible(el, s) || r.left > viewW * 0.02 || r.right < viewW * 0.98) return false;
+      const behind = Number(s.zIndex) < 0;
+      if (s.position === 'fixed' && behind) return r.top <= 0 && r.bottom >= viewH;
+      if (r.height < pageH * 0.9) return false;
+      return behind || !/fixed|absolute/.test(s.position) || (textLength > 0 && el.innerText.length >= textLength / 2);
+    };
+    for (let level = [body]; level.length;) {
+      const found = level.filter(covers);
+      for (const el of found) if (!clear(getComputedStyle(el).backgroundColor)) page = composite(el, [0, 0, 0, 0]);
+      level = found.flatMap((el) => [...el.children]);
+    }
+    return hex(page);
+  };
   const EMOJI = /^(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}|\uFE0F|\u200D|\s)+$/u;
 
   const fontChars = new Map();
@@ -1048,7 +1190,8 @@ function pageFacts(cssPath) {
       visibleChars += text.length;
       emDashes += (text.match(/\u2014/g) || []).length;
       bump(fontChars, firstFamily(s.fontFamily), text.length);
-      bump(textColours, s.color, text.length);
+      const ink = parse(s.webkitTextFillColor || s.color);
+      if (ink && ink[3] > 0) bump(textColours, hex(composite(el, ink)), text.length);
       if (/^h[1-3]$/.test(el.localName) || el.closest('h1,h2,h3')) bump(headingFonts, firstFamily(s.fontFamily), text.length);
       if (!seen.has(el) && EMOJI.test(text) && text.length <= 4 && emojiIcons.length < 20) {
         seen.add(el);
@@ -1084,7 +1227,7 @@ function pageFacts(cssPath) {
     if (!visible(el, s)) continue;
     const r = el.getBoundingClientRect();
     const area = Math.round(r.width * r.height);
-    if (s.backgroundColor && !clear(s.backgroundColor)) bump(bgColours, s.backgroundColor, area);
+    if (!clear(s.backgroundColor)) bump(bgColours, hex(composite(el, [0, 0, 0, 0])), area);
     if (/gradient\(/.test(s.backgroundImage)) {
       const clipText = /text/.test(s.webkitBackgroundClip || s.backgroundClip || '');
       const entry = { selector: cssPath(el), value: clip(s.backgroundImage, 220), area };
@@ -1227,8 +1370,11 @@ function pageFacts(cssPath) {
     if (outOfTime()) break;
     if (!h.getClientRects().length) continue;
     const prev = h.previousElementSibling || h.parentElement?.previousElementSibling;
-    if (prev && prev.textContent.trim().length > 0 && prev.textContent.trim().length <= 48) {
-      const ps = getComputedStyle(prev);
+    const label = prev && visible(prev, getComputedStyle(prev)) ? prev.textContent.trim() : '';
+    if (label && label.length <= 48) {
+      let holder = prev;
+      for (let next = prev; next; next = [...next.children].find((child) => child.textContent.trim() === label)) holder = next;
+      const ps = getComputedStyle(holder);
       if (ps.textTransform === 'uppercase' && parseFloat(ps.fontSize) <= 14 && parseFloat(ps.letterSpacing) >= parseFloat(ps.fontSize) * 0.06) eyebrows += 1;
     }
     const base = getComputedStyle(h).color;
@@ -1236,17 +1382,19 @@ function pageFacts(cssPath) {
     if (odd && splitHeadings.length < 10) splitHeadings.push(clip(h.textContent, 60));
   }
   let arrowControls = 0;
+  const ARROW = /(?<![a-z])arrow|Arrow/;
   for (const el of document.querySelectorAll('a, button')) {
     if (outOfTime()) break;
     if (!el.getClientRects().length) continue;
     const text = el.textContent || '';
-    const svgArrow = [...el.querySelectorAll('svg')].some((svg) => /arrow|chevron-right|move-right|up-right/i.test(`${svg.getAttribute('class') || ''} ${svg.getAttribute('data-icon') || ''} ${svg.getAttribute('aria-label') || ''}`));
-    if (/[\u2192\u2197\u279C\u27F6]/.test(text) || svgArrow || el.querySelector('[class*="arrow" i]')) arrowControls += 1;
+    const svgArrow = [...el.querySelectorAll('svg')].map((svg) => `${svg.getAttribute('class') || ''} ${svg.getAttribute('data-icon') || ''} ${svg.getAttribute('aria-label') || ''}`).some((name) => ARROW.test(name) || /chevron-right|move-right|up-right/i.test(name));
+    if (/[\u2192\u2197\u279C\u27F6]/.test(text) || svgArrow || [...el.querySelectorAll('[class]')].some((node) => ARROW.test(node.getAttribute('class')))) arrowControls += 1;
   }
 
   return {
     title: clip(document.title, 120),
     lang: document.documentElement.lang || null,
+    page_background: pageBackground(),
     generator,
     visible_chars: visibleChars,
     em_dashes: emDashes,
@@ -1350,13 +1498,7 @@ function pageClickEnd() {
 const pageCall = (fn, ...args) => `(${fn.toString()})(${args.map((arg) => (typeof arg === 'function' ? arg.toString() : JSON.stringify(arg))).join(', ')})`;
 
 async function evaluateValue(cdp, expression, budget) {
-  let timer;
-  const result = await Promise.race([
-    cdp.send('Runtime.evaluate', { expression, returnByValue: true }),
-    new Promise((resolve, reject) => {
-      timer = setTimeout(() => reject(new Error('page script timed out')), budget);
-    }),
-  ]).finally(() => clearTimeout(timer));
+  const result = await cdp.send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true }, budget);
   if (result.exceptionDetails) {
     const detail = result.exceptionDetails.exception?.description || result.exceptionDetails.text || 'error';
     throw new Error(`page script failed: ${String(detail).split('\n')[0]}`);
@@ -1364,22 +1506,27 @@ async function evaluateValue(cdp, expression, budget) {
   return result.result?.value;
 }
 
-async function loadPage(cdp, url, budget) {
+async function navigate(cdp, url) {
   let off = () => {};
   let timer;
   const loaded = new Promise((resolve, reject) => {
-    timer = setTimeout(() => reject(new Error(`page reload did not finish within ${budget} ms`)), Math.max(1, budget));
+    timer = setTimeout(() => reject(new Error(`page load did not finish in time for ${url}. Raise --timeout or check the URL.`)), Math.max(1, cdp.deadline - Date.now()));
     off = cdp.on('Page.loadEventFired', resolve);
   });
   loaded.catch(() => {});
   try {
     const navigation = await cdp.send('Page.navigate', { url });
     if (navigation.errorText) throw new Error(`could not load ${url}: ${navigation.errorText}`);
-    if (navigation.loaderId) await loaded;
+    await loaded;
   } finally {
     clearTimeout(timer);
     off();
   }
+}
+
+async function loadPage(cdp, url) {
+  await navigate(cdp, 'about:blank');
+  await navigate(cdp, url);
 }
 
 async function runClickLog(cdp, url, state, remaining) {
@@ -1394,9 +1541,6 @@ async function runClickLog(cdp, url, state, remaining) {
     }),
     cdp.on('Page.navigatedWithinDocument', () => {
       mainNavigations += 1;
-    }),
-    cdp.on('Page.javascriptDialogOpening', () => {
-      cdp.send('Page.handleJavaScriptDialog', { accept: false }).catch(() => {});
     }),
   ];
   try {
@@ -1429,7 +1573,7 @@ async function runClickLog(cdp, url, state, remaining) {
       };
       clicks.push(entry);
       if (navigated && i < targets.length - 1) {
-        await loadPage(cdp, url, Math.max(1000, remaining()));
+        await loadPage(cdp, url);
         state.lastActivity = Date.now();
         await networkQuiet(state, Math.min(2000, Math.max(0, remaining())));
         const again = await evaluateValue(cdp, pageCall(pageClickCollect, cssPath, MAX_CLICKS), Math.max(1000, remaining())).catch(() => null);
@@ -1446,14 +1590,325 @@ async function runClickLog(cdp, url, state, remaining) {
   return { clicks, skipped };
 }
 
-async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
+function decodePng(buf) {
+  if (buf.length < 8 || !buf.subarray(0, 8).equals(PNG_SIGNATURE)) throw new Error('not a PNG');
+  let offset = 8;
+  let width = 0;
+  let height = 0;
+  let channels = 0;
+  const parts = [];
+  while (offset + 8 <= buf.length) {
+    const length = buf.readUInt32BE(offset);
+    const type = buf.toString('latin1', offset + 4, offset + 8);
+    const body = buf.subarray(offset + 8, offset + 8 + length);
+    if (type === 'IHDR') {
+      width = body.readUInt32BE(0);
+      height = body.readUInt32BE(4);
+      const depth = body[8];
+      const colour = body[9];
+      if (depth !== 8 || (colour !== 2 && colour !== 6) || body[12] !== 0) throw new Error('unsupported PNG layout');
+      channels = colour === 6 ? 4 : 3;
+    } else if (type === 'IDAT') {
+      parts.push(body);
+    } else if (type === 'IEND') {
+      break;
+    }
+    offset += 12 + length;
+  }
+  if (!width || !height || !channels) throw new Error('PNG header missing');
+  const raw = inflateSync(Buffer.concat(parts));
+  const stride = width * channels;
+  const data = Buffer.alloc(stride * height);
+  for (let y = 0; y < height; y += 1) {
+    const filter = raw[y * (stride + 1)];
+    const line = y * (stride + 1) + 1;
+    const out = y * stride;
+    for (let x = 0; x < stride; x += 1) {
+      const value = raw[line + x];
+      const left = x >= channels ? data[out + x - channels] : 0;
+      const up = y > 0 ? data[out - stride + x] : 0;
+      const corner = y > 0 && x >= channels ? data[out - stride + x - channels] : 0;
+      let add = 0;
+      if (filter === 1) add = left;
+      else if (filter === 2) add = up;
+      else if (filter === 3) add = (left + up) >> 1;
+      else if (filter === 4) {
+        const guess = left + up - corner;
+        const pa = Math.abs(guess - left);
+        const pb = Math.abs(guess - up);
+        const pc = Math.abs(guess - corner);
+        add = pa <= pb && pa <= pc ? left : pb <= pc ? up : corner;
+      } else if (filter !== 0) throw new Error(`bad PNG filter ${filter}`);
+      data[out + x] = (value + add) & 255;
+    }
+  }
+  return { width, height, channels, data };
+}
+
+function relativeLuminance(rgb) {
+  const ch = rgb.map((v) => {
+    const x = v / 255;
+    return x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * ch[0] + 0.7152 * ch[1] + 0.0722 * ch[2];
+}
+
+const toHex = (rgb) => `#${rgb.map((v) => Math.round(v).toString(16).padStart(2, '0')).join('')}`;
+
+function worstBackground(png, rects, fg) {
+  const pixels = [];
+  for (const rect of rects) {
+    for (let y = Math.max(0, Math.floor(rect.y)); y < Math.min(png.height, Math.ceil(rect.y + rect.height)); y += 1) {
+      for (let x = Math.max(0, Math.floor(rect.x)); x < Math.min(png.width, Math.ceil(rect.x + rect.width)); x += 1) {
+        const i = (y * png.width + x) * png.channels;
+        const bg = [png.data[i], png.data[i + 1], png.data[i + 2]];
+        const ink = bg.map((v, c) => v + (fg[c] - v) * fg[3]);
+        const a = relativeLuminance(bg);
+        const b = relativeLuminance(ink);
+        pixels.push({ bg, ink, ratio: (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05) });
+      }
+    }
+  }
+  pixels.sort((a, b) => a.ratio - b.ratio);
+  return pixels[Math.floor((pixels.length - 1) * 0.1)] ?? null;
+}
+
+async function pageHideText(pageTools, index) {
+  const el = window.__designAtlasPixel?.[index];
+  if (!el || !el.isConnected) return null;
+  const { textRects, bring } = pageTools();
+  const frames = () => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+  const inView = () => textRects(el).map((r) => {
+    const left = Math.max(0, r.left);
+    const top = Math.max(0, r.top);
+    return { x: left, y: top, width: Math.min(innerWidth, r.right) - left, height: Math.min(innerHeight, r.bottom) - top };
+  }).filter((r) => r.width >= 1 && r.height >= 1);
+  const state = { scrolled: new Map(), styles: [] };
+  window.__designAtlasHidden = state;
+  const first = inView()[0];
+  if (!first || !document.elementsFromPoint(first.x + first.width / 2, first.y + first.height / 2).includes(el)) {
+    bring(el, state.scrolled);
+    await new Promise((resolve) => setTimeout(resolve, 150));
+  }
+  for (const node of [el, ...el.querySelectorAll('*')]) {
+    state.styles.push([node, node.getAttribute('style')]);
+    node.style.setProperty('transition', 'none', 'important');
+    for (const name of ['-webkit-text-fill-color', 'color', 'caret-color']) node.style.setProperty(name, 'transparent', 'important');
+    node.style.setProperty('text-shadow', 'none', 'important');
+  }
+  await frames();
+  const rects = inView();
+  if (!rects.length) return null;
+  const x = Math.floor(Math.min(...rects.map((r) => r.x)));
+  const y = Math.floor(Math.min(...rects.map((r) => r.y)));
+  return {
+    clip: { x: x + scrollX, y: y + scrollY, width: Math.ceil(Math.max(...rects.map((r) => r.x + r.width))) - x, height: Math.ceil(Math.max(...rects.map((r) => r.y + r.height))) - y, scale: 1 },
+    rects: rects.map((r) => ({ ...r, x: r.x - x, y: r.y - y })),
+  };
+}
+
+function pageShowText(pageTools) {
+  const state = window.__designAtlasHidden;
+  if (!state) return;
+  const put = (node, value) => (value === null ? node.removeAttribute('style') : node.setAttribute('style', value));
+  for (const [node, saved] of state.styles) {
+    put(node, saved);
+    node.style.setProperty('transition', 'none', 'important');
+  }
+  for (const [node] of state.styles) void getComputedStyle(node).color;
+  for (const [node, saved] of state.styles) put(node, saved);
+  pageTools().putBack(state.scrolled);
+  window.__designAtlasHidden = null;
+}
+
+async function measurePixelContrast(cdp, candidates, remaining) {
+  const results = [];
+  for (let index = 0; index < candidates.length; index += 1) {
+    const item = candidates[index];
+    if (remaining() < 2000) break;
+    try {
+      const area = await evaluateValue(cdp, pageCall(pageHideText, pageTools, index), 3000);
+      if (!area) continue;
+      const shot = await cdp.send('Page.captureScreenshot', { format: 'png', fromSurface: true, clip: area.clip });
+      const worst = worstBackground(decodePng(Buffer.from(shot.data, 'base64')), area.rects, item.fg);
+      if (!worst) continue;
+      results.push({ selector: item.selector, fg: toHex(worst.ink), bg_worst: toHex(worst.bg), ratio: Math.round(worst.ratio * 100) / 100, required: item.required, pass: worst.ratio >= item.required });
+    } catch {
+      continue;
+    } finally {
+      await evaluateValue(cdp, pageCall(pageShowText, pageTools), 3000).catch(() => {});
+    }
+  }
+  return results;
+}
+
+function pageCountFrames() {
+  const request = window.requestAnimationFrame;
+  window.__designAtlasFrames = 0;
+  window.requestAnimationFrame = (callback) => {
+    window.__designAtlasFrames += 1;
+    return request.call(window, callback);
+  };
+}
+
+function pageMotion(cssPath, max, scrollMs, idleMs, sureGap) {
+  const viewH = window.innerHeight;
+  const viewW = document.documentElement.clientWidth || window.innerWidth;
+  const all = document.body ? [...document.body.getElementsByTagName('*')] : [];
+  const room = (el) => el.scrollHeight - el.clientHeight;
+  const root = document.scrollingElement || document.documentElement;
+  const scroller = room(root) > 0 ? root : [document.body, ...all].filter((el) => el && room(el) > 0 && el.clientHeight >= viewH / 2 && el.clientWidth >= viewW / 2 && /auto|scroll/.test(getComputedStyle(el).overflowY))[0] ?? root;
+  const tracked = [];
+  for (const el of all) {
+    if (tracked.length >= max) break;
+    if (/^(script|style|noscript|template|link)$/.test(el.localName)) continue;
+    const style = getComputedStyle(el);
+    if (style.display === 'none' || style.visibility === 'hidden') continue;
+    const r = el.getBoundingClientRect();
+    if (r.width <= 0 || r.height <= 0 || r.bottom < 0 || r.top > viewH * 2 || r.right < 0 || r.left > viewW) continue;
+    let mode = scroller.contains(el) && el !== scroller ? 'flow' : 'fixed';
+    for (let node = el; node && node !== scroller; node = node.parentElement) {
+      const { position } = getComputedStyle(node);
+      if (position === 'fixed') {
+        mode = 'fixed';
+        break;
+      }
+      if (position === 'sticky') mode = 'sticky';
+    }
+    tracked.push({ el, mode });
+  }
+  const MOVES = new Set(['transform', 'translate', 'rotate', 'scale', 'offset', 'offsetDistance', 'offsetPath']);
+  const PAINT = /^(opacity|visibility|color|fill|stroke|filter|boxShadow|textShadow|clipPath|cursor|zIndex|(background|mask|backdrop|outline|caret|accent|textDecoration).*|border.*(Color|Radius))$/;
+  const META = new Set(['offset', 'computedOffset', 'easing', 'composite']);
+  const flowReach = (el) => (/absolute|fixed/.test(getComputedStyle(el).position) ? el : document.documentElement);
+  const described = new WeakMap();
+  const describe = (animation) => {
+    if (described.has(animation)) return described.get(animation);
+    const effect = animation.effect;
+    const info = { smooth: null, jump: null };
+    if (effect?.target && effect.getKeyframes) {
+      const keys = effect.getKeyframes();
+      const timing = effect.getComputedTiming();
+      const duration = Number(timing.duration) || 0;
+      const stepped = [timing.easing, ...keys.map((k) => k.easing)].some((e) => /^steps/.test(e));
+      const sudden = duration < 17 || keys.some((k, i) => i > 0 && (k.computedOffset - keys[i - 1].computedOffset) * duration < 17);
+      const names = [...new Set(keys.flatMap((k) => Object.keys(k)))].filter((name) => !META.has(name));
+      const reach = names.every((name) => PAINT.test(name)) ? null : names.every((name) => MOVES.has(name) || PAINT.test(name)) ? effect.target : flowReach(effect.target);
+      info[stepped || sudden ? 'jump' : 'smooth'] = reach;
+    }
+    described.set(animation, info);
+    return info;
+  };
+  let ran = new Set();
+  const events = ['transitionrun', 'transitionend', 'transitioncancel', 'animationstart', 'animationend', 'animationcancel'];
+  let last = [];
+  let counted = window.__designAtlasFrames ?? 0;
+  const note = (event) => {
+    const animated = event.target?.getAnimations?.() ?? [];
+    for (const animation of animated) if (describe(animation).smooth) ran.add(describe(animation).smooth);
+    if (event.type.startsWith('transition') && event.type !== 'transitionrun' && event.elapsedTime >= 0.017) {
+      const name = event.propertyName.replace(/^-webkit-/, '').replace(/-([a-z])/g, (m, c) => c.toUpperCase());
+      if (MOVES.has(name)) ran.add(event.target);
+      else if (!PAINT.test(name)) ran.add(flowReach(event.target));
+    }
+  };
+  for (const name of events) document.addEventListener(name, note, true);
+  const startY = scroller.scrollTop;
+  const distance = Math.min(viewH, Math.max(0, room(scroller) - startY));
+  const scrollTo = (top) => scroller.scrollTo({ top, left: scroller.scrollLeft, behavior: 'instant' });
+  const frames = [];
+  const record = () => {
+    const sy = scroller.scrollTop;
+    const sx = scroller.scrollLeft;
+    const boxes = tracked.map(({ el, mode }) => {
+      const r = el.getBoundingClientRect();
+      if (!el.isConnected || (r.width === 0 && r.height === 0)) return null;
+      return mode === 'fixed' ? [r.left, r.top] : [r.left + sx, r.top + sy];
+    });
+    const running = document.getAnimations().filter((a) => a.playState !== 'paused').map(describe);
+    const now = running.map((info) => info.smooth).filter(Boolean);
+    const calls = window.__designAtlasFrames ?? 0;
+    frames.push({ at: performance.now(), sy, boxes, moving: new Set([...ran, ...now, ...last]), jumping: running.map((info) => info.jump).filter(Boolean), scripted: calls - counted > 1 });
+    counted = calls;
+    last = now;
+    ran = new Set();
+  };
+  return new Promise((resolve) => {
+    const begin = performance.now();
+    const tick = () => {
+      const t = performance.now() - begin;
+      const half = scrollMs * 0.4;
+      const y = t < half ? t / half : t < half * 2 ? 2 - t / half : 0;
+      const top = startY + Math.round(y * distance);
+      if (scroller.scrollTop !== top) scrollTo(top);
+      record();
+      if (t < scrollMs + idleMs) requestAnimationFrame(tick);
+      else finish();
+    };
+    const finish = () => {
+      for (const name of events) document.removeEventListener(name, note, true);
+      const move = (i, k) => {
+        const a = frames[i - 1].boxes[k];
+        const b = frames[i].boxes[k];
+        return a && b ? [b[0] - a[0], b[1] - a[1]] : null;
+      };
+      const size = (d) => (d ? Math.hypot(d[0], d[1]) : Infinity);
+      const still = (i) => frames[i].sy === frames[i - 1].sy;
+      const sure = [];
+      const unsure = [];
+      const groups = new Map();
+      const seen = new Set();
+      for (let i = 2; i < frames.length - 1; i += 1) {
+        const gap = frames[i].at - frames[i - 1].at;
+        const moving = [...frames[i].moving, ...frames[i - 1].moving];
+        const jumping = [...frames[i].jumping, ...frames[i - 1].jumping];
+        const known = gap <= sureGap || ![i - 1, i, i + 1].some((n) => frames[n].scripted);
+        for (let k = 0; k < tracked.length; k += 1) {
+          if (seen.has(k)) continue;
+          const { el, mode } = tracked[k];
+          if (mode === 'sticky' && !(still(i - 1) && still(i) && still(i + 1))) continue;
+          const d = move(i, k);
+          if (!d || size(d) <= 2 || size(move(i - 1, k)) >= 0.5 || size(move(i + 1, k)) >= 0.5) continue;
+          const declared = jumping.some((target) => target.contains(el));
+          if (moving.some((target) => target.contains(el) && !(declared && target === document.documentElement))) continue;
+          seen.add(k);
+          const dx = Math.round(d[0] * 10) / 10;
+          const dy = Math.round(d[1] * 10) / 10;
+          const key = `${i} ${dx} ${dy}`;
+          if (groups.has(key)) {
+            groups.get(key).elements += 1;
+            continue;
+          }
+          const entry = { selector: cssPath(el), dx, dy, elements: 1, at_ms: Math.round(frames[i].at - begin), gap_ms: Math.round(gap) };
+          groups.set(key, entry);
+          (declared || known ? sure : unsure).push(entry);
+        }
+      }
+      const gaps = frames.slice(1).map((f, i) => f.at - frames[i].at).sort((a, b) => a - b);
+      const median = gaps[Math.floor(gaps.length / 2)] ?? 0;
+      resolve({
+        frames: frames.length,
+        frame_gap_ms: { median: Math.round(median), max: Math.round(gaps.at(-1) ?? 0) },
+        low_confidence: gaps.length < 30 || median > 25,
+        scrolled_px: distance,
+        snaps: sure.slice(0, 10),
+        unsure: unsure.slice(0, 10),
+      });
+    };
+    requestAnimationFrame(tick);
+  });
+}
+
+async function captureCdp(cdp, mainFrame, desktopUa, view, url, opts, dir, now) {
   const start = Date.now();
   const remaining = () => opts.timeout - (Date.now() - start);
+  cdp.deadline = start + opts.timeout;
   const timeoutMessage = () => `capture timed out after ${opts.timeout} ms. Some desktop browser builds stall in headless mode; try --browser with another Chromium-based binary, raise --timeout, or lower --wait.`;
   const check = () => {
+    if (state.refused) throw new Error(state.refused);
     if (remaining() <= 0) throw new Error(timeoutMessage());
   };
-  const state = { pending: new Set(), lastActivity: Date.now(), requests: 0 };
+  const state = { pending: new Set(), lastActivity: Date.now(), requests: 0, refused: null };
   const consoleErrors = [];
   const noteError = (text) => {
     const line = String(text || '').split('\n')[0].trim().slice(0, 300);
@@ -1464,6 +1919,20 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
       if (params.requestId) state.pending.add(params.requestId);
       state.requests += 1;
       state.lastActivity = Date.now();
+    }),
+    cdp.on('Fetch.requestPaused', ({ requestId, request, frameId }) => {
+      const allowed = isAllowedUrl(request.url, opts.local);
+      if (!allowed && frameId === mainFrame) state.refused = refusal(request.url);
+      cdp.send(allowed ? 'Fetch.continueRequest' : 'Fetch.failRequest', allowed ? { requestId } : { requestId, errorReason: 'BlockedByClient' }).catch(() => {});
+    }),
+    cdp.on('Network.responseReceived', ({ type, response }) => {
+      const ip = response?.remoteIPAddress;
+      if (type !== 'Document' || !ip || !/^https?:/.test(response.url) || /^198\.1[89]\./.test(ip)) return;
+      if (isPublicHost(ip) || (opts.local && isLoopbackHost(new URL(response.url).hostname) && isLoopbackHost(ip))) return;
+      state.refused = refusal(response.url, ip);
+    }),
+    cdp.on('Page.javascriptDialogOpening', ({ type }) => {
+      cdp.send('Page.handleJavaScriptDialog', { accept: type === 'beforeunload' }).catch(() => {});
     }),
     cdp.on('Runtime.consoleAPICalled', (params) => {
       if (params.type !== 'error' && params.type !== 'assert') return;
@@ -1499,15 +1968,16 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
     if (opts.reducedMotion) features.push({ name: 'prefers-reduced-motion', value: 'reduce' });
     if (features.length) await cdp.send('Emulation.setEmulatedMedia', { features });
     check();
+    if (opts.motion) await cdp.send('Page.addScriptToEvaluateOnNewDocument', { source: pageCall(pageCountFrames) });
+    await navigate(cdp, 'about:blank');
+    state.pending.clear();
     consoleErrors.length = 0;
-    const loaded = cdp.once('Page.loadEventFired', Math.max(1, remaining()));
-    const navigation = await cdp.send('Page.navigate', { url });
-    if (navigation.errorText) throw new Error(`could not load ${url}: ${navigation.errorText}`);
     try {
-      await loaded;
-    } catch {
-      throw new Error(`page load did not finish within ${opts.timeout} ms. Raise --timeout or check the URL.`);
+      await navigate(cdp, url);
+    } catch (error) {
+      throw state.refused ? new Error(state.refused) : error;
     }
+    check();
     state.lastActivity = Date.now();
     await networkQuiet(state, Math.min(NETWORK_IDLE_MS, Math.max(0, remaining())));
     check();
@@ -1565,6 +2035,7 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
     }).catch(() => null);
     const overflowPx = Number(probe?.result?.value) || 0;
     const shot = await cdp.send('Page.captureScreenshot', params);
+    check();
     const buf = Buffer.from(shot.data, 'base64');
     const size = pngSize(buf);
     const suffix = [opts.theme, opts.reducedMotion ? 'reduced' : null].filter(Boolean).join('-');
@@ -1584,25 +2055,36 @@ async function captureCdp(cdp, desktopUa, view, url, opts, dir, now) {
       result.page_height = pageHeight;
       result.truncated = truncated;
     }
+    if (opts.facts) {
+      try {
+        result.facts = await evaluateValue(cdp, pageCall(pageFacts, cssPath, pageTools), remaining());
+      } catch (error) {
+        result.facts = { error: error.message };
+      }
+    }
     if (opts.probe) {
       let measured;
       try {
-        measured = await evaluateValue(cdp, pageCall(pageProbe, cssPath), Math.max(PROBE_MIN_MS, remaining()));
+        measured = await evaluateValue(cdp, pageCall(pageProbe, cssPath, pageTools, MAX_PIXEL_CONTRAST), remaining());
       } catch (error) {
         measured = { error: error.message };
       }
-      const { overflow_elements: overflowElements = [], ...rest } = measured ?? {};
+      const { overflow_elements: overflowElements = [], pixel_candidates: pixelCandidates = [], ...rest } = measured ?? {};
+      if (rest.contrast) {
+        rest.contrast.pixel = pixelCandidates.length ? await measurePixelContrast(cdp, pixelCandidates, remaining) : [];
+        rest.contrast.failures_count += rest.contrast.pixel.filter((item) => !item.pass).length;
+      }
       result.probe = {
-        overflow_elements: overflowPx > 0 || overflowElements.length ? overflowElements : [],
+        overflow_elements: overflowElements,
         console_errors: consoleErrors.slice(),
         ...rest,
       };
     }
-    if (opts.facts) {
+    if (opts.motion) {
       try {
-        result.facts = await evaluateValue(cdp, pageCall(pageFacts, cssPath), Math.max(PROBE_MIN_MS, remaining()));
+        result.motion = await evaluateValue(cdp, pageCall(pageMotion, cssPath, MAX_MOTION_ELEMENTS, MOTION_SCROLL_MS, MOTION_IDLE_MS, MOTION_SURE_GAP_MS), remaining());
       } catch (error) {
-        result.facts = { error: error.message };
+        result.motion = { error: error.message };
       }
     }
     if (opts.clickLog) {
@@ -1707,18 +2189,19 @@ try {
 const browser = findBrowser(opts);
 const now = new Date();
 const hasCdp = typeof WebSocket === 'function';
-if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion || opts.probe || opts.facts || opts.clickLog)) {
-  const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : opts.reducedMotion ? '--reduced-motion' : opts.probe ? '--probe' : opts.facts ? '--facts' : '--click-log';
+if (!hasCdp && (opts.full || opts.waitFor || opts.theme || opts.reducedMotion || opts.probe || opts.facts || opts.motion || opts.clickLog)) {
+  const flag = opts.full ? '--full' : opts.waitFor ? '--wait-for' : opts.theme ? '--theme' : opts.reducedMotion ? '--reduced-motion' : opts.probe ? '--probe' : opts.facts ? '--facts' : opts.motion ? '--motion' : '--click-log';
   die(4, `${flag} needs Node.js 22 or newer, which provides the built-in WebSocket client. Update Node or capture without ${flag}.`);
 }
-let launched = null;
+stopOnSignal('SIGINT', 130);
+stopOnSignal('SIGTERM', 143);
 let failure = null;
 const screenshots = [];
 try {
   if (hasCdp) {
     const startBudget = Math.min(DEVTOOLS_START_MS, opts.timeout);
-    launched = await launchBrowser(browser, startBudget);
-    const pageWsUrl = await pageSocketUrl(launched.wsUrl, startBudget);
+    const wsUrl = await launchBrowser(browser, startBudget);
+    const pageWsUrl = await pageSocketUrl(wsUrl, startBudget);
     const socket = new WebSocket(pageWsUrl);
     await new Promise((resolve, reject) => {
       const timer = setTimeout(() => reject(new Error('the browser debugging connection timed out')), startBudget);
@@ -1731,15 +2214,17 @@ try {
         reject(new Error('could not connect to the browser debugging socket'));
       }, { once: true });
     });
-    const cdp = new Cdp(socket);
+    const cdp = new Cdp(socket, Date.now() + startBudget);
     await cdp.send('Page.enable');
     await cdp.send('Network.enable');
+    await cdp.send('Fetch.enable', { patterns: [{ urlPattern: '*', resourceType: 'Document' }] });
+    const { frameTree } = await cdp.send('Page.getFrameTree');
     await cdp.send('Runtime.enable');
     if (opts.probe) await cdp.send('Log.enable').catch(() => {});
     const uaResult = await cdp.send('Runtime.evaluate', { expression: 'navigator.userAgent', returnByValue: true });
     const desktopUa = String(uaResult.result?.value ?? '');
     for (const view of views) {
-      screenshots.push(await captureCdp(cdp, desktopUa, view, url, opts, directory, now));
+      screenshots.push(await captureCdp(cdp, frameTree.frame.id, desktopUa, view, url, opts, directory, now));
     }
     cdp.close();
   } else {
@@ -1750,7 +2235,7 @@ try {
 } catch (error) {
   failure = error;
 } finally {
-  if (launched) await stopBrowser(launched);
+  await stopBrowser();
 }
 if (failure) die(4, failure.message);
 process.stdout.write(`${JSON.stringify({
@@ -1766,4 +2251,4 @@ process.stdout.write(`${JSON.stringify({
   theme: opts.theme,
   reduced_motion: opts.reducedMotion,
   screenshots,
-}, null, 2)}\n`);
+}, null, 2)}\n`, () => process.exit(0));
