@@ -172,7 +172,7 @@ const tells = [
         <li class="msg msg--skill">
           <p class="who">Voice</p>
           <p>The draft scored <strong>89 out of 100</strong>: three hype words, the team’s excitement instead of the change, and an exclamation. Here it is with only the facts you gave me:</p>
-          <p class="voice-quote">Subject: Get paid by card from your invoices<br>Your clients can now pay any invoice by card. The money reaches your account in 2 working days.</p>
+          <div class="voice-email"><p class="voice-subject"><span>Subject</span> Get paid by card from your invoices</p><p>Your clients can now pay any invoice by card. The money reaches your account in 2 working days.</p></div>
           <p>That scores 0. I kept the 2-day payout and added nothing new. If you have a customer who tried it early, I can add one line with their name.</p>
         </li>
       </ol>
@@ -312,6 +312,7 @@ const tells = [
 .chat {
   display: grid;
   gap: 1rem;
+  max-width: 44rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -322,7 +323,7 @@ const tells = [
 }
 
 .msg {
-  max-width: 85%;
+  max-width: 75%;
   padding: 0.875rem 1rem;
   border-radius: 1rem;
   font-size: 0.9375rem;
@@ -351,7 +352,7 @@ const tells = [
 
 .msg--skill {
   justify-self: start;
-  max-width: 100%;
+  max-width: 90%;
   border: 1px solid var(--color-border);
   border-bottom-left-radius: 0.25rem;
   background: var(--color-surface);
@@ -560,10 +561,26 @@ const tells = [
     max-width: 92%;
   }
 }
-.voice-quote {
+.voice-email {
+  margin-top: 0.75rem;
   padding: 0.75rem 1rem;
-  border-left: 2px solid var(--color-border);
-  font-family: var(--vp-font-family-mono);
-  font-size: 0.875rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  background: var(--color-surface-raised);
+}
+
+.voice-email p {
+  margin: 0;
+}
+
+.voice-email .voice-subject {
+  margin-bottom: 0.375rem;
+  font-weight: 600;
+}
+
+.voice-subject span {
+  margin-right: 0.375rem;
+  color: var(--color-text-muted);
+  font-weight: 400;
 }
 </style>
