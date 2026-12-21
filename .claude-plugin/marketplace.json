@@ -1,12 +1,14 @@
 {
   "name": "design-atlas",
-  "description": "Design Atlas: a reviewed wiki of design references, with skills that let coding agents use it.",
-  "owner": { "name": "Bryan Villafuerte" },
+  "description": "Design Atlas: reviewed design references for websites and UI, and the agent skills that use them.",
+  "owner": {
+    "name": "Bryan Villafuerte"
+  },
   "plugins": [
     {
       "name": "design-atlas",
       "source": "./",
-      "description": "Five skills for coding agents: design-atlas finds reviewed design references in the Design Atlas and writes a cited, licence-checked brief; design-atlas-ui builds and reviews UI from a DESIGN.md; design-atlas-studio is a standalone all-in-one design playbook; design-atlas-slop scores how generic or AI-looking a page is from 0 to 100 and says what to fix first; design-atlas-voice writes plain marketing and interface copy and checks rewrites keep every fact."
+      "description": "Five design skills: find references, build UI from a DESIGN.md, design end to end, score generic-looking pages and edit copy."
     }
   ]
 }

@@ -1,10 +1,21 @@
 {
   "name": "design-atlas",
   "version": "3.7.0",
-  "description": "Five skills for coding agents: design-atlas studies real designs and exported style files and turns three to five of them into one direction; design-atlas-ui builds and reviews UI from that direction and a DESIGN.md; design-atlas-studio is a standalone all-in-one design playbook for direction, build, polish and review; design-atlas-slop scores how generic or AI-looking a page is from 0 to 100 with a headless scan and a blind jury; design-atlas-voice writes and edits marketing and interface copy in plain words, scores how much it reads like AI text and checks that rewrites keep every fact.",
-  "author": { "name": "Bryan Villafuerte" },
+  "description": "Five design skills: find reviewed references, build UI from a DESIGN.md, design end to end, score how generic a page looks and edit copy without losing facts.",
+  "author": {
+    "name": "Bryan Villafuerte"
+  },
   "homepage": "https://github.com/sthbryan/design-atlas",
   "repository": "https://github.com/sthbryan/design-atlas",
   "license": "MIT",
-  "keywords": ["design", "ui", "design-md", "references", "accessibility", "motion", "copywriting", "ux-writing"]
+  "keywords": [
+    "design",
+    "ui",
+    "design-md",
+    "references",
+    "accessibility",
+    "motion",
+    "copywriting",
+    "ux-writing"
+  ]
 }
