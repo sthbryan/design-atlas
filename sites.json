@@ -1104,6 +1104,7 @@
       "formats": "734 UI styles · 36 image-layer styles · 18 motion-layer styles · catalog.yaml · AGENTS.md · skills",
       "topics": [
         "inspiration",
+        "typography-and-styles",
         "agents-and-prompts",
         "design-tokens"
       ],
@@ -12151,6 +12152,7 @@
       "formats": "wallpapers · icons · resources · music and videos · history · forum",
       "topics": [
         "inspiration",
+        "typography-and-styles",
         "assets"
       ],
       "verdict": "useful",
@@ -12472,7 +12474,8 @@
       "type": "gallery",
       "formats": "restored site archive · neighborhoods · embedded audio flags · changelog",
       "topics": [
-        "inspiration"
+        "inspiration",
+        "typography-and-styles"
       ],
       "verdict": "niche",
       "agent": [],
@@ -21352,7 +21355,8 @@
       "type": "gallery",
       "formats": "web hosting community · tag browser · activity feed · site profiles",
       "topics": [
-        "inspiration"
+        "inspiration",
+        "typography-and-styles"
       ],
       "verdict": "niche",
       "agent": [],
@@ -22542,7 +22546,8 @@
       "type": "gallery",
       "formats": "GeoCities screenshots · original URL and archive date · tags · RSS feed",
       "topics": [
-        "inspiration"
+        "inspiration",
+        "typography-and-styles"
       ],
       "verdict": "niche",
       "agent": [],
@@ -30119,6 +30124,7 @@
       "formats": "154 visual styles · tokens · component recipes · Tailwind constraints · prompts · MCP server · skill · CLI · registry",
       "topics": [
         "inspiration",
+        "typography-and-styles",
         "agents-and-prompts",
         "design-tokens"
       ],
@@ -32775,6 +32781,7 @@
       "formats": "67 UI styles · 10 categories · live demos · colour palettes · CSS and build notes · agent prompts",
       "topics": [
         "inspiration",
+        "typography-and-styles",
         "agents-and-prompts"
       ],
       "verdict": "useful",

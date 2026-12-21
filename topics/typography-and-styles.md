@@ -11,11 +11,11 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 
 ## Start here
 
-- [Refero Styles](../sites/refero-styles.md) — real brand styles extracted into `DESIGN.md` files with searchable mood tags.
-- [DESIGN.md](../sites/designmd.md) — a community library of complete design systems as single markdown files.
-- [getdesign.md](../sites/getdesign-md.md) — about 73 free MIT brand style files with unusually specific Do's and Don'ts and light/dark previews.
-- [CSS Text Effects](../sites/css-text-effects.md) — 90 copy-ready CSS text effects with customizable colour tokens.
-- [Ramps](../sites/ramps.md) — a full OKLCH palette and light/dark semantic tokens from one brand colour, with enforced contrast; see the [Color](color.md) hub for more colour tools.
+- [Internet Aesthetics](../sites/internet-aesthetics.md): start with a named style and get its markers, palette, type and `DESIGN.md` rules, plus MCP and API access.
+- [CARI](../sites/cari.md): date and credit a revival look such as Y2K or Frutiger Aero from period galleries before adapting it.
+- [Design -isms](../sites/design-isms.md): break a movement such as Bauhaus or Memphis into effects, colour, type, layout and motion for UI.
+- [Aesthetics Wiki](../sites/aesthetics-wiki.md): decode obscure or community style names and find adjacent aesthetics by era or subculture.
+- [Refero Styles](../sites/refero-styles.md): pull real brand styles as `DESIGN.md` files searchable by mood, with an MCP connection.
 
 ## All sources
 
@@ -29,6 +29,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [AAL Poster Archive](../sites/aal-poster-archive.md) — Digitized collection of 4,000+ posters from the Art Academy of Latvia, printed between 1899 and 1989, with search and an Explore Lab.
 - [Aditya Logs](../sites/adityalogs.md) — Monospace portfolio with inline emphasis, an activity sidebar and a compact, terminal-like visual language.
 - [Aesthetics Wiki](../sites/aesthetics-wiki.md) — Community wiki listing hundreds of named aesthetics across internet culture, fashion, eras and subcultures, with visual indexes and comparisons.
+- [Agent UI Atlas](../sites/agent-ui-atlas.md) — CC-BY catalogue of 734 UI design languages, 36 image-layer and 18 motion-layer styles with visual cues and agent resources.
 - [AIGA Design Archives](../sites/aiga-design-archives.md) — AIGA archive of 20,000+ communication design selections since 1924, browsable by colour, year, format and keyword.
 - [AKU](../sites/aku.md) — Tallinn studio portfolio with spacious project listings, expressive typography and colorful visual identity case pages.
 - [Alicia Mersy](../sites/alicia-mersy.md) — A personal brutalist site with a raw, experimental layout and bold typography.
@@ -147,6 +148,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Framio](../sites/framio.md) — Full-page desktop and mobile captures of curated websites, with extracted palettes and filters for industry, style, colour and typeface.
 - [From Form](../sites/from-form.md) — A studio site with neo-brutalist styling, bold composition and an editorial feel.
 - [Frontend Design](../sites/anthropic-frontend-design.md) — Anthropic's Apache-2.0 agent skill that pushes generated UI toward a deliberate visual identity instead of defaults.
+- [Frutiger Aero Archive](../sites/frutiger-aero-archive.md) — Digital museum of Frutiger Aero and 2000s styles, with wallpapers, icons, resources, music, videos, history pages and a forum.
 - [Fusion Pixel Font](../sites/fusion-pixel-font.md) — Open pixel family in 8, 10 and 12px with pan-Latin and CJK coverage, built from six sources and shipped in eleven file formats.
 - [Gallereee](../sites/gallereee.md) — A portfolio gallery filterable by visual style, with individual records that link to the published sites.
 - [Galmuri](../sites/galmuri.md) — Pixel font family in six cuts covering all 11,172 Hangul syllables, installed via npm or one CSS link and licensed under the OFL.
@@ -216,6 +218,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Nacelle](../sites/nacelle.md) — Japanese type specimen pairing a quiet split layout and oversized word sample with named styles and an OFL licence.
 - [Naughty Dog](../sites/naughty-dog.md) — A game studio site with polished key art up front, news cards and press coverage.
 - [Nendo](../sites/nendo.md) — A Tokyo studio site that is nearly all white, with a lowercase wordmark and one clean product image above a concise label.
+- [Neocities](../sites/neocities.md) — Web hosting community of independent personal sites, with a tag browser where retro, 90s, Y2K and personal styles are easy to find.
 - [Neverhack](../sites/neverhack.md) — A cybersecurity group with a restrained cyber aesthetic, grey and black with one pulsing neon accent.
 - [Nike Why Do It?](../sites/nike-why-do-it.md) — A 2025 Nike campaign page documents its film, athlete photography and cinematic newsroom presentation as a dated brand example.
 - [Nikhil Rajpurohit](../sites/nikhil-rajpurohit.md) — A quiet editorial portfolio with a narrow text column, understated theme switch, compact project links and expandable experience.
@@ -224,6 +227,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [OGANNA®](../sites/oganna.md) — Taipei design studio portfolio spanning identity, illustration, web and motion work, with category-tagged projects and multilingual navigation.
 - [OKLCH](../sites/oklch.md) — Evil Martians' OKLCH picker and converter with P3/Rec. 2020 gamut views and sRGB fallbacks.
 - [Oldschool PC Font Pack](../sites/oldschool-pc-fonts.md) — The classic PC bitmap and text-mode typefaces, packaged as modern font files with a font index, readme and showcase.
+- [One Terabyte of Kilobyte Age Photo Op](../sites/one-terabyte-of-kilobyte-age.md) — Tumblr archive of screenshots generated from rescued GeoCities home pages, with original URLs, archive dates and RSS feed.
 - [Open Foundry](../sites/open-foundry.md) — A long-running curated catalogue of open source typefaces, with a specimen per face and the licence stated on the font page.
 - [Open Props](../sites/open-props.md) — Sub-atomic CSS custom properties for colour, type, spacing, shadows and easing, importable from a CDN as plain CSS.
 - [OpenDesign](../sites/open-design.md) — Apache-2.0 local design engine for coding agents, with 151 forkable DESIGN.md packages, a large skill catalogue and MCP.
@@ -280,11 +284,13 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Studio Dumbar](../sites/studio-dumbar.md) — Rotterdam studio portfolio for bold visual identities, motion systems and expressive typography.
 - [Studio Job](../sites/studio-job.md) — A studio site with unusual search and a brutalist layout that breaks conventional navigation.
 - [Studio Yukiko](../sites/studio-yukiko.md) — Berlin studio portfolio pairing a condensed display face with a varied project grid, category filters and editorial case studies.
+- [StyleKit](../sites/stylekit.md) — Library of 154 visual UI styles with tokens, component recipes, Tailwind constraints, prompts, MCP server, skill and CLI.
 - [StyleX](../sites/stylex.md) — Meta's open-source styling compiler for JavaScript apps: typed styles in code, compiled to small atomic CSS files.
 - [Taste Skill](../sites/taste-skill.md) — Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
 - [Thaipography Archive](../sites/thaipography-archive.md) — Public visual archive of Thai letterforms with categories, timeline, contributor pages and a Thai script extension reference.
 - [The Anatomy of Type](../sites/type-anatomy.md) — Online companion to Stephen Coles's book, with excerpts, type tests and short phrases that reveal the distinguishing features of a typeface.
 - [The Brand Identity](../sites/the-brand-identity.md) — Editorial case studies of identity systems across typography, packaging, digital work and motion, with searchable visual tags.
+- [The Geocities Gallery](../sites/geocities-gallery.md) — Restored visual gallery of archived GeoCities sites sorted by neighborhood, with embedded sound flags and original page structure.
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md) — Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
 - [The Neon Museum](../sites/neon-museum.md) — Las Vegas museum preserving iconic neon signs, with a collection, exhibitions and visits centred on sign design and typography.
 - [The Outline](../sites/the-outline.md) — A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
@@ -309,6 +315,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [typo/graphic posters](../sites/typographic-posters.md) — An international archive of print posters with filters for composition, colour, print process and other visual qualities.
 - [Typographer](../sites/typographer.md) — Font discovery, testing and syncing tool with 10,000+ typefaces and a licence that covers small sites.
 - [UI Coach (broken)](../sites/ui-coach.md) — Explore a large award-winning website gallery with filters and individual captures for studying layout, motion, type and colour.
+- [UI Style Guide](../sites/ui-style-guide.md) — Free reference of 67 UI design styles in 10 categories, each with a live demo, palette, CSS notes and a prompt for coding agents.
 - [UIC School of Design Year End Show 2025](../sites/uic-year-end-show-2025.md) — UIC's student exhibition splits work into undergraduate and graduate cohorts, with discipline filters and individual thesis excerpts.
 - [Unscii](../sites/unscii.md) — Bitmapped Unicode fonts in 8×8 and 8×16 cells, built for character-cell art, terminals and programming at fixed sizes.
 - [UNSW Art & Design Annual 2025](../sites/unsw-art-design-annual-2025.md) — UNSW's graduate showcase pairs a media-led exhibition home page with filters for degree, discipline and student name.

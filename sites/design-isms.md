@@ -20,7 +20,7 @@ related: [indexstyle, stylekit, ui-style-guide, internet-aesthetics]
 
 ## What it is
 
-Design -isms is a visual reference board for design movements, or -isms. At review it presented 49 isms with Korean and English pages, plus catalogs for effects, colour, typography, layout and motion, and a tool to combine materials for product, reading and settings screens. The project is open on GitHub and offers machine-readable access and implementation guides.
+Design -isms is a visual reference board for design movements, or -isms. At review it presented 49 isms with Korean and English pages, covering movements such as Bauhaus, Memphis and Swiss, plus catalogs for effects, colour, typography, layout and motion, and a tool to combine materials for product, reading and settings screens. The project is open on GitHub and offers machine-readable access and implementation guides.
 
 ## When to open it
 
