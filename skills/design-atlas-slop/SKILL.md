@@ -1,6 +1,6 @@
 ---
 name: design-atlas-slop
-description: Scores how generic, templated or AI-generated a web page looks, from 0 (hand-made) to 100 (pure slop), and says what to change first. Use when the user asks how generic or AI-looking a page is, wants a slop score, or wants a blind multi-juror opinion on its taste. Fixing goes to design-atlas-studio.
+description: Scores how generic, templated or AI-generated a web page looks, from 0 (hand-made) to 100 (pure slop), and says what to change first. Use when the user asks how generic or AI-looking a page is, wants a slop score, or wants a blind multi-juror opinion on its taste. Fixing goes to design-atlas-studio; rewriting copy goes to design-atlas-voice.
 license: MIT
 compatibility: Node.js 22 or newer and a local Chromium-based browser. Jurors need a host that can start fresh-context agents or sessions.
 metadata:

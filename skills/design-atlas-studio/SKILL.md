@@ -1,6 +1,6 @@
 ---
 name: design-atlas-studio
-description: Designs web or product UI from mockups to a verified build, and critiques existing screens. Use for generic-looking screens, redesigns, flows, palettes, DESIGN.md, accessibility and web performance reviews. Research goes to design-atlas, strict Atlas DESIGN.md work to design-atlas-ui, slop scoring to design-atlas-slop.
+description: Designs web or product UI from mockups to a verified build, and critiques existing screens. Use for generic-looking screens, redesigns, flows, palettes, DESIGN.md, accessibility and web performance reviews. Research goes to design-atlas, strict Atlas DESIGN.md work to design-atlas-ui, slop scoring to design-atlas-slop, copy to design-atlas-voice.
 license: MIT
 compatibility: Node.js 20 or newer for the scripts; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:
@@ -77,7 +77,7 @@ Use [motion](references/motion.md) to show cause and effect. A panel opens from 
 
 Run `node scripts/check-ui.mjs <file-or-folder>` from this folder with absolute paths. It prints JSON and exits 1 when it finds something. Each rule maps to a row in the [common tells](references/tells.md); `--help` lists them. If a hit is intended, add `design-atlas-ignore <rule>: <reason>` in a comment on that line; accessibility and honesty rules can't be ignored. On a project with existing debt, save counts once with `--write-baseline` and check later runs with `--baseline` so the numbers only go down. `--design DESIGN.md` also flags colours and fonts the design system doesn't declare. Confirm each hit on the real screen before fixing it. Fix the order of importance and the flow before surface details. Remove feedback that repeats itself before adding another effect. Done when `check-ui.mjs` exits 0, or every remaining hit has an ignore comment or sits under the baseline.
 
-When design-atlas-slop is installed, score the rendered preview before you report: run its `slop.mjs --local` and its blind jury, fix what both layers agree on, then run it again with `--compare` and report the before and after. Treat a score of 40 or more on a page with a delegated direction as unfinished.
+When design-atlas-slop is installed, score the rendered preview before you report: run its `slop.mjs --local` and its blind jury, fix what both layers agree on, then run it again with `--compare` and report the before and after. Treat a score of 40 or more on a page with a delegated direction as unfinished. When design-atlas-voice is installed, write and check the page copy with it.
 
 Render the widths and themes you changed. For a full screen that means 320px plus a phone, a tablet and a desktop. If the host has no browser tools, capture the preview once per theme and open every PNG:
 
