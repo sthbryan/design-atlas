@@ -5,12 +5,13 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SKILLS = ['design-atlas', 'design-atlas-ui', 'design-atlas-studio', 'design-atlas-slop'];
+const SKILLS = ['design-atlas', 'design-atlas-ui', 'design-atlas-studio', 'design-atlas-slop', 'design-atlas-voice'];
 const SKILL_ENTRY = {
   'design-atlas': 'scripts/query.mjs',
   'design-atlas-ui': 'scripts/validate-design-md.mjs',
   'design-atlas-studio': 'scripts/check-ui.mjs',
   'design-atlas-slop': 'scripts/slop.mjs',
+  'design-atlas-voice': 'scripts/voice.mjs',
 };
 
 function readJson(path) {
@@ -134,6 +135,22 @@ function smokeWithSkill(name) {
       try { score = JSON.parse(res.stdout).score; } catch {}
       const jury = spawnSync(process.execPath, [join(dir, name, 'scripts', 'jury.mjs'), '--help'], { encoding: 'utf8' });
       return { command: 'standalone slop.mjs --from fixture; jury.mjs --help', exit: res.status, score, ok: res.status === 0 && score >= 80 && jury.status === 0 };
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  }
+  if (name === 'design-atlas-voice') {
+    const dir = mkdtempSync(join(tmpdir(), 'design-atlas-voice-'));
+    try {
+      cpSync(join(ROOT, 'skills', name), join(dir, name), { recursive: true });
+      const scan = (f) => {
+        const res = spawnSync(process.execPath, [join(dir, name, 'scripts', 'voice.mjs'), join(dir, name, 'evals', f), '--kind', 'marketing'], { cwd: dir, encoding: 'utf8' });
+        try { return JSON.parse(res.stdout).score; } catch { return null; }
+      };
+      const ai = scan('fixture-ai-en.md');
+      const human = scan('fixture-human-en.md');
+      const jury = spawnSync(process.execPath, [join(dir, name, 'scripts', 'jury.mjs'), '--help'], { encoding: 'utf8' });
+      return { command: 'standalone voice.mjs on AI and human fixtures; jury.mjs --help', ai, human, ok: ai >= 60 && human < 20 && jury.status === 0 };
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
