@@ -47,6 +47,19 @@ const versionB = [
   { time: '16:00', job: 'Chain swap', who: 'Tom Gil', status: 'Queued' },
   { time: '14:00', job: 'Brake bleed', who: 'Ana Ruiz', status: 'Waiting for cable', risk: true },
 ];
+const compare = ref('after');
+const before = [
+  { id: '#1182', bike: 'Trek FX 2', job: 'Chain swap', status: 'In progress' },
+  { id: '#1183', bike: 'Brompton C', job: 'Brake bleed', status: 'Waiting' },
+  { id: '#1184', bike: 'Giant Escape', job: 'Wheel true', status: 'Done' },
+  { id: '#1185', bike: 'Cannondale', job: 'Tune-up', status: 'In progress' },
+];
+const after = [
+  { time: '14:00', customer: 'Ana Ruiz', bike: 'Brompton C', job: 'Brake bleed', note: 'Cable arrives 15:10', state: 'late', label: 'Late 25 min', action: 'Call Ana', mech: 'SM' },
+  { time: '14:30', customer: 'Leo Park', bike: 'Giant Escape', job: 'Wheel true', note: 'Done 13:52', state: 'ready', label: 'Ready', action: 'Text Leo', mech: 'SM' },
+  { time: '15:00', customer: 'Mia Chen', bike: 'Cannondale', job: 'Tune-up', note: '40 min left', state: 'work', label: 'In repair', mech: 'JL' },
+  { time: '16:00', customer: 'Tom Gil', bike: 'Trek FX 2', job: 'Chain swap', note: 'Starts 15:15', state: 'wait', label: 'On time', mech: 'JL' },
+];
 const studioChecks = [
   'On a phone, a tablet and a desktop',
   'In light and dark mode',
@@ -140,7 +153,31 @@ const tells = [
         <li class="msg msg--you msg--short"><p class="who">You</p><p>A.</p></li>
         <li class="msg msg--skill">
           <p class="who">Studio</p>
-          <p>Built A with your app's own components. Then I checked it:</p>
+          <p>Built A with your app's own components. Here it is next to the screen you had:</p>
+          <div class="compare" role="radiogroup" aria-label="Compare the queue">
+            <button type="button" role="radio" :aria-checked="compare === 'before'" @click="compare = 'before'">Before</button>
+            <button type="button" role="radio" :aria-checked="compare === 'after'" @click="compare = 'after'">After</button>
+          </div>
+          <div v-if="compare === 'before'" class="app" role="img" aria-label="Before: a list of repair tickets by ticket number, with no pickup times and every status in the same grey">
+            <div class="app-bar"><strong>Repairs</strong><span>All tickets</span></div>
+            <table class="app-table">
+              <thead><tr><th>Ticket</th><th>Bike</th><th>Job</th><th>Status</th></tr></thead>
+              <tbody><tr v-for="b in before" :key="b.id"><td>{{ b.id }}</td><td>{{ b.bike }}</td><td>{{ b.job }}</td><td><span class="flat">{{ b.status }}</span></td></tr></tbody>
+            </table>
+          </div>
+          <div v-else class="app" role="img" aria-label="After: today's pickups in time order. Ana Ruiz's brake bleed at 14:00 is late by 25 minutes because the cable arrives at 15:10, with a Call Ana button. Leo Park's wheel is ready with a Text Leo button.">
+            <div class="app-bar"><strong>Pickups today</strong><span>Sat 12 Dec · 4 bikes · <em>1 late</em></span></div>
+            <ol class="app-list">
+              <li v-for="a in after" :key="a.time" :class="['app-row', `is-${a.state}`]">
+                <span class="app-time">{{ a.time }}</span>
+                <span class="app-main"><strong>{{ a.customer }}</strong><span>{{ a.job }} · {{ a.bike }}</span></span>
+                <span class="app-note">{{ a.note }}</span>
+                <span class="app-mech" aria-hidden="true">{{ a.mech }}</span>
+                <span class="app-end"><span class="app-chip">{{ a.label }}</span><span v-if="a.action" class="app-btn">{{ a.action }}</span></span>
+              </li>
+            </ol>
+          </div>
+          <p>Then I checked it:</p>
           <ul class="steps">
             <li><code>shot.mjs --widths 320,390,768,1280</code> in light and dark</li>
             <li><code>check-ui.mjs</code> on the changed files: 0 findings</li>
@@ -732,5 +769,218 @@ const tells = [
 .score small {
   flex-basis: 100%;
   color: var(--color-text-muted);
+}
+.compare {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin: 0.25rem 0 0.75rem;
+  padding: 0.1875rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+}
+
+.compare button {
+  min-height: 2rem;
+  padding: 0 0.75rem;
+  border-radius: 0.375rem;
+  color: var(--color-text-muted);
+  font-size: 0.8125rem;
+}
+
+.compare button[aria-checked='true'] {
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-weight: 600;
+}
+
+.compare button:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.app {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: #f7f7f5;
+  color: #1b1b1a;
+  font-size: 0.8125rem;
+}
+
+.app-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e3e3df;
+  background: #fff;
+}
+
+.app-bar strong {
+  font-size: 0.9375rem;
+}
+
+.app-bar span {
+  color: #6b6b66;
+}
+
+.app-bar em {
+  font-style: normal;
+  font-weight: 600;
+  color: #b4430f;
+}
+
+.app-table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+}
+
+.app-table th,
+.app-table td {
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-bottom: 1px solid #e3e3df;
+  background: transparent;
+  color: #1b1b1a;
+  text-align: left;
+  font-size: 0.8125rem;
+}
+
+.app-table th {
+  color: #6b6b66;
+  font-weight: 500;
+}
+
+.app-table tr {
+  background: transparent !important;
+  border: 0;
+}
+
+.flat {
+  color: #6b6b66;
+}
+
+.app-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.app-row {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) auto 1.75rem auto;
+  gap: 0.75rem;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid #e3e3df;
+  background: #fff;
+}
+
+.app-row:last-child {
+  border-bottom: 0;
+}
+
+.app-time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.app-main {
+  display: grid;
+  min-width: 0;
+}
+
+.app-main span,
+.app-note {
+  color: #6b6b66;
+  font-size: 0.75rem;
+}
+
+.app-mech {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: #ecebe6;
+  color: #4a4a46;
+  font-size: 0.625rem;
+  font-weight: 700;
+}
+
+.app-end {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  min-width: 9.5rem;
+}
+
+.app-chip {
+  padding: 0.125rem 0.5rem;
+  border-radius: 999px;
+  background: #ecebe6;
+  color: #4a4a46;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.app-btn {
+  padding: 0.3125rem 0.625rem;
+  border-radius: 0.375rem;
+  background: #1b1b1a;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.is-late {
+  box-shadow: inset 3px 0 0 #c2410c;
+  background: #fff4ec;
+}
+
+.is-late .app-time,
+.is-late .app-note {
+  color: #b4430f;
+}
+
+.is-late .app-chip {
+  background: #c2410c;
+  color: #fff;
+}
+
+.is-ready .app-chip {
+  background: #e3f1e6;
+  color: #1f6b35;
+}
+
+@media (max-width: 40rem) {
+  .app-row {
+    grid-template-columns: 2.75rem minmax(0, 1fr) auto;
+  }
+
+  .app-note,
+  .app-mech {
+    display: none;
+  }
+
+  .app-end {
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.25rem;
+  }
+
+  .app-table th:nth-child(2),
+  .app-table td:nth-child(2) {
+    display: none;
+  }
 }
 </style>
