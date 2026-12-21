@@ -79,7 +79,7 @@ Filters (comma-separated values):
   --seed TEXT          draw a repeatable pseudo-random sample from the matches
                        instead of ranking them; the same seed gives the same
                        pick, a new seed a different one (no --search)
-  --sample N           with --seed, how many sites to draw (default 1)
+  --sample N           with --seed, how many sites to draw (default 1); all are printed
   --text "words"       every word must appear in slug, title, url, description or licence
 
 Options:
@@ -359,7 +359,8 @@ if (notTopics.size) {
   const bad = [...notTopics].filter((t) => !known.has(t));
   if (bad.length) die(2, `unknown --not-topic value "${bad[0]}"; known: ${[...known].sort().join(', ')}.`);
 }
-const filtered = sites.filter((s) => matches(s, opts, health) && !(s.topics || []).some((t) => notTopics.has(t)));
+const allowed = (s) => !(s.topics || []).some((t) => notTopics.has(t));
+const filtered = sites.filter((s) => allowed(s) && matches(s, opts, health));
 let hits = filtered.sort(byDefault);
 let rows = (list) => list.map((s) => shape(s, opts.full));
 if (opts.search !== undefined) {
@@ -406,7 +407,7 @@ if (opts.search !== undefined) {
   if (auto.length) {
     const filters = { ...opts.filters };
     for (const { key, value } of auto) filters[key] = value.split(',').map((v) => v.trim());
-    const narrowed = sites.filter((s) => matches(s, { ...opts, filters }, health));
+    const narrowed = sites.filter((s) => allowed(s) && matches(s, { ...opts, filters }, health));
     if (narrowed.length) {
       for (const { hint } of auto) autoApplied.push(hint);
       searchable = narrowed;
@@ -450,7 +451,7 @@ if (opts.sample !== undefined) {
   hits = hits.map((s) => ({ s, k: hash(`${opts.seed}\u0000${s.slug}`) })).sort((a, b) => a.k - b.k || a.s.slug.localeCompare(b.s.slug)).map((r) => r.s).slice(0, opts.sample);
   header.sample = { seed: opts.seed, size: opts.sample };
 }
-const shown = rows(hits.slice(0, opts.limit));
+const shown = rows(hits.slice(0, opts.sample === undefined ? opts.limit : Math.max(opts.limit, opts.sample)));
 emit({ ...header, total: hits.length, shown: shown.length }, 'sites', shown);
 if (hits.length > shown.length) process.stderr.write(`matches not shown: ${hits.length - shown.length}; narrow the filters or raise --limit.\n`);
 process.exit(hits.length ? 0 : 1);

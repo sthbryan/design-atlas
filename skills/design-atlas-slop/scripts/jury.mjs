@@ -91,8 +91,8 @@ function parseVerdict(path) {
   } catch (error) {
     return { file: basename(path), error: error.message };
   }
-  const score = Number(v.score);
-  if (!Number.isFinite(score) || score < 0 || score > 100) return { file: basename(path), error: 'score missing or outside 0 to 100' };
+  const score = v.score;
+  if (typeof score !== 'number' || !Number.isFinite(score) || score < 0 || score > 100) return { file: basename(path), error: 'score missing or outside 0 to 100' };
   return { file: basename(path), score: Math.round(score), axes: v.axes ?? {}, generic: v.generic ?? [], keep: v.keep ?? [], fixes: v.fixes ?? [] };
 }
 

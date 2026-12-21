@@ -515,3 +515,10 @@ test('--seed with --search names both draw flags in its error', () => {
   assert.equal(res.status, 2);
   assert.match(res.stderr, /--seed and --sample draw from filters/);
 });
+
+test('--not-topic holds when a search word sets a filter, and --sample prints every draw', () => {
+  const r = run('--search', 'free icons', '--not-topic', 'icons');
+  assert.ok(r.out.search.auto_filters?.length);
+  for (const row of r.out.sites) assert.ok(!row.topics.includes('icons'), row.slug);
+  assert.equal(run('--topic', 'galleries', '--seed', 'x', '--sample', '20').out.sites.length, 20);
+});

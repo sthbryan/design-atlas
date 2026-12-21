@@ -13,6 +13,7 @@ function decodePng(path) {
   let type = 0;
   let interlace = 0;
   let palette = null;
+  let alpha = null;
   const data = [];
   for (let at = 8; at < buf.length;) {
     const length = buf.readUInt32BE(at);
@@ -25,6 +26,7 @@ function decodePng(path) {
       type = body[9];
       interlace = body[12];
     } else if (kind === 'PLTE') palette = body;
+    else if (kind === 'tRNS') alpha = body;
     else if (kind === 'IDAT') data.push(body);
     else if (kind === 'IEND') break;
     at += 12 + length;
@@ -62,7 +64,7 @@ function decodePng(path) {
   }
   const pixel = (i) => {
     const o = i * bpp;
-    if (type === 3) return [palette[out[o] * 3], palette[out[o] * 3 + 1], palette[out[o] * 3 + 2], 255];
+    if (type === 3) return [palette[out[o] * 3], palette[out[o] * 3 + 1], palette[out[o] * 3 + 2], alpha?.[out[o]] ?? 255];
     if (type === 0) return [out[o], out[o], out[o], 255];
     if (type === 4) return [out[o], out[o], out[o], out[o + 1]];
     return [out[o], out[o + 1], out[o + 2], type === 6 ? out[o + 3] : 255];

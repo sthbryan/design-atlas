@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
@@ -216,4 +216,16 @@ test('the sample from the eval smoke check gives the five expected hits', () => 
   assert.equal(status, 1);
   assert.deepEqual(json.candidates.map((c) => `${c.line}/${c.rule}`).sort(), ['3/generic-claim', '3/placeholder-link', '4/focus-reset', '4/transition-all', '5/gradient-text']);
   assert.deepEqual(json.summary.by_rule, { 'generic-claim': 1, 'placeholder-link': 1, 'focus-reset': 1, 'transition-all': 1, 'gradient-text': 1 });
+});
+
+test('a symlink given by name is scanned and an empty scan is an error', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'check-ui-link-'));
+  mkdirSync(join(dir, 'real'));
+  mkdirSync(join(dir, 'empty'));
+  writeFileSync(join(dir, 'real', 'a.html'), '<a href="#">Home</a>');
+  symlinkSync(join(dir, 'real'), join(dir, 'link'));
+  const linked = run(['link'], dir);
+  assert.equal(linked.json.summary.files, 1);
+  assert.equal(linked.status, 1);
+  assert.equal(run(['empty'], dir).status, 2);
 });

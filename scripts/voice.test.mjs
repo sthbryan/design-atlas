@@ -109,3 +109,27 @@ test('unnamed experts and studies count as borrowed authority in both languages'
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('a new name that opens a sentence is listed to check and a moved name is not dropped', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'voice-openers-'));
+  const before = join(dir, 'before.md');
+  const after = join(dir, 'after.md');
+  writeFileSync(before, 'We handle refunds. The export goes to Xero every night.');
+  writeFileSync(after, 'Stripe handles refunds. Xero gets the export every night.');
+  const r = scan([after, '--before', before]);
+  assert.deepEqual(r.facts.check, ['Stripe']);
+  assert.ok(!r.facts.dropped.includes('Xero'));
+});
+
+test('combine rejects a null score and a two-text packet without its key', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'voice-key-missing-'));
+  const scanFile = join(dir, 'scan.json');
+  writeFileSync(scanFile, JSON.stringify({ score: 40, band: 'x' }));
+  writeFileSync(join(dir, 'A.txt'), 'a');
+  writeFileSync(join(dir, 'verdict-1.json'), '{"texts":{"A":{"score":null}}}');
+  const r = JSON.parse(run('jury.mjs', ['combine', dir, scanFile]).stdout);
+  assert.equal(r.jurors, 0);
+  assert.equal(r.score, 40);
+  writeFileSync(join(dir, 'B.txt'), 'b');
+  assert.equal(run('jury.mjs', ['combine', dir, scanFile]).status, 2);
+});
