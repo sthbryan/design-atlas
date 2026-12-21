@@ -56,6 +56,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Book Cover Archive](../sites/book-cover-archive.md) — Curated archive of book cover design, browsable by genre and designer, with an RSS feed and cover credits.
 - [Bounshy](../sites/bounshy.md) — A live Framer specimen for glitching text, particle trails and configurable colour treatments on hover.
 - [BP&O](../sites/bpando.md) — Independent reviews of brand identity and packaging projects, with a searchable archive, guides and a paid Plus membership.
+- [Brand New](../sites/brand-new.md) — Daily publication of logo and identity reviews by UnderConsideration, with an archive of more than 7,000 posts.
 - [British Cartoon Archive](../sites/british-cartoon-archive.md) — University of Kent archive of 200,000+ British editorial, political and pocket cartoons from the 19th century to today.
 - [Browse.cool](../sites/browse-cool.md) — A beta gallery of 25 high-craft, type-led sites and 194 screenshots and clips for mood-boarding.
 - [BRRRANDING](../sites/brrranding.md) — Human curated identity projects with filters for industry, colour, typography, medium and year, linked to original case studies.
@@ -135,6 +136,8 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [FlyonUI](../sites/flyonui.md) — Semantic Tailwind classes plus bundled Preline JS plugins; MIT with Preline Fair Use terms inherited, paid Pro blocks and MCP builder.
 - [Folios.Gallery](../sites/folios-gallery.md) — 23 hand-picked, expressive designer and studio portfolio sites, split into Individual and Studio, from the curator of Browse.cool.
 - [Font In Logo](../sites/fontinlogo.md) — Searchable database of the typefaces behind famous brand, film and game logos, with verified, based-on, modified and community labels.
+- [Font Library](../sites/font-library.md) — Community font catalogue with 1,420 fonts at review, licence filters, specimen pages and an Atom feed.
+- [Font Squirrel](../sites/font-squirrel.md) — Hand-picked library of free commercial-use fonts with a webfont generator and a font identifier.
 - [FontFridge](../sites/fontfridge.md) — Google Fonts browser that filters by what type does — OpenType features, variable axes, writing systems, colour — with JSON catalogs for agents.
 - [Fontjoy](../sites/fontjoy.md) — Tool that generates balanced font pairings with one click, from a curated Google Fonts list, using deep learning.
 - [Fontpair](../sites/fontpair.md) — Browser for 3,000+ curated Google Fonts pairings, with live previews using your own content and saved favourites.
@@ -154,6 +157,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Google Evolving Identity](../sites/google-evolving-identity.md) — Google's 2015 identity story, with visual studies of its logotype, animated dots, compact G, color and product applications.
 - [Gradient Buttons](../sites/gradient-buttons.md) — Gallery of copy-paste CSS gradient buttons.
 - [GT Maru](../sites/gt-maru.md) — A neo-brutalist site that uses animation clearly and meaningfully, with bold type and thick borders.
+- [Gurafiku](../sites/gurafiku.md) — Archive of Japanese graphic design covering posters, album covers, illustrations and influential designers.
 - [Hallmark](../sites/hallmark.md) — MIT anti-slop skill from Together AI: picks the page structure first, then runs 57 slop-test gates.
 - [Halo Waypoint](../sites/halo-waypoint.md) — The Halo franchise hub pairs a cinematic type system with large imagery and a responsive, mobile-first layout.
 - [Harshit Raghuwanshi](../sites/harshit-raghuwanshi.md) — A developer portfolio mixing a pixel-art workstation banner, modular project cards and a compact command palette.
@@ -288,6 +292,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Tilda](../sites/tilda.md) — Website builder built on a library of 550+ pre-designed blocks, with a free canvas editor and typography handled block by block.
 - [Tinloof](../sites/tinloof.md) — A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.
 - [Toggl Timesheets Magazine](../sites/toggl-timesheets.md) — A magazine-style site with brutalist design, mini-games and a playful, raw feel.
+- [Tokyo TDC](../sites/tokyo-tdc.md) — Tokyo Type Directors Club award archive from 1990 to today, with winning works, exhibitions and annual awards.
 - [Too Much Type](../sites/too-much-type.md) — Experimental type foundry and specimen lab with interactive variable fonts, browser controls and downloadable font projects.
 - [Tooooools](../sites/tooooools.md) — Free lo-fi effects for photos and video: dithering, stippling, halftone, CRT, ASCII, with SVG export.
 - [Torph](../sites/torph.md) — Dependency-free text morphing for changing labels, with place-value number rolls and springs.

@@ -18,7 +18,10 @@ Email is web design with a smaller feature set and worse clients. This hub cover
 ## All sources
 
 <!-- atlas:sources:start -->
+- [Can I Email](../sites/can-i-email.md) — Support tables for HTML and CSS features across email clients, with client scores and test data on GitHub.
+- [Cerberus](../sites/cerberus.md) — MIT-licensed responsive HTML email patterns with fluid, responsive and hybrid templates tested across clients.
 - [Email Love](../sites/email-love.md) — Gallery of real brand emails with mobile and dark-mode views, journeys, and an MCP server and API for agents.
+- [Good Email Code](../sites/good-email-code.md) — Library of email code patterns and accessibility notes by Mark Robbins, with copyable HTML and CSS.
 - [Litmus](../sites/litmus.md) — +
 - [Mailviews](../sites/mailviews.md) — Paid library of email components and campaign kits in HTML, Maizzle, React Email and Tailwind, with an MCP server.
 - [Maizzle](../sites/maizzle.md) — Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.

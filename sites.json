@@ -4614,6 +4614,32 @@
       ]
     },
     {
+      "slug": "brand-new",
+      "path": "sites/brand-new.md",
+      "title": "Brand New",
+      "description": "Daily publication of logo and identity reviews by UnderConsideration, with an archive of more than 7,000 posts.",
+      "url": "https://www.underconsideration.com/brandnew/",
+      "type": "gallery",
+      "formats": "identity reviews · before and after images · Friday Likes roundups · archive · podcast · newsletter",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "paid",
+      "licence": "Paid subscription at review: 2.50 US dollars a month or 25 US dollars a year for individuals, with team plans; full posts need a subscription, and free access is offered on request. Project imagery remains with its creators; no reuse licence is stated.",
+      "licence_class": "proprietary-paid",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "bpando",
+        "logobook",
+        "the-brand-identity",
+        "logo-lounge"
+      ]
+    },
+    {
       "slug": "brandmd",
       "path": "sites/brandmd.md",
       "title": "brandmd",
@@ -4749,6 +4775,31 @@
         "minimal-gallery",
         "curated-design",
         "hover-states"
+      ]
+    },
+    {
+      "slug": "browserframe",
+      "path": "sites/browserframe.md",
+      "title": "BrowserFrame",
+      "description": "Free web tool that wraps screenshots in browser window frames with padding, shadows, themes and backgrounds.",
+      "url": "https://www.browserframe.com/",
+      "type": "tool",
+      "formats": "browser frame generator · multiple browsers and operating systems · light and dark themes · PNG export",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to use at review with no account; the site states no licence or terms for exported images.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "device-shots",
+        "mockup-world",
+        "shots",
+        "xnapper"
       ]
     },
     {
@@ -5086,6 +5137,32 @@
       ]
     },
     {
+      "slug": "can-i-email",
+      "path": "sites/can-i-email.md",
+      "title": "Can I Email",
+      "description": "Support tables for HTML and CSS features across email clients, with client scores and test data on GitHub.",
+      "url": "https://www.caniemail.com/",
+      "type": "documentation",
+      "formats": "feature support tables · client comparison · scoreboard · news · embeddable widget · GitHub data",
+      "topics": [
+        "email",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read at review, sponsored by Resend. Site code on GitHub is MIT; content contributions happen in the same repository.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "good-email-code",
+        "cerberus",
+        "reallygood-emails",
+        "litmus"
+      ]
+    },
+    {
       "slug": "canvas-ui-qwen-demo",
       "path": "sites/canvas-ui-qwen-demo.md",
       "title": "Canvas UI Qwen Demo",
@@ -5279,6 +5356,32 @@
       ]
     },
     {
+      "slug": "cerberus",
+      "path": "sites/cerberus.md",
+      "title": "Cerberus",
+      "description": "MIT-licensed responsive HTML email patterns with fluid, responsive and hybrid templates tested across clients.",
+      "url": "https://tedgoas.github.io/Cerberus/",
+      "type": "pattern-library",
+      "formats": "responsive email templates · fluid, responsive and hybrid versions · annotated HTML and CSS · GitHub repository",
+      "topics": [
+        "email",
+        "components"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "MIT at review on GitHub; free to use in any framework or email service provider.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "can-i-email",
+        "good-email-code",
+        "mjml",
+        "react-email"
+      ]
+    },
+    {
       "slug": "cerebrium",
       "path": "sites/cerebrium.md",
       "title": "Cerebrium",
@@ -5356,6 +5459,33 @@
         "best-saas-web-designs",
         "design-sorcery",
         "made-in-webflow"
+      ]
+    },
+    {
+      "slug": "chartability",
+      "path": "sites/chartability.md",
+      "title": "Chartability",
+      "description": "Heuristics and workbook for accessible data visualizations and data experiences, under CC BY-SA 3.0.",
+      "url": "https://chartability.fizz.studio/",
+      "type": "documentation",
+      "formats": "heuristics · audit workbook · Word worksheet · Observable notebooks · GitHub repository",
+      "topics": [
+        "data-viz",
+        "accessibility",
+        "ux-patterns"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free. Chartability is under CC BY-SA 3.0 at review. The workbook is online and also offered as a downloadable Word file.",
+      "licence_class": "cc-attribution",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "from-data-to-viz",
+        "dataviz-inspiration",
+        "a11y-project",
+        "webaim"
       ]
     },
     {
@@ -8902,6 +9032,31 @@
       ]
     },
     {
+      "slug": "device-shots",
+      "path": "sites/device-shots.md",
+      "title": "Device Shots",
+      "description": "Free browser-based editor that frames screenshots in device and browser mockups with layers and templates.",
+      "url": "https://deviceshots.com/",
+      "type": "tool",
+      "formats": "mockup editor · device frames · browser window styles · templates · PNG, JPG, WebP and SVG export",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free at review with no account or watermark. The terms allow mockups you create to be used for personal and commercial purposes; device names and designs remain trademarks of their owners.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "browserframe",
+        "mockup-world",
+        "shots",
+        "xnapper"
+      ]
+    },
+    {
       "slug": "devicon",
       "path": "sites/devicon.md",
       "title": "Devicon",
@@ -11290,6 +11445,58 @@
       ]
     },
     {
+      "slug": "font-library",
+      "path": "sites/font-library.md",
+      "title": "Font Library",
+      "description": "Community font catalogue with 1,420 fonts at review, licence filters, specimen pages and an Atom feed.",
+      "url": "https://fontlibrary.org/",
+      "type": "font-library",
+      "formats": "font catalogue · licence and category filters · specimen pages · designers · Atom feed · proposed API",
+      "topics": [
+        "typography-and-styles",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse and download at review, with optional patron support. Each font shows its own licence; at review 946 of 1,420 fonts were OFL, plus GPL, MIT, CC, freeware and others.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "fontshare",
+        "font-squirrel",
+        "open-foundry",
+        "fontsource"
+      ]
+    },
+    {
+      "slug": "font-squirrel",
+      "path": "sites/font-squirrel.md",
+      "title": "Font Squirrel",
+      "description": "Hand-picked library of free commercial-use fonts with a webfont generator and a font identifier.",
+      "url": "https://www.fontsquirrel.com/",
+      "type": "font-library",
+      "formats": "font library · free font downloads · licence filters · webfont generator · font identifier",
+      "topics": [
+        "typography-and-styles",
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse and download at review; the site is ad-supported and links to paid Fontspring licences. Each font carries its own licence, shown on the font page and filterable by desktop, web, ebook, app or OFL/Apache use. Site terms were not stated.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "fontshare",
+        "fontsource",
+        "font-library",
+        "open-foundry"
+      ]
+    },
+    {
       "slug": "fontawesome",
       "path": "sites/fontawesome.md",
       "title": "Font Awesome",
@@ -11847,6 +12054,34 @@
         "soundcn",
         "uisfx",
         "web-kits-audio"
+      ]
+    },
+    {
+      "slug": "from-data-to-viz",
+      "path": "sites/from-data-to-viz.md",
+      "title": "From Data to Viz",
+      "description": "Decision tree that turns the shape of your data into suitable chart types, with caveats, stories and agent skills.",
+      "url": "https://www.data-to-viz.com/",
+      "type": "documentation",
+      "formats": "chart decision tree · chart and caveat pages · data stories · printable poster · agent skills",
+      "topics": [
+        "data-viz",
+        "documentation"
+      ],
+      "verdict": "very-useful",
+      "agent": [
+        "skill"
+      ],
+      "pricing": "free",
+      "licence": "Free to read at review; site code on GitHub is MIT and a printed poster is sold. The skills repository (holtzy/dataviz-skills) had about 250 stars at review.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "dataviz-project",
+        "datawrapper",
+        "rawgraphs",
+        "chartability"
       ]
     },
     {
@@ -12796,6 +13031,33 @@
       ]
     },
     {
+      "slug": "good-email-code",
+      "path": "sites/good-email-code.md",
+      "title": "Good Email Code",
+      "description": "Library of email code patterns and accessibility notes by Mark Robbins, with copyable HTML and CSS.",
+      "url": "https://www.goodemailcode.com/",
+      "type": "documentation",
+      "formats": "email code patterns · HTML and CSS snippets · accessibility notes · enhancements · GitHub repository",
+      "topics": [
+        "email",
+        "documentation",
+        "accessibility"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read and copy at review. The site repository on GitHub is MIT.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "can-i-email",
+        "cerberus",
+        "reallygood-emails",
+        "litmus"
+      ]
+    },
+    {
       "slug": "good-measure",
       "path": "sites/good-measure.md",
       "title": "Good Measure",
@@ -13512,6 +13774,32 @@
       "related": [
         "ghost",
         "plausible"
+      ]
+    },
+    {
+      "slug": "gurafiku",
+      "path": "sites/gurafiku.md",
+      "title": "Gurafiku",
+      "description": "Archive of Japanese graphic design covering posters, album covers, illustrations and influential designers.",
+      "url": "https://gurafiku.tumblr.com/",
+      "type": "gallery",
+      "formats": "curated archive · posters · album covers · illustrations · designer labels · RSS and archive",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review. No licence is stated; works remain with their designers and publishers.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "thaipography-archive",
+        "peoples-graphic-design-archive",
+        "tokyo-tdc",
+        "letterform-archive"
       ]
     },
     {
@@ -14517,6 +14805,31 @@
         "iconoir",
         "icons0",
         "morphicons"
+      ]
+    },
+    {
+      "slug": "humaaans",
+      "path": "sites/humaaans.md",
+      "title": "Humaaans",
+      "description": "CC0 mix-and-match library of vector people by Pablo Stanley, with editable hairdos, tops, pants and poses.",
+      "url": "https://www.humaaans.com/",
+      "type": "asset-library",
+      "formats": "vector illustrations · mix-and-match components · CC0 download · Blush collection",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "CC0 Public Domain at review; free for personal and commercial use with no attribution required.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "blush",
+        "open-peeps",
+        "open-doodles",
+        "drawkit"
       ]
     },
     {
@@ -16227,6 +16540,32 @@
         "wall-of-portfolios",
         "layers",
         "minimal-gallery"
+      ]
+    },
+    {
+      "slug": "kaboompics",
+      "path": "sites/kaboompics.md",
+      "title": "Kaboompics",
+      "description": "Free stock photo library by one photographer, organised in photoshoots, with standard and editorial-only licences.",
+      "url": "https://kaboompics.com/",
+      "type": "asset-library",
+      "formats": "photo library · curated photoshoots · batch download · colour-led browsing · premium shop",
+      "topics": [
+        "assets",
+        "color"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "freemium",
+      "licence": "Standard Licence photos are free for personal and commercial use without attribution at review; photos marked Editorial Use Only are restricted to editorial use. The terms forbid reselling or redistributing unmodified images and restrict AI training. A separate shop sells premium videos and mockups.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "pexels",
+        "unsplash",
+        "openverse",
+        "imageory"
       ]
     },
     {
@@ -17996,6 +18335,31 @@
         "the-brand-identity",
         "designspiration",
         "typographic-posters"
+      ]
+    },
+    {
+      "slug": "logobook",
+      "path": "sites/logobook.md",
+      "title": "Logobook",
+      "description": "Searchable archive of logos, symbols and trademarks organised by letter, shape, object, nature and business.",
+      "url": "https://logobook.com/",
+      "type": "gallery",
+      "formats": "logo archive · letter and number index · shape, object, nature, animal and business categories · resources page",
+      "topics": [
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review; no licence is stated for the site or the logos, which remain trademarks of their owners.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "brand-new",
+        "logo-lounge",
+        "brand-center-gallery",
+        "bpando"
       ]
     },
     {
@@ -19971,6 +20335,31 @@
       ]
     },
     {
+      "slug": "mockup-world",
+      "path": "sites/mockup-world.md",
+      "title": "Mockup World",
+      "description": "Directory of more than 4,600 free PSD mockups for devices, packaging, print and apparel, updated weekly.",
+      "url": "https://www.mockupworld.co/",
+      "type": "directory",
+      "formats": "mockup directory · PSD downloads · online mockup generators · browser extension · newsletter",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to download at review. Each mockup comes with its own licence terms from its creator; the site's 12-file bundle is offered for personal and commercial projects.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "device-shots",
+        "browserframe",
+        "shots",
+        "appshot-gallery"
+      ]
+    },
+    {
       "slug": "model-viewer",
       "path": "sites/model-viewer.md",
       "title": "model-viewer",
@@ -21172,6 +21561,33 @@
       ]
     },
     {
+      "slug": "nhs-design-system",
+      "path": "sites/nhs-design-system.md",
+      "title": "NHS Design System",
+      "description": "NHS styles, components and patterns for accessible health services, with code and research guidance under OGL v3.0.",
+      "url": "https://service-manual.nhs.uk/design-system",
+      "type": "design-system",
+      "formats": "styles · components · patterns · prototyping and production code · design principles · update guides",
+      "topics": [
+        "components",
+        "documentation",
+        "accessibility"
+      ],
+      "verdict": "very-useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Content is available under the Open Government Licence v3.0 at review, except where stated. Frontend code is available on GitHub (nhsuk-frontend).",
+      "licence_class": "cc-attribution",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "gov-uk-design-system",
+        "uswds",
+        "va-design-system",
+        "a11y-project"
+      ]
+    },
+    {
       "slug": "nicelydone",
       "path": "sites/nicelydone.md",
       "title": "Nicelydone",
@@ -21977,6 +22393,31 @@
       ]
     },
     {
+      "slug": "oldweb-today",
+      "path": "sites/oldweb-today.md",
+      "title": "OldWeb.today",
+      "description": "Tool that opens old websites in emulated browsers from the Internet Archive, built by Webrecorder.",
+      "url": "https://oldweb.today/",
+      "type": "tool",
+      "formats": "browser emulation · live web or archive sources · Internet Archive integration · open-source code",
+      "topics": [
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free at review, a Webrecorder project with donations. Source code on GitHub is AGPL-3.0; other components may differ.",
+      "licence_class": "open-source-copyleft",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "version-museum",
+        "webdesign-museum",
+        "internet-artifacts-neal-fun",
+        "gifcities"
+      ]
+    },
+    {
       "slug": "on-design",
       "path": "sites/on-design.md",
       "title": "on.design",
@@ -22226,6 +22667,31 @@
         "typeui",
         "aura",
         "screenshot-to-code"
+      ]
+    },
+    {
+      "slug": "open-doodles",
+      "path": "sites/open-doodles.md",
+      "title": "Open Doodles",
+      "description": "CC0 set of hand-drawn doodle illustrations by Pablo Stanley, free as SVG, PNG and GIF with Blush support.",
+      "url": "https://www.opendoodles.com/",
+      "type": "asset-library",
+      "formats": "illustration set · SVG, PNG and GIF downloads · compositions · generator · Blush collection",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "CC0 Public Domain at review; free for commercial and personal use with no credit required.",
+      "licence_class": "public-domain",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "blush",
+        "open-peeps",
+        "humaaans",
+        "drawkit"
       ]
     },
     {
@@ -22554,6 +23020,33 @@
         "kokonut-ui",
         "uiverse",
         "cult-ui"
+      ]
+    },
+    {
+      "slug": "openverse",
+      "path": "sites/openverse.md",
+      "title": "Openverse",
+      "description": "Search engine for more than 800 million openly licensed images, photos and audio from Creative Commons sources.",
+      "url": "https://openverse.org/",
+      "type": "directory",
+      "formats": "search across open media sources · licence and source filters · API · WordPress project",
+      "topics": [
+        "assets"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "All Openverse content is under a Creative Commons licence or in the public domain at review; each result has its own licence and attribution requirements. Openverse is a WordPress project.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "pexels",
+        "unsplash",
+        "kaboompics",
+        "imageory"
       ]
     },
     {
@@ -23245,6 +23738,32 @@
       ]
     },
     {
+      "slug": "patternfly",
+      "path": "sites/patternfly.md",
+      "title": "PatternFly",
+      "description": "Red Hat's open-source enterprise design system with React and HTML/CSS components, patterns and guidelines.",
+      "url": "https://www.patternfly.org/",
+      "type": "design-system",
+      "formats": "design system · React components · HTML and CSS core · patterns and guidelines · tutorials · GitHub repositories",
+      "topics": [
+        "components",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Open source at review; the core patternfly repository on GitHub is MIT. PatternFly is sponsored and maintained by Red Hat and open to contributions.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "carbon-design-system",
+        "design-system-gallery",
+        "component-gallery",
+        "design-system-checklist"
+      ]
+    },
+    {
       "slug": "patternpad",
       "path": "sites/patternpad.md",
       "title": "PatternPad",
@@ -23488,6 +24007,34 @@
       "related": [
         "rebrand-gallery",
         "google-evolving-identity"
+      ]
+    },
+    {
+      "slug": "pexels",
+      "path": "sites/pexels.md",
+      "title": "Pexels",
+      "description": "Free stock photos and videos under the Pexels licence, no attribution required, with a free API.",
+      "url": "https://www.pexels.com/",
+      "type": "asset-library",
+      "formats": "photo and video library · collections · free API · mobile apps",
+      "topics": [
+        "assets",
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "api"
+      ],
+      "pricing": "free",
+      "licence": "The Pexels licence allows free use, modification and commercial use without required attribution at review. It forbids selling unaltered copies, redistributing on stock or wallpaper sites, using images in trademarks and implying endorsement. The API is free with default limits of 200 requests an hour and 20,000 a month at review.",
+      "licence_class": "proprietary-free",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "unsplash",
+        "openverse",
+        "kaboompics",
+        "imageory"
       ]
     },
     {
@@ -24751,6 +25298,31 @@
         "typographic-posters",
         "peoples-graphic-design-archive",
         "cari"
+      ]
+    },
+    {
+      "slug": "rawgraphs",
+      "path": "sites/rawgraphs.md",
+      "title": "RAWGraphs",
+      "description": "Free open-source web tool that turns tabular data into vector charts such as Sankey, treemap and beeswarm.",
+      "url": "https://rawgraphs.io/",
+      "type": "tool",
+      "formats": "browser app · visual chart models · SVG, PNG and JPG export · project files · open-source core libraries",
+      "topics": [
+        "data-viz"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free and open source at review. The app and core repositories are on GitHub, and the app footer names the Apache License 2.0.",
+      "licence_class": "open-source-permissive",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "datawrapper",
+        "flourish",
+        "observable-plot",
+        "from-data-to-viz"
       ]
     },
     {
@@ -31089,6 +31661,32 @@
       ]
     },
     {
+      "slug": "tokyo-tdc",
+      "path": "sites/tokyo-tdc.md",
+      "title": "Tokyo TDC",
+      "description": "Tokyo Type Directors Club award archive from 1990 to today, with winning works, exhibitions and annual awards.",
+      "url": "https://tokyotypedirectorsclub.org/en/",
+      "type": "gallery",
+      "formats": "award archive 1990 to 2026 · prize winners and nominees · exhibition news · annual awards entry",
+      "topics": [
+        "inspiration",
+        "typography-and-styles"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review. No licence is stated; works belong to their creators and clients.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "gurafiku",
+        "typographic-posters",
+        "letterform-archive",
+        "thaipography-archive"
+      ]
+    },
+    {
       "slug": "too-much-type",
       "path": "sites/too-much-type.md",
       "title": "Too Much Type",
@@ -33746,6 +34344,31 @@
       ]
     },
     {
+      "slug": "version-museum",
+      "path": "sites/version-museum.md",
+      "title": "Version Museum",
+      "description": "Visual history of websites, operating systems, apps and games, with screenshots of design changes over time.",
+      "url": "https://www.versionmuseum.com/",
+      "type": "gallery",
+      "formats": "website histories · operating system histories · application histories · game histories · discontinued products",
+      "topics": [
+        "inspiration"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to read at review, with a Buy Me a Coffee link. No licence is stated for the text or screenshots.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "webdesign-museum",
+        "oldweb-today",
+        "internet-artifacts-neal-fun",
+        "98-css"
+      ]
+    },
+    {
       "slug": "vessa",
       "path": "sites/vessa.md",
       "title": "Vessa",
@@ -34031,6 +34654,32 @@
         "zed",
         "claude-code",
         "codex"
+      ]
+    },
+    {
+      "slug": "visualising-data",
+      "path": "sites/visualising-data.md",
+      "title": "Visualising Data Resources",
+      "description": "Curated directory of data visualisation tools and libraries by Andy Kirk, plus a chartmaker directory.",
+      "url": "https://visualisingdata.com/resources/",
+      "type": "directory",
+      "formats": "tool directory · chartmaker directory · blog · newsletter · training",
+      "topics": [
+        "data-viz",
+        "documentation"
+      ],
+      "verdict": "useful",
+      "agent": [],
+      "pricing": "free",
+      "licence": "Free to browse at review. No licence is stated for the site's text, and every linked tool has its own terms.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-21",
+      "status": "active",
+      "related": [
+        "datawrapper",
+        "dataviz-project",
+        "rawgraphs",
+        "from-data-to-viz"
       ]
     },
     {
