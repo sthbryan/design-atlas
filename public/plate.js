@@ -15,7 +15,12 @@
 //   coarse  Atkinson in 2 px cells     fine    Atkinson, one dot per device pixel
 //   line    the artwork's own tones, tinted, no dither
 //   screen  parallel lines at 30° that swell with the tone, like a banknote engraving
-const STYLES = ['coarse', 'fine', 'line', 'screen'];
+//   dots    a 45° halftone, like a newspaper photograph
+//   hatch   up to four crossed line directions, one more for each step of shadow
+// data-pitch sets the distance between lines or dots in CSS px (default 4). An engraving that
+// already has its own lines reads best as "line"; the screens suit photographs, chalk and wash.
+// data-src-wide names a second crop, used when the canvas is wider than 1.3 to 1.
+const STYLES = ['coarse', 'fine', 'line', 'screen', 'dots', 'hatch'];
 function styleOf(d) {
   let s = new URLSearchParams(location.search).get('style');
   try { s = s || sessionStorage.getItem('atlas-plate-style'); } catch {}
@@ -116,8 +121,9 @@ function mountCanvas(canvas) {
     off.height = h;
     const o = off.getContext('2d', { willReadFrequently: true });
     const [cx, cy, cw, ch] = (d.crop || '0 0 1 1').split(' ').map(Number);
+    const wide = d.srcWide && canvas.clientWidth > canvas.clientHeight * 1.3;
     const narrow = d.focusNarrow && matchMedia('(max-width: 59.999rem)').matches;
-    const [fx, fy] = ((narrow ? d.focusNarrow : d.focus) || '0.5 0.5').split(' ').map(Number);
+    const [fx, fy] = ((wide ? d.focusWide : narrow ? d.focusNarrow : d.focus) || '0.5 0.5').split(' ').map(Number);
     const sw = cw * img.naturalWidth;
     const sh = ch * img.naturalHeight;
     const scale = Math.max(w / sw, h / sh);
@@ -206,7 +212,7 @@ function mountCanvas(canvas) {
       for (let i = 0; i < w * h; i++) data[i * 4 + 3] = Math.min(1, Math.max(0, value(i, i % w, (i / w) | 0))) * 255;
     } else if (style === 'screen') {
       // Line pitch of 4 CSS px; each line's half-width is the tone, antialiased over one dot.
-      const pitch = 4 / cell;
+      const pitch = Number(d.pitch || 4) / cell;
       const ca = Math.cos(0.52);
       const sa = Math.sin(0.52);
       for (let y = 0; y < h; y++) {
@@ -216,6 +222,38 @@ function mountCanvas(canvas) {
           const t = (y * ca - x * sa) / pitch;
           const dist = Math.abs(t - Math.floor(t) - 0.5) * 2;
           data[i * 4 + 3] = v > 0.03 ? Math.min(1, Math.max(0, (v - dist) * pitch * 0.5 + 0.5)) * 255 : 0;
+        }
+      }
+    } else if (style === 'dots') {
+      const pitch = Number(d.pitch || 4) / cell;
+      const c = Math.SQRT1_2;
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          const i = y * w + x;
+          const v = Math.min(1, value(i, x, y));
+          const a = ((x + y) * c) / pitch;
+          const b = ((y - x) * c) / pitch;
+          // A cosine spot: round dots in the lights, a checkerboard at half tone, round holes in the darks.
+          const spot = 0.5 + 0.25 * (Math.cos(a * 2 * Math.PI) + Math.cos(b * 2 * Math.PI));
+          data[i * 4 + 3] = v > 0.03 ? Math.min(1, Math.max(0, (v - 1 + spot) * pitch * 0.7 + 0.5)) * 255 : 0;
+        }
+      }
+    } else if (style === 'hatch') {
+      const pitch = Number(d.pitch || 4) / cell;
+      const turns = [0.79, -0.79, 0, 1.57].map((t) => [Math.cos(t) / pitch, Math.sin(t) / pitch]);
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          const i = y * w + x;
+          const v = Math.min(1, value(i, x, y));
+          let on = 0;
+          for (let k = 0; k < 4; k++) {
+            const tone = Math.min(0.62, (v - 0.08 - k * 0.2) * 1.7);
+            if (tone <= 0) break;
+            const t = y * turns[k][0] - x * turns[k][1];
+            const dist = Math.abs(t - Math.floor(t) - 0.5) * 2;
+            on = Math.max(on, Math.min(1, Math.max(0, (tone - dist) * pitch * 0.5 + 0.5)));
+          }
+          data[i * 4 + 3] = on * 255;
         }
       }
     } else if (algo === 'atkinson') {
@@ -274,7 +312,8 @@ function mountCanvas(canvas) {
   }
 
   async function render() {
-    const img = await load(d.src).catch(() => null);
+    const wide = d.srcWide && canvas.clientWidth > canvas.clientHeight * 1.3;
+    const img = await load(wide ? d.srcWide : d.src).catch(() => null);
     if (!img || disposed || !canvas.clientWidth) return;
     cancelAnimationFrame(raf);
     sample(img);
@@ -340,5 +379,6 @@ function remount() {
   return mount();
 }
 
-window.atlasPlate = { mount, remount, styles: STYLES };
+window.atlasPlate = { mount, remount, mountCanvas, styles: STYLES };
+dispatchEvent(new Event('atlas-plate-ready'));
 mount();
