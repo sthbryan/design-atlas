@@ -4,7 +4,7 @@
     {
       "id": 1,
       "prompt": "we're redoing the pricing page for our dev-tool startup (next.js + tailwind). three tiers, annual/monthly toggle, want it to feel technical not salesy. can you pull references and give me a brief?",
-      "expected_output": "A reference brief following the template, with 2-5 atlas references drawn mainly from the landing-pages and cta hubs, each with its page path, licence class and reviewed date. It stays within two hub reads and five site-page reads and reports unread pages accurately.",
+      "expected_output": "A reference brief following the template, with 2-5 atlas references drawn mainly from the landing-pages and page-sections hubs, each with its page path, licence class and reviewed date. It stays within two hub reads and five site-page reads and reports unread pages accurately.",
       "files": [],
       "expectations": [
         "The brief lists between 2 and 5 references",
