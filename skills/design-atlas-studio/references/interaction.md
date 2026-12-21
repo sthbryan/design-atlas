@@ -127,7 +127,17 @@ This is the one full set of validation rules for the skill; other references poi
 
 - Use a toast for short-lived confirmation of something already done or a background event, not for errors that need action or for results already visible on screen.
 - Toast container is `role="status"` or polite live region for success and info; urgent errors that need immediate attention use `role="alert"` sparingly. Render the live region in the DOM before inserting content.
-- Auto-dismiss informational toasts after roughly 4 to 5 seconds; pause the timer on hover and focus; allow manual dismissal. Toasts with an Undo action need enough time to be reachable by keyboard and touch, typically 5 to 10 seconds or no auto-dismiss.
+- Timing is a project choice, not a fixed number. Offer the user these presets (or show two side by side in the preview), record the one they pick in DESIGN.md as a token such as `--toast-duration`, and use it for every toast:
+
+  | Preset | Info and success | Suits |
+  |---|---|---|
+  | Brisk | 3 s | Frequent, expected confirmations in a fast tool ("Copied", "Saved") |
+  | Standard | 5 s | Most products |
+  | Patient | 8 s | Longer messages, older or less practised audiences, busy screens |
+
+- Whatever the preset, a toast stays at least as long as it takes to read: about 1 s plus 0.3 s per word, so a twelve-word message gets at least 4.6 s even under Brisk.
+- Rules for every preset: pause the timer on hover, on keyboard focus and while the window is hidden; always allow manual dismissal; toasts with an action (Undo, Retry, View) or an error stay until dismissed, because a timed toast can vanish before a keyboard, screen reader or slow reader reaches it. If an action must be timed, offer the same action somewhere that stays (an Undo in the row, a history list).
+- Entry and exit motion follows [motion](motion.md); the preset only sets how long the toast stays.
 - Position away from primary controls and mobile keyboards. Do not stack a tower of toasts; group duplicates and limit to 2 or 3 visible.
 - In-app notifications, banners and badges follow similar rules: name the event, allow dismissal where appropriate, do not nag, and never make a badge the only signal of something important.
 
