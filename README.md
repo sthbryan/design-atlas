@@ -10,11 +10,11 @@ Reviewed design references for websites and UI, and the agent skills that use th
 
 </div>
 
-Design Atlas is a wiki of galleries, component libraries, design systems, icon sets, fonts and creative tools. Each site page records a verdict, licence class, agent channels and review date. Topic hubs shortlist the best entries, `styles/` holds exported `DESIGN.md` files, and `llms.txt` and `sites.json` let an agent filter everything before reading a page.
+Design Atlas is a wiki of galleries, component libraries, design systems, icon sets, fonts and creative tools. Each site page records a role (direct reference or finder), verdict, licence class, agent channels and review date. Topic hubs shortlist the best entries, `styles/` holds exported `DESIGN.md` files, and `llms.txt` and `sites.json` let an agent filter everything before reading a page.
 
 ```sh
 grep 'topics: [^;]*motion' llms-full.txt
-node skills/design-atlas-research/scripts/query.mjs --search "editorial portfolio with oversized serif" --type gallery,website
+node skills/design-atlas-research/scripts/query.mjs --search "editorial portfolio with oversized serif" --role reference --type website
 ```
 
 Borrowing structure, type scale, spacing, colour roles or motion timing needs no permission. Licence matters only when you copy someone's code, assets or fonts.

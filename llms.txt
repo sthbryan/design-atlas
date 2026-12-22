@@ -4,7 +4,7 @@
 
 1322 sites in 23 topic hubs. Licences, prices and counts are as of each page's reviewed date: re-check a licence before reusing code or assets, and treat `not-stated` as look-only.
 
-To find sites, filter the index instead of reading pages: `llms-full.txt` has one line per site with type, topics, verdict, agent channels, licence class and review date, and `sites.json` has the same data as JSON. Then open a topic hub for its five "Start here" picks, and only the site pages you shortlisted.
+To find sites, filter the index instead of reading pages: `llms-full.txt` has one line per site with type, role, topics, verdict, agent channels, licence class and review date, and `sites.json` has the same data as JSON. Then open a topic hub for its five "Start here" picks, and only the site pages you shortlisted.
 
 ## Index
 
@@ -15,7 +15,7 @@ To find sites, filter the index instead of reading pages: `llms-full.txt` has on
 ## Topics
 
 - [Inspiration](https://atlas.justcallmebryan.com/topics/inspiration): individual sites worth studying live, from portfolios and studios to product pages and shops.
-- [Galleries](https://atlas.justcallmebryan.com/topics/galleries): curated collections of real sites, pages and sections, filtered by style, industry or page type.
+- [Galleries](https://atlas.justcallmebryan.com/topics/galleries): places to search for real sites, pages and sections, filtered by style, industry or page type.
 - [Landing pages](https://atlas.justcallmebryan.com/topics/landing-pages): galleries, section libraries, templates and skills for marketing and launch pages.
 - [Navigation](https://atlas.justcallmebryan.com/topics/navigation): navbars, menus and wayfinding patterns.
 - [Page sections](https://atlas.justcallmebryan.com/topics/page-sections): footers, calls to action and error pages, the sections every site needs and most leave at the default.

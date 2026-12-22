@@ -3,6 +3,7 @@ title: Refs.Gallery
 description: Dark 16:9 screenshot grid of 2,163 sites set entirely in a system stack, with display type tracked in at minus 0.06em.
 url: https://refs.gallery
 type: gallery
+role: both
 formats: curated website gallery · tag and stack filters · collections · editorial articles (Margins) · weekly newsletter · sponsorship slots · llm.txt
 topics: [galleries, typography-and-styles, agents-and-prompts]
 verdict: useful

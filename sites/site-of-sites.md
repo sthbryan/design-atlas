@@ -3,6 +3,7 @@ title: Site of Sites
 description: Wix gallery of about 600 sites with a pure-blue serif display on white, 16:9 screenshot tiles and four crossable tag axes.
 url: https://www.siteofsites.co
 type: gallery
+role: both
 formats: curated website gallery · collections · agency directory · design glossary · events calendar · Wix MCP server · llms.txt
 topics: [galleries, typography-and-styles, agents-and-prompts]
 verdict: useful

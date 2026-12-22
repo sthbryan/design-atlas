@@ -3,6 +3,7 @@ title: Aesthetics Wiki
 description: Community wiki listing hundreds of named aesthetics across internet culture, fashion, eras and subcultures, with visual indexes and comparisons.
 url: https://aesthetics.fandom.com/wiki/List_of_Aesthetics
 type: directory
+role: reference
 formats: aesthetic index · categories by type and decade · visual index · image finder · community wiki
 topics: [galleries, typography-and-styles]
 verdict: useful

@@ -1,13 +1,13 @@
 ---
 title: Galleries
-description: curated collections of real sites, pages and sections, filtered by style, industry or page type.
+description: places to search for real sites, pages and sections, filtered by style, industry or page type.
 order: 2
 ---
 [← Atlas](../README.md)
 
 # Galleries
 
-Collections that gather hundreds or thousands of real sites so you can compare many answers to the same problem before picking a few to study live.
+Places to search for references: each entry gathers many sites so you can compare answers to the same problem, then open the original examples that fit. For individual sites worth studying directly, see [Inspiration](inspiration.md).
 
 ## Start here
 
