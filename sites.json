@@ -17510,6 +17510,37 @@
       ]
     },
     {
+      "slug": "kargul-ui-kits",
+      "path": "sites/kargul-ui-kits.md",
+      "title": "Kargul UI Kits",
+      "description": "Nine free Next.js product UI kits with live demos and Claude/Codex prompts; two are MIT and the other seven state no licence.",
+      "url": "https://kargul.studio/ui-kits",
+      "type": "template-library",
+      "role": "reference",
+      "formats": "product UI kits · live demos · Next.js templates · prefilled agent prompts",
+      "topics": [
+        "components",
+        "ux-patterns",
+        "data-viz"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "prompts"
+      ],
+      "pricing": "free",
+      "licence": "The page states no licence. At review, two repositories (sales-crm and calender-app-design) had an MIT licence file; the other seven had no licence file and no reuse terms, so treat them as look-only.",
+      "licence_class": "mixed",
+      "reviewed": "2026-12-22",
+      "status": "active",
+      "related": [
+        "easy-ui",
+        "tailark",
+        "untitled-ui",
+        "twentyfirst-ui",
+        "shadcnblocks"
+      ]
+    },
+    {
       "slug": "keel-workspace",
       "path": "sites/keel-workspace.md",
       "title": "Keel Workspace",

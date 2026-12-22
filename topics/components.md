@@ -163,6 +163,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Jakub Krehel Skills](../sites/jakubkrehel-skills.md): MIT skill collection for reviewing and building product UI across accessibility, layout, motion, type, colour and copy.
 - [Josh W. Comeau](../sites/josh-w-comeau.md): Interactive CSS guides where you can resize layouts, change rules and inspect the resulting interface.
 - [Kage](../sites/kage.md): Real product pages and components tagged by style, with screenshot-backed design prompts and a public MCP server.
+- [Kargul UI Kits](../sites/kargul-ui-kits.md): Nine free Next.js product UI kits with live demos and Claude/Codex prompts; two are MIT and the other seven state no licence.
 - [Keyframery](../sites/keyframery.md): MIT-licensed library of 99 UI SDK components for React, Vue and Svelte, animated in plain CSS with five switchable motion styles and agent skill.
 - [Kibo UI](../sites/kibo-ui.md): Free MIT shadcn companion with 41 functional components (Gantt, Kanban, editor), 28 marketing blocks and an MCP server.
 - [Kinetics](../sites/kinetics.md): 153 spring-physics interaction effects in CSS, React and prompt form, with a live parameter editor.
