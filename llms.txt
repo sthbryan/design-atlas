@@ -2,7 +2,7 @@
 
 > Reviewed design references for building websites and UI, with agent skills that turn them into your own design. Every site page gives a verdict, the channels an agent can use (MCP, llms.txt, CLI, API), and the pricing and licence as checked on its review date.
 
-1321 sites in 23 topic hubs. Licences, prices and counts are as of each page's reviewed date: re-check a licence before reusing code or assets, and treat `not-stated` as look-only.
+1322 sites in 23 topic hubs. Licences, prices and counts are as of each page's reviewed date: re-check a licence before reusing code or assets, and treat `not-stated` as look-only.
 
 To find sites, filter the index instead of reading pages: `llms-full.txt` has one line per site with type, topics, verdict, agent channels, licence class and review date, and `sites.json` has the same data as JSON. Then open a topic hub for its five "Start here" picks, and only the site pages you shortlisted.
 

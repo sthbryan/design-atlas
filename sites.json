@@ -23188,6 +23188,36 @@
       ]
     },
     {
+      "slug": "open-ui-github",
+      "path": "sites/open-ui-github.md",
+      "title": "Open UI (github.com)",
+      "description": "Open library of 500+ apps' interface recordings, DESIGN.md guides, tags and storyboards, built for designers and agents.",
+      "url": "https://github.com/21ar/open-ui",
+      "type": "gallery",
+      "formats": "app and web recordings · storyboards · Swift snippets · DESIGN.md guides · CSV and JSON indexes",
+      "topics": [
+        "galleries",
+        "ux-patterns",
+        "motion",
+        "design-md"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "No licence file or reuse terms were stated in the repository at review. The recordings and guides show third-party app interfaces, which stay their owners' property, so treat the library as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-22",
+      "status": "active",
+      "related": [
+        "60fps",
+        "mobbin",
+        "screensdesign",
+        "refero-styles"
+      ]
+    },
+    {
       "slug": "open-ui",
       "path": "sites/open-ui.md",
       "title": "Open UI",
