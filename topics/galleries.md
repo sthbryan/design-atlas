@@ -220,6 +220,7 @@ Collections that gather hundreds or thousands of real sites so you can compare m
 - [One Page Love](../sites/one-page-love.md): One-page sites and section examples; filter by style and page type, or query its free MCP for screenshots and live references.
 - [One Terabyte of Kilobyte Age Photo Op](../sites/one-terabyte-of-kilobyte-age.md): Tumblr archive of screenshots generated from rescued GeoCities home pages, with original URLs, archive dates and RSS feed.
 - [Open Paywall Gallery](../sites/open-paywall-gallery.md): Open GitHub dataset of 1,796 iOS subscription app paywalls and onboarding flows, in machine-readable Markdown with pattern and pricing tags.
+- [Open UI (github.com)](../sites/open-ui-github.md): Open library of 500+ apps' interface recordings, DESIGN.md guides, tags and storyboards, built for designers and agents.
 - [OpenProcessing](../sites/openprocessing.md): Community for p5.js creative coding, with a sketch gallery, browser editor, classes and open-source sketches to fork and remix.
 - [Oversight Supply](../sites/oversight-supply.md): Paid library of Webflow and Framer templates plus standalone creative sections, with previews and prompt-based project handoff.
 - [Page Flows](../sites/page-flows.md): Recorded web and app journeys with annotated steps, screen references and UI examples.
