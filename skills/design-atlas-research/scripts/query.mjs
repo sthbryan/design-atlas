@@ -25,9 +25,11 @@ const LICENCE_GROUPS = {
   conditional: ['open-source-copyleft', 'cc-noncommercial', 'source-available', 'proprietary-free', 'proprietary-paid', 'mixed'],
   'look-only': ['not-stated'],
 };
-const LIST_FILTERS = { topic: 'topics', type: 'type', agent: 'agent', licence: 'licence_class', pricing: 'pricing', verdict: 'verdict', status: 'status', slug: 'slug' };
+const ROLES = ['reference', 'finder', 'both'];
+const ROLE_ORDER = { reference: 0, both: 1, finder: 2 };
+const LIST_FILTERS = { topic: 'topics', type: 'type', role: 'role', agent: 'agent', licence: 'licence_class', pricing: 'pricing', verdict: 'verdict', status: 'status', slug: 'slug' };
 const EXTRA_FILTERS = ['freshness', 'asset', 'link', 'after-use'];
-const BRIEF_FIELDS = ['slug', 'title', 'description', 'type', 'topics', 'verdict', 'agent', 'pricing', 'licence_class', 'reviewed', 'status', 'verdict_after_use'];
+const BRIEF_FIELDS = ['slug', 'title', 'description', 'type', 'role', 'topics', 'verdict', 'agent', 'pricing', 'licence_class', 'reviewed', 'status', 'verdict_after_use'];
 const FULL_FIELDS = ['url', 'licence', 'licences', 'stale_after', 'note', 'related'];
 
 const HELP = `Usage: node scripts/query.mjs [filters] [options]
@@ -49,7 +51,9 @@ Search:
                        --pricing free,freemium) is applied unless that filter
                        is already set, --no-auto-filter is given, or it leaves
                        no sites. A query that mentions MCP ranks sites with
-                       an mcp channel first and suggests --agent mcp. The
+                       an mcp channel first and suggests --agent mcp. Rows
+                       with the same score put references before finders;
+                       pass --role reference to leave finders out. The
                        header's auto_filters and suggest record what was
                        applied and what to add yourself. A style query with
                        fewer than two reviewed sites naming that style gets
@@ -58,6 +62,9 @@ Search:
 Filters (comma-separated values):
   --topic a,b          sites tagged with any of these hub slugs
   --type a,b           site types, e.g. icon-library,component-registry
+  --role a,b           reference (the entry is the thing to study), finder (a
+                       place to search, then open the original examples) or
+                       both. Galleries and directories default to finder
   --agent a,b          agent channels: mcp,llms-txt,cli,registry,api,prompts,skill
                        "any" = at least one channel, "none" = no channel
   --licence a,b        licence classes, or a group: ship, conditional, look-only
@@ -220,6 +227,7 @@ function checkVocabulary(sites, topics, filters) {
   const known = {
     topic: new Set(topics.map((t) => t.slug)),
     type: new Set(sites.map((s) => s.type)),
+    role: new Set(ROLES),
     agent: new Set([...sites.flatMap((s) => s.agent ?? []), 'any', 'none']),
     licence: new Set([...sites.map((s) => s.licence_class), ...Object.keys(LICENCE_GROUPS), ...Object.values(LICENCE_GROUPS).flat()]),
     pricing: new Set(sites.map((s) => s.pricing)),
@@ -435,7 +443,9 @@ if (opts.search !== undefined) {
       process.stderr.write(`"${plan.dropped.join(' ')}" is a filter, not a ranking term; add ${hints.join(' ')}.\n`);
     } else if (hints.some((h) => h === '--agent mcp')) process.stderr.write('add --agent mcp to keep only sites with an MCP channel.\n');
   }
-  const scored = rank(searchable, plan, corpus).sort((a, b) => b.score - a.score || byDefault(a.site, b.site));
+  const scored = rank(searchable, plan, corpus).sort((a, b) => b.score - a.score
+    || (ROLE_ORDER[a.site.role] ?? 0) - (ROLE_ORDER[b.site.role] ?? 0)
+    || byDefault(a.site, b.site));
   const extra = new Map(scored.map((r) => [r.site.slug, {
     score: Math.round(r.score * 100) / 100,
     match: r.match,

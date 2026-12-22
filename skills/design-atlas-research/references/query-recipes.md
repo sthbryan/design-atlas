@@ -14,7 +14,8 @@ Field values, script flags and cheap ways to read a page. Run the page commands 
 
 | Field | Values |
 |---|---|
-| `type` | `gallery`, `component-library`, `component-registry`, `design-system`, `js-library`, `icon-library`, `font-library`, `asset-library`, `sound-library`, `style-library`, `prompt-library`, `template-library`, `pattern-library`, `documentation`, `guidelines`, `directory`, `tool`, `design-workspace`, `browser-extension`, `ai-builder`, `agent-skill`, `agent-skill-collection` |
+| `type` | `gallery`, `website`, `component-library`, `component-registry`, `design-system`, `js-library`, `icon-library`, `font-library`, `asset-library`, `sound-library`, `style-library`, `prompt-library`, `template-library`, `pattern-library`, `documentation`, `guidelines`, `directory`, `tool`, `design-workspace`, `browser-extension`, `ai-builder`, `agent-skill`, `agent-skill-collection` |
+| `role` | `reference` (the entry itself is what to study), `finder` (a place to search, then open the original examples) or `both`; derived from `type` when omitted (`gallery` and `directory` are `finder`, the rest `reference`) |
 | `verdict` | `very-useful`, `useful`, `niche` |
 | `agent` | a list from `mcp`, `llms-txt`, `cli`, `registry`, `api`, `prompts`, `skill`; empty (`none` in `llms-full.txt`) when an agent has nothing to call |
 | `pricing` | `free`, `freemium`, `paid`, `not-stated` |
@@ -62,7 +63,7 @@ Run it from the atlas root. From this skill folder, swap the hub path for `refer
 
 ## Script flags
 
-`node scripts/query.mjs --help` prints the full list. Values inside one flag are ORed and separate flags are ANDed. `--licence` also accepts the groups `ship`, `conditional` and `look-only`. Output is capped at 12 rows by default and 50 at most.
+`node scripts/query.mjs --help` prints the full list. Values inside one flag are ORed and separate flags are ANDed. `--licence` also accepts the groups `ship`, `conditional` and `look-only`. `--role` filters on `reference`, `finder` or `both`. Output is capped at 12 rows by default and 50 at most.
 
 `--freshness`, `--after-use` and `--asset` read the fields above. `--link live,moved,blocked,dead` reads `url-health.json`, which `scripts/check-urls.mjs` writes in a local clone, so it does not work from the bundled snapshot.
 
@@ -72,7 +73,7 @@ Run it from the atlas root. From this skill folder, swap the hub path for `refer
 node scripts/query.mjs --topic inspiration --type website --not-topic landing-pages,page-sections --status active --min-verdict useful --seed "acme-cars 2026-12-21"
 ```
 
-Keep `--type website`: without it most draws are galleries and tools, which are catalogues, not designs. The same seed returns the same site, so the brief can be reproduced. `--seed` cannot be combined with `--search`.
+Keep `--type website` or `--role reference`: without one of them most draws are galleries and tools, which are catalogues, not designs. The same seed returns the same site, so the brief can be reproduced. `--seed` cannot be combined with `--search`.
 
 | Exit code | Meaning |
 |---|---|
@@ -95,7 +96,7 @@ node scripts/query.mjs --search "free icons" --explain --limit 3
 How it ranks:
 
 - `references/search-index.json` holds each site's terms from its title, description, type and formats, topics, licence text, and the "What it is", "Most useful", "Using it with agents" and "Reusable ideas" sections. `bun run build` writes it. A local clone's own index wins over the bundled one; sites missing from the index are ranked on their metadata only, and stderr says how many.
-- Scoring weighs the title most, then the description, type and topics, then the body. Synonyms in `references/synonyms.json` widen the query, near-miss words are corrected (see `search.corrected`), stale and broken sites rank lower, and icon, font and MCP queries boost matching sites. `--explain` shows the exact factors.
+- Scoring weighs the title most, then the description, type and topics, then the body. Synonyms in `references/synonyms.json` widen the query, near-miss words are corrected (see `search.corrected`), stale and broken sites rank lower, and icon, font and MCP queries boost matching sites. Rows with the same score put references before finders, and `--role reference` leaves finders out. `--explain` shows the exact factors.
 - A named visual style with fewer than two reviewed sites that mention that style in their page text is limited coverage. The script warns on stderr, lists the style sources to check in `search.style_sources` (the slugs in `style_sources` in `references/synonyms.json`, such as Aesthetics Wiki, Internet Aesthetics and Design -isms), and records `search.coverage` (`level: limited`, `styles`, `exact`). Synonyms can still return related sites, so read the warning before you trust the matches.
 
 Each row adds `score` and `match`, a map from each matched term to the fields it hit. The header's `search` object lists `terms`, `expanded`, `corrected`, `unmatched` and, when present, `sector_missing` (sector words that no reviewed website is about, even if a page mentions them), `filter_words`, `auto_filters` and `suggest`. Terms appear stemmed, so `pricing` shows as `pric`. Scores compare rows within one query, not across queries.

@@ -3,6 +3,7 @@ title: CARI
 description: "The Consumer Aesthetics Research Institute: dated, credited pages on consumer-era looks such as Y2K, Neo-Y2K and Frutiger Aero, each with a gallery."
 url: https://cari.institute/
 type: gallery
+role: reference
 formats: aesthetics index · dated style pages · image galleries · glossary and articles
 topics: [typography-and-styles, galleries]
 verdict: useful

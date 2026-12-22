@@ -16,6 +16,7 @@ const VOCAB = {
     'template-library', 'pattern-library', 'documentation', 'guidelines', 'directory', 'tool',
     'design-workspace', 'browser-extension', 'ai-builder', 'agent-skill', 'agent-skill-collection',
   ],
+  role: ['reference', 'finder', 'both'],
   verdict: ['very-useful', 'useful', 'niche'],
   agent: ['mcp', 'llms-txt', 'cli', 'registry', 'api', 'prompts', 'skill'],
   pricing: ['free', 'freemium', 'paid', 'not-stated'],
@@ -29,11 +30,11 @@ const VOCAB = {
 
 const ASSET_LICENCES = ['code', 'assets', 'fonts'];
 const SITE_FIELDS = [
-  'title', 'description', 'url', 'type', 'formats', 'topics', 'verdict', 'agent',
+  'title', 'description', 'url', 'type', 'role', 'formats', 'topics', 'verdict', 'agent',
   'pricing', 'licence', 'licence_class', 'licences', 'reviewed', 'stale_after', 'status', 'note',
   'verdict_after_use', 'related',
 ];
-const OPTIONAL = new Set(['formats', 'note', 'stale_after', 'licences', 'verdict_after_use']);
+const OPTIONAL = new Set(['role', 'formats', 'note', 'stale_after', 'licences', 'verdict_after_use']);
 const OPTIONAL_TEXT = new Set(['formats', 'note']);
 const AFTER_USE_FIELDS = ['verdict', 'date', 'note'];
 const SECTIONS = [
@@ -132,7 +133,7 @@ for (const s of sites) {
   for (const key of OPTIONAL_TEXT) if (d[key] !== undefined && !isString(d[key])) fail(s.path, `${key} must be a non-empty string`);
   if (isString(d.description) && (d.description.length > MAX_DESCRIPTION || d.description.includes('\n'))) fail(s.path, `description must be one line of at most ${MAX_DESCRIPTION} characters`);
   if (isString(d.url) && !/^https?:\/\/\S+$/.test(d.url)) fail(s.path, `url "${d.url}" is not an http(s) URL`);
-  for (const key of ['type', 'verdict', 'pricing', 'licence_class', 'status']) {
+  for (const key of ['type', 'role', 'verdict', 'pricing', 'licence_class', 'status']) {
     if (d[key] !== undefined && !VOCAB[key].includes(d[key])) fail(s.path, `${key} "${d[key]}" is not one of: ${VOCAB[key].join(', ')}`);
   }
   if (d.topics !== undefined) checkList(s.path, 'topics', d.topics, topicSlugs, { min: 1, max: MAX_TOPICS });
@@ -175,6 +176,7 @@ for (const s of sites) {
   const headings = [...s.body.matchAll(/^## (.+)$/gm)].map((m) => m[1]);
   if (headings.join('|') !== SECTIONS.join('|')) fail(s.path, `sections must be, in order: ${SECTIONS.join(', ')}`);
   Object.assign(s, d);
+  s.role = d.role ?? (d.type === 'gallery' || d.type === 'directory' ? 'finder' : 'reference');
 }
 const motionTokens = parseMotionTokens(read('skills/design-atlas-ui/references/resolved-conflicts.md'));
 if (!motionTokens['--dur-menu']) fail('skills/design-atlas-ui/references/resolved-conflicts.md', 'motion token block not found');
@@ -240,7 +242,7 @@ outputs.set('skills/design-atlas-ui/scripts/validate-design-md.mjs', read('scrip
 
 const SKILL_REFS = 'skills/design-atlas-research/references';
 const CATALOG_FIELDS = [
-  'slug', 'path', 'title', 'description', 'url', 'type', 'topics', 'verdict', 'agent',
+  'slug', 'path', 'title', 'description', 'url', 'type', 'role', 'topics', 'verdict', 'agent',
   'pricing', 'licence_class', 'licences', 'licence', 'reviewed', 'stale_after', 'status', 'note',
   'verdict_after_use', 'related',
 ];
@@ -298,7 +300,7 @@ outputs.set('llms.txt', [
   '',
   `${listed.length} sites in ${topics.length} topic hubs. Licences, prices and counts are as of each page's reviewed date: re-check a licence before reusing code or assets, and treat \`not-stated\` as look-only.`,
   '',
-  'To find sites, filter the index instead of reading pages: `llms-full.txt` has one line per site with type, topics, verdict, agent channels, licence class and review date, and `sites.json` has the same data as JSON. Then open a topic hub for its five "Start here" picks, and only the site pages you shortlisted.',
+  'To find sites, filter the index instead of reading pages: `llms-full.txt` has one line per site with type, role, topics, verdict, agent channels, licence class and review date, and `sites.json` has the same data as JSON. Then open a topic hub for its five "Start here" picks, and only the site pages you shortlisted.',
   '',
   '## Index',
   '',
@@ -331,13 +333,13 @@ outputs.set('llms-full.txt', [
   '',
   llmsSummary,
   '',
-  'One line per reviewed site. Each line ends with filterable fields: type, topics, verdict, agent (mcp, llms-txt, cli, registry, api, prompts, skill, or none), licence (a licence class) and reviewed. Links point to the site page in this repository.',
+  'One line per reviewed site. Each line ends with filterable fields: type, role (reference, finder or both), topics, verdict, agent (mcp, llms-txt, cli, registry, api, prompts, skill, or none), licence (a licence class) and reviewed. Links point to the site page in this repository.',
   '',
   'Example: `grep \'topics: [^;]*motion\' llms-full.txt | grep -v \'agent: none;\'`',
   '',
   '## Sites',
   '',
-  ...[...listed].sort(byTitle).map((s) => `- [${shownTitle(s)}](sites/${s.slug}.md): ${s.description}; type: ${s.type}; topics: ${s.topics.join(', ')}; verdict: ${s.verdict}; agent: ${agentText(s)}; licence: ${s.licence_class}; reviewed: ${s.reviewed}`),
+  ...[...listed].sort(byTitle).map((s) => `- [${shownTitle(s)}](sites/${s.slug}.md): ${s.description}; type: ${s.type}; role: ${s.role}; topics: ${s.topics.join(', ')}; verdict: ${s.verdict}; agent: ${agentText(s)}; licence: ${s.licence_class}; reviewed: ${s.reviewed}`),
   '',
 ].join('\n'));
 

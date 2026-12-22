@@ -7,7 +7,7 @@ A hub marked "none yet" has no curated picks. Query the index for its topic, the
 | Hub | Scope | Start here | Adjacent hubs |
 |---|---|---|---|
 | `inspiration` | individual sites worth studying live, from portfolios and studios to product pages and shops. | `bruno-simon`, `fantastical`, `acrnm`, `daniel-white`, `basement-studio` | `galleries`, `landing-pages`, `motion`, `typography-and-styles`, `3d-and-shaders` |
-| `galleries` | curated collections of real sites, pages and sections, filtered by style, industry or page type. | `curated-design`, `one-page-love`, `a1-gallery`, `kage`, `recent-design` | `inspiration`, `landing-pages`, `page-sections`, `motion` |
+| `galleries` | places to search for real sites, pages and sections, filtered by style, industry or page type. | `curated-design`, `one-page-love`, `a1-gallery`, `kage`, `recent-design` | `inspiration`, `landing-pages`, `page-sections`, `motion` |
 | `landing-pages` | galleries, section libraries, templates and skills for marketing and launch pages. | `landingfolio`, `curated-design`, `details`, `hallmark`, `good-ui` | `inspiration`, `page-sections`, `navigation`, `motion`, `3d-and-shaders` |
 | `navigation` | navbars, menus and wayfinding patterns. | `navbar-gallery`, `navbar-design` | `inspiration`, `page-sections`, `components`, `motion`, `landing-pages` |
 | `page-sections` | footers, calls to action and error pages, the sections every site needs and most leave at the default. | `footer-design`, `cta-gallery`, `good-ui`, `404s`, `checklist-design` | `landing-pages`, `navigation`, `galleries`, `ux-patterns` |

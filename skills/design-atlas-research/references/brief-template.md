@@ -53,11 +53,11 @@ Wildcard seed: <project and date passed to --seed, or "none: convention requeste
 
 Rules for the cells:
 
-- **What to borrow** names a pattern, not a site. "Restrained neutrals with one accent per state" is a borrow; "use Linear" is not. Say whether the source is a direct reference, a discovery source or both, and for discovery add the search term or filter that led to the examples you inspected.
+- **What to borrow** names a pattern, not a site. "Restrained neutrals with one accent per state" is a borrow; "use Linear" is not. Say the source's `role`: `reference`, `finder` or `both`. For a `finder`, add the search term or filter that led to the examples you inspected.
 - **Why it fits** connects the pattern to the user's content, audience or constraints. If it does not fit, it does not belong in the table.
 - **Source** is an atlas page path, a style file path, a URL you opened, or any combination. A pattern with no source is a claim.
 - **Direction** is five lines and no more. It is what makes the brief a design rather than a reading list. Every line should be buildable.
-- **Live examples** identify exactly whose interface was inspected. A gallery's own UI can be a direct reference; label it as such. A thumbnail is a preview, not an inspection. Write `none: non-visual task` when the task is choosing an asset by metadata.
+- **Live examples** identify exactly whose interface was inspected. A gallery's own UI is a direct reference only when its role is `both`; label it as the gallery's own interface, separately from the examples it lists. A thumbnail is a preview, not an inspection. Write `none: non-visual task` when the task is choosing an asset by metadata.
 - **Copying** is the only section about licence. Keep it to one or two lines, and only when something will be pasted.
 
 ## Worked example, inspiration

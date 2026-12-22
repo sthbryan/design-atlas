@@ -3,6 +3,7 @@ title: Design -isms
 description: Visual reference board of 49 design movements with effects, colour, typography, layout and motion references plus implementation guides.
 url: https://lidge-jun.github.io/design-isms/
 type: directory
+role: reference
 formats: 49 design -isms · visual reference board · implementation briefs · search · API · MCP server · skill · CLI
 topics: [galleries, typography-and-styles, agents-and-prompts]
 verdict: useful

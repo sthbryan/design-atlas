@@ -7,7 +7,7 @@ order: 1
 
 # Inspiration
 
-Individual sites worth opening in a browser: each page notes what the site does well and what to take from it. For collections of many sites, see [Galleries](galleries.md).
+Individual sites worth opening in a browser: each page notes what the site does well and what to take from it. For places to search many sites, see [Galleries](galleries.md).
 
 ## Start here
 

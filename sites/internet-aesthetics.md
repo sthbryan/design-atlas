@@ -3,6 +3,7 @@ title: Internet Aesthetics
 description: Reference for 168 named visual styles with origins, palettes, type, visual markers, real examples, DESIGN.md files and MCP access.
 url: https://internetaesthetics.com
 type: directory
+role: reference
 formats: style dictionary · palettes and type cues · DESIGN.md files · public domain images · prompts · JSON API · MCP
 topics: [galleries, typography-and-styles, color, agents-and-prompts]
 verdict: very-useful
