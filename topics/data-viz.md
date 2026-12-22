@@ -43,6 +43,7 @@ Chart components, dashboard building blocks and small data displays (spark chart
 - [Gravity UI](../sites/gravity-ui.md): Yandex open-source design system with a UIKit, charts, graph renderer and AI chat components, plus an agent skill.
 - [Ingot UI](../sites/ingotui.md): 2,724 dashboard components across nine design systems for React, Figma and AI agents, with MCP and CLI access.
 - [Internet Artifacts](../sites/internet-artifacts-neal-fun.md): Neal.fun's interactive timeline of early internet objects, built as a playful illustrated archive.
+- [Kargul UI Kits](../sites/kargul-ui-kits.md): Nine free Next.js product UI kits with live demos and Claude/Codex prompts; two are MIT and the other seven state no licence.
 - [Keel Workspace](../sites/keel-workspace.md): A polished CRM workspace demo with dense pipeline metrics, source-backed agent decisions and keyboard-first review controls.
 - [MapTiler](../sites/maptiler.md): Mapping platform with ready map styles, tiles, SDKs and APIs for web maps, plus an MCP server, llms.txt and CLI tools.
 - [Metabase](../sites/metabase.md): Open source BI with explorable dashboards: a free AGPL edition with unlimited users and cloud plans that start as a trial.

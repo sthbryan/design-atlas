@@ -98,6 +98,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Interfaces Institute](../sites/interfaces-institute.md): Cross-referenced dictionary of 787 UI, interaction and accessibility terms tied to pattern pages, an RSS feed and CC BY 4.0 text.
 - [interior.dev](../sites/interior-dev.md): 54 carefully finished React micro-interactions with headless hooks, shadcn registry and llms-full.txt.
 - [Kando](../sites/kando.md): Cross-platform pie menu whose page argues for radial selection, gesture memory and a dedicated menu per application.
+- [Kargul UI Kits](../sites/kargul-ui-kits.md): Nine free Next.js product UI kits with live demos and Claude/Codex prompts; two are MIT and the other seven state no licence.
 - [Laws of UX](../sites/laws-of-ux.md): 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
 - [laws-of-ux-lou](../sites/laws-of-ux-lou.md): Agent skill that critiques a mockup, screen or flow through two to four Laws of UX, one reference file per law, and validates the written critique.
 - [Layers](../sites/layers.md): Community where designers post product and web work, with profiles, teams and a job board; Plus from $6/month.
