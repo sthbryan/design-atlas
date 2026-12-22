@@ -124,7 +124,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Octopus.do](../sites/octopus.md): Visual sitemap builder for website structure and wireframes, with MCP, API and ChatGPT and Claude integrations.
 - [One Switch](../sites/oneswitch.md): Mac utility that puts hide-desktop, dark mode, keep-awake, screen saver and AirPods toggles on one panel, sold with a lifetime licence.
 - [Open Paywall Gallery](../sites/open-paywall-gallery.md): Open GitHub dataset of 1,796 iOS subscription app paywalls and onboarding flows, in machine-readable Markdown with pattern and pricing tags.
-- [Open UI (github.com)](../sites/open-ui-github.md): Open library of 500+ apps' interface recordings, DESIGN.md guides, tags and storyboards, built for designers and agents.
+- [Open UI (github.com)](../sites/open-ui-library.md): Open library of 500+ apps' interface recordings, DESIGN.md guides, tags and storyboards, built for designers and agents.
 - [Open UX Lab](../sites/open-ux-lab.md): Free interactive UX lessons where you pick the better interface and read why, with nine learning paths and open lesson sources.
 - [OpnForm](../sites/opnform.md): Open-source form builder with conversational and classic layouts, unlimited responses on the free plan, and a Docker route to self-hosting.
 - [Ossium](../sites/ossium.md): Dark developer platform with a centered discovery hero, feature previews and a dashboard route for finding open-source contribution work.
