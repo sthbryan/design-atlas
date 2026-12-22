@@ -21,9 +21,9 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 - [Accessibility Insights](../sites/accessibility-insights.md): Microsoft's free accessibility testing tools: browser extension for web and desktop app for Windows, with FastPass, Live Inspect and contrast checks.
 - [Adobe Leonardo](../sites/leonardo.md): Adobe open source colour tool for contrast-based themes and scales, with WCAG and APCA checks, MCP, llms.txt and an agent skill.
 - [APCA Contrast Calculator](../sites/apca-contrast-calculator.md): APCA contrast calculator for light-on-dark and dark-on-light text, with Lc values, font weight and size tables and WCAG 2 bridge levels.
-- [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md): +
+- [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md): W3C reference for accessible widgets: the roles, states and keyboard behaviour each pattern needs, with a working example to compare against.
 - [Ark UI](../sites/ark-ui.md): Headless library of 45+ accessible components for React, Solid, Vue and Svelte, built on state machines; MIT, with MCP and llms.txt.
-- [axe-core](../sites/axe-core.md): +
+- [axe-core](../sites/axe-core.md): Open-source accessibility rule engine from Deque that runs in tests, CI or a CLI and names the element and rule behind each violation.
 - [Bits UI](../sites/bits-ui.md): Headless, unstyled, accessible components for Svelte 5, with per-component llms.txt docs and complete Markdown documentation.
 - [Chartability](../sites/chartability.md): Heuristics and workbook for accessible data visualizations and data experiences, under CC BY-SA 3.0.
 - [Chrome DevTools for agents](../sites/chrome-devtools-mcp.md): Inspect a running page, capture a Lighthouse snapshot of an open dialog and trace slow Largest Contentful Paint in Chrome.

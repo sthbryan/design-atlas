@@ -27,11 +27,11 @@ How sites document components, design systems and style — for human readers an
 - [Amp](../sites/amp.md): Coding agent site with an opinionated manifesto, a chronological changelog and dark app vignettes built around cloud orbs.
 - [Angular Native](../sites/angular-native.md): Alpha MIT framework for building native iOS and Android apps with Angular, Expo and React Native's rendering layer.
 - [Anime.js](../sites/animejs.md): JavaScript animation engine (v4) with timelines, scroll, SVG, draggable, springs and WAAPI, a modular API and an easing editor.
-- [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md): +
+- [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md): W3C reference for accessible widgets: the roles, states and keyboard behaviour each pattern needs, with a working example to compare against.
 - [Astryx](../sites/astryx.md): Meta's React design system with rich form controls, strong accessibility hooks and a plugin-based table.
 - [Athas](../sites/athas.md): Free open-source workspace for coding agents, with a sky-blue product-led site and a picker for agents and sandboxes.
 - [Atlassian Design](../sites/atlassian-design.md): Atlassian's design system: tokens, primitives, component guidelines and accessibility rules, with llms.txt files for agents.
-- [axe-core](../sites/axe-core.md): +
+- [axe-core](../sites/axe-core.md): Open-source accessibility rule engine from Deque that runs in tests, CI or a CLI and names the element and rule behind each violation.
 - [Babylon.js](../sites/babylonjs.md): Apache-2.0 WebGL and WebGPU engine from Microsoft, with a playground, node editors, sandbox and inspector for building 3D in the browser.
 - [Base UI](../sites/base-ui.md): Unstyled, accessible React primitives from the Radix, Floating UI and MUI teams, now shadcn's default.
 - [Brand Center Gallery](../sites/brand-center-gallery.md): Gallery of real brand guidelines sites, portals and press kits with current screenshots and notes on what each does well.
@@ -83,7 +83,7 @@ How sites document components, design systems and style — for human readers an
 - [Josh W. Comeau](../sites/josh-w-comeau.md): Interactive CSS guides where you can resize layouts, change rules and inspect the resulting interface.
 - [Laws of UX](../sites/laws-of-ux.md): 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
 - [Linear](../sites/linear.md): Issue tracking API developers hub: a compact GraphQL doc structure, an explorable schema and MCP access for agents.
-- [Litmus](../sites/litmus.md): +
+- [Litmus](../sites/litmus.md): Paid email testing service that previews a message across many clients and devices and checks links, images and code before you send.
 - [MADR](../sites/madr.md): Lightweight Markdown template for architectural decision records, useful for documenting design system and token decisions in git.
 - [Maizzle](../sites/maizzle.md): Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.
 - [MDN OpenType Font Features](../sites/mdn-opentype-features.md): MDN reference on using OpenType features in CSS, with live examples for kerning, ligatures, small caps, numerals and alternates.

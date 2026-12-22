@@ -46,7 +46,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Apple Human Interface Guidelines](../sites/apple-human-interface-guidelines.md): Apple platform UI reference with concrete examples for color, navigation, controls and adaptive interface states.
 - [Appllama](../sites/appllama.md): iOS app screen and flow archive with recorded walkthroughs, screen details and cross-app comparisons.
 - [Arc](../sites/arc-ui.md): React components and interactive blocks with motion and live examples.
-- [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md): +
+- [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md): W3C reference for accessible widgets: the roles, states and keyboard behaviour each pattern needs, with a working example to compare against.
 - [Ark UI](../sites/ark-ui.md): Headless library of 45+ accessible components for React, Solid, Vue and Svelte, built on state machines; MIT, with MCP and llms.txt.
 - [assistant-ui](../sites/assistant-ui.md): React primitives and runtime for production AI chat, with CLI-copied source, llms.txt and optional Cloud.
 - [Astryx](../sites/astryx.md): Meta's React design system with rich form controls, strong accessibility hooks and a plugin-based table.
@@ -199,7 +199,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Meraki UI](../sites/meraki-ui.md): Free MIT Tailwind snippets (about 228) with left-to-right and right-to-left versions and dark mode; Alpine.js for interactive parts.
 - [microcharts](../sites/microcharts.md): MIT React charts sized for sentences, tables and KPI cards, with a catalog and seven live example apps.
 - [MicroKit](../sites/microkit.md): 49 React microinteractions with polished transitions, ready to copy and adapt.
-- [MJML](../sites/mjml.md): +
+- [MJML](../sites/mjml.md): Markup language and compiler for responsive email: write sections, columns and buttons, and get the table-based HTML that clients expect.
 - [Modern CSS Solutions](../sites/modern-css.md): Practical CSS references with rendered examples for responsive layouts, components, typography and interaction states.
 - [Modulify](../sites/modulify.md): Prompt-to-website builder that ships a Postgres database, CMS, forms, analytics and hosting together, with an llms.txt that maps the whole product.
 - [morphicons](../sites/morphicons.md): Tiny zero-dependency library that morphs any stroke icon into another using interruptible springs.
