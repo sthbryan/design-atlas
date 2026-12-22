@@ -1,6 +1,6 @@
 ---
 title: MJML
-description: +
+description: "Markup language and compiler for responsive email: write sections, columns and buttons, and get the table-based HTML that clients expect."
 url: https://mjml.io
 type: js-library
 formats: MJML markup · compiler · CLI · JavaScript API · hosted API

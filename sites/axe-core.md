@@ -1,6 +1,6 @@
 ---
 title: axe-core
-description: +
+description: Open-source accessibility rule engine from Deque that runs in tests, CI or a CLI and names the element and rule behind each violation.
 url: https://github.com/dequelabs/axe-core
 type: js-library
 formats: accessibility rule engine · JavaScript API · CLI · test runner integrations · MCP through a separate Deque product

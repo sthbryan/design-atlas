@@ -1,6 +1,6 @@
 ---
 title: ARIA Authoring Practices Guide
-description: +
+description: "W3C reference for accessible widgets: the roles, states and keyboard behaviour each pattern needs, with a working example to compare against."
 url: https://www.w3.org/WAI/ARIA/apg/
 type: guidelines
 formats: widget patterns · ARIA roles and states · keyboard interaction · working examples

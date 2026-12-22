@@ -1,6 +1,6 @@
 ---
 title: Litmus
-description: +
+description: Paid email testing service that previews a message across many clients and devices and checks links, images and code before you send.
 url: https://www.litmus.com/email-testing
 type: tool
 formats: email previews · client and device rendering · pre-send QA · REST API
