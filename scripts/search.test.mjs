@@ -422,6 +422,42 @@ test('--explain shows style gallery, style topic and status boosts', () => {
   }
 });
 
+test('role separates references from finders and allows overrides', () => {
+  const { code, out } = run('--slug', 'godly,site-of-sites,refs-gallery,aesthetics-wiki,linear', '--full');
+  assert.equal(code, 0);
+  const by = Object.fromEntries(out.sites.map((r) => [r.slug, r]));
+  assert.equal(by.godly.role, 'finder');
+  assert.equal(by['site-of-sites'].role, 'both');
+  assert.equal(by['refs-gallery'].role, 'both');
+  assert.equal(by['aesthetics-wiki'].role, 'reference');
+  assert.equal(by.linear.role, 'reference');
+
+  const finders = run('--role', 'finder', '--limit', '50');
+  assert.equal(finders.code, 0);
+  assert.ok(finders.out.sites.length > 0);
+  for (const row of finders.out.sites) assert.equal(row.role, 'finder', row.slug);
+  assert.ok(!finders.out.sites.some((r) => ['site-of-sites', 'refs-gallery'].includes(r.slug)));
+
+  const both = run('--role', 'both', '--limit', '50');
+  assert.equal(both.code, 0);
+  assert.ok(both.out.sites.some((r) => r.slug === 'site-of-sites'));
+  assert.ok(both.out.sites.some((r) => r.slug === 'refs-gallery'));
+  for (const row of both.out.sites) assert.equal(row.role, 'both', row.slug);
+
+  const visual = run('--search', 'editorial portfolio with oversized serif', '--role', 'reference', '--type', 'website', '--limit', '20');
+  assert.equal(visual.code, 0);
+  assert.ok(visual.out.sites.length > 0);
+  for (const row of visual.out.sites) {
+    assert.equal(row.role, 'reference', row.slug);
+    assert.equal(row.type, 'website', row.slug);
+  }
+  assert.ok(!visual.out.sites.some((r) => r.slug === 'framio'));
+
+  const bad = spawnSync(process.execPath, [QUERY, '--atlas', ROOT, '--offline', '--role', 'source'], { encoding: 'utf8' });
+  assert.equal(bad.status, 2);
+  assert.match(bad.stderr, /unknown --role value/);
+});
+
 test('--explain without --search is a usage error', () => {
   for (const args of [['--explain'], ['--topic', 'galleries', '--explain']]) {
     const res = spawnSync(process.execPath, [QUERY, '--atlas', ROOT, '--offline', ...args], { encoding: 'utf8' });

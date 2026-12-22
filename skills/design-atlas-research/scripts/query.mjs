@@ -443,8 +443,9 @@ if (opts.search !== undefined) {
       process.stderr.write(`"${plan.dropped.join(' ')}" is a filter, not a ranking term; add ${hints.join(' ')}.\n`);
     } else if (hints.some((h) => h === '--agent mcp')) process.stderr.write('add --agent mcp to keep only sites with an MCP channel.\n');
   }
-  const scored = rank(searchable, plan, corpus).sort((a, b) => b.score - a.score
+  const scored = rank(searchable, plan, corpus).sort((a, b) => Math.round(b.score * 100) - Math.round(a.score * 100)
     || (ROLE_ORDER[a.site.role] ?? 0) - (ROLE_ORDER[b.site.role] ?? 0)
+    || b.score - a.score
     || byDefault(a.site, b.site));
   const extra = new Map(scored.map((r) => [r.site.slug, {
     score: Math.round(r.score * 100) / 100,
