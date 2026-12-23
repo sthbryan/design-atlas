@@ -17,11 +17,14 @@ Start by reading the brief, the current screen and the project's own files: inst
 
 | Job | Approval | Checks before you report | It ends when |
 |---|---|---|---|
-| **New screen, new look, big redesign** | Once: the user picks a mockup before any production code | All of section 6 | The chosen version is built, checked and reported |
-| **The user already chose, or told you to decide** | None. Say in a line or two what you will do, and do it | All of section 6 | Same as above. If they only asked for concepts, stop at the mockups |
+| **New section in an existing product** | Once: the user picks a mockup drawn in the product's own look | All of section 6, plus a side-by-side with an existing screen | Same as below, and it passes for a screen the same team shipped |
+| **New product, new look, big redesign** | Once: the user picks a mockup before any production code | All of section 6 | The chosen version is built, checked and reported |
+| **The user already chose, or told you to decide** | None. Say in a line or two what you will do, and do it | All of section 6 | The build is checked and reported. If they only asked for concepts, stop at the mockups |
 | **Polish or repair** | None. No pitch, no new documents, no slop score or finish pass | `check-ui.mjs` on the files you touched, `--probe` at the widths you changed, the states you touched | What was broken is fixed and nothing else moved |
 | **Review** | None. Change nothing, DESIGN.md included | Read-only: `check-ui.mjs`, `--probe`, the [review matrix](references/review.md) | Findings are ranked, with offered fixes |
 | **Palette or design system only** | Only to adopt new tokens | Contrast of every pair | The roles, examples and checks asked for are delivered, with proposals apart from adopted tokens |
+
+Before drawing a new section, page or flow for a product that already has a look, follow [adding to an existing product](references/existing-product.md): read its design record and code, see it running (ask where it is deployed, or for permission to start it), and write down what is fixed. The product decides the look; outside references only fill what it hasn't solved. If it has no DESIGN.md, propose one from what you measured. This holds when the user delegates the choice too.
 
 One approval per job. If `design-atlas-research` already led to a choice, or the user picked an option earlier, that was it: don't ask again. When a task was delegated and nobody can answer (a subagent, a scheduled run, "no need to check with me"), pick the version you would recommend, build it and label the report `Direction not reviewed`.
 
@@ -35,7 +38,7 @@ When the direction is open, look at real designs before sketching: two from the 
 
 ## 2. Show versions before committing
 
-When the problem is open, ask how many versions the user wants to compare, anywhere from one to as many as they like, unless the brief already says. Put this in the same message as any other question you need to ask. If someone is there but leaves the number to you, make two, or three if there is a genuinely different idea to test. When nobody can answer, compare two plans in words and build the one you recommend. A tightly scoped brief can have one. All versions use the same realistic content and differ in structure, not just in styling. If two end up alike, say so and replace one instead of padding the count. With more than four, put them in one preview the user can switch through, then shortlist up to three with reasons.
+When the problem is open, ask how many versions the user wants to compare, anywhere from one to as many as they like, unless the brief already says. Put this in the same message as any other question you need to ask. If someone is there but leaves the number to you, make two, or three if there is a genuinely different idea to test. When nobody can answer, compare two plans in words and build the one you recommend. A tightly scoped brief can have one. All versions use the same realistic content and differ in structure, not just in styling; in an existing product they share its styling. If two end up alike, say so and replace one instead of padding the count. With more than four, put them in one preview the user can switch through, then shortlist up to three with reasons.
 
 Build mockups as temporary preview files, inline wireframes or rendered pages. Don't touch production files, tokens or DESIGN.md while exploring. When the question is how something feels, build [interactive variants](references/exploration.md#interactive-variants) in one switchable preview. Capture each mockup with `node scripts/shot.mjs <file-or-localhost-url> --local --widths 390,1280` and show the images, so the user compares rendered options and you don't need to drive a visible browser.
 
@@ -47,7 +50,7 @@ Each mockup shows the first screen people see, the main action and the phone lay
 node scripts/deal.mjs --seed "<project or sector> <date>"
 ```
 
-It returns one option each for ground, type, opening, composition and treatment. At least one version follows the whole hand; the subject and the references decide how. Redeal an axis (two at most) only when the brief, the brand, accessibility or the content you really have rules it out, and write the reason in one line. "It feels odd for this sector" isn't a reason. Skip the deal when the user or the project already fixed the direction. [How to use a hand](references/direction.md#working-from-a-dealt-hand).
+It returns one option each for ground, type, opening, composition and treatment. At least one version follows the whole hand; the subject and the references decide how. Redeal an axis (two at most) only when the brief, the brand, accessibility or the content you really have rules it out, and write the reason in one line. "It feels odd for this sector" isn't a reason. Skip the deal when the user or the project already fixed the direction; a product with a consistent look has fixed it, even without a DESIGN.md. [How to use a hand](references/direction.md#working-from-a-dealt-hand).
 
 Before you show them, write down the plan a generic prompt would produce, and make sure none of your versions is that plan. Score each version from 1 to 5 on [argument, hierarchy, specificity, restraint, execution risk and variety](references/review.md#score-the-plan-before-building) and rework anything under 3. For each one, say what it makes easier and what it costs. Recommend one, based on the task. Then ask the user to choose or adjust, and stop until they answer. "Build me a design" with nothing more specific still leaves the choice to them. When someone is there to answer, silence is not a yes.
 
