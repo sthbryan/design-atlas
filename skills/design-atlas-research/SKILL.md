@@ -55,6 +55,8 @@ Tell the user which location you used. A snapshot is current only up to its `abo
 
 ### 1. Classify the task
 
+When the design joins a product that already has a look, take that look as fixed. Search only for what the product hasn't solved, such as structure, flow or states, return two or three references without a wildcard or style files, and write the Direction lines from the product's own values.
+
 Map the request to one to three hubs.
 
 | The request is about | Hubs |
