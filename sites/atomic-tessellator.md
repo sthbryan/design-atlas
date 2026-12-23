@@ -9,7 +9,7 @@ verdict: useful
 agent: []
 pricing: not-stated
 licence: The site states all rights reserved and links to a Privacy page. No public product pricing or separate reuse licence was found; treat the visuals as look-only.
-licence_class: not-stated
+licence_class: proprietary-free
 reviewed: 2026-09-30
 status: active
 related: [100000-stars, compute-toys, 8bit]

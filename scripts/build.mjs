@@ -116,6 +116,40 @@ for (const [i, t] of topics.entries()) {
 }
 topics.sort((a, b) => a.order - b.order);
 
+const ISSUE_TEMPLATE = '.github/ISSUE_TEMPLATE/suggest-a-site.yml';
+const templateText = read(ISSUE_TEMPLATE);
+if (!templateText) fail(ISSUE_TEMPLATE, 'missing');
+else {
+  let template;
+  try {
+    template = parse(templateText);
+  } catch (error) {
+    fail(ISSUE_TEMPLATE, `invalid YAML: ${error.message.split('\n')[0]}`);
+  }
+  if (template) {
+    const optionsOf = (id, label) => {
+      const item = (template.body ?? []).find((entry) => entry?.id === id);
+      const options = item?.attributes?.options;
+      if (!Array.isArray(options)) {
+        fail(ISSUE_TEMPLATE, `missing ${id} options`);
+        return null;
+      }
+      return options.map((option) => (label ? option?.label : option));
+    };
+    const checkOptions = (id, expected, label) => {
+      const actual = optionsOf(id, label);
+      if (!actual) return;
+      if (new Set(actual).size !== actual.length) fail(ISSUE_TEMPLATE, `${id} has duplicate options`);
+      const missing = expected.filter((value) => !actual.includes(value));
+      const extra = actual.filter((value) => !expected.includes(value));
+      if (missing.length) fail(ISSUE_TEMPLATE, `${id} is missing: ${missing.join(', ')}`);
+      if (extra.length) fail(ISSUE_TEMPLATE, `${id} has unknown options: ${extra.join(', ')}`);
+    };
+    checkOptions('type', VOCAB.type, false);
+    checkOptions('topics', topicSlugs, true);
+  }
+}
+
 const sites = loadDir('sites');
 const siteBySlug = Object.fromEntries(sites.map((s) => [s.slug, s]));
 const siteTitles = new Map();

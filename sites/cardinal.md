@@ -9,7 +9,7 @@ verdict: useful
 agent: []
 pricing: not-stated
 licence: The site redirects from trycardinal.ai to trycardinal.com and states all rights reserved. No public price or content reuse licence was found; treat it as look-only.
-licence_class: not-stated
+licence_class: proprietary-free
 reviewed: 2026-09-30
 status: active
 related: [8bit, closeit-fast, ai-ux-playground]

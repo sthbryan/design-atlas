@@ -14,6 +14,8 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 - [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md): the pattern reference: roles, states and the keyboard table for every common widget.
 - [React Aria](../sites/react-aria.md): the build pick: unstyled components and hooks that already implement the patterns, with MCP, llms.txt and a skill.
 - [axe-core](../sites/axe-core.md): the check: the open rule engine that runs in tests and CI.
+- [Accessibility Insights](../sites/accessibility-insights.md): the manual pass for what automated rules miss: guided checks for keyboard order, labels and contrast.
+- [WebAIM](../sites/webaim.md): when you need plain-language criteria or evidence from real sites, not another scanner.
 
 ## All sources
 
