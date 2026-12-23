@@ -16,9 +16,6 @@ related: [cyberpunk-2077, huxley-saga]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)
 
-
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)
-
 # Tails Noir
 
 ## What it is

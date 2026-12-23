@@ -16,7 +16,6 @@ related: [minimal-gallery, best-website-gallery, refs-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
 # Siiimple
 
 ## What it is

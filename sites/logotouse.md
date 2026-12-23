@@ -16,7 +16,6 @@ related: [3dicons, fontinlogo, figma]
 ---
 [← Atlas](../site/home.md) · Topics: [assets](../topics/assets.md), [inspiration](../topics/inspiration.md)
 
-
 # Logo To Use
 
 ## What it is

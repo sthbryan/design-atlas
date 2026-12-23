@@ -16,7 +16,6 @@ related: [navbar-gallery, footer-design, 404s, hover-states]
 ---
 [← Atlas](../site/home.md) · Topics: [navigation](../topics/navigation.md), [galleries](../topics/galleries.md)
 
-
 # Navbar Design
 
 ## What it is

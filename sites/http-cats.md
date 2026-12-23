@@ -19,7 +19,6 @@ related: [404s, 404-gallery, empty-states]
 ---
 [← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [assets](../topics/assets.md)
 
-
 # HTTP Cats
 
 ## What it is

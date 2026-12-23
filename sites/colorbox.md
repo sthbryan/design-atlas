@@ -16,7 +16,6 @@ related: [oklch]
 ---
 [← Atlas](../site/home.md) · Topics: [color](../topics/color.md), [documentation](../topics/documentation.md)
 
-
 # ColorBox
 
 ## What it is

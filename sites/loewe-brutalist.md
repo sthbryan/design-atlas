@@ -17,9 +17,6 @@ related: [brutalist-websites, studio-brot, basement-studio]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)
-
 # Loewe Brutalist
 
 ## What it is

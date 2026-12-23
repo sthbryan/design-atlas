@@ -16,9 +16,6 @@ related: [marathonthegame, zelda-breath-of-the-wild, amanita-design]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)
-
 # Firewatch
 
 ## What it is

@@ -16,7 +16,6 @@ related: [promo-ai-videos, morphicons]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [assets](../topics/assets.md)
 
-
 # Paper Animation
 
 ## What it is

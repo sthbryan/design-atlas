@@ -16,7 +16,6 @@ related: [iconify, icons0, icon-foundry, tabler-icons]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [assets](../topics/assets.md)
 
-
 # Icônes
 
 ## What it is

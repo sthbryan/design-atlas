@@ -16,7 +16,6 @@ related: [model-viewer, threejs, spline]
 ---
 [← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [documentation](../topics/documentation.md)
 
-
 # Needle Engine
 
 ## What it is

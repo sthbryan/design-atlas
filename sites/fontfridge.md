@@ -18,7 +18,6 @@ related: [best-free-fonts, v-fonts, typeface-fyi]
 ---
 [← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [assets](../topics/assets.md)
 
-
 # FontFridge
 
 ## What it is

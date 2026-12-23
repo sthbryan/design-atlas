@@ -16,7 +16,6 @@ related: [motion-primitives, canvas-ui, shaders, aceternity-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md), [components](../topics/components.md), [inspiration](../topics/inspiration.md)
 
-
 # Subframe Motion
 
 ## What it is

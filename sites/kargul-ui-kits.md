@@ -16,7 +16,6 @@ related: [easy-ui, tailark, untitled-ui, twentyfirst-ui, shadcnblocks]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [ux-patterns](../topics/ux-patterns.md), [data-viz](../topics/data-viz.md)
 
-
 # Kargul UI Kits
 
 ## What it is

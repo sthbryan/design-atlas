@@ -16,7 +16,6 @@ related: [material-design-3, carbon-design-system, atlassian-design]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [ux-patterns](../topics/ux-patterns.md), [documentation](../topics/documentation.md)
 
-
 # Primer
 
 ## What it is

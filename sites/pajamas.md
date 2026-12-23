@@ -16,7 +16,6 @@ related: [nord-design-system, primer, carbon-design-system]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [documentation](../topics/documentation.md)
 
-
 # Pajamas Design System
 
 ## What it is

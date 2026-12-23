@@ -16,7 +16,6 @@ related: [figma]
 ---
 [← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [motion](../topics/motion.md), [ux-patterns](../topics/ux-patterns.md)
 
-
 # Interfaces
 
 ## What it is

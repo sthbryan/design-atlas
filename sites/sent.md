@@ -16,7 +16,6 @@ related: [saas-landing-page, landing-gallery, v0]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [documentation](../topics/documentation.md)
 
-
 # Sent
 
 ## What it is

@@ -225,7 +225,8 @@ for (const t of topics) {
 for (const s of sites) {
   if (!s.head || !Array.isArray(s.topics) || !Array.isArray(s.related)) continue;
   const crumb = `${CRUMB_PREFIX} · Topics: ${s.topics.map((t) => `[${t}](../topics/${t}.md)`).join(', ')}`;
-  const withoutCrumb = s.body.replace(/^(?:\[← Atlas\]\([^)]+\) · Topics: [^\n]*\n\n?)+/, '');
+  const withoutCrumb = s.body.replace(/^(?:\[← Atlas\]\([^)]+\) · Topics: [^\n]*\n(?:[ \t]*\n)*)+/, '');
+  if (/^\[← Atlas\]/m.test(withoutCrumb)) fail(s.path, 'contains an extra Atlas breadcrumb line');
   let body = `${crumb}\n\n${withoutCrumb}`;
   const related = s.related.filter((r) => siteBySlug[r]).map((r) => `[${siteBySlug[r].title}](${r}.md)`).join(', ');
   body = body.replace(/\n## Related\n[\s\S]*$/, `\n## Related\n\n${related}\n`);

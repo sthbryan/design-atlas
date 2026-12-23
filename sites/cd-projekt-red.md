@@ -16,9 +16,6 @@ related: [marathonthegame, bungie, riot-games]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
-
 # CD Projekt Red
 
 ## What it is

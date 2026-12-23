@@ -16,7 +16,6 @@ related: [shadcn-ui, hexta-ui, component-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [documentation](../topics/documentation.md), [agent-skills](../topics/agent-skills.md)
 
-
 # Skrewww
 
 ## What it is

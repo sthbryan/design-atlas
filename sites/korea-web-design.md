@@ -16,7 +16,6 @@ related: [best-website-gallery, landing-gallery, siiimple]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
-
 # Korea Web Design
 
 ## What it is

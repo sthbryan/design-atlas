@@ -16,7 +16,6 @@ related: [v0, made-in-webflow, best-website-templates, figma]
 ---
 [← Atlas](../site/home.md) · Topics: [ai-interfaces](../topics/ai-interfaces.md), [landing-pages](../topics/landing-pages.md), [components](../topics/components.md)
 
-
 # Modulify
 
 ## What it is

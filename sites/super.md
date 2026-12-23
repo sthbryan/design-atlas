@@ -16,7 +16,6 @@ related: [tilda, squarespace, figma]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [documentation](../topics/documentation.md)
 
-
 # Super
 
 ## What it is

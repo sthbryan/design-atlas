@@ -16,7 +16,6 @@ related: [shopify-docs, atlassian-design, carbon-design-system, primer]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [documentation](../topics/documentation.md)
 
-
 # Shopify Polaris
 
 ## What it is

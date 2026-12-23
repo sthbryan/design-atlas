@@ -16,7 +16,6 @@ related: [404-gallery, rebrand-gallery, best-website-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
 # Web Design Museum
 
 ## What it is

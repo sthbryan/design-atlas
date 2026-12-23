@@ -16,7 +16,6 @@ related: [boringnotch, oneswitch]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [ai-interfaces](../topics/ai-interfaces.md)
 
-
 # Handy
 
 ## What it is

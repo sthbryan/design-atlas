@@ -16,7 +16,6 @@ related: [squarespace, tilda, wedoflow]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md)
 
-
 # Showit
 
 ## What it is

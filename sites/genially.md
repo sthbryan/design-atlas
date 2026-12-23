@@ -16,7 +16,6 @@ related: [visme, prezi, slidebean]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [components](../topics/components.md)
 
-
 # Genially
 
 ## What it is

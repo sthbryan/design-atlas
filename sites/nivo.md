@@ -16,7 +16,6 @@ related: [evil-charts, tremor, d3]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [components](../topics/components.md)
 
-
 # nivo
 
 ## What it is

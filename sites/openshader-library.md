@@ -16,7 +16,6 @@ related: [shaders, paper-shaders, book-of-shaders, animated-icons]
 ---
 [← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [ai-interfaces](../topics/ai-interfaces.md), [assets](../topics/assets.md), [motion](../topics/motion.md)
 
-
 # OpenShaderLibrary
 
 ## What it is

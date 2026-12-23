@@ -16,7 +16,6 @@ related: [made-in-webflow, best-website-templates, tilda]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [landing-pages](../topics/landing-pages.md)
 
-
 # Bricks
 
 ## What it is

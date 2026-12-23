@@ -16,7 +16,6 @@ related: [figma, saas-landing-page, promo-ai-videos]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
 # Chronicle
 
 ## What it is

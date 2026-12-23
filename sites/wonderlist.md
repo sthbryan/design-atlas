@@ -16,7 +16,6 @@ related: [best-website-templates, made-in-webflow, best-website-gallery, figma]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
-
 # Wonderlist
 
 ## What it is

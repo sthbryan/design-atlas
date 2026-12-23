@@ -16,7 +16,6 @@ related: [dataviz-project, saas-landing-page, figma]
 ---
 [← Atlas](../site/home.md) · Topics: [data-viz](../topics/data-viz.md), [landing-pages](../topics/landing-pages.md)
 
-
 # Visme
 
 ## What it is

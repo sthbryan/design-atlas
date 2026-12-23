@@ -16,7 +16,6 @@ related: [iconify, lucide, icons0]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [assets](../topics/assets.md)
 
-
 # Ikonik
 
 ## What it is

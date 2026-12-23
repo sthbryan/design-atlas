@@ -16,7 +16,6 @@ related: [pajamas, primer, carbon-design-system]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [documentation](../topics/documentation.md), [agent-skills](../topics/agent-skills.md)
 
-
 # Nord Design System
 
 ## What it is

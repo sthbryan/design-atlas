@@ -16,7 +16,6 @@ related: [animate-ui, animista, number-flow]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [components](../topics/components.md)
 
-
 # Animata
 
 ## What it is

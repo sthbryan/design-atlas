@@ -16,7 +16,6 @@ related: [404-gallery, minimal-gallery, refs-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
 # Brutalist Websites
 
 ## What it is

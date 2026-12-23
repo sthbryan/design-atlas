@@ -16,7 +16,6 @@ related: [404s, checklist-design, mobbin, 404-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [ux-patterns](../topics/ux-patterns.md)
 
-
 # Empty States
 
 ## What it is
