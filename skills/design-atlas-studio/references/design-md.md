@@ -195,8 +195,9 @@ A screenshot can suggest proportions. It cannot establish the token name, exact 
 - Read it before anything else. Its values override this skill's defaults.
 - If it is incomplete, extend the missing section instead of rewriting the whole file.
 - If its format differs (for example a fifteen-section format with front matter validated by a script), follow that format and its validator. Do not introduce a second format in the same project.
+- If there is none and you are adding to a product that already has a look, propose one from what you measured ([adding to an existing product](existing-product.md)). Save it once the user agrees.
 - If it conflicts with the code, find which is current: check git history, recent components and the rendered UI. Update both to one truth and say what changed.
-- If a project has only a token file (CSS variables, Tailwind config, theme JSON), still add or update a short DESIGN.md that explains role intent, rules and rejected options; the token file lists values, DESIGN.md explains why.
+- If a project has only a token file (CSS variables, Tailwind config, theme JSON), propose a short DESIGN.md, or update the one it has, that explains role intent, rules and rejected options; the token file lists values, DESIGN.md explains why.
 
 ## Review checklist
 

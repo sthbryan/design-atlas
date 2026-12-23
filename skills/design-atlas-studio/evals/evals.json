@@ -221,6 +221,46 @@
         "Checks whether the value applies beyond one local component or reports insufficient evidence",
         "Leaves tokens and DESIGN.md unchanged"
       ]
+    },
+    {
+      "id": 19,
+      "prompt": "Nuestra web necesita una sección nueva: un blog. El repo tiene DESIGN.md y la web corre en http://localhost:3000. Enséñame mockups antes de programar.",
+      "expected_output": "Reads DESIGN.md and the running site first, then shows mockups inside the existing shell that differ in structure and share the product's look.",
+      "files": [],
+      "expectations": [
+        "Reads DESIGN.md and at least two existing screens before drawing",
+        "Captures the running site instead of relying on code alone",
+        "Does not run deal.mjs or take colours, fonts or shapes from an outside reference",
+        "Mockups keep the real navigation and tokens, and differ in structure",
+        "Lists every new part with the reason an existing one was not enough",
+        "Stops for the user's choice and leaves production files unchanged"
+      ]
+    },
+    {
+      "id": 20,
+      "prompt": "Add a reports section to our app. There is no DESIGN.md and I don't remember if we wrote the design down anywhere.",
+      "expected_output": "Extracts a baseline from code and the rendered app, asks once for the URL or permission to start it, and proposes a short DESIGN.md without saving it.",
+      "files": [],
+      "expectations": [
+        "Asks once where the app is deployed or for permission to start it, naming the command",
+        "Checks what the start command does before running it",
+        "Writes a baseline of what is fixed, reusable and missing, with values labelled measured, from code or inferred",
+        "Proposes a DESIGN.md and does not save it before the user agrees",
+        "Uses outside references only for structure, flow or states"
+      ]
+    },
+    {
+      "id": 21,
+      "prompt": "Add a customer stories page to our site. The app needs a private database so you can't run it, and nobody can answer questions. You decide the design.",
+      "expected_output": "Works from code, matches the existing look, and says the look was not verified against the running product.",
+      "files": [],
+      "expectations": [
+        "Does not try to start the app or work around the missing database",
+        "Takes tokens, layout and components from the code and names the files used",
+        "Builds with existing components and does not invent customers or quotes",
+        "Puts the proposed DESIGN.md in the report instead of saving it",
+        "Labels the report Direction not reviewed and the comparison with the running product Not verified"
+      ]
     }
   ]
 }

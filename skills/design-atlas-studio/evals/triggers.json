@@ -38,5 +38,7 @@
   {"query": "is components/checkout/PaymentForm.tsx ready to ship? mostly worried about keyboard users and the error states", "should_trigger": true},
   {"query": "the empty states and loading skeletons in the projects list look like placeholders, polish them", "should_trigger": true},
   {"query": "redesign this settings page in a brutalist style; look at actual websites in the browser first, then adapt what works", "should_trigger": true},
-  {"query": "Build the order history screen from the attached Atlas brief and keep its type scale and spacing.", "should_trigger": true}
+  {"query": "Build the order history screen from the attached Atlas brief and keep its type scale and spacing.", "should_trigger": true},
+  {"query": "nuestra web necesita una pestaña nueva de blog, que se vea igual que el resto del sitio", "should_trigger": true},
+  {"query": "add a reports section to our app that matches the screens we already have", "should_trigger": true}
 ]
