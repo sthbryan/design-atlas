@@ -13,6 +13,9 @@ Navbars, menus and wayfinding patterns — how to structure the thing every page
 
 - [Navbar Gallery](../sites/navbar-gallery.md): the current source for this topic; classifies navigation into 9 real patterns (sticky, mega menu, sidebar, full-screen, breadcrumbs, tabs, and more).
 - [Navbar Design](../sites/navbar-design.md): smaller and newer, but every entry links to the live site and comes with a one-line critique of what the bar is doing.
+- [The Component Gallery](../sites/component-gallery.md): start here before naming or structuring a navbar; it lines up how established design systems split and document the same component.
+- [Unsection](../sites/unsection.md): when you need real navbar sections filtered by style or industry; open the Navbar category and follow each card to its source.
+- [Hart Bageri](../sites/hart-bageri.md): a live multi-location business for the wayfinding side, where choosing the shop leads the hours and the order flow.
 
 ## All sources
 

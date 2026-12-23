@@ -9,7 +9,7 @@ verdict: very-useful
 agent: []
 pricing: freemium
 licence: The blog is free. An updated ebook costs €18 (ePub, PDF and Kindle) and adds a bonus chapter on modal dialogs. Smashing Magazine sells a print edition. No licence is stated for the articles, and the demo repo on GitHub (`Heydon/Inclusive-Components`) has no licence file, so treat both as all rights reserved.
-licence_class: not-stated
+licence_class: mixed
 reviewed: 2026-09-25
 status: active
 related: [ui-playbook, component-gallery, design-system-checklist, shadcn-ui]

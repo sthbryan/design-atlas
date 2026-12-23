@@ -14,6 +14,8 @@ Email is web design with a smaller feature set and worse clients. This hub cover
 - [Really Good Emails](../sites/reallygood-emails.md): the reference gallery: real campaigns browsable by the job the email does.
 - [React Email](../sites/react-email.md): the build pick for React projects: typed components, rendering to HTML and provider integrations.
 - [MJML](../sites/mjml.md): the framework-neutral pick: semantic markup compiled into client-safe HTML, from a CLI or library.
+- [Can I Email](../sites/can-i-email.md): start here before you pick a CSS or HTML feature; check per-client support and plan the fallback first.
+- [Maizzle](../sites/maizzle.md): pick it when your team already writes Vue and Tailwind; you get a dev server, dark-mode previews and plaintext from one project.
 
 ## All sources
 

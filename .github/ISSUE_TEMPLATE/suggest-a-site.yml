@@ -23,11 +23,13 @@ body:
       description: The closest match from the atlas vocabulary.
       options:
         - gallery
+        - website
         - component-library
         - component-registry
         - design-system
         - js-library
         - icon-library
+        - font-library
         - asset-library
         - sound-library
         - style-library
@@ -52,6 +54,7 @@ body:
       description: Pick up to four hubs.
       options:
         - label: inspiration
+        - label: galleries
         - label: landing-pages
         - label: navigation
         - label: page-sections
@@ -69,6 +72,10 @@ body:
         - label: sound
         - label: agents-and-prompts
         - label: agent-skills
+        - label: data-viz
+        - label: design-tokens
+        - label: email
+        - label: accessibility
   - type: textarea
     id: why
     attributes:

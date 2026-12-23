@@ -3133,7 +3133,7 @@
       "agent": [],
       "pricing": "not-stated",
       "licence": "The site states all rights reserved and links to a Privacy page. No public product pricing or separate reuse licence was found; treat the visuals as look-only.",
-      "licence_class": "not-stated",
+      "licence_class": "proprietary-free",
       "reviewed": "2026-09-30",
       "status": "active",
       "related": [
@@ -5482,7 +5482,7 @@
       "agent": [],
       "pricing": "not-stated",
       "licence": "The site redirects from trycardinal.ai to trycardinal.com and states all rights reserved. No public price or content reuse licence was found; treat it as look-only.",
-      "licence_class": "not-stated",
+      "licence_class": "proprietary-free",
       "reviewed": "2026-09-30",
       "status": "active",
       "related": [
@@ -16449,7 +16449,7 @@
       "agent": [],
       "pricing": "freemium",
       "licence": "The blog is free. An updated ebook costs €18 (ePub, PDF and Kindle) and adds a bonus chapter on modal dialogs. Smashing Magazine sells a print edition. No licence is stated for the articles, and the demo repo on GitHub (`Heydon/Inclusive-Components`) has no licence file, so treat both as all rights reserved.",
-      "licence_class": "not-stated",
+      "licence_class": "mixed",
       "reviewed": "2026-09-25",
       "status": "active",
       "related": [
@@ -32290,7 +32290,7 @@
       "agent": [],
       "pricing": "not-stated",
       "licence": "The site says all rights reserved. Its Privacy Policy and Terms of Use links pointed to the homepage at review; no separate reuse licence or public price was found. Treat it as look-only.",
-      "licence_class": "not-stated",
+      "licence_class": "proprietary-free",
       "reviewed": "2026-09-30",
       "status": "active",
       "related": [

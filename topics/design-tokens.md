@@ -14,6 +14,8 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [Tokens Studio](../sites/tokens-studio.md): the team workflow: tokens authored in Figma in DTCG or the older format, theme sets, and export for code.
 - [Design Token Kit](../sites/design-token-kit.md): the pipeline pick: validate a token file and convert it to CSS custom properties or Tailwind, from a CLI or an API.
 - [Winden Tokens](../sites/winden-tokens.md): the free, MIT option for editing Figma variables as a spreadsheet and seeing reference graphs.
+- [Google DESIGN.md](../sites/google-design-md.md): read it before defining your own token file's shape; it pairs named token groups with the written rules an agent needs.
+- [Adobe Leonardo](../sites/leonardo.md): start here when contrast is the constraint; build light and dark themes from target ratios instead of fixing colours by eye.
 
 ## All sources
 

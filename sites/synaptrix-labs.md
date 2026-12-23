@@ -9,7 +9,7 @@ verdict: useful
 agent: []
 pricing: not-stated
 licence: The site says all rights reserved. Its Privacy Policy and Terms of Use links pointed to the homepage at review; no separate reuse licence or public price was found. Treat it as look-only.
-licence_class: not-stated
+licence_class: proprietary-free
 reviewed: 2026-09-30
 status: active
 related: [100000-stars, 8bit, orbkit]

@@ -13,6 +13,9 @@ Chart components, dashboard building blocks and small data displays (spark chart
 
 - [Evil Charts](../sites/evil-charts.md): designed, animated shadcn charts with the same API on Recharts or ECharts, plus `llms.txt`, a skill and an MCP server for agents.
 - [Tremor](../sites/tremor.md): the dashboard side: KPI cards, spark charts, bar lists, trackers and filter inputs that already match, and 300+ free blocks.
+- [From Data to Viz](../sites/from-data-to-viz.md): start here before writing chart code; walk from the shape of the data to a chart shortlist and its caveats.
+- [Flourish](../sites/flourish.md): for editorial or scrollytelling work, where you can open working charts, maps and stories and study how they move.
+- [Observable Plot](../sites/observable-plot.md): when the chart is exploratory and built in code; layered marks, scales and facets keep the grammar small.
 
 ## All sources
 
