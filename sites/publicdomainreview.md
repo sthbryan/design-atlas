@@ -16,9 +16,6 @@ related: [everlatern, mucha, chrissie-abbott]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)
 
-
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md)
-
 # Public Domain Review
 
 ## What it is

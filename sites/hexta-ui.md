@@ -19,7 +19,6 @@ related: [shadcn-ui, skrewww, component-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [ai-interfaces](../topics/ai-interfaces.md), [components](../topics/components.md), [agent-skills](../topics/agent-skills.md)
 
-
 # HextaUI
 
 ## What it is

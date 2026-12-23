@@ -16,7 +16,6 @@ related: [number-flow, animate-ui, animista]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [navigation](../topics/navigation.md)
 
-
 # SSGOI
 
 ## What it is

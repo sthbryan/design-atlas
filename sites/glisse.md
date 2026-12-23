@@ -16,7 +16,6 @@ related: [liquid-glass, liquid-glass-web-react, glass-lens-react, motion-primiti
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md), [ux-patterns](../topics/ux-patterns.md)
 
-
 # Glisse
 
 ## What it is

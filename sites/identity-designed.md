@@ -16,7 +16,6 @@ related: [rebrand-gallery, fonts-in-use, lovely-package]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
 # Identity Designed
 
 ## What it is

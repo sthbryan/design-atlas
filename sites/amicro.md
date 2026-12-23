@@ -16,7 +16,6 @@ related: [transitions-dev, circle-loaders, microkit, motion-primitives, amacro]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
-
 # Amicro
 
 ## What it is

@@ -16,7 +16,6 @@ related: [icon-museum, iconography-encyclopedia, icons-download, icon-foundry]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [galleries](../topics/galleries.md)
 
-
 # Iconly
 
 ## What it is

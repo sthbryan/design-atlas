@@ -18,7 +18,6 @@ related: [good-ui, cta-gallery, footer-design, 404s]
 ---
 [← Atlas](../site/home.md) · Topics: [ux-patterns](../topics/ux-patterns.md), [page-sections](../topics/page-sections.md)
 
-
 # Checklist Design
 
 ## What it is

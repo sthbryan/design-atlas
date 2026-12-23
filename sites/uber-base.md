@@ -19,7 +19,6 @@ related: [astryx, atlassian-design, carbon-design-system]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [documentation](../topics/documentation.md)
 
-
 # Uber Base
 
 ## What it is

@@ -16,7 +16,6 @@ related: [mixkit-sound-effects, soundcn, uisfx, web-kits-audio]
 ---
 [← Atlas](../site/home.md) · Topics: [sound](../topics/sound.md), [assets](../topics/assets.md)
 
-
 # Freesound
 
 ## What it is

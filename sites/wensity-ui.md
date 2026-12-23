@@ -16,7 +16,6 @@ related: [shadcn-ui, aceternity-ui, magic-ui, 21st-dev, motion-primitives]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md), [ai-interfaces](../topics/ai-interfaces.md), [landing-pages](../topics/landing-pages.md)
 
-
 # Wensity UI
 
 ## What it is

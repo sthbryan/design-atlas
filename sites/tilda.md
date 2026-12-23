@@ -16,7 +16,6 @@ related: [squarespace, showit, bricks]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
 # Tilda
 
 ## What it is

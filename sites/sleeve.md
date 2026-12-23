@@ -16,7 +16,6 @@ related: [oneswitch, fantastical]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
 # Sleeve
 
 ## What it is

@@ -17,7 +17,6 @@ related: [atlassian-design, carbon-design-system, primer]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [design-tokens](../topics/design-tokens.md), [documentation](../topics/documentation.md)
 
-
 # Salesforce Lightning Design System
 
 ## What it is

@@ -16,7 +16,6 @@ related: [hazeover, sleeve]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [ux-patterns](../topics/ux-patterns.md)
 
-
 # One Switch
 
 ## What it is

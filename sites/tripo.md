@@ -16,7 +16,6 @@ related: [3dicons, sketchfab, spline]
 ---
 [← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [assets](../topics/assets.md)
 
-
 # Tripo
 
 ## What it is

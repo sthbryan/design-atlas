@@ -16,7 +16,6 @@ related: [paper-shaders, scrollshaders, book-of-shaders, aceternity-ui, motion-p
 ---
 [← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [components](../topics/components.md), [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
-
 # Shaders
 
 ## What it is

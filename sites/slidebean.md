@@ -16,7 +16,6 @@ related: [saas-landing-page, best-website-templates, landing-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [page-sections](../topics/page-sections.md)
 
-
 # Slidebean
 
 ## What it is

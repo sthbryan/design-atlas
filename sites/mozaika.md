@@ -16,7 +16,6 @@ related: [refero-styles, refero, designmd-supply, curated-design]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [documentation](../topics/documentation.md), [agents-and-prompts](../topics/agents-and-prompts.md), [inspiration](../topics/inspiration.md)
 
-
 # Mozaika
 
 ## What it is

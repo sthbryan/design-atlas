@@ -17,7 +17,6 @@ related: [colorbox, oklch]
 ---
 [← Atlas](../site/home.md) · Topics: [color](../topics/color.md)
 
-
 # Scale
 
 ## What it is

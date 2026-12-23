@@ -16,7 +16,6 @@ related: [60fps, motionsites, motion-primitives]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [agents-and-prompts](../topics/agents-and-prompts.md), [galleries](../topics/galleries.md)
 
-
 # MotionVideo
 
 ## What it is

@@ -16,7 +16,6 @@ related: [best-website-gallery, minimal-gallery, refs-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md)
 
-
 # Collected
 
 ## What it is

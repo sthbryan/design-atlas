@@ -16,9 +16,6 @@ related: [cyberpunk-2077, marathonthegame, lusion]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md)
 
-
-[← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [3d-and-shaders](../topics/3d-and-shaders.md)
-
 # Turion Space
 
 ## What it is

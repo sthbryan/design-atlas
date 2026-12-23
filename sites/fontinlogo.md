@@ -16,7 +16,6 @@ related: [fonts-in-use, typewolf, typeface-fyi, best-free-fonts]
 ---
 [← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [galleries](../topics/galleries.md)
 
-
 # Font In Logo
 
 ## What it is

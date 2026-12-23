@@ -16,7 +16,6 @@ related: [refero-styles, designmd-store, designmd-supply]
 ---
 [← Atlas](../site/home.md) · Topics: [design-md](../topics/design-md.md), [design-tokens](../topics/design-tokens.md), [agents-and-prompts](../topics/agents-and-prompts.md)
 
-
 # StyleMoth
 
 ## What it is

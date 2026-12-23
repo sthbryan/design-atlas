@@ -16,7 +16,6 @@ related: [promo-ai-videos, awwwards, landing-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
-
 # Launch Videos Gallery
 
 ## What it is

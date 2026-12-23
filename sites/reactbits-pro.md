@@ -16,7 +16,6 @@ related: [reactbits, magic-ui, uiverse]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [ai-interfaces](../topics/ai-interfaces.md)
 
-
 # React Bits Pro
 
 ## What it is

@@ -16,7 +16,6 @@ related: [menubarx, hiddenbar]
 ---
 [← Atlas](../site/home.md) · Topics: [navigation](../topics/navigation.md), [ux-patterns](../topics/ux-patterns.md)
 
-
 # Kando
 
 ## What it is

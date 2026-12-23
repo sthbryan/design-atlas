@@ -16,7 +16,6 @@ related: [utopia, oklch, radix]
 ---
 [← Atlas](../site/home.md) · Topics: [color](../topics/color.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-
 # Open Props
 
 ## What it is

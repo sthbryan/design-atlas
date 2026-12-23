@@ -16,7 +16,6 @@ related: [identity-designed, abstract-by-wannathis, refs-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [assets](../topics/assets.md)
 
-
 # Lovely Package
 
 ## What it is

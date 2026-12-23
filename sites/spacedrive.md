@@ -16,7 +16,6 @@ related: [warp, yaak]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [data-viz](../topics/data-viz.md)
 
-
 # Spacedrive
 
 ## What it is

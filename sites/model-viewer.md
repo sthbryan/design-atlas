@@ -16,7 +16,6 @@ related: [needle-engine, threejs]
 ---
 [← Atlas](../site/home.md) · Topics: [3d-and-shaders](../topics/3d-and-shaders.md), [documentation](../topics/documentation.md)
 
-
 # model-viewer
 
 ## What it is

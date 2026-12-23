@@ -16,7 +16,6 @@ related: [404s, checklist-design, footer-design, cta-gallery]
 ---
 [← Atlas](../site/home.md) · Topics: [page-sections](../topics/page-sections.md), [galleries](../topics/galleries.md)
 
-
 # 404 Gallery
 
 ## What it is

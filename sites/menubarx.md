@@ -16,7 +16,6 @@ related: [hiddenbar, oneswitch]
 ---
 [← Atlas](../site/home.md) · Topics: [landing-pages](../topics/landing-pages.md), [navigation](../topics/navigation.md)
 
-
 # MenubarX
 
 ## What it is

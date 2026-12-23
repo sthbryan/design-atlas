@@ -16,7 +16,6 @@ related: [ascii-studio, ditherland, halftone-maker]
 ---
 [← Atlas](../site/home.md) · Topics: [assets](../topics/assets.md), [inspiration](../topics/inspiration.md)
 
-
 # Devault ASCII
 
 ## What it is
