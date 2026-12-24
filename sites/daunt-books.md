@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: "Free to browse; books, bags and subscriptions are sold at listed prices. The footer carries an all rights reserved notice and credits the web designer; no reuse licence for the wordmark, illustrations, photography or text was stated at review."
 licence_class: proprietary-free
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [white-mausu, toteme, siteinspire]
 ---

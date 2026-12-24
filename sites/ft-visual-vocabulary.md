@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: "The repository README says the software is MIT and the content is copyright Financial Times with all rights reserved; GitHub reports no licence file. Treat the charts and text as reference to view and cite, not assets to republish, and check the README before reusing code."
 licence_class: mixed
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [from-data-to-viz, dataviz-project, datawrapper, flourish]
 ---

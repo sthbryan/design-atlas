@@ -1,7 +1,7 @@
 ---
 title: WhoCanUse
 description: "Contrast checker showing how a colour pair reads to people with different visual conditions, with WCAG grades and per-condition previews."
-url: https://whocanuse.com/
+url: https://www.whocanuse.com/
 type: tool
 formats: contrast checks · vision-condition previews · WCAG grades · FAQ
 topics: [accessibility, color, ux-patterns]
@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: "Free to use without an account. The site's source repository (CoreyGinnivan/whocanuse) is MIT at review; the site states no separate licence for its explanatory text or population figures, so treat those as look-only."
 licence_class: mixed
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [webaim-contrast-checker, color-review, leonardo, edge-color-blindness]
 ---

@@ -2255,7 +2255,7 @@
       "pricing": "free",
       "licence": "Apache-2.0. The library is free for commercial use, the npm package echarts is at 6.1.0 at review and the repository is active; keep the licence and notice files when redistributing.",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "evil-charts",
@@ -3342,7 +3342,7 @@
       "pricing": "free",
       "licence": "Free to browse and to book a free 10-minute Discovery Session. The footer carries an all rights reserved notice; no reuse licence was stated for the site text, portraits or firm marks.",
       "licence_class": "proprietary-free",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "marque-lawyers",
@@ -8127,7 +8127,7 @@
       "pricing": "free",
       "licence": "Free to browse; books, bags and subscriptions are sold at listed prices. The footer carries an all rights reserved notice and credits the web designer; no reuse licence for the wordmark, illustrations, photography or text was stated at review.",
       "licence_class": "proprietary-free",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "white-mausu",
@@ -12464,11 +12464,11 @@
       "verdict": "niche",
       "agent": [],
       "pricing": "free",
-      "licence": "MIT. The framework and Inky packages are open source at review: foundation-emails is 2.5.1 and inky is 1.5.1 on npm. The old home page still presents the wider Foundation family; check repository status before starting a new project.",
+      "licence": "MIT. foundation-emails 2.5.1 and inky 1.5.1 are MIT on npm, and the active Inky rewrite lists MIT for @foundation/inky 2.0.0-beta.11 at review, though GitHub detects no licence file in foundation/inky. The old home page still presents the wider Foundation family; check repository status before starting a new project.",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
-      "note": "The foundation/foundation-emails repository was archived on 18 December 2026; its README says work continues in Inky (foundation/inky), which was active at review.",
+      "note": "The foundation/foundation-emails repository was archived on 18 December 2026; its README says work continues in Inky (foundation/inky), now a Rust rewrite with an inky CLI and bindings.",
       "related": [
         "mjml",
         "cerberus",
@@ -12874,7 +12874,7 @@
       "pricing": "free",
       "licence": "The repository README says the software is MIT and the content is copyright Financial Times with all rights reserved; GitHub reports no licence file. Treat the charts and text as reference to view and cite, not assets to republish, and check the README before reusing code.",
       "licence_class": "mixed",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "from-data-to-viz",
@@ -16615,7 +16615,7 @@
       "pricing": "free",
       "licence": "CC BY-SA 4.0, linked in the footer at review. Credit the authors Henny Swan, Ian Pouncey, Heydon Pickering and Léonie Watson, link the licence and share adaptations under the same terms. The posters are a separate 2 MB download offered by the Barclays Access team.",
       "licence_class": "cc-attribution",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "a11y-project",
@@ -17425,9 +17425,9 @@
         "llms-txt"
       ],
       "pricing": "free",
-      "licence": "Free to browse and buy; bouquet prices and delivery fees are listed in euro. The footer carries a copyright notice and the terms page (in force from 04.09.2025) has no reuse licence, so treat photos, copy and product data as look-only.",
+      "licence": "Free to browse and buy; bouquet prices and delivery fees are listed in euro. The footer carries a copyright notice and the terms page has no reuse licence, so treat photos, copy and product data as look-only.",
       "licence_class": "not-stated",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "hart-bageri",
@@ -20867,9 +20867,9 @@
         "mcp"
       ],
       "pricing": "free",
-      "licence": "Free to read. MDN content is published under CC BY-SA 2.5 or later; code samples are CC0. The remote MCP server is free to connect to at review; check Mozilla's terms for the service itself.",
+      "licence": "Free to read. MDN content is published under CC BY-SA 2.5 or later; code samples are CC0. The remote MCP server is experimental at review and stores query data under Mozilla's privacy notice.",
       "licence_class": "cc-attribution",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "w3c-wai",
@@ -25227,7 +25227,7 @@
       "pricing": "freemium",
       "licence": "Community is free ($0) with 50 emails and 50 snippets; Pro is $29 per user a month and Business $56 per user a month at review. The service is proprietary; the site's privacy and terms links point to Customer.io's legal pages. Treat the docs and screenshots as look-only.",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "good-email-code",
@@ -25824,7 +25824,7 @@
       "pricing": "free",
       "licence": "Free to browse; hourly rates and fixed prices are published on /our-prices, excluding VAT. The footer carries an all rights reserved notice and no reuse licence for the site, photos or text was stated at review.",
       "licence_class": "proprietary-free",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "wright-books",
@@ -31897,11 +31897,11 @@
       "slug": "stripo",
       "path": "sites/stripo.md",
       "title": "Stripo",
-      "description": "Drag-and-drop email builder with an HTML and CSS editor, 300+ modules, 1,690+ templates and MCP access for coding agents.",
+      "description": "Drag-and-drop email builder with an HTML and CSS editor, 300+ modules, 1,690+ templates, MCP access and an llms.txt guide for coding agents.",
       "url": "https://stripo.email/",
       "type": "tool",
       "role": "reference",
-      "formats": "drag-and-drop email editor · HTML and CSS editor · template library · ESP integrations · MCP",
+      "formats": "drag-and-drop email editor · HTML and CSS editor · template library · ESP integrations · MCP · llms.txt",
       "topics": [
         "email",
         "components",
@@ -31909,12 +31909,13 @@
       ],
       "verdict": "useful",
       "agent": [
-        "mcp"
+        "mcp",
+        "llms-txt"
       ],
       "pricing": "freemium",
       "licence": "Free plan at $0 with 2 members, 4 exports a month, 5 test emails a day and 10 stored emails; paid plans are Basic at $20 a month, Medium at $45 and Pro at $125, or $200, $450 and $1,250 a year. The terms say Stripo owns the Stripo Templates and users may modify and use them to create their own emails; the editor and service are proprietary.",
       "licence_class": "proprietary-paid",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "reallygood-emails",
@@ -32075,7 +32076,7 @@
       "pricing": "free",
       "licence": "Apache-2.0. The source repository (style-dictionary/style-dictionary) is active and the npm package style-dictionary is at 5.8.1 at review. Free for commercial use; keep the licence and notice files when redistributing.",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "design-token-kit",
@@ -33047,7 +33048,7 @@
       "pricing": "free",
       "licence": "MIT. The site describes a collection of MIT-licensed open-source tools, and the repository (terrazzoapp/terrazzo) is MIT at review. The npm package @terrazzo/cli is at 2.11.0; free for commercial use.",
       "licence_class": "open-source-permissive",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "style-dictionary",
@@ -37654,7 +37655,7 @@
       "path": "sites/whocan-use.md",
       "title": "WhoCanUse",
       "description": "Contrast checker showing how a colour pair reads to people with different visual conditions, with WCAG grades and per-condition previews.",
-      "url": "https://whocanuse.com/",
+      "url": "https://www.whocanuse.com/",
       "type": "tool",
       "role": "reference",
       "formats": "contrast checks · vision-condition previews · WCAG grades · FAQ",
@@ -37668,7 +37669,7 @@
       "pricing": "free",
       "licence": "Free to use without an account. The site's source repository (CoreyGinnivan/whocanuse) is MIT at review; the site states no separate licence for its explanatory text or population figures, so treat those as look-only.",
       "licence_class": "mixed",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "webaim-contrast-checker",
@@ -37778,9 +37779,9 @@
         "llms-txt"
       ],
       "pricing": "free",
-      "licence": "Free to browse; prices start from £10 a month and the first 30-minute consultation is free. The terms page says the content is owned by The Wright Books Limited, is protected by copyright and that using the site transfers no rights.",
+      "licence": "Free to browse; prices start from £10 a month and the first 30-minute consultation is free. The terms page says the content is owned by or licensed to The Wright Books Limited, is protected by copyright and that using the site transfers no rights.",
       "licence_class": "proprietary-free",
-      "reviewed": "2026-12-23",
+      "reviewed": "2026-12-24",
       "status": "active",
       "related": [
         "aw-law",

@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: "Free to browse; hourly rates and fixed prices are published on /our-prices, excluding VAT. The footer carries an all rights reserved notice and no reuse licence for the site, photos or text was stated at review."
 licence_class: proprietary-free
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [wright-books, clinica-dental-esteve, creature-comforts]
 ---

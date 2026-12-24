@@ -10,7 +10,7 @@ agent: [cli]
 pricing: free
 licence: "MIT. The site describes a collection of MIT-licensed open-source tools, and the repository (terrazzoapp/terrazzo) is MIT at review. The npm package @terrazzo/cli is at 2.11.0; free for commercial use."
 licence_class: open-source-permissive
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [style-dictionary, design-token-kit, design-tokens-community-group, winden-tokens]
 ---
@@ -41,7 +41,7 @@ The CLI is the agent path: install @terrazzo/cli (2.11.0 at review) with npm, pn
 ## Watch out for
 
 - "Design Lab" is listed as coming soon at review; do not plan around it yet.
-- Some docs pages still describe resolvers and 2025.10 DTCG features as coming in 2.0 while npm already serves 2.x; check the guide that matches your installed version.
+- The Getting Started page still says resolvers and other 2025.10 DTCG features are coming in 2.0 while npm already serves 2.11.0; check the guide that matches your installed version.
 - The integration list is specific; confirm your target platform or framework is covered before committing to the tool.
 - DTCG is evolving, so lint rules and token types can change between releases; pin the version in the lockfile.
 - No mobile app or hosted service is offered; it is a local toolkit run in your own build.

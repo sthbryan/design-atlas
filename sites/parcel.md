@@ -10,7 +10,7 @@ agent: []
 pricing: freemium
 licence: "Community is free ($0) with 50 emails and 50 snippets; Pro is $29 per user a month and Business $56 per user a month at review. The service is proprietary; the site's privacy and terms links point to Customer.io's legal pages. Treat the docs and screenshots as look-only."
 licence_class: proprietary-paid
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [good-email-code, can-i-email, cerberus, mailviews]
 ---

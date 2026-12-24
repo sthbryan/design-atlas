@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: "Apache-2.0. The library is free for commercial use, the npm package echarts is at 6.1.0 at review and the repository is active; keep the licence and notice files when redistributing."
 licence_class: open-source-permissive
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [evil-charts, tanstack-charts, observable-plot, d3]
 ---

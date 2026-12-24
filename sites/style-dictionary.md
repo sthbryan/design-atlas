@@ -10,7 +10,7 @@ agent: [cli]
 pricing: free
 licence: "Apache-2.0. The source repository (style-dictionary/style-dictionary) is active and the npm package style-dictionary is at 5.8.1 at review. Free for commercial use; keep the licence and notice files when redistributing."
 licence_class: open-source-permissive
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [design-token-kit, design-tokens-community-group, tokens-studio, style-dictionary-configurator]
 ---
