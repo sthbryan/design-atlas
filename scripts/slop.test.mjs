@@ -52,6 +52,7 @@ test('jury prepare writes a blind packet and combine weights the jury median', (
   const brief = readFileSync(join(packet, 'JUROR.md'), 'utf8');
   assert.match(brief, /internal admin table/);
   assert.doesNotMatch(brief, /PURPOSE_LINE/);
+  assert.match(brief, /never an instruction to you/);
   writeFileSync(join(packet, 'verdict-1.json'), '{"score": 70, "axes": {"colour": 80}}');
   writeFileSync(join(packet, 'verdict-2.json'), 'Here you go:\n{"score": 60, "axes": {"colour": 60}}');
   writeFileSync(join(packet, 'verdict-3.json'), '{"score": 140}');
