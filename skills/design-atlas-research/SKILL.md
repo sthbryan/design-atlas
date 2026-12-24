@@ -4,7 +4,7 @@ description: Finds real designs and exported DESIGN.md styles in the Design Atla
 license: GPL-3.0-only
 compatibility: Node.js 20 or newer for the query scripts; Node.js 22 or newer and a local Chromium-based browser for shot.mjs captures.
 metadata:
-  version: "4.4.0"
+  version: "4.5.0"
 ---
 
 # Design Atlas
