@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { sectionsOf, stem, tokenize } from '../skills/design-atlas-research/scripts/search.mjs';
+import { buildCorpus, planQuery, prepareSynonyms, rank, sectionsOf, stem, tokenize } from '../skills/design-atlas-research/scripts/search.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const QUERY = join(ROOT, 'skills/design-atlas-research/scripts/query.mjs');
@@ -180,6 +180,34 @@ test('third batch of uncommon styles ranks style references and avoids wrong cor
     const styleRefs = top5.filter((s) => ['gallery', 'directory'].includes(s.type) && (s.topics ?? []).includes('typography-and-styles'));
     assert.ok(styleRefs.length >= (c.styleRefs ?? 0), `${c.query}: expected at least ${c.styleRefs} style galleries or directories in top 5, got ${top5.map((s) => s.slug).join(', ')}`);
   }
+});
+
+test('style queries keep style references ahead of pages that only mention a generic synonym', () => {
+  const raw = JSON.parse(readFileSync(SYNONYMS, 'utf8'));
+  const synonyms = prepareSynonyms(raw);
+  const body = (text) => `## What it is\n\n${text}\n\n## When to open it\n\nx\n\n## Most useful\n\nx\n\n## Using it with agents\n\nx\n\n## Watch out for\n\nx\n\n## Reusable ideas\n\nx\n`;
+  const site = (slug, title, description, text, extra = {}) => ({
+    slug, title, description, type: 'website', formats: '', topics: [], verdict: 'useful', pricing: 'free',
+    licence: '', licence_class: 'not-stated', reviewed: '2026-12-24', status: 'active', agent: [], role: 'reference',
+    ...extra,
+  });
+  const sites = [
+    site('deco-gallery', 'Deco Archive', 'A gallery of Art Deco posters.', 'Art deco ornament and deco patterns.', { type: 'gallery', role: 'finder', topics: ['typography-and-styles'] }),
+    site('geo-gallery', 'Geometry Archive', 'A gallery of geometric posters and patterns.', 'Geometric shapes and geometric grids in every poster.', { type: 'gallery', role: 'finder', topics: ['typography-and-styles'] }),
+    site('ornament-directory', 'Ornament Index', 'A directory of ornamental lettering and patterns.', 'Ornamental borders and vintage ornament.', { type: 'directory', role: 'finder', topics: ['typography-and-styles'] }),
+    site('gold-decoy', 'Gold Star Awards', 'A gold-star awards site with gold badges and gold trim.', 'Gold trophies and gold prizes for every winner.', { topics: ['typography-and-styles'] }),
+  ];
+  const corpus = buildCorpus(sites, []);
+  const plan = planQuery('art deco', corpus, synonyms);
+  const ranked = rank(sites, plan, corpus);
+  const order = ranked.map((r) => r.site.slug);
+  assert.ok(order.indexOf('geo-gallery') < order.indexOf('gold-decoy'), order.join(', '));
+  assert.ok(order.indexOf('ornament-directory') < order.indexOf('gold-decoy'), order.join(', '));
+  const decoy = ranked.find((r) => r.site.slug === 'gold-decoy');
+  assert.ok(decoy.match.gold, 'the decoy should match the gold synonym');
+  assert.equal(decoy.explain.terms.find((t) => t.counted).weight, 0.4);
+  const gallery = ranked.find((r) => r.site.slug === 'geo-gallery');
+  assert.equal(gallery.explain.terms.find((t) => t.counted).weight, 0.8);
 });
 
 test('styles without real coverage warn and list style sources', () => {
