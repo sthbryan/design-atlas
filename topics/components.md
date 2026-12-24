@@ -43,6 +43,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Annnimate](../sites/annnimate.md): 105 GSAP components in React, Vue and HTML from a studio, with an MCP for paid subscribers.
 - [Ant Design](../sites/ant-design.md): Enterprise React component library with an official MCP server, CLI and llms.txt, under MIT.
 - [Ant Design Charts](../sites/ant-design-charts.md): The AntV chart gallery: React components and examples for dashboards, free and MIT-licensed (at review).
+- [Apache ECharts](../sites/apache-echarts.md): Apache charting library for the browser with 20+ chart types, Canvas or SVG rendering, dataset transforms and automatic accessibility descriptions.
 - [Apple Human Interface Guidelines](../sites/apple-human-interface-guidelines.md): Apple platform UI reference with concrete examples for color, navigation, controls and adaptive interface states.
 - [Appllama](../sites/appllama.md): iOS app screen and flow archive with recorded walkthroughs, screen details and cross-app comparisons.
 - [Arc](../sites/arc-ui.md): React components and interactive blocks with motion and live examples.
@@ -126,6 +127,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [FlyonUI](../sites/flyonui.md): Semantic Tailwind classes plus bundled Preline JS plugins; MIT with Preline Fair Use terms inherited, paid Pro blocks and MCP builder.
 - [ForgeUI](../sites/forgeui.md): Animated SaaS components, blocks and templates via the @forgeui shadcn namespace; free code has a no-redistribution licence, Pro is $99 one-time.
 - [Formula Won Labs](../sites/formulawonlabs.md): 155 free MIT blocks shipped on real client sites: CTAs, pricing, forms, modals and nav, each with a usage note.
+- [Foundation for Emails](../sites/foundation-for-emails.md): ZURB's responsive email framework with Sass, Inky tags and templates; archived in December 2026 as work continues in Inky.
 - [Fragiola](../sites/fragiola.md): Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
 - [Frameblox](../sites/frameblox.md): Paid Framer UI kit with 1,400+ sections, 130+ pages and a Framer plugin; one-time licence, no refunds, Framer only.
 - [framecn](../sites/framecn.md): Editframe video scenes, captions, transitions and WebGL shader backdrops; Editframe itself is licensed by headcount.
@@ -231,6 +233,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Pajamas Design System](../sites/pajamas.md): GitLab's design system docs, which switch colour mode and five theme variants live, so the palette is proved rather than described.
 - [PanelUI](../sites/panelui.md): MIT React Native component library for Expo, with Tailwind styling, live examples and agent resources.
 - [Paper Shaders](../sites/paper-shaders.md): 30 zero-dependency WebGL2 canvas shaders for React or vanilla JS, Apache-2.0, with a full prop reference in llms.txt.
+- [Parcel](../sites/parcel.md): Browser email coding platform with previews for 80+ inboxes, impairment emulation, snippets and reusable custom components.
 - [Park UI](../sites/park-ui.md): Source-distributed component system on Ark UI and Panda CSS, with CLI install and docs as markdown.
 - [Particles UI](../sites/particles-ui.md): Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.
 - [PatternFly](../sites/patternfly.md): Red Hat's open-source enterprise design system with React and HTML/CSS components, patterns and guidelines.
@@ -302,6 +305,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [SRCL](../sites/srcl.md): Terminal-aesthetic React kit plus matching CLI framework, with llms.txt, AGENTS.md catalogue and porting skills.
 - [startercn](../sites/startercn.md): MIT Next.js template for publishing your own shadcn registry, with Fumadocs docs, llms.txt and skill discovery.
 - [Stick It Up](../sites/stick-it-up.md): Free UI sticker component library for React and Next.js with 65+ interactive vinyl-style stickers.
+- [Stripo](../sites/stripo.md): Drag-and-drop email builder with an HTML and CSS editor, 300+ modules, 1,690+ templates and MCP access for coding agents.
 - [StyleX](../sites/stylex.md): Meta's open-source styling compiler for JavaScript apps: typed styles in code, compiled to small atomic CSS files.
 - [Subframe Motion](../sites/subframe-motion.md): 309 MIT React and WebGL motion examples you can copy out, exposed to agents through a Motion MCP server.
 - [Swift Pieces](../sites/swift-pieces.md): Animated SwiftUI components for iOS with live interaction previews, single-file source and agent installation paths.

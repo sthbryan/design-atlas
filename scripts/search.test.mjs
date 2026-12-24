@@ -564,10 +564,12 @@ test('a sector no reviewed website is about is named, a covered one is not', () 
   assert.equal(run('--search', 'dental clinic').out.search.sector_missing, undefined);
   assert.equal(run('--search', 'dentist attorney').out.search.sector_missing, undefined);
   assert.equal(run('--search', 'law firm').out.search.sector_missing, undefined);
+  assert.equal(run('--search', 'accountant website').out.search.sector_missing, undefined);
+  assert.equal(run('--search', 'florist website').out.search.sector_missing, undefined);
 });
 
 test('sector words the atlas lacks are reported as unmatched, not corrected', () => {
-  for (const word of ['hotel', 'insurance', 'accountant', 'funeral']) {
+  for (const word of ['hotel', 'insurance', 'plumber', 'electrician']) {
     const { search } = run('--search', word).out;
     assert.deepEqual(search.corrected, [], word);
     if (word !== 'hotel') assert.deepEqual(search.unmatched, [word]);

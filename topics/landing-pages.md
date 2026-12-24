@@ -25,6 +25,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [8bit.ai](../sites/8bit.md): Enterprise AI site that turns a dark 3D logo and streaking light into a scroll-led introduction to its services.
 - [8bitcn](../sites/8bitcn.md): Retro 8-bit shadcn/ui skin: 101 components, 63 blocks, game UI pieces and themes.
 - [a-fresh](../sites/a-fresh.md): A categorized website and component archive with previews, desktop and mobile views, and filters for design traits.
+- [A.W. Law LLC](../sites/aw-law.md): Singapore law firm site with a cream and burgundy editorial hero, plain-language practice pages and a real llms.txt.
 - [Aceternity UI](../sites/aceternity-ui.md): 200+ React and Tailwind landing-page components, blocks and templates; 118+ components free, All-Access paid from $169 one-time.
 - [ACRONYM](../sites/acrnm.md): The techwear benchmark with a bare alphanumeric product-code list and spec-sheet typography.
 - [Aditya Logs](../sites/adityalogs.md): Monospace portfolio with inline emphasis, an activity sidebar and a compact, terminal-like visual language.
@@ -231,6 +232,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Pairfect](../sites/pairfect.md): Relationship activity app landing page with a two-person demo, activity previews and a free-plus-paid pricing ladder.
 - [Pentagram](../sites/pentagram.md): A design studio site with editorial restraint, a fixed white header and a work grid that alternates image sizes.
 - [Piaule Catskill](../sites/piaule-catskill.md): Landscape hotel with private cabins in Catskill, New York, whose home page is one full-screen photo and a booking form written as a sentence.
+- [Piping Hot Heating](../sites/piping-hot-heating.md): Buckinghamshire heating firm with a navy and orange service site, upfront hourly rates and review cards over van photos.
 - [Playdead](../sites/playdead.md): Game studio site with a spare dark layout, narrow uppercase typography and cinematic LIMBO and INSIDE project pages.
 - [Plnty](../sites/plnty.md): An app site that uses neo-brutalism with bold colour and chunky components for a playful feel.
 - [Poetic](../sites/poetic.md): Enterprise AI landing page with oversized type, proof metrics, a product walkthrough and a recovery example for evolving workflows.
@@ -308,6 +310,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [The Legend of Zelda: Breath of the Wild](../sites/zelda-breath-of-the-wild.md): Nintendo's adventure game site pairs illustrated landscapes with a calm, editorial layout and a clear path to the game.
 - [The Outline](../sites/the-outline.md): A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
 - [The Urban Physio](../sites/the-urban-physio.md): Auckland physiotherapy clinic with a page-wide wordmark, cool grey ground, sky-blue sport photography and fees by session length.
+- [The Wright Books](../sites/wright-books.md): Exeter accountant and bookkeeper site with a giant Manrope headline, ledger-line background, pick-and-mix prices and an llms.txt.
 - [Tiger Dingsun](../sites/tiger-dingsun.md): A brutalist portfolio with experimental layout and bold, raw typography.
 - [Tilda](../sites/tilda.md): Website builder built on a library of 550+ pre-designed blocks, with a free canvas editor and typography handled block by block.
 - [Tilebit Footer Inspiration](../sites/tilebit.md): Footer examples from named real sites, each with platform labels and a link to a Figma, Framer or Webflow wireframe.

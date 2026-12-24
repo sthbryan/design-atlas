@@ -43,9 +43,11 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [Salesforce Lightning Design System](../sites/salesforce-lightning.md): Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.
 - [shadcn Design DS Manager](../sites/shadcndesign-ds-manager.md): Visual editor for shadcn/ui design systems: tune tokens on a live component canvas and install changes by CLI or MCP.
 - [Specimen](../sites/specimen.md): Archive of 1,290 design systems measured from live product sites, with DESIGN.md, CSS variables, Tailwind themes and JSON exports.
+- [Style Dictionary](../sites/style-dictionary.md): Open-source token build system that turns DTCG JSON into CSS, JavaScript, iOS, Android and other outputs from one config.
 - [Style Dictionary Configurator](../sites/style-dictionary-configurator.md): Browser tool for trying Style Dictionary token transforms and seeing platform output without a local build.
 - [StyleKit](../sites/stylekit.md): Library of 154 visual UI styles with tokens, component recipes, Tailwind constraints, prompts, MCP server, skill and CLI.
 - [StyleMoth](../sites/stylemoth.md): Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.
+- [Terrazzo](../sites/terrazzo.md): Open-source DTCG token toolkit with a CLI, linting, plugins and code generation for CSS, Sass, JS/TS, Swift, Tailwind and more.
 - [Tokens Studio](../sites/tokens-studio.md): Figma plugin and token platform for authoring, theming, syncing and exporting design tokens in the W3C DTCG format.
 - [Typescale](../sites/typescale.md): Typography tool for building responsive type scales with classic ratios, live preview and CSS export.
 - [ui taste (uitaste.dev)](../sites/uitaste-dev.md): Library of 1,350 measured web pages, captured on desktop and mobile with fonts, colours, spacing and an agent skill for Claude Code.

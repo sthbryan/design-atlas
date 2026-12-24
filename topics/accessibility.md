@@ -34,7 +34,9 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 - [Fragiola](../sites/fragiola.md): Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
 - [Good Email Code](../sites/good-email-code.md): Library of email code patterns and accessibility notes by Mark Robbins, with copyable HTML and CSS.
 - [GOV.UK Design System](../sites/gov-uk-design-system.md): GOV.UK styles, components and patterns for government services, with accessibility guidance and research notes; free under OGL v3.0.
+- [Inclusive Design Principles](../sites/inclusive-design-principles.md): Seven plainly written inclusive design principles with expandable examples, seven languages and free illustrated posters.
 - [Interfaces Institute](../sites/interfaces-institute.md): Cross-referenced dictionary of 787 UI, interaction and accessibility terms tied to pattern pages, an RSS feed and CC BY 4.0 text.
+- [MDN Accessibility](../sites/mdn-accessibility.md): MDN's accessibility hub: beginner tutorials, guides on WCAG, keyboard and mobile access, references and a remote MCP server.
 - [NHS Design System](../sites/nhs-design-system.md): NHS styles, components and patterns for accessible health services, with code and research guidance under OGL v3.0.
 - [Nuxt UI](../sites/nuxt-ui.md): Free Vue UI library of 125+ accessible components on Reka UI and Tailwind CSS, with MCP, agent skill and an llms.txt family.
 - [Open UX Lab](../sites/open-ux-lab.md): Free interactive UX lessons where you pick the better interface and read why, with nine learning paths and open lesson sources.
@@ -50,6 +52,7 @@ Accessibility work splits into three jobs: get the semantics right, keep the con
 - [WAVE](../sites/wave.md): Page accessibility evaluator that overlays errors and alerts on the page, with contrast and structure panels.
 - [WebAIM](../sites/webaim.md): WebAIM accessibility resources: WCAG checklist, WAVE, contrast checker, the WebAIM Million report, screen reader survey and training.
 - [WebAIM Contrast Checker](../sites/webaim-contrast-checker.md): Free contrast calculator for a foreground and background pair, with WCAG AA and AAA results and a JSON endpoint.
+- [WhoCanUse](../sites/whocan-use.md): Contrast checker showing how a colour pair reads to people with different visual conditions, with WCAG grades and per-condition previews.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing
