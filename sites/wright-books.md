@@ -8,9 +8,9 @@ topics: [inspiration, ux-patterns, landing-pages]
 verdict: useful
 agent: [llms-txt]
 pricing: free
-licence: "Free to browse; prices start from £10 a month and the first 30-minute consultation is free. The terms page says the content is owned by The Wright Books Limited, is protected by copyright and that using the site transfers no rights."
+licence: "Free to browse; prices start from £10 a month and the first 30-minute consultation is free. The terms page says the content is owned by or licensed to The Wright Books Limited, is protected by copyright and that using the site transfers no rights."
 licence_class: proprietary-free
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [aw-law, marque-lawyers, the-urban-physio]
 ---
@@ -31,7 +31,7 @@ Open it for a small professional practice that wants to sound like one person, n
 - **The top strip**: combines the next real deadline ("Next deadline / 31 January, in 6 weeks" at review), a service cutoff date, phone, email and "Replies within 1 business day".
 - **[Pricing and Pick 'n' Mix](https://wright-books.com/pricing)**: every service carries a from-price, including sales and purchase ledger from £10/mo, payroll from £30/mo, VAT returns from £90/qtr, Self-Assessment from £200/yr and year-end accounts from £600/yr, plus a builder that adds up a chosen package and worked examples.
 - **The five steps**: book a free consultation, select Pick 'n' Mix services, get a quote, start onboarding, done.
-- **FAQs and guides**: the home FAQ answers who owns which task, who owns which software and how the process works, while the blog carries guides such as "How to find a bookkeeper in 3 easy steps".
+- **FAQs and guides**: the home FAQ answers cost, whether you must buy a package, qualifications and regulation, switching accountant, meeting in person and what happens at the free consultation, while the blog carries guides such as "How to find a bookkeeper, in three easy steps".
 - **[llms.txt](https://wright-books.com/llms.txt)**: a real file with facts, pricing, service lists, guides and notes for assistants, including the free 30-minute consultation link.
 
 ## Using it with agents

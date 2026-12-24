@@ -106,6 +106,7 @@ const K1 = 1.2;
 const B = 0.75;
 const SYNONYM_WEIGHT = 0.4;
 const SYNONYM_MAX_SHARE = 0.25;
+const STYLE_SYNONYM_DISCOUNT = 0.5;
 const FUZZY_WEIGHT = { 1: 0.7, 2: 0.5 };
 const STATUS_FACTOR = { active: 1, stale: 0.85, broken: 0.7 };
 const MIN_SHARE_OF_BEST = 0.25;
@@ -313,13 +314,19 @@ export function rank(sites, plan, corpus) {
   for (const site of sites) {
     const doc = corpus.docs.get(site.slug);
     if (!doc) continue;
+    const discountStyleSynonyms = plan.visualStyle && !plan.typeIntents?.size;
+    const isStyleReference = ['gallery', 'directory'].includes(site.type) && site.topics?.includes('typography-and-styles');
     let score = 0;
     const match = {};
     const terms = [];
     for (const group of plan.groups) {
       let best = 0;
       let winner = null;
-      for (const [term, weight] of group) {
+      for (const [term, listedWeight] of group) {
+        const via = viaOf(term);
+        const weight = discountStyleSynonyms && via === 'synonym' && !isStyleReference
+          ? listedWeight * STYLE_SYNONYM_DISCOUNT
+          : listedWeight;
         let tf = 0;
         const fields = [];
         for (const field of FIELDS) {
@@ -331,7 +338,7 @@ export function rank(sites, plan, corpus) {
         if (!tf) continue;
         const termScore = (weight * idf(term) * tf) / (K1 + tf);
         match[term] = fields;
-        terms.push({ term, via: viaOf(term), weight: round2(weight), fields, score: round2(termScore), counted: false });
+        terms.push({ term, via, weight: round2(weight), fields, score: round2(termScore), counted: false });
         if (termScore > best) {
           best = termScore;
           winner = terms.length - 1;

@@ -33,7 +33,7 @@ Email is web design with a smaller feature set and worse clients. This hub cover
 - [Parcel](../sites/parcel.md): Browser email coding platform with previews for 80+ inboxes, impairment emulation, snippets and reusable custom components.
 - [React Email](../sites/react-email.md): Open-source React components for email, with a component catalogue, rendering to HTML and provider integrations.
 - [Really Good Emails](../sites/reallygood-emails.md): Gallery of real brand email campaigns, browsable by category, with collections and an MCP server for agents.
-- [Stripo](../sites/stripo.md): Drag-and-drop email builder with an HTML and CSS editor, 300+ modules, 1,690+ templates and MCP access for coding agents.
+- [Stripo](../sites/stripo.md): Drag-and-drop email builder with an HTML and CSS editor, 300+ modules, 1,690+ templates, MCP access and an llms.txt guide for coding agents.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing

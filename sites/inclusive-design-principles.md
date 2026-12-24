@@ -10,7 +10,7 @@ agent: []
 pricing: free
 licence: "CC BY-SA 4.0, linked in the footer at review. Credit the authors Henny Swan, Ian Pouncey, Heydon Pickering and Léonie Watson, link the licence and share adaptations under the same terms. The posters are a separate 2 MB download offered by the Barclays Access team."
 licence_class: cc-attribution
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [a11y-project, w3c-wai, inclusive-components, aria-authoring-practices]
 ---

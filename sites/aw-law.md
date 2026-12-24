@@ -10,7 +10,7 @@ agent: [llms-txt]
 pricing: free
 licence: "Free to browse and to book a free 10-minute Discovery Session. The footer carries an all rights reserved notice; no reuse licence was stated for the site text, portraits or firm marks."
 licence_class: proprietary-free
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [marque-lawyers, self-space, creature-comforts]
 ---
@@ -29,7 +29,7 @@ Open it when a local professional-services firm needs to feel personal rather th
 ## Most useful
 
 - **The home hero**: portrait, review card and one clear sentence carry the first screen, with the free 10-minute session and WhatsApp side by side.
-- **[Divorce Lawyer in Singapore](https://awlaw.com.sg/legal-service/divorce/)**: the title gives a starting price (from S$1,800), the page gives timelines (4-6 months uncontested, 6-18 months contested), an "updated" date, a three-step process and a long FAQ.
+- **[Divorce Lawyer in Singapore](https://awlaw.com.sg/legal-service/divorce/)**: the title gives a starting price (from S$1,800), the page gives timelines (4-6 months uncontested, 6-18 months contested), an "updated" date (7 December 2026 at review), a four-step process and a long FAQ.
 - **Practice areas and team**: family, civil and criminal services are listed in the menu and grouped on the home page, while the team section names Wahab, Hasif and Roy Paul Mukkam with portraits and roles.
 - **[The legal blog](https://awlaw.com.sg/blog/)**: plain-English posts on statutory declarations, notary fees and notary versus Commissioner for Oaths (three posts dated 25 September 2026 at review).
 - **[llms.txt](https://awlaw.com.sg/llms.txt)**: a real file with firm identity, lawyers, services, blog, contact steps and crawler guidance.
@@ -40,7 +40,7 @@ The llms.txt is the agent route: an agent can read it to find services, hours, l
 
 ## Watch out for
 
-- Only English, Malay and Tamil are spoken by the lawyers; Mandarin and Vietnamese are handled through an interpreter, as the llms.txt states.
+- The llms.txt lists English, Malay, Tamil, Bahasa Indonesia and Malayalam as languages the lawyers speak, with Mandarin and Vietnamese handled through an interpreter; the home page also says the firm handles matters in Vietnamese, so confirm the language for a Vietnamese matter.
 - Starting prices ("from S$1,800") and timelines are general guidance for Singapore, not a quote or legal advice.
 - The copy is jurisdiction-specific; do not lift the legal wording for another market.
 - There is no reuse licence for the portraits or text, so borrow the structure rather than the assets.

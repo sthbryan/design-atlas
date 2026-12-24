@@ -8,9 +8,9 @@ topics: [inspiration, ux-patterns, color]
 verdict: useful
 agent: [llms-txt]
 pricing: free
-licence: "Free to browse and buy; bouquet prices and delivery fees are listed in euro. The footer carries a copyright notice and the terms page (in force from 04.09.2025) has no reuse licence, so treat photos, copy and product data as look-only."
+licence: "Free to browse and buy; bouquet prices and delivery fees are listed in euro. The footer carries a copyright notice and the terms page has no reuse licence, so treat photos, copy and product data as look-only."
 licence_class: not-stated
-reviewed: 2026-12-23
+reviewed: 2026-12-24
 status: active
 related: [hart-bageri, white-mausu, contramar]
 ---
@@ -28,7 +28,7 @@ Open it for a local shop that sells both products and services: the header mixes
 
 ## Most useful
 
-- **[Delivery and payment terms](https://janaziedi.lv/apmaksa-un-piegades-noteikumi/)**: delivery costs €3 in central Riga, €5 in Riga neighbourhoods and €15 in Jūrmala; free inside Riga for orders over €40, applied automatically. Riga delivery takes about 2 hours after payment, Pierīga 3-4 hours, and the buyer picks a date and time window. Payment is by card, internet bank, Revolut or wallet where available, or cash on receipt in Riga.
+- **[Delivery and payment terms](https://janaziedi.lv/apmaksa-un-piegades-noteikumi/)**: delivery costs €3 in central Riga, €5 in Riga neighbourhoods and €15 in Jūrmala; free inside Riga for orders over €40, applied automatically. Riga delivery takes about 2 hours after payment, Pierīga 3-4 hours, and the buyer picks a date and time window. Payment runs through the Walletto platform by Visa or MasterCard; the terms describe prepayment and do not list cash on delivery.
 - **The service pages**: flower subscriptions, weddings, funerals, business flowers, decoration and Christmas flowers each have an entry in the menu; a sample subscription page is at /servisu-galerija/ziedu-abonementi/.
 - **Product cards and filters**: cards show a discount badge, the old and current price, a note that the price includes 21% VAT, "Select options" and a wishlist link, with price-range filters and "Jaunumi", "Atlaides" and "Top produkti" collections.
 - **[llms.txt](https://janaziedi.lv/llms.txt)**: a real file of about 29 KB with "Pages" and "Products" sections and 123 links.
@@ -39,7 +39,7 @@ The llms.txt is the documented agent path. It lists page and product URLs (not p
 
 ## Watch out for
 
-- The free-delivery threshold is €40 in the header and terms at review, but the About page still shows €30. Confirm before ordering.
+- The free-delivery threshold conflicts on the site at review: the header and terms say free delivery in Riga over €40, while a promo strip on the home and About pages says free delivery over €30. Confirm before ordering.
 - Delivery fees and times differ between Riga and Pierīga; Pierīga orders are arranged by phone or WhatsApp.
 - The cookie-consent card appears in Latvian over the lower-left of the hero.
 - The terms page has no reuse licence for photos, copy or product data.
