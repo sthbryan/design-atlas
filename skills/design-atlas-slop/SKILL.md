@@ -4,7 +4,7 @@ description: Scores how generic, templated or AI-generated a web page looks, fro
 license: GPL-3.0-only
 compatibility: Node.js 22 or newer and a local Chromium-based browser. Jurors need a host that can start fresh-context agents or sessions.
 metadata:
-  version: "4.5.1"
+  version: "4.5.2"
 ---
 
 # Design Atlas Slop
