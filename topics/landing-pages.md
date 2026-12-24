@@ -267,7 +267,6 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [save.design](../sites/save-design.md): 218 call-to-action sections captured from live sites and credited to their source, searchable by look or purpose; the full library is paid.
 - [Scorn](../sites/scorn.md): Ebb Software's biomechanical horror site with Giger-esque organic architecture and fleshy growth imagery.
 - [Screan](../sites/screan.md): Free MIT browser studio that exports store screenshots for every size and language as one ZIP.
-- [Screen Movie](../sites/screen-movie.md): A macOS recording and motion editor whose site shows cinematic ways to frame, zoom and animate product demos.
 - [Scrolltide](../sites/scrolltide.md): Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.
 - [SEESAW](../sites/seesaw.md): About 860 hand-picked live sites, each tagged with its typefaces, plus a 630-font index.
 - [Self Space](../sites/self-space.md): London therapy practice with shopfront photography, blunt headlines, pink and yellow bands, and separate routes to match with a therapist or book.
@@ -281,7 +280,6 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Siddz](../sites/siddz.md): Minimal portfolio with a faint graph-paper grid, compact uppercase labels and paired project previews.
 - [SIGNALIS](../sites/signalis.md): Rose Engine's cassette-futurist survival horror site with austere terminal aesthetics and cold-war retro-tech.
 - [SiteThis](../sites/sitethis.md): A visual archive of websites with category and style browsing, full-page previews and palette notes.
-- [SkySend](../sites/skysend.md): Minimal encrypted file-sharing landing page that explains its security model through a centered hero, terminal install example and concise proof points.
 - [Sleeve](../sites/sleeve.md): Desktop music accessory for Mac that exposes artwork, type, layout and backdrop as separate customisable layers, with shareable themes.
 - [Slidebean](../sites/slidebean.md): Pitch-deck tool whose page splits an AI builder from a human design agency, with a checkmark proof list and a review-widget rating block.
 - [Snapzy](../sites/snapzy.md): A macOS capture app whose landing page shows annotation, background presets and recording workflows in context.

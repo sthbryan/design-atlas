@@ -14277,33 +14277,6 @@
       ]
     },
     {
-      "slug": "great-apps",
-      "path": "sites/great-apps.md",
-      "title": "Great Apps",
-      "description": "A small, opinionated gallery of about 216 well-crafted indie iOS apps, from the curator of Sections.wtf.",
-      "url": "https://greatapps.fyi",
-      "type": "gallery",
-      "role": "finder",
-      "formats": "curated app showcase",
-      "topics": [
-        "galleries",
-        "ux-patterns"
-      ],
-      "verdict": "niche",
-      "agent": [],
-      "pricing": "free",
-      "licence": "Free to browse, no account needed / Not stated. Screenshots and icons belong to the apps shown",
-      "licence_class": "not-stated",
-      "reviewed": "2026-09-25",
-      "status": "active",
-      "related": [
-        "sections-wtf",
-        "appshot-gallery",
-        "icon-museum",
-        "mobbin"
-      ]
-    },
-    {
       "slug": "great-ui",
       "path": "sites/great-ui.md",
       "title": "Great UI",
@@ -15957,8 +15930,7 @@
       "related": [
         "appshot-gallery",
         "recent-design",
-        "3dicons",
-        "great-apps"
+        "3dicons"
       ]
     },
     {
@@ -28960,34 +28932,6 @@
       ]
     },
     {
-      "slug": "screen-movie",
-      "path": "sites/screen-movie.md",
-      "title": "Screen Movie",
-      "description": "A macOS recording and motion editor whose site shows cinematic ways to frame, zoom and animate product demos.",
-      "url": "https://screen.movie",
-      "type": "tool",
-      "role": "reference",
-      "formats": "native macOS screen recorder · video editor · motion presets · 3D mockups",
-      "topics": [
-        "motion",
-        "assets",
-        "landing-pages"
-      ],
-      "verdict": "useful",
-      "agent": [],
-      "pricing": "paid",
-      "licence": "The one-time app price is $39 for one device during the early offer ($79 regular price at review); terms provide a limited personal app license. Built-in assets may be used in exported videos but cannot be extracted or redistributed.",
-      "licence_class": "proprietary-paid",
-      "reviewed": "2026-09-26",
-      "status": "active",
-      "related": [
-        "screan",
-        "ui-camera",
-        "backgrounds-supply",
-        "craftwork"
-      ]
-    },
-    {
       "slug": "screenrove",
       "path": "sites/screenrove.md",
       "title": "Screenrove",
@@ -30696,36 +30640,6 @@
         "shadcn-ui",
         "hexta-ui",
         "component-gallery"
-      ]
-    },
-    {
-      "slug": "skysend",
-      "path": "sites/skysend.md",
-      "title": "SkySend",
-      "description": "Minimal encrypted file-sharing landing page that explains its security model through a centered hero, terminal install example and concise proof points.",
-      "url": "https://skysend.app/",
-      "type": "website",
-      "role": "reference",
-      "formats": "end-to-end encrypted file sharing · CLI and TUI · REST API · self-hosted",
-      "topics": [
-        "inspiration",
-        "landing-pages",
-        "agents-and-prompts"
-      ],
-      "verdict": "niche",
-      "agent": [
-        "cli",
-        "api"
-      ],
-      "pricing": "free",
-      "licence": "Free to browse and self-host; the application is AGPL-3.0. Public instances publish their own limits, and users can also run their own server.",
-      "licence_class": "open-source-copyleft",
-      "reviewed": "2026-09-29",
-      "status": "active",
-      "related": [
-        "sevalla",
-        "railway",
-        "best-saas-web-designs"
       ]
     },
     {

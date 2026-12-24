@@ -281,7 +281,6 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Showit](../sites/showit.md): Drag-and-drop builder sold with a testimonial wall, a checklist of layout actions and a WordPress blog bolted on for designers.
 - [Siddz](../sites/siddz.md): Minimal portfolio with a faint graph-paper grid, compact uppercase labels and paired project previews.
 - [SIGNALIS](../sites/signalis.md): Rose Engine's cassette-futurist survival horror site with austere terminal aesthetics and cold-war retro-tech.
-- [SkySend](../sites/skysend.md): Minimal encrypted file-sharing landing page that explains its security model through a centered hero, terminal install example and concise proof points.
 - [Snapzy](../sites/snapzy.md): A macOS capture app whose landing page shows annotation, background presets and recording workflows in context.
 - [SNASK](../sites/snask.md): Stockholm creative agency portfolio with a dramatic video hero, oversized rounded type and a stream of image-led case pages.
 - [Sora UI](../sites/sora-ui.md): Animated React component registry with live motion demos and ready-made layout showcases.
