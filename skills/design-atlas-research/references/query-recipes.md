@@ -45,6 +45,14 @@ Print the frontmatter alone:
 sed -n '2,/^---$/p' sites/iconoir.md
 ```
 
+Add `--sections` to a query to get the six content sections in each row (What it is, When to open it, Most useful, Using it with agents, Watch out for and Reusable ideas):
+
+```sh
+node scripts/query.mjs --slug iconoir --sections
+```
+
+A local clone reads `sites/<slug>.md`; the bundled snapshot reads `references/sections.json`, so an installed skill can read page sections without a clone. Related links are not included; use `--full` for related slugs. Combine `--sections` with a small `--limit` on searches to keep the payload small.
+
 Check for limits on automated access before an agent touches the live site:
 
 ```sh
@@ -63,7 +71,7 @@ Run it from the atlas root. From this skill folder, swap the hub path for `refer
 
 ## Script flags
 
-`node scripts/query.mjs --help` prints the full list. Values inside one flag are ORed and separate flags are ANDed. `--licence` also accepts the groups `ship`, `conditional` and `look-only`. `--role` filters on `reference`, `finder` or `both`. Output is capped at 12 rows by default and 50 at most.
+`node scripts/query.mjs --help` prints the full list. Values inside one flag are ORed and separate flags are ANDed. `--licence` also accepts the groups `ship`, `conditional` and `look-only`. `--role` filters on `reference`, `finder` or `both`. Output is capped at 12 rows by default and 50 at most. `--sections` adds the six key sections of each page to every site row in a local clone or the bundled snapshot.
 
 `--freshness`, `--after-use` and `--asset` read the fields above. `--link live,moved,blocked,dead` reads `url-health.json`, which `scripts/check-urls.mjs` writes in a local clone, so it does not work from the bundled snapshot.
 

@@ -30,7 +30,7 @@ The build owns these parts; your edits there are overwritten or fail the check:
 - In each site page, the breadcrumb line directly after the frontmatter and the body of the `## Related` section.
 - `llms.txt` (a short index for agents), `llms-full.txt` (one line per site) and `sites.json`.
 - `url-health.json`, the report `scripts/check-urls.mjs` writes for `query.mjs --link`, which the weekly workflow refreshes in a pull request.
-- `skills/design-atlas-research/references/catalog.json` and `skills/design-atlas-research/references/hub-map.md`, the snapshot the `design-atlas-research` skill falls back to offline, and `skills/design-atlas-research/references/search-index.json`, the index behind `query.mjs --search`.
+- `skills/design-atlas-research/references/catalog.json` and `skills/design-atlas-research/references/hub-map.md`, the snapshot the `design-atlas-research` skill falls back to offline, `skills/design-atlas-research/references/search-index.json`, the index behind `query.mjs --search`, and `skills/design-atlas-research/references/sections.json`, the key site sections behind `query.mjs --sections`.
 - `skills/design-atlas-ui/scripts/validate-design-md.mjs`, a copy of `scripts/design-md.mjs` that ships the DESIGN.md validator with the `design-atlas-ui` skill. Edit `scripts/design-md.mjs`, then run the build.
 
 Change the frontmatter instead, then run the build. The `atlas:sources` markers are the only HTML comments allowed anywhere in the repo. The `README.md` is written by hand, so update it yourself when the repository's structure or workflow changes.

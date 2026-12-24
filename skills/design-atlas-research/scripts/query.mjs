@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildCorpus, planQuery, prepareSynonyms, rank, sectorsMissing, styleCoverage } from './search.mjs';
+import { buildCorpus, planQuery, prepareSynonyms, rank, sectorsMissing, sectionsOf, styleCoverage } from './search.mjs';
 
 const DEFAULT_LIMIT = 12;
 const MAX_LIMIT = 50;
@@ -14,6 +14,8 @@ const SKILL_DIR = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const BUNDLED_CATALOG = join(SKILL_DIR, 'references', 'catalog.json');
 const SEARCH_INDEX = join('skills', 'design-atlas-research', 'references', 'search-index.json');
 const BUNDLED_SEARCH = join(SKILL_DIR, 'references', 'search-index.json');
+const BUNDLED_SECTIONS = join(SKILL_DIR, 'references', 'sections.json');
+const SECTION_KEYS = ['What it is', 'When to open it', 'Most useful', 'Using it with agents', 'Watch out for', 'Reusable ideas'];
 const SYNONYMS = join(SKILL_DIR, 'references', 'synonyms.json');
 const VERDICT_RANK = { 'very-useful': 3, useful: 2, niche: 1 };
 const STYLE_SOURCE_LIMIT = 5;
@@ -92,6 +94,11 @@ Filters (comma-separated values):
 Options:
   --full               add url, licence text, per-asset licences, stale_after,
                        note and related slugs
+  --sections           add a sections object to each site row with the six
+                       content sections of its page: What it is, When to open
+                       it, Most useful, Using it with agents, Watch out for
+                       and Reusable ideas. A local clone reads sites/<slug>.md;
+                       the bundled snapshot reads references/sections.json.
   --no-auto-filter     with --search, do not apply the licence or pricing
                        filter implied by words such as ship or free
   --explain            needs --search; adds an explain object to each row: the
@@ -109,7 +116,8 @@ Options:
 
 Location order: --atlas, $DESIGN_ATLAS_DIR, the current directory and its
 parents, the plugin root two levels above this skill, then the bundled
-references/catalog.json.
+references/catalog.json (key site sections live in
+references/sections.json).
 
 Exit codes: 0 results found, 1 no match, 2 bad arguments, 3 no index available.`;
 
@@ -126,7 +134,7 @@ function dieJson(code, head, message) {
 
 function parseArgs(argv) {
   const opts = { filters: {}, limit: DEFAULT_LIMIT };
-  const flags = new Set(['full', 'topics', 'offline', 'help', 'no-auto-filter', 'explain']);
+  const flags = new Set(['full', 'topics', 'offline', 'help', 'no-auto-filter', 'explain', 'sections']);
   const valued = new Set([...Object.keys(LIST_FILTERS), ...EXTRA_FILTERS, 'min-verdict', 'text', 'search', 'limit', 'atlas', 'location', 'not-topic', 'sample', 'seed']);
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -210,7 +218,10 @@ async function loadIndex(opts) {
   if (!opts.location || opts.location === 'bundled') {
     const data = existsSync(BUNDLED_CATALOG) ? readJson(BUNDLED_CATALOG) : null;
     if (data) {
-      process.stderr.write(`using the bundled snapshot (latest review ${data.about?.latest_review ?? 'unknown'}); it holds no site pages, so the brief must say they were not read.\n`);
+      const hint = opts.sections
+        ? 'sections come from references/sections.json'
+        : 'pass --sections to include key sections of site pages';
+      process.stderr.write(`using the bundled snapshot (latest review ${data.about?.latest_review ?? 'unknown'}); ${hint}.\n`);
       return { location: 'bundled', root: BUNDLED_CATALOG, pages: null, snapshot: data.about, data };
     }
     tried.push('bundled references/catalog.json (missing or unreadable)');
@@ -465,6 +476,28 @@ if (opts.sample !== undefined) {
   header.sample = { seed: opts.seed, size: opts.sample };
 }
 const shown = rows(hits.slice(0, opts.sample === undefined ? opts.limit : Math.max(opts.limit, opts.sample)));
+if (opts.sections) {
+  const failHead = { ...header, total: hits.length, shown: shown.length };
+  let bundled = null;
+  if (index.location === 'bundled') {
+    if (!existsSync(BUNDLED_SECTIONS)) dieJson(3, failHead, 'the bundled snapshot has no references/sections.json; use a local clone or rebuild the atlas with bun run build.');
+    const file = readJson(BUNDLED_SECTIONS)?.sites;
+    if (!file || typeof file !== 'object' || Array.isArray(file)) dieJson(3, failHead, `${BUNDLED_SECTIONS} is not a valid sections snapshot; rebuild the atlas with bun run build.`);
+    bundled = file;
+  }
+  for (const row of shown) {
+    let source;
+    if (index.location === 'local') {
+      const page = join(index.root, row.path);
+      if (!existsSync(page)) dieJson(3, failHead, `could not read ${row.path} for --sections; check the local clone.`);
+      source = sectionsOf(readFileSync(page, 'utf8'));
+    } else {
+      source = bundled[row.slug];
+      if (!source || typeof source !== 'object' || Array.isArray(source)) dieJson(3, failHead, `references/sections.json has no entry for ${row.slug}; rebuild the atlas with bun run build.`);
+    }
+    row.sections = Object.fromEntries(SECTION_KEYS.map((key) => [key, typeof source[key] === 'string' ? source[key].trim() : '']));
+  }
+}
 emit({ ...header, total: hits.length, shown: shown.length }, 'sites', shown);
 if (hits.length > shown.length) process.stderr.write(`matches not shown: ${hits.length - shown.length}; narrow the filters or raise --limit.\n`);
 process.exit(hits.length ? 0 : 1);

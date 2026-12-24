@@ -74,6 +74,11 @@ const FIXTURE_ASSERTIONS = {
     const bad = (data.sites ?? []).filter((s) => !/^sites\/[a-z0-9-]+\.md$/.test(s.path ?? '')).map((s) => s.slug);
     return bad.length ? `rows without a sites/<slug>.md path: ${bad.join(', ')}` : null;
   },
+  everyRowHasSections: (data, a) => {
+    const keys = a.values ?? ['What it is', 'When to open it', 'Most useful', 'Using it with agents', 'Watch out for', 'Reusable ideas'];
+    const bad = (data.sites ?? []).filter((s) => !s.sections || keys.some((k) => typeof s.sections[k] !== 'string' || !s.sections[k].trim())).map((s) => s.slug);
+    return bad.length ? `rows without all page sections [${keys.join(', ')}]: ${bad.join(', ')}` : null;
+  },
 };
 
 function runFixtureScenario(scenario) {

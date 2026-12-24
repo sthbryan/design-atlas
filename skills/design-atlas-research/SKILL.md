@@ -22,11 +22,11 @@ Defaults:
 
 ## What is in the atlas
 
-Keep the bundled data files out of context. `references/catalog.json`, `references/search-index.json` and `references/styles-index.json` are lookup tables of hundreds of kilobytes; never open them whole. Query them with `scripts/query.mjs`, so only matching rows reach the conversation.
+Keep the bundled data files out of context. `references/catalog.json`, `references/search-index.json`, `references/sections.json` and `references/styles-index.json` are lookup tables of hundreds of kilobytes or more; never open them whole. Query them with `scripts/query.mjs`, so only matching rows reach the conversation.
 
 - **Index**: `sites.json`, `llms-full.txt` or the bundled `references/catalog.json`, one record per reviewed site.
 - **Hub**: `topics/<slug>.md`, a curated entry point with "Start here", "Patterns worth reusing" and "Pitfalls".
-- **Site page**: `sites/<slug>.md`, one reviewed reference with frontmatter and seven fixed sections.
+- **Site page**: `sites/<slug>.md`, one reviewed reference with frontmatter and seven fixed sections. The bundled `references/sections.json` holds the six content sections for every listed site (all but Related); get them with `query.mjs --sections`.
 - **Style file**: an exported DESIGN.md from a real brand: mood line, colour tokens with roles, type scale with weights and a free substitute, spacing, radius, components, surfaces, elevation and a do's and don'ts list. This skill's `references/styles-index.json` indexes many more brands. A clone has a curated set in `styles/` with `styles/index.json`. Use the index to find brands, and open the files only for your shortlist.
 - **Brief**: what this skill returns.
 
@@ -37,7 +37,7 @@ Style files are reconstructions. Their measurements are normalised, their roles 
 Use the first location that answers. `scripts/query.mjs` checks them in this order and reports its choice in `location`. The script never uses the network, and there is no remote fetch step.
 
 1. **Local clone.** A directory with `sites.json` and `topics/`: the working tree or a parent, `$DESIGN_ATLAS_DIR`, or the plugin root two levels above this skill folder.
-2. **Bundled snapshot.** `references/catalog.json` and `references/hub-map.md`. It has no site pages or style files, so list what you could not read under "Not checked".
+2. **Bundled snapshot.** `references/catalog.json`, `references/sections.json` and `references/hub-map.md`. It carries key sections of every site page, but has no live hub files, style files or URL health, so list what you could not read under "Not checked".
 
 Tell the user which location you used. A snapshot is current only up to its `about.latest_review` date.
 
@@ -99,6 +99,7 @@ node "$SKILL_DIR/scripts/query.mjs" --topic components --min-verdict useful
 node "$SKILL_DIR/scripts/query.mjs" --search "brutalism"
 node "$SKILL_DIR/scripts/query.mjs" --topic icons --licence ship --asset code
 node "$SKILL_DIR/scripts/query.mjs" --slug iconoir,icons0 --full
+node "$SKILL_DIR/scripts/query.mjs" --slug iconoir --sections
 ```
 
 `--search` ranks results offline against `references/search-index.json`. It folds plurals, expands design synonyms and corrects typos. Licence and price words in the query, such as `free` or `commercial`, add their filter automatically unless you set that filter yourself; pass `--no-auto-filter` to rank every site. Add `--explain` with `--search` to see how each row scored: base score, boosts, matched terms and synonyms, and auto filters. For a whole visual direction, start with `--role reference --type website` so finders (galleries and directories), tools and component kits do not push real websites out of the results. Add `--role finder` only when you need a place to search, and widen the type only for a specific need. A named style with fewer than two reviewed sites that mention it gets a limited-coverage warning on stderr; the header's `search.coverage` and `search.style_sources` name the style sources to check instead.
@@ -145,7 +146,7 @@ In the wildcard command, `--not-topic` takes the hubs your brief belongs to, suc
 
 From each source, take a move ("long captions set under every photo, like a museum label"), never the look itself. Keep one source as the lead and let the others change details: an average of five references reads like none of them.
 
-Read "When to open it", "Using it with agents", "Watch out for" and "Reusable ideas" (`grep -n '^## ' sites/<slug>.md` lists the sections). If the user has no direction yet, prepare two or three distinct options, each with its lead reference, the reason it fits and a tradeoff, and recommend one. Who asks depends on who called: for a builder skill, put the options in the brief and don't ask, because the builder shows them as mockups and gets the one approval. For a user who only wants research, show the options and let them choose. If the user already chose a direction, use it.
+Read "When to open it", "Using it with agents", "Watch out for" and "Reusable ideas" (`grep -n '^## ' sites/<slug>.md` lists the sections). In a local clone, read them from the page; with the bundled snapshot, add `--sections` to the query (or run `query.mjs --slug ... --sections`) to get all six content sections in the rows. If the user has no direction yet, prepare two or three distinct options, each with its lead reference, the reason it fits and a tradeoff, and recommend one. Who asks depends on who called: for a builder skill, put the options in the brief and don't ask, because the builder shows them as mockups and gets the one approval. For a user who only wants research, show the options and let them choose. If the user already chose a direction, use it.
 
 #### Health gate: check the shortlist before you close it
 
