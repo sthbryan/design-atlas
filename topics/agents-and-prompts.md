@@ -225,6 +225,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [startercn](../sites/startercn.md): MIT Next.js template for publishing your own shadcn registry, with Fumadocs docs, llms.txt and skill discovery.
 - [Streamline](../sites/streamline.md): Icon, illustration and element library with coordinated styles, free tier with credit, paid plans, MCP and API access.
 - [Stripe](../sites/stripe.md): Payment platform API reference: language-switchable code samples, a clear endpoint catalog and an embedded API explorer.
+- [Stripo](../sites/stripo.md): Drag-and-drop email builder with an HTML and CSS editor, 300+ modules, 1,690+ templates and MCP access for coding agents.
 - [StyleKit](../sites/stylekit.md): Library of 154 visual UI styles with tokens, component recipes, Tailwind constraints, prompts, MCP server, skill and CLI.
 - [StyleMoth](../sites/stylemoth.md): Library of 660+ website design systems turned into DESIGN.md, tokens, CSS and Tailwind files, with an MCP server for agents.
 - [Supabase](../sites/supabase.md): Open source Postgres platform docs: guide and reference paths organized by product, client libraries in many languages, MCP and llms.txt.

@@ -24,6 +24,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [21st.dev](../sites/21st-dev.md): Community registry of 12,000+ React and Tailwind components, templates and themes, with many variants per pattern, CLI, MCP and llms.txt.
 - [8bit.ai](../sites/8bit.md): Enterprise AI site that turns a dark 3D logo and streaking light into a scroll-led introduction to its services.
 - [98.css](../sites/98-css.md): CSS library that styles semantic HTML to look like Windows 98, with no JavaScript and accessible markup as a primary goal.
+- [A.W. Law LLC](../sites/aw-law.md): Singapore law firm site with a cream and burgundy editorial hero, plain-language practice pages and a real llms.txt.
 - [Abeto](../sites/abeto.md): An interactive studio portfolio pairing a warm, illustrated botanical hero with realtime digital experiences.
 - [Aceternity UI](../sites/aceternity-ui.md): 200+ React and Tailwind landing-page components, blocks and templates; 118+ components free, All-Access paid from $169 one-time.
 - [ACRONYM](../sites/acrnm.md): The techwear benchmark with a bare alphanumeric product-code list and spec-sheet typography.
@@ -100,6 +101,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Cyberpunk 2077](../sites/cyberpunk-2077.md): The official game site pairs a dark background with animated neon glows, glitch effects and futuristic HUD elements.
 - [Cyberpunk.net](../sites/cyberpunknet.md): CD Projekt Red's dark-future site with neon-on-black modules and glitch/terminal-style labels.
 - [Daniel White](../sites/daniel-white.md): A portfolio presented as an illustrated book, with warm paper tones, editorial serif typography and chapter-like project navigation.
+- [Daunt Books](../sites/daunt-books.md): Independent London bookseller with a classic serif wordmark, a painted shopfront hero, seasonal takeovers and a travel-led catalogue.
 - [David Bagdasaryan](../sites/david-bagdasaryan.md): A minimal designer portfolio pairs a full-bleed portrait with a small pixel mark, location details and two compact links.
 - [Der Baukasten](../sites/der-baukasten.md): A concept page that commits to Bauhaus rules with primary colors, Futura type, and WebGL toy blocks.
 - [DesignMe](../sites/designme-agency.md): Startup design studio portfolio with a detailed N3XT case study and a live fintech site to inspect.
@@ -163,6 +165,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Igloo Inc](../sites/igloo.md): An Awwwards Site of the Year winner with an immersive 3D experience and scroll-driven interaction.
 - [Inkword](../sites/inkword.md): Turns one word into a small editable SVG editorial drawing in six fixed styles; private beta.
 - [iPhone](../sites/iphone.md): Apple’s current iPhone lineup page shows product storytelling through large photography, spacious type, horizontal navigation and feature cards.
+- [Jāņa Ziedi](../sites/jana-ziedi.md): Riga florist with a navy and cream storefront, greenhouse hero photo, zone delivery fees and a product-level llms.txt.
 - [Juliette](../sites/juliette.md): A designer’s portfolio pairing restrained editorial typography with a playful, layered collage of personal and project imagery.
 - [Kap](../sites/kap.md): A screen-recorder landing page with a saturated gradient hero and a floating capture control preview.
 - [Keel Workspace](../sites/keel-workspace.md): A polished CRM workspace demo with dense pipeline metrics, source-backed agent decisions and keyboard-first review controls.
@@ -234,6 +237,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Pexels](../sites/pexels.md): Free stock photos and videos under the Pexels licence, no attribution required, with a free API.
 - [Piaule Catskill](../sites/piaule-catskill.md): Landscape hotel with private cabins in Catskill, New York, whose home page is one full-screen photo and a booking form written as a sentence.
 - [Pinterest](../sites/pinterest.md): The mass-market mood-board network, with visual search and AI-image labels; API v5 needs review, official MCP not yet public.
+- [Piping Hot Heating](../sites/piping-hot-heating.md): Buckinghamshire heating firm with a navy and orange service site, upfront hourly rates and review cards over van photos.
 - [Playdead](../sites/playdead.md): Game studio site with a spare dark layout, narrow uppercase typography and cinematic LIMBO and INSIDE project pages.
 - [Plnty](../sites/plnty.md): An app site that uses neo-brutalism with bold colour and chunky components for a playful feel.
 - [Poetic](../sites/poetic.md): Enterprise AI landing page with oversized type, proof metrics, a product walkthrough and a recovery example for evolving workflows.
@@ -306,6 +310,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [The Outline](../sites/the-outline.md): A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
 - [The Shape of AI](../sites/shape-of-ai.md): Emily Campbell's 57 AI UX patterns in six groups, each with trade-offs and real product examples; CC BY-NC-SA.
 - [The Urban Physio](../sites/the-urban-physio.md): Auckland physiotherapy clinic with a page-wide wordmark, cool grey ground, sky-blue sport photography and fees by session length.
+- [The Wright Books](../sites/wright-books.md): Exeter accountant and bookkeeper site with a giant Manrope headline, ledger-line background, pick-and-mix prices and an llms.txt.
 - [Tiger Dingsun](../sites/tiger-dingsun.md): A brutalist portfolio with experimental layout and bold, raw typography.
 - [Tinloof](../sites/tinloof.md): A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.
 - [Toggl Timesheets Magazine](../sites/toggl-timesheets.md): A magazine-style site with brutalist design, mini-games and a playful, raw feel.

@@ -59,6 +59,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [IBM Design Language color](../sites/ibm-design-language-color.md): IBM's color reference shows palette families, accepted gradients, UI themes, accessibility rules and examples in use.
 - [Icon Museum](../sites/icon-museum.md): A hand-picked archive of 245 crafted iOS app icons with copyable palettes, designer credits and redesign history.
 - [Internet Aesthetics](../sites/internet-aesthetics.md): Reference for 168 named visual styles with origins, palettes, type, visual markers, real examples, DESIGN.md files and MCP access.
+- [Jāņa Ziedi](../sites/jana-ziedi.md): Riga florist with a navy and cream storefront, greenhouse hero photo, zone delivery fees and a product-level llms.txt.
 - [Kaboompics](../sites/kaboompics.md): Free stock photo library by one photographer, organised in photoshoots, with standard and editorial-only licences.
 - [Luzhniki identity — Art. Lebedev Studio](../sites/luzhniki-identity.md): A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
 - [MagicPattern](../sites/magicpattern.md): A toolbox of live pattern, mesh-gradient, shader and background editors with image and code exports.
@@ -96,6 +97,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [WebAIM Contrast Checker](../sites/webaim-contrast-checker.md): Free contrast calculator for a foreground and background pair, with WCAG AA and AAA results and a JSON endpoint.
 - [Webzooo](../sites/webzooo.md): Browse live website captures by colour, industry and palette, then inspect a site's screenshot, colours and type.
 - [White Mausu](../sites/white-mausu.md): Irish chilli oil and sauce brand with an online shop in electric blue and pale yellow, ruled like a printed label with sunburst line patterns.
+- [WhoCanUse](../sites/whocan-use.md): Contrast checker showing how a colour pair reads to people with different visual conditions, with WCAG grades and per-condition previews.
 - [Winden Tokens](../sites/winden-tokens.md): Free MIT Figma token manager with spreadsheet and graph views, plus palette and scale generation.
 <!-- atlas:sources:end -->
 

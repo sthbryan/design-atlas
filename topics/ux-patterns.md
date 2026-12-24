@@ -21,6 +21,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 
 <!-- atlas:sources:start -->
 - [18F UX Guide](../sites/18f-ux-guide.md): 18F's practical UX guide: research planning, interviews, prototypes and design systems, with templates; public domain (CC0), archived in 2025.
+- [A.W. Law LLC](../sites/aw-law.md): Singapore law firm site with a cream and burgundy editorial hero, plain-language practice pages and a real llms.txt.
 - [abtest.design](../sites/abtest-design.md): Curated index of A/B tests from real apps, each card naming the change, the company and the measured lift.
 - [Accessibility Insights](../sites/accessibility-insights.md): Microsoft's free accessibility testing tools: browser extension for web and desktop app for Windows, with FastPass, Live Inspect and contrast checks.
 - [AI UX Playground](../sites/ai-ux-playground.md): A practical AI-interface reference with named patterns, live interaction demos, product teardowns, and agent skills.
@@ -50,6 +51,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Contramar](../sites/contramar.md): Seafood restaurant in Mexico City whose home page is the priced menu itself, set in white on flat sea blue under one wide food photo.
 - [coss ui](../sites/coss-ui.md): Cal.com's Base UI design system with composed particles and agent skills; mixed MIT/AGPL repo.
 - [Creature Comforts](../sites/creature-comforts.md): London veterinary clinic group with lilac fields, light serif type, ink-wash animals, upfront prices and booking by clinic and reason.
+- [Daunt Books](../sites/daunt-books.md): Independent London bookseller with a classic serif wordmark, a painted shopfront hero, seasonal takeovers and a travel-led catalogue.
 - [Definitive UX Laws of UX](../sites/definitive-ux-laws-of-ux.md): Agent skill that turns the 30 Laws of UX into quick answers, reviews and build rules with current thresholds, loading one decision area at a time.
 - [DesEngs](../sites/desengs.md): Dated feed of about 106 design-engineering links (tools, libraries, essays, jobs) plus site, minimal-site and designer galleries; MIT source.
 - [Design Lounge](../sites/designlounge.md): Free UI design skill and MCP for agents: 600 live design references, a full direction brief and a review of the page the agent built.
@@ -90,6 +92,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [hisonrisa](../sites/hisonrisa.md): Bilingual dental clinic in Mexico City with tilted photo cards, violet accents, a treatment price calculator and WhatsApp booking.
 - [Impeccable](../sites/impeccable.md): Apache-2.0 design skill with 24 commands, a deterministic slop detector for CI, and PRODUCT.md/DESIGN.md context.
 - [Inclusive Components](../sites/inclusive-components.md): Heydon Pickering's 11 in-depth posts on making common components accessible, each ending in a checklist.
+- [Inclusive Design Principles](../sites/inclusive-design-principles.md): Seven plainly written inclusive design principles with expandable examples, seven languages and free illustrated posters.
 - [Inspicado (broken)](../sites/inspicado.md): Free library of 465K real app screens, user flows, websites and creator ads, with search, revenue estimates and an MCP server.
 - [Interface Design](../sites/interface-design.md): Craft skill for dashboards and SaaS UI that saves design decisions to system.md across sessions.
 - [Interface In Game](../sites/interface-in-game.md): Collection of video game interface screenshots and videos, filterable by genre and game, for UI and UX reference.
@@ -97,6 +100,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Interfaces](../sites/interfaces.md): Design-engineering magazine whose issues pair writing on type, motion and colour with interactive demos, source code and agent skills.
 - [Interfaces Institute](../sites/interfaces-institute.md): Cross-referenced dictionary of 787 UI, interaction and accessibility terms tied to pattern pages, an RSS feed and CC BY 4.0 text.
 - [interior.dev](../sites/interior-dev.md): 54 carefully finished React micro-interactions with headless hooks, shadcn registry and llms-full.txt.
+- [Jāņa Ziedi](../sites/jana-ziedi.md): Riga florist with a navy and cream storefront, greenhouse hero photo, zone delivery fees and a product-level llms.txt.
 - [Kando](../sites/kando.md): Cross-platform pie menu whose page argues for radial selection, gesture memory and a dedicated menu per application.
 - [Kargul UI Kits](../sites/kargul-ui-kits.md): Nine free Next.js product UI kits with live demos and Claude/Codex prompts; two are MIT and the other seven state no licence.
 - [Laws of UX](../sites/laws-of-ux.md): 30 psychology principles with takeaways and origins, served as llms.txt and markdown; CC BY-NC-ND.
@@ -135,6 +139,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [PATTTTERNS](../sites/patttterns.md): Open catalog of 356 real UX flows and UI components in 22 categories, captured from shipped products; free to browse.
 - [Piaule Catskill](../sites/piaule-catskill.md): Landscape hotel with private cabins in Catskill, New York, whose home page is one full-screen photo and a booking form written as a sentence.
 - [Pimp My Type](../sites/pimp-my-type.md): Typography advice for product and UX designers, with a free type check, font reviews, Font Friday picks and guides on pairing and design systems.
+- [Piping Hot Heating](../sites/piping-hot-heating.md): Buckinghamshire heating firm with a navy and orange service site, upfront hourly rates and review cards over van photos.
 - [Plausible Analytics](../sites/plausible.md): Privacy-first web analytics: a pageview slider for pricing, a compact one-page dashboard and an AGPL self-hosted edition.
 - [Playwright CLI](../sites/playwright-cli.md): Reproduce UI problems with keyboard input, page snapshots, screenshots and browser traces across screen sizes.
 - [PostHog](../sites/posthog.md): Product analytics suite where dashboards combine trends, funnels and retention, with a free tier generous enough to start from.
@@ -167,6 +172,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [The Shape of AI](../sites/shape-of-ai.md): Emily Campbell's 57 AI UX patterns in six groups, each with trade-offs and real product examples; CC BY-NC-SA.
 - [The Urban Physio](../sites/the-urban-physio.md): Auckland physiotherapy clinic with a page-wide wordmark, cool grey ground, sky-blue sport photography and fees by session length.
 - [The UXologist](../sites/the-uxologist.md): Behavioural psychology for product teams: 105 principles with 415 sources, 31 annotated product journeys and a Decision Lab; freemium.
+- [The Wright Books](../sites/wright-books.md): Exeter accountant and bookkeeper site with a giant Manrope headline, ledger-line background, pick-and-mix prices and an llms.txt.
 - [ThinkUI](../sites/thinkui.md): Hosted MCP server giving coding agents screens, flows, components, animated icons and typefaces from shipped products.
 - [Typeform](../sites/typeform.md): Form platform whose site leads with an MCP banner and a one-question-at-a-time form, plus AI products for research and growth.
 - [UI Discovery](../sites/ui-discovery.md): Search real website, app and section captures by product, industry, style or query, with palettes, type and an MCP/API for agents.
@@ -192,6 +198,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [vocab.design](../sites/vocab-design.md): Visual dictionary of 1,124 design and UI terms with aliases, tags and a demo on every page, plus llms.txt and JSON endpoints.
 - [WebAIM](../sites/webaim.md): WebAIM accessibility resources: WCAG checklist, WAVE, contrast checker, the WebAIM Million report, screen reader survey and training.
 - [Websitevice](../sites/websitevice.md): A website inspiration directory organized by industry and site purpose, with short notes on why each example is notable.
+- [WhoCanUse](../sites/whocan-use.md): Contrast checker showing how a colour pair reads to people with different visual conditions, with WCAG grades and per-condition previews.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing

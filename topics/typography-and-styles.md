@@ -93,6 +93,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [daisyUI](../sites/daisyui.md): MIT Tailwind plugin of semantic component classes and themes; llms.txt doubles as a skill, paid Blueprint MCP.
 - [Daniel White](../sites/daniel-white.md): A portfolio presented as an illustrated book, with warm paper tones, editorial serif typography and chapter-like project navigation.
 - [Dark Mode Design](../sites/dark-mode-design.md): About 380 dark-by-default websites, hand-picked since 2020; plain paginated grid, no filters.
+- [Daunt Books](../sites/daunt-books.md): Independent London bookseller with a classic serif wordmark, a painted shopfront hero, seasonal takeovers and a travel-led catalogue.
 - [Dead Simple Sites](../sites/dead-simple-sites.md): A screenshot-led archive of minimal websites, with creator names and direct visit links in a sparse grid.
 - [Death of Typography](../sites/death-of-typography.md): Singapore type collective whose home page is a cropped 380px marquee in its own face, plus a specimen tester with 27 sliders.
 - [Departure Mono](../sites/departure-mono.md): Free OFL pixel monospace font by Helena Zhang with box drawing, Cyrillic and Greek.

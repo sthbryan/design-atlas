@@ -27,6 +27,7 @@ How sites document components, design systems and style — for human readers an
 - [Amp](../sites/amp.md): Coding agent site with an opinionated manifesto, a chronological changelog and dark app vignettes built around cloud orbs.
 - [Angular Native](../sites/angular-native.md): Alpha MIT framework for building native iOS and Android apps with Angular, Expo and React Native's rendering layer.
 - [Anime.js](../sites/animejs.md): JavaScript animation engine (v4) with timelines, scroll, SVG, draggable, springs and WAAPI, a modular API and an easing editor.
+- [Apache ECharts](../sites/apache-echarts.md): Apache charting library for the browser with 20+ chart types, Canvas or SVG rendering, dataset transforms and automatic accessibility descriptions.
 - [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md): W3C reference for accessible widgets: the roles, states and keyboard behaviour each pattern needs, with a working example to compare against.
 - [Astryx](../sites/astryx.md): Meta's React design system with rich form controls, strong accessibility hooks and a plugin-based table.
 - [Athas](../sites/athas.md): Free open-source workspace for coding agents, with a sky-blue product-led site and a picker for agents and sandboxes.
@@ -66,6 +67,7 @@ How sites document components, design systems and style — for human readers an
 - [Frame](../sites/framegui.md): Free open-source native media workspace that converts video, audio and images with FFmpeg, processed locally.
 - [From Data to Viz](../sites/from-data-to-viz.md): Decision tree that turns the shape of your data into suitable chart types, with caveats, stories and agent skills.
 - [Frontify](../sites/frontify.md): Brand management platform for guidelines, assets and templates, with an MCP server and API for brand-aware agents.
+- [FT Visual Vocabulary](../sites/ft-visual-vocabulary.md): Financial Times chart chooser that maps nine data relationships to 72 chart and graph examples, with a one-line description for each.
 - [Fumadocs](../sites/fumadocs.md): React documentation framework with llms.txt, MCP server, WebMCP and a CLI that installs UI as owned code.
 - [Ghostty](../sites/ghostty.md): Terminal emulator homepage that puts one large ASCII ghost inside a minimal window frame on a near-black canvas.
 - [Good Email Code](../sites/good-email-code.md): Library of email code patterns and accessibility notes by Mark Robbins, with copyable HTML and CSS.
@@ -86,6 +88,7 @@ How sites document components, design systems and style — for human readers an
 - [Litmus](../sites/litmus.md): Paid email testing service that previews a message across many clients and devices and checks links, images and code before you send.
 - [MADR](../sites/madr.md): Lightweight Markdown template for architectural decision records, useful for documenting design system and token decisions in git.
 - [Maizzle](../sites/maizzle.md): Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.
+- [MDN Accessibility](../sites/mdn-accessibility.md): MDN's accessibility hub: beginner tutorials, guides on WCAG, keyboard and mobile access, references and a remote MCP server.
 - [MDN OpenType Font Features](../sites/mdn-opentype-features.md): MDN reference on using OpenType features in CSS, with live examples for kerning, ligatures, small caps, numerals and alternates.
 - [mdxcn](../sites/mdxcn.md): Callouts, steps, terminals, timelines and charts for MDX, drawn with text and installed through the shadcn CLI.
 - [Mermaid](../sites/mermaid.md): Text based diagramming with Mermaid.js and an AI editor, plus an MCP server, llms.txt, API and agent skill for diagrams in docs.
@@ -107,6 +110,7 @@ How sites document components, design systems and style — for human readers an
 - [Pa11y](../sites/pa11y.md): Open-source CLI and Node library for accessibility scans, with a CI runner and a choice of rule engines.
 - [Pacdora](../sites/pacdora.md): Packaging mockup and dieline template platform with AI packaging design, from boxes and bottles to pouches and cans.
 - [Pajamas Design System](../sites/pajamas.md): GitLab's design system docs, which switch colour mode and five theme variants live, so the palette is proved rather than described.
+- [Parcel](../sites/parcel.md): Browser email coding platform with previews for 80+ inboxes, impairment emulation, snippets and reusable custom components.
 - [Particles UI](../sites/particles-ui.md): Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.
 - [PatternFly](../sites/patternfly.md): Red Hat's open-source enterprise design system with React and HTML/CSS components, patterns and guidelines.
 - [Pele](../sites/pele.md): Renders Mermaid diagrams to SVG synchronously, themed through CSS variables, with no runtime dependencies.
@@ -129,11 +133,13 @@ How sites document components, design systems and style — for human readers an
 - [Skrewww](../sites/skrewww.md): React design system where one component set adapts through tokens across shape, surface and brand, with contracts agents can read.
 - [startercn](../sites/startercn.md): MIT Next.js template for publishing your own shadcn registry, with Fumadocs docs, llms.txt and skill discovery.
 - [Stripe](../sites/stripe.md): Payment platform API reference: language-switchable code samples, a clear endpoint catalog and an embedded API explorer.
+- [Style Dictionary](../sites/style-dictionary.md): Open-source token build system that turns DTCG JSON into CSS, JavaScript, iOS, Android and other outputs from one config.
 - [StyleX](../sites/stylex.md): Meta's open-source styling compiler for JavaScript apps: typed styles in code, compiled to small atomic CSS files.
 - [Supabase](../sites/supabase.md): Open source Postgres platform docs: guide and reference paths organized by product, client libraries in many languages, MCP and llms.txt.
 - [Super](../sites/super.md): Turns a Notion page into a website, sold on a themed layer — custom fonts, icons, illustrations and components over a plain document.
 - [T3 Code](../sites/t3-code.md): Open-source control plane for coding agents, shown on a dark grid hero with floating provider icons and agent-ready docs.
 - [TanStack Charts](../sites/tanstack-charts.md): Typed, tree-shakable chart grammar for SVG and Canvas, with 189 examples, accessible defaults and a stable 1.0 API.
+- [Terrazzo](../sites/terrazzo.md): Open-source DTCG token toolkit with a CLI, linting, plugins and code generation for CSS, Sass, JS/TS, Swift, Tailwind and more.
 - [The Book of Shaders](../sites/book-of-shaders.md): Classic step-by-step guide to fragment shaders with editable live examples; learning only, all rights reserved.
 - [The Component Gallery](../sites/component-gallery.md): Reference that compares how 95 design systems name, structure and document the same 60 components.
 - [The Iconography Encyclopedia](../sites/iconography-encyclopedia.md): An alphabetical field guide to icon design terms, from alignment and anatomy to stroke weight and wayfinding.

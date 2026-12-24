@@ -23,14 +23,17 @@ Email is web design with a smaller feature set and worse clients. This hub cover
 - [Can I Email](../sites/can-i-email.md): Support tables for HTML and CSS features across email clients, with client scores and test data on GitHub.
 - [Cerberus](../sites/cerberus.md): MIT-licensed responsive HTML email patterns with fluid, responsive and hybrid templates tested across clients.
 - [Email Love](../sites/email-love.md): Gallery of real brand emails with mobile and dark-mode views, journeys, and an MCP server and API for agents.
+- [Foundation for Emails](../sites/foundation-for-emails.md): ZURB's responsive email framework with Sass, Inky tags and templates; archived in December 2026 as work continues in Inky.
 - [Good Email Code](../sites/good-email-code.md): Library of email code patterns and accessibility notes by Mark Robbins, with copyable HTML and CSS.
 - [Litmus](../sites/litmus.md): Paid email testing service that previews a message across many clients and devices and checks links, images and code before you send.
 - [Mailviews](../sites/mailviews.md): Paid library of email components and campaign kits in HTML, Maizzle, React Email and Tailwind, with an MCP server.
 - [Maizzle](../sites/maizzle.md): Email framework that builds responsive HTML emails with Vue components, Tailwind CSS, a live dev UI and production-ready components.
 - [MJML](../sites/mjml.md): Markup language and compiler for responsive email: write sections, columns and buttons, and get the table-based HTML that clients expect.
 - [Nitrosend Onboarding Email Examples](../sites/nitrosend-onboarding-emails.md): Gallery of 205 real onboarding emails from 189 brands, with full-length views, filters, subject lines and statistics on the set.
+- [Parcel](../sites/parcel.md): Browser email coding platform with previews for 80+ inboxes, impairment emulation, snippets and reusable custom components.
 - [React Email](../sites/react-email.md): Open-source React components for email, with a component catalogue, rendering to HTML and provider integrations.
 - [Really Good Emails](../sites/reallygood-emails.md): Gallery of real brand email campaigns, browsable by category, with collections and an MCP server for agents.
+- [Stripo](../sites/stripo.md): Drag-and-drop email builder with an HTML and CSS editor, 300+ modules, 1,690+ templates and MCP access for coding agents.
 <!-- atlas:sources:end -->
 
 ## Patterns worth reusing

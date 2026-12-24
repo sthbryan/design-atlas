@@ -23,6 +23,7 @@ Chart components, dashboard building blocks and small data displays (spark chart
 - [100,000 Stars](../sites/100000-stars.md): Interactive Chrome Experiment that turns nearby stellar data into a navigable, cinematic star map.
 - [1000 Posters 1000 Trends](../sites/1000-posters-1000-trends.md): Analyses about 1,000 film posters from 100 Films 100 Posters by graphic technique, showing technique usage and logo placement by year.
 - [Ant Design Charts](../sites/ant-design-charts.md): The AntV chart gallery: React components and examples for dashboards, free and MIT-licensed (at review).
+- [Apache ECharts](../sites/apache-echarts.md): Apache charting library for the browser with 20+ chart types, Canvas or SVG rendering, dataset transforms and automatic accessibility descriptions.
 - [Arc](../sites/arc-ui.md): React components and interactive blocks with motion and live examples.
 - [Atomic Tessellator](../sites/atomic-tessellator.md): Critical-minerals landing page with a charcoal canvas, measured serif headline and a dynamic scientific point-and-line visualization.
 - [beUI](../sites/beui.md): MIT motion components, agent UI and charts with llms.txt, JSON API, agent skill and hosted MCP; paid Pro adds blocks and templates.
@@ -41,6 +42,7 @@ Chart components, dashboard building blocks and small data displays (spark chart
 - [ExpoKit](../sites/expokit.md): Copy-paste UI components, blocks, app templates and charts for Expo and React Native, added with a CLI.
 - [Flourish](../sites/flourish.md): An interactive data storytelling editor and gallery of working charts, maps and stories to study or adapt.
 - [From Data to Viz](../sites/from-data-to-viz.md): Decision tree that turns the shape of your data into suitable chart types, with caveats, stories and agent skills.
+- [FT Visual Vocabulary](../sites/ft-visual-vocabulary.md): Financial Times chart chooser that maps nine data relationships to 72 chart and graph examples, with a one-line description for each.
 - [Gauge UI](../sites/gauge-ui.md): Composable SVG gauge primitives for React, where arcs, zones, ticks and needles assemble from one shared context.
 - [Grafana](../sites/grafana.md): Observability platform reference for information-dense dashboards: metrics, logs and traces composed into flexible data visualizations.
 - [Gravity UI](../sites/gravity-ui.md): Yandex open-source design system with a UIKit, charts, graph renderer and AI chat components, plus an agent skill.
