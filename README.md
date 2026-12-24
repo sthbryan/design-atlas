@@ -37,7 +37,7 @@ Start with a topic hub, then open the site pages it lists. `agent: none` means n
 
 ## Skills
 
-Five skills (4.5.0) in the open Agent Skills format:
+Five skills (4.5.1) in the open Agent Skills format:
 
 | Skill | What it does |
 |---|---|
