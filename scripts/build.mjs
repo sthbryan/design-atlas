@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync, writeSync } from 
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
-import { searchDoc, searchIndexJson } from '../skills/design-atlas-research/scripts/search.mjs';
+import { searchDoc, searchIndexJson, sectionsOf } from '../skills/design-atlas-research/scripts/search.mjs';
 import { parseMotionTokens, validateDesignMd } from './design-md.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -41,6 +41,7 @@ const SECTIONS = [
   'What it is', 'When to open it', 'Most useful', 'Using it with agents',
   'Watch out for', 'Reusable ideas', 'Related',
 ];
+const SECTION_CONTENT = SECTIONS.filter((name) => name !== 'Related');
 const MAX_TOPICS = 4;
 const MAX_START_HERE = 5;
 const MAX_DESCRIPTION = 160;
@@ -306,6 +307,26 @@ outputs.set(`${SKILL_REFS}/search-index.json`, searchIndexJson(
   listed.map((s) => searchDoc(s, s.body)),
   { name: 'Design Atlas search index', latest_review: catalogAbout.latest_review },
 ));
+
+const contentSections = (body) => {
+  const sections = sectionsOf(body);
+  return Object.fromEntries(SECTION_CONTENT.map((name) => [name, (sections[name] ?? '').trim()]));
+};
+outputs.set(`${SKILL_REFS}/sections.json`, [
+  '{',
+  `"about":${JSON.stringify({
+    name: 'Design Atlas bundled site sections',
+    latest_review: catalogAbout.latest_review,
+    content_licence: catalogAbout.content_licence,
+    sections: SECTION_CONTENT,
+    note: 'Key sections of each listed site page, without frontmatter or Related links. Pass --sections to query.mjs to add them to rows.',
+  })},`,
+  '"sites":{',
+  listed.map((s, i) => `${JSON.stringify(s.slug)}:${JSON.stringify(contentSections(s.body))}${i < listed.length - 1 ? ',' : ''}`).join('\n'),
+  '}',
+  '}',
+  '',
+].join('\n'));
 
 const hubSection = (body, name) => (body.match(new RegExp(`^## ${name}\\n([\\s\\S]*?)(?=^## |(?![\\s\\S]))`, 'm')) ?? [])[1] ?? '';
 const slugsIn = (text, pattern) => [...text.matchAll(pattern)].map((m) => `\`${m[1]}\``).join(', ');

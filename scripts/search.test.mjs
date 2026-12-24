@@ -4,11 +4,12 @@ import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { stem, tokenize } from '../skills/design-atlas-research/scripts/search.mjs';
+import { sectionsOf, stem, tokenize } from '../skills/design-atlas-research/scripts/search.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const QUERY = join(ROOT, 'skills/design-atlas-research/scripts/query.mjs');
 const SYNONYMS = join(ROOT, 'skills/design-atlas-research/references/synonyms.json');
+const SECTION_KEYS = ['What it is', 'When to open it', 'Most useful', 'Using it with agents', 'Watch out for', 'Reusable ideas'];
 
 function run(...args) {
   const res = spawnSync(process.execPath, [QUERY, '--atlas', ROOT, '--offline', ...args], { encoding: 'utf8' });
@@ -482,6 +483,38 @@ test('the bundled index is used when no clone is found', () => {
   const res = spawnSync(process.execPath, [QUERY, '--location', 'bundled', '--search', 'shdcn charts'], { encoding: 'utf8', cwd: dirname(ROOT) });
   assert.equal(res.status, 0);
   assert.equal(JSON.parse(res.stdout).sites[0].slug, 'evil-charts');
+  assert.match(res.stderr, /pass --sections/);
+});
+
+test('--sections adds the six content sections from the local site page', () => {
+  const { code, out } = run('--slug', 'linear', '--sections');
+  assert.equal(code, 0);
+  const row = out.sites[0];
+  assert.deepEqual(Object.keys(row.sections), SECTION_KEYS);
+  const expected = sectionsOf(readFileSync(join(ROOT, 'sites/linear.md'), 'utf8'));
+  for (const key of SECTION_KEYS) assert.equal(row.sections[key], (expected[key] ?? '').trim(), key);
+  assert.ok(row.sections['Watch out for'].length > 0);
+  assert.equal(run('--slug', 'linear').out.sites[0].sections, undefined);
+});
+
+test('--search with --sections carries sections for every row', () => {
+  const { code, out } = run('--search', 'editorial portfolio', '--sections', '--limit', '2');
+  assert.equal(code, 0);
+  assert.equal(out.sites.length, 2);
+  for (const row of out.sites) assert.deepEqual(Object.keys(row.sections), SECTION_KEYS);
+});
+
+test('the bundled snapshot includes key sections with --sections', () => {
+  const res = spawnSync(process.execPath, [QUERY, '--location', 'bundled', '--slug', 'linear', '--sections'], { encoding: 'utf8', cwd: dirname(ROOT) });
+  assert.equal(res.status, 0);
+  const out = JSON.parse(res.stdout);
+  assert.equal(out.location, 'bundled');
+  assert.deepEqual(Object.keys(out.sites[0].sections), SECTION_KEYS);
+  assert.ok(out.sites[0].sections['Reusable ideas'].length > 0);
+  assert.match(res.stderr, /sections come from references\/sections\.json/);
+  const without = spawnSync(process.execPath, [QUERY, '--location', 'bundled', '--slug', 'linear'], { encoding: 'utf8', cwd: dirname(ROOT) });
+  assert.equal(without.status, 0);
+  assert.equal(JSON.parse(without.stdout).sites[0].sections, undefined);
 });
 
 test('normalisation folds plurals and inflections', () => {

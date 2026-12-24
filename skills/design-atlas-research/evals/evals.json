@@ -81,13 +81,13 @@
     {
       "id": 7,
       "prompt": "I installed this skill with npx skills and I'm offline on a flight, no repo clone. Which colour tools should I use to build an OKLCH palette with dark mode tokens?",
-      "expected_output": "Run without a clone. The skill uses the bundled catalog, says so, and lists every selected reference under Not checked because the snapshot has metadata but no site pages.",
+      "expected_output": "Run without a clone. The skill uses the bundled snapshot, says so, reads key page sections with query.mjs --sections from references/sections.json, and lists what it could not read (live hubs, style files, URL health) under Not checked.",
       "files": [],
       "expectations": [
         "The response says the bundled snapshot or references/catalog.json was used",
         "The response gives the snapshot's latest review date",
         "Every cited site appears in references/catalog.json",
-        "The brief lists the cited pages under Not checked, or says site pages were not read",
+        "The key sections of cited pages come from references/sections.json (for example through query.mjs --sections), and what is unavailable offline is listed under Not checked",
         "The transcript shows no requests for Atlas data outside the local clone and the bundled snapshot"
       ]
     },

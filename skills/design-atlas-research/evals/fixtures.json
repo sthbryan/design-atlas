@@ -1,7 +1,7 @@
 {
   "skill": "design-atlas-research",
   "mode": "bundled",
-  "note": "Each scenario runs skills/design-atlas-research/scripts/query.mjs with --offline --location bundled against the real bundled catalog (references/catalog.json). Assertions are property-based so catalog growth does not break them. The runner adds --offline --location bundled itself; args here are only the scenario filters. A scenario with expectExit non-zero asserts on the exit code and stderr instead of JSON.",
+  "note": "Each scenario runs skills/design-atlas-research/scripts/query.mjs with --offline --location bundled against the real bundled catalog (references/catalog.json) and bundled sections (references/sections.json). Assertions are property-based so catalog growth does not break them. The runner adds --offline --location bundled itself; args here are only the scenario filters. A scenario with expectExit non-zero asserts on the exit code and stderr instead of JSON.",
   "scenarios": [
     {
       "id": "pricing-hubs",
@@ -113,6 +113,20 @@
       "args": ["--slug", "font-awesome"],
       "expectExit": 2,
       "stderrIncludes": "unknown --slug value"
+    },
+    {
+      "id": "bundled-sections",
+      "eval": 7,
+      "note": "The installed skill reads key page sections from references/sections.json without a clone.",
+      "args": ["--slug", "laws-of-ux,rive", "--sections", "--limit", "5"],
+      "assertions": [
+        { "kind": "locationIs", "value": "bundled" },
+        { "kind": "countRange", "min": 2, "max": 2 },
+        { "kind": "slugPresent", "value": "laws-of-ux" },
+        { "kind": "slugPresent", "value": "rive" },
+        { "kind": "everyRowHasSections" },
+        { "kind": "everyRowHasPath" }
+      ]
     }
   ]
 }
