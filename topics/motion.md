@@ -293,7 +293,6 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Savee](../sites/savee.md): Editorial motion-template shop with After Effects, Figma and Jitter previews for studying kinetic type and product compositions.
 - [SceneAI](../sites/sceneai.md): Curated landing-page prompts, animated backgrounds and gradients for studying expressive web sections and motion.
 - [Scorn](../sites/scorn.md): Ebb Software's biomechanical horror site with Giger-esque organic architecture and fleshy growth imagery.
-- [Screen Movie](../sites/screen-movie.md): A macOS recording and motion editor whose site shows cinematic ways to frame, zoom and animate product demos.
 - [Scritto](../sites/scritto.md): MIT web component that animates only the characters that change in any string.
 - [Scroll Shaders](../sites/scrollshaders.md): Paid library of 117 looping WebGL backgrounds, shader components and 6K stills, sold as paste-in code or as MP4 for tools that take no code.
 - [Scrolltide](../sites/scrolltide.md): Paid library of 145 cinematic scroll-driven templates, each paired with a prompt for Claude, Cursor or v0, plus an MCP server.

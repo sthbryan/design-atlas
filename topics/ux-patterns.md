@@ -79,7 +79,6 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Google Arts & Culture](../sites/google-arts-and-culture.md): Museum collections and interactive exhibits for studying editorial art storytelling, high-resolution viewing and playful cultural experiences.
 - [GOV.UK Design System](../sites/gov-uk-design-system.md): GOV.UK styles, components and patterns for government services, with accessibility guidance and research notes; free under OGL v3.0.
 - [Grafana](../sites/grafana.md): Observability platform reference for information-dense dashboards: metrics, logs and traces composed into flexible data visualizations.
-- [Great Apps](../sites/great-apps.md): A small, opinionated gallery of about 216 well-crafted indie iOS apps, from the curator of Sections.wtf.
 - [Growth.Design](../sites/growth-design.md): 66 free comic-format UX case studies and a psychology principles library that explain why real products work, plus paid courses.
 - [Gummble](../sites/gummble.md): Explore app screenshots and complete mobile and web flows with filters for platform, category and interface pattern.
 - [Gumroad](../sites/gumroad.md): Creator commerce with a pricing page that turns the fee model into the whole pitch, playful coin illustrations included.

@@ -215,7 +215,6 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - [Shoogle](../sites/shoogle.md): Searches items across all shadcn registries from the web, the CLI or a remote MCP server.
 - [Site of Sites](../sites/site-of-sites.md): Wix gallery of about 600 sites with a pure-blue serif display on white, 16:9 screenshot tiles and four crossable tag axes.
 - [Siteinspire](../sites/siteinspire.md): A curated website gallery with filters for visual style, site type, subject and platform, plus screenshots and links to the live work.
-- [SkySend](../sites/skysend.md): Minimal encrypted file-sharing landing page that explains its security model through a centered hero, terminal install example and concise proof points.
 - [Slidshift](../sites/slidshift.md): Library of 1,180 designed presentation slides in 45 categories, copyable to Figma or as HTML for AI chats; 135 free.
 - [Smooth UI](../sites/smooth-ui.md): 198 MIT animated components with a large AI-interface set, llms.txt, JSON catalog and a no-auth REST API.
 - [Snapicon](../sites/snapicon.md): 1,671 animated SVG icons for React and Next.js: 250 free, one-time Pro licences, shadcn registry, Figma, MCP server and llms.txt.

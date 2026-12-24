@@ -11,7 +11,8 @@ pricing: free
 licence: Free to browse and self-host; the application is AGPL-3.0. Public instances publish their own limits, and users can also run their own server.
 licence_class: open-source-copyleft
 reviewed: 2026-09-29
-status: active
+status: removed
+note: "Removed 2026-12-24; Norton Safe Web showed a warning for this domain, so the atlas no longer sends readers or agents there. The cause was not confirmed and it may be a false positive; it can return if the warning is cleared."
 related: [sevalla, railway, best-saas-web-designs]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [landing-pages](../topics/landing-pages.md), [agents-and-prompts](../topics/agents-and-prompts.md)

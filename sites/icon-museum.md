@@ -12,7 +12,7 @@ licence: "Free to browse, no account needed / No licence for the icons: the site
 licence_class: not-stated
 reviewed: 2026-09-25
 status: active
-related: [appshot-gallery, recent-design, 3dicons, great-apps]
+related: [appshot-gallery, recent-design, 3dicons]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [galleries](../topics/galleries.md), [color](../topics/color.md)
 
@@ -53,4 +53,4 @@ There is no MCP server, API or real llms.txt (that path returns the app shell). 
 
 ## Related
 
-[AppShot Gallery](appshot-gallery.md), [Recent](recent-design.md), [3dicons](3dicons.md), [Great Apps](great-apps.md)
+[AppShot Gallery](appshot-gallery.md), [Recent](recent-design.md), [3dicons](3dicons.md)

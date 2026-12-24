@@ -201,7 +201,6 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [SceneAI](../sites/sceneai.md): Curated landing-page prompts, animated backgrounds and gradients for studying expressive web sections and motion.
 - [Sceneries](../sites/sceneries.md): Art-directed AI image library with the prompt, palette and mood behind each visual; free browsing and licensed stock via Plus.
 - [Screan](../sites/screan.md): Free MIT browser studio that exports store screenshots for every size and language as one ZIP.
-- [Screen Movie](../sites/screen-movie.md): A macOS recording and motion editor whose site shows cinematic ways to frame, zoom and animate product demos.
 - [Scroll Shaders](../sites/scrollshaders.md): Paid library of 117 looping WebGL backgrounds, shader components and 6K stills, sold as paste-in code or as MP4 for tools that take no code.
 - [Selected Screens](../sites/selected-screens.md): Curated archive of 433 credited projects and 1,529 screenshots, with editorial notes, measured colour data and JSON and CSV export.
 - [SFXMint](../sites/sfxmint.md): CC0 UI sound packs with 61 sounds in 8 groups, hotlinkable MP3s, a JSON API and an MCP server for agents.

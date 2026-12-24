@@ -139,7 +139,6 @@ Places to search for references: each entry gathers many sites so you can compar
 - [Goodest](../sites/goodest.md): Curated design inspiration gallery with 1,097 items across apps, websites, motion, 3D, logos and more.
 - [Google Arts & Culture](../sites/google-arts-and-culture.md): Museum collections and interactive exhibits for studying editorial art storytelling, high-resolution viewing and playful cultural experiences.
 - [GradientDeck UI](../sites/gradientdeck.md): Free library of 1,295 DESIGN.md files extracted from real websites, with Markdown pages, JSON index and llms.txt for agents.
-- [Great Apps](../sites/great-apps.md): A small, opinionated gallery of about 216 well-crafted indie iOS apps, from the curator of Sections.wtf.
 - [GreatStuff](../sites/greatstuff.md): Framer-built archive of about 600 links for designers (tools, assets, galleries, AI, Mac apps), filterable by type, with a shuffle button.
 - [Growth.Design](../sites/growth-design.md): 66 free comic-format UX case studies and a psychology principles library that explain why real products work, plus paid courses.
 - [Gummble](../sites/gummble.md): Explore app screenshots and complete mobile and web flows with filters for platform, category and interface pattern.

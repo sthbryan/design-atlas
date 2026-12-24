@@ -11,7 +11,8 @@ pricing: free
 licence: Free to browse, no account needed / Not stated. Screenshots and icons belong to the apps shown
 licence_class: not-stated
 reviewed: 2026-09-25
-status: active
+status: removed
+note: "Removed 2026-12-24; Norton Safe Web showed a warning for this domain, so the atlas no longer sends readers or agents there. The cause was not confirmed and it may be a false positive; it can return if the warning is cleared."
 related: [sections-wtf, appshot-gallery, icon-museum, mobbin]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [ux-patterns](../topics/ux-patterns.md)

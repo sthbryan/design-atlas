@@ -11,7 +11,8 @@ pricing: paid
 licence: The one-time app price is $39 for one device during the early offer ($79 regular price at review); terms provide a limited personal app license. Built-in assets may be used in exported videos but cannot be extracted or redistributed.
 licence_class: proprietary-paid
 reviewed: 2026-09-26
-status: active
+status: removed
+note: "Removed 2026-12-24; Norton Safe Web showed a warning for this domain, so the atlas no longer sends readers or agents there. The cause was not confirmed and it may be a false positive; it can return if the warning is cleared."
 related: [screan, ui-camera, backgrounds-supply, craftwork]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [assets](../topics/assets.md), [landing-pages](../topics/landing-pages.md)
