@@ -1668,6 +1668,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 
 /* Lists of sites */
 .gz-row {
+  position: relative;
   display: grid;
   grid-template-columns: 14px minmax(0, 4fr) minmax(0, 6fr) minmax(0, 3fr);
   gap: 0 var(--space-xl);
@@ -1695,6 +1696,22 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   font: var(--weight-heading) 1.25rem/1.25 var(--font-heading);
   text-decoration: none;
   overflow-wrap: anywhere;
+}
+
+/* A row leads to one page, so all of it is the link's target. */
+.gz-name a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.vp-doc .gz-name a:focus-visible {
+  outline: none;
+}
+
+.gz-name a:focus-visible::after {
+  outline: var(--ring-width) solid var(--color-focus);
+  outline-offset: calc(-1 * var(--ring-width));
 }
 
 /* Rows out of view skip layout and paint but stay in the page for find and screen readers. */

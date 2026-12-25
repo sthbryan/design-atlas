@@ -336,7 +336,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Skill band | `print-*` with the phrase you would say in `quote` | Prints alternate sides; stacked on phones |
 | Search field | `search-field`, `border-control` edge, visible label; on the shelves a 2px rule and `quote` type | Edge turns `focus` while typing, `paper-ochre` on the shelves; icon-only clear button with a name; query in `?q=` |
 | Result count | body-sm, `role="status"` | "1,321 sites", "2 sites found" |
-| Gazetteer row | `gazetteer-row`: a bar in the paper of the first topic, name, description, then four slots in a fixed order: verdict, licence class, agent channels and reviewed date | Name underlines on hover; stale and broken rows add a badge |
+| Gazetteer row | `gazetteer-row`: a bar in the paper of the first topic, name, description, then four slots in a fixed order: verdict, licence class, agent channels and reviewed date | The whole row opens the review; the name underlines on hover and the focus ring goes round the row; rows out of view skip layout with `content-visibility` but stay in the page; stale and broken rows add a badge |
 | Legend | Muted body-sm above each list | Explains the three licence glyphs |
 | Code | `code-block`, `code-inline` | "Copy" in `night-muted` at the top right, always visible; a light ground on hover; reads "Copied" after a click |
 | Search palette | VitePress local search with `border-control` edges, no shadow | Results are ruled rows; selection on `accent-soft`; matches underlined, whole words only |
