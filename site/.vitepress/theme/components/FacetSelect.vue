@@ -12,6 +12,7 @@ const emit = defineEmits(['update:modelValue']);
 
 const open = ref(false);
 const active = ref(0);
+const alignEnd = ref(false);
 const root = ref(null);
 const trigger = ref(null);
 const list = ref(null);
@@ -22,8 +23,10 @@ const shown = computed(() => (props.modelValue ? current.value?.name ?? props.mo
 
 function show() {
   active.value = Math.max(0, items.value.findIndex((o) => o.value === props.modelValue));
+  alignEnd.value = false;
   open.value = true;
   nextTick(() => {
+    alignEnd.value = list.value?.getBoundingClientRect().right > document.documentElement.clientWidth;
     list.value?.focus();
     list.value?.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: 'nearest' });
   });
@@ -46,13 +49,30 @@ function onTriggerKey(event) {
   }
 }
 
+let typed = '';
+let typedAt = 0;
+function typeAhead(event) {
+  typed = event.timeStamp - typedAt > 500 ? event.key : typed + event.key;
+  typedAt = event.timeStamp;
+  // The same letter again moves to the next match; more letters narrow the current one.
+  const text = [...typed].every((char) => char === typed[0]) ? typed[0] : typed;
+  const from = active.value + (text.length === 1 ? 1 : 0);
+  const order = items.value.map((_, i) => (from + i) % items.value.length);
+  const found = order.find((i) => items.value[i].name.toLowerCase().startsWith(text.toLowerCase()));
+  if (found !== undefined) moveTo(found);
+}
+
+function moveTo(index) {
+  active.value = index;
+  nextTick(() => list.value?.querySelector('.is-active')?.scrollIntoView({ block: 'nearest' }));
+}
+
 function onListKey(event) {
   const last = items.value.length - 1;
   const moves = { ArrowDown: active.value + 1, ArrowUp: active.value - 1, Home: 0, End: last, PageDown: active.value + 5, PageUp: active.value - 5 };
   if (event.key in moves) {
     event.preventDefault();
-    active.value = Math.min(last, Math.max(0, moves[event.key]));
-    nextTick(() => list.value?.querySelector('.is-active')?.scrollIntoView({ block: 'nearest' }));
+    moveTo(Math.min(last, Math.max(0, moves[event.key])));
   } else if (event.key === 'Enter' || event.key === ' ') {
     event.preventDefault();
     pick(items.value[active.value].value);
@@ -61,6 +81,9 @@ function onListKey(event) {
     hide();
   } else if (event.key === 'Tab') {
     hide(false);
+  } else if (event.key.length === 1 && !event.ctrlKey && !event.metaKey && !event.altKey) {
+    event.preventDefault();
+    typeAhead(event);
   }
 }
 
@@ -96,7 +119,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onOutside));
       v-show="open"
       :id="`${id}-list`"
       ref="list"
-      class="facet-list"
+      :class="['facet-list', { 'is-end': alignEnd }]"
       role="listbox"
       tabindex="-1"
       :aria-labelledby="`${id}-trigger`"
@@ -213,6 +236,11 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onOutside));
   border-radius: var(--radius-md);
   background-color: var(--color-surface-raised);
   list-style: none;
+}
+
+.facet-list.is-end {
+  right: calc(-1 * var(--rule-width));
+  left: auto;
 }
 
 .facet-list:focus {
