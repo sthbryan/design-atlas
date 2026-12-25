@@ -59,7 +59,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Bloc Shop](../sites/bloc-shop.md): Montreal climbing gym website with extra-wide black type, pink and violet haze, open price rows and a clear first-visit guide.
 - [BlueCanvas](../sites/bluecanvas.md): Seoul digital studio showing live motion experiments, interactive web craft and selected client projects alongside its service work.
 - [Boring Notch (broken)](../sites/boringnotch.md): Free Mac app that turns the MacBook notch into a hover panel for music, calendar, battery and a drag-and-drop file shelf.
-- [Bricks](../sites/bricks.md): WordPress visual builder whose pitch is the design system underneath the canvas — classes, variables, palettes and theme styles, with breakpoints on the canvas.
+- [Bricks](../sites/bricks.md): WordPress visual builder whose pitch is the design system underneath the canvas: classes, variables, palettes and theme styles, with breakpoints on the canvas.
 - [Bruno Tome](../sites/bruno-tome.md): A brutalist site with decorative typography, hover animation and a raw, editorial feel.
 - [Brutal Web](../sites/brutalweb.md): A curated gallery of neo-brutalist websites with raw concrete aesthetics and functional design.
 - [Brutalist Garden](../sites/brutalist-garden.md): A curated gallery of brutalist website inspiration with utilitarian simplicity and raw aesthetics.
@@ -290,7 +290,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Studio Brot](../sites/studio-brot.md): A German creative agency site that combines bare-bones construction with motion and cursor effects for a quirky, personal feel.
 - [Studio Job](../sites/studio-job.md): A studio site with unusual search and a brutalist layout that breaks conventional navigation.
 - [Supahero](../sites/supahero.md): About 570 real website hero sections on one page, searchable by name but with no filters.
-- [Super](../sites/super.md): Turns a Notion page into a website, sold on a themed layer — custom fonts, icons, illustrations and components over a plain document.
+- [Super](../sites/super.md): Turns a Notion page into a website, sold on a themed layer of custom fonts, icons, illustrations and components over a plain document.
 - [Supermassive Games](../sites/supermassive-games.md): Game studio site built around cinematic title art, with a poster catalogue and dedicated pages for its narrative games.
 - [Swipefile](../sites/swipefile.md): Marketing swipe file of real ads, landing pages and copy teardowns, with categories, saved swipes and notes on what works.
 - [Synaptrix Labs](../sites/synaptrix-labs.md): Neural-interface research site with neural signal artwork, a centered serif headline and a four-part platform carousel.
@@ -299,7 +299,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Tailark](../sites/tailark.md): shadcn registry of marketing blocks, full pages and illustrations; free MIT kits plus a paid Quartz kit, in Base UI and Radix builds.
 - [Tails Noir](../sites/tails-noir.md): A post-noir detective game site set in dystopian Vancouver with a raccoon private eye.
 - [TakayuStudio](../sites/takayu-studio.md): Game UI designer's studio site connecting a motion portfolio, game UI references, browser tools and a structured course path.
-- [Tally](../sites/tally.md): Form builder that sells restraint — plain type, a document you type into, and a free form before any signup.
+- [Tally](../sites/tally.md): Form builder that sells restraint: plain type, a document you type into, and a free form before any signup.
 - [Taste Skill](../sites/taste-skill.md): Thirteen anti-slop skills with exact bans, three design dials and a strict pre-flight checklist for landing pages.
 - [Terra Nil](../sites/terranil.md): Free Lives' eco-reclamation game site with lush biomes, hand-drawn field-guide motif, and real conservation partnership.
 - [THE FINALS](../sites/the-finals.md): Embark's game-show shooter site with Vectorheart graphics, saturated blocks, broadcast-style modular sections.

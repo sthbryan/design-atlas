@@ -1,6 +1,6 @@
 ---
 title: FontFridge
-description: Google Fonts browser that filters by what type does — OpenType features, variable axes, writing systems, colour — with JSON catalogs for agents.
+description: Google Fonts browser that filters by what type does (OpenType features, variable axes, writing systems, colour), with JSON catalogs for agents.
 url: https://font.chingru.com
 type: font-library
 formats: font browser · 1,959 families · filters for features, axes, width, language and colour · grid and row previews · saved list · JSON catalogs · llms.txt

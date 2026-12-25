@@ -7,7 +7,7 @@ order: 11
 
 # Motion
 
-Animation libraries and motion patterns for interfaces — from full JS animation engines to copy-paste CSS effects.
+Animation libraries and motion patterns for interfaces, from full JS animation engines to copy-paste CSS effects.
 
 ## Start here
 
@@ -136,7 +136,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Gil Huybrecht](../sites/gil-huybrecht.md): Art director portfolio using a black canvas, dense project thumbnails and a compact service and recognition index.
 - [glass-lens-react](../sites/glass-lens-react.md): A React glass-surface demo showing how refractive controls behave over video, images, gradients and interface elements.
 - [glimm](../sites/glimm.md): WebGL colour-band page transitions for React/Next.js, with a copyable agent prompt.
-- [Glisse](../sites/glisse.md): MIT React components that reproduce Apple's Liquid Glass in the browser — switch, slider, tab bar, menu, input and the glass surface itself.
+- [Glisse](../sites/glisse.md): MIT React components that reproduce Apple's Liquid Glass in the browser: switch, slider, tab bar, menu, input and the glass surface itself.
 - [God of War](../sites/god-of-war.md): A cinematic game site with a dark, atmospheric base, large-scale imagery and a strong typographic hierarchy.
 - [Godly](../sites/godly.md): A dark, masonry-style gallery for websites, app screens, logos and UI details, with focused routes for page sections and visual assets.
 - [Goodest](../sites/goodest.md): Curated design inspiration gallery with 1,097 items across apps, websites, motion, 3D, logos and more.
@@ -315,7 +315,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 - [Spline](../sites/spline.md): Browser and desktop 3D tool with an event system, code and glTF export, and an MCP server in the desktop app.
 - [Spotify Wrapped 2021](../sites/spotify-wrapped-2021.md): Spotify’s 2021 Wrapped interview explains a campaign-specific ribbon, symbols, motion and digital applications through contemporary examples.
 - [Squints](../sites/squints.md): Free Chrome extension that measures spacing, identifies type and colour, and slows or scrubs animations on any live page.
-- [SSGOI](../sites/ssgoi.md): Page transitions for any router, named as a small vocabulary — zoom, drill, sheet, fade — with real apps rebuilt to demonstrate each.
+- [SSGOI](../sites/ssgoi.md): Page transitions for any router, named as a small vocabulary (zoom, drill, sheet, fade), with real apps rebuilt to demonstrate each.
 - [Starbucks Holiday Ad (2024)](../sites/starbucks-holiday-ad-2024.md): A stop-motion holiday film that places Starbucks green, the Siren and red seasonal details inside densely staged miniature scenes.
 - [Studio Brot](../sites/studio-brot.md): A German creative agency site that combines bare-bones construction with motion and cursor effects for a quirky, personal feel.
 - [Studio Dumbar](../sites/studio-dumbar.md): Rotterdam studio portfolio for bold visual identities, motion systems and expressive typography.
@@ -403,7 +403,7 @@ Animation libraries and motion patterns for interfaces — from full JS animatio
 
 - Heavier animation dependencies (Framer Motion, GSAP, three.js) add real bundle weight once many effects are used together.
 - Text and motion effects can create accessibility issues for screen readers if not paired with a static fallback.
-- Physics-driven interactions sometimes have poor affordance — users may not realize they're interactive at all.
+- Physics-driven interactions sometimes have poor affordance: users may not realize they're interactive at all.
 - Running many simultaneous effects can hurt performance on low-power devices; budget how many run at once.
 - Recordings show behaviour, not code: timing still has to be worked out, and 60fps's generated code targets SwiftUI, so web teams must translate springs to CSS or Motion.
 - Live tuning panels are development tools; the values you settle on still have to be copied back into production code (DialKit).

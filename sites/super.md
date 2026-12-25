@@ -1,6 +1,6 @@
 ---
 title: Super
-description: Turns a Notion page into a website, sold on a themed layer — custom fonts, icons, illustrations and components over a plain document.
+description: Turns a Notion page into a website, sold on a themed layer of custom fonts, icons, illustrations and components over a plain document.
 url: https://super.so
 type: tool
 formats: Notion-to-website hosting · themes · components and icon sets · memberships · MCP server

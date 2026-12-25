@@ -188,7 +188,7 @@ Places to search for references: each entry gathers many sites so you can compar
 - [LogoLounge](../sites/logo-lounge.md): A searchable logo archive and open annual trend reports for researching identity marks, recurring forms and visual directions.
 - [Logosystem](../sites/logosystem.md): Free logo inspiration library of 1,600+ logos, wordmarks, symbols and animated logos, filterable by colour, style, industry and shape.
 - [Longlist](../sites/longlist.md): Curated directory of 1,009 studios, 291 designers and 157 foundries in 66 countries, with llms.txt, an API and an MCP server.
-- [lookup.design](../sites/lookup-design.md): Hand-indexed library of UI screenshots from named brands, searchable by component — hero, card, navigation — with a free tier and no filters by style.
+- [lookup.design](../sites/lookup-design.md): Hand-indexed library of UI screenshots from named brands, searchable by component (hero, card, navigation), with a free tier and no filters by style.
 - [Lovely Package](../sites/lovely-package.md): Packaging design archive sorted by category, from beer to cosmetics, for surface, material and print references.
 - [Luna UI](../sites/luna-ui.md): Framer startup templates and case studies with cinematic imagery, oversized type and scroll driven product showcases.
 - [M+ Collection Online](../sites/m-plus-collection.md): Online collection of Hong Kong's M+ museum for 20th and 21st century visual culture, with design, architecture and moving image works.

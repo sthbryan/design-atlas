@@ -7,7 +7,7 @@ order: 19
 
 # Agents and prompts
 
-Sites built to be consumed directly by coding agents — through an MCP server, an `llms.txt` index, a CLI, or a ready-made prompt to paste in. Installable skills and skill collections have their own hub, [Agent skills](agent-skills.md).
+Sites built to be consumed directly by coding agents, through an MCP server, an `llms.txt` index, a CLI, or a ready-made prompt to paste in. Installable skills and skill collections have their own hub, [Agent skills](agent-skills.md).
 
 ## Start here
 
@@ -265,7 +265,7 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 - Ship an MCP server with a few narrow, well-named tools (search, get_component, get_design) instead of one do-everything tool.
 - Publish an `llms.txt` index as a lighter-weight alternative to a full MCP server.
 - Give agents a simple "copy prompt" button as a low-effort agent hook when a full MCP integration isn't justified yet.
-- Keep a versionable "prompt" layer as the spec — shorter and more editable than the component it eventually generates.
+- Keep a versionable "prompt" layer as the spec: it is shorter and more editable than the component it eventually generates.
 - Match a new registry's install convention to an already-established one (like shadcn's CLI) so it feels native to existing projects.
 - Publish discovery files (a `SKILL.md`, a `.well-known` API catalogue, an MCP server card) so agents find the product without scraping (Craftwork).
 - Offer a one-command installer that configures the MCP server for several agent clients at once (Craftwork, OpenDesign).
@@ -284,8 +284,8 @@ Sites built to be consumed directly by coding agents — through an MCP server, 
 
 - Vet third-party CLIs and MCP servers before running them inside an automated agent workflow.
 - A registry that accepts third-party sources needs a provenance check before installing an external one via MCP.
-- Prompt-generated output quality depends on the model used, not just the prompt — review the result the same way you would any generated code.
-- Some agent-ready catalogs restrict commercial reuse of the underlying code (Commons Clause, proprietary tiers) — treat them as ideas, not code to repackage.
+- Prompt-generated output quality depends on the model used, not just the prompt: review the result the same way you would any generated code.
+- Some agent-ready catalogs restrict commercial reuse of the underlying code (Commons Clause, proprietary tiers): treat them as ideas, not code to repackage.
 - The MCP is often a separate paid plan even when browsing is free (60fps, Craftwork); check what an agent can reach without a subscription.
 - `llms.txt` and robots.txt can disagree (posts.design advertises an API that robots.txt disallows), and several sites' terms forbid scraping outright; use the official CLI, API or repo.
 - Skill directories list third-party repositories; read a skill's source before installing it (Recent, UI Skills).

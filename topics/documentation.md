@@ -7,7 +7,7 @@ order: 10
 
 # Documentation
 
-How sites document components, design systems and style — for human readers and increasingly for coding agents.
+How sites document components, design systems and style, for human readers and increasingly for coding agents.
 
 ## Start here
 
@@ -76,7 +76,7 @@ How sites document components, design systems and style — for human readers an
 - [GOV.UK Design System](../sites/gov-uk-design-system.md): GOV.UK styles, components and patterns for government services, with accessibility guidance and research notes; free under OGL v3.0.
 - [GPUI Kit](../sites/gpui-kit.md): A Rust desktop UI framework showcase with component examples, theme controls, docking, data tables and application stories.
 - [Gravity UI](../sites/gravity-ui.md): Yandex open-source design system with a UIKit, charts, graph renderer and AI chat components, plus an agent skill.
-- [hamur](../sites/hamur.md): Unstyled accessible components with one shared core and five framework adapters — React, Vue, Svelte, Angular and Solid — under the MIT licence.
+- [hamur](../sites/hamur.md): Unstyled accessible components with one shared core and five framework adapters (React, Vue, Svelte, Angular and Solid) under the MIT licence.
 - [Helsinki Design System](../sites/helsinki-design-system.md): City of Helsinki design system with navigation patterns documented on real services: mega menus, breadcrumbs and side navigation.
 - [IBM Design Language color](../sites/ibm-design-language-color.md): IBM's color reference shows palette families, accepted gradients, UI themes, accessibility rules and examples in use.
 - [Inclusive Components](../sites/inclusive-components.md): Heydon Pickering's 11 in-depth posts on making common components accessible, each ending in a checklist.
@@ -136,7 +136,7 @@ How sites document components, design systems and style — for human readers an
 - [Style Dictionary](../sites/style-dictionary.md): Open-source token build system that turns DTCG JSON into CSS, JavaScript, iOS, Android and other outputs from one config.
 - [StyleX](../sites/stylex.md): Meta's open-source styling compiler for JavaScript apps: typed styles in code, compiled to small atomic CSS files.
 - [Supabase](../sites/supabase.md): Open source Postgres platform docs: guide and reference paths organized by product, client libraries in many languages, MCP and llms.txt.
-- [Super](../sites/super.md): Turns a Notion page into a website, sold on a themed layer — custom fonts, icons, illustrations and components over a plain document.
+- [Super](../sites/super.md): Turns a Notion page into a website, sold on a themed layer of custom fonts, icons, illustrations and components over a plain document.
 - [T3 Code](../sites/t3-code.md): Open-source control plane for coding agents, shown on a dark grid hero with floating provider icons and agent-ready docs.
 - [TanStack Charts](../sites/tanstack-charts.md): Typed, tree-shakable chart grammar for SVG and Canvas, with 189 examples, accessible defaults and a stable 1.0 API.
 - [Terrazzo](../sites/terrazzo.md): Open-source DTCG token toolkit with a CLI, linting, plugins and code generation for CSS, Sass, JS/TS, Swift, Tailwind and more.
@@ -193,7 +193,7 @@ How sites document components, design systems and style — for human readers an
 
 - Aggregators are only a gateway: detailed anatomy and guidance still live on the original system's site, not inline.
 - Community-submitted documentation varies in freshness; some catalogued systems are explicitly flagged "unmaintained."
-- No licence is stated for many community-submitted design systems — verify before using one on a commercial project.
+- No licence is stated for many community-submitted design systems: verify before using one on a commercial project.
 - Terms can forbid automated retrieval even when robots.txt allows AI crawlers; read both before pointing an agent at a docs site (Design.md Store).
 - Free to read is not free to reuse: The Book of Shaders reserves all rights, Laws of UX forbids derivatives and commercial use, and Morphrig states no licence at all.
 - Good docs date too: UI Playbook was last pushed in January 2023 and Inclusive Components in 2018, so check examples against current standards.

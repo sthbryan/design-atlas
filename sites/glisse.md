@@ -1,6 +1,6 @@
 ---
 title: Glisse
-description: MIT React components that reproduce Apple's Liquid Glass in the browser — switch, slider, tab bar, menu, input and the glass surface itself.
+description: "MIT React components that reproduce Apple's Liquid Glass in the browser: switch, slider, tab bar, menu, input and the glass surface itself."
 url: https://glisse.kelvinzhang.ca
 type: component-library
 formats: React component library · npm package (`glisse`) · CSS custom properties for the glass

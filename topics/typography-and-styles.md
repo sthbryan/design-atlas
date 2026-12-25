@@ -140,7 +140,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Font In Logo](../sites/fontinlogo.md): Searchable database of the typefaces behind famous brand, film and game logos, with verified, based-on, modified and community labels.
 - [Font Library](../sites/font-library.md): Community font catalogue with 1,420 fonts at review, licence filters, specimen pages and an Atom feed.
 - [Font Squirrel](../sites/font-squirrel.md): Hand-picked library of free commercial-use fonts with a webfont generator and a font identifier.
-- [FontFridge](../sites/fontfridge.md): Google Fonts browser that filters by what type does — OpenType features, variable axes, writing systems, colour — with JSON catalogs for agents.
+- [FontFridge](../sites/fontfridge.md): Google Fonts browser that filters by what type does (OpenType features, variable axes, writing systems, colour), with JSON catalogs for agents.
 - [Fontjoy](../sites/fontjoy.md): Tool that generates balanced font pairings with one click, from a curated Google Fonts list, using deep learning.
 - [Fontpair](../sites/fontpair.md): Browser for 3,000+ curated Google Fonts pairings, with live previews using your own content and saved favourites.
 - [Fonts In Use](../sites/fonts-in-use.md): Archive of real typography across web, print, identity and packaging, searchable by typeface, format, topic and visual tag.
@@ -372,8 +372,8 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 
 ## Pitfalls
 
-- Extracting a real brand's style can get uncomfortably close to its visual identity — use it as a starting point, never a 1:1 copy.
-- No licence is stated for many community-submitted systems — check before reusing one on a commercial project.
+- Extracting a real brand's style can get uncomfortably close to its visual identity: use it as a starting point, never a 1:1 copy.
+- No licence is stated for many community-submitted systems: check before reusing one on a commercial project.
 - A text-only style spec doesn't replace viewing the original site to validate real hierarchy, motion and accessibility.
 - Knowing a font's name doesn't give you the right to use it: Google Fonts are mostly open, Adobe Fonts need a subscription, and foundry fonts need a web licence (Typeface.fyi).
 - Generated style files usually have LLM-written prose and no stated output licence; see the [DESIGN.md files](design-md.md) hub before relying on one.

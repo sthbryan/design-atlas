@@ -1,6 +1,6 @@
 ---
 title: React Bits Pro
-description: Paid library of animated React work — 230 components, 300 page blocks and 300 app-UI blocks — with a counted, category-by-category inventory.
+description: Paid library of animated React work (230 components, 300 page blocks and 300 app-UI blocks) with a counted, category-by-category inventory.
 url: https://pro.reactbits.dev
 type: component-library
 formats: 230 animated components · 300 page blocks · 300 app UI blocks · 15 templates · agent kit

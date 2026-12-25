@@ -1,6 +1,6 @@
 ---
 title: Bricks
-description: WordPress visual builder whose pitch is the design system underneath the canvas — classes, variables, palettes and theme styles, with breakpoints on the canvas.
+description: "WordPress visual builder whose pitch is the design system underneath the canvas: classes, variables, palettes and theme styles, with breakpoints on the canvas."
 url: https://bricksbuilder.io
 type: tool
 formats: visual builder theme for self-hosted WordPress · 149 elements · query loop, conditions and interactions · online playground
