@@ -47,7 +47,8 @@ const byTitle = (a, b) => a.title.localeCompare(b.title, 'en', { sensitivity: 'b
 
 export const loadTopics = () => loadDir('topics').sort((a, b) => a.order - b.order);
 export const loadSites = () => loadDir('sites').filter((site) => site.status !== 'removed').sort(byTitle);
-export const removedPaths = () => new Set(loadDir('sites').filter((site) => site.status === 'removed').map((site) => `sites/${site.slug}`));
+const loadRemoved = () => loadDir('sites').filter((site) => site.status === 'removed');
+export const removedPaths = () => new Set(loadRemoved().map((site) => `sites/${site.slug}`));
 
 function repoLink(href, sourceFile) {
   if (/^[a-z][a-z0-9+.-]*:/i.test(href) || href.startsWith('#') || href.startsWith('/')) return null;
@@ -118,15 +119,16 @@ function gazetteer(state, sites) {
 }
 
 // Search renders the same Markdown, but only needs its words.
-function layout(state, sites, topics) {
+function layout(state, sites, topics, removed) {
   const source = state.env.realPath ?? state.env.path ?? '';
   const dir = PAGE_DIRS.find((name) => dirname(source) === join(REPO, name));
-  if (dir && !state.env.plain) pageLayout(state, { dir, slug: source.split('/').pop().replace(/\.md$/, ''), topics, sites });
+  if (dir && !state.env.plain) pageLayout(state, { dir, slug: source.split('/').pop().replace(/\.md$/, ''), topics, sites, removed });
 }
 
 export function atlasMarkdown(md) {
   const sites = loadSites();
   const topics = loadTopics();
+  const removed = loadRemoved();
   md.core.ruler.before('block', 'atlas_large_hubs', (state) => {
     const source = state.env.realPath ?? state.env.path ?? '';
     if (dirname(source) !== join(REPO, 'topics')) return;
@@ -139,5 +141,5 @@ export function atlasMarkdown(md) {
   });
   md.core.ruler.push('atlas_gazetteer', (state) => gazetteer(state, sites));
   md.core.ruler.push('atlas_repo_links', rewriteLinks);
-  md.core.ruler.push('atlas_layout', (state) => layout(state, sites, topics));
+  md.core.ruler.push('atlas_layout', (state) => layout(state, sites, topics, removed));
 }

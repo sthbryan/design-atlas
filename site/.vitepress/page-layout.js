@@ -53,7 +53,7 @@ function toRows(section, inline) {
   return true;
 }
 
-export function pageLayout(state, { dir, slug, topics, sites }) {
+export function pageLayout(state, { dir, slug, topics, sites, removed }) {
   const make = (type) => (content) => Object.assign(new state.Token(type, '', 0), { content });
   const block = make('html_block');
   const inline = make('html_inline');
@@ -93,7 +93,7 @@ export function pageLayout(state, { dir, slug, topics, sites }) {
     return;
   }
 
-  const site = sites.find((entry) => entry.slug === slug);
+  const site = [...sites, ...removed].find((entry) => entry.slug === slug);
   if (!site) return;
   const paper = paperClass(site.topics[0]);
   const size = site.title.length > 24 ? 'atlas-title-long' : '';
