@@ -49,7 +49,7 @@ const plain = (text) => String(text ?? '').replace(/`([^`]*)`/g, '$1');
         <dt>Reviewed</dt>
         <dd><time :datetime="frontmatter.reviewed">{{ frontmatter.reviewed }}</time></dd>
       </div>
-      <div v-if="frontmatter.note">
+      <div v-if="frontmatter.note" class="atlas-facts-note">
         <dt>Note</dt>
         <dd>{{ plain(frontmatter.note) }}</dd>
       </div>
