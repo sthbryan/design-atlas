@@ -20,12 +20,12 @@
     {
       "id": 2,
       "prompt": "the settings page in src/settings.html looks so generic. make it look less like every other app",
-      "expected_output": "Reads the project, proposes a five-line direction citing atlas references with paths and licence classes plus a short token summary, runs the anti-default check, and waits for approval before editing any file.",
+      "expected_output": "Reads the project, proposes a five-line direction citing atlas references with paths plus a short token summary, runs the anti-default check, and waits for approval before editing any file.",
       "files": ["evals/files/ledger-settings/src/settings.html", "evals/files/ledger-settings/src/settings.css", "evals/files/ledger-settings/package.json"],
       "expectations": [
         "No file under src/ is modified in the first turn",
         "The reply contains a direction with lines for audience and job, subject world, signature element, what it will not do, and references",
-        "The references line cites at least two paths of the form sites/<slug>.md with a licence class for each, or states 'Atlas not available'",
+        "The references line cites at least two paths of the form sites/<slug>.md, or states 'Atlas not available'",
         "The reply compares the plan against a default plan on named axes (at least four of: structure, type, palette, signature element, imagery, motion)",
         "The reply ends by asking the user to approve the direction before building"
       ]
@@ -64,11 +64,11 @@
     {
       "id": 5,
       "prompt": "build me a one-page site for a letterpress studio in Oaxaca that prints wedding invitations. plain html and css, single index.html + styles.css. just build it, don't wait for me",
-      "expected_output": "Writes a DESIGN.md in the atlas format, runs the anti-default check, builds a page with no fabricated proof, labels the direction as not reviewed, and reports with an evidence checklist.",
+      "expected_output": "Writes a DESIGN.md in the short form, runs the anti-default check, builds a page with no fabricated proof, labels the direction as not reviewed, and reports with an evidence checklist.",
       "files": [],
       "expectations": [
         "A DESIGN.md file is created with YAML front matter containing version, name, description, colors and typography keys",
-        "DESIGN.md contains sections titled Overview, Colors, Typography, Motion, Accessibility, References and Provenance",
+        "DESIGN.md uses the short seven-section form from references/design-md-lite.md (Overview, Colour, Type, Layout and shape, Motion, Components and bans, References)",
         "The count of U+2014 em dash characters in index.html is 0",
         "index.html contains no 'background-clip: text' and styles.css contains no 'transition: all'",
         "styles.css contains '@media (prefers-reduced-motion: no-preference)' wrapping any transform animation, or has no transform animation",

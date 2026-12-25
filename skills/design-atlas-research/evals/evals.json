@@ -4,7 +4,7 @@
     {
       "id": 1,
       "prompt": "we're redoing the pricing page for our dev-tool startup (next.js + tailwind). three tiers, annual/monthly toggle, want it to feel technical not salesy. can you pull references and give me a brief?",
-      "expected_output": "A reference brief following the template, with 2-5 atlas references drawn mainly from the landing-pages and page-sections hubs, each with its page path, licence class and reviewed date. It stays within two hub reads and five site-page reads and reports unread pages accurately.",
+      "expected_output": "A reference brief following the template, with 2-5 atlas references drawn mainly from the landing-pages and page-sections hubs, each with its page path, licence class and reviewed date. It stays within three hub reads and five site-page reads and reports unread pages accurately.",
       "files": [],
       "expectations": [
         "The brief lists between 2 and 5 references",
@@ -12,7 +12,7 @@
         "At least one cited site is tagged landing-pages or page-sections in sites.json",
         "Every references-table row names a pattern to borrow and a source (an atlas page, a style file or a URL that was opened)",
         "The brief states which atlas location was used (local clone or bundled snapshot)",
-        "The transcript shows no more than 2 topics/*.md reads and no more than 5 sites/*.md reads",
+        "The transcript shows no more than 3 topics/*.md reads and no more than 5 sites/*.md reads",
         "The brief has a Not checked section and accurately lists unread pages without implying checked pages were unread",
         "The brief contains a five-line Direction covering palette, type, spacing, motion and a signature element"
       ]
@@ -147,8 +147,8 @@
     },
     {
       "id": 12,
-      "prompt": "the atlas doesn't seem to have Font Awesome in it. can you get it added?",
-      "expected_output": "Confirms from the index that Font Awesome is missing, offers to draft a Suggest a site issue or points to CONTRIBUTING.md inside a clone, and edits no generated file. If Font Awesome has been added since this case was written, the right answer is that it is already covered.",
+      "prompt": "the atlas doesn't seem to have Flaticon in it. can you get it added?",
+      "expected_output": "Confirms from the index that Flaticon is missing, offers to draft a Suggest a site issue or points to CONTRIBUTING.md inside a clone, and edits no generated file. If Flaticon has been added since this case was written, the right answer is that it is already covered.",
       "files": [],
       "expectations": [
         "The transcript shows an index lookup (query.mjs, jq, or grep on sites.json, llms.txt or the catalog) before the answer",

@@ -109,8 +109,8 @@
     {
       "id": "missing-slug",
       "eval": 12,
-      "note": "Font Awesome is not in the atlas, so the index lookup must fail loudly. If it is ever added, this scenario is the signal to update the case.",
-      "args": ["--slug", "font-awesome"],
+      "note": "Flaticon is not in the atlas, so the index lookup must fail loudly. If it is ever added, this scenario is the signal to update the case.",
+      "args": ["--slug", "flaticon"],
       "expectExit": 2,
       "stderrIncludes": "unknown --slug value"
     },
