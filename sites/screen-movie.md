@@ -30,7 +30,7 @@ Screen Movie is a native macOS screen recorder and timeline-based video editor. 
 
 ## Most useful
 
-- **Hero composition**: the [homepage](https://screen.movie/) layers a blue-to-orange light field behind a centered app icon, compact navigation and oversized two-line headline.
+- **Hero composition**: the homepage layers a blue-to-orange light field behind a centered app icon, compact navigation and oversized two-line headline.
 - **Motion examples**: the feature sections show cursor-following zooms, tilted screens, 3D devices, animated text and scene-to-scene timeline transitions.
 - **Background treatments**: gradient and shader examples show how soft color fields can separate a framed UI capture from a dark canvas.
 - **Templates and effects**: the editor includes 40+ motion presets, cursor effects, 3D rotation, captions and music.

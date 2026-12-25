@@ -19,7 +19,8 @@ const plain = (text) => String(text ?? '').replace(/`([^`]*)`/g, '$1');
     <dl>
       <div>
         <dt>Site</dt>
-        <dd><a :href="frontmatter.url" target="_blank" rel="noopener noreferrer">{{ host }}</a></dd>
+        <dd v-if="frontmatter.status === 'removed'">{{ host }}</dd>
+        <dd v-else><a :href="frontmatter.url" target="_blank" rel="noopener noreferrer">{{ host }}</a></dd>
       </div>
       <div>
         <dt>Type</dt>

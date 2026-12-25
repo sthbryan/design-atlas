@@ -30,6 +30,7 @@ test('search indexes site prose once without repeated navigation and preserves o
   assert.ok(html.includes('Reusable ideas'));
   assert.ok(!html.includes('id="related"'));
   assert.equal(renderSearch('---\nsearch: false\n---\n# Hidden', {}, md), '');
+  assert.equal(renderSearch('---\nstatus: removed\n---\n# Gone', {}, md), '');
   const hub = readFileSync(join(REPO, 'topics/inspiration.md'), 'utf8');
   assert.ok(!searchSource(hub).includes('atlas:sources'));
   assert.ok(searchSource(hub).includes('Patterns worth reusing'));
