@@ -68,7 +68,7 @@ Re-check the live site, its `llms.txt`, any MCP, CLI or API docs, its pricing pa
 
 ## Remove a site
 
-Don't delete the file. Set `status` to `removed` and give the reason in `note`. The build then leaves the page out of the README, the hubs, `llms-full.txt` and `sites.json`, and other pages can no longer list it in `related` without the check failing, so update those pages too.
+Don't delete the file. Set `status` to `removed` and give the reason in `note`. The build then leaves the page out of the README, the hubs, `llms-full.txt` and `sites.json`, and other pages can no longer list it in `related` without the check failing, so update those pages too. The website keeps the page at its address with the note, but leaves it out of search and the sitemap and doesn't link to the site.
 
 ## Freshness policy
 

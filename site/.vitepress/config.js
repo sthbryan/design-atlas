@@ -3,7 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { transformWithEsbuild } from 'vite';
 import { defineConfig } from 'vitepress';
-import { GITHUB, ROUTES, atlasMarkdown, srcExclude } from './atlas.js';
+import { GITHUB, ROUTES, atlasMarkdown, removedPaths, srcExclude } from './atlas.js';
 import { renderSearch } from './search.js';
 import { paperClass, papersCss } from './theme/papers.js';
 
@@ -40,7 +40,14 @@ export default defineConfig({
   srcExclude: srcExclude(),
   rewrites: ROUTES,
   cleanUrls: true,
-  sitemap: { hostname: SITE_URL },
+  // Removed reviews keep their address for old links, but nothing should lead new readers there.
+  sitemap: {
+    hostname: SITE_URL,
+    transformItems: (items) => {
+      const removed = removedPaths();
+      return items.filter((item) => !removed.has(item.url));
+    },
+  },
   appearance: true,
   lastUpdated: false,
   head: [
@@ -85,6 +92,7 @@ export default defineConfig({
     const searchHref = searchIndexUrl();
     return [
       ...(searchHref ? [['meta', { name: 'atlas-search-index', content: searchHref }]] : []),
+      ...(pageData.frontmatter.status === 'removed' ? [['meta', { name: 'robots', content: 'noindex' }]] : []),
       ['link', { rel: 'canonical', href: url }],
       ['meta', { property: 'og:url', content: url }],
       ['meta', { property: 'og:title', content: title }],
