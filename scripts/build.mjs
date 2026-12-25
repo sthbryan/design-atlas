@@ -399,10 +399,12 @@ outputs.set('llms-full.txt', [
   '',
 ].join('\n'));
 
+const NOT_SOURCE = new Set(['.git', 'node_modules', 'site/.vitepress/dist', 'site/.vitepress/cache']);
+
 function markdownFiles(dir = ROOT) {
   return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
-    if (entry.name === '.git' || entry.name === 'node_modules') return [];
     const full = join(dir, entry.name);
+    if (NOT_SOURCE.has(entry.name) || NOT_SOURCE.has(relative(ROOT, full))) return [];
     if (entry.isDirectory()) return markdownFiles(full);
     return entry.name.endsWith('.md') || entry.name.startsWith('llms') && entry.name.endsWith('.txt') ? [relative(ROOT, full)] : [];
   });
