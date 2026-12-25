@@ -322,7 +322,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Component | Tokens | States |
 |---|---|---|
 | Link | `link`, underline offset 0.15em | `link-hover`; focus ring |
-| Filter | `button` shape: 6px, `border-control` edge, muted facet name and value in label weight, chevron | Set: `text` edge and a clear button; opens a list of options with counts on `surface-raised`; arrow keys, Home, End, Enter, Escape returns focus; value in the URL |
+| Filter | `button` shape: 6px, `border-control` edge, muted facet name and value in label weight, chevron | Set: `text` edge and a clear button; opens a list of options with counts on `surface-raised`; arrow keys, Home, End, typing a name, Enter, Escape returns focus; the list opens toward the side with room; value in the URL |
 | Reset all | Muted underlined text | Shown only while something is filtered |
 | Nav | `nav`; Topics, Sites, Skills, DESIGN.md, search, theme switch, GitHub | Current: 2px bar under the label. Over the cover or a paper band it is transparent and takes the ink; it gets the page ground on scroll |
 | Print | `AtlasPlate.vue` fills a box that sets `--paper` and `--ink`; credit in 12px beside it, linked to the museum where it isn't inside another link | Drawn when it comes near the window; static |
