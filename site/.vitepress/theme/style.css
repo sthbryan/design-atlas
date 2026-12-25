@@ -1163,7 +1163,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   line-height: 1.45;
 }
 
-.vp-doc :is(.home-index, .home-latest ul, .home-skills ul, .topic-wall, .atlas-rows, .gazetteer, .atlas-virtual-list) {
+.vp-doc :is(.home-index, .home-latest ul, .home-skills ul, .topic-wall, .atlas-rows, .gazetteer) {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -1685,6 +1685,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 
 .dark .gz-row::before {
   outline: var(--rule-width) solid var(--color-border-control);
+  outline-offset: calc(-1 * var(--rule-width));
 }
 
 .vp-doc .gz-name a {
@@ -1694,6 +1695,12 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   font: var(--weight-heading) 1.25rem/1.25 var(--font-heading);
   text-decoration: none;
   overflow-wrap: anywhere;
+}
+
+/* Rows out of view skip layout and paint but stay in the page for find and screen readers. */
+.atlas-catalog .gz-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 108px;
 }
 
 .vp-doc .gz-row:hover .gz-name a {
@@ -1723,11 +1730,6 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 .gz-agent .gz-key {
   display: block;
   font-size: 0.75rem;
-}
-
-.vp-doc .atlas-virtual-list > li {
-  max-width: none;
-  margin: 0;
 }
 
 .vp-doc .gz-legend {

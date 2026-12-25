@@ -22,8 +22,5 @@
     "@phosphor-icons/core": "2.1.1",
     "vitepress": "1.6.4",
     "yaml": "2.9.1"
-  },
-  "dependencies": {
-    "virtua": "^0.52.10"
   }
 }
