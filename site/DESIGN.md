@@ -303,7 +303,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 ## Layout and spacing
 
 - Scale: 4 to 72px; gaps between groups at least twice the gaps inside one.
-- Frame: `--frame: 72rem`. The nav, the cover, every band and all text start on `--gutter`, `max(20px, calc(50vw - 36rem))`. Only paper and prints reach the edge of the window. Prose stays under 68ch.
+- Frame: `--frame: 72rem`. The nav, the cover, every band and all text start on `--gutter`, `max(20px, calc(50vw - 36rem))`. Only paper and prints reach the edge of the window. Prose stays under 60ch, about 75 characters.
 - There is no sidebar. The nav, the home index, the topic wall and the footer reach every page.
 - Two columns, 5 to 7, for a name and its text, and for the print and the index on the home.
 - Lists: a labelled search field, a live count, a row of filters, the legend and rows. 50 rows show first and more on request.
