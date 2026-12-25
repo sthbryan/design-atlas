@@ -77,6 +77,10 @@ Map the request to one to three hubs.
 | Icons, illustrations, store visuals | `icons`, `assets` |
 | Interface sounds | `sound` |
 | Footers, calls to action, 404s and other dead ends | `page-sections` |
+| Contrast, keyboard, screen readers, WCAG | `accessibility` |
+| Token files, naming, theming pipelines | `design-tokens` |
+| Email templates and clients | `email` |
+| Skills to install in the agent | `agent-skills` |
 | Many sites side by side by style or industry | `galleries` |
 | What to base a DESIGN.md on | `design-md` |
 | An MCP server, CLI, registry or prompt for the agent | `agents-and-prompts` |
