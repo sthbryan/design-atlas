@@ -4,6 +4,7 @@ import AtlasShelves from './AtlasShelves.vue';
 import FacetSelect from './FacetSelect.vue';
 import { withBase } from 'vitepress';
 import { data as sites } from '../sites.data.js';
+import { data as topics } from '../topics.data.js';
 import { LICENCE_GROUPS, VERDICTS, describe, icon, legendHtml, licenceGroup, slotsHtml, words } from '../legend.js';
 import { paperClass } from '../papers.js';
 
@@ -20,8 +21,9 @@ const visibleLimit = ref(pageSize);
 const terms = computed(() => query.value.toLowerCase().split(/\s+/).filter(Boolean));
 const scoped = computed(() => props.topic ? catalog.filter((site) => site.topics.includes(props.topic)) : catalog);
 const cap = (v) => (v.charAt(0).toUpperCase() + v.slice(1)).replace(/\b(Js|Css|Ui|Ai|Api|Mcp|Svg|Ux)\b/g, (m) => m.toUpperCase());
+const topicTitles = Object.fromEntries(topics.map((topic) => [topic.slug, topic.title]));
 const FACETS = [
-  { key: 'topic', label: 'Topic', values: (site) => site.topics, name: (v) => cap(words(v)), all: true },
+  { key: 'topic', label: 'Topic', values: (site) => site.topics, name: (v) => topicTitles[v] ?? words(v), all: true },
   { key: 'type', label: 'Type', values: (site) => [site.type], name: (v) => cap(words(v)) },
   { key: 'verdict', label: 'Verdict', values: (site) => [site.verdict], name: (v) => VERDICTS[v] ?? words(v), order: Object.keys(VERDICTS) },
   { key: 'licence', label: 'Licence', values: (site) => [licenceGroup(site.licence_class).key], name: (v) => LICENCE_GROUPS[v]?.label ?? words(v), order: Object.keys(LICENCE_GROUPS) },
