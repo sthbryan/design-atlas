@@ -1458,6 +1458,24 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   opacity: 1;
 }
 
+/* Four prints a row leave no room for a long title and its count on one line. */
+@media (max-width: 359px), (min-width: 768px) and (max-width: 68.75rem) {
+  .vp-doc .topic-print-title {
+    flex-direction: column;
+    gap: 2px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 68.75rem) {
+  .vp-doc .topic-print b {
+    font-size: 1.125rem;
+  }
+
+  .vp-doc .topic-print--large b {
+    font-size: 1.75rem;
+  }
+}
+
 /* Bands that open topic and review pages */
 .atlas-band {
   display: grid;

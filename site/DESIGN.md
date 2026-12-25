@@ -380,7 +380,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Breakpoint | What changes |
 |---|---|
 | Under 960px | Cover copy sits at the top, art fills the lower half |
-| Under 768px | Nav links move behind the menu button; bands, pairs and name columns stack, with the print above a skill and below a topic title; the wall takes two columns, large prints the full width; list rows stack; spines lose their gaps |
+| Under 768px | Nav links move behind the menu button; bands, pairs and name columns stack, with the print above a skill and below a topic title; the wall takes two columns, large prints the full width (between 768px and 1100px, and under 360px, the count sits below the title); list rows stack; spines lose their gaps |
 
 Test at 320, 390, 768 and 1280px plus 200% zoom, with no horizontal scroll at 320px.
 
