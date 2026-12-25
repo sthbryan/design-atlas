@@ -27,7 +27,8 @@ Leave room for translation: short labels can double in length and long strings g
 - **Help appears in context, when needed.** Upfront tutorials are skipped and forgotten; put a short hint next to the step that needs it (Nielsen Norman Group, onboarding tutorials).
 - **Confirmations ask the real question.** "Delete 12 photos?" with "Delete" and "Cancel", not "Are you sure?" with "Yes" and "No".
 - **Loading says what is happening and roughly how long.** "Sending invoice… usually a few seconds."
-- **Don't explain the obvious.** A search field does not need "Type here to search". A labelled button does not need a tooltip repeating the label.
+- **Don't explain the obvious.** A search field does not need "Type here to search". A labelled button does not need a tooltip, or a sentence below it, repeating the label.
+- **Name sections after what they hold.** On a work screen "Storage" and "Backups" beat "Room to breathe" and "Sleep well tonight": people scan headings to find a thing. Keep the wit for marketing.
 
 ## Tone by moment
 
