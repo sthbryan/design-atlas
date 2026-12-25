@@ -11,7 +11,7 @@
   {"query": "review the checkout flow accessibility: error messages, identifiers and contrast", "should_trigger": true},
   {"query": "the hero has fade-up on every section and no reduced-motion path, make the motion feel premium and fast", "should_trigger": true},
   {"query": "our admin table for warehouse dispatchers feels cluttered on tablets, redesign the layout and states", "should_trigger": true},
-  {"query": "rewrite the copy on our landing page, it currently says unlock seamless insights and trusted by 10,000 teams", "should_trigger": true},
+  {"query": "rewrite the copy on our landing page, it currently says unlock seamless insights and trusted by 10,000 teams", "should_trigger": false},
   {"query": "mobile checkout is cramped at 390px, the pay button only appears on hover and inputs are 13px", "should_trigger": true},
   {"query": "critique this screen and tell me what to fix first, ranked by severity", "should_trigger": true},
   {"query": "pick a type scale, spacing scale and colour roles for a new product UI", "should_trigger": true},

@@ -6,6 +6,7 @@
   {"query": "unslop the release notes before we publish", "should_trigger": true},
   {"query": "dame 3 opciones de texto para el botón de exportar", "should_trigger": true},
   {"query": "our onboarding tooltips are too long and patronising, fix them", "should_trigger": true},
+  {"query": "rewrite the copy on our landing page, it currently says unlock seamless insights and trusted by 10,000 teams", "should_trigger": true},
   {"query": "how generic does our landing page look visually?", "should_trigger": false},
   {"query": "design a new pricing page layout", "should_trigger": false},
   {"query": "find galleries of good onboarding flows", "should_trigger": false},
