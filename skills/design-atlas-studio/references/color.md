@@ -61,7 +61,7 @@ WCAG 2.2 AA is the floor:
 - Large text (24px regular, or 18.66px and bold): 3:1.
 - Placeholder text, helper text, error text and muted labels are text: 4.5:1. If a hint is intentionally decorative, it is not a hint.
 - UI component boundaries that carry meaning (input outlines, checkbox borders, toggle tracks, focus rings, chart lines needed to read the chart): 3:1 against adjacent colours. Decorative dividers are exempt but still need to be visible.
-- Focus indicators: 3:1 against adjacent colours and at least 2px thick.
+- Focus indicators: 3:1 against adjacent colours (AA). At least 2px thick is this skill's floor; WCAG asks for that size only at AAA (2.4.13).
 - Disabled controls are exempt from WCAG contrast, but if their label or value cannot be read at all, the interface fails in practice. Aim for readable disabled states.
 - Measure contrast over the actual background: images, gradients, video and translucent surfaces can make text unreadable even when the token pair passes. Add a scrim, solid surface or text backing, then measure the worst case.
 - Do not use colour alone to convey state, required fields, errors, chart series or selection. Pair with text, icon, pattern, position or underline.
@@ -124,7 +124,7 @@ WCAG 2.2 AA is the floor:
 
 ## Perceptual checks
 
-- **Gamut.** When an OKLCH colour falls outside sRGB or P3, reduce chroma and keep lightness and hue. CSS maps `oklch()` this way for you; a hand-written conversion to hex often clips each channel and shifts the hue, so convert with a library that gamut-maps.
+- **Gamut.** When an OKLCH colour falls outside sRGB or P3, reduce chroma and keep lightness and hue. Don't leave it to the browser: Chromium clips each channel of an out-of-range `oklch()`, which shifts hue and lightness, and so do many hand-written conversions to hex. Pick values inside the gamut, or convert with a library that gamut-maps.
 - **Ramps.** Build a shade ramp from its middle step first, then the two ends, then fill between. A good ramp has even perceptual steps between neighbours, in colour and in greyscale.
 - **Derive, do not hard-code.** Record how roles are produced (text is the best-contrast option on its surface, hover is the accent mixed toward the text colour with `color-mix()`, ramp roles are pinned by step) so regenerating the palette keeps every mapping.
 - **APCA as a second opinion.** WCAG 2 ratios remain the compliance answer. APCA predicts readability better in two known places: it rates light text on dark grounds lower than WCAG 2 does, and white text on saturated mid-tones such as orange higher. Useful starting floors are Lc 90 preferred and 75 minimum for body text, 60 for other content text, 45 for large headings, and 30 for placeholder and disabled text. When the two disagree, meet WCAG 2 and treat the APCA result as a reason to adjust weight, size or tone. The APCA constants carry their own licence, so do not copy its implementation into a project.
