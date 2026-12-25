@@ -1,6 +1,5 @@
 <script setup>
-import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
-import { WindowVirtualizer } from 'virtua/vue';
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import AtlasShelves from './AtlasShelves.vue';
 import FacetSelect from './FacetSelect.vue';
 import { withBase } from 'vitepress';
@@ -16,7 +15,6 @@ const catalog = sites.map((site) => ({
 
 const query = ref('');
 const field = ref(null);
-const keyboardNavigation = ref(false);
 const pageSize = 50;
 const visibleLimit = ref(pageSize);
 const terms = computed(() => query.value.toLowerCase().split(/\s+/).filter(Boolean));
@@ -51,22 +49,13 @@ function syncQueryFromUrl() {
   picked.value = Object.fromEntries(FACETS.map((f) => [f.key, params.get(f.key) ?? '']));
 }
 
-function preserveKeyboardNavigation(event) {
-  if (event.key !== 'Tab' || keyboardNavigation.value) return;
-  const focused = document.activeElement?.dataset.site;
-  keyboardNavigation.value = true;
-  if (focused) nextTick(() => document.querySelector(`[data-site="${focused}"]`)?.focus({ preventScroll: true }));
-}
-
 onMounted(() => {
   syncQueryFromUrl();
   window.addEventListener('popstate', syncQueryFromUrl);
-  window.addEventListener('keydown', preserveKeyboardNavigation);
 });
 
 onBeforeUnmount(() => {
   window.removeEventListener('popstate', syncQueryFromUrl);
-  window.removeEventListener('keydown', preserveKeyboardNavigation);
 });
 
 watch([query, picked], ([value, facets]) => {
@@ -122,18 +111,9 @@ function clearAll() {
       <button v-if="filtering" class="atlas-facet-reset" type="button" @click="clearAll">Reset all</button>
     </div>
     <div v-html="legendHtml()"></div>
-    <div v-if="shown.length && !keyboardNavigation" class="gazetteer atlas-virtual-gazetteer">
-      <WindowVirtualizer :key="query + JSON.stringify(picked)" :data="visible" :ssr-count="Math.min(pageSize, visible.length)" as="ul" item="li" class="atlas-virtual-list" #default="{ item: site }">
-        <div :key="site.slug" :class="['gz-row', paperClass(site.topics[0])]">
-          <span class="gz-name"><a :href="withBase(`/sites/${site.slug}`)" :data-site="site.slug">{{ site.title }}</a></span>
-          <span class="gz-desc">{{ describe(site) }}</span>
-          <span class="gz-slots" v-html="slotsHtml(site)"></span>
-        </div>
-      </WindowVirtualizer>
-    </div>
-    <ul v-else-if="shown.length" class="gazetteer">
+    <ul v-if="shown.length" class="gazetteer">
       <li v-for="site in visible" :key="site.slug" v-memo="[site.slug]" :class="['gz-row', paperClass(site.topics[0])]">
-        <span class="gz-name"><a :href="withBase(`/sites/${site.slug}`)" :data-site="site.slug">{{ site.title }}</a></span>
+        <span class="gz-name"><a :href="withBase(`/sites/${site.slug}`)">{{ site.title }}</a></span>
         <span class="gz-desc">{{ describe(site) }}</span>
         <span class="gz-slots" v-html="slotsHtml(site)"></span>
       </li>
