@@ -57,7 +57,7 @@ Useful atlas hubs: `typography-and-styles` for faces and treatments, `design-md`
 | Headings | 1.15–1.25 |
 | UI labels and buttons | 1.2–1.4 |
 | Body and descriptions | 1.5–1.6 |
-| Any text that wraps to three or more lines | at least 1.4 |
+| Labels and descriptions that wrap to three or more lines | at least 1.4 |
 
 - Use unitless line heights so they scale with the size.
 - Light weights (300 and under) only at 28px and up; 400 or heavier below.
@@ -100,6 +100,6 @@ Useful atlas hubs: `typography-and-styles` for faces and treatments, `design-md`
 | `font-weight` below 400 on text under 28px | Weight 400 or more |
 | A weight change on `:hover` or a selected state | Change colour or underline instead |
 | Changing numbers without `tabular-nums` | Add it |
-| `leading-none` or `line-height: 1` on text that wraps | At least 1.4 |
+| `leading-none` or `line-height: 1` on text that wraps | The role's value from the line-height table |
 | Three dots instead of `…` | The ellipsis character |
 | A webfont loaded in weights the design never uses | Drop them |
