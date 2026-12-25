@@ -36,6 +36,13 @@ test('search indexes site prose once without repeated navigation and preserves o
   assert.ok(searchSource(hub).includes('Patterns worth reusing'));
 });
 
+test('a removed review keeps its page layout, so its note is shown', () => {
+  const path = join(REPO, 'sites/skysend.md');
+  const html = md.render(readFileSync(path, 'utf8'), { path });
+  assert.ok(html.includes('atlas-band--title'));
+  assert.ok(html.includes('<AtlasSiteFacts />'));
+});
+
 test('compact catalog retains every field needed for filtering and topic scope', () => {
   const source = loadSites();
   const catalog = siteData.load();
