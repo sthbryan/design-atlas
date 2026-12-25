@@ -90,6 +90,7 @@ WCAG 2.2 AA is the floor:
 
 - Use four families: success, warning, danger, info. Each needs foreground, soft surface and border or icon colour.
 - Status is not just red and green. Pair with icon and word. Check colour-vision deficiency by testing in grayscale or a simulator.
+- In a list, colour the exceptions. When most rows are on time, say so in plain text and give the badge to the late one; a badge on every row hides it. Keep every status marked when sorting or comparing states is the task.
 - Errors use danger foreground on error surface, with a clear icon and actionable text. Do not use red for non-error emphasis.
 - Warnings are for things needing attention before an action; do not use warning styling for decorative highlights.
 - Success messages are brief and disappear only when the result remains visible elsewhere.

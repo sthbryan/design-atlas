@@ -33,7 +33,7 @@ Words are interface. They label actions, explain states, set expectations and ca
 - Menu items and tabs are nouns or noun phrases for destinations ("Billing", "Team members") and verbs for actions ("Invite member"). Use one convention consistently.
 - Form labels name the value, not the format: "Work email", not "Enter your work email address". Put format hints separately.
 - Placeholders show a realistic example ("Acme Ltd" for company, "name@company.com" for email), not "Enter value here". End placeholders with an ellipsis only when they represent an example or continuation, not as decoration everywhere.
-- Helper text explains a constraint before the error ("8 to 64 characters, letters and numbers"). Keep it one line when possible.
+- Helper text explains a constraint before the error ("8 to 64 characters, letters and numbers"). Keep it one line when possible. If removing it leaves nobody unsure what to enter or what will happen, remove it.
 - Link text describes the destination on its own; screen reader users navigate lists of links out of context. Avoid repeated "Click here" or "Read more".
 - Secondary actions say what they do too: "Keep editing", "Discard changes", "Send without attaching". Avoid bare "No" or "Cancel" where a specific verb reduces doubt.
 

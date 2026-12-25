@@ -147,7 +147,7 @@ Run these before the verdict on new screens and redesigns:
 - **Every reachable state.** Open, closed, hover, focus, error, empty and overlong content, with the worst-case fixture from [stress testing](stress-test.md).
 - **Memory test.** Describe the first viewport as someone would an hour later. If the description is only a mood ("clean, modern"), the screen has no idea yet.
 - **Personas.** Walk the main flow as an impatient expert, a first-time visitor, a keyboard or screen-reader user, someone on a phone with one hand, and someone trying to break it.
-- **Remove one thing.** Take out the least useful decorative element before shipping.
+- **Remove one thing.** Take out the least useful decorative element before shipping. On a work screen, go through the content too: greetings, totals nobody acts on, filters over a handful of rows and repeated metadata. Cut what the task doesn't use, then look once more. Don't cut something people rely on only because it is rarely used.
 - **Stop rule.** Cap fix rounds at about three and stop when a round changes nothing. Record a waived check and its reason instead of working around it.
 
 ## Fix passes for slop or redesign
