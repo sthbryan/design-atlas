@@ -324,7 +324,7 @@ small {
   margin-right: 0.5rem;
   padding: 0.125rem 0.5rem;
   border: 1px solid var(--color-border-control);
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--color-text);
