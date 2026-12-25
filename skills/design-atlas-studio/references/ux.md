@@ -76,7 +76,7 @@ A practical checklist for a review, adapted from Jakob Nielsen's ten heuristics:
 | Wait | What to show |
 |---|---|
 | Under 100ms | Nothing needed. The control should show pressed or hover response immediately |
-| 100 to 400ms | Keep the feel instant. Use an inline pending indicator or optimistic state; avoid a full-screen loader |
+| 100 to 400ms | Keep the feel instant: an optimistic state, or a pressed or disabled control. No spinner yet, and no full-screen loader |
 | 400ms to 1s | Show a small in-place progress state so the interface does not look frozen |
 | 1s to 10s | Show a real progress indicator that can be understood; let people keep reading what is on screen when possible |
 | Over 10s | Show progress, allow cancel or backgrounding, explain what is happening and what will happen next |

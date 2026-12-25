@@ -103,7 +103,7 @@ Run what applies to the task; mark the rest `Not verified` or `N/A` with a reaso
 | Typography | Role scale in use, heading order descends, line-height and measure, wrapping, widows, tabular numerals | Computed styles or measured values |
 | Colour and contrast | Text 4.5:1, large and UI 3:1, focus 3:1, over images and states; no colour-only meaning | Ratios and backgrounds checked |
 | States | Hover (pointer), focus-visible, active, disabled, selected, loading, empty, error, stale and disconnected where relevant | State rendered or source evidence |
-| Forms | Labels, types, autocomplete, paste allowed, validation timing, inline errors, focus first error, preserved input, submit enabled before request | Keyboard walk and form flow notes |
+| Forms | Labels, types, autocomplete, paste allowed, validation timing, inline errors, focus after a failed submit (summary or single field), preserved input, submit enabled before request | Keyboard walk and form flow notes |
 | Interaction and overlays | Dialogs trap and return focus, Escape closes, menus, tabs, combobox keys, tooltips hover/focus, toasts non-blocking and pausable | Keyboard steps performed |
 | Keyboard and accessibility | Tab order, visible focus, skip link, names and roles, live regions, screen reader smoke test, automated scan result | Commands, browser and screen reader versions, observed announcements |
 | Motion | Frequency gate, no `transition: all`, no `scale(0)`, entering/exiting curves, duration tokens, press state, reduced motion works, no jank on mobile | Computed durations, reduced-motion run, device or throttle notes |
