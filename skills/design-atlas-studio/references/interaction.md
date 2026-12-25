@@ -50,6 +50,7 @@ States are designed, not left to browser defaults. Theme selection highlight, ca
 - Sizes: touch targets at least 44px on coarse pointers (24px floor with spacing everywhere), comfortable padding, consistent height within a row. Keep the hit area at least as large as the visual control using padding or a pseudo-element on a label or button, never on an input for pseudo-elements.
 - Never remove an outline without a replacement. `outline: none` with no `:focus-visible` style is a blocking issue. Do not animate focus in.
 - Do not put buttons inside links or links inside buttons. If a card is clickable, keep a single destination link; separate buttons sit beside the title link, not nested.
+- When a list row has one destination, make the whole row the target: one real link on the row's name, stretched over the row, with a hover and focus style that covers it. In a row with several actions, keep them as separate buttons above the stretched link.
 - Destructive buttons use danger styling, a clear verb and either a confirmation or undo window. Do not make delete the default focused button in a destructive dialog.
 - Loading buttons keep their width, show pending status and block double submission. Do not ask for confirmation when the action can be undone.
 - Hover-only controls (row actions revealed on hover) must also be keyboard reachable and visible on focus; on touch, reveal them by default or behind an explicit menu.
@@ -154,6 +155,7 @@ This is the one full set of validation rules for the skill; other references poi
 - Button pending: keep width, show spinner or "Saving…" text, label stays available to screen readers, disable only while in flight. Do not disable a whole form's inputs unless necessary.
 - Inputs stay editable while background requests run when edits can be merged or retried; avoid losing keystrokes.
 - Lists and tables: keep the current data visible while loading more; use a subtle inline loader at the end for pagination and infinite scroll. Show an explicit error with retry if the next page fails.
+- One loading layout per view. When a skeleton is justified, give it the shape of the content that replaces it and go straight from one to the other, even when the route, the data and the images load separately.
 - Optimistic updates: only for likely, reversible actions. On failure roll back the visible state and show a message with retry; do not silently keep a false success.
 - Do not use fake progress bars that jump to 100% regardless of work. Indeterminate spinners are fine for unknown waits; determinate progress needs real progress signals.
 

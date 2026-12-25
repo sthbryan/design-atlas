@@ -1,14 +1,24 @@
 # Slop tells
 
+## Contents
+
+- [How to use the list](#how-to-use-the-list)
+- [Any surface](#any-surface)
+- [Product screens](#product-screens)
+
+## How to use the list
+
 Search the changed files and the rendered screen. Treat visual patterns as questions. Keep a convention that serves the task or brand. Report the concrete loss of clarity, identity or usability before suggesting a change.
 
 Look for a cluster across unrelated views. The same promotional headline, three equal cards and status pills on a dashboard, a settings form and a receipt suggest the template is deciding the hierarchy. Repeated navigation or the same status treatment for the same state can improve recognition. In copy, preserve distinctive local terms and the author’s rhythm. One punctuation mark is weak evidence.
 
-This table is the single list of tells. The other references point here.
+These two tables are the single list of tells. The other references point here.
 
 - **Rule** names the `scripts/check-ui.mjs` rule id when the script searches for the tell. `render` means only a rendered page can show it: run `scripts/shot.mjs --probe` or look at the screenshots. `judgement` means a person has to decide.
 - **Waivable** says whether a hit can stay. `never`: accessibility and honesty rules; the script refuses an ignore comment for them. `with reason`: keep it only when the brief or DESIGN.md asks for it, and write `design-atlas-ignore <rule>: <reason>` in a comment on that line or the line above (the reason needs at least 10 characters). `polish`: a small craft note; fix it when it is cheap, or ignore it with a reason.
 - A script hit is a candidate, not a verdict. Confirm it in the code and on the screen before you report it.
+
+## Any surface
 
 | Detect | Replace | Rule | Waivable |
 |---|---|---|---|
@@ -71,11 +81,6 @@ This table is the single list of tells. The other references point here.
 | Stacked exclamation marks, ALL CAPS shouting | Sentence case, punctuation that stays calm | judgement | polish |
 | Em dash (U+2014) in UI copy | A comma, a colon, parentheses or two sentences | `em-dash-copy` | polish |
 | Money with four or more decimals ("$0.4200") | The currency's standard precision, the same across a list | `money-precision` | polish |
-| Greeting headline on a work screen ("Welcome back, Sam 👋") | The work itself: what changed, what needs attention | judgement | with reason |
-| A change with no base ("+12%"), mixed number formats on one screen | Name the period and comparison; one number format per kind of value | judgement | with reason |
-| A sparkline or mini chart on every stat card; equal cards each holding the same chart | One chart where a trend matters; plain values elsewhere | judgement | with reason |
-| A chart whose title asks no question ("Revenue", "Usage over time") | A title that states what the chart answers or shows | judgement | polish |
-| A table with the stock Name, Status, Date and Actions columns | Columns named after this data and the decision people make from it | `generic-table-headers` | polish |
 | Meta strings joined by middle dots, a capitalised word then a dash then a fragment as a label, an arrow on every link | Plain labels; an arrow only where it signals moving on | judgement | polish |
 | 01 / 02 / 03 numbering on content that is not a sequence | Numbers only for real steps or ranks | judgement | polish |
 | One word of a headline singled out (italic, colour, underline, highlight) by reflex | A headline that reads well without the trick | judgement | with reason |
@@ -88,10 +93,28 @@ This table is the single list of tells. The other references point here.
 | A visual in every section; text baked into images; grain or `feTurbulence` noise that no brief, material or dealt hand asked for; grid or stripe backgrounds with no map behind them | Images where they explain something, live text, plain surfaces | judgement | with reason |
 | Spacing values off the scale (13px, 27px); trailing periods on short labels; "Search anything…" | Scale steps only; bare labels; a placeholder that names what can be found | judgement | polish |
 | `console.log`, `console.debug` or `debugger` left in the diff | Remove it | `debug-leftover` | polish |
-| A modal for a task that needs no interruption | Inline editing, a side panel or a new page | judgement | with reason |
-| Charts that redraw from zero on every mount; numbers that count up on load; spinners on work under 300ms | Charts that update in place; final numbers at once; no indicator for instant work | render | with reason |
 | After a cleanup: grey #161616, Inter and the old brand colour on a single button; or the next trend (glass, bento, grain) replacing the removed one | A direction chosen for this product, not the absence of the last one | judgement | with reason |
 | Light or dark mode chosen by category ("dev tools are dark") | The theme that fits where and when people use it | judgement | with reason |
 | A solid or tinted block painted behind an image or canvas so a blend mode can colour it; on a slow load it shows as an empty square | Nothing behind media until its first frame: reserve the box, fade the media in when it has drawn, keep any plate colour part of the design in every state | render | with reason |
 | Copy laid over the busiest part of a picture by reflex | First a quiet zone in the artwork itself (crop, place or fade the picture where the copy sits); a scrim only when no crop works, checked for contrast | render | with reason |
 | Generated "classical" or stock art with no source; a dither effect used to disguise a weak image | A real, credited work with a known licence, chosen because its subject says something about the product | judgement | with reason |
+
+## Product screens
+
+Dashboards, lists, forms and settings: screens people come back to for work.
+
+| Detect | Replace | Rule | Waivable |
+|---|---|---|---|
+| A line of help under every field, or a sentence under a button saying what the button does | Delete what the label already says; keep constraints, formats and consequences | judgement | with reason |
+| Slogans as section names on a work screen ("Sleep well tonight" over the backup settings) | The name of the thing: "Backups" | judgement | with reason |
+| Greeting headline on a work screen ("Welcome back, Sam 👋") | The work itself: what changed, what needs attention | judgement | with reason |
+| A change with no base ("+12%"), mixed number formats on one screen | Name the period and comparison; one number format per kind of value | judgement | with reason |
+| A sparkline or mini chart on every stat card; equal cards each holding the same chart | One chart where a trend matters; plain values elsewhere | judgement | with reason |
+| A chart whose title asks no question ("Revenue", "Usage over time") | A title that states what the chart answers or shows | judgement | polish |
+| A table with the stock Name, Status, Date and Actions columns | Columns named after this data and the decision people make from it | `generic-table-headers` | polish |
+| A coloured status badge on every row, most of them saying that all is well | Plain text for the normal state; a badge only on the rows that need attention | judgement | with reason |
+| Rows that lead to one place, where only a small "View" or "Open" link responds | The whole row as the target, with one real link inside it | judgement | with reason |
+| A modal for a task that needs no interruption | Inline editing, a side panel or a new page | judgement | with reason |
+| A dialog opened from inside another dialog | One dialog: pick or create inline, or move to the next step in the same surface | judgement | with reason |
+| Charts that redraw from zero on every mount; numbers that count up on load; spinners on work under 300ms | Charts that update in place; final numbers at once; no indicator for instant work | render | with reason |
+| Several different placeholder layouts in a row before the content; a skeleton shaped unlike what replaces it | One skeleton with the shape of the loaded view, replaced once | render | with reason |
