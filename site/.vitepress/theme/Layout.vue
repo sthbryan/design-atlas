@@ -3,6 +3,7 @@ import { onBeforeUnmount, onMounted } from 'vue';
 import { useRouter } from 'vitepress';
 import DefaultTheme from 'vitepress/theme-without-fonts';
 import AtlasIcons from './components/AtlasIcons.vue';
+import AtlasMissing from './components/AtlasMissing.vue';
 import { installViewTransitions } from './view-transitions.js';
 
 const { Layout } = DefaultTheme;
@@ -43,6 +44,9 @@ onBeforeUnmount(() => {
   <Layout>
     <template #layout-top>
       <AtlasIcons />
+    </template>
+    <template #not-found>
+      <AtlasMissing />
     </template>
     <template #doc-after>
       <footer class="atlas-footer">

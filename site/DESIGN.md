@@ -348,6 +348,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Studio demo | A terminal modelled on Lena, in its own dark colours in both themes, above the Studio session; tabs grouped by project, the one waiting first | Plays 18s in a loop while on screen, with Pause; Before and After; tabs and the answer button work; stops at the question under reduced motion |
 | Skill steps | A ruled table of one job; the skill that leads each step sits on its own paper, helpers in `text-muted` | Skill names link to their band; stacks under 768px |
 | Recommended skills | Ruled rows: name in Besley, what it does, install command | Stacks under 768px |
+| Not found page | Title, one sentence and links to the sites, the topics and the home | Static |
 | Skill tabs | "Ours" and "By other people" above the title of both skill pages; a 2px mark under the current one | Hover, current; the mark slides between the two pages |
 
 - Icons: Phosphor Regular, 16px, inline sprite.
