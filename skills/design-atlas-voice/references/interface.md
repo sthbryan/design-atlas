@@ -20,7 +20,7 @@ Leave room for translation: short labels can double in length and long strings g
 
 - **Buttons name the result.** "Save changes", "Send invoice", "Create project". Avoid "OK", "Submit", "Yes" when a verb is clearer. Use the same verb for the same action everywhere.
 - **Errors sit next to the problem, say what happened and how to fix it, and keep what the user typed.** No blame, no codes unless support needs them, no "Oops". "Choose a password with at least 8 characters", not "Invalid password" (Nielsen Norman Group error-message guidelines; Apple Human Interface Guidelines).
-- **Say what the user can do, not what the system did.** "Couldn't save: the connection dropped. Your changes are still here. Retry." beats "An error occurred while processing your request."
+- **Say what the user can do, not what the system did.** "Couldn't save because the connection dropped. Your changes are still here, so try again." beats "An error occurred while processing your request."
 - **No please, sorry or successfully.** "Saved." is enough. Save "sorry" for real harm, like lost data.
 - **No exclamation marks.** A completed task is not a celebration unless it is a real milestone.
 - **Empty states give one next step.** "No projects yet. Create one to start." Never show "No results" while data is still loading.

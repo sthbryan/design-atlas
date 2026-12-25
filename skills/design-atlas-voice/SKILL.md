@@ -46,7 +46,7 @@ node scripts/voice.mjs draft.md --kind marketing --md
 node scripts/voice.mjs rewrite.md --before draft.md --kind marketing
 ```
 
-`--kind` is one of button, title, toast, tooltip, error, empty, push, ui, marketing, email or prose; short kinds are also checked against length limits. `--lang` is detected (English and Spanish have full rules; other languages get the counted checks and you apply the rest). Each hit gives the line, the words and a fix. `verdict: leave` means the text already reads as written by a person: change nothing unless the user asks.
+`--kind` is one of button, title, toast, tooltip, error, empty, push, ui, marketing, email or prose; short kinds are also checked against length limits. `--lang` is detected only between English and Spanish, which have full rules. For any other language pass its code, such as `--lang fr`: the scan then runs the counted checks only and you apply the rest. Each hit gives the line, the words and a fix. `verdict: leave` means the text already reads as written by a person: change nothing unless the user asks.
 
 With `--before`, `facts.added` must be empty and every item in `facts.dropped` must be either restated or cut on purpose; say which in the report. `facts.check` lists new words that open a sentence, where a capital can hide a new name: read them, and treat any name as added. The scan matches surface patterns only. It cannot see whether the copy is true, useful or right for the reader; you judge that.
 
@@ -63,7 +63,7 @@ The packet holds the two versions as A and B in random order and `JUROR.md` (a c
 Check `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors and which agents or sessions their host can start, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'` (written to `$XDG_CONFIG_HOME/design-atlas/`, or `~/.config/design-atlas/`). Default to three. Start each juror in a fresh context with only: "Read JUROR.md in <packet> and follow it. Write your answer to <packet>/verdict-<n>.json." Spread jurors across different models when the host offers them. Never judge yourself after writing the copy. If the host cannot start a fresh context, skip the jury and say so.
 
 ```sh
-node scripts/voice.mjs rewrite.md --before draft.md > scan.json
+node scripts/voice.mjs rewrite.md --before draft.md --kind marketing > scan.json
 node scripts/jury.mjs combine <packet> scan.json --key <key>
 ```
 
