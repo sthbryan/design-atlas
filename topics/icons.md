@@ -14,7 +14,7 @@ Icon sets for interfaces and marketing pages, from outline SVG systems to animat
 - [Iconoir](../sites/iconoir.md): 1,671 MIT SVG icons (regular and solid) with packages for React, Vue, React Native, Flutter and Swift, plus Figma and Framer.
 - [3dicons](../sites/3dicons.md): 1,500+ CC0 rendered 3D icons with an online editor and a Figma plugin.
 - [Animated Icons](../sites/animated-icons.md): 4,000+ recolourable animated icons across business categories, usable commercially without attribution.
-- [icons0](../sites/icons0.md): the agent-friendly way to find a real icon: search across Iconify sets by meaning, filter by licence, and fetch over MCP or the shadcn CLI.
+- [Keyline Icons](../sites/keyline-icons.md): 1,940 MIT icons in four styles and two corner cuts, with a CLI that copies one drawing and an MCP server an agent can search.
 - [Carbon Design System](../sites/carbon-design-system.md): one of the largest permissive sets, with 2,775 icons and 1,576 pictograms under Apache-2.0.
 
 ## All sources

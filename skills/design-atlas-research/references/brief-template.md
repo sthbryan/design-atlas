@@ -117,10 +117,10 @@ The same template, with the "References" table describing the sets and the "Copy
 | Reference | What to borrow | Why it fits | Source |
 |---|---|---|---|
 | Iconoir | Outline set installed as a React package with one provider for stroke and size | Permissive licence, so it can ship in the product | `sites/iconoir.md` |
-| icons0 | Search by meaning, then fetch the single icon | Agent access without bundling a whole set | `sites/icons0.md` |
+| Keyline Icons | One MIT set the agent can search over MCP and copy with a CLI | Agent access and a permissive licence | `sites/keyline-icons.md` |
 
 ```markdown
 ## Copying someone's code or assets
 - Iconoir: MIT, ship it and keep the notice.
-- icons0: each collection keeps its own licence; filter to MIT or Apache before fetching.
+- Keyline Icons: MIT, ship it and keep the notice.
 ```
