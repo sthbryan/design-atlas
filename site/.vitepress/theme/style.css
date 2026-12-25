@@ -65,7 +65,7 @@
   --row-min-height: 48px;
   --target-min: 24px;
   --icon-size: 16px;
-  --measure: 68ch;
+  --measure: 60ch;
   --frame: 72rem;
   /* The one page margin: nav, hero, bands and text all start on it. */
   --gutter: max(20px, calc(50vw - var(--frame) / 2));
