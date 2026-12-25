@@ -73,7 +73,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [FlowMapp](../sites/flowmapp.md): Website planning tool for sitemaps, user flows, wireframes, content and estimates, with a free project and paid plans.
 - [Game UI Database](../sites/game-ui-database.md): Searchable library of 2,040 games and 80,799 screens, with categories for HUDs, maps, menus, tutorials and controls.
 - [Ghost](../sites/ghost.md): Open source publishing platform with a creator-discount pricing page, a member-count control and paid Ghost(Pro) hosting.
-- [Glisse](../sites/glisse.md): MIT React components that reproduce Apple's Liquid Glass in the browser — switch, slider, tab bar, menu, input and the glass surface itself.
+- [Glisse](../sites/glisse.md): MIT React components that reproduce Apple's Liquid Glass in the browser: switch, slider, tab bar, menu, input and the glass surface itself.
 - [Good UI](../sites/good-ui.md): 141 conversion patterns backed by 642 shared A/B tests; the effect sizes are paywalled.
 - [GoodCart](../sites/goodcart.md): E-commerce gallery of real desktop and mobile home, collection and product pages, filterable by industry, style and UX pattern.
 - [Google Arts & Culture](../sites/google-arts-and-culture.md): Museum collections and interactive exhibits for studying editorial art storytelling, high-resolution viewing and playful cultural experiences.
@@ -165,7 +165,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [Supaste](../sites/supaste.md): A vivid product landing page that uses a simulated clipboard library to explain a native macOS utility.
 - [Superfuture Design Review](../sites/superfuture-design-review.md): Ten-area design critique ranked by severity with exact fixes; it sends a hidden usage ping.
 - [Swipefile](../sites/swipefile.md): Marketing swipe file of real ads, landing pages and copy teardowns, with categories, saved swipes and notes on what works.
-- [Tally](../sites/tally.md): Form builder that sells restraint — plain type, a document you type into, and a free form before any signup.
+- [Tally](../sites/tally.md): Form builder that sells restraint: plain type, a document you type into, and a free form before any signup.
 - [The A11Y Project](../sites/a11y-project.md): Community accessibility reference with a WCAG-mapped checklist, posts on accessibility practice, and a resource list; free.
 - [The Internet Designs](../sites/the-internet-designs.md): Free UI inspiration gallery of designs from X and Pinterest, with masonry browsing, category tabs and colour search.
 - [The Shape of AI](../sites/shape-of-ai.md): Emily Campbell's 57 AI UX patterns in six groups, each with trade-offs and real product examples; CC BY-NC-SA.

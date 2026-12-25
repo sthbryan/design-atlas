@@ -1,6 +1,6 @@
 ---
 title: SSGOI
-description: Page transitions for any router, named as a small vocabulary — zoom, drill, sheet, fade — with real apps rebuilt to demonstrate each.
+description: Page transitions for any router, named as a small vocabulary (zoom, drill, sheet, fade), with real apps rebuilt to demonstrate each.
 url: https://ssgoi.dev
 type: js-library
 formats: framework-agnostic library · React, Svelte, Vue, Solid, Angular and Qwik · Web Animations API · docs · live app rewrites · llms.txt

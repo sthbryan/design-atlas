@@ -7,7 +7,7 @@ order: 8
 
 # Components
 
-Component libraries, registries and design systems for building UI — from single copy-paste snippets to full production design systems.
+Component libraries, registries and design systems for building UI, from single copy-paste snippets to full production design systems.
 
 ## Start here
 
@@ -70,7 +70,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [blocks.so](../sites/blocks-so.md): Free MIT shadcn app blocks (dialogs, auth, onboarding, stats, sidebars) from the @blocks-so registry.
 - [Bluma](../sites/bluma.md): Describe a component and Bluma writes it, builds it in a real browser and tests it, in React or SwiftUI.
 - [BoardUI](../sites/boardui.md): React and Tailwind design system for dashboards and agentic interfaces, with 103 components, 19 charts and an MCP server that installs source.
-- [Bricks](../sites/bricks.md): WordPress visual builder whose pitch is the design system underneath the canvas — classes, variables, palettes and theme styles, with breakpoints on the canvas.
+- [Bricks](../sites/bricks.md): WordPress visual builder whose pitch is the design system underneath the canvas: classes, variables, palettes and theme styles, with breakpoints on the canvas.
 - [Brilliant](../sites/brilliant.md): Figma-class vector canvas where agents edit the same file, with a free MCP server and a $0 plan.
 - [Button Sounds](../sites/button-sounds.md): A free collection of 50+ multi-sampled button sounds with an npm package and React bindings.
 - [Canvas UI](../sites/canvas-ui.md): 35 GPU effects over live, clickable HTML in WebGL or WebGPU, for six frameworks through a shadcn registry.
@@ -137,7 +137,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Genially](../sites/genially.md): Interactive content tool whose template gallery is a taxonomy lesson, organised by output type, audience and named game format.
 - [glass-lens-react](../sites/glass-lens-react.md): A React glass-surface demo showing how refractive controls behave over video, images, gradients and interface elements.
 - [Glin UI](../sites/glinui.md): MIT React library of 142 accessible components with 8 surface variants, OKLCH tokens, a CLI and a Copy for AI prompt on every page.
-- [Glisse](../sites/glisse.md): MIT React components that reproduce Apple's Liquid Glass in the browser — switch, slider, tab bar, menu, input and the glass surface itself.
+- [Glisse](../sites/glisse.md): MIT React components that reproduce Apple's Liquid Glass in the browser: switch, slider, tab bar, menu, input and the glass surface itself.
 - [Glow UI](../sites/glowui.md): Figma UI kit and design system for SaaS and web apps: 6,500 components and variants, 40 templates, dark mode and a wireframe mode.
 - [Google Stitch](../sites/stitch.md): Google's AI interface design tool with a canvas, design-to-code output, an MCP server and an Apache-licensed skills repo.
 - [GPUI Kit](../sites/gpui-kit.md): A Rust desktop UI framework showcase with component examples, theme controls, docking, data tables and application stories.
@@ -146,7 +146,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Gravity UI](../sites/gravity-ui.md): Yandex open-source design system with a UIKit, charts, graph renderer and AI chat components, plus an agent skill.
 - [Great UI](../sites/great-ui.md): 50 Motion and Tailwind components strong on page and theme transitions; the badge says MIT but the licence bars redistribution.
 - [Halaska UI](../sites/halaska-ui.md): MIT React kit for AI products, pairing live sample screens with reusable interaction patterns and components.
-- [hamur](../sites/hamur.md): Unstyled accessible components with one shared core and five framework adapters — React, Vue, Svelte, Angular and Solid — under the MIT licence.
+- [hamur](../sites/hamur.md): Unstyled accessible components with one shared core and five framework adapters (React, Vue, Svelte, Angular and Solid) under the MIT licence.
 - [Headless UI](../sites/headless-ui.md): Tailwind Labs' small set of unstyled accessible React components, styled through data attributes.
 - [Heroicons (stale)](../sites/heroicons.md): Tailwind Labs' MIT set of 316 icons, each drawn in outline, solid, mini and micro sizes, with React and Vue packages.
 - [Heroicons Animated](../sites/heroicons-animated.md): 316 Heroicons outline icons with hover animations built on Motion, via shadcn registry, npm and llms.txt.
@@ -188,7 +188,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Loader Buttons](../sites/loader-buttons.md): 25 experimental loading-state buttons in WebGL, SVG, Canvas and CSS; no licence published.
 - [loading.dev](../sites/loading-dev.md): 27 small React 19 spinners that inherit currentColor, with a Markdown page per spinner.
 - [LocalMode UI](../sites/localmode-ui.md): MIT shadcn registry of local-first AI components and runnable browser demos for chat, RAG, vision, audio and privacy flows.
-- [lookup.design](../sites/lookup-design.md): Hand-indexed library of UI screenshots from named brands, searchable by component — hero, card, navigation — with a free tier and no filters by style.
+- [lookup.design](../sites/lookup-design.md): Hand-indexed library of UI screenshots from named brands, searchable by component (hero, card, navigation), with a free tier and no filters by style.
 - [Lucide](../sites/lucide.md): Community fork of Feather with 2,199 ISC-licensed stroke icons at review, official packages for most frameworks, llms.txt docs and shadcn's default.
 - [Lume](../sites/lume.md): HTML custom elements for 3D scenes, rendered with CSS3D, WebGL or both, from a small web graphics toolkit.
 - [Magic UI](../sites/magic-ui.md): 150+ animated React and Tailwind components and effects that install like shadcn/ui, positioned as its companion.
@@ -256,7 +256,7 @@ Component libraries, registries and design systems for building UI — from sing
 - [Re UI](../sites/re-ui.md): KeenThemes' shadcn registry with data grid, Gantt and calendar primitives, paid blocks and an MCP server.
 - [React Aria](../sites/react-aria.md): Adobe's unstyled React components and hooks with ARIA semantics, focus management, keyboard behaviour and i18n built in.
 - [React Bits](../sites/reactbits.md): Large catalogue of animated React components and WebGL backgrounds (GSAP, three.js, Framer Motion) with an llms.txt index.
-- [React Bits Pro](../sites/reactbits-pro.md): Paid library of animated React work — 230 components, 300 page blocks and 300 app-UI blocks — with a counted, category-by-category inventory.
+- [React Bits Pro](../sites/reactbits-pro.md): Paid library of animated React work (230 components, 300 page blocks and 300 app-UI blocks) with a counted, category-by-category inventory.
 - [React Email](../sites/react-email.md): Open-source React components for email, with a component catalogue, rendering to HTML and provider integrations.
 - [React Three Fiber](../sites/react-three-fiber.md): MIT React renderer that writes three.js scenes as JSX, with performance guides, llms-full.txt and a docs MCP.
 - [React95](../sites/react95.md): React component library recreating Windows 95 controls, with a Storybook, npm package and MIT-licensed software.
@@ -360,7 +360,7 @@ Component libraries, registries and design systems for building UI — from sing
 - Compare how several mature design systems name and structure the same component before fixing your own API (The Component Gallery).
 - Split a catalog into components (atoms), blocks (full sections) and templates (whole pages), each with its own level of "already assembled" (UIAble).
 - Extend an established registry model (like shadcn's) into a specific domain, such as maps, instead of only generic UI (mapcn).
-- Offer install at multiple depths — copy-paste, npm, CLI — so developers pick their own level of control (Aceternity UI).
+- Offer install at multiple depths (copy-paste, npm, CLI) so developers pick their own level of control (Aceternity UI).
 - Build agent-aware pieces (plan cards, citations, diffs) directly into the catalog for AI product interfaces (Kobra, Astryx).
 - Use hook-based plugin extension (sort, select, resize, tree) for complex components like tables instead of a growing prop list (Astryx).
 - Add a command palette to navigate a large catalog rather than relying on categories alone (UIAble).
@@ -377,10 +377,10 @@ Component libraries, registries and design systems for building UI — from sing
 
 ## Pitfalls
 
-- Copied-code libraries don't update automatically — you have to re-copy or manually merge changes later (shadcn/ui, mapcn).
+- Copied-code libraries don't update automatically: you have to re-copy or manually merge changes later (shadcn/ui, mapcn).
 - Heavier animation dependencies (Framer Motion, GSAP, three.js) add real bundle weight if many effects are used at once (Aceternity UI, React Bits, UIAble).
-- Community-submitted catalogs vary widely in accessibility and maintenance quality — check provenance before adopting (Uiverse, community galleries generally).
-- Some libraries carry restrictive licences (Commons Clause, proprietary tiers) — treat them as ideas and reference implementations, not code to repackage (React Bits, Kobra, Rare UI).
+- Community-submitted catalogs vary widely in accessibility and maintenance quality: check provenance before adopting (Uiverse, community galleries generally).
+- Some libraries carry restrictive licences (Commons Clause, proprietary tiers): treat them as ideas and reference implementations, not code to repackage (React Bits, Kobra, Rare UI).
 - Generated components are written for the stack you pick, not your existing components and tokens, so expect to restructure them (Screenshot to Code).
 - Small catalogues can pull in several extra dependencies per component; check the list before installing (Rare UI).
 - Many new shadcn-style registries are young, single-maintainer projects, and some namespaces aren't in shadcn's public directory, so the registry entry has to be added by hand (pdfcn, editorcn).

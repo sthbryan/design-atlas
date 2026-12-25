@@ -1,6 +1,6 @@
 ---
 title: Tally
-description: Form builder that sells restraint — plain type, a document you type into, and a free form before any signup.
+description: "Form builder that sells restraint: plain type, a document you type into, and a free form before any signup."
 url: https://tally.so
 type: website
 formats: product site · free form builder · unlimited forms and submissions · block editor opened from the page · llms.txt

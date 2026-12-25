@@ -1,6 +1,6 @@
 ---
 title: lookup.design
-description: Hand-indexed library of UI screenshots from named brands, searchable by component — hero, card, navigation — with a free tier and no filters by style.
+description: Hand-indexed library of UI screenshots from named brands, searchable by component (hero, card, navigation), with a free tier and no filters by style.
 url: https://lookup.design
 type: gallery
 formats: 900+ screenshots at review · 40+ brands · component tags such as hero, card, navigation, filters and footer · search with stable query URLs · grid and list views · newsletter

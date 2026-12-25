@@ -1,6 +1,6 @@
 ---
 title: hamur
-description: Unstyled accessible components with one shared core and five framework adapters — React, Vue, Svelte, Angular and Solid — under the MIT licence.
+description: Unstyled accessible components with one shared core and five framework adapters (React, Vue, Svelte, Angular and Solid) under the MIT licence.
 url: https://hamur.dev
 type: component-library
 formats: 79 unstyled components · five framework adapters from one core · per-adapter test counts published · installable packages per framework · early preview, not yet on npm at review

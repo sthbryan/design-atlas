@@ -7,7 +7,7 @@ order: 4
 
 # Navigation
 
-Navbars, menus and wayfinding patterns — how to structure the thing every page needs.
+Navbars, menus and wayfinding patterns: how to structure the thing every page needs.
 
 ## Start here
 
@@ -45,7 +45,7 @@ Navbars, menus and wayfinding patterns — how to structure the thing every page
 - [SEGD](../sites/segd.md): Project gallery from the Society for Experiential Graphic Design, covering wayfinding, signage, exhibition graphics and placemaking.
 - [ShiftBar](../sites/shiftbar.md): A small macOS menu-bar utility with an interactive browser demo for hiding and restoring a chosen span of status icons.
 - [Shochiku Games](../sites/shochiku-games.md): Japanese publisher site pairing a green-framed game carousel with a categorized catalog and image-led title pages.
-- [SSGOI](../sites/ssgoi.md): Page transitions for any router, named as a small vocabulary — zoom, drill, sheet, fade — with real apps rebuilt to demonstrate each.
+- [SSGOI](../sites/ssgoi.md): Page transitions for any router, named as a small vocabulary (zoom, drill, sheet, fade), with real apps rebuilt to demonstrate each.
 - [TailGrids](../sites/tailgrids.md): React and Tailwind library with blocks, Figma system, CLI, MCP server, llms.txt and a design.md; MIT core, paid Pro blocks.
 - [The Component Gallery](../sites/component-gallery.md): Reference that compares how 95 design systems name, structure and document the same 60 components.
 - [UI-Patterns.com](../sites/ui-patterns.md): A reference library that explains recurring interface and persuasion patterns with usage notes and screenshot examples.
@@ -58,7 +58,7 @@ Navbars, menus and wayfinding patterns — how to structure the thing every page
 
 ## Patterns worth reusing
 
-- Classify navigation by pattern type (mega menu, sidebar, full-screen, sticky) rather than only by industry — it maps directly to a concrete UX decision.
+- Classify navigation by pattern type (mega menu, sidebar, full-screen, sticky) rather than only by industry: it maps directly to a concrete UX decision.
 - Pair a pattern gallery with a short explanation of when to use each type, not just a picture of it.
 - Note explicitly what collapses into a hamburger menu, and at which breakpoint, when describing a reference to an agent.
 - A validated niche (like footers) can be cloned into a neighboring one (navbars) with the same filtering approach.
@@ -67,7 +67,7 @@ Navbars, menus and wayfinding patterns — how to structure the thing every page
 
 ## Pitfalls
 
-- Screenshots come from real products with their own branding — copy the structural pattern, not the visual identity.
+- Screenshots come from real products with their own branding: copy the structural pattern, not the visual identity.
 - A single source with no advanced filters (just "load more") should be paired with another for industry- or style-specific search.
 - No licence or pricing information is typically stated for this kind of gallery.
 - Rare UI's components are free but not plain MIT: shipped projects must show a visible credit link, and redistributing the components is not allowed.

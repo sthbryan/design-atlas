@@ -81,7 +81,7 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 - [Flowbase](../sites/flowbase.md): Subscription library of 3,500+ Webflow, Figma and Framer sections, wireframes, icons and illustrations; use tied to the plan.
 - [Font Library](../sites/font-library.md): Community font catalogue with 1,420 fonts at review, licence filters, specimen pages and an Atom feed.
 - [Font Squirrel](../sites/font-squirrel.md): Hand-picked library of free commercial-use fonts with a webfont generator and a font identifier.
-- [FontFridge](../sites/fontfridge.md): Google Fonts browser that filters by what type does — OpenType features, variable axes, writing systems, colour — with JSON catalogs for agents.
+- [FontFridge](../sites/fontfridge.md): Google Fonts browser that filters by what type does (OpenType features, variable axes, writing systems, colour), with JSON catalogs for agents.
 - [Fontshare](../sites/fontshare.md): 100 free families from Indian Type Foundry with a CSS/JSON API; 64 are proprietary with strict no-modify terms.
 - [Fontsource](../sites/fontsource.md): 2,381 open fonts at review packaged for self-hosting through npm, plus llms.txt, a read-only API and a versioned CDN.
 - [Frame](../sites/framegui.md): Free open-source native media workspace that converts video, audio and images with FFmpeg, processed locally.
@@ -279,8 +279,8 @@ Downloadable icons, illustrations, mockups, sounds and social or store-listing v
 
 ## Pitfalls
 
-- Distinctive styles (3D, hand-drawn) are easy to overuse — confirm the style fits the product's identity before committing to it broadly.
-- Several asset libraries leave licence terms unclear or unstated — verify before any commercial use.
+- Distinctive styles (3D, hand-drawn) are easy to overuse: confirm the style fits the product's identity before committing to it broadly.
+- Several asset libraries leave licence terms unclear or unstated: verify before any commercial use.
 - Icons optimized for medium sizes can lose clarity when rendered very small; check at your actual target size.
 - Proprietary marketplace licences add limits of their own: Craftwork's standard licence covers teams of up to 20 and bans use in templates you sell.
 - Sound should back up visual and ARIA feedback, never replace it; add a mute toggle and unlock audio only after a real user gesture (UI SFX).
