@@ -337,6 +337,16 @@ test('a redirect to a private address is refused and a loopback server still wor
   assert.match(away.stderr, /refusing 10\.255\.255\.1/);
 });
 
+test('a phone-width capture has a touch pointer, a desktop one does not', { timeout: 60000 }, async (t) => {
+  const { dir, tmp } = workspace(t);
+  const html = join(dir, 'touch.html');
+  writeFileSync(html, "<!doctype html><title>Touch</title><h1></h1><script>document.querySelector('h1').textContent = matchMedia('(pointer: coarse)').matches ? 'coarse' : 'fine'</script>");
+  const res = await start([`file://${html}`, '--local', '--both', '--facts', '--wait', '0', '--out', join(dir, 'shots')], tmp).done;
+  if (res.status === 3) return t.skip('no Chromium-based browser detected');
+  assert.equal(res.status, 0, res.stderr);
+  assert.deepEqual(JSON.parse(res.stdout).screenshots.map((s) => [s.name, s.facts.headings[0]]), [['desktop', 'fine'], ['mobile', 'coarse']]);
+});
+
 test('blocked pages and covering panels are reported, fixed page parts are not', { timeout: 90000 }, async (t) => {
   const { dir, tmp } = workspace(t);
   const page = (inner) => `<!doctype html><title>Shop</title><style>body { margin: 0 } .over { position: fixed; inset: 20% 10%; background: #fff }</style><h1>Shop</h1><p>${'Bread and cakes. '.repeat(80)}</p>${inner}`;
