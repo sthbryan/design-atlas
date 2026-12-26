@@ -97,7 +97,7 @@ Before code, answer in writing: would a generic prompt for this surface produce 
 2. Compare your plan with the default on six axes: page structure, type, palette, signature element, imagery and motion. An axis the default says nothing about is not a match. Put the comparison in your reply, one line per axis.
 3. If three or more axes match, revise and say what changed. Traits the brief asked for do not count as matches. Every other trait of the stock version does count.
 4. Confirm the plan has at least one element that only this product could have.
-5. Add any revision to DESIGN.md. Rerun the validator only for the strict format.
+5. Add any revision to DESIGN.md. When the brief asks for a trait this skill would avoid, name it once in the Overview with the reason. Rerun the validator only for the strict format.
 
 ### 5. Build with tokens, not values
 
@@ -153,7 +153,7 @@ Search the changed files for each pattern, or run design-atlas-studio's `scripts
 | `background-clip: text` with a gradient on a heading or number | Solid ink, with emphasis from size or weight |
 | `outline: none` or `outline: 0` with no `:focus-visible` style | Add the focus ring from [references/accessibility.md](references/accessibility.md) |
 | Motion with no reduced-motion path (M11) | Move it inside the opt-in query from [references/motion.md](references/motion.md) |
-| A colour literal (`#`, `rgb(`, `oklch(`) in a component where a token exists | Use or add the role token |
+| A colour literal (`#`, `%23` in a data URI, `rgb(`, `oklch(`, an SVG `stop-color`) in a component where a token exists | Use or add the role token |
 | An em dash (U+2014) in UI copy you wrote (T11) | A comma, a colon or a new sentence |
 | More than one eyebrow per page, or an eyebrow that repeats its heading (T12) | Delete it and move any fact into the heading |
 | A number, logo, quote or rating with no source and no visible placeholder label | Real data or a labelled placeholder |
