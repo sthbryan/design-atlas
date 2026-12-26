@@ -418,3 +418,21 @@ test('--motion scrolls an app shell and groups elements that jump together', { t
 test('--help lists --motion', () => {
   assert.match(run('--help').stdout, /--motion\s/);
 });
+
+test('rows, hidden controls and arrows are not reported, and menus that open on press are not dead', { timeout: 90000 }, async (t) => {
+  const shots = await workspace(t).capture(`${PLAIN}<style>.row { display: grid; grid-template-columns: 200px 600px 200px; width: 1200px } .sr { position: absolute; width: 1px; height: 1px; overflow: hidden }</style>
+<a class="sr" href="#main">Skip to content</a>
+<ul id="main"><li class="row"><a href="#a">Iconoir icon library</a><span>An open icon set with a consistent stroke, a Figma file and React packages.</span><span>Reviewed in December</span></li></ul>
+<p id="real" style="width: 1100px">A real paragraph that runs the whole width of the page, so its lines are far longer than eighty characters each.</p>
+<p>Docs <span>↗</span></p><p><span>🚀</span></p>
+<button id="menu">Options</button><div id="m" hidden>Rename</div><button id="edit">Edit</button><p id="s"></p>
+<script>menu.addEventListener('pointerdown', () => { m.hidden = !m.hidden }); edit.addEventListener('click', () => { s.textContent = 'You have unsaved changes' });</script>`, '--probe', '--facts', '--click-log');
+  if (!shots) return t.skip('no Chromium-based browser detected');
+  const [{ probe, facts, clicks }] = shots;
+  assert.deepEqual(probe.long_lines.samples.map((item) => item.selector), ['#real']);
+  assert.ok(!probe.small_targets.samples.some((item) => item.text === 'Skip to content'));
+  assert.deepEqual(facts.emoji_icons.map((item) => item.text), ['🚀']);
+  const by = Object.fromEntries(clicks.map((item) => [item.selector, item]));
+  assert.equal(by['#menu'].dead, false);
+  assert.equal(by['#edit'].fake_success, false);
+});

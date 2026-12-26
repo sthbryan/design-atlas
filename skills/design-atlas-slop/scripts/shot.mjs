@@ -986,7 +986,7 @@ function pageProbe(cssPath, pageTools, MAX_PIXEL) {
     }
     const width = r.width - (parseFloat(style.paddingLeft) || 0) - (parseFloat(style.paddingRight) || 0);
     const chars = Math.round(width / (0.5 * fs));
-    if (chars > 80 && text.length > 80) {
+    if (chars > 80 && text.length > 80 && !/flex|grid/.test(style.display)) {
       long.count += 1;
       if (long.samples.length < SAMPLES) long.samples.push({ selector: cssPath(el), chars_per_line: chars, width: Math.round(width), font_size: round(fs), text: clip(text) });
     }
@@ -1016,6 +1016,7 @@ function pageProbe(cssPath, pageTools, MAX_PIXEL) {
       if (inText) continue;
     }
     const r = el.getBoundingClientRect();
+    if (r.width <= 1 || r.height <= 1) continue;
     if (r.width < 44 || r.height < 44) targets.under_44 += 1;
     if (r.width < 24 || r.height < 24) {
       targets.count += 1;
@@ -1223,6 +1224,7 @@ function pageFacts(cssPath, pageTools) {
     return hex(page);
   };
   const EMOJI = /^(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}|\uFE0F|\u200D|\s)+$/u;
+  const SYMBOL = /^[©®™\u2190-\u21FF\u2934\u2935\u2B05-\u2B07\s]+$/u;
 
   const fontChars = new Map();
   const headingFonts = new Map();
@@ -1249,7 +1251,7 @@ function pageFacts(cssPath, pageTools) {
       const ink = parse(s.webkitTextFillColor || s.color);
       if (ink && ink[3] > 0) bump(textColours, hex(composite(el, ink)), text.length);
       if (/^h[1-3]$/.test(el.localName) || el.closest('h1,h2,h3')) bump(headingFonts, firstFamily(s.fontFamily), text.length);
-      if (!seen.has(el) && EMOJI.test(text) && text.length <= 4 && emojiIcons.length < 20) {
+      if (!seen.has(el) && EMOJI.test(text) && !SYMBOL.test(text) && text.length <= 4 && emojiIcons.length < 20) {
         seen.add(el);
         emojiIcons.push({ selector: cssPath(el), text });
       }
@@ -1537,6 +1539,13 @@ function pageClickStart(index) {
   });
   state.observer.observe(document.documentElement, { subtree: true, childList: true, attributes: true, characterData: true });
   try {
+    const at = el.getBoundingClientRect();
+    const init = { bubbles: true, cancelable: true, composed: true, view: window, button: 0, clientX: at.left + at.width / 2, clientY: at.top + at.height / 2 };
+    const pointer = { ...init, pointerId: 1, pointerType: 'mouse', isPrimary: true };
+    el.dispatchEvent(new PointerEvent('pointerdown', { ...pointer, buttons: 1 }));
+    el.dispatchEvent(new MouseEvent('mousedown', { ...init, buttons: 1 }));
+    el.dispatchEvent(new PointerEvent('pointerup', pointer));
+    el.dispatchEvent(new MouseEvent('mouseup', init));
     el.click();
   } catch {}
   return { ok: true };
@@ -1625,7 +1634,7 @@ async function runClickLog(cdp, url, state, remaining) {
         navigated,
         requests,
         dead: !domChanged && !navigated && requests === 0,
-        fake_success: domChanged && requests === 0 && /sent|saved|success|thank you|done/i.test(ended.added || ''),
+        fake_success: domChanged && requests === 0 && /\b(?:sent|saved|success\w*|thank you|done)\b/i.test(ended.added || ''),
       };
       clicks.push(entry);
       if (navigated && i < targets.length - 1) {
