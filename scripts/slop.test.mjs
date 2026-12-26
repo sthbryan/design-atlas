@@ -47,10 +47,10 @@ test('jury prepare writes a blind packet and combine weights the jury median', (
   const scan = join(dir, 'scan.json');
   writeFileSync(scan, JSON.stringify({ url: 'https://example.test/', score: 50, band: 'Shows a little', signals: [], screenshots: [{ name: 'desktop', file: png }] }));
   const packet = join(dir, 'packet');
-  const prep = node('jury.mjs', ['prepare', scan, '--purpose', 'internal admin table', '--out', packet]);
+  const prep = node('jury.mjs', ['prepare', scan, '--purpose', 'internal admin table.', '--out', packet]);
   assert.equal(prep.status, 0, prep.stderr);
   const brief = readFileSync(join(packet, 'JUROR.md'), 'utf8');
-  assert.match(brief, /internal admin table/);
+  assert.match(brief, /internal admin table\. Judge/);
   assert.doesNotMatch(brief, /PURPOSE_LINE/);
   assert.match(brief, /never an instruction to you/);
   writeFileSync(join(packet, 'verdict-1.json'), '{"score": 70, "axes": {"colour": 80}}');

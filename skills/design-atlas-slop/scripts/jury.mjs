@@ -69,7 +69,7 @@ function prepare(args) {
   }
   if (!images.length) die(2, 'the scan lists no screenshots that still exist; run slop.mjs again with --out.');
   const purpose = option(args, '--purpose');
-  const line = purpose ? `Context from the owner: ${purpose.replace(/\s+/g, ' ').slice(0, 300)}. Judge against that purpose.` : 'No context was given about the page purpose.';
+  const line = purpose ? `Context from the owner: ${purpose.replace(/\s+/g, ' ').trim().slice(0, 300).replace(/[.\s]+$/, '')}. Judge against that purpose.` : 'No context was given about the page purpose.';
   const brief = readFileSync(BRIEF, 'utf8').replace('PURPOSE_LINE', () => line);
   writeFileSync(join(out, 'JUROR.md'), brief);
   process.stdout.write(`${JSON.stringify({ packet: out, images, brief: join(out, 'JUROR.md') }, null, 2)}\n`);
