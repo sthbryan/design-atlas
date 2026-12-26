@@ -13,7 +13,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 
 - [Laws of UX](../sites/laws-of-ux.md): 30 named psychology principles with takeaways and origins, served as `llms.txt` and markdown for agents.
 - [Inclusive Components](../sites/inclusive-components.md): Heydon Pickering's in-depth posts on building common components accessibly, each ending in a checklist.
-- [UI Playbook (stale)](../sites/ui-playbook.md): nine component "plays" listing the states, traps and ARIA rules each one needs.
+- [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md): the W3C reference for the roles, states and keyboard behaviour each widget needs, with a working example per pattern.
 - [Detail (detail.design)](../sites/detail-design.md): about 130 curated interface details across interaction, copy, accessibility and motion, with an agent skill for polish passes.
 - [User Interface Wiki](../sites/user-interface-wiki.md): demo-rich articles on motion, sound and type, packaged as a 152-rule agent skill with citable rule IDs.
 
@@ -30,6 +30,7 @@ Principles, guidelines, checklists and pattern libraries for how interfaces shou
 - [antislop-ui](../sites/antislop-ui.md): Purpose-gated UI rules, honesty gates and an evidence-backed Delivery Gate, including dashboard tells.
 - [Appllama](../sites/appllama.md): iOS app screen and flow archive with recorded walkthroughs, screen details and cross-app comparisons.
 - [Arche Directory](../sites/arche-directory.md): Hand-picked sites, 11,219 sections and web-app flows and UI elements, free to browse; Arche MCP and web apps in Pro at $7/month.
+- [ARIA Authoring Practices Guide](../sites/aria-authoring-practices.md): W3C reference for accessible widgets: the roles, states and keyboard behaviour each pattern needs, with a working example to compare against.
 - [Atlassian Design](../sites/atlassian-design.md): Atlassian's design system: tokens, primitives, component guidelines and accessibility rules, with llms.txt files for agents.
 - [AURAI LAB](../sites/aurai.md): Shanghai creative studio with a pearl-toned editorial homepage and a public CityWalk product demo.
 - [Auri (auri.ai)](../sites/auri.md): Interactive demos of an AI keyboard, visual chat and notes show how assistant features can fit into everyday writing flows.
