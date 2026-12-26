@@ -11,6 +11,7 @@ Typography carries most of the interface. Get the scale, line-height, weight and
 - [Measure and wrapping](#measure-and-wrapping)
 - [Numerals and data](#numerals-and-data)
 - [Truncation and overflow](#truncation-and-overflow)
+- [Chinese, Japanese and Korean](#chinese-japanese-and-korean)
 - [Links, punctuation and detail](#links-punctuation-and-detail)
 - [Accessibility and performance](#accessibility-and-performance)
 
@@ -104,6 +105,17 @@ Rules:
 - Truncate where content is genuinely secondary (long file names, URLs in a table). Do not truncate the primary heading or the answer the user came for.
 - Prefer wrap over truncation for error messages, field labels and anything the user must act on.
 - When text is clamped in a card, keep the whole card or title link accessible; do not hide the only route to the detail.
+
+## Chinese, Japanese and Korean
+
+The sizes, weights and tracking above were set for Latin text. When the interface is in one of these languages, these points win:
+
+- Choose a family drawn for the script and confirm in the browser that it is the one rendering. With a Latin family alone, every character falls back to whatever the device has.
+- Set `lang` precisely (`ko`, `ja`, `zh-Hans`, `zh-Hant`). The three languages share code points that are drawn differently, and the browser uses `lang` to pick the shapes and the line-breaking rules.
+- Korean breaks lines between words: `word-break: keep-all`, with `overflow-wrap: anywhere` for long links. Don't use `keep-all` for Japanese or Chinese, which break between characters; there, `line-break: strict` keeps small kana and closing punctuation off the start of a line.
+- Mark emphasis with weight or colour. These scripts have no italic, so the browser slants the glyphs.
+- Leave body tracking at 0 and give lines a little more height than Latin at the same size, because the characters fill their box. Dense strokes need a clear weight step between heading and body.
+- Subsets are large. Use a font served in `unicode-range` slices instead of preloading a whole file.
 
 ## Links, punctuation and detail
 
