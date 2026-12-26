@@ -1326,7 +1326,11 @@ function pageFacts(cssPath, pageTools) {
     while (section.parentElement && section.parentElement !== document.body && section.parentElement.getBoundingClientRect().height < viewH * 1.4) section = section.parentElement;
     const hs = getComputedStyle(firstH1);
     const hr = firstH1.getBoundingClientRect();
-    const centred = hs.textAlign === 'center' || Math.abs(hr.left + hr.width / 2 - viewW / 2) < viewW * 0.05;
+    const words = document.createRange();
+    words.selectNodeContents(firstH1);
+    const ink = words.getBoundingClientRect();
+    const oneLine = ink.height < 1.5 * Math.max(...[...words.getClientRects()].map((r) => r.height));
+    const centred = /center$/.test(hs.textAlign) || (oneLine && ink.width < viewW * 0.8 && Math.abs(ink.left + ink.width / 2 - viewW / 2) < viewW * 0.05);
     const ctas = [...section.querySelectorAll('a, button')].filter((el) => top(el) > top(firstH1) && top(el) - top(firstH1) < viewH && ctaLike(el));
     const before = [...section.querySelectorAll('span, div, a, p')].filter((el) => {
       const r = el.getBoundingClientRect();
