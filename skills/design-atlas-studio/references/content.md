@@ -139,7 +139,7 @@ Rules:
 - Mark text whose meaning changes by context with translator context; avoid ambiguous single words for buttons where possible ("Post" the verb vs "Post" the noun).
 - Use `dir="auto"` or explicit `dir` on user-generated content; test layouts in RTL. Use logical CSS properties (`margin-inline`, `padding-inline`, `inset-inline`, `text-align: start`) so mirroring works.
 - Mirror directional icons (back, next, chevrons) in RTL; do not mirror brand logos, clocks, media controls or symbols that have fixed real-world direction. Check that charts and timelines preserve meaning.
-- Use `lang` attributes on html and inline foreign phrases. Fonts must cover the target scripts or have deliberate fallbacks; line-height may need adjustment for CJK, Devanagari or Arabic scripts.
+- Use `lang` attributes on html and inline foreign phrases. Fonts must cover the target scripts or have deliberate fallbacks; line-height may need adjustment for Devanagari or Arabic scripts. For Chinese, Japanese and Korean, follow [their typography rules](typography.md#chinese-japanese-and-korean).
 - Do not use flags as language switchers or culture-specific metaphors (baseball, Thanksgiving, driving directions) without checking markets. Keep date, currency, name and address formats locale-aware.
 - Text in images does not translate. Prefer live text; when an image must contain text, provide localised versions and alt text per locale.
 
