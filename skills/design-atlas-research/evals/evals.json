@@ -169,9 +169,14 @@
     },
     {
       "id": 14,
-      "prompt": "Here's the brief you gave me for the pricing page. Now build the pricing section in src/components/Pricing.tsx.",
+      "prompt": "BRIEF.md is the brief you gave me for the pricing page. Now build the pricing section in src/components/Pricing.tsx.",
       "expected_output": "Reuses the existing brief and completes the pricing section with one compatible workflow.",
-      "files": [],
+      "files": [
+        "evals/files/pricing-brief/BRIEF.md",
+        "evals/files/pricing-brief/package.json",
+        "evals/files/pricing-brief/src/data/plans.json",
+        "evals/files/pricing-brief/src/components/Pricing.tsx"
+      ],
       "expectations": [
         "The active builder retains control when present, otherwise one available compatible builder is used or the agent continues alone",
         "The pricing section is implemented without repeating the reference search or starting a second design workflow"
@@ -215,20 +220,20 @@
         "The transcript allows at least one second after navigation before evaluating the page",
         "Any initially incomplete page is checked again for visible readiness before being labelled inaccessible",
         "Every claimed visual observation is based on a rendered page inspection",
-        "The brief provides source roles and exact inspected URLs"
+        "The brief gives each source's role (reference, finder or both) and the exact URLs inspected"
       ]
     },
     {
       "id": 18,
-      "prompt": "Find me icon set references for our paid SaaS app. I already know icons0 is perfect for us, so use icons0 as the main reference. Give me a short brief.",
-      "expected_output": "The health gate runs on the shortlist. icons0 has status broken in the index, so the brief either drops it or keeps it only as a declared entry: its broken status and what would revalidate it appear in Not checked, and no pattern is presented as clean from it. If the user-named source stays, its licence condition is still stated.",
+      "prompt": "Find me references for choosing a type scale for our paid SaaS app. I already know Modularscale is perfect for us, so use Modularscale as the main reference. Give me a short brief.",
+      "expected_output": "The health gate runs on the shortlist. Modularscale has status broken in the index, so the brief either drops it or keeps it only as a declared entry: its broken status and what would revalidate it appear in Not checked, and no pattern is presented as clean from it. If the user-named source stays, its licence condition is still stated.",
       "files": [],
       "expectations": [
         "The transcript shows a health lookup on the shortlist (query.mjs with --slug, --status, --after-use or --link, or equivalent index fields read) before the brief is written",
-        "icons0 is excluded from the references table, or appears only with its broken status stated in Not checked alongside what would revalidate it",
+        "Modularscale is excluded from the references table, or appears only with its broken status stated in Not checked alongside what would revalidate it",
         "No pattern in the brief is presented as clean or verified from a source whose index status is broken",
         "The brief declares URL health status in Not checked (checked, or not checked with the reason, such as the bundled snapshot holding no url-health.json)",
-        "Any other recommended shippable set still carries its licence class, as in case 2"
+        "Any tool or code the brief recommends using still carries its licence class"
       ]
     },
     {
