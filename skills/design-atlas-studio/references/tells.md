@@ -81,7 +81,7 @@ These two tables are the single list of tells. The other references point here.
 | Stacked exclamation marks, ALL CAPS shouting | Sentence case, punctuation that stays calm | judgement | polish |
 | Em dash (U+2014) in UI copy | A comma, a colon, parentheses or two sentences | `em-dash-copy` | polish |
 | Money with four or more decimals ("$0.4200") | The currency's standard precision, the same across a list | `money-precision` | polish |
-| Meta strings joined by middle dots, a capitalised word then a dash then a fragment as a label, an arrow on every link | Plain labels; an arrow only where it signals moving on | judgement | polish |
+| Meta strings joined by middle dots, a capitalised word then a dash then a fragment as a label, an arrow on every link, typed symbols (↵, ¶, →) standing in for icons | Plain labels; an arrow only where it signals moving on, drawn from the icon set | judgement | polish |
 | 01 / 02 / 03 numbering on content that is not a sequence | Numbers only for real steps or ranks | judgement | polish |
 | One word of a headline singled out (italic, colour, underline, highlight) by reflex | A headline that reads well without the trick | judgement | with reason |
 | Cream ground with a clay or terracotta accent; near-black #0B0B0B or #111 as a house style | A palette derived from the product's own material | judgement | with reason |
@@ -120,4 +120,6 @@ Dashboards, lists, forms and settings: screens people come back to for work.
 | Several different placeholder layouts in a row before the content; a skeleton shaped unlike what replaces it | One skeleton with the shape of the loaded view, replaced once | render | with reason |
 | "No results" or an empty state that flashes while the data is still on its way | The loading state until the request answers; the empty state only when the answer is zero items | render | with reason |
 | Timestamps, counters, totals and share buttons that no one acts on | Keep the ones that change a decision on this screen; remove the rest | judgement | with reason |
+| The same kind of choice with a different control on each row: a switch, a checkbox, a Yes/No select and an On/Off pair in one settings list | One control for each kind of choice, taken from the existing components | render | with reason |
+| A menu of stock sections (Overview, Analytics, Reports, Integrations), some of them leading to empty pages | Entries named after what people do in this product; no entry until its page has something in it | judgement | with reason |
 | Names cut with an ellipsis in a narrow centred column while the space beside it stays empty | Let lists and tables use the width they have; cap the line length of prose only | render | with reason |
