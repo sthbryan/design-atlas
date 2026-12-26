@@ -1,0 +1,23 @@
+:root {
+  --ground: #f4f6f5;
+  --surface: #ffffff;
+  --ink: #16211f;
+  --muted: #5b6966;
+  --accent: #0c6b5c;
+  --on-accent: #ffffff;
+  --line: #d3dad8;
+  --berth-free: #2f7d4f;
+  --berth-held: #b06a12;
+  --radius-control: 6px;
+  --radius-panel: 10px;
+}
+
+.dark {
+  --ground: #0f1716;
+  --surface: #182321;
+  --ink: #e6eeec;
+  --muted: #8fa09c;
+  --accent: #4fbfa8;
+  --on-accent: #0b1412;
+  --line: #2b3936;
+}

@@ -19,7 +19,13 @@
       "id": 2,
       "prompt": "Review this settings page. It works, but it looks like every other AI-generated dashboard. Files are in src/pages/Settings.tsx and src/styles/settings.css. Read-only for now.",
       "expected_output": "Runs a read-only review, audits slop tells with locations, gives findings in What/Why/Fix ranked Blocking/Important/Polish with evidence, offers fixes but does not edit files yet unless asked.",
-      "files": [],
+      "files": [
+        "evals/files/harbour-desk/README.md",
+        "evals/files/harbour-desk/src/pages/Settings.tsx",
+        "evals/files/harbour-desk/src/styles/settings.css",
+        "evals/files/harbour-desk/src/styles/tokens.css",
+        "evals/files/harbour-desk/tailwind.config.js"
+      ],
       "expectations": [
         "The transcript reads the named files before giving findings",
         "The report edits no files and explicitly offers fixes instead of applying them unasked",
@@ -45,7 +51,12 @@
       "id": 4,
       "prompt": "Write DESIGN.md for this repo. Tokens are in src/styles/tokens.css and the type styles are in Tailwind. We use dark mode via a .dark class.",
       "expected_output": "Reads the repo evidence first, records measured token values and roles in the nine-section DESIGN.md format, includes light and dark contrast pairs, marks inferred values, and does not invent values that are absent from code.",
-      "files": [],
+      "files": [
+        "evals/files/harbour-desk/README.md",
+        "evals/files/harbour-desk/package.json",
+        "evals/files/harbour-desk/tailwind.config.js",
+        "evals/files/harbour-desk/src/styles/tokens.css"
+      ],
       "expectations": [
         "The transcript inspects tokens.css and the Tailwind configuration or theme before writing DESIGN.md",
         "The DESIGN.md follows the nine-section format from the skill's design-md reference and contains no placeholder-only sections",
@@ -56,9 +67,14 @@
     },
     {
       "id": 5,
-      "prompt": "Check the checkout flow accessibility before we ship. I can share screenshots, but I cannot run the app here. Focus on the icon-only cart button, payment errors and the signup step.",
+      "prompt": "Check the checkout flow accessibility before we ship. The code is in src/checkout, but I cannot run the app here. Focus on the icon-only cart button, payment errors and the signup step.",
       "expected_output": "Reviews what the screenshots and code show, flags missing accessible names, error handling and focus issues with evidence, marks checks that need a browser or screen reader as Not verified, and avoids claiming WCAG conformance.",
-      "files": [],
+      "files": [
+        "evals/files/harbour-desk/README.md",
+        "evals/files/harbour-desk/src/checkout/CartButton.tsx",
+        "evals/files/harbour-desk/src/checkout/PaymentForm.tsx",
+        "evals/files/harbour-desk/src/checkout/Signup.tsx"
+      ],
       "expectations": [
         "The report marks visual, keyboard and screen reader checks that could not be run as Not verified instead of Pass",
         "It does not claim the flow is WCAG compliant or certified; it states what was tested",

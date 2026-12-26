@@ -1,0 +1,12 @@
+.settings { max-width: 1180px; margin: 0 auto; padding: 37px 24px; }
+.eyebrow { font-size: 11px; letter-spacing: 0.18em; color: #a78bfa; }
+.settings-title { font-size: 44px; background: linear-gradient(90deg, #6366f1, #a855f7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.settings-sub { color: #a3a9b5; margin-bottom: 42px; }
+.card { padding: 20px; margin-bottom: 26px; border: 1px solid #e5e7eb; border-radius: 24px; box-shadow: 0 20px 40px rgb(99 102 241 / 0.15); }
+.card-inner { padding: 22px; border: 1px solid #eef0f4; border-radius: 24px; background: #fafbff; }
+.icon-chip { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: #ede9fe; }
+.primary { padding: 11px 20px; border: 0; border-radius: 999px; color: #fff; background: linear-gradient(90deg, #6366f1, #a855f7); transition: all 0.3s; }
+.primary:hover { transform: scale(1.05); }
+input { width: 100%; padding: 9px 12px; border: 1px solid #e5e7eb; border-radius: 8px; outline: none; }
+.toggle { width: 36px; height: 18px; border-radius: 999px; background: #d1d5db; }
+.toggle.on { background: #8b5cf6; }
