@@ -51,7 +51,8 @@ const HELP = `Usage: node scripts/deal.mjs --seed "<project> <date>" [options]
 Deals one starting point per axis for an open visual direction, so two briefs
 don't begin from the same habits. The same seed always deals the same hand. It
 names decisions, never values: colours, fonts and sizes still come from the
-subject and the references. Works offline and writes nothing.
+subject and the references. The no-pictures treatment is replaced when another
+axis needs pictures. Works offline and writes nothing.
 
 Options:
   --seed TEXT        project name and date; with no name, the sector and place
@@ -101,10 +102,19 @@ const unknown = redeal.filter((a) => !AXES[a]);
 if (unknown.length) die(`unknown axis ${unknown.join(', ')}; use ${Object.keys(AXES).join(', ')}.`);
 if (redeal.length > 2) die('redeal at most two axes; with more, the hand is just your own habits again.');
 
+const PICTURES = [AXES.ground[3], AXES.opening[1], AXES.opening[6]];
+const NO_PICTURES = AXES.treatment[1];
 const hand = {};
 for (const [axis, options] of Object.entries(AXES)) {
   const first = hash(`${seed}\u0000${axis}`) % options.length;
   const step = 1 + (hash(`${seed}\u0000${axis}\u0000again`) % (options.length - 1));
-  hand[axis] = options[redeal.includes(axis) ? (first + step) % options.length : first];
+  const needsPictures = Object.values(hand).some((option) => PICTURES.includes(option));
+  const settle = (i) => (needsPictures && options[i] === NO_PICTURES ? (i + 1) % options.length : i);
+  let drawn = settle(first);
+  if (redeal.includes(axis)) {
+    const again = settle((first + step) % options.length);
+    drawn = again === drawn ? settle((again + 1) % options.length) : again;
+  }
+  hand[axis] = options[drawn];
 }
 process.stdout.write(`${JSON.stringify({ seed, hand, redealt: redeal }, null, 2)}\n`);
