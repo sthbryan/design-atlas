@@ -305,7 +305,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Tiger Dingsun](../sites/tiger-dingsun.md): A brutalist portfolio with experimental layout and bold, raw typography.
 - [Tilda](../sites/tilda.md): Website builder built on a library of 550+ pre-designed blocks, with a free canvas editor and typography handled block by block.
 - [Tinloof](../sites/tinloof.md): A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.
-- [Toggl Timesheets Magazine](../sites/toggl-timesheets.md): A magazine-style site with brutalist design, mini-games and a playful, raw feel.
+- [Toggl Timesheets Magazine (broken)](../sites/toggl-timesheets.md): A magazine-style site with brutalist design, mini-games and a playful, raw feel.
 - [Tokyo TDC](../sites/tokyo-tdc.md): Tokyo Type Directors Club award archive from 1990 to today, with winning works, exhibitions and annual awards.
 - [Too Much Type](../sites/too-much-type.md): Experimental type foundry and specimen lab with interactive variable fonts, browser controls and downloadable font projects.
 - [Tooooools](../sites/tooooools.md): Free lo-fi effects for photos and video: dithering, stippling, halftone, CRT, ASCII, with SVG export.

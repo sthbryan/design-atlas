@@ -10,9 +10,8 @@ agent: [mcp, registry]
 pricing: free
 licence: free (Ko-fi donations). The app's code is MIT (GitHub `marcoripa96/i0`, about 150 stars). Each icon keeps its original collection's licence. Most are permissive, but some sets on the site use attribution or copyleft licences (Emoji One under CC BY, Dashicons under GPL, for example), so filter by licence before shipping.
 licence_class: mixed
-reviewed: 2026-11-26
-status: broken
-note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06 and 2026-12-15).
+reviewed: 2026-12-26
+status: active
 related: [iconoir, 3dicons, animated-icons, useanimations, shadcn-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [icons](../topics/icons.md), [assets](../topics/assets.md), [agents-and-prompts](../topics/agents-and-prompts.md)
@@ -34,7 +33,7 @@ icons0 is a fast search engine over the open-source icon sets collected by Iconi
 - **Filters** by collection, category and licence, with per-collection icon counts.
 - **Copy formats**: raw SVG, a typed React component, or a shadcn install command.
 - **Batch fetch** of up to 20 icons in one request.
-- **Stats page** showing what agents actually fetch over MCP (about 2,000 icons from 29 clients since 8 August at review, dominated by Lucide).
+- **Stats page** showing what agents actually fetch over MCP (about 2,000 icons from 29 clients since 8 August at the November review, dominated by Lucide).
 
 ## Using it with agents
 

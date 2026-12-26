@@ -44,7 +44,7 @@ Icon sets for interfaces and marketing pages, from outline SVG systems to animat
 - [IconMind](../sites/iconmind.md): 5,287 open-source icons for AI-era software, in outline and duotone across three weights.
 - [Iconoir](../sites/iconoir.md): 1,671 MIT SVG icons (regular + solid) with React, Vue, React Native, Flutter, Swift, CSS, Figma and Framer.
 - [Icons.download](../sites/icons-download.md): 275 hand-drawn UI icons in 16 styles (weight, fill, corner), free SVG and Figma.
-- [icons0 (broken)](../sites/icons0.md): Hybrid search over roughly 200k Iconify icons with a licence filter, a shadcn registry and a token-gated MCP.
+- [icons0](../sites/icons0.md): Hybrid search over roughly 200k Iconify icons with a licence filter, a shadcn registry and a token-gated MCP.
 - [Icons8 MCP](../sites/icons8-mcp.md): Icons8's MCP server for AI agents: icon and illustration search with one style per project, PNG free (at review).
 - [Iconsax](../sites/iconsax.md): Vuesax's six-style icon library with 40k+ icons, a free no-auth MCP server, a web component and a Pro sync CLI.
 - [IconScout](../sites/iconscout.md): Marketplace of 15M+ icons, Lottie animations, illustrations and 3D assets, with AI generators, API and MCP for agent workflows.

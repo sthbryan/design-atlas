@@ -312,7 +312,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [The Wright Books](../sites/wright-books.md): Exeter accountant and bookkeeper site with a giant Manrope headline, ledger-line background, pick-and-mix prices and an llms.txt.
 - [Tiger Dingsun](../sites/tiger-dingsun.md): A brutalist portfolio with experimental layout and bold, raw typography.
 - [Tinloof](../sites/tinloof.md): A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.
-- [Toggl Timesheets Magazine](../sites/toggl-timesheets.md): A magazine-style site with brutalist design, mini-games and a playful, raw feel.
+- [Toggl Timesheets Magazine (broken)](../sites/toggl-timesheets.md): A magazine-style site with brutalist design, mini-games and a playful, raw feel.
 - [Tokokino](../sites/tokokino.md): A browser editor with reusable device-frame, screenshot and animated product-demo compositions.
 - [Toteme](../sites/toteme.md): A fashion site built on a strict grid, where product imagery does all the work and text stays minimal.
 - [Toukana Interactive](../sites/toukana-interactive.md): Indie studio site with a split game carousel, numbered project stories and colorful game art framing clear platform links.
