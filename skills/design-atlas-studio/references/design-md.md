@@ -105,7 +105,7 @@ Every value in angle brackets is a decision for this project. Take it from the p
 
 **Colour.** Roles, not swatches with names like "blue". Include every colour used in components. Record both themes and a contrast pair for every foreground/background use, with the computed ratio. Note which neutrals are tinted and how. If the brand has a secondary colour, name its job.
 
-**Typography.** Families with fallback stacks, role scale, weights actually loaded, and usage rules. Include tracking and line-height with each role. Name any font substitutes or system stacks. Note that only used weights are loaded.
+**Typography.** Families with fallback stacks and the licence of each font, role scale, weights actually loaded, and usage rules. Include tracking and line-height with each role. Name any font substitutes or system stacks. Note that only used weights are loaded.
 
 **Space and shape.** Spacing steps and what each step is for; container widths; radius roles; breakpoint values. If the design has a distinct shape language (sharp corners, pill chips only), say it and say why.
 
