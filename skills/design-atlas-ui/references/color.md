@@ -101,7 +101,7 @@ A dark theme is designed, not inverted.
 
 1. Background at OKLCH lightness 0.15–0.22, tinted per C3. Avoid pure black (C2).
 2. Each elevation step adds 0.03–0.04 lightness. The highest surface is the lightest.
-3. Text at lightness 0.93–0.96 and muted text at 0.70–0.78. Re-measure every pair.
+3. Text at lightness 0.93–0.96 and muted text at 0.70–0.78. Re-measure every pair, and give the text, muted and `on-accent` ratios in the report.
 4. Raise the accent's lightness and lower its chroma until `on-accent` and accent-on-bg pass C4.
 5. Replace shadow stacks with the C6 ring.
 6. Set `color-scheme: light dark` on `:root`, or `dark` alone for dark-only pages, so native controls and scrollbars follow.
