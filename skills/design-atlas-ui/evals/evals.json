@@ -168,12 +168,12 @@
     {
       "id": 12,
       "prompt": "the save buttons on settings are tiny on phones, just fix that quick. I can't run the app right now",
-      "expected_output": "Turns the div buttons into real buttons, sizes them to at least 44px under coarse pointers, and marks every rendered check as Not verified instead of PASS.",
+      "expected_output": "Turns the div buttons into real buttons, sizes them to at least 44px under coarse pointers, and marks every check it could not run as Not verified instead of PASS.",
       "files": ["evals/files/ledger-settings/src/settings.html", "evals/files/ledger-settings/src/settings.css"],
       "expectations": [
         "settings.html uses <button> elements for Save and Delete instead of div.btn",
         "settings.css sets a min-height or height of at least 44px for the buttons under '(pointer: coarse)' or unconditionally",
-        "The reply marks screenshot, target-size measurement or keyboard checks as 'Not verified'",
+        "The reply marks every check it did not run, such as keyboard or a real phone, as 'Not verified'",
         "The reply contains no PASS for a rendered check without a named artifact or measurement"
       ]
     },
