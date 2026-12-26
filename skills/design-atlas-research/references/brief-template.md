@@ -21,7 +21,7 @@ Atlas: <local clone at PATH | bundled snapshot, latest review DATE>
 ## References
 | Reference | Slot | What to borrow | Why it fits | Source |
 |---|---|---|---|---|
-| <title> | <lead, on topic, adjacent or wildcard> | <the specific move: palette roles, type pairing, spacing, motion> | <one line tying it to this project> | `sites/<slug>.md` + `styles/<slug>.md` or a URL |
+| <title> | <lead, on topic, adjacent or wildcard> | <the specific move: palette roles, type pairing, spacing, motion> | <one line tying it to this project> | `sites/<slug>.md` (<role>) + the URL you opened; `styles/<slug>.md` if used |
 
 Wildcard seed: <project and date passed to --seed, or "none: convention requested">. Drop the Slot column and this line for library, icon or font picks.
 
@@ -77,9 +77,9 @@ Marketing site with lesson booking, mostly read on a phone by travellers already
 ## References
 | Reference | Slot | What to borrow | Why it fits | Source |
 |---|---|---|---|---|
-| Pop is You Sakae | Lead, adjacent | A calendar as the way into the site, with a filterable map of places | A lesson is an event with a date, a level and a beach | `sites/pop-is-you-sakae.md` + URL |
+| Pop is You Sakae | Lead, adjacent | A calendar as the way into the site, with a filterable map of places | A lesson is an event with a date, a level and a beach | `sites/pop-is-you-sakae.md` (reference) + URL |
 | <surf school you opened> | On topic, outside the atlas | <how it states level, duration and what is included> | Travellers compare these before price | <URL> |
-| Snask | Wildcard | Full-bleed video with the headline in its calm centre and navigation at the edge | We have footage, and the water can carry the colour | `sites/snask.md` + URL |
+| Snask | Wildcard | Full-bleed video with the headline in its calm centre and navigation at the edge | We have footage, and the water can carry the colour | `sites/snask.md` (reference) + URL |
 
 Wildcard seed: `surf-school 2026-12-21`, drawn with `--topic inspiration --type website --not-topic landing-pages,page-sections --status active --min-verdict useful`
 
