@@ -4736,8 +4736,8 @@
       "licence": "Free to download. The page says free and open source without naming a licence, so check the repository before reusing code. The app is not signed with an Apple developer certificate, and the install note tells people to allow it manually",
       "licence_class": "not-stated",
       "reviewed": "2026-11-26",
-      "status": "broken",
-      "note": "The site's TLS certificate has expired, so browsers and checkers cannot establish a secure connection (checked twice, 2026-11-26; still unreachable on 2026-12-06).",
+      "status": "active",
+      "note": "Offline at an earlier check; back online when checked on 2026-12-26.",
       "related": [
         "hiddenbar",
         "hazeover"
@@ -21736,8 +21736,8 @@
       "licence": "Free to use at review; plugin and code output have their own terms, not stated on the page.",
       "licence_class": "not-stated",
       "reviewed": "2026-12-21",
-      "status": "broken",
-      "note": "The site answers HTTP 503 with a usage_exceeded error from its host (checked 2026-12-21).",
+      "status": "active",
+      "note": "Offline at an earlier check; back online when checked on 2026-12-26.",
       "related": [
         "typescale",
         "fluid-type-scale",
@@ -25737,8 +25737,8 @@
       "licence": "the terms page says every component is MIT (the Pin UI name and demo photos excepted); the GitHub repo itself has no licence file",
       "licence_class": "open-source-permissive",
       "reviewed": "2026-09-25",
-      "status": "broken",
-      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (flagged dead by the 2026-12-06 URL health report and re-checked the same day).",
+      "status": "active",
+      "note": "Offline at an earlier check; back online when checked on 2026-12-26.",
       "related": [
         "skiper-ui",
         "rareui",
@@ -26908,8 +26908,8 @@
       "licence": "The portfolio repository is MIT-licensed, and the component registry is available to install for free at review.",
       "licence_class": "open-source-permissive",
       "reviewed": "2026-11-26",
-      "status": "broken",
-      "note": "Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (checked twice, 2026-11-26; still 402 on 2026-12-06).",
+      "status": "active",
+      "note": "Offline at an earlier check; back online when checked on 2026-12-26.",
       "related": [
         "shadcn-ui",
         "animate-ui"
@@ -33141,7 +33141,7 @@
       "path": "sites/the-outline.md",
       "title": "The Outline",
       "description": "A magazine site with a brutalist menu, bold typography and a raw, editorial feel.",
-      "url": "https://www.outline.com/",
+      "url": "https://theoutline.com/",
       "type": "website",
       "role": "reference",
       "formats": "magazine site · brutalist · editorial",
@@ -34014,8 +34014,8 @@
       "licence": "No licence is stated for the images or the site's own text at review. Each entry credits its designer, country and year and links to the original source",
       "licence_class": "not-stated",
       "reviewed": "2026-11-11",
-      "status": "broken",
-      "note": "The site answers HTTP 502 with an Internal Server Error page (checked 2026-12-21).",
+      "status": "active",
+      "note": "Offline at an earlier check; back online when checked on 2026-12-26.",
       "related": [
         "fonts-in-use",
         "typewolf",

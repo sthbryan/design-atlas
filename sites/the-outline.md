@@ -1,7 +1,7 @@
 ---
 title: The Outline
 description: A magazine site with a brutalist menu, bold typography and a raw, editorial feel.
-url: https://www.outline.com/
+url: https://theoutline.com/
 type: website
 formats: magazine site · brutalist · editorial
 topics: [landing-pages, inspiration, typography-and-styles]

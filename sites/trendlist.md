@@ -11,8 +11,8 @@ pricing: free
 licence: No licence is stated for the images or the site's own text at review. Each entry credits its designer, country and year and links to the original source
 licence_class: not-stated
 reviewed: 2026-11-11
-status: broken
-note: The site answers HTTP 502 with an Internal Server Error page (checked 2026-12-21).
+status: active
+note: Offline at an earlier check; back online when checked on 2026-12-26.
 related: [fonts-in-use, typewolf, collected]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)

@@ -281,7 +281,7 @@ Places to search for references: each entry gathers many sites so you can compar
 - [ThinkUI](../sites/thinkui.md): Hosted MCP server giving coding agents screens, flows, components, animated icons and typefaces from shipped products.
 - [Tokyo TDC](../sites/tokyo-tdc.md): Tokyo Type Directors Club award archive from 1990 to today, with winning works, exhibitions and annual awards.
 - [TOOOLS.design](../sites/toools.md): A category-indexed directory that points designers to curated galleries, inspiration libraries, icon sets and other design resources.
-- [Trend List (broken)](../sites/trendlist.md): Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
+- [Trend List](../sites/trendlist.md): Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
 - [Type Specimens](../sites/type-specimens.md): Research and design project collecting curated type specimens with commentary, a weekly digest and a specimen builder tool.
 - [Typewolf](../sites/typewolf.md): Typography reference for the web, pairing real site screenshots with named fonts, alternatives, free picks and usage notes.
 - [typo/graphic posters](../sites/typographic-posters.md): An international archive of print posters with filters for composition, colour, print process and other visual qualities.

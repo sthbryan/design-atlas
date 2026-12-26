@@ -37,7 +37,7 @@ Design tokens are the named values a system reuses: colour roles, type steps, sp
 - [Fluid Type Scale Calculator](../sites/fluid-type-scale.md): Calculator that generates fluid font size variables with CSS clamp, with preview, container units and rem output.
 - [Frontify](../sites/frontify.md): Brand management platform for guidelines, assets and templates, with an MCP server and API for brand-aware agents.
 - [Google DESIGN.md](../sites/google-design-md.md): An alpha format from Google Labs pairing design tokens with written guidance for coding agents, plus a CLI to lint it.
-- [Modular Scale (broken)](../sites/modularscale.md): Calculator for modular scales in typography, with ratios, target sizes, plugins and reference results.
+- [Modular Scale](../sites/modularscale.md): Calculator for modular scales in typography, with ratios, target sizes, plugins and reference results.
 - [Particles UI](../sites/particles-ui.md): Hosted design-token platform for versioning, reviewing and exporting tokens, with MCP, CLI and API access.
 - [Rainbrand Brand Guidelines](../sites/rainbrand.md): Library of 200 brand guideline pages covering logos, colours, fonts and voice, each with a downloadable Brand Skill for agents.
 - [Salesforce Lightning Design System](../sites/salesforce-lightning.md): Salesforce's SLDS 2 design system: styling hooks as CSS custom properties, components, patterns and AI development guidance.

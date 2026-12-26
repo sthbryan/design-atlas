@@ -242,7 +242,7 @@ Component libraries, registries and design systems for building UI, from single 
 - [Penpot](../sites/penpot.md): MPL-2.0, self-hostable Figma alternative with CSS Flex/Grid layout, W3C-format design tokens and an official MCP server.
 - [Phosphor](../sites/phosphor.md): MIT icon family of about 1,500 glyphs in six weights, from thin to duotone, with React, Vue, Flutter, Swift and web font packages.
 - [Piixpal](../sites/piixpal.md): 300+ free MIT animated UI components and templates, from pixel characters that live on the page to WebGL hero sections.
-- [Pin UI (broken)](../sites/pin-ui.md): Six playful React components rebuilt from Pinterest interface shots, installed by shadcn URL; MIT per the site terms, brand new.
+- [Pin UI](../sites/pin-ui.md): Six playful React components rebuilt from Pinterest interface shots, installed by shadcn URL; MIT per the site terms, brand new.
 - [Pixel Perfect UI](../sites/pixel-perfect.md): A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
 - [Planes](../sites/useplanes.md): 230+ animated React components for shadcn/ui and Next.js, shipped as React, Tailwind and Motion source.
 - [Preline UI](../sites/preline.md): Tailwind components with headless JS plugins under MIT plus Fair Use terms; agent skills, block prompts, paid hosted MCP.
@@ -252,7 +252,7 @@ Component libraries, registries and design systems for building UI, from single 
 - [Proper UI](../sites/properui.md): MIT web-app design references an agent can search and install: 233 full pages, 13 flows, 446 sections, MCP, CLI, skill and llms.txt.
 - [Radix](../sites/radix.md): WorkOS-maintained primitives, Themes, 15px icons and the 12-step Radix Colors system.
 - [Rare UI](../sites/rareui.md): About 20 unusual Motion and Tailwind React components via the shadcn CLI; MIT + Commons Clause + visible attribution.
-- [Ratnesh Chipre (broken)](../sites/ratnesh-chipre.md): A restrained design engineer portfolio with a small shadcn-compatible component registry and interactive demos.
+- [Ratnesh Chipre](../sites/ratnesh-chipre.md): A restrained design engineer portfolio with a small shadcn-compatible component registry and interactive demos.
 - [Re UI](../sites/re-ui.md): KeenThemes' shadcn registry with data grid, Gantt and calendar primitives, paid blocks and an MCP server.
 - [React Aria](../sites/react-aria.md): Adobe's unstyled React components and hooks with ARIA semantics, focus management, keyboard behaviour and i18n built in.
 - [React Bits](../sites/reactbits.md): Large catalogue of animated React components and WebGL backgrounds (GSAP, three.js, Framer Motion) with an llms.txt index.

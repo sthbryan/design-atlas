@@ -11,8 +11,8 @@ pricing: free
 licence: the terms page says every component is MIT (the Pin UI name and demo photos excepted); the GitHub repo itself has no licence file
 licence_class: open-source-permissive
 reviewed: 2026-09-25
-status: broken
-note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED) so the site serves a plain-text error (flagged dead by the 2026-12-06 URL health report and re-checked the same day).
+status: active
+note: Offline at an earlier check; back online when checked on 2026-12-26.
 related: [skiper-ui, rareui, uiverse, cult-ui, nexvyn-ui, great-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md)
