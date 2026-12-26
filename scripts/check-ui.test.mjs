@@ -229,3 +229,44 @@ test('a symlink given by name is scanned and an empty scan is an error', () => {
   assert.equal(linked.status, 1);
   assert.equal(run(['empty'], dir).status, 2);
 });
+
+test('focus-reset needs a real ring and finds it across a multi-line class list', () => {
+  const hit = {
+    'a.css': 'button:focus-visible { outline: none; }',
+    'b.css': '.x:focus-visible { border-radius: 4px }\n.y { outline: 0 }',
+    'c.tsx': 'export const B = () => <button className="outline-hidden px-2">Go</button>;',
+  };
+  const miss = {
+    'a.css': 'a { outline: none }\na:focus-visible { outline: 2px solid }',
+    'b.css': 'input { outline: 0 }\ninput:focus-visible { border-color: red }',
+    'c.tsx': 'const I = (p) => (\n  <input\n    className={cn(\n      "border outline-none md:text-sm",\n      "focus-visible:ring-[3px]",\n      p.className\n    )}\n    {...p}\n  />\n)',
+    'd.ts': 'const b = cva(\n  "px-2 outline-none",\n  { base: "focus-visible:ring-2" }\n);',
+  };
+  for (const [name, body] of Object.entries(hit)) assert.equal(rulesHit(scan({ [name]: body }).json, 'focus-reset').length, 1, body);
+  for (const [name, body] of Object.entries(miss)) assert.equal(rulesHit(scan({ [name]: body }).json, 'focus-reset').length, 0, body);
+});
+
+test('labels, alt text and handlers are read in React, Vue and Svelte syntax', () => {
+  const clean = {
+    'a.tsx': '<div><label htmlFor={id}>Email</label><input id={id} placeholder="you@example.com" /></div>',
+    'b.tsx': '<div><label htmlFor={`${id}-mail`}>Email</label><input id={`${id}-mail`} placeholder="you@example.com" /></div>',
+    'c.vue': '<label :for="id">Email</label><input :id="id" placeholder="you@example.com">\n<input :aria-label="t(1)" placeholder="Search">\n<div @click.stop="">x</div>',
+    'd.svelte': '<label for={id}>Email</label><input {id} placeholder="you@example.com">\n<img {src} {alt}>',
+  };
+  for (const [name, body] of Object.entries(clean)) assert.deepEqual(scan({ [name]: body }).json.candidates.filter((c) => c.severity === 'blocking').map((c) => c.rule), [], body);
+  assert.equal(rulesHit(scan({ 'a.tsx': '<div><label htmlFor={other}>Email</label><input id={id} placeholder="x" /></div>' }).json, 'placeholder-only-label').length, 1);
+  assert.equal(rulesHit(scan({ 'a.vue': '<div @click.stop="open">a</div>\n<div @click.prevent="open">b</div>' }).json, 'clickable-div').length, 2);
+  assert.equal(rulesHit(scan({ 'a.svelte': '<div on:click|stopPropagation={open}>a</div>' }).json, 'clickable-div').length, 1);
+  assert.equal(rulesHit(scan({ 'a.vue': '<button @click.prevent="">Save</button>' }).json, 'dead-handler').length, 1);
+});
+
+test('a Next.js viewport export that blocks zoom is found', () => {
+  assert.equal(rulesHit(scan({ 'layout.tsx': 'export const viewport = { width: "device-width", maximumScale: 1 };' }).json, 'zoom-blocked').length, 1);
+  assert.equal(rulesHit(scan({ 'map.tsx': 'const map = { maximumScale: 1 };' }).json, 'zoom-blocked').length, 0);
+});
+
+test('--design matches whole font names and leaves font weight and size tokens alone', () => {
+  const css = '@theme {\n  --font-sans: "Nacelle", sans-serif;\n  --font-weight-bold: 700;\n  --font-size-lg: 1.125rem;\n  --font-sans--font-feature-settings: "cv11";\n}\n.h { font-family: Inter, sans-serif; }\n.still { animation:none; }\n.still2 { animation: none; }';
+  const { json } = scan({ _DESIGN: '---\nname: X\n---\nThe interface uses Nacelle.', 'a.css': css }, ['--design', '_DESIGN']);
+  assert.deepEqual(json.candidates.map((c) => `${c.line}/${c.rule}`), ['7/off-system-font']);
+});

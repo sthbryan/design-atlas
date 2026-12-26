@@ -63,6 +63,47 @@ function tags(ctx, names) {
   return out;
 }
 
+const CLASS_CALL = /\b(?:cn|cva|clsx|cx|classNames|twMerge|tv)\(/g;
+
+function classScope(ctx, index) {
+  const from = Math.max(0, index - 3000);
+  const before = ctx.text.slice(from, index);
+  const tag = [...before.matchAll(/<[A-Za-z]/g)].at(-1);
+  if (tag) {
+    const end = tagEnd(ctx.text, from + tag.index);
+    if (end > index) return ctx.text.slice(from + tag.index, end);
+  }
+  const call = [...before.matchAll(CLASS_CALL)].at(-1);
+  if (call) {
+    let depth = 0;
+    let quote = null;
+    for (let i = from + call.index + call[0].length - 1; i < ctx.text.length; i++) {
+      const c = ctx.text[i];
+      if (quote) { if (c === quote) quote = null; continue; }
+      if (c === '"' || c === "'" || c === '`') quote = c;
+      else if (c === '(') depth++;
+      else if (c === ')' && --depth === 0) {
+        if (i > index) return ctx.text.slice(from + call.index, i);
+        break;
+      }
+    }
+  }
+  return lineText(ctx, index);
+}
+
+function boundValues(text, names) {
+  const out = new Set();
+  const add = (kind, value) => {
+    const literal = value.match(/^\s*(["'])([^"'`]*)\1\s*$/);
+    out.add(literal ? `text:${literal[2]}` : `${kind}:${value.trim()}`);
+  };
+  for (const m of text.matchAll(re(`\\s(:|v-bind:)?(?:${names})\\s*=\\s*(?:"([^"]*)"|'([^']*)'|\\{\\s*(\`[^\`]*\`|[^{}]*)\\s*\\})`))) {
+    if (m[4] !== undefined) add('code', m[4]);
+    else add(m[1] ? 'code' : 'text', m[2] ?? m[3]);
+  }
+  return out;
+}
+
 function matches(pattern, unless) {
   return (ctx) => {
     const out = [];
@@ -144,11 +185,13 @@ function fonts(text) {
     const first = value.split(',')[0].trim().replace(/^["'`]|["'`]$/g, '').replace(/_/g, ' ').trim();
     if (first && !first.startsWith('var(') && !first.startsWith('$') && !first.startsWith('{') && !GENERIC_FONTS.has(first.toLowerCase())) out.push({ index, name: first });
   };
-  for (const m of text.matchAll(/(?<![\w-])(?:font-family|--font-[\w-]+)\s*:\s*([^;{}\n]+)/g)) add(m.index, m[1]);
+  for (const m of text.matchAll(/(?<![\w-])(?:font-family|--font-(?!(?:weight|size|style|stretch|feature|variation)(?![a-z]))(?:(?!--)[\w-])+)\s*:\s*([^;{}\n]+)/g)) add(m.index, m[1]);
   for (const m of text.matchAll(/\bfontFamily\s*:\s*(["'`])([^"'`]+)\1/g)) add(m.index, m[2]);
   for (const m of text.matchAll(/(?<![\w-])font-\[([^\]]+)\]/g)) if (!/^\d|^(?:length|number):/.test(m[1])) add(m.index, m[1]);
   return out;
 }
+
+const namesFont = (text, name) => re(`(?<![\\p{L}\\p{N}])${name.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}])`, 'u').test(text);
 
 const ICON_SETS = [
   [/^lucide/, 'lucide'], [/^@heroicons\//, 'heroicons'], [/^react-icons\/(\w+)/, null], [/^(?:@phosphor-icons\/|phosphor-)/, 'phosphor'],
@@ -167,23 +210,23 @@ const RULES = [
     id: 'dead-handler', severity: 'blocking', waivable: false, kinds: UI,
     what: 'A click or submit handler that does nothing',
     message: 'Handler is empty; wire the real action or remove the control and report the gap',
-    find: matches(/(?:\bonClick|\bonclick|\bonSubmit|\bonsubmit|@click|@submit|\bv-on:click|\bon:click)\s*=\s*(?:\{\s*(?:\(\s*\w*\s*\)|\w+)\s*=>\s*(?:\{\s*\}|null|undefined)\s*\}|(["'])\s*\1|(["'])\s*(?:javascript:)?void\(0\);?\s*\2|\{\s*(?:undefined|null)\s*\})/g),
+    find: matches(/(?:\bonClick|\bonclick|\bonSubmit|\bonsubmit|(?:@click|@submit|\bv-on:click|\bon:click)(?:[.|]prevent(?:Default)?)?)\s*=\s*(?:\{\s*(?:\(\s*\w*\s*\)|\w+)\s*=>\s*(?:\{\s*\}|null|undefined)\s*\}|(["'])\s*\1|(["'])\s*(?:javascript:)?void\(0\);?\s*\2|\{\s*(?:undefined|null)\s*\})/g),
   },
   {
     id: 'focus-reset', severity: 'blocking', waivable: false, kinds: STYLE,
-    what: 'outline: none, outline: 0 or Tailwind outline-none with no visible focus replacement',
+    what: 'outline: none, outline: 0 or Tailwind outline-none or outline-hidden with no visible focus replacement',
     message: 'Focus outline removed with no focus-visible replacement; keyboard users lose their place',
     find(ctx) {
       const out = [];
-      const globalRing = /:focus-visible[^{]*\{[^}]*(?:outline\s*:\s*(?!none|0[\s;}])|box-shadow|border)/.test(ctx.text);
+      const globalRing = /:focus-visible[^{]*\{[^}]*(?:outline\s*:(?!\s*(?:none|0(?:px)?\s*(?:[;}]|!)))|box-shadow\s*:(?!\s*none)|border(?!-radius)[\w-]*\s*:)/.test(ctx.text);
       for (const m of ctx.text.matchAll(/(?<![\w-])outline\s*:\s*["']?(?:none|0(?:px)?)\b(?!\.)/gi)) {
         const { selector, body } = block(ctx, m.index);
         if (/:not\(\s*:focus-visible\s*\)/.test(selector) || globalRing) continue;
         if (/focus/.test(selector) && /box-shadow|border(?:-color)?\s*:/.test(body)) continue;
         out.push({ index: m.index });
       }
-      for (const m of ctx.text.matchAll(re(`${TW}outline-none${END}`))) {
-        if (!/(?:focus-visible|focus|focus-within):(?:ring|outline-(?!none)|shadow|border)/.test(lineText(ctx, m.index))) out.push({ index: m.index });
+      for (const m of ctx.text.matchAll(re(`${TW}outline-(?:none|hidden)${END}`))) {
+        if (!/(?:focus-visible|focus|focus-within):(?:ring|outline-(?!none|hidden)|shadow|border)/.test(classScope(ctx, m.index))) out.push({ index: m.index });
       }
       return out;
     },
@@ -193,21 +236,21 @@ const RULES = [
     what: 'A div or span with a click handler and no role',
     message: 'Clickable div or span is not reachable by keyboard or announced as a control; use <button> or <a href>',
     find: (ctx) => tags(ctx, 'div|span')
-      .filter(({ tag }) => /\s(?:onClick|onclick|@click|v-on:click|on:click|\(click\))\s*=/.test(tag) && !/\srole\s*=/.test(tag))
+      .filter(({ tag }) => /\s(?:onClick|onclick|@click|v-on:click|on:click|\(click\))(?:[.|]\w+)*\s*=(?!\s*(["'])\s*\1)/.test(tag) && !/\srole\s*=/.test(tag))
       .map(({ index }) => ({ index })),
   },
   {
     id: 'zoom-blocked', severity: 'blocking', waivable: false, kinds: UI,
-    what: 'A viewport meta tag that blocks pinch zoom',
+    what: 'A viewport meta tag or Next.js viewport export that blocks pinch zoom',
     message: 'user-scalable=no or maximum-scale=1 stops people zooming; remove it',
-    find: matches(/user-scalable\s*=\s*(?:no|0)\b|maximum-scale\s*=\s*1(?:\.0*)?(?![\d.])/gi),
+    find: matches(/user-scalable\s*=\s*(?:no|0)\b|maximum-scale\s*=\s*1(?:\.0*)?(?![\d.])|\buserScalable\s*:\s*false\b|\bmaximumScale\s*:\s*1(?:\.0*)?(?![\d.])/gi, (ctx, m) => m[0].includes(':') && !/\bviewport\b/i.test(ctx.text)),
   },
   {
     id: 'img-alt', severity: 'blocking', waivable: false, kinds: UI,
     what: 'An <img> with no alt attribute',
     message: 'Image has no alt attribute; describe it, or use alt="" if it is decorative',
     find: (ctx) => tags(ctx, 'img')
-      .filter(({ tag }) => !/[\s:]alt(?:\s*=|[\s/>])/.test(tag) && !/\{\s*\.\.\./.test(tag))
+      .filter(({ tag }) => !/[\s:]alt(?:\s*=|[\s/>])/.test(tag) && !/\{\s*(?:\.\.\.|alt\s*\})/.test(tag))
       .map(({ index }) => ({ index })),
   },
   {
@@ -216,11 +259,13 @@ const RULES = [
     message: 'Field has a placeholder but no associated label; add a visible <label for> or wrap it in <label>',
     find(ctx) {
       const out = [];
+      const labelled = boundValues(ctx.text, 'for|htmlFor');
       for (const { index, tag } of tags(ctx, 'input|textarea')) {
-        if (!/\splaceholder\s*=/.test(tag) || /\saria-label(?:ledby)?\s*=|\{\s*\.\.\./.test(tag)) continue;
+        if (!/\splaceholder\s*=/.test(tag) || /\s(?::|v-bind:)?aria-label(?:ledby)?\s*=|\{\s*\.\.\./.test(tag)) continue;
         if (/\stype\s*=\s*["'](?:hidden|submit|button|checkbox|radio|reset|image)["']/.test(tag)) continue;
-        const id = tag.match(/\sid\s*=\s*["']([^"']+)["']/);
-        if (id && re(`(?:for|htmlFor)\\s*=\\s*\\{?\\s*["']${id[1].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["']`).test(ctx.text)) continue;
+        const ids = boundValues(tag, 'id');
+        if (/\s\{\s*id\s*\}/.test(tag)) ids.add('code:id');
+        if ([...ids].some((id) => labelled.has(id))) continue;
         if (ctx.text.lastIndexOf('<label', index) > ctx.text.lastIndexOf('</label', index)) continue;
         out.push({ index });
       }
@@ -277,7 +322,7 @@ const RULES = [
     message: 'Animation has no reduced-motion path in the scanned files; add a prefers-reduced-motion or motion-safe variant',
     find(ctx) {
       if (ctx.project.reducedMotion) return [];
-      const m = ctx.text.match(/@keyframes\s|(?<![\w-])(?:[\w-]+:)*animate-(?!spin|none)[\w-]+|\banimation\s*:\s*(?!none)/);
+      const m = ctx.text.match(/@keyframes\s|(?<![\w-])(?:[\w-]+:)*animate-(?!spin|none)[\w-]+|\banimation\s*:(?!\s*none)/);
       return m ? [{ index: m.index }] : [];
     },
   },
@@ -396,7 +441,7 @@ const RULES = [
     what: 'With --design: a font family that DESIGN.md does not name',
     message: 'Font family is not named in DESIGN.md; use the system typeface or add it to the system',
     find(ctx) {
-      return fonts(ctx.text).filter((f) => !ctx.project.design.text.includes(f.name.toLowerCase())).map((f) => ({ index: f.index, message: `Font "${f.name}" is not named in DESIGN.md; use the system typeface or add it to the system` }));
+      return fonts(ctx.text).filter((f) => !namesFont(ctx.project.design.text, f.name)).map((f) => ({ index: f.index, message: `Font "${f.name}" is not named in DESIGN.md; use the system typeface or add it to the system` }));
     },
   },
   {
