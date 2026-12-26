@@ -1020,8 +1020,11 @@ function pageProbe(cssPath, pageTools, MAX_PIXEL) {
       const inText = [...el.parentElement.childNodes].some((node) => node.nodeType === 3 && node.data.trim());
       if (inText) continue;
     }
-    const r = el.getBoundingClientRect();
-    if (r.width <= 1 || r.height <= 1) continue;
+    const own = el.getBoundingClientRect();
+    if (own.width <= 1 || own.height <= 1) continue;
+    const boxes = [own];
+    if (el.matches('input[type="checkbox"], input[type="radio"]')) for (const label of el.labels ?? []) boxes.push(label.getBoundingClientRect());
+    const r = { width: Math.max(...boxes.map((b) => b.width)), height: Math.max(...boxes.map((b) => b.height)) };
     if (r.width < 44 || r.height < 44) targets.under_44 += 1;
     if (r.width < 24 || r.height < 24) {
       targets.count += 1;
