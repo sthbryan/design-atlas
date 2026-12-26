@@ -18,6 +18,7 @@ Read back through the session and the diff for five kinds of evidence:
 
 - Keep only what would recur on a different component or page. A one-off fix stays in the code.
 - Write each rule at the level of a class of things ("secondary actions in tables are text buttons"), never a single instance and never a blanket ban that would block a justified exception.
+- A size read off a screenshot is an estimate. Measure it in the rendered page or read it in the CSS before you put the number in a rule.
 - Use the user's own reason. When you infer one, mark it inferred and ask.
 - Prefer a mechanical check over a sentence: a lint rule, a token that removes the wrong option, a test. A rule that a script enforces survives model changes.
 - Date each rule and quote the remark that produced it, so a later reader can judge whether it still applies.

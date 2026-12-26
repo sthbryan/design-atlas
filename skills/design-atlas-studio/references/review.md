@@ -83,7 +83,7 @@ Rules:
 | Evidence | Meaning | Example |
 |---|---|---|
 | Measured | A calculated or runtime-measured value | Contrast ratio 4.62:1, computed line-height 1.5, target box 24×24px, CLS 0.04, any field from `shot.mjs --probe` |
-| Rendered | Directly observed in the running UI or a screenshot | Button overlaps the footer at 320px; focus ring visible on the tab; empty state is blank |
+| Rendered | Directly observed in the running UI or a screenshot; a size judged by eye from a screenshot is an estimate | Button overlaps the footer at 320px; focus ring visible on the tab; empty state is blank |
 | Source-read | Found in code or tokens, not yet verified in render | `outline: none` with no focus-visible rule; missing alt text; hard-coded colour literal |
 | Not verified | Could not run or inspect | Screen reader announcement, real device touch feel, dark theme if not rendered |
 
