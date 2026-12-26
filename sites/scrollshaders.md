@@ -20,13 +20,13 @@ related: [shadertoy, grainient, backgrounds-supply]
 
 ## What it is
 
-A shop for animated backgrounds, organised by visual device rather than by technology. Eleven shelves at review — mesh gradients, grain gradients, dither, liquid metal, light and rays, fluted glass, halftone, waves and lines, 3D and depth, retro and ASCII, patterns and grids — with 117 entries between them, each previewed as a playing loop that is badged with its duration, mostly eight, ten or twelve seconds. Colour chips filter the library by hue and by dark or light, which is the fastest way to find something that fits a palette you already have.
+A shop for animated backgrounds, organised by visual device rather than by technology. Eleven shelves at review (mesh gradients, grain gradients, dither, liquid metal, light and rays, fluted glass, halftone, waves and lines, 3D and depth, retro and ASCII, patterns and grids) with 117 entries between them, each previewed as a playing loop that is badged with its duration, mostly eight, ten or twelve seconds. Colour chips filter the library by hue and by dark or light, which is the fastest way to find something that fits a palette you already have.
 
 The product is deliberately narrow: a hero background. Each shader is a single WebGL2 fragment shader in one file, with a React version and a plain HTML plus JavaScript version, and no three.js or npm install in between. The 3D shelf is raymarched inside the same single shader, so the "3D" promise does not pull in a scene graph.
 
 ## When to open it
 
-Open it when a hero or a section needs a moving field of colour or texture and a video file would be too heavy or too blunt, and also when the stack cannot run your own code at all — Webflow, Framer and slides all take the MP4 route. It is the wrong place to look for illustration, for animated icons or for anything that has to respond to pointer input.
+Open it when a hero or a section needs a moving field of colour or texture and a video file would be too heavy or too blunt, and also when the stack cannot run your own code at all: Webflow, Framer and slides all take the MP4 route. It is the wrong place to look for illustration, for animated icons or for anything that has to respond to pointer input.
 
 ## Most useful
 
@@ -54,7 +54,7 @@ There is no `llms.txt` at review and no public API. Item URLs are predictable (`
 
 - Sell one asset twice: as code for engineers, as video for the tools engineers do not control.
 - Badge every preview with its loop length, so a designer can pick by rhythm.
-- Pause animation when it leaves the viewport and freeze it under reduced motion — a behaviour worth copying whether or not the shader is bought.
+- Pause animation when it leaves the viewport and freeze it under reduced motion: a behaviour worth copying whether or not the shader is bought.
 - Name collections after the visual device, and let a colour filter do the rest.
 
 ## Related

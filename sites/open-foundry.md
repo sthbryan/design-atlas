@@ -31,7 +31,7 @@ Open Foundry is a curated catalogue of open source typefaces, run by a studio an
 ## Most useful
 
 - **The card is the specimen**: the name is set in the face at a size that shows its character, so the grid filters by eye before you read a single description.
-- **Licence on the page**: each font page names the licence — Archivo, for example, is listed as SIL Open Font License v1.1 — and links to it, which saves a detour to a source repository.
+- **Licence on the page**: each font page names the licence (Archivo, for example, is listed as SIL Open Font License v1.1) and links to it, which saves a detour to a source repository.
 - **Weights listed with styles**: the font page enumerates what is actually available (regular, italic, medium, semibold, bold and their italics), so you know whether the family can carry a full hierarchy.
 - **Specimen credits**: naming the person who set the sample is a small, good habit; a specimen is a piece of design work, not a datasheet.
 - **A short list, kept**: twenty-five cards on the homepage is a curator's edit. The value is the leaving out.

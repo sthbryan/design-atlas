@@ -24,7 +24,7 @@ Atlassian Design is the design system for Atlassian's products, and it is unusua
 
 ## When to open it
 
-- You are designing software for long working sessions — issue trackers, boards, admin consoles — where density and scanability beat decoration.
+- You are designing software for long working sessions (issue trackers, boards, admin consoles) where density and scanability beat decoration.
 - You need a worked example of tokens driving every visual decision, including spacing and elevation.
 - You want accessibility guidance written per component rather than as a generic checklist.
 

@@ -29,10 +29,10 @@ Open it when comparing a variable family’s actual range, checking what axes it
 
 ## Most useful
 
-- **Catalogue** — [v-fonts.com](https://v-fonts.com/) exposes the axis controls directly beside each specimen. On the visible page, Roboto Flex shows weight, width, optical size, slant, grade and further custom axes; HEX Franklin Variable makes a weight and width range legible at a glance.
-- **Exposure VAR** — [/fonts/exposure-var](https://v-fonts.com/fonts/exposure-var) is a serif with an Exposure axis. Use it to compare how a nonstandard axis changes texture, not just weight or width.
-- **Roboto Flex** — [/fonts/roboto-flex](https://v-fonts.com/fonts/roboto-flex) lists numerous registered and custom axes and supported scripts. It is a concrete reference for how much typographic control one file can expose.
-- **Licensing filters** — [/licenses](https://v-fonts.com/licenses/) separates open-source, trial, paid/commercial and other terms. This is a discovery aid; the catalogue itself warns that each font’s terms can differ.
+- **Catalogue**: [v-fonts.com](https://v-fonts.com/) exposes the axis controls directly beside each specimen. On the visible page, Roboto Flex shows weight, width, optical size, slant, grade and further custom axes; HEX Franklin Variable makes a weight and width range legible at a glance.
+- **Exposure VAR**: [/fonts/exposure-var](https://v-fonts.com/fonts/exposure-var) is a serif with an Exposure axis. Use it to compare how a nonstandard axis changes texture, not just weight or width.
+- **Roboto Flex**: [/fonts/roboto-flex](https://v-fonts.com/fonts/roboto-flex) lists numerous registered and custom axes and supported scripts. It is a concrete reference for how much typographic control one file can expose.
+- **Licensing filters**: [/licenses](https://v-fonts.com/licenses/) separates open-source, trial, paid/commercial and other terms. This is a discovery aid; the catalogue itself warns that each font’s terms can differ.
 
 ## Using it with agents
 

@@ -28,9 +28,9 @@ When a science or health-technology landing page needs a restrained dark canvas 
 
 ## Most useful
 
-- [Home](https://www.synaptrix-labs.com/) — inspect the point-and-line hero, centered serif headline, compact navigation and four-step platform carousel.
-- [Technology](https://www.synaptrix-labs.com/technology) — follow the research and product sections linked from the hero.
-- [Clinical studies](https://www.synaptrix-labs.com/clinical-studies) — compare the two study calls to action and their eligibility details.
+- [Home](https://www.synaptrix-labs.com/): inspect the point-and-line hero, centered serif headline, compact navigation and four-step platform carousel.
+- [Technology](https://www.synaptrix-labs.com/technology): follow the research and product sections linked from the hero.
+- [Clinical studies](https://www.synaptrix-labs.com/clinical-studies): compare the two study calls to action and their eligibility details.
 
 ## Using it with agents
 

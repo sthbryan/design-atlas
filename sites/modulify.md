@@ -24,7 +24,7 @@ Modulify is an AI builder that takes a written prompt and returns a working webs
 
 ## When to open it
 
-Open it when the thing you want to describe is a content-driven site — directory, catalogue, booking flow, small dashboard — and you would rather have the data model generated with the pages. Open the templates page instead when you want to start from a finished layout and edit it down.
+Open it when the thing you want to describe is a content-driven site (directory, catalogue, booking flow, small dashboard) and you would rather have the data model generated with the pages. Open the templates page instead when you want to start from a finished layout and edit it down.
 
 ## Most useful
 

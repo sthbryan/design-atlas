@@ -28,8 +28,8 @@ When an enterprise AI page needs to make a complex workflow product legible with
 
 ## Most useful
 
-- [Home](https://poetic.com/) — inspect the oversized headline, proof metrics, customer-story selector, security strip and careers section.
-- [Product](https://poetic.com/product) — inspect the simulated source materials, dispute case interface, feedback step and renamed-tab recovery example.
+- [Home](https://poetic.com/): inspect the oversized headline, proof metrics, customer-story selector, security strip and careers section.
+- [Product](https://poetic.com/product): inspect the simulated source materials, dispute case interface, feedback step and renamed-tab recovery example.
 
 ## Using it with agents
 

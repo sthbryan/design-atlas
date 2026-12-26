@@ -28,11 +28,11 @@ Open it when you are designing the pricing section of an infrastructure or API p
 
 ## Most useful
 
-- **The estimator**: two inputs and a share slider produce a breakdown — platform fee, message cost, pass-throughs — with the arithmetic shown line by line.
+- **The estimator**: two inputs and a share slider produce a breakdown (platform fee, message cost, pass-throughs) with the arithmetic shown line by line.
 - **Published rates**: 232 destinations with a best rate each, plus a separate section for leased numbers, short codes and sender registration, so the one-off costs are not hidden in the per-message price.
 - **Stated load date** on the rate sheet, which tells you how fresh the numbers are.
 - **A code sample in the hero**, with the install command and a short request that is traceable to a delivery path: route selected, sent, delivered.
-- **An FAQ that answers the pricing questions** — what counts as a contact, what the platform fee covers, why a fallback route is billed instead of the failed attempt.
+- **An FAQ that answers the pricing questions**: what counts as a contact, what the platform fee covers, why a fallback route is billed instead of the failed attempt.
 
 ## Using it with agents
 

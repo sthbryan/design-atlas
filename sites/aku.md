@@ -28,9 +28,9 @@ Open it to study a minimal studio portfolio that gives project names room to act
 
 ## Most useful
 
-- **Home page** — the introductory statement occupies the top of the page; a compact INFO control opens contact, team and capability details.
-- **Project archive** — project titles appear in a simple vertical sequence with generous gaps, so the index reads clearly without image cards.
-- **Case pages** — an [example case page](https://aku.co/projects/music-estonia/) opens with a large title, a pale-blue text panel and full-width imagery further down. Use it to inspect the studio's layout and visual presentation.
+- **Home page**: the introductory statement occupies the top of the page; a compact INFO control opens contact, team and capability details.
+- **Project archive**: project titles appear in a simple vertical sequence with generous gaps, so the index reads clearly without image cards.
+- **Case pages**: an [example case page](https://aku.co/projects/music-estonia/) opens with a large title, a pale-blue text panel and full-width imagery further down. Use it to inspect the studio's layout and visual presentation.
 
 ## Using it with agents
 

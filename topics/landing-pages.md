@@ -187,7 +187,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Lapa Ninja](../sites/lapa-ninja.md): Landing page gallery running since 2015, with about 7,500 curated sites, 15,000+ full-page screenshots, 600+ freebies and a design learning hub.
 - [Laser Drift](../sites/laser-drift.md): A playable WebGL arcade game with a synthwave identity, neon low-poly worlds and a radio-station framing device.
 - [Launch Videos Gallery](../sites/launchvideos-gallery.md): Daily feed of product launch videos posted on X, tagged by category and sorted by recency, with view counts showing which motion style travels.
-- [Lexington Motion — Atelier Reels](../sites/lexington-motion-atelier.md): A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
+- [Lexington Motion (Atelier Reels)](../sites/lexington-motion-atelier.md): A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
 - [Lightswind](../sites/lightswind.md): Huge flashy 3D/WebGL and liquid-glass library with its own CLI, MCP server and llms-full.txt.
 - [Living Architecture](../sites/living-architecture.md): Vacation house rentals in Britain, each designed by a noted architect, on a black-ruled white site that reads like a drawing sheet.
 - [Locomotive](../sites/locomotive.md): Montreal studio portfolio pairing an audiovisual hero with a filterable work archive and detailed project pages.

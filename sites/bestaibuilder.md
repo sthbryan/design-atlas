@@ -20,7 +20,7 @@ related: [v0, modulify, wonderlist]
 
 ## What it is
 
-A ranked index of AI website builders — 101 entries at review, 18 fully reviewed — built on a single rubric rather than a list of features. The home page leads with the ranking itself: numbered rows, a score out of 100, a one-line description and a category tag such as Full-stack AI, Design-first, Platform assistant or Provisional. What makes it a useful design reference is the comparison apparatus: each top entry gets a radar chart of four axes (craft, speed, control, value) drawn on a 60–100 scale with rings every ten, then a per-axis delta against the nearest rival on that axis — "Craft 96, +2 over Framer 94".
+A ranked index of AI website builders (101 entries at review, 18 fully reviewed) built on a single rubric rather than a list of features. The home page leads with the ranking itself: numbered rows, a score out of 100, a one-line description and a category tag such as Full-stack AI, Design-first, Platform assistant or Provisional. What makes it a useful design reference is the comparison apparatus: each top entry gets a radar chart of four axes (craft, speed, control, value) drawn on a 60–100 scale with rings every ten, then a per-axis delta against the nearest rival on that axis ("Craft 96, +2 over Framer 94").
 
 ## When to open it
 

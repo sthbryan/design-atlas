@@ -20,9 +20,9 @@ related: [jiro, onepromptdesign, vibeprompts]
 
 ## What it is
 
-A prompt library with one discipline most of its neighbours lack: it publishes what a prompt cost to run. Four builds are measured in Lovable's own credits, read from the balance before and after, with dates — a landing page and email opt-in at 1.8 credits, empty states and skeletons at 9.5, a SaaS MVP with auth at 10.4, a built-in SEO review at 1.1.
+A prompt library with one discipline most of its neighbours lack: it publishes what a prompt cost to run. Four builds are measured in Lovable's own credits, read from the balance before and after, with dates: a landing page and email opt-in at 1.8 credits, empty states and skeletons at 9.5, a SaaS MVP with auth at 10.4, a built-in SEO review at 1.1.
 
-The prompts themselves are structured rather than conversational: context, numbered features, the screen states a builder skips unless told (empty, loading, error), a build order, safeguards, and a closing instruction that makes the tool ask clarifying questions before writing code. The Pro versions add a growth channel — organic search, product-led invites, outreach — so the build arrives with a distribution assumption instead of a launch project left for later.
+The prompts themselves are structured rather than conversational: context, numbered features, the screen states a builder skips unless told (empty, loading, error), a build order, safeguards, and a closing instruction that makes the tool ask clarifying questions before writing code. The Pro versions add a growth channel (organic search, product-led invites, outreach) so the build arrives with a distribution assumption instead of a launch project left for later.
 
 The library is 122 free prompts across eight categories (app builder, UI/UX, backend logic, SaaS, landing page, API integration, CRM, admin dashboard) with 152 in the paid bundle, and a free generator that gives three prompts to a free account.
 
@@ -33,7 +33,7 @@ Open it when you are about to paste a one-line brief into an AI builder and want
 ## Most useful
 
 - **Measured credit costs with dates**, which is the most honest number in this whole category.
-- **States written into the prompt** — empty, loading, error — because those are exactly what a generator omits.
+- **States written into the prompt**: empty, loading, error, because those are exactly what a generator omits.
 - **A closing line that forces questions first**, a small trick that prevents a large rework.
 - **Build order inside the prompt**, so the agent does not start with the least important screen.
 - **A free generator with a quota**, rather than a wall.

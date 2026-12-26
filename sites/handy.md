@@ -20,7 +20,7 @@ related: [boringnotch, oneswitch]
 
 ## What it is
 
-Handy is a speech-to-text app that runs on your own machine: press a shortcut, speak, release, and the transcription is pasted into whatever field has focus. The page makes four claims in a row — free, open source, private, simple — and then relies on a video walkthrough of the settings, with a full transcript printed underneath, to explain the two modes: push-to-talk, or press to start and press to stop.
+Handy is a speech-to-text app that runs on your own machine: press a shortcut, speak, release, and the transcription is pasted into whatever field has focus. The page makes four claims in a row (free, open source, private, simple) and then relies on a video walkthrough of the settings, with a full transcript printed underneath, to explain the two modes: push-to-talk, or press to start and press to stop.
 
 ## When to open it
 

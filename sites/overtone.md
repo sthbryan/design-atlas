@@ -28,9 +28,9 @@ Open it for a current studio-site reference that connects expressive display typ
 
 ## Most useful
 
-- **Home page** — the oversized headline carries the opening view while the rounded navigation and separate Contact control stay small and easy to find.
-- **Work pages** — a [featured case layout](https://overtone.dk/work/kunsthal-spritten) shifts into a dark ground and large editorial images, with project details arranged before the image sequence.
-- **Type design** — the home page exposes a separate type-work route, useful when a studio portfolio needs to distinguish bespoke typography from broader identity and digital work.
+- **Home page**: the oversized headline carries the opening view while the rounded navigation and separate Contact control stay small and easy to find.
+- **Work pages**: a [featured case layout](https://overtone.dk/work/kunsthal-spritten) shifts into a dark ground and large editorial images, with project details arranged before the image sequence.
+- **Type design**: the home page exposes a separate type-work route, useful when a studio portfolio needs to distinguish bespoke typography from broader identity and digital work.
 
 ## Using it with agents
 

@@ -8,7 +8,7 @@ topics: [motion, agents-and-prompts, galleries]
 verdict: useful
 agent: [mcp, llms-txt, skill, api, prompts]
 pricing: freemium
-licence: gallery, gallery prompts, the MCP catalogue tools and the onboarding skill are free. Pro is US$9 per month, US$79 per year or US$149 once; Business is US$29 per month or US$249 per year for three seats. Pro unlocks every move and template prompt, the Pro skill from a private repository and two extra MCP tools — at review.
+licence: gallery, gallery prompts, the MCP catalogue tools and the onboarding skill are free. Pro is US$9 per month, US$79 per year or US$149 once; Business is US$29 per month or US$249 per year for three seats. Pro unlocks every move and template prompt, the Pro skill from a private repository and two extra MCP tools, at review.
 licence_class: proprietary-paid
 reviewed: 2026-11-11
 status: active
@@ -20,7 +20,7 @@ related: [60fps, motionsites, motion-primitives]
 
 ## What it is
 
-MotionVideo is a small independent catalogue of motion work that was made by AI coding agents rather than keyframed by hand, and nearly every entry carries the prompt behind it: the public catalog endpoint listed 594 videos at this review, and 591 of them expose their prompt. The gallery is grouped by kind of motion — product UI, kinetic type, charts, diagrams, characters, particles, shapes — and each card shows a preview, the prompt, and a button to run it again with your own agent. The catalogue is dominated by one model, Opus 5.5, with Fable 5.x versions behind it, which the catalog records per entry alongside the stack and the creator's handle. Around the gallery sit four supporting sections: **Moves** (named techniques such as a shape morphing through UI states, each with the copy-ready prompt), **Templates** (prompt structures with fields for concept, palette, length and size), **Creatives** (the designers and studios whose work is credited) and **Skills** (motion skills you install into an agent). The pitch is that agents can already write animation code but lack taste, so the site sells the taste in written form.
+MotionVideo is a small independent catalogue of motion work that was made by AI coding agents rather than keyframed by hand, and nearly every entry carries the prompt behind it: the public catalog endpoint listed 594 videos at this review, and 591 of them expose their prompt. The gallery is grouped by kind of motion (product UI, kinetic type, charts, diagrams, characters, particles, shapes) and each card shows a preview, the prompt, and a button to run it again with your own agent. The catalogue is dominated by one model, Opus 5.5, with Fable 5.x versions behind it, which the catalog records per entry alongside the stack and the creator's handle. Around the gallery sit four supporting sections: **Moves** (named techniques such as a shape morphing through UI states, each with the copy-ready prompt), **Templates** (prompt structures with fields for concept, palette, length and size), **Creatives** (the designers and studios whose work is credited) and **Skills** (motion skills you install into an agent). The pitch is that agents can already write animation code but lack taste, so the site sells the taste in written form.
 
 ## When to open it
 
@@ -30,7 +30,7 @@ MotionVideo is a small independent catalogue of motion work that was made by AI 
 
 ## Most useful
 
-- **Prompt beside result**: the same discipline as a good pattern gallery — you see the output and the instruction that produced it, so the prompt can be judged rather than guessed at.
+- **Prompt beside result**: the same discipline as a good pattern gallery; you see the output and the instruction that produced it, so the prompt can be judged rather than guessed at.
 - **Moves as a shared vocabulary**: named techniques an agent can be told to use, which is far more useful than adjectives.
 - **Templates with fields**: concept, palette, length and size are the four variables that usually need stating, and the template makes you state them.
 - **Free MCP catalogue**: searching the gallery from inside an agent needs no plan.
@@ -52,7 +52,7 @@ This is built agent-first. The site publishes `llms.txt`, a `skill.md` that an a
 
 - Publish the prompt next to the result; a gallery of output alone teaches nothing repeatable.
 - Name techniques (a move, a template) so an agent and a designer can refer to the same thing.
-- Offer the catalogue to agents for free and charge for the prompts — the search sells the subscription.
+- Offer the catalogue to agents for free and charge for the prompts: the search sells the subscription.
 - Ship `llms.txt`, a skill file and Markdown twins for every page when the audience is agents.
 
 ## Related

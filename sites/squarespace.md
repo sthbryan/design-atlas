@@ -20,7 +20,7 @@ related: [tilda, showit, super]
 
 ## What it is
 
-The Squarespace home page is a large, disciplined marketing layout, and it is more interesting as a layout than as a product pitch. After a short hero it drops into a matrix of job cards — offer services, sell products, invoice clients, get booked, collect donations, monetize content, post ideas, showcase your work — each one carrying a "Great for:" line naming the trades it suits, so the section doubles as a self-selection tool. The proof numbers sit above and roll into place on view, and the same eight cards repeat horizontally, which turns a long page into a loop you can skim.
+The Squarespace home page is a large, disciplined marketing layout, and it is more interesting as a layout than as a product pitch. After a short hero it drops into a matrix of job cards (offer services, sell products, invoice clients, get booked, collect donations, monetize content, post ideas, showcase your work), each one carrying a "Great for:" line naming the trades it suits, so the section doubles as a self-selection tool. The proof numbers sit above and roll into place on view, and the same eight cards repeat horizontally, which turns a long page into a loop you can skim.
 
 ## When to open it
 
@@ -36,7 +36,7 @@ Open it when you need a reference for how to present eight different customers o
 
 ## Using it with agents
 
-No `llms.txt` or MCP server was found at review; the page is server-rendered, so an agent can read the copy and structure but not the animation. A useful instruction for an agent is to copy the card anatomy — title, one-line job, "Great for" role list, single link — rather than the visual style.
+No `llms.txt` or MCP server was found at review; the page is server-rendered, so an agent can read the copy and structure but not the animation. A useful instruction for an agent is to copy the card anatomy (title, one-line job, "Great for" role list, single link) rather than the visual style.
 
 ## Watch out for
 

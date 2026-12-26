@@ -42,7 +42,7 @@ The npm package (`@astryxdesign/core`) is well-documented. The site uses client-
 ## Watch out for
 
 - **StyleX styling** doesn't map directly to Tailwind or CSS-in-JS utilities; you'll need to understand StyleX's atomic CSS approach
-- Table plugin system and accessibility hooks have learning curves—plan time to read the integration guide
+- Table plugin system and accessibility hooks have learning curves: plan time to read the integration guide
 - CLI tool is third-party; verify its behavior in your environment before using in automation
 - MIT license requires keeping Meta's copyright notice if you ever reuse or modify code
 

@@ -41,7 +41,7 @@ The `llms.txt` file exposes the full component catalog in a format agents can pa
 
 - Many pieces are purely decorative and rely on heavy libraries (WebGL renders, GSAP timelines)
 - Text animations can create accessibility issues for screen readers
-- Physics micro-interactions sometimes have poor affordance—users may not understand they're interactive
+- Physics micro-interactions sometimes have poor affordance: users may not understand they're interactive
 - Commons Clause on the open-source license restricts commercial redistribution; think of these as ideas and reference implementations, not code to repackage
 
 ## Reusable ideas

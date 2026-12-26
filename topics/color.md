@@ -26,7 +26,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [Apple Human Interface Guidelines](../sites/apple-human-interface-guidelines.md): Apple platform UI reference with concrete examples for color, navigation, controls and adaptive interface states.
 - [Atmos](../sites/atmos.md): OKLCH palette workspace with shade, gamut and contrast tools for building UI color systems.
 - [Bloc Shop](../sites/bloc-shop.md): Montreal climbing gym website with extra-wide black type, pink and violet haze, open price rows and a clear first-visit guide.
-- [Business Cards on the Web — STstudio](../sites/business-cards-on-the-web.md): A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
+- [Business Cards on the Web (STstudio)](../sites/business-cards-on-the-web.md): A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
 - [Coca-Cola Visual System](../sites/coca-cola-visual-system.md): Coca-Cola’s 2026 identity announcement and embedded film show how its signature assets extend across packaging, retail and digital work.
 - [Color Hunt](../sites/colorhunt.md): Hand-picked four-colour palette gallery with tags, likes and copyable hex codes; free to browse, no licence stated.
 - [Color.review](../sites/color-review.md): WCAG 2.1 contrast checker with pass/fail lines on the picker and shareable pair links.
@@ -61,7 +61,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [Internet Aesthetics](../sites/internet-aesthetics.md): Reference for 168 named visual styles with origins, palettes, type, visual markers, real examples, DESIGN.md files and MCP access.
 - [Jāņa Ziedi](../sites/jana-ziedi.md): Riga florist with a navy and cream storefront, greenhouse hero photo, zone delivery fees and a product-level llms.txt.
 - [Kaboompics](../sites/kaboompics.md): Free stock photo library by one photographer, organised in photoshoots, with standard and editorial-only licences.
-- [Luzhniki identity — Art. Lebedev Studio](../sites/luzhniki-identity.md): A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
+- [Luzhniki identity (Art. Lebedev Studio)](../sites/luzhniki-identity.md): A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
 - [MagicPattern](../sites/magicpattern.md): A toolbox of live pattern, mesh-gradient, shader and background editors with image and code exports.
 - [Material Design 3](../sites/material-design-3.md): Google's component and color system with role-based schemes, adaptive UI examples and expressive component patterns.
 - [McCafé Visual Identity Refresh](../sites/mccafe-visual-identity.md): McCafé’s 2026 refresh in packaging and storefront signage, pairing a script wordmark with gold, coffee-cherry tones and colorful drink photography.
@@ -77,7 +77,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [Raus](../sites/raus.md): Cabin rentals in nature near German and Austrian cities, with a chunky green logo, warm cards and travel time, price and privacy on each listing.
 - [Realtime Colors](../sites/realtime-colors.md): Color and type visualizer that applies palette choices to a full responsive website-like sample.
 - [Refactoring UI](../sites/refactoring-ui.md): Practical interface design book by the Tailwind CSS creators, with two free chapters and tactic-led advice for developers.
-- [Regene Office — NOSIGNER](../sites/regene-office.md): NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.
+- [Regene Office (NOSIGNER)](../sites/regene-office.md): NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.
 - [SakaniUI](../sites/sakaniui.md): Token-driven React design system with a Liquid Glass surface layer, 130+ components, 42 blocks and Figma parity.
 - [Self Space](../sites/self-space.md): London therapy practice with shopfront photography, blunt headlines, pink and yellow bands, and separate routes to match with a therapist or book.
 - [Sephiro](../sites/sephiro.md): A React and Preact component catalogue that pairs live state examples with six built-in themes and a compact token system.

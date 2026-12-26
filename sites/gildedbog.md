@@ -20,7 +20,7 @@ related: [everlatern, mondobruto]
 
 ## What it is
 
-The Gilded Bog is an artist-made shop of "ornamental objects for the fanciful home," built on an invented bog ecosystem. Goblincore-friendly features: a field-guide conceit with fake natural-history specimens ("The Indigo Moonspur… habitat: amongst the mossy rocks"; "The Philo Toad… commonly found submerged in mud or snacking on rogue insects, making the perfect guardian for your trinkets"), pewter "trinket guardians," beeswax candles, watercolour field notepads, and a "Logbook" section — collected shiny objects plus damp-forest taxonomy, without going full kitsch.
+The Gilded Bog is an artist-made shop of "ornamental objects for the fanciful home," built on an invented bog ecosystem. Goblincore-friendly features: a field-guide conceit with fake natural-history specimens ("The Indigo Moonspur… habitat: amongst the mossy rocks"; "The Philo Toad… commonly found submerged in mud or snacking on rogue insects, making the perfect guardian for your trinkets"), pewter "trinket guardians," beeswax candles, watercolour field notepads, and a "Logbook" section. The result is collected shiny objects plus damp-forest taxonomy, without going full kitsch.
 
 ## When to open it
 

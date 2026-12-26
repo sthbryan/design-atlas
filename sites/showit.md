@@ -20,7 +20,7 @@ related: [squarespace, tilda, wedoflow]
 
 ## What it is
 
-Showit is a drag-and-drop website builder aimed at photographers, coaches and other solo creatives, and its page is built almost entirely from social proof. A band of adjectives runs through the hero ("professional, stunning, clean, beautiful, creative, modern"), then a row of named practitioners, then a long testimonial wall where each quote keeps its author's name and business. The design argument arrives later as a checklist of things you can move — fine-tune layouts, adjust images, modify icons, rotate elements, play with animations — written in the first person and without screenshots of the editor.
+Showit is a drag-and-drop website builder aimed at photographers, coaches and other solo creatives, and its page is built almost entirely from social proof. A band of adjectives runs through the hero ("professional, stunning, clean, beautiful, creative, modern"), then a row of named practitioners, then a long testimonial wall where each quote keeps its author's name and business. The design argument arrives later as a checklist of things you can move (fine-tune layouts, adjust images, modify icons, rotate elements, play with animations) written in the first person and without screenshots of the editor.
 
 ## When to open it
 

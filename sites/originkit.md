@@ -45,7 +45,7 @@ OriginKit documents an [MCP server](https://mcp.originkit.dev) with component me
 ## Reusable ideas
 
 - Keep a visual effect preview large enough to judge composition, then expose its parameters in a neighboring control panel.
-- Group controls by visual role—palette, density, scale, speed and camera—so exploration follows how a designer thinks about the result.
+- Group controls by visual role (palette, density, scale, speed and camera) so exploration follows how a designer thinks about the result.
 - A compact related-effects rail makes it easy to compare nearby treatments without losing the active preview.
 
 ## Related

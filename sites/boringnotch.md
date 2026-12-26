@@ -21,7 +21,7 @@ related: [hiddenbar, hazeover]
 
 ## What it is
 
-A macOS utility that treats the notch as a surface rather than a flaw: hover it and a panel opens with music controls, the next calendar events, a battery indicator, a camera mirror and a shelf you can drag files onto. It also replaces the standard volume and brightness overlays with sliders drawn around the notch shape. The page is built to sell one trick, and it does that with a single instruction — "Hover the notch to see the magic" — placed where the demo sits.
+A macOS utility that treats the notch as a surface rather than a flaw: hover it and a panel opens with music controls, the next calendar events, a battery indicator, a camera mirror and a shelf you can drag files onto. It also replaces the standard volume and brightness overlays with sliders drawn around the notch shape. The page is built to sell one trick, and it does that with a single instruction ("Hover the notch to see the magic") placed where the demo sits.
 
 ## When to open it
 

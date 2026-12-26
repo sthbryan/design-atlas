@@ -20,7 +20,7 @@ related: [ascii-studio, ditherland, halftone-maker]
 
 ## What it is
 
-An in-browser generator that converts an image or a video into character-based artwork: ASCII, braille, halftone dots, dither or brick mosaics. What makes it a design reference rather than a toy is the finishing panel — palette or original colour, edge outlines, glow, brightness, scanlines, CRT curvature, chromatic aberration, film grain and flicker — and the fact that the picture redraws live as you move a control. There is also a hold-to-compare gesture that swaps back to the source while pressed.
+An in-browser generator that converts an image or a video into character-based artwork: ASCII, braille, halftone dots, dither or brick mosaics. What makes it a design reference rather than a toy is the finishing panel (palette or original colour, edge outlines, glow, brightness, scanlines, CRT curvature, chromatic aberration, film grain and flicker) and the fact that the picture redraws live as you move a control. There is also a hold-to-compare gesture that swaps back to the source while pressed.
 
 ## When to open it
 
@@ -29,7 +29,7 @@ Open it when a hero image, a section divider or a poster needs a print or termin
 ## Most useful
 
 - **Five output modes** that read differently: characters, braille dots, halftone, dither and brick mosaic.
-- **A real finishing stack**: outlines, glow, scanlines, curvature, aberration, grain, flicker — the vocabulary of a CRT treatment.
+- **A real finishing stack**: outlines, glow, scanlines, curvature, aberration, grain, flicker, the vocabulary of a CRT treatment.
 - **Live redraw**, so a control's effect is evaluated while moving, not after an export.
 - **Hold to compare**, a small interaction worth stealing: press and the source returns.
 - **Video input**, which is rare in ASCII tools and turns the effect into motion.

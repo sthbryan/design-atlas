@@ -20,7 +20,7 @@ related: [menubarx, boringnotch]
 
 ## What it is
 
-Hidden Bar adds a separator to the macOS menu bar: everything to its left slides off-screen when you click it, everything to its right stays. At review the page claimed 14,000+ GitHub stars, and the app itself is a few megabytes. The marketing page is unusually literal for a utility — it shows the mechanism (⌘-drag to sort icons across the separator), the timer that re-collapses the bar, and a second zone for icons you almost never need.
+Hidden Bar adds a separator to the macOS menu bar: everything to its left slides off-screen when you click it, everything to its right stays. At review the page claimed 14,000+ GitHub stars, and the app itself is a few megabytes. The marketing page is unusually literal for a utility: it shows the mechanism (⌘-drag to sort icons across the separator), the timer that re-collapses the bar, and a second zone for icons you almost never need.
 
 ## When to open it
 

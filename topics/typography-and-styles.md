@@ -66,14 +66,14 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Brutalist Garden](../sites/brutalist-garden.md): A curated gallery of brutalist website inspiration with utilitarian simplicity and raw aesthetics.
 - [Brutalist Websites](../sites/brutalist-websites.md): Gallery of brutalist sites, with the style defined up front as a reaction against comfortable, polished web design.
 - [Bungie](../sites/bungie.md): A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
-- [Business Cards on the Web — STstudio](../sites/business-cards-on-the-web.md): A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
+- [Business Cards on the Web (STstudio)](../sites/business-cards-on-the-web.md): A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
 - [Butterick's Practical Typography](../sites/practical-typography.md): Online book of opinionated practical typography rules, with a ten-minute summary, key rules and advice on text, layout and page composition.
 - [CARI](../sites/cari.md): The Consumer Aesthetics Research Institute: dated, credited pages on consumer-era looks such as Y2K, Neo-Y2K and Frutiger Aero, each with a gallery.
 - [Case Study Club](../sites/case-study-club.md): A weekly design publication with a restrained, print-like layout for long-form notes, portfolios and design links.
 - [CD Projekt Red](../sites/cd-projekt-red.md): A studio site with a giant centered wordmark, a manifesto statement and a culture block.
 - [Cerebrium](../sites/cerebrium.md): An AI infrastructure site with a polished, technical design and an Awwwards Site of the Day award.
 - [Chloé Maillot](../sites/chloe-maillot.md): A quiet design-engineer portfolio combining short editorial notes, a small component catalogue and a handmade image grid.
-- [Chornobyl Exclusion Zone — Banda](../sites/chornobyl-exclusion-zone.md): Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
+- [Chornobyl Exclusion Zone (Banda)](../sites/chornobyl-exclusion-zone.md): Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
 - [Chrissie Abbott](../sites/chrissie-abbott.md): A brutalist gallery site with bold colour, collage-like composition and a playful, raw feel.
 - [Chronicle](../sites/chronicle.md): AI deck builder on a freeform canvas, sold on brand rules and designer-made templates rather than on generating slides from nothing.
 - [CIRKA®](../sites/cirka.md): Singapore creative portfolio pairing extreme condensed display type and compact project metadata with a cream canvas and full case studies.
@@ -197,7 +197,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [loadmo.re](../sites/loadmore.md): Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
 - [Loewe Brutalist (broken)](../sites/loewe-brutalist.md): A brutalist experiment with a mouse trail effect, bold type and a raw, playful feel.
 - [Lullula Music](../sites/lullula-music.md): Berlin children's music school for ages 0 to 5, with ink-drawn birds, drifting notes and calm answers for new parents.
-- [Luzhniki identity — Art. Lebedev Studio](../sites/luzhniki-identity.md): A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
+- [Luzhniki identity (Art. Lebedev Studio)](../sites/luzhniki-identity.md): A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
 - [M+ Collection Online](../sites/m-plus-collection.md): Online collection of Hong Kong's M+ museum for 20th and 21st century visual culture, with design, architecture and moving image works.
 - [Manixh](../sites/manixh.md): A dark developer portfolio with outlined social panels, scrolling skill marquees, project cards and a dense technical profile.
 - [Marathon](../sites/marathonthegame.md): Bungie's game launch site pairs cinematic footage with acid-lime typography and a dense, game-like navigation rail.

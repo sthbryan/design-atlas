@@ -24,7 +24,7 @@ mesh3d is a curated directory of interactive, real-time Three.js and WebGL websi
 
 ## When to open it
 
-Open [Websites](https://mesh3d.gallery/websites) or [Experiments](https://mesh3d.gallery/experiments) when a brief calls for a 3D scene, shader-led interaction or immersive landing page. The [maker directory](https://mesh3d.gallery/makers) helps trace a technique to studios with several related projects. For example, the homepage's featured [Zero — Human Infrastructure to Get Hired](https://why.zero.university/) opens into a full-screen, water-textured 3D scene with stage controls; inspect the live experience rather than relying on its directory card.
+Open [Websites](https://mesh3d.gallery/websites) or [Experiments](https://mesh3d.gallery/experiments) when a brief calls for a 3D scene, shader-led interaction or immersive landing page. The [maker directory](https://mesh3d.gallery/makers) helps trace a technique to studios with several related projects. For example, the homepage's featured [Zero: Human Infrastructure to Get Hired](https://why.zero.university/) opens into a full-screen, water-textured 3D scene with stage controls; inspect the live experience rather than relying on its directory card.
 
 ## Most useful
 

@@ -20,7 +20,7 @@ related: [identity-designed, abstract-by-wannathis, refs-gallery]
 
 ## What it is
 
-An archive of packaging design, organised by what is inside the box rather than by style: alcoholic drinks, beer, and on through the categories a supermarket would recognise. Entries are photographic — a bottle on a coloured sweep, a box at an angle, a label shot flat — so the material and the print finish are as visible as the layout.
+An archive of packaging design, organised by what is inside the box rather than by style: alcoholic drinks, beer, and on through the categories a supermarket would recognise. Entries are photographic (a bottle on a coloured sweep, a box at an angle, a label shot flat) so the material and the print finish are as visible as the layout.
 
 It is a print-first collection sitting in a design atlas about screens, and that is exactly why it is here: packaging is where colour systems, type hierarchy and material constraints are tested at their most brutal, and where a palette has to work on a curved, reflective, tiny surface.
 
@@ -31,7 +31,7 @@ Open it when a brief needs a colour system that survives being printed on someth
 ## Most useful
 
 - **Category navigation that matches how people shop**, which is faster than searching by keyword.
-- **Photography that shows finish** — foil, embossing, matte stock — the part a screen reference usually loses.
+- **Photography that shows finish**: foil, embossing, matte stock, the part a screen reference usually loses.
 - **Repetition within a category**, so you can see how a shelf of competing products differentiates itself.
 - **A search box**, since the archive is large and the categories are blunt.
 

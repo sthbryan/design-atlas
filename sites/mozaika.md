@@ -8,7 +8,7 @@ topics: [design-md, documentation, agents-and-prompts, inspiration]
 verdict: useful
 agent: [mcp, llms-txt, skill]
 pricing: freemium
-licence: a free key allows 25 MCP calls a month; Pro is US$9 a month or US$60 a year, lifetime US$59 once at this review. The corpus is proprietary — output may be used in commercial and client work, but no right is granted to redistribute the corpus — while the separate design skill is MIT.
+licence: a free key allows 25 MCP calls a month; Pro is US$9 a month or US$60 a year, lifetime US$59 once at this review. The corpus is proprietary (output may be used in commercial and client work, but no right is granted to redistribute the corpus) while the separate design skill is MIT.
 licence_class: proprietary-paid
 reviewed: 2026-11-11
 status: active
@@ -20,7 +20,7 @@ related: [refero-styles, refero, designmd-supply, curated-design]
 
 ## What it is
 
-Mozaika is a design reference library built for agents to query rather than for people to browse. It decodes 588 real products — Stripe, Vercel, Mercury, Raycast, Linear, Supabase, Framer, Resend among them — into measured design systems (550 at this review), 1,768 full-page screens, 3,873 sliced sections with their own specs, and ordered user flows. "Measured" is the operative word: colours, type scale, spacing and radii come from the live DOM, not from a model's memory. It also ships a 0–100 design score measured against that corpus, an icon generator driven by a brand's measured stroke and grid, and an explicit note on what the web's median values are.
+Mozaika is a design reference library built for agents to query rather than for people to browse. It decodes 588 real products (Stripe, Vercel, Mercury, Raycast, Linear, Supabase, Framer, Resend among them) into measured design systems (550 at this review), 1,768 full-page screens, 3,873 sliced sections with their own specs, and ordered user flows. "Measured" is the operative word: colours, type scale, spacing and radii come from the live DOM, not from a model's memory. It also ships a 0–100 design score measured against that corpus, an icon generator driven by a brand's measured stroke and grid, and an explicit note on what the web's median values are.
 
 ## When to open it
 
@@ -38,7 +38,7 @@ Mozaika is a design reference library built for agents to query rather than for 
 
 ## Using it with agents
 
-This is an MCP product first. Connect with `claude mcp add --transport http mozaika https://mozaika.design/mcp --header "Authorization: Bearer <key>"`, with the key from `/connect`; calls without a valid key return 401. The `llms.txt` documents roughly nineteen tools — search and fetch screens, sections, products, design systems, recipes, flows, asset packs and scores — and the site publishes a separate MIT skill at `github.com/sezabut/mozaika-design` for skill-based agents. A shadcn-style registry endpoint takes a token.
+This is an MCP product first. Connect with `claude mcp add --transport http mozaika https://mozaika.design/mcp --header "Authorization: Bearer <key>"`, with the key from `/connect`; calls without a valid key return 401. The `llms.txt` documents roughly nineteen tools (search and fetch screens, sections, products, design systems, recipes, flows, asset packs and scores) and the site publishes a separate MIT skill at `github.com/sezabut/mozaika-design` for skill-based agents. A shadcn-style registry endpoint takes a token.
 
 ## Watch out for
 

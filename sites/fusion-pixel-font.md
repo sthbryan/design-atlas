@@ -23,9 +23,9 @@ related: [unscii, galmuri, oldschool-pc-fonts]
 
 ## What it is
 
-A pixel font family for the scripts that pixel fonts normally give up on. It is assembled — "stitched" is the project's own word — from the Ark Pixel Font as the base for 10px and 12px metrics, with glyphs filled in from Misaki, MisekiBitmap, BoutiqueBitmap 7×7 and 9×9, Cubic 11 and Galmuri to reach pan-Latin, kana, Hangul and Han in the same grid. Two width modes: monospaced, where every glyph is exactly half or full width so columns line up, and proportional, where spacing is natural and the project recommends it for ordinary typesetting.
+A pixel font family for the scripts that pixel fonts normally give up on. It is assembled ("stitched" is the project's own word) from the Ark Pixel Font as the base for 10px and 12px metrics, with glyphs filled in from Misaki, MisekiBitmap, BoutiqueBitmap 7×7 and 9×9, Cubic 11 and Galmuri to reach pan-Latin, kana, Hangul and Han in the same grid. Two width modes: monospaced, where every glyph is exactly half or full width so columns line up, and proportional, where spacing is natural and the project recommends it for ordinary typesetting.
 
-The numbers are the interesting part. The 12px proportional build at review holds 38,213 characters against Unicode 18.0.0, but the documentation publishes completion per Unicode block instead of a single claim: Basic Latin, Latin-1 and Latin Extended-A are complete, Latin Extended-B sits near 61%, Greek and Coptic 73%, Cyrillic about 60%, and general punctuation under half — which is a more honest profile than most font pages manage.
+The numbers are the interesting part. The 12px proportional build at review holds 38,213 characters against Unicode 18.0.0, but the documentation publishes completion per Unicode block instead of a single claim: Basic Latin, Latin-1 and Latin Extended-A are complete, Latin Extended-B sits near 61%, Greek and Coptic 73%, Cyrillic about 60%, and general punctuation under half, which is a more honest profile than most font pages manage.
 
 ## When to open it
 
@@ -34,7 +34,7 @@ Open it when a retro or game-like interface has to be bilingual, or when a pixel
 ## Most useful
 
 - **Three sizes and two widths from one family**, so a 12px heading and an 8px badge can come from the same drawing.
-- **Eleven file formats** per cut at review — TTF, OTF, WOFF, WOFF2, BDF, OTB, PCF, dfont, ms.bitmap.ttf and zipped variants — which is what makes it usable in terminals, emulators and game engines, not only on the web.
+- **Eleven file formats** per cut at review (TTF, OTF, WOFF, WOFF2, BDF, OTB, PCF, dfont, ms.bitmap.ttf and zipped variants), which is what makes it usable in terminals, emulators and game engines, not only on the web.
 - **Per-block coverage documentation** that names what is missing, so a decision about a Korean or Greek UI can be checked before it is made.
 - **A playground** that renders sample strings in every cut without a download.
 - **Language-specific glyph builds**, for text that has to look locally correct rather than generically CJK.

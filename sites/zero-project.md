@@ -20,7 +20,7 @@ related: [keepliminal, cameronsworld, spacejam1996]
 
 ## What it is
 
-Zero Project Backrooms is a three.js liminal-space walkthrough: "You fell through reality… and drifted into silence," procedural world generation ("GENERATING A NEW WORLD…"), ambient sound, and three quality tiers (Performance / Balanced / Atmospheric, plus a "foundation depth" setting) — the endless-maze, fluorescent-monochrome, no-exit grammar rendered as an actual navigable site.
+Zero Project Backrooms is a three.js liminal-space walkthrough: "You fell through reality… and drifted into silence," procedural world generation ("GENERATING A NEW WORLD…"), ambient sound, and three quality tiers (Performance / Balanced / Atmospheric, plus a "foundation depth" setting); the endless-maze, fluorescent-monochrome, no-exit grammar rendered as an actual navigable site.
 
 ## When to open it
 

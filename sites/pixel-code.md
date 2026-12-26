@@ -35,7 +35,7 @@ Open it when a code sample, a terminal-looking UI or a documentation site wants 
 
 - **Pseudo-kerning via a stylistic set**, an elegant answer to the oldest problem in monospace pixel type.
 - **Eleven weights with italics**, so a caption and a heading can come from one family without faking bold.
-- **Ligatures that are optional** — toggle `liga` off and the code is literal again.
+- **Ligatures that are optional**: toggle `liga` off and the code is literal again.
 - **Script coverage** beyond the Latin alphabet, which most pixel faces skip entirely.
 - **Terminal furniture included**: box drawing, Powerline separators, progress bars, braille.
 - **The reasoning is published**, so the specimen doubles as a design document.

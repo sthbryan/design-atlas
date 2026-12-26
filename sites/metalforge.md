@@ -47,7 +47,7 @@ MetalForge advertises an MCP beta from the homepage and pricing page. Access lea
 
 ## Reusable ideas
 
-- Organize effects by the UI job they serve—background, control, loader or character—so a designer can begin with the interaction need.
+- Organize effects by the UI job they serve (background, control, loader or character) so a designer can begin with the interaction need.
 - Keep the preview connected to adjustable parameters and a shareable URL, making visual exploration reproducible.
 - Offer a single effect as a family of related platform outputs while keeping each platform's native implementation visible.
 

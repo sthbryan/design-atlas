@@ -28,9 +28,9 @@ Open the [product specimen](https://hanken.co/products/hk-grotesk-wide) for wide
 
 ## Most useful
 
-- **Art direction** — large green and cream panels use black, very wide lettering, outlined corner marks and data-like number cards. The examples show the intended display role more clearly than a plain alphabet sample.
-- **Editable comparison** — the embedded tester accepts replacement text, has a size slider and rendered the sample in seven styles at review, from Light through Black.
-- **Product structure** — a three-image gallery sits beside the family name, type classification, licence variant and short use description; the preview follows immediately below.
+- **Art direction**: large green and cream panels use black, very wide lettering, outlined corner marks and data-like number cards. The examples show the intended display role more clearly than a plain alphabet sample.
+- **Editable comparison**: the embedded tester accepts replacement text, has a size slider and rendered the sample in seven styles at review, from Light through Black.
+- **Product structure**: a three-image gallery sits beside the family name, type classification, licence variant and short use description; the preview follows immediately below.
 - A linked Bēhance project offers another route into the typeface's visual examples.
 
 ## Using it with agents

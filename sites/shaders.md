@@ -32,7 +32,7 @@ Shaders is a WebGPU effect library built around a declarative component model: `
 
 - **Composition instead of presets**: stack, nest, mask and blend components, bind any prop to state, and the same code runs in six frameworks.
 - **The free library is genuinely large**: about 200 components covering blur, colour, distortion, patterns, textures and camera/webcam inputs, all MIT.
-- **Visual editor to code**: design on a canvas, then export the matching component tree for your framework — the reverse of the usual "copy this snippet" flow.
+- **Visual editor to code**: design on a canvas, then export the matching component tree for your framework, the reverse of the usual "copy this snippet" flow.
 - **CLI**: `npx shaders connect` detects the framework, installs the package, writes `shaders.config.ts` and links the codebase to an account, so shaders installed from the editor stay in sync as files in the repo.
 - **Pro sections**: ready-made website sections, for teams that want the effect already placed in a layout.
 

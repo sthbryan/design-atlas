@@ -20,9 +20,9 @@ related: [number-flow, animate-ui, animista]
 
 ## What it is
 
-A library for transitions between pages, built on the Web Animations API and explicitly aimed above what the View Transitions API can do. The home page is a demo in itself: a device preview with a Mobile and Web toggle, and beside it four words — zoom, drill, fade, sheet — that name the available transition axes. Selecting one runs it in the preview, so the taxonomy is learned by watching rather than by reading.
+A library for transitions between pages, built on the Web Animations API and explicitly aimed above what the View Transitions API can do. The home page is a demo in itself: a device preview with a Mobile and Web toggle, and beside it four words (zoom, drill, fade, sheet) that name the available transition axes. Selecting one runs it in the preview, so the taxonomy is learned by watching rather than by reading.
 
-Under that sits the argument, which is a good one for anyone designing navigation: what changes between two screens is a relationship — a list opening into a detail view (drill), a panel sliding over the page (sheet), an image growing into a hero (zoom) — and each relationship has a motion that belongs to it.
+Under that sits the argument, which is a good one for anyone designing navigation: what changes between two screens is a relationship, a list opening into a detail view (drill), a panel sliding over the page (sheet), an image growing into a hero (zoom), and each relationship has a motion that belongs to it.
 
 ## When to open it
 
@@ -30,7 +30,7 @@ Open it when an app or a marketing site needs transitions between routes and you
 
 ## Most useful
 
-- **Four named axes** — zoom, drill, fade, sheet — a small enough set to remember and specific enough to mean something.
+- **Four named axes**: zoom, drill, fade, sheet, a small enough set to remember and specific enough to mean something.
 - **A device toggle in the demo**, so the same transition can be judged at touch and pointer widths.
 - **Real apps rebuilt as examples**, which is a stronger test than a synthetic pair of screens.
 - **Framework coverage as a claim, not an afterthought**: React, Svelte, Vue, Solid, Angular and Qwik, with routing kept independent.
@@ -44,7 +44,7 @@ Open it when an app or a marketing site needs transitions between routes and you
 
 - Page transitions are easy to over-apply; four axes do not mean every route needs one.
 - The demos are prototypes of other companies' apps, useful as references rather than as code.
-- Motion that reads well on a phone can feel sluggish on a desktop router, which is why the device toggle exists — use it.
+- Motion that reads well on a phone can feel sluggish on a desktop router, which is why the device toggle exists: use it.
 - The site is small and the documentation is young, so expect the API surface to move.
 
 ## Reusable ideas

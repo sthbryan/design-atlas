@@ -20,7 +20,7 @@ related: [best-website-gallery, landing-gallery, siiimple]
 
 ## What it is
 
-A Korean-language directory that collects live Korean sites and presents them as a wall of uniform screenshots, each with a date. The interface stays in Hangul throughout — tabs for websites, mobile sites, blogs, reference links, and a separate strip for education, events and jobs — and the page title is set in Latin capitals as a counterpoint: "SITES OF KOREA". Every thumbnail is cropped to the same rectangle, roughly sixteen by ten, so an entry is never judged by its aspect ratio. Dates are compressed to four characters of year, month and day with dots between them, which reads as an archive stamp rather than a publication date.
+A Korean-language directory that collects live Korean sites and presents them as a wall of uniform screenshots, each with a date. The interface stays in Hangul throughout (tabs for websites, mobile sites, blogs, reference links, and a separate strip for education, events and jobs) and the page title is set in Latin capitals as a counterpoint: "SITES OF KOREA". Every thumbnail is cropped to the same rectangle, roughly sixteen by ten, so an entry is never judged by its aspect ratio. Dates are compressed to four characters of year, month and day with dots between them, which reads as an archive stamp rather than a publication date.
 
 ## When to open it
 
@@ -40,7 +40,7 @@ Open it when you need density that Western galleries rarely show: e-commerce wit
 ## Watch out for
 
 - The interface and the entry notes are in Korean; an agent or a designer without the language can read layout and colour but not the reasoning.
-- Links go to live sites, so anything older than a year may already have been redesigned — the screenshot is the record, not the link.
+- Links go to live sites, so anything older than a year may already have been redesigned: the screenshot is the record, not the link.
 - The set is heavily commercial, with relatively little portfolio or editorial work, which skews the impression of Korean web design toward retail.
 - No licence is stated, so treat both screenshots and copy as look-only.
 

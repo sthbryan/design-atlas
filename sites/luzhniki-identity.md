@@ -1,5 +1,5 @@
 ---
-title: Luzhniki identity — Art. Lebedev Studio
+title: Luzhniki identity (Art. Lebedev Studio)
 description: A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
 url: https://www.artlebedev.com/luzhniki/identity/
 type: website
@@ -16,7 +16,7 @@ related: [brrranding, the-brand-identity]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [color](../topics/color.md)
 
-# Luzhniki identity — Art. Lebedev Studio
+# Luzhniki identity (Art. Lebedev Studio)
 
 ## What it is
 

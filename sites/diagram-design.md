@@ -22,7 +22,7 @@ related: [typeui, design-sorcery]
 
 A skill that teaches a coding agent to draw diagrams in an editorial register instead of the rounded-box style every generator defaults to. The premise is written on the page as a sentence worth keeping: the model already had the content, what it lacked was taste.
 
-The taste is specified as physical rules rather than adjectives. One accent colour, pointing at the single node that matters. Hierarchy carried by type weight and grouping instead of a rainbow of fills. Every stage of a diagram answering the same three questions — intent, guardrail, outcome — so reading across a row shows the whole system. And forty-five types, each with its own construction rules: Sankey, waterfall, Wardley map, service blueprint, exploded axonometric, database schema with real SQL types, story map with a release cut line.
+The taste is specified as physical rules rather than adjectives. One accent colour, pointing at the single node that matters. Hierarchy carried by type weight and grouping instead of a rainbow of fills. Every stage of a diagram answering the same three questions (intent, guardrail, outcome) so reading across a row shows the whole system. And forty-five types, each with its own construction rules: Sankey, waterfall, Wardley map, service blueprint, exploded axonometric, database schema with real SQL types, story map with a release cut line.
 
 Output is one HTML file with inline SVG. It opens offline, has no build step and nothing to host, and the agent first reads your site's colours and fonts so the diagram arrives already branded. Point it at a draw.io, Mermaid or Excalidraw file and it redraws rather than converts, at the size and detail the destination needs. Accessibility is in the product, not the appendix: each diagram carries a title and description for screen readers, and motion is optional with static as the default.
 
@@ -37,7 +37,7 @@ Open it when a README, a deck or a pricing page needs a diagram that looks desig
 - **Brand matching performed before drawing**, so the accent colour is yours and the diagram does not need recolouring by hand.
 - **Redrawing from diagram sources** instead of importing them, which keeps the constraints of the destination.
 - **One install across hosts**, from `npx skills add` to the Claude Code, Codex, Copilot and Droid plugin marketplaces.
-- **A template scaffold** — copy `template.html` and edit — for the cases where asking is slower than editing.
+- **A template scaffold**: copy `template.html` and edit, for the cases where asking is slower than editing.
 
 ## Using it with agents
 
@@ -56,7 +56,7 @@ This is the channel: it is an installable skill, so the normal route is `npx ski
 - Write the visual rule as a sentence an agent can apply: one accent, hierarchy by weight, no decorative fills.
 - Give every diagram type its own construction rules instead of a shared template.
 - Ship the artefact as one portable file with accessible text inside.
-- Publish the same content drawn twice — with and without the skill — as the argument for the skill.
+- Publish the same content drawn twice (with and without the skill) as the argument for the skill.
 
 ## Related
 

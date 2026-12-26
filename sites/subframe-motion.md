@@ -20,7 +20,7 @@ related: [motion-primitives, canvas-ui, shaders, aceternity-ui]
 
 ## What it is
 
-Subframe Motion is the component studio's free library of hand-built motion work for React: 309 examples at this review, split into components and interactions, animation and motion, and WebGL and shaders. Each example is a real, editable React component rather than a video — a ticket you can tear, a stub you drag, a guilloché pattern, halftone sculptures, lit metal keys, liquid shaders — with previews that pause, and the source and its MIT notice one click away. The library shipped in October 2026 and has been growing in batches since.
+Subframe Motion is the component studio's free library of hand-built motion work for React: 309 examples at this review, split into components and interactions, animation and motion, and WebGL and shaders. Each example is a real, editable React component rather than a video (a ticket you can tear, a stub you drag, a guilloché pattern, halftone sculptures, lit metal keys, liquid shaders) with previews that pause, and the source and its MIT notice one click away. The library shipped in October 2026 and has been growing in batches since.
 
 ## When to open it
 
@@ -37,7 +37,7 @@ Subframe Motion is the component studio's free library of hand-built motion work
 
 ## Using it with agents
 
-This is where the library is unusual: it exposes the catalogue to agents over MCP at `mcp.subframe.com/motion/mcp`, advertised as a "Motion MCP" you install rather than a page you scrape. There is no `llms.txt` and no CLI. In practice an agent asks the MCP for an example, gets the source, and copies it into the repo — the same file you would get by hand.
+This is where the library is unusual: it exposes the catalogue to agents over MCP at `mcp.subframe.com/motion/mcp`, advertised as a "Motion MCP" you install rather than a page you scrape. There is no `llms.txt` and no CLI. In practice an agent asks the MCP for an example, gets the source, and copies it into the repo: the same file you would get by hand.
 
 ## Watch out for
 

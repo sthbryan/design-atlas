@@ -20,7 +20,7 @@ related: [saas-landing-page, landing-gallery, cta-gallery]
 
 ## What it is
 
-Prezi's marketing page is a lesson in reordering a pitch. Instead of leading with the editor, it leads with the room: one QR code lets everyone join from a phone, upvote questions into a moderation queue, and answer polls and quizzes as the presenter reaches them. The layout follows that story in bands — "made to stick", "every voice", "all in one place", "after the session" — so a feature list becomes a narrative about what happens before, during and after a talk.
+Prezi's marketing page is a lesson in reordering a pitch. Instead of leading with the editor, it leads with the room: one QR code lets everyone join from a phone, upvote questions into a moderation queue, and answer polls and quizzes as the presenter reaches them. The layout follows that story in bands ("made to stick", "every voice", "all in one place", "after the session") so a feature list becomes a narrative about what happens before, during and after a talk.
 
 ## When to open it
 

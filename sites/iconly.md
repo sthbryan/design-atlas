@@ -20,7 +20,7 @@ related: [icon-museum, iconography-encyclopedia, icons-download, icon-foundry]
 
 ## What it is
 
-Iconly is a curated reference library of app, game and web-app icons rather than a set you can install. At review it listed 2,400+ icons, each shown as a real product's icon with the product named beside it — the first card on the home page is Acorns, credited to Acorns Grow Incorporated. Icons are browsable by category, style and colour, and Pro adds unlimited saving and collections. New icons are added weekly, which makes it a running survey of how shipping teams are drawing small square marks right now.
+Iconly is a curated reference library of app, game and web-app icons rather than a set you can install. At review it listed 2,400+ icons, each shown as a real product's icon with the product named beside it: the first card on the home page is Acorns, credited to Acorns Grow Incorporated. Icons are browsable by category, style and colour, and Pro adds unlimited saving and collections. New icons are added weekly, which makes it a running survey of how shipping teams are drawing small square marks right now.
 
 ## When to open it
 

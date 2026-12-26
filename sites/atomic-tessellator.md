@@ -28,9 +28,9 @@ When a scientific or industrial site needs to feel precise and technical without
 
 ## Most useful
 
-- [Home](https://atomictessellator.com/) — inspect the small uppercase navigation, centered serif headline, quiet CTA and green line graph.
-- [Capabilities](https://atomictessellator.com/capabilities) — follow the linked explanation of simulation, synthesis and application.
-- [New Materials](https://atomictessellator.com/new-materials) — see how the company presents its materials work.
+- [Home](https://atomictessellator.com/): inspect the small uppercase navigation, centered serif headline, quiet CTA and green line graph.
+- [Capabilities](https://atomictessellator.com/capabilities): follow the linked explanation of simulation, synthesis and application.
+- [New Materials](https://atomictessellator.com/new-materials): see how the company presents its materials work.
 
 ## Using it with agents
 

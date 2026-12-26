@@ -20,7 +20,7 @@ related: [shadcn-ui, page-flows, mobbin]
 
 ## What it is
 
-squig is a browser wireframing tool built on an infinite canvas. You drag in real UI components — the shadcn vocabulary of buttons, inputs, selects, tables, dialogs, tabs, nav and sidebars, plus blocks such as heroes, pricing tables, FAQs, AI chat, checkout and kanban — and every one renders as a hand-drawn sketch through rough.js. The library exposed 155 entries at review, components and blocks together, organised into groups such as buttons, forms and selection. Files autosave into browser storage, and a file menu exports a copy, PNG or SVG. The repository is MIT and runs locally with pnpm.
+squig is a browser wireframing tool built on an infinite canvas. You drag in real UI components (the shadcn vocabulary of buttons, inputs, selects, tables, dialogs, tabs, nav and sidebars, plus blocks such as heroes, pricing tables, FAQs, AI chat, checkout and kanban) and every one renders as a hand-drawn sketch through rough.js. The library exposed 155 entries at review, components and blocks together, organised into groups such as buttons, forms and selection. Files autosave into browser storage, and a file menu exports a copy, PNG or SVG. The repository is MIT and runs locally with pnpm.
 
 ## When to open it
 

@@ -20,7 +20,7 @@ related: [3dicons, sketchfab, spline]
 
 ## What it is
 
-Tripo generates 3D models from text or images, and its pricing page is unusually concrete about the unit: each plan lists credits, an approximate model count and a per-model price — 3,000 credits for about 200 models, which the page works out at $0.16 each, and 25,000 credits for about 1,660 at $0.09. The tiers also gate the things a designer cares about: private versus public models, commercial use, 8K textures, retopology, smart segmentation and a bridge into DCC tools.
+Tripo generates 3D models from text or images, and its pricing page is unusually concrete about the unit: each plan lists credits, an approximate model count and a per-model price, such as 3,000 credits for about 200 models, which the page works out at $0.16 each, and 25,000 credits for about 1,660 at $0.09. The tiers also gate the things a designer cares about: private versus public models, commercial use, 8K textures, retopology, smart segmentation and a bridge into DCC tools.
 
 ## When to open it
 

@@ -20,7 +20,7 @@ related: [warp, yaak]
 
 ## What it is
 
-Spacedrive connects files across devices and cloud accounts in one app, and its page makes the claim through a dashboard rather than a screenshot of a file list. The overview panel carries totals — 96.2TB, 2.4M files indexed, 1.7M content hashes, five devices, 70 TOPS of compute — above a stack of device cards. Each card names the machine or service, its platform, its connection state (LAN, Relay, Offline) and a storage bar with used and total capacity, then a row of folder chips ending in "+7 more". NAS, S3, Google Drive and Dropbox are drawn with the same anatomy as a MacBook.
+Spacedrive connects files across devices and cloud accounts in one app, and its page makes the claim through a dashboard rather than a screenshot of a file list. The overview panel carries totals (96.2TB, 2.4M files indexed, 1.7M content hashes, five devices, 70 TOPS of compute) above a stack of device cards. Each card names the machine or service, its platform, its connection state (LAN, Relay, Offline) and a storage bar with used and total capacity, then a row of folder chips ending in "+7 more". NAS, S3, Google Drive and Dropbox are drawn with the same anatomy as a MacBook.
 
 ## When to open it
 

@@ -24,14 +24,14 @@ Wensity UI is a React and Tailwind CSS library from Wensity Private Limited in I
 
 ## When to open it
 
-- When you need the whole surface of a product — marketing blocks, app primitives and smaller animated components — in one design language rather than gluing three registries together.
+- When you need the whole surface of a product (marketing blocks, app primitives and smaller animated components) in one design language rather than gluing three registries together.
 - When you are building an AI product interface and want the reasoning step, tool call, diff or approval already designed.
 - When you want a shader, mesh gradient or grain texture and would rather tune it live in a generator than start from GLSL.
 
 ## Most useful
 
 - **Background Studio**: shader, mesh and gradient backgrounds you adjust live and export, plus separate CSS gradient, mesh, noise and halftone generators that need no account.
-- **Agentic AI Interfaces**: the category most libraries lack — reasoning steps, tool calls, streamed output and approvals as components rather than screenshots.
+- **Agentic AI Interfaces**: the category most libraries lack, with reasoning steps, tool calls, streamed output and approvals as components rather than screenshots.
 - **Blocks by page job**: hero, feature, how it works, pricing, comparison, social proof, FAQ, contact, CTA, login, navbar, footer and animated backgrounds.
 - **Documented source**: every installed file opens with a comment explaining how it works, and the catalogue is published as `llms.txt` plus `llms-full.txt` and three section files.
 - **Four install paths**: CLI, shadcn CLI, manual copy and MCP.

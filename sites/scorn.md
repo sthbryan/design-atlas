@@ -20,7 +20,7 @@ related: [crete, huxley-saga]
 
 ## What it is
 
-Scorn is Ebb Software's biomechanical horror game. Its site shows Giger-esque organic architecture — fleshy growths, ribbed archways and tendrils. It won Best Art Direction (Horror Game Awards) and Visual Art (CEEGA). The gallery imagery is all biomechanical, wet and unsettling.
+Scorn is Ebb Software's biomechanical horror game. Its site shows Giger-esque organic architecture: fleshy growths, ribbed archways and tendrils. It won Best Art Direction (Horror Game Awards) and Visual Art (CEEGA). The gallery imagery is all biomechanical, wet and unsettling.
 
 ## When to open it
 

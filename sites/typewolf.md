@@ -28,9 +28,9 @@ Open it when choosing a web type pairing or when you need to compare how a face 
 
 ## Most useful
 
-- **Daylight** — [/site-of-the-day/daylight-health](https://www.typewolf.com/site-of-the-day/daylight-health) names Grenette and Styrene and links to the live site. The Typewolf page presents the pairing under a centered serif title, a compact bold sans label and a large site preview; inspect the linked site for the full hierarchy. This is a useful route from a pairing to its actual web context.
-- **Google Fonts recommendations** — [/google-fonts](https://www.typewolf.com/google-fonts) pairs each face with examples of sites using it. Open the example rather than treating the specimen as the complete design; the page separates font choice from the surrounding layout.
-- **Font pages** — each family page includes alternatives and suggested pairings, which helps test whether a type choice can carry both display and supporting roles.
+- **Daylight**: [/site-of-the-day/daylight-health](https://www.typewolf.com/site-of-the-day/daylight-health) names Grenette and Styrene and links to the live site. The Typewolf page presents the pairing under a centered serif title, a compact bold sans label and a large site preview; inspect the linked site for the full hierarchy. This is a useful route from a pairing to its actual web context.
+- **Google Fonts recommendations**: [/google-fonts](https://www.typewolf.com/google-fonts) pairs each face with examples of sites using it. Open the example rather than treating the specimen as the complete design; the page separates font choice from the surrounding layout.
+- **Font pages**: each family page includes alternatives and suggested pairings, which helps test whether a type choice can carry both display and supporting roles.
 - The free [Typography Resources](https://www.typewolf.com/resources) directory and [free-font lists](https://www.typewolf.com/free-fonts) are useful follow-on paths when the visual direction is set but the licensing budget is limited.
 
 ## Using it with agents

@@ -46,7 +46,7 @@ There is no published MCP, API, CLI, registry, llms.txt or skill for design use.
 ## Reusable ideas
 
 - Place writing actions beside the text field so the user can correct, translate or extend text without switching mental context.
-- Give an AI answer a structure suited to the question—cards and criteria for trip planning, for example—rather than returning every answer as a text block.
+- Give an AI answer a structure suited to the question (cards and criteria for trip planning, for example) rather than returning every answer as a text block.
 - Show the proposed details of an external action and ask the user before creating it.
 
 ## Related

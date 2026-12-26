@@ -20,7 +20,7 @@ related: [saas-landing-page, best-website-templates, landing-gallery]
 
 ## What it is
 
-Slidebean sells two things on one page and the layout says so: an AI deck builder on the left of the pitch and a design agency on the right. The page opens with a sign-up block that names an audience rather than a feature ("helping founders master pitch decks & financials"), then a three-line checkmark list of numbers — raised, founders using the formulas, startups a month — before splitting into the software route and the service route. A Trustpilot count sits above the fold.
+Slidebean sells two things on one page and the layout says so: an AI deck builder on the left of the pitch and a design agency on the right. The page opens with a sign-up block that names an audience rather than a feature ("helping founders master pitch decks & financials"), then a three-line checkmark list of numbers (raised, founders using the formulas, startups a month) before splitting into the software route and the service route. A Trustpilot count sits above the fold.
 
 ## When to open it
 
@@ -30,7 +30,7 @@ Open it when you are deciding how to present a product that also sells a service
 
 - **Two-route structure**: software for people who will build it, agency for people who will not, both explained with the same visual weight.
 - **Proof as a short list**, three items, each a number and a noun, in the first screen.
-- **Named outcomes in testimonials**: company, amount raised, role — the only kind of quote that means anything in this niche.
+- **Named outcomes in testimonials**: company, amount raised, role, the only kind of quote that means anything in this niche.
 - **Case-study numbers repeated as a band** ($500M+ raised, 500+ clients) rather than scattered.
 - **Design handled by default**: the software's stated promise is that layout is automatic once content exists, which is the right framing for founders.
 

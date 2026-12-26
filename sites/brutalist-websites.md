@@ -20,7 +20,7 @@ related: [404-gallery, minimal-gallery, refs-gallery]
 
 ## What it is
 
-A single-style gallery, and unusually for one, it argues for the style before showing anything. The opening paragraph states the position: in its ruggedness and its refusal to look comfortable or easy, brutalism reads as a reaction by a younger generation to the lightness and optimism of current web design. The header is a bare name and a dash, with a submit link — the aesthetic starts at the chrome.
+A single-style gallery, and unusually for one, it argues for the style before showing anything. The opening paragraph states the position: in its ruggedness and its refusal to look comfortable or easy, brutalism reads as a reaction by a younger generation to the lightness and optimism of current web design. The header is a bare name and a dash, with a submit link: the aesthetic starts at the chrome.
 
 The entries carry it through: raw type at default-looking sizes, visible structure, images that are not retouched, links that look like links. What the gallery collects is not ugliness but a deliberate refusal of finish.
 

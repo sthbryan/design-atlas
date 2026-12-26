@@ -20,7 +20,7 @@ related: [wonderlist, made-in-webflow, best-website-templates]
 
 ## What it is
 
-Wedoflow sells Webflow templates: 216 at review, priced individually between $39 and $169, with an all-access pass for the whole library. The catalogue is the interesting part. Every card carries the same three pieces of information in the same order — template name, price, vertical — so the grid reads as a sortable list rather than a mood board: Catania (Consulting), Maxero (Startup), EcoFusion (Investment), Marmaris (Architecture), Tuna (Restaurant), Zagreb (Law Firm), Melbourne (Interior design). Names are place names, which keeps them memorable without describing the design.
+Wedoflow sells Webflow templates: 216 at review, priced individually between $39 and $169, with an all-access pass for the whole library. The catalogue is the interesting part. Every card carries the same three pieces of information in the same order (template name, price, vertical) so the grid reads as a sortable list rather than a mood board: Catania (Consulting), Maxero (Startup), EcoFusion (Investment), Marmaris (Architecture), Tuna (Restaurant), Zagreb (Law Firm), Melbourne (Interior design). Names are place names, which keeps them memorable without describing the design.
 
 ## When to open it
 

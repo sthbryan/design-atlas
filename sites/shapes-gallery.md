@@ -20,7 +20,7 @@ related: [shapefest, svgl, fffuel]
 
 ## What it is
 
-A one-page gallery of over seventy hand-drawn shapes as SVG, made by Monika Michalczyk, where the primary action is copying rather than downloading: click a shape and it is on your clipboard. There is a download-all link for the impatient, and nothing else — no account, no filters, no categories, no search.
+A one-page gallery of over seventy hand-drawn shapes as SVG, made by Monika Michalczyk, where the primary action is copying rather than downloading: click a shape and it is on your clipboard. There is a download-all link for the impatient, and nothing else: no account, no filters, no categories, no search.
 
 The value is the drawing rather than the tooling. These are deliberately irregular shapes, the kind you would otherwise trace, and they arrive as clean SVG rather than as a sprite sheet or a Figma file. In a landing page that needs an organic blob, a hand-drawn arrow or a torn edge, one click beats opening a vector editor.
 

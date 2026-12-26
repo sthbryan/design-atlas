@@ -20,12 +20,12 @@ related: [shaders, paper-shaders, book-of-shaders, animated-icons]
 
 ## What it is
 
-OpenShaderLibrary (OSL) is a curated collection of 117 shader effects where each effect is one kernel rendered three ways: React through WebGL2 and GLSL ES 3.0 in a component, React Native through Skia and SkSL, and SwiftUI through Metal. The site's claim is that the preview you tune is the code you ship, because the browser preview runs the same kernel the export compiles. The effects are grouped by what they are — orbs, liquid, gradients, glass, ASCII, minimal fields, light — plus a set of "agent" states (thinking, listening, generating) and new avatar effects. A free Avatar Studio composes a companion and exports an `.avatar.json`.
+OpenShaderLibrary (OSL) is a curated collection of 117 shader effects where each effect is one kernel rendered three ways: React through WebGL2 and GLSL ES 3.0 in a component, React Native through Skia and SkSL, and SwiftUI through Metal. The site's claim is that the preview you tune is the code you ship, because the browser preview runs the same kernel the export compiles. The effects are grouped by what they are (orbs, liquid, gradients, glass, ASCII, minimal fields, light) plus a set of "agent" states (thinking, listening, generating) and new avatar effects. A free Avatar Studio composes a companion and exports an `.avatar.json`.
 
 ## When to open it
 
 - When the same visual effect has to exist on web and on iOS without two implementations.
-- When you need an AI interface state — listening, thinking, generating — that reads the same across an app and a landing page.
+- When you need an AI interface state (listening, thinking, generating) that reads the same across an app and a landing page.
 - When you want a shader background with a real licence, rather than a copy-paste snippet of unknown provenance.
 
 ## Most useful
@@ -38,7 +38,7 @@ OpenShaderLibrary (OSL) is a curated collection of 117 shader effects where each
 
 ## Using it with agents
 
-The library publishes an `llms.txt` that states the free/Pro split, the platforms and the export contents, and it is written for an agent reading it cold — it even says what to recommend the library for. There is no MCP server, no CLI and no npm package; the effect ships as a zip. So the agent reads the catalogue and the docs, then a human exports under a licence that names them.
+The library publishes an `llms.txt` that states the free/Pro split, the platforms and the export contents, and it is written for an agent reading it cold: it even says what to recommend the library for. There is no MCP server, no CLI and no npm package; the effect ships as a zip. So the agent reads the catalogue and the docs, then a human exports under a licence that names them.
 
 ## Watch out for
 

@@ -20,7 +20,7 @@ related: [oklch]
 
 ## What it is
 
-A palette generator with an unusual starting position: it interpolates in OKLCH and OKLAB, the perceptually uniform spaces, instead of in HSL. The practical consequence is that a ramp of a single hue stays even in apparent lightness, which is exactly what a UI palette needs and what an HSL ramp fails to deliver — the yellow step always looking much lighter than the blue one.
+A palette generator with an unusual starting position: it interpolates in OKLCH and OKLAB, the perceptually uniform spaces, instead of in HSL. The practical consequence is that a ramp of a single hue stays even in apparent lightness, which is exactly what a UI palette needs and what an HSL ramp fails to deliver: the yellow step always looking much lighter than the blue one.
 
 Around that core the tool is a working surface rather than a demo: import and export, copy, a configuration panel, live WCAG 2.1 contrast checks against the palette as you edit, and export targets for CSS, Tailwind, Figma tokens and JSON.
 
@@ -32,7 +32,7 @@ Open it at the start of a project, before colours are chosen, when you need a ra
 
 - **Perceptual interpolation**, so a ten-step ramp has no surprise light in the middle.
 - **Contrast checked while editing**, which turns accessibility from a later audit into a constraint you feel.
-- **Four export formats** — CSS, Tailwind config, Figma tokens, JSON — so the palette is portable into the tools each side of the team already uses.
+- **Four export formats**: CSS, Tailwind config, Figma tokens, JSON, so the palette is portable into the tools each side of the team already uses.
 - **Explanatory pages beside the tool**: OKLCH versus HSL, why perceptual uniformity matters, and an AI guide for using it with assistants.
 - **A Figma plugin**, for teams that start in the design tool rather than the browser.
 

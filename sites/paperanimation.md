@@ -20,7 +20,7 @@ related: [promo-ai-videos, morphicons]
 
 ## What it is
 
-A generator for one specific motion motif: paper. You upload an image and select an object, or type a word, and it returns a clip in one of four styles — Paper Fold, Newspaper Highlight, Magazine Letters, Press Coverage. The newspaper mode is the most developed: ten or more frames per generation, fifteen newspaper typefaces, justified columns and paper texture and creases, so a keyword animates across what looks like a stack of real clippings rather than a single template with text on top.
+A generator for one specific motion motif: paper. You upload an image and select an object, or type a word, and it returns a clip in one of four styles: Paper Fold, Newspaper Highlight, Magazine Letters, Press Coverage. The newspaper mode is the most developed: ten or more frames per generation, fifteen newspaper typefaces, justified columns and paper texture and creases, so a keyword animates across what looks like a stack of real clippings rather than a single template with text on top.
 
 ## When to open it
 

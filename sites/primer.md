@@ -24,7 +24,7 @@ Primer is the design system behind GitHub's product interface, published as docu
 
 ## When to open it
 
-- You are building a dense product interface — tables, filter lists, command menus, notification banners — and want to see how a mature system handles it.
+- You are building a dense product interface (tables, filter lists, command menus, notification banners) and want to see how a mature system handles it.
 - You need to justify a token system, a theme matrix or a component API to a team, and want a documented example rather than an opinion.
 - You are writing guidance for agents and want to see a design system that ships its rules as tools.
 
@@ -35,7 +35,7 @@ Primer is the design system behind GitHub's product interface, published as docu
 - **Components for application UI**: ActionList, ActionMenu, DataTable, NavList, UnderlineNav, SegmentedControl, TreeView, Blankslate, Banner, Timeline, Token, Truncate, SelectPanel, PageHeader and PageLayout. The presence of Blankslate and Truncate says more about the target interface than any marketing line.
 - **UI patterns section**: data visualisation, empty states, feature onboarding, forms, loading, navigation, notification messaging, progressive disclosure and saving. Each is a problem with a recommended shape, which is what a component library cannot give you.
 - **Accessibility as a first-class section**, including teams and annotations, rather than a page of disclaimers.
-- **MCP server**: `@primer/mcp` runs locally over stdio and exposes nineteen tools at review — `list_components`, `get_component`, `get_component_examples`, `get_component_usage_guidelines`, `get_component_accessibility_guidelines`, `find_tokens`, `get_token_usage_patterns`, `get_color_usage`, `get_typography_usage`, `list_icons`, `lint_css`, `review_alt_text` and the pattern and setup tools.
+- **MCP server**: `@primer/mcp` runs locally over stdio and exposes nineteen tools at review; `list_components`, `get_component`, `get_component_examples`, `get_component_usage_guidelines`, `get_component_accessibility_guidelines`, `find_tokens`, `get_token_usage_patterns`, `get_color_usage`, `get_typography_usage`, `list_icons`, `lint_css`, `review_alt_text` and the pattern and setup tools.
 
 ## Using it with agents
 

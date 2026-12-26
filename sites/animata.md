@@ -20,13 +20,13 @@ related: [animate-ui, animista, number-flow]
 
 ## What it is
 
-A library of animated React components you copy into a project rather than install. The page states the count plainly — 157 or more at review — and the catalogue is browsable as moving previews, which is the only way to judge an animated component honestly.
+A library of animated React components you copy into a project rather than install. The page states the count plainly (157 or more at review) and the catalogue is browsable as moving previews, which is the only way to judge an animated component honestly.
 
 The selection is closer to interface motion than to decorative effects: elements that slide, stack, collapse and rearrange, drawn with enough restraint that you could put them in a product. That is rarer than it sounds; most animated component libraries are demo reels.
 
 ## When to open it
 
-Open it when a page or a panel needs a specific movement — a list reordering, a card expanding, a marquee that loops properly — and you want to see it running before you commit to writing it. Also useful as a catalogue of durations and easings that look right in practice.
+Open it when a page or a panel needs a specific movement (a list reordering, a card expanding, a marquee that loops properly) and you want to see it running before you commit to writing it. Also useful as a catalogue of durations and easings that look right in practice.
 
 ## Most useful
 

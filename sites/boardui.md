@@ -25,13 +25,13 @@ related: [shadcn-ui, tremor, hexta-ui]
 
 A design system aimed at two shapes that are usually served by different libraries: the data-heavy dashboard and the agentic interface. It ships 103 components, nineteen of them charts, plus an app shell, tables and 400+ tokens designed in Figma, on React and Tailwind v4.
 
-Components install as source. `npx boardui init` writes tokens, global styles and agent rules; `npx boardui add button` writes the `.tsx` files and installs the packages they need. After that BoardUI is not a dependency to upgrade, it is code you edit — which is the right contract for a design that is expected to diverge from the defaults.
+Components install as source. `npx boardui init` writes tokens, global styles and agent rules; `npx boardui add button` writes the `.tsx` files and installs the packages they need. After that BoardUI is not a dependency to upgrade; it is code you edit, which is the right contract for a design that is expected to diverge from the defaults.
 
 The agent story is unusually complete for a component library: an MCP server over HTTP with read-only tools (`list_components`, `search_components`, `get_component`, `get_usage_examples`, `get_theme`), a stdio variant that can also write files and activate a Pro licence, an installable skill, `llms.txt`, `llms-full.txt` and an OpenAPI document. `init` also writes always-on design rules into `AGENTS.md` and `.cursor/rules/`, including semantic tokens only and no hardcoded dark-mode colours.
 
 ## When to open it
 
-Open it when the product is a dashboard, admin panel or internal tool and the charts, tables and shell have to agree, or when you are building a chat or agent surface and need the tedious parts — a composer with attachments, streaming task lists, thinking indicators, context meters, web-search trails.
+Open it when the product is a dashboard, admin panel or internal tool and the charts, tables and shell have to agree, or when you are building a chat or agent surface and need the tedious parts: a composer with attachments, streaming task lists, thinking indicators, context meters, web-search trails.
 
 ## Most useful
 

@@ -28,10 +28,10 @@ Open the [Linden Hill specimen](https://www.theleagueofmoveabletype.com/linden-h
 
 ## Most useful
 
-- **Style switch** — Regular and Italic buttons change the live specimen; the selected style is also reflected in the page URL.
-- **Glyph inventory** — at review, 397 glyphs were shown with character names, alongside 11 character sets and 112 supported languages.
-- **Feature examples** — small paired samples explain features such as small caps, historical forms, ligatures, fractions, swashes, kerning and case-sensitive punctuation.
-- **Source and licence** — download, source code and OFL links point to the public GitHub repository, which includes both font files and the licence text.
+- **Style switch**: Regular and Italic buttons change the live specimen; the selected style is also reflected in the page URL.
+- **Glyph inventory**: at review, 397 glyphs were shown with character names, alongside 11 character sets and 112 supported languages.
+- **Feature examples**: small paired samples explain features such as small caps, historical forms, ligatures, fractions, swashes, kerning and case-sensitive punctuation.
+- **Source and licence**: download, source code and OFL links point to the public GitHub repository, which includes both font files and the licence text.
 
 ## Using it with agents
 

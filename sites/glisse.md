@@ -25,7 +25,7 @@ Glisse is Kelvin Zhang's attempt at a faithful implementation of Apple's Liquid 
 ## When to open it
 
 - When you want the iOS 26 look on a web surface and would rather install components than rebuild a shader.
-- When you need the *controls* from that world — a lifted tab bar, a segmented control, a glass slider — not just one hero showcase.
+- When you need the *controls* from that world (a lifted tab bar, a segmented control, a glass slider) not just one hero showcase.
 - When you want to study how a scattered set of CSS variables (`--lg-glass-bend`, `--lg-glass-dispersion`, `--lg-blur`, `--lg-rim-shine`) turns into a convincing material.
 
 ## Most useful
@@ -37,7 +37,7 @@ Glisse is Kelvin Zhang's attempt at a faithful implementation of Apple's Liquid 
 
 ## Using it with agents
 
-There is no MCP server, no `llms.txt` and no registry — the package is the interface, so an agent installs it like any other React dependency and imports from `"glisse"`. The site documents each component with a live example and the matching snippet beneath it, which is enough for an agent to copy the right prop names if it can fetch the page. Marking the backdrop element is the one non-obvious step and is easy to forget.
+There is no MCP server, no `llms.txt` and no registry: the package is the interface, so an agent installs it like any other React dependency and imports from `"glisse"`. The site documents each component with a live example and the matching snippet beneath it, which is enough for an agent to copy the right prop names if it can fetch the page. Marking the backdrop element is the one non-obvious step and is easy to forget.
 
 ## Watch out for
 

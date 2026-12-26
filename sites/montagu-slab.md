@@ -28,9 +28,9 @@ Open the [live tester](https://fonts.floriankarsten.com/montagu-slab#tester) whe
 
 ## Most useful
 
-- **Variable controls** — the main specimen exposes weight and optical size sliders. A lower control strip also adjusts leading and tracking; a toggle switches between variable and static display.
-- **Multiple text scales** — the page pairs a huge headline sample with medium and small paragraphs, each with separate size, leading and tracking settings.
-- **Multilingual proofing** — the samples include French, Polish and Czech text, while the page describes Latin, Vietnamese and Pinyin coverage and lists 687 glyphs at review.
+- **Variable controls**: the main specimen exposes weight and optical size sliders. A lower control strip also adjusts leading and tracking; a toggle switches between variable and static display.
+- **Multiple text scales**: the page pairs a huge headline sample with medium and small paragraphs, each with separate size, leading and tracking settings.
+- **Multilingual proofing**: the samples include French, Polish and Czech text, while the page describes Latin, Vietnamese and Pinyin coverage and lists 687 glyphs at review.
 - The information block names the designer, formats, OpenType features and links the specimen PDF, GitHub download and SIL Open Font License.
 
 ## Using it with agents

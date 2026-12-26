@@ -973,7 +973,7 @@
       "verdict": "useful",
       "agent": [],
       "pricing": "free",
-      "licence": "No licence or terms page at review — /terms and /privacy both return 404, so the screenshots and listings should be treated as look-only",
+      "licence": "No licence or terms page at review; /terms and /privacy both return 404, so the screenshots and listings should be treated as look-only",
       "licence_class": "not-stated",
       "reviewed": "2026-11-11",
       "status": "active",
@@ -5296,7 +5296,7 @@
     {
       "slug": "business-cards-on-the-web",
       "path": "sites/business-cards-on-the-web.md",
-      "title": "Business Cards on the Web — STstudio",
+      "title": "Business Cards on the Web (STstudio)",
       "description": "A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.",
       "url": "https://www.ststudio.co.kr/work/cardsweb",
       "type": "website",
@@ -5783,7 +5783,7 @@
         "skill"
       ],
       "pricing": "free",
-      "licence": "The skill repository Checklist-Design/skills is MIT (about 70 stars at review). The checklists themselves have no terms page — /terms and /about both return 404 while /privacy resolves — so treat the text as read-and-use-in-your-own-words rather than as licensed content. The Figma plugin's price is not stated on the site.",
+      "licence": "The skill repository Checklist-Design/skills is MIT (about 70 stars at review). The checklists themselves have no terms page (/terms and /about both return 404 while /privacy resolves) so treat the text as read-and-use-in-your-own-words rather than as licensed content. The Figma plugin's price is not stated on the site.",
       "licence_class": "mixed",
       "licences": {
         "code": "open-source-permissive"
@@ -5827,7 +5827,7 @@
     {
       "slug": "chornobyl-exclusion-zone",
       "path": "sites/chornobyl-exclusion-zone.md",
-      "title": "Chornobyl Exclusion Zone — Banda",
+      "title": "Chornobyl Exclusion Zone (Banda)",
       "description": "Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.",
       "url": "https://www.banda.agency/projects/chornobyl",
       "type": "website",
@@ -13089,7 +13089,7 @@
       "url": "https://quiple.dev/font/galmuri",
       "type": "font-library",
       "role": "reference",
-      "formats": "six cuts — Galmuri14, 11, 11 Bold, 11 Condensed, 9 and 7 · pixel sizes from 8 to 15 · npm package and jsDelivr stylesheet · live tester with size and spacing sliders · bitmap image generator · outline version",
+      "formats": "six cuts (Galmuri14, 11, 11 Bold, 11 Condensed, 9 and 7) · pixel sizes from 8 to 15 · npm package and jsDelivr stylesheet · live tester with size and spacing sliders · bitmap image generator · outline version",
       "topics": [
         "typography-and-styles",
         "assets"
@@ -18858,7 +18858,7 @@
     {
       "slug": "lexington-motion-atelier",
       "path": "sites/lexington-motion-atelier.md",
-      "title": "Lexington Motion — Atelier Reels",
+      "title": "Lexington Motion (Atelier Reels)",
       "description": "A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.",
       "url": "https://lexingtonthemes.com/remotion/atelier-reel-templates",
       "type": "template-library",
@@ -20045,7 +20045,7 @@
     {
       "slug": "luzhniki-identity",
       "path": "sites/luzhniki-identity.md",
-      "title": "Luzhniki identity — Art. Lebedev Studio",
+      "title": "Luzhniki identity (Art. Lebedev Studio)",
       "description": "A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.",
       "url": "https://www.artlebedev.com/luzhniki/identity/",
       "type": "website",
@@ -22223,7 +22223,7 @@
         "prompts"
       ],
       "pricing": "freemium",
-      "licence": "gallery, gallery prompts, the MCP catalogue tools and the onboarding skill are free. Pro is US$9 per month, US$79 per year or US$149 once; Business is US$29 per month or US$249 per year for three seats. Pro unlocks every move and template prompt, the Pro skill from a private repository and two extra MCP tools — at review.",
+      "licence": "gallery, gallery prompts, the MCP catalogue tools and the onboarding skill are free. Pro is US$9 per month, US$79 per year or US$149 once; Business is US$29 per month or US$249 per year for three seats. Pro unlocks every move and template prompt, the Pro skill from a private repository and two extra MCP tools, at review.",
       "licence_class": "proprietary-paid",
       "reviewed": "2026-11-11",
       "status": "active",
@@ -22336,7 +22336,7 @@
         "skill"
       ],
       "pricing": "freemium",
-      "licence": "a free key allows 25 MCP calls a month; Pro is US$9 a month or US$60 a year, lifetime US$59 once at this review. The corpus is proprietary — output may be used in commercial and client work, but no right is granted to redistribute the corpus — while the separate design skill is MIT.",
+      "licence": "a free key allows 25 MCP calls a month; Pro is US$9 a month or US$60 a year, lifetime US$59 once at this review. The corpus is proprietary (output may be used in commercial and client work, but no right is granted to redistribute the corpus) while the separate design skill is MIT.",
       "licence_class": "proprietary-paid",
       "reviewed": "2026-11-11",
       "status": "active",
@@ -27662,7 +27662,7 @@
     {
       "slug": "regene-office",
       "path": "sites/regene-office.md",
-      "title": "Regene Office — NOSIGNER",
+      "title": "Regene Office (NOSIGNER)",
       "description": "NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.",
       "url": "https://nosigner.com/projects/office/",
       "type": "website",
@@ -30418,7 +30418,7 @@
       "url": "https://kottke.org/plus/type/silkscreen",
       "type": "font-library",
       "role": "reference",
-      "formats": "four cuts — Regular, Bold, Italic and Bold Italic — plus Silkscreen Expanded · TrueType for Windows, macOS and Linux · uppercase and digits only · FAQ with the drawing rules and spacing advice",
+      "formats": "four cuts (Regular, Bold, Italic and Bold Italic) plus Silkscreen Expanded · TrueType for Windows, macOS and Linux · uppercase and digits only · FAQ with the drawing rules and spacing advice",
       "topics": [
         "typography-and-styles",
         "assets"

@@ -21,13 +21,13 @@ related: [colorbox, oklch]
 
 ## What it is
 
-A single-purpose tool that grew out of one good observation: a colour ramp is not one hue getting lighter. Scale starts from a base colour — given as hex or as RGB sliders — and generates eleven steps, but the dark end and the light end each get their own controls. Dark colours have an amount, a darkness, a hue angle and a saturation; light colours have an amount, a lightness, a hue angle and a saturation. With the defaults shown at review, the darker end rotates the hue by −51 degrees at 14 percent saturation while the lighter end goes +67 degrees at 20 percent, which is why the ramp reads as a family of related colours rather than a single washed-out hue.
+A single-purpose tool that grew out of one good observation: a colour ramp is not one hue getting lighter. Scale starts from a base colour (given as hex or as RGB sliders) and generates eleven steps, but the dark end and the light end each get their own controls. Dark colours have an amount, a darkness, a hue angle and a saturation; light colours have an amount, a lightness, a hue angle and a saturation. With the defaults shown at review, the darker end rotates the hue by −51 degrees at 14 percent saturation while the lighter end goes +67 degrees at 20 percent, which is why the ramp reads as a family of related colours rather than a single washed-out hue.
 
 The state lives in the URL fragment, encoded as a short slash-separated sequence, so any scale you make can be linked, bookmarked or pasted into an issue.
 
 ## When to open it
 
-Open it when you need a surface ramp — card backgrounds, borders, hover states, an accent that has to work at both extremes — and the naive lightness steps look dead at the ends. Also a good reference when you are specifying a token ramp and need to argue that the dark end should shift hue.
+Open it when you need a surface ramp (card backgrounds, borders, hover states, an accent that has to work at both extremes) and the naive lightness steps look dead at the ends. Also a good reference when you are specifying a token ramp and need to argue that the dark end should shift hue.
 
 ## Most useful
 

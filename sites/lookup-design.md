@@ -20,7 +20,7 @@ related: [mobbin, refero, collected]
 
 ## What it is
 
-A small, hand-labelled library of interface screenshots taken from real products. The home page is a search box and a row of components — blogpost, blog, hero, filters, checkbox, searchbar, card, banner, footer, navigation — and selecting one lands on a results grid at `/search?query=<component>` where each thumbnail is captioned with the brand it came from: Stripe, Mapbox, Adobe, HashiCorp, Campaign Monitor, Lattice, Clay, Zenefits.
+A small, hand-labelled library of interface screenshots taken from real products. The home page is a search box and a row of components (blogpost, blog, hero, filters, checkbox, searchbar, card, banner, footer, navigation) and selecting one lands on a results grid at `/search?query=<component>` where each thumbnail is captioned with the brand it came from: Stripe, Mapbox, Adobe, HashiCorp, Campaign Monitor, Lattice, Clay, Zenefits.
 
 The value is the labelling. Every entry was named and categorised by hand, so "show me hero sections" returns hero sections rather than a mood, and the counts are modest enough to scan: 900+ images and 40+ brands at review, with about a hundred added a month. There is a grid and a list view, and an Open image action that gives you the screenshot on its own.
 
@@ -31,7 +31,7 @@ Open it when you need to see how a dozen real companies solved one specific comp
 ## Most useful
 
 - **Component-first navigation**, which matches how the work is actually asked for: a hero, a card, a filter row.
-- **Stable, guessable search URLs** — `/search?query=card` — so a link can go straight into a brief or a ticket.
+- **Stable, guessable search URLs**: `/search?query=card`, so a link can go straight into a brief or a ticket.
 - **Brand names attached to every thumbnail**, so an example can be traced to the real product.
 - **A grid and a list view**, which suits both scanning and reading a single frame.
 - **Small enough to finish.** A few hundred entries means you can see the whole set for a component instead of scrolling indefinitely.

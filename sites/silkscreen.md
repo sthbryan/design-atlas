@@ -3,7 +3,7 @@ title: Silkscreen
 description: Jason Kottke's 1999 pixel typeface for small web graphics, in four cuts plus an expanded variant, uppercase only, under the OFL.
 url: https://kottke.org/plus/type/silkscreen
 type: font-library
-formats: four cuts — Regular, Bold, Italic and Bold Italic — plus Silkscreen Expanded · TrueType for Windows, macOS and Linux · uppercase and digits only · FAQ with the drawing rules and spacing advice
+formats: four cuts (Regular, Bold, Italic and Bold Italic) plus Silkscreen Expanded · TrueType for Windows, macOS and Linux · uppercase and digits only · FAQ with the drawing rules and spacing advice
 topics: [typography-and-styles, assets]
 verdict: niche
 agent: []
@@ -22,27 +22,27 @@ related: [unscii, galmuri, oldschool-pc-fonts]
 
 ## What it is
 
-One of the oldest web-native pixel typefaces, drawn by Jason Kottke in 1999 with a pencil tool in Photoshop and then rebuilt by hand in Fontographer. Each character fits in a 4×5 or 5×5 pixel box, ascenders and descenders aside, and the family ships in four cuts — Regular, Bold, Italic, Bold Italic — plus a Silkscreen Expanded variant with wider spacing.
+One of the oldest web-native pixel typefaces, drawn by Jason Kottke in 1999 with a pencil tool in Photoshop and then rebuilt by hand in Fontographer. Each character fits in a 4×5 or 5×5 pixel box, ascenders and descenders aside, and the family ships in four cuts (Regular, Bold, Italic, Bold Italic) plus a Silkscreen Expanded variant with wider spacing.
 
-The page that documents it is a period piece and worth reading as one: an FAQ explaining why there is no lowercase, why some bold characters are barely legible, how to measure it, and what it was made with. It argues that at these sizes the drawing is nearly all constraints — "there's only so many ways that you can draw a letter that's only 25 pixels square" — which is a more useful account of small-size type than most modern specimen pages give.
+The page that documents it is a period piece and worth reading as one: an FAQ explaining why there is no lowercase, why some bold characters are barely legible, how to measure it, and what it was made with. It argues that at these sizes the drawing is nearly all constraints ("there's only so many ways that you can draw a letter that's only 25 pixels square"), which is a more useful account of small-size type than most modern specimen pages give.
 
 Practical guidance on the page is specific: use it at multiples of 8pt, turn anti-aliasing off, set kerning and fractional widths to zero, and confirm you have a two-pixel gap between letters.
 
 ## When to open it
 
-Open it when a small label, badge, nav item or caption needs a bitmap voice and the text is uppercase English — a status chip, a tiny footer wordmark, a retro UI. It is also a good reference when you are designing your own pixel face, because the FAQ documents the compromises instead of hiding them.
+Open it when a small label, badge, nav item or caption needs a bitmap voice and the text is uppercase English: a status chip, a tiny footer wordmark, a retro UI. It is also a good reference when you are designing your own pixel face, because the FAQ documents the compromises instead of hiding them.
 
 ## Most useful
 
 - **Four cuts plus an expanded variant**, which is more than most pixel fonts offer.
 - **An honest account of the trade-offs**: no lowercase, no accented characters, bold cut that loses legibility on narrow glyphs.
-- **Exact rendering instructions** — 8pt multiples, no anti-aliasing, no auto kerning — that turn a font into a spec.
+- **Exact rendering instructions** (8pt multiples, no anti-aliasing, no auto kerning) that turn a font into a spec.
 - **The OFL and an unambiguous statement of free use**, which is rare on a page this old.
 - **TrueType files for all three desktop platforms**, so the same drawing goes into a mockup and into a webpage.
 
 ## Using it with agents
 
-No `llms.txt`, no API, no metadata file at review. The page is a static HTML document with the licence and the rendering rules in prose, and an agent can read it in full — which is enough, because there is nothing else to query. The repository-free distribution means there is no package to install through npm.
+No `llms.txt`, no API, no metadata file at review. The page is a static HTML document with the licence and the rendering rules in prose, and an agent can read it in full, which is enough, because there is nothing else to query. The repository-free distribution means there is no package to install through npm.
 
 ## Watch out for
 

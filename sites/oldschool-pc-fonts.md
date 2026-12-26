@@ -20,7 +20,7 @@ related: [unscii, v-fonts, best-free-fonts]
 
 ## What it is
 
-A collection of the typefaces people actually looked at for fifteen years: the 8×8 and 8×16 character sets from IBM PCs and compatibles, the text-mode fonts of early operating systems, the bitmap faces from DOS applications. They are repackaged as font files you can install today, and the site's structure is that of an archive rather than a shop — home, font index, readme, showcase.
+A collection of the typefaces people actually looked at for fifteen years: the 8×8 and 8×16 character sets from IBM PCs and compatibles, the text-mode fonts of early operating systems, the bitmap faces from DOS applications. They are repackaged as font files you can install today, and the site's structure is that of an archive rather than a shop: home, font index, readme, showcase.
 
 The value is documentary. Every one of these faces was drawn inside a character grid, usually with a single pixel for a stroke, which is a constraint most contemporary type has never faced. Browsing the index is a lesson in how much hierarchy you can build with one weight and 256 cells.
 

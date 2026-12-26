@@ -26,7 +26,7 @@ That combination is rare and technically interesting: Unicode coverage in a fixe
 
 ## When to open it
 
-Open it when you are drawing in a character grid — ASCII diagrams, box art, terminal UIs — or when a project needs a display face that is exactly aligned at a given pixel size. Also useful as a reference for how far a fixed cell can be pushed before it breaks for prose.
+Open it when you are drawing in a character grid (ASCII diagrams, box art, terminal UIs) or when a project needs a display face that is exactly aligned at a given pixel size. Also useful as a reference for how far a fixed cell can be pushed before it breaks for prose.
 
 ## Most useful
 
@@ -49,7 +49,7 @@ No `llms.txt` or API at review. The page is static text with technical notes, wh
 ## Reusable ideas
 
 - Publish two densities of the same design so layouts can switch without losing the grid.
-- State the intended use — art, terminal, code — instead of claiming general fitness.
+- State the intended use (art, terminal, code) instead of claiming general fitness.
 - Keep a technical readme that explains format limitations honestly.
 - Treat alignment between text and line-art glyphs as a design requirement.
 

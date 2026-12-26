@@ -63,7 +63,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Bruno Simon](../sites/bruno-simon.md): A playable 3D portfolio that turns project discovery into driving through a stylized low-poly world.
 - [Bruno Tome](../sites/bruno-tome.md): A brutalist site with decorative typography, hover animation and a raw, editorial feel.
 - [Bungie](../sites/bungie.md): A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
-- [Business Cards on the Web — STstudio](../sites/business-cards-on-the-web.md): A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
+- [Business Cards on the Web (STstudio)](../sites/business-cards-on-the-web.md): A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
 - [Cameron's World](../sites/cameronsworld.md): A web-collage of archived GeoCities GIFs and text with a fake Catscape Navigator browser and under-construction homes.
 - [Cardinal](../sites/cardinal.md): Revenue-AI landing page with a warm graph-paper grid, hand-drawn annotations and small illustrated metric cards.
 - [Case Study Club](../sites/case-study-club.md): A weekly design publication with a restrained, print-like layout for long-form notes, portfolios and design links.
@@ -72,7 +72,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Chánh Đại](../sites/chanh-dai.md): A design-engineer portfolio framed by isometric line art, hand-drawn annotations and a deep catalogue of components, blocks and projects.
 - [Charm](../sites/charm.md): Purple, playful developer-tools homepage that turns a family of terminal UI libraries into a cohesive visual brand.
 - [Chloé Maillot](../sites/chloe-maillot.md): A quiet design-engineer portfolio combining short editorial notes, a small component catalogue and a handmade image grid.
-- [Chornobyl Exclusion Zone — Banda](../sites/chornobyl-exclusion-zone.md): Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
+- [Chornobyl Exclusion Zone (Banda)](../sites/chornobyl-exclusion-zone.md): Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
 - [Chrissie Abbott](../sites/chrissie-abbott.md): A brutalist gallery site with bold colour, collage-like composition and a playful, raw feel.
 - [Chrome Music Lab](../sites/chrome-music-lab.md): Google's hands-on music experiments, useful for studying playful grids, musical controls and sound-led visual interaction.
 - [Chronicle](../sites/chronicle.md): AI deck builder on a freeform canvas, sold on brand rules and designer-made templates rather than on generating slides from nothing.
@@ -187,7 +187,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Luma (AI)](../sites/luma-ai.md): Creative AI product site with a dark, editorial hero, production-focused workflow examples and pricing for multimodal creative agents.
 - [Luma Events](../sites/luma-events.md): Event platform with a Spanish-language landing page built around floating invitation cards, a centered headline and a clear create-event path.
 - [Lusion](../sites/lusion.md): A creative studio portfolio with sculptural 3D scenes, restrained typography and immersive project storytelling.
-- [Luzhniki identity — Art. Lebedev Studio](../sites/luzhniki-identity.md): A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
+- [Luzhniki identity (Art. Lebedev Studio)](../sites/luzhniki-identity.md): A Moscow sports and park identity uses custom arc forms, a broad blue palette and a flexible frame across signs, posters and merchandise.
 - [MagicPath](../sites/magicpath.md): Design interactive interfaces on a shared canvas, then browse live prototypes and bring selected designs into code with supported agents.
 - [make.design](../sites/make-design.md): Paid solo-made generator turning one prompt into landing page, app or marketing mockups as images; public showcase gallery.
 - [Manixh](../sites/manixh.md): A dark developer portfolio with outlined social panels, scrolling skill marquees, project cards and a dense technical profile.
@@ -255,7 +255,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [React95](../sites/react95.md): React component library recreating Windows 95 controls, with a Storybook, npm package and MIT-licensed software.
 - [Readymag](../sites/readymag.md): Design-first website builder with a freeform canvas, scroll effects and templates, shown on a collage-led homepage with an orange CTA.
 - [Reelfolio](../sites/reelfolio.md): A showreel maker whose template previews demonstrate ways to stage interface screenshots as short motion sequences.
-- [Regene Office — NOSIGNER](../sites/regene-office.md): NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.
+- [Regene Office (NOSIGNER)](../sites/regene-office.md): NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.
 - [Retro Design System](../sites/retro-design-system.md): Fifty-three retro HTML and CSS themes for agents, from Windows 95 and CRT to vaporwave, GeoCities, Risograph and Bauhaus.
 - [Retrowave](../sites/retrowave.md): A synthwave site with scroll-to-accelerate neon night drive, grid horizon, striped sun, and chrome lettering.
 - [Riot Games](../sites/riot-games.md): A studio site with a dark editorial grid where game-cover photography carries the colour and crimson acts as a text-and-border accent.

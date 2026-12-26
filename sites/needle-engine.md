@@ -20,7 +20,7 @@ related: [model-viewer, threejs, spline]
 
 ## What it is
 
-A tool for getting 3D into a website without rebuilding the scene in a second tool: it takes work made in Unity or Blender and ships it to the browser, or lets you start from code. The site is built around that promise — the headline is a verb, ship 3D to the web from Unity, Blender, or code, and the products are listed as products rather than as features.
+A tool for getting 3D into a website without rebuilding the scene in a second tool: it takes work made in Unity or Blender and ships it to the browser, or lets you start from code. The site is built around that promise: the headline is a verb, ship 3D to the web from Unity, Blender, or code, and the products are listed as products rather than as features.
 
 The design interest is in how it handles an integration product: the visual weight goes to the tools people already use, and the engine is presented as the bridge rather than the destination.
 

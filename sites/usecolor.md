@@ -20,15 +20,15 @@ related: [colorbox]
 
 ## What it is
 
-A palette generator built inside the working vocabulary of data visualisation rather than of branding. You pick a model — Balance, Adaptive, Companion, Composition, Sequential, Diverging — choose colour roles (Equal, Accent, Related), set a hue direction and spread from 0° to 360°, a colour count up to nine, and how many neutrals the system should carry, with an option to replace generated companions with subtly tinted neutrals.
+A palette generator built inside the working vocabulary of data visualisation rather than of branding. You pick a model (Balance, Adaptive, Companion, Composition, Sequential, Diverging), choose colour roles (Equal, Accent, Related), set a hue direction and spread from 0° to 360°, a colour count up to nine, and how many neutrals the system should carry, with an option to replace generated companions with subtly tinted neutrals.
 
 The output is arranged as a system, not swatches: tonal scales, semantic roles, utility colours, an area comparison that shows how much visual weight each colour will take, and a hue map that explains the circular spacing you just set. Contrast is handled through a separate preview rather than a single ratio badge.
 
-Two things make it worth opening over a generic generator. The first is colour-vision simulation — protanopia, deuteranopia, tritanopia — applied to the palette in place, which is where categorical palettes usually fail. The second is chart previews: the same colours rendered on sample data, so you can see whether an ordered scale reads as magnitude or a related set reads as categories before it reaches a dashboard.
+Two things make it worth opening over a generic generator. The first is colour-vision simulation (protanopia, deuteranopia, tritanopia) applied to the palette in place, which is where categorical palettes usually fail. The second is chart previews: the same colours rendered on sample data, so you can see whether an ordered scale reads as magnitude or a related set reads as categories before it reaches a dashboard.
 
 ## When to open it
 
-Open it when the palette has a job to do — a chart, a dashboard, a status system — and not merely a mood to set. Also open it when you need to prove a palette survives colour-blindness, or when you need CSS, SVG, OKLCH and HEX from one source without a design tool in the loop.
+Open it when the palette has a job to do (a chart, a dashboard, a status system) and not merely a mood to set. Also open it when you need to prove a palette survives colour-blindness, or when you need CSS, SVG, OKLCH and HEX from one source without a design tool in the loop.
 
 ## Most useful
 
@@ -37,7 +37,7 @@ Open it when the palette has a job to do — a chart, a dashboard, a status syst
 - **Chart previews on sample data**, which answer whether the ramp orders and the categories separate.
 - **Tonal scales and semantic roles generated together**, so a UI can take both.
 - **Neutrals as a first-class choice**, including tinted neutrals that keep a palette coherent.
-- **Four export formats** — HEX, OKLCH, SVG, CSS — with copy to clipboard.
+- **Four export formats**: HEX, OKLCH, SVG, CSS, with copy to clipboard.
 
 ## Using it with agents
 

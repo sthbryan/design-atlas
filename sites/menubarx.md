@@ -20,7 +20,7 @@ related: [hiddenbar, oneswitch]
 
 ## What it is
 
-MenubarX puts a browser in the menu bar: you pin sites or PWAs and open them in a small panel, with per-site user agents so a page can be made to behave like a phone, a tablet or a desktop, and a detach action when the panel gets too small. The page itself is almost aggressively minimal — an app icon, one sentence, a 4.9 rating with 15,000 reviews, and a feature list in small type at the bottom.
+MenubarX puts a browser in the menu bar: you pin sites or PWAs and open them in a small panel, with per-site user agents so a page can be made to behave like a phone, a tablet or a desktop, and a detach action when the panel gets too small. The page itself is almost aggressively minimal: an app icon, one sentence, a 4.9 rating with 15,000 reviews, and a feature list in small type at the bottom.
 
 ## When to open it
 

@@ -20,11 +20,11 @@ related: [sleeve, fantastical]
 
 ## What it is
 
-Notesnook makes an abstract claim — your notes are encrypted — and proves it by drawing the interface: note cards with an "Encrypted" badge, a timestamp and a folder path; a notebook row; an editor with a type size and a font picker; a publish dialog behind a password; a clipper that strips an article's newsletter popups and cookie banner. Each section is a small mock of the app rather than a screenshot, and the subject matter of the sample notes does the emotional work: a therapy note, bank details, a diagnosis.
+Notesnook makes an abstract claim (your notes are encrypted) and proves it by drawing the interface: note cards with an "Encrypted" badge, a timestamp and a folder path; a notebook row; an editor with a type size and a font picker; a publish dialog behind a password; a clipper that strips an article's newsletter popups and cookie banner. Each section is a small mock of the app rather than a screenshot, and the subject matter of the sample notes does the emotional work: a therapy note, bank details, a diagnosis.
 
 ## When to open it
 
-Open it when you have to sell something invisible — encryption, privacy, local storage — and need a way to show it. The pattern is to render the product's own surfaces with their security state labelled on every item.
+Open it when you have to sell something invisible (encryption, privacy, local storage) and need a way to show it. The pattern is to render the product's own surfaces with their security state labelled on every item.
 
 ## Most useful
 
@@ -32,7 +32,7 @@ Open it when you have to sell something invisible — encryption, privacy, local
 - **Sample content with stakes**: the notes are the kind of thing people would not want read, which makes the argument without a statistic.
 - **Flows drawn as UI**: publish a note behind a password, lock the app with a fingerprint or PIN, clip a page without its ads.
 - **A repository table** with stars per component, which turns "open source" into three named projects and a licence.
-- **Craft in the mocks**: real editor chrome — paragraph style, 16px, sans-serif — so the screens read as an app.
+- **Craft in the mocks**: real editor chrome (paragraph style, 16px, sans-serif) so the screens read as an app.
 
 ## Using it with agents
 

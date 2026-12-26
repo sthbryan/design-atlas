@@ -28,9 +28,9 @@ When a technical product page needs a confident color-led identity, or when look
 
 ## Most useful
 
-- [Home](https://www.cotool.ai/) — inspect the saturated blue hero, highlighted phrase, dotted terrain and the Detect / Respond / Hunt selector.
-- [Detect](https://www.cotool.ai/detect), [Respond](https://www.cotool.ai/respond) and [Hunt](https://www.cotool.ai/hunt) — compare how the same product family branches into focused feature pages.
-- [Agreements](https://www.cotool.ai/license) — check current service terms before considering any reuse.
+- [Home](https://www.cotool.ai/): inspect the saturated blue hero, highlighted phrase, dotted terrain and the Detect / Respond / Hunt selector.
+- [Detect](https://www.cotool.ai/detect), [Respond](https://www.cotool.ai/respond) and [Hunt](https://www.cotool.ai/hunt): compare how the same product family branches into focused feature pages.
+- [Agreements](https://www.cotool.ai/license): check current service terms before considering any reuse.
 
 ## Using it with agents
 

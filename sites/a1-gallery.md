@@ -33,7 +33,7 @@ Open it when you need to compare real examples by more than a loose style label:
 - The [Sections index](https://www.a1.gallery/sections) groups patterns by function and links each section to its source website. This helps compare, for example, several hero layouts without searching whole sites manually.
 - The [navigation section archive](https://www.a1.gallery/sections/nav) held 119 navigation bars at review, from sticky transparent headers to mega menus.
 - On a website detail page, follow a font or collection tag to find more sites with that trait. For instance, [Atlas by WorkOS](https://www.a1.gallery/website/atlas-by-workos) combines big type, typographic treatment, 3D imagery and a restrained white/black/purple palette; its record also links to captured interior pages.
-- Use the browser or MCP to make a small shortlist, not to treat the gallery's labels as the design conclusion. Write down what transfers—grid, type scale, spacing, colour roles, section rhythm or motion—and separate that from the source site's copy and subject.
+- Use the browser or MCP to make a small shortlist, not to treat the gallery's labels as the design conclusion. Write down what transfers (grid, type scale, spacing, colour roles, section rhythm or motion) and separate that from the source site's copy and subject.
 
 ## Using it with agents
 

@@ -20,11 +20,11 @@ related: [navbar-gallery, footer-design, 404s, hover-states]
 
 ## What it is
 
-Navbar Design is a hand-curated directory of website navigation bars, run by Happy Pizza Studio. At review it held 29 navbars in 9 styles and 7 types, which the author splits as dropdown (3), full screen (3), mega (5), mobile (0), side drawer (5), static (12) and sticky (11) — the counts add up to more than 29 because a navbar can carry several tags. Every entry has its own page at `/navbars/<slug>` with a screenshot, one or two sentences on what works, style and type tags, a link to the live site and a strip of related navbars. It is a young, deliberately small directory rather than a scrape, and the about page says so: curated by hand, not by bots.
+Navbar Design is a hand-curated directory of website navigation bars, run by Happy Pizza Studio. At review it held 29 navbars in 9 styles and 7 types, which the author splits as dropdown (3), full screen (3), mega (5), mobile (0), side drawer (5), static (12) and sticky (11): the counts add up to more than 29 because a navbar can carry several tags. Every entry has its own page at `/navbars/<slug>` with a screenshot, one or two sentences on what works, style and type tags, a link to the live site and a strip of related navbars. It is a young, deliberately small directory rather than a scrape, and the about page says so: curated by hand, not by bots.
 
 ## When to open it
 
-When you are choosing a navigation type before drawing anything — full-screen overlay, mega menu, side drawer, sticky strip — and want to see the same decision made on real sites, not explained in the abstract. The one-line write-ups are also useful in a client conversation, because they argue for a specific idea rather than a general aesthetic.
+When you are choosing a navigation type before drawing anything (full-screen overlay, mega menu, side drawer, sticky strip) and want to see the same decision made on real sites, not explained in the abstract. The one-line write-ups are also useful in a client conversation, because they argue for a specific idea rather than a general aesthetic.
 
 ## Most useful
 
@@ -35,7 +35,7 @@ When you are choosing a navigation type before drawing anything — full-screen 
 
 ## Using it with agents
 
-`https://navbar.design/llms.txt` is a real index, not a policy file: it gives the site's purpose, the seven type pages with counts, and every navbar with a one-sentence description, its tags and the `Site:` URL of the live page. An agent can read it once, filter by tag, and describe the structure it needs — sticky bar with a wordmark, three text links and one filled CTA — without loading the screenshots. The sitemap is linked from the same file. There is no MCP, API or export.
+`https://navbar.design/llms.txt` is a real index, not a policy file: it gives the site's purpose, the seven type pages with counts, and every navbar with a one-sentence description, its tags and the `Site:` URL of the live page. An agent can read it once, filter by tag, and describe the structure it needs (sticky bar with a wordmark, three text links and one filled CTA) without loading the screenshots. The sitemap is linked from the same file. There is no MCP, API or export.
 
 ## Watch out for
 
