@@ -76,7 +76,7 @@ function prepare(args) {
     texts.push(join(out, 'A.txt'));
   }
   const purpose = option(args, '--purpose');
-  const line = purpose ? `Context from the owner: ${purpose.replace(/\s+/g, ' ').slice(0, 300)}. Judge against that purpose.` : 'No context was given about who reads this text.';
+  const line = purpose ? `Context from the owner: ${purpose.replace(/\s+/g, ' ').trim().slice(0, 300).replace(/[.\s]+$/, '')}. Judge against that purpose.` : 'No context was given about who reads this text.';
   writeFileSync(join(out, 'JUROR.md'), read(BRIEF).replace('PURPOSE_LINE', () => line));
   let keyFile = null;
   if (key) {
