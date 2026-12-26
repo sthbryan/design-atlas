@@ -31,6 +31,13 @@ test('seeds that differ slightly spread over every option of every axis', () => 
   }
 });
 
+test('a hand never asks for pictures and forbids them', () => {
+  for (let i = 0; i < 60; i += 1) {
+    const { hand } = deal('--seed', `studio-${i}`, ...(i % 2 ? ['--redeal', 'ground'] : []));
+    if (/no pictures/.test(hand.treatment)) assert.doesNotMatch(`${hand.ground} ${hand.opening}`, /an image|shown large|an object or diagram/);
+  }
+});
+
 test('bad arguments exit 2', () => {
   assert.equal(run().status, 2);
   assert.equal(run('--seed', 'x', '--redeal', 'mood').status, 2);
