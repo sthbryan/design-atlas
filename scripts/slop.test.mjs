@@ -254,3 +254,25 @@ test('jury combine rejects a null score', () => {
   writeFileSync(join(dir, 'verdict-1.json'), '{"score":null}');
   assert.equal(JSON.parse(node('jury.mjs', ['combine', dir, join(dir, 'scan.json')]).stdout).jurors, 0);
 });
+
+test('a block page is not scored, and one blocked viewport is marked incomplete', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'slop-blocked-'));
+  const from = (shots) => {
+    writeFileSync(join(dir, 'a.json'), JSON.stringify({ screenshots: shots }));
+    return node('slop.mjs', ['--from', join(dir, 'a.json')]);
+  };
+  const wall = { name: 'desktop', blocked: 'the server answered 403', facts: {} };
+  const res = from([wall]);
+  assert.equal(res.status, 4);
+  assert.match(res.stderr, /403/);
+  assert.deepEqual(JSON.parse(from([wall, { name: 'phone', facts: {} }]).stdout).incomplete.viewports, ['desktop']);
+});
+
+test('jury prepare refuses a folder that already holds a packet', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'slop-packet-'));
+  writeFileSync(join(dir, 'a.png'), 'x');
+  writeFileSync(join(dir, 'scan.json'), JSON.stringify({ score: 10, band: 'x', screenshots: [{ name: 'desktop', file: join(dir, 'a.png') }] }));
+  const args = ['prepare', join(dir, 'scan.json'), '--out', join(dir, 'packet')];
+  assert.equal(node('jury.mjs', args).status, 0);
+  assert.equal(node('jury.mjs', args).status, 2);
+});
