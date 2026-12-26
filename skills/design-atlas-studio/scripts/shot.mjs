@@ -90,7 +90,8 @@ Options:
                        object to each screenshot: fonts by share of text, the page
                        background, text and background colours (all as sRGB hex,
                        alpha blended with what is behind), gradients, gradient text, corner radii,
-                       shadows, blur, transitions, the hero (h1, alignment, calls
+                       shadows, blur, elements with transition: all, endless
+                       animations, the hero (h1, alignment, calls
                        to action, pill above), rows of equal icon cards, emoji
                        icons, icon sets, generator leftovers, metadata, dead links, proof
                        blocks, scroll reveals, image hosts, em dashes and the
@@ -125,7 +126,8 @@ Output JSON:
   page: blocked, a reason, when the server answered 400 or above or the page
   looks like a bot check; and overlay {selector, share, text} for a dialog,
   cookie notice or signup panel over at least 15% of the first screen. Nothing
-  is dismissed or bypassed. Don't describe a page from a blocked capture.
+  is dismissed or bypassed. Don't describe a page from a blocked capture, except
+  a site's own 404 page when error pages are what you study.
 
   With --probe each screenshot also has probe, with these keys:
     overflow_elements   up to 10 {selector, right, width} past the right edge
@@ -841,7 +843,10 @@ function pageObstacles(cssPath) {
   const body = flat(document.body?.innerText);
   const WALL = /just a moment|attention required|access (to this page has been |is )?denied|verify(ing)? (that )?you are (a )?human|are you (a )?(human|robot)|checking your browser|unusual traffic|request (was )?blocked|you have been blocked|security (check|verification)/i;
   const title = flat(document.title);
-  const challenge = WALL.test(title) ? title : body.length < 800 ? body.match(WALL)?.[0] ?? null : null;
+  const heading = flat(document.querySelector('h1, h2, h3')?.innerText);
+  const challenge = WALL.test(title) ? title
+    : body.length < 800 ? body.match(WALL)?.[0] ?? null
+      : body.length < 3000 && heading.length < 80 && WALL.test(heading) ? heading : null;
   const NOTICE = /cookie|consent|gdpr|newsletter|subscribe|sign up|suscr|consentimiento|einwillig|datenschutz|abonne/i;
   const hits = new Map();
   const STEPS = 10;
