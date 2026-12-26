@@ -561,7 +561,7 @@ test('real words are never fuzzy-corrected into other terms', () => {
   assert.deepEqual(overprint.out.search.corrected, []);
   assert.ok(overprint.out.search.terms.includes('overprint'));
   assert.ok(overprint.out.search.expanded.includes('riso'), overprint.out.search.expanded.join(', '));
-  for (const query of ['rave flyer', 'gritty poster', 'kraft paper', 'linen texture', 'bakery menu']) {
+  for (const query of ['rave flyer', 'gritty poster', 'kraft paper', 'linen texture', 'bakery menu', 'specialty roaster', 'tennis club', 'auction house', 'perfume shop']) {
     const { out } = run('--search', query);
     assert.deepEqual(out?.search.corrected ?? [], [], query);
   }
