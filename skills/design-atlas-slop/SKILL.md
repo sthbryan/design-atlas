@@ -44,7 +44,7 @@ node scripts/jury.mjs prepare <dir>/scan.json --purpose "<purpose>" --out <packe
 
 The packet holds the screenshots and `JUROR.md` (a copy of [juror.md](references/juror.md) with the purpose filled in), nothing else: no code, no scan results, no catalogue. That keeps jurors from being anchored on layer one or on the brand.
 
-Check the saved preference with `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors to use and which agents, models or sessions their host can start, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'` (written to `$XDG_CONFIG_HOME/design-atlas/`, or `~/.config/design-atlas/`). Default to three.
+Check the saved preference with `node scripts/jury.mjs prefs`. With none saved, ask the user once how many jurors to use and which agents, models or sessions their host can start, then save it with `prefs --set '{"jurors":3,"panel":["..."]}'` (written to `$XDG_CONFIG_HOME/design-atlas/`, or `~/.config/design-atlas/`). Default to three. When nobody can answer, use three and save nothing.
 
 Run each juror with the least context the host allows:
 
@@ -65,7 +65,7 @@ It prints the combined result as JSON. Done when every juror's `verdict-<n>.json
 1. **Score and band**, with the jury spread. Spread over 30 points means the jurors disagree: show both readings instead of averaging the argument away.
 2. **What reads as generic**, merging the mechanical evidence and the jurors' points that agree. Name the element and what you saw.
 3. **What to keep**, from the jurors' keep lists. Fixing slop must not remove the parts that already show taste.
-4. **Three fixes, most impact first.** Each names the element, the change and the signal it removes. Prefer changes of decision (a typeface from the subject, a hero that shows the product, one primary action) over surface polish.
+4. **Three fixes, most impact first.** Each names the element, the change and the signal or juror point it answers. Prefer changes of decision (a typeface from the subject, a hero that shows the product, one primary action) over surface polish.
 
 Mark anything not run as `Not verified`. Present the score as describing one page at one date, never the company. Report the scan's `confidence` next to the score: with `low`, say the tells could be chance or a deliberate choice.
 
