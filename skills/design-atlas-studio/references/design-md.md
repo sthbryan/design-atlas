@@ -46,7 +46,7 @@ Direction: one-line description of this product's look and its source.
 ## 2. Colour
 | Role | Token | Light | Dark | Use | Contrast pair |
 |---|---|---|---|---|---|
-| ground | --color-ground | <hex> | <hex> | Page background | with text <ratio from colour.mjs> |
+| ground | --color-ground | <hex> | <hex> | Page background | with text <ratio from `palette.mjs check`> |
 | text | --color-text | <hex> | <hex> | Body and headings | with ground, surface |
 | ... | | | | | |
 
