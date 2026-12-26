@@ -97,7 +97,7 @@ A focus ring that works on any background:
 | Update | Mechanism |
 |---|---|
 | A field's validation message | `aria-describedby` on the field |
-| A toast, a result count or a saved state | A polite region (`role="status"`) rendered empty on load, then filled |
+| A toast, a result count or a saved state | A polite region (`role="status"`) rendered empty on load, then filled. A component that mounts together with its message can't do this alone: keep the region in its parent, or say in the report that the parent needs one |
 | An urgent error not tied to a field | `role="alert"`, used sparingly |
 
 Toasts that carry an action or an error stay until dismissed, because a timed toast can vanish before a screen reader or a slow reader reaches it. Info and success toasts use the project's chosen preset (Brisk 3 s, Standard 5 s, Patient 8 s), never shorter than about 1 s plus 0.3 s per word, with the timer paused on hover, focus and a hidden window. Record the preset in DESIGN.md.
