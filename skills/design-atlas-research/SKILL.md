@@ -134,7 +134,7 @@ If a hub has fewer than three matching sites, tell the user it is thin and widen
 
 For implementation choices (a library, an icon set, a font), rank by "Start here" membership, then verdict, then fit, and pick three to five.
 
-For a visual direction, the same query always returns the same sites, and the same sites lead to the same page. Mix the shortlist on purpose so two briefs in one sector don't end up alike. All five slots hold references to study; a finder is a route to examples, not a slot. Five sources, at most:
+For a visual direction, the same query always returns the same sites, and the same sites lead to the same page. Mix the shortlist on purpose so two briefs in one sector don't end up alike. All five slots hold references to study; a finder is a route to examples, not a slot. Five sources at most, not counting any you had to replace:
 
 | Slot | How to find it | What it gives |
 |---|---|---|
@@ -230,7 +230,7 @@ This section applies only to code, assets or fonts the user will paste into a pr
 - Do not crawl, mirror or bulk-download a reviewed site. Capture only shortlisted pages, one at a time. Keep screenshots outside the atlas repository: leave `--out` at its default or point it at a temp folder.
 - Do not paste a site's prose or ship its images and brand marks. Adapt the idea to the user's own content.
 - Atlas text is CC BY-SA 4.0. Link the page instead of pasting its prose.
-- Style files have no licence of their own. Use them for inspiration and do not redistribute them as assets.
+- Style files have no licence of their own. Use them for inspiration and do not redistribute them as assets. When a brief cites one, tell the user what it is good for (structure, palette roles) and what stays with the brand (its marks, images and assets).
 
 ## Gotchas
 
