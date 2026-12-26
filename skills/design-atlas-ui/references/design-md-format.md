@@ -56,7 +56,7 @@ The Design Atlas repository runs the same checks on its website DESIGN.md with `
 
 Write a font stack as one YAML string. A family name in quotes followed by the rest of the stack, as in `fontFamily: "Azeret Mono", ui-monospace, monospace`, is invalid YAML and breaks every parser. Either leave the whole stack unquoted (`fontFamily: Azeret Mono, ui-monospace, monospace`), or wrap all of it in double quotes and put single quotes inside: `fontFamily: "'Azeret Mono', ui-monospace, monospace"`. Quote hex colours for a similar reason: an unquoted `#` starts a YAML comment, so `ink: #11212C` has no value.
 
-Token, role and component names use lowercase letters, digits and hyphens. States and variants are separate components named with a suffix, such as `link-hover` or `chip-selected`.
+Token, role and component names use lowercase letters, digits and hyphens. States and variants are separate components named with a suffix, such as `link-hover` or `chip-selected`. The map needs at least one entry: when the code styles no component, record the page itself, with its background, text colour and body type.
 
 ## Colors table and contrast pairs
 
