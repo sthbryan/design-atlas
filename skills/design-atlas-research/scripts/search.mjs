@@ -177,7 +177,8 @@ export function prepareSynonyms(raw) {
   for (const [hint, values] of Object.entries(raw?.filters ?? {})) {
     if (!Array.isArray(values)) continue;
     for (const value of values) {
-      const phrase = tokenize(value).join(' ');
+      const tokens = tokenize(value);
+      const phrase = tokens.length === 1 ? value.trim().toLowerCase() : tokens.join(' ');
       if (phrase && !filters.has(phrase)) filters.set(phrase, hint);
     }
   }
@@ -248,8 +249,8 @@ export function planQuery(query, corpus, { synonyms, filters, visualStyles = new
       i += 1;
       continue;
     }
-    if (filters.has(word)) {
-      hints.add(filters.get(word));
+    if (filters.has(raw)) {
+      hints.add(filters.get(raw));
       dropped.push(raw);
       continue;
     }

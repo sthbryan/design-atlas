@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { spawnSync } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { test } from 'node:test';
@@ -636,4 +636,18 @@ test('sector words the atlas lacks are reported as unmatched, not corrected', ()
     if (word !== 'hotel') assert.deepEqual(search.unmatched, [word]);
   }
   assert.ok(run('--search', 'dashbord').out.search.corrected.length);
+});
+
+test('shipping and commercial name a subject, not a licence', () => {
+  for (const query of ['shipping company website', 'commercial real estate website']) assert.equal(run('--search', query).out.search.auto_filters, undefined, query);
+  for (const query of ['icons for commercial use', 'licensed fonts', 'open source icons']) assert.deepEqual(run('--search', query).out.search.auto_filters, ['--licence ship'], query);
+});
+
+test('a large result arrives whole through a slow pipe', async () => {
+  const child = spawn(process.execPath, [join(ROOT, 'skills/design-atlas-research/scripts/query.mjs'), '--limit', '50', '--full', '--sections'], { stdio: ['ignore', 'pipe', 'ignore'] });
+  await new Promise((resolve) => setTimeout(resolve, 500));
+  let text = '';
+  for await (const chunk of child.stdout.setEncoding('utf8')) text += chunk;
+  assert.ok(text.length > 100000);
+  assert.equal(JSON.parse(text).sites.length, 50);
 });
