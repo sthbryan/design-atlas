@@ -55,7 +55,7 @@ Tell the user which location you used. A snapshot is current only up to its `abo
 
 ### 1. Classify the task
 
-When the design joins a product that already has a look, take that look as fixed. Search only for what the product hasn't solved, such as structure, flow or states, return two or three references without a wildcard or style files, and write the Direction lines from the product's own values.
+When the design joins a product that already has a look, take that look as fixed. Search only for what the product hasn't solved, such as structure, flow or states, return two or three references without a wildcard or style files, and write the Direction lines from the product's own values. If you can't see the product, ask for a link or a screenshot; when nobody can answer, leave those values out and say they come from the product.
 
 Map the request to one to three hubs.
 
@@ -120,6 +120,8 @@ The output lists the brands that have an exported style and the URL of each sour
 
 ### 3. Read the hubs
 
+The bundled snapshot has no hub files: skip this step and list it under "Not checked".
+
 Read only "Start here", "Patterns worth reusing" and "Pitfalls" from the chosen hubs. Skip "All sources", because it repeats the index and grows with every new site; the largest hub is already over 100 KB. Extract the useful sections without loading the whole file:
 
 ```sh
@@ -144,7 +146,7 @@ In the wildcard command, `--not-topic` takes the hubs your brief belongs to, suc
 
 **When the atlas lacks the sector.** It holds only a few sites each for hotels, clinics, restaurants and local shops, and none for many other trades. Treat a term under `search.sector_missing` or `search.unmatched`, a term under `search.corrected` that changed your word, or rows that belong to another field (a neon museum for "hotel"), as "sector missing": don't fill the slot with generic landing-page galleries, because every brief would get the same ones. Find two or three live sites in the sector instead, through a `--role finder` search or a gallery's industry filter opened in a browser, your host's own search tool or names the user gives you. Capture them like any other source and label them `outside the atlas`. If none of those is possible, leave the slot empty, say so, and give the user two or three image searches to open, such as `<sector> website design` and `<sector> signage`. Search engines and most galleries don't allow automated queries, so don't fetch or scrape result pages. Screenshots the user pastes or saves count as sources: cite them as "provided by the user".
 
-**When a source won't load** (maintenance, a bot check, a dialog over the page; `shot.mjs` reports these as `blocked` and `overlay`), replace it with another for the same slot. After two failures leave the slot empty and say so; don't describe a page you couldn't see.
+**When a source won't load** (maintenance, a bot check, a dialog over the page; `shot.mjs` reports these as `blocked` and `overlay`), replace it with another for the same slot. After two failures leave the slot empty and say so; don't describe a page you couldn't see. A site's own 404 page also reports `blocked`, because it answers 404: when error pages are the subject, open the picture and use it if it shows the site's design.
 
 **Pick the lead on purpose.** The lead sets the structure, so an on-topic lead makes the page look like its sector. Prefer an adjacent source as lead unless the brief needs convention, and give the reason in one line.
 
@@ -192,7 +194,7 @@ A gallery or directory is a **finder** by default: a route to search for example
 
 For each shortlisted brand with a style file, read the file and note the concrete values: the mood line, which colour has which role, the type scale and its substitute, the spacing base, the radius steps and the do's and don'ts. You will adapt these values, and they are more accurate than guesses from a screenshot.
 
-The corpus has no motion tokens and no accessibility data. Take motion timing and contrast from the live site.
+The corpus has no motion tokens and no accessibility data. Take contrast from the live site, and motion timing from its CSS (computed `transition` and `animation` values or the stylesheet). A still capture doesn't show motion, so without the CSS mark it as not seen.
 
 ### 7. Write the brief, then hand off
 
