@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFil
 import { homedir, tmpdir } from 'node:os';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readCopy } from './text.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const BRIEF = join(HERE, '..', 'references', 'juror.md');
@@ -39,13 +40,15 @@ function die(message) {
   process.exit(2);
 }
 
-function read(path) {
+function read(path, load = (p) => readFileSync(p, 'utf8')) {
   try {
-    return readFileSync(path, 'utf8');
+    return load(path);
   } catch (error) {
     die(`cannot read ${path}: ${error.message}`);
   }
 }
+
+const copyOf = (path) => read(path, readCopy);
 
 function option(args, name) {
   const i = args.indexOf(name);
@@ -66,13 +69,13 @@ function prepare(args) {
   let key = null;
   if (beforePath) {
     const swap = Math.random() < 0.5;
-    const [a, b] = swap ? [read(afterPath), read(beforePath)] : [read(beforePath), read(afterPath)];
+    const [a, b] = swap ? [copyOf(afterPath), copyOf(beforePath)] : [copyOf(beforePath), copyOf(afterPath)];
     writeFileSync(join(out, 'A.txt'), a);
     writeFileSync(join(out, 'B.txt'), b);
     texts.push(join(out, 'A.txt'), join(out, 'B.txt'));
     key = { rewrite: swap ? 'A' : 'B' };
   } else {
-    writeFileSync(join(out, 'A.txt'), read(afterPath));
+    writeFileSync(join(out, 'A.txt'), copyOf(afterPath));
     texts.push(join(out, 'A.txt'));
   }
   const purpose = option(args, '--purpose');
