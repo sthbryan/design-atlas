@@ -60,6 +60,7 @@ function prepare(args) {
   if (!afterPath) die('prepare needs the text file to judge.');
   const out = option(args, '--out') || mkdtempSync(join(tmpdir(), 'voice-jury-'));
   mkdirSync(out, { recursive: true });
+  if (readdirSync(out).some((f) => /^verdict-.*\.json$|^JUROR\.md$/.test(f))) die(`${out} already holds a jury packet; use a new folder so old verdicts are not counted.`);
   const beforePath = option(args, '--before');
   const texts = [];
   let key = null;
@@ -76,7 +77,7 @@ function prepare(args) {
   }
   const purpose = option(args, '--purpose');
   const line = purpose ? `Context from the owner: ${purpose.replace(/\s+/g, ' ').slice(0, 300)}. Judge against that purpose.` : 'No context was given about who reads this text.';
-  writeFileSync(join(out, 'JUROR.md'), read(BRIEF).replace('PURPOSE_LINE', line));
+  writeFileSync(join(out, 'JUROR.md'), read(BRIEF).replace('PURPOSE_LINE', () => line));
   let keyFile = null;
   if (key) {
     keyFile = join(mkdtempSync(join(tmpdir(), 'voice-key-')), 'key.json');
@@ -123,6 +124,7 @@ function combine(args) {
   const key = keyFile ? JSON.parse(read(keyFile)) : null;
   const rewrite = key?.rewrite ?? 'A';
   const original = key ? (rewrite === 'A' ? 'B' : 'A') : null;
+  if (!existsSync(dir)) die(`no packet folder at ${dir}.`);
   const verdicts = readdirSync(dir).filter((f) => /^verdict-.*\.json$/.test(f)).map((f) => parseVerdict(join(dir, f)));
   const valid = verdicts.filter((v) => !v.error && v.texts[rewrite]);
   const result = { mechanical: { score: scan.score, band: scan.band, before: scan.before?.score ?? null }, facts_ok: scan.facts_ok ?? null };
@@ -173,7 +175,7 @@ function prefs(args) {
   } catch (error) {
     die(`--set needs JSON: ${error.message}`);
   }
-  if (!Number.isInteger(value.jurors) || value.jurors < 1 || value.jurors > 7) die('jurors must be an integer from 1 to 7.');
+  if (!Number.isInteger(value?.jurors) || value.jurors < 1 || value.jurors > 7) die('jurors must be an integer from 1 to 7.');
   mkdirSync(dirname(PREFS), { recursive: true });
   writeFileSync(PREFS, `${JSON.stringify({ ...value, saved: new Date().toISOString().slice(0, 10) }, null, 2)}\n`);
   process.stdout.write(`${JSON.stringify({ file: PREFS, saved: true }, null, 2)}\n`);
