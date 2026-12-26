@@ -20,7 +20,7 @@ Start by reading the brief, the current screen and the project's own files: inst
 | **New section in an existing product** | Once: the user picks a mockup drawn in the product's own look | All of section 6, plus a side-by-side with an existing screen | Same as below, and it passes for a screen the same team shipped |
 | **New product, new look, big redesign** | Once: the user picks a mockup before any production code | All of section 6 | The chosen version is built, checked and reported |
 | **The user already chose, or told you to decide** | None. Say in a line or two what you will do, and do it | All of section 6 | The build is checked and reported. If they only asked for concepts, stop at the mockups |
-| **Polish or repair** | None. No pitch, no new documents, no slop score or finish pass | `check-ui.mjs` on the files you touched, `--probe` at the widths you changed, the states you touched | What was broken is fixed and nothing else moved |
+| **Polish or repair** | None. No pitch, no new documents, no slop score or finish pass | `check-ui.mjs` on the files you touched, `--probe` at the widths you changed, 320px included when phones are affected, the states you touched | What was broken is fixed and nothing else moved |
 | **Review** | None. Change nothing, DESIGN.md included | Read-only: `check-ui.mjs`, `--probe`, the [review matrix](references/review.md) | Findings are ranked, with offered fixes |
 | **Palette or design system only** | Only to adopt new tokens | Contrast of every pair | The roles, examples and checks asked for are delivered, with proposals apart from adopted tokens |
 
