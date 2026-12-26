@@ -4,7 +4,7 @@ description: "W3C reference for accessible widgets: the roles, states and keyboa
 url: https://www.w3.org/WAI/ARIA/apg/
 type: guidelines
 formats: widget patterns · ARIA roles and states · keyboard interaction · working examples
-topics: [accessibility, components, documentation]
+topics: [accessibility, components, ux-patterns, documentation]
 verdict: very-useful
 agent: []
 pricing: free
@@ -14,7 +14,7 @@ reviewed: 2026-12-07
 status: active
 related: [react-aria, axe-core, radix]
 ---
-[← Atlas](../site/home.md) · Topics: [accessibility](../topics/accessibility.md), [components](../topics/components.md), [documentation](../topics/documentation.md)
+[← Atlas](../site/home.md) · Topics: [accessibility](../topics/accessibility.md), [components](../topics/components.md), [ux-patterns](../topics/ux-patterns.md), [documentation](../topics/documentation.md)
 
 # ARIA Authoring Practices Guide
 

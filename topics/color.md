@@ -12,7 +12,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 ## Start here
 
 - [Ramps](../sites/ramps.md): one brand hex becomes eight OKLCH ramps and light/dark semantic tokens with enforced AA or AAA contrast; MIT, with `llms.txt` and a keyless JSON API.
-- [Huetone (stale)](../sites/huetone.md): an LCH/OKLCH grid editor for lining up tone steps across hues, with WCAG 2 and APCA readouts on every swatch.
+- [Adobe Leonardo](../sites/leonardo.md): builds colour scales and light and dark themes from the contrast ratios you set, in WCAG or APCA; Apache 2.0 package, MCP server and agent skill.
 - [OKLCH](../sites/oklch.md): Evil Martians' picker and converter with sRGB, P3 and Rec. 2020 gamut edges and a computed sRGB fallback.
 - [Color.review](../sites/color-review.md): the fastest visual check for one text and background pair, with pass/fail lines drawn on the picker.
 - [Realtime Colors](../sites/realtime-colors.md): once you have a shortlist, see the palette and type on a full sample page before you commit to tokens.
