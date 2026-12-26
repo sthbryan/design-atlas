@@ -313,7 +313,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Tilda](../sites/tilda.md): Website builder built on a library of 550+ pre-designed blocks, with a free canvas editor and typography handled block by block.
 - [Tilebit Footer Inspiration](../sites/tilebit.md): Footer examples from named real sites, each with platform labels and a link to a Figma, Framer or Webflow wireframe.
 - [Tinloof](../sites/tinloof.md): A minimal neo-brutalist studio site that pairs sharp borders with generous whitespace and a restrained palette.
-- [Toggl Timesheets Magazine](../sites/toggl-timesheets.md): A magazine-style site with brutalist design, mini-games and a playful, raw feel.
+- [Toggl Timesheets Magazine (broken)](../sites/toggl-timesheets.md): A magazine-style site with brutalist design, mini-games and a playful, raw feel.
 - [Toteme](../sites/toteme.md): A fashion site built on a strict grid, where product imagery does all the work and text stays minimal.
 - [Toukana Interactive](../sites/toukana-interactive.md): Indie studio site with a split game carousel, numbered project stories and colorful game art framing clear platform links.
 - [Tremor](../sites/tremor.md): Copy-paste React and Tailwind dashboard components, spark charts and 300+ free blocks, now owned by Vercel.
