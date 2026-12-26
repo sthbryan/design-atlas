@@ -106,7 +106,7 @@ for (const [name, group] of groups) {
   const rows = jobs.filter((j) => j.name === name).map((j) => {
     let shots = null;
     try { shots = JSON.parse(readFileSync(j.file, 'utf8')); } catch { return { set: name, url: j.url, failed: true }; }
-    if (!shots.screenshots?.some((s) => s.facts && !s.facts.error)) return { set: name, url: j.url, failed: true };
+    if (shots.screenshots?.some((s) => s.blocked) || !shots.screenshots?.some((s) => s.facts && !s.facts.error)) return { set: name, url: j.url, failed: true };
     const r = scoreShots(shots);
     for (const s of r.signals) {
       const h = hits.get(s.id) || { designed: 0, builder: 0 };

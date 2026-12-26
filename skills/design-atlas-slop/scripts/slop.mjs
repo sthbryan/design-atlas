@@ -383,14 +383,17 @@ if (process.argv[1] && realpathSync(fileURLToPath(import.meta.url)) === realpath
   if (opts.peers) {
     let files;
     try { files = readdirSync(opts.peers).filter((f) => f.endsWith('.json')); } catch (error) { die(2, `cannot read ${opts.peers}: ${error.message}`); }
-    peers = files.map((f) => { try { return JSON.parse(readFileSync(join(opts.peers, f), 'utf8')); } catch { return null; } }).filter((p) => p?.screenshots?.some((s) => s.facts && !s.facts.error));
+    peers = files.map((f) => { try { return JSON.parse(readFileSync(join(opts.peers, f), 'utf8')); } catch { return null; } }).filter((p) => p?.screenshots?.some((s) => s.facts && !s.facts.error) && !p.screenshots.some((s) => s.blocked));
     if (peers.length < 3) die(2, `--peers needs at least three readable shot.mjs --facts captures; found ${peers.length}.`);
   }
   const shots = capture(opts);
-  const usable = (shots.screenshots ?? []).filter((s) => s.facts && !s.facts.error);
+  const blocked = (shots.screenshots ?? []).filter((s) => s.blocked);
+  shots.screenshots = (shots.screenshots ?? []).filter((s) => !s.blocked);
+  if (blocked.length && !shots.screenshots.length) die(4, `this is a block or error page, not the site: ${blocked[0].blocked}. Nothing was scored.`);
+  const usable = shots.screenshots.filter((s) => s.facts && !s.facts.error);
   if (!usable.length) die(4, `no viewport has usable facts: ${shots.screenshots?.map((s) => s.facts?.error).filter(Boolean).join('; ') || 'capture with shot.mjs --facts'}.`);
   const result = scoreShots(shots, peers);
-  const partial = (shots.screenshots ?? []).filter((s) => !s.facts || s.facts.error || s.facts.truncated).map((s) => s.name);
+  const partial = [...blocked, ...shots.screenshots.filter((s) => !s.facts || s.facts.error || s.facts.truncated)].map((s) => s.name);
   if (partial.length) result.incomplete = { viewports: partial, note: 'facts are missing or cut short here, so signals can be missed and the score can read low' };
   if (opts.compare) {
     let before;
