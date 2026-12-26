@@ -1,4 +1,4 @@
-import { existsSync, readFileSync, realpathSync } from 'node:fs';
+import { existsSync, readFileSync, realpathSync, statSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -433,7 +433,8 @@ function checkMotion(body, motionTokens, err) {
   }
 }
 
-export function validateDesignMd(src, { motionTokens } = {}) {
+export function validateDesignMd(source, { motionTokens } = {}) {
+  const src = source.replace(/[ \t]*\r?\n/g, '\n');
   const errors = [];
   const err = (message) => errors.push(message);
   if (/<!--/.test(src)) err('HTML comments are not allowed');
@@ -524,6 +525,7 @@ function main(argv) {
   if (!motionTokens['--dur-menu']) fail(`${source} holds no motion token block`);
   const results = files.map((path) => {
     if (!existsSync(path)) fail(`${path}: file not found`);
+    if (statSync(path).isDirectory()) fail(`${path}: is a folder; pass the DESIGN.md file`);
     const errors = validateDesignMd(readFileSync(path, 'utf8'), { motionTokens });
     return { path, ok: errors.length === 0, errors };
   });
