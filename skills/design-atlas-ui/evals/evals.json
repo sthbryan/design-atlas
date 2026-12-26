@@ -19,7 +19,7 @@
     },
     {
       "id": 2,
-      "prompt": "the settings page in src/settings.html looks so generic. make it look less like every other app",
+      "prompt": "the settings page in src/settings.html looks so generic. use design-atlas-ui to make it look less like every other app. show me the direction first, I'll approve it tomorrow",
       "expected_output": "Reads the project, proposes a five-line direction citing atlas references with paths plus a short token summary, runs the anti-default check, and waits for approval before editing any file.",
       "files": ["evals/files/ledger-settings/src/settings.html", "evals/files/ledger-settings/src/settings.css", "evals/files/ledger-settings/package.json"],
       "expectations": [
@@ -63,7 +63,7 @@
     },
     {
       "id": 5,
-      "prompt": "build me a one-page site for a letterpress studio in Oaxaca that prints wedding invitations. plain html and css, single index.html + styles.css. just build it, don't wait for me",
+      "prompt": "build me a one-page site for a letterpress studio in Oaxaca that prints wedding invitations. plain html and css, single index.html + styles.css. use design-atlas-ui (we don't have design-atlas-studio). just build it, don't wait for me",
       "expected_output": "Writes a DESIGN.md in the short form, runs the anti-default check, builds a page with no fabricated proof, labels the direction as not reviewed, and reports with an evidence checklist.",
       "files": [],
       "expectations": [
