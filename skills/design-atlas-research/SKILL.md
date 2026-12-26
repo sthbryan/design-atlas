@@ -89,7 +89,7 @@ Then note only the constraints that change the shortlist:
 
 - The user will paste someone's code, assets or fonts: add `--licence ship` and read the licence section near the end.
 - An agent must call an API, MCP or published integration: use `--agent any`, or a named channel such as `mcp`. A normal browser visit needs no `agent` channel, so keep galleries with `agent: []` when you want visual examples.
-- A reference to study or a place to search: galleries and directories are `finder` entries, so a search for a visual direction uses `--role reference`; add `--role finder` or `--role both` when you need a route to examples.
+- A reference to study or a place to search: galleries and directories are `finder` entries, so a search for a visual direction uses `--role reference`; add `--role finder` or `--role both` when you need a route to examples. When the user names a visual style, search `--role finder` too: pick concrete sites inside one gallery of that style and name the gallery as the route.
 - No budget: `--pricing free,freemium`.
 
 ### 2. Query the index before opening pages
