@@ -163,6 +163,8 @@ When a screen looks generated and needs a rewrite, do not edit pixels randomly. 
 7. **Copy.** Rewrite labels, errors, empty states and headings in the product's language. Remove buzzwords and em dashes.
 8. **Motion and detail.** Reduce or rebuild animation with the motion tokens, press feedback and reduced-motion path. Finish optical alignment and icon consistency.
 
+When a problem comes from a shared component, fix it there and look at the other screens that use it. After removing an element, remove the styles, imports and state that only it used.
+
 If most lines will change, plan all passes first and write the new version once, ensuring every pass is applied. Do not mix a polish pass into a structural rewrite. When the screen is already designed and only has a few tells, apply only the relevant passes and list bigger suggestions in the report instead of changing them unasked.
 
 ## Diagnose vague feedback
