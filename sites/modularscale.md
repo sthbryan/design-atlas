@@ -11,8 +11,8 @@ pricing: free
 licence: Free to use at review; plugin and code output have their own terms, not stated on the page.
 licence_class: not-stated
 reviewed: 2026-12-21
-status: broken
-note: The site answers HTTP 503 with a usage_exceeded error from its host (checked 2026-12-21).
+status: active
+note: Offline at an earlier check; back online when checked on 2026-12-26.
 related: [typescale, fluid-type-scale, web-typography, type-anatomy]
 ---
 [← Atlas](../site/home.md) · Topics: [typography-and-styles](../topics/typography-and-styles.md), [design-tokens](../topics/design-tokens.md)

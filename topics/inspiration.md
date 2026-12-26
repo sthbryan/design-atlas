@@ -59,7 +59,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Blizzard](../sites/blizzard.md): A studio site with a shared franchise header, a large carousel of painted game art and a clear content hierarchy.
 - [Bloc Shop](../sites/bloc-shop.md): Montreal climbing gym website with extra-wide black type, pink and violet haze, open price rows and a clear first-visit guide.
 - [BlueCanvas](../sites/bluecanvas.md): Seoul digital studio showing live motion experiments, interactive web craft and selected client projects alongside its service work.
-- [Boring Notch (broken)](../sites/boringnotch.md): Free Mac app that turns the MacBook notch into a hover panel for music, calendar, battery and a drag-and-drop file shelf.
+- [Boring Notch](../sites/boringnotch.md): Free Mac app that turns the MacBook notch into a hover panel for music, calendar, battery and a drag-and-drop file shelf.
 - [Bruno Simon](../sites/bruno-simon.md): A playable 3D portfolio that turns project discovery into driving through a stylized low-poly world.
 - [Bruno Tome](../sites/bruno-tome.md): A brutalist site with decorative typography, hover animation and a raw, editorial feel.
 - [Bungie](../sites/bungie.md): A game studio site with an immersive dark theme, character imagery and a dense, game-like navigation.
@@ -250,7 +250,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [PX Push](../sites/pxpush.md): An Awwwards-winning Y2K site with liquid-chrome WebGL mark, CRT scanlines, and Winamp-era 3D chrome.
 - [Railway](../sites/railway.md): A cloud platform with a polished illustrated homepage and a focused no-signup VM campaign page.
 - [Raine Architects](../sites/raine-architects.md): An architecture studio site with a full-width 3D project viewer and a restrained editorial frame.
-- [Ratnesh Chipre (broken)](../sites/ratnesh-chipre.md): A restrained design engineer portfolio with a small shadcn-compatible component registry and interactive demos.
+- [Ratnesh Chipre](../sites/ratnesh-chipre.md): A restrained design engineer portfolio with a small shadcn-compatible component registry and interactive demos.
 - [Raus](../sites/raus.md): Cabin rentals in nature near German and Austrian cities, with a chunky green logo, warm cards and travel time, price and privacy on each listing.
 - [React95](../sites/react95.md): React component library recreating Windows 95 controls, with a Storybook, npm package and MIT-licensed software.
 - [Readymag](../sites/readymag.md): Design-first website builder with a freeform canvas, scroll effects and templates, shown on a collage-led homepage with an orange CTA.

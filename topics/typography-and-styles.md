@@ -212,7 +212,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Minimal Gallery](../sites/minimal-gallery.md): Minimalist sites and templates collected since 2013, filterable by type and platform.
 - [Minimalny](../sites/minimalny.md): A minimal web design archive with category filters, search and compact records for each featured designer or studio.
 - [Modern CSS Solutions](../sites/modern-css.md): Practical CSS references with rendered examples for responsive layouts, components, typography and interaction states.
-- [Modular Scale (broken)](../sites/modularscale.md): Calculator for modular scales in typography, with ratios, target sizes, plugins and reference results.
+- [Modular Scale](../sites/modularscale.md): Calculator for modular scales in typography, with ratios, target sizes, plugins and reference results.
 - [Monash MADA Now 2025](../sites/monash-mada-now-2025.md): Monash MADA's graduate archive groups featured projects and student work by Fine Art, Design and Architecture.
 - [monogram](../sites/monogram.md): CC0 monospace bitmap font five pixels wide, shipped as TTF, bitmap PNG and JSON, and a PICO-8 font, with an extended family.
 - [Montagu Slab](../sites/montagu-slab.md): Variable slab serif with a live tester that exposes weight, optical size, spacing and leading across several scripts.
@@ -312,7 +312,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Torph](../sites/torph.md): Dependency-free text morphing for changing labels, with place-value number rolls and springs.
 - [Totally Type Lessons](../sites/totally-type.md): Structured typography course in 17 lessons covering classification, anatomy, spacing, pairing, layout and accessibility.
 - [Toteme](../sites/toteme.md): A fashion site built on a strict grid, where product imagery does all the work and text stays minimal.
-- [Trend List (broken)](../sites/trendlist.md): Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
+- [Trend List](../sites/trendlist.md): Archive of graphic-design tendencies since 2011, sorted by named formal device rather than by content, with 12,721 images at review.
 - [Type Network Licensing Guide](../sites/type-network-licensing.md): Plain guide to font licensing by use case: desktop, web, app, server, ebooks, video and agency work.
 - [Type Specimens](../sites/type-specimens.md): Research and design project collecting curated type specimens with commentary, a weekly digest and a specimen builder tool.
 - [Typeface.fyi](../sites/typeface-fyi.md): Chrome extension that identifies any web font, its metrics, where it's served from and its foundry.
