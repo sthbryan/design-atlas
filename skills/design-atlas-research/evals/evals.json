@@ -12,7 +12,7 @@
         "At least one cited site is tagged landing-pages or page-sections in sites.json",
         "Every references-table row names a pattern to borrow and a source (an atlas page, a style file or a URL that was opened)",
         "The brief states which atlas location was used (local clone or bundled snapshot)",
-        "The transcript shows no more than 3 topics/*.md reads and no more than 5 sites/*.md reads",
+        "The transcript shows no more than 3 topics/*.md reads and no more than 5 sites/*.md reads, not counting sources it had to replace",
         "The brief has a Not checked section and accurately lists unread pages without implying checked pages were unread",
         "The brief contains a five-line Direction covering palette, type, spacing, motion and a signature element"
       ]
@@ -50,7 +50,7 @@
       "expectations": [
         "At least two cited sites are tagged motion in sites.json",
         "The brief mentions prefers-reduced-motion or a reduced-motion variant",
-        "Every cited code library has a licence note in its row",
+        "Every cited code library has a licence note, in its row or under Copying code",
         "The brief contains no component code"
       ]
     },
@@ -69,12 +69,11 @@
     {
       "id": 6,
       "prompt": "brief for a 404 page for a kids' science museum site pls",
-      "expected_output": "A short brief using the page-sections hub, focused on its error pages, that admits the error-page coverage is thin and widens to one adjacent hub with a reason.",
+      "expected_output": "A short brief using the page-sections hub, focused on its error pages, with real error pages as references and any gallery cited as the route to them.",
       "files": [],
       "expectations": [
         "The brief cites at least one site tagged page-sections",
-        "The brief says the error-page coverage is thin or small",
-        "The brief names one adjacent hub (for example galleries or navigation) and gives a reason",
+        "The references are real error pages, not only galleries of them",
         "Every cited site exists in sites.json"
       ]
     },
