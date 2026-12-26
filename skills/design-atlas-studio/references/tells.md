@@ -61,11 +61,12 @@ These two tables are the single list of tells. The other references point here.
 | `href="#"`, `javascript:void(0)` links | A real destination, or a button for an action | `placeholder-link` | never |
 | Empty click or submit handlers; toggles that save nothing | The real handler, or remove the control and report the gap | `dead-handler` | never |
 | `outline: none` or `outline-none` without a focus-visible ring | A visible focus-visible ring | `focus-reset` | never |
-| Clickable `div` or `span` | Native `button`, or `a href` for navigation | `clickable-div` | never |
+| Clickable `div` or `span`, or a link with a click handler and no `href` | Native `button`, or `a href` for navigation | `clickable-div` | never |
 | Unlabeled icon button | An accessible name | render | never |
 | `<img>` with no `alt` | Alt text, or `alt=""` for decoration | `img-alt` | never |
 | Viewport meta that blocks zoom (`user-scalable=no`, `maximum-scale=1`) | Let people zoom | `zoom-blocked` | never |
 | Placeholder as the only label | A visible, associated label | `placeholder-only-label` | never |
+| A `label` tied to no field | `for` with the field's id, or the field inside the label | `loose-label` | never |
 | Submit disabled until validation passes | Enabled submit, inline errors on submit | `disabled-submit` | with reason |
 | `aria-live="assertive"` on routine updates | `polite`, keep assertive for urgent errors | `assertive-live` | with reason |
 | Browser-default controls left unstyled (selects, checkboxes, date inputs) next to styled ones | Style them with the system, or use the system's component | render | with reason |

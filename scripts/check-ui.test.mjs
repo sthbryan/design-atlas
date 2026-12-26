@@ -34,6 +34,7 @@ const TRAPS = {
   'zoom-blocked': { hit: ['a.html', '<meta name="viewport" content="width=device-width, user-scalable=no">'], miss: ['a.html', '<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">'] },
   'img-alt': { hit: ['a.html', '<img src="a.png"\n  width="10" height="10">'], miss: ['a.html', '<img src="a.png" alt="">\n<img alt src="b.png">'] },
   'placeholder-only-label': { hit: ['a.html', '<input type="email" placeholder="you@example.com">'], miss: ['a.html', '<label for="e">Email</label><input id="e" placeholder="you@example.com">\n<label>Name <input placeholder="Ada"></label>\n<input aria-label="Search" placeholder="Search orders">'] },
+  'loose-label': { hit: ['a.tsx', '<label>Email</label>\n<input type="text" />'], miss: ['a.tsx', '<label htmlFor="e">Email</label><input id="e" />\n<label>Phone <input /></label>\n<label className="row">{label}<Field /></label>\n<label {...props}>Name</label>\n<label>{children}</label>'] },
   'unsourced-proof': { hit: ['a.html', '<p>Trusted by 10,000+ teams</p><p>Rated 4.9 stars</p>'], miss: ['a.html', '<p>Used by the finance team at Ledger since 2021</p>'] },
   'placeholder-copy': { hit: ['a.md', 'Lorem ipsum dolor sit amet.'], miss: ['a.md', 'Real copy for the invoices page.'] },
   'transition-all': { hit: ['a.tsx', '<a className="transition-all duration-200">x</a>'], miss: ['a.tsx', '<a className="transition duration-200 transition-colors">x</a>'] },
@@ -257,6 +258,7 @@ test('labels, alt text and handlers are read in React, Vue and Svelte syntax', (
   assert.equal(rulesHit(scan({ 'a.tsx': '<div><label htmlFor={other}>Email</label><input id={id} placeholder="x" /></div>' }).json, 'placeholder-only-label').length, 1);
   assert.equal(rulesHit(scan({ 'a.vue': '<div @click.stop="open">a</div>\n<div @click.prevent="open">b</div>' }).json, 'clickable-div').length, 2);
   assert.equal(rulesHit(scan({ 'a.svelte': '<div on:click|stopPropagation={open}>a</div>' }).json, 'clickable-div').length, 1);
+  assert.equal(rulesHit(scan({ 'a.tsx': '<a onClick={next}>Continue</a>\n<a href={url} onClick={track}>Docs</a>\n<a {...link} onClick={track}>Docs</a>' }).json, 'clickable-div').length, 1);
   assert.equal(rulesHit(scan({ 'a.vue': '<button @click.prevent="">Save</button>' }).json, 'dead-handler').length, 1);
 });
 

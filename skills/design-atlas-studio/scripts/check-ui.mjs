@@ -233,9 +233,9 @@ const RULES = [
   },
   {
     id: 'clickable-div', severity: 'blocking', waivable: false, kinds: UI,
-    what: 'A div or span with a click handler and no role',
-    message: 'Clickable div or span is not reachable by keyboard or announced as a control; use <button> or <a href>',
-    find: (ctx) => tags(ctx, 'div|span')
+    what: 'A div or span with a click handler and no role, or a link with a click handler and no href',
+    message: 'Clickable div, span or link without href is not reachable by keyboard or announced as a control; use <button> or <a href>',
+    find: (ctx) => [...tags(ctx, 'div|span'), ...tags(ctx, 'a').filter(({ tag }) => !/[\s:.\[](?:href|routerLink|to)\b|\{\s*(?:\.\.\.|href\s*\})/.test(tag))]
       .filter(({ tag }) => /\s(?:onClick|onclick|@click|v-on:click|on:click|\(click\))(?:[.|]\w+)*\s*=(?!\s*(["'])\s*\1)/.test(tag) && !/\srole\s*=/.test(tag))
       .map(({ index }) => ({ index })),
   },
@@ -271,6 +271,19 @@ const RULES = [
       }
       return out;
     },
+  },
+  {
+    id: 'loose-label', severity: 'blocking', waivable: false, kinds: UI,
+    what: 'A <label> that has no for or htmlFor and wraps no field',
+    message: 'Label is not tied to a field, so its name is never announced; add for/htmlFor with the field id, or wrap the field',
+    find: (ctx) => tags(ctx, 'label')
+      .filter(({ index, tag }) => {
+        if (/[\s:.\[](?:for|htmlFor)\b|\{\s*(?:\.\.\.|htmlFor\s*\})/.test(tag)) return false;
+        const end = ctx.text.indexOf('</label', index);
+        const inside = end < 0 ? '' : ctx.text.slice(index + tag.length, end);
+        return end >= 0 && !/<(?:input|select|textarea|button|meter|output|progress|slot|[A-Z]|[a-z]+-)|\{[^}]*(?:children|input|field|control|slot)|\{@render|\{%|\{\{/.test(inside);
+      })
+      .map(({ index }) => ({ index })),
   },
   {
     id: 'unsourced-proof', severity: 'blocking', waivable: false, kinds: COPY,
