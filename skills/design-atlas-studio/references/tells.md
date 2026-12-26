@@ -118,3 +118,6 @@ Dashboards, lists, forms and settings: screens people come back to for work.
 | A dialog opened from inside another dialog | One dialog: pick or create inline, or move to the next step in the same surface | judgement | with reason |
 | Charts that redraw from zero on every mount; numbers that count up on load; spinners on work under 300ms | Charts that update in place; final numbers at once; no indicator for instant work | render | with reason |
 | Several different placeholder layouts in a row before the content; a skeleton shaped unlike what replaces it | One skeleton with the shape of the loaded view, replaced once | render | with reason |
+| "No results" or an empty state that flashes while the data is still on its way | The loading state until the request answers; the empty state only when the answer is zero items | render | with reason |
+| Timestamps, counters, totals and share buttons that no one acts on | Keep the ones that change a decision on this screen; remove the rest | judgement | with reason |
+| Names cut with an ellipsis in a narrow centred column while the space beside it stays empty | Let lists and tables use the width they have; cap the line length of prose only | render | with reason |
