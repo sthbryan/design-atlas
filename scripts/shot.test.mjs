@@ -344,6 +344,8 @@ test('blocked pages and covering panels are reported, fixed page parts are not',
     '/plain': [200, page('<div style="position: fixed; inset: 0; z-index: -1; background: #eee"></div><div style="position: fixed; inset: 0 0 auto; height: 200px">Menu</div>')],
     '/denied': [403, '<title>Shop</title>no'],
     '/check': [200, '<title>Just a moment...</title><p>Please wait</p>'],
+    '/wall': [200, `<title>Shop</title><h2>Just a moment...</h2><footer>${'Terms and contact. '.repeat(60)}</footer>`],
+    '/article': [200, page('<h2>Just a moment of rest</h2>')],
     '/cookies': [200, page('<div id="notice" class="over">We use cookies <button>Accept</button></div>')],
     '/modal': [200, page('<div id="modal" role="dialog" class="over">Hello</div>')],
   };
@@ -356,10 +358,12 @@ test('blocked pages and covering panels are reported, fixed page parts are not',
   t.after(() => server.close());
   const results = await Promise.all(Object.keys(pages).map((path) => start([`http://localhost:${server.address().port}${path}`, '--local', '--wait', '0', '--out', join(dir, `shots${path.slice(1)}`)], tmp).done));
   if (results[0].status === 3) return t.skip('no Chromium-based browser detected');
-  const [plain, denied, check, cookies, modal] = results.map((res) => JSON.parse(res.stdout).screenshots[0]);
+  const [plain, denied, check, wall, article, cookies, modal] = results.map((res) => JSON.parse(res.stdout).screenshots[0]);
   assert.deepEqual([plain.http_status, plain.blocked, plain.overlay], [200, undefined, undefined]);
   assert.match(denied.blocked, /403/);
   assert.match(check.blocked, /bot check/);
+  assert.match(wall.blocked, /bot check/);
+  assert.equal(article.blocked, undefined);
   assert.deepEqual([cookies.overlay.selector, cookies.blocked], ['#notice', undefined]);
   assert.equal(modal.overlay.selector, '#modal');
 });
