@@ -23,6 +23,8 @@ Read back through the session and the diff for five kinds of evidence:
 - Prefer a mechanical check over a sentence: a lint rule, a token that removes the wrong option, a test. A rule that a script enforces survives model changes.
 - Date each rule and quote the remark that produced it, so a later reader can judge whether it still applies.
 
+Propose the list, then stop. Write nothing to the record until the user approves each rule.
+
 ## Where it goes
 
 Add approved rules to DESIGN.md under Do and Don't, or to the project's existing design record in its own format. Make sure the agent instructions file (AGENTS.md, CLAUDE.md or equivalent) points to that record. 
@@ -36,4 +38,3 @@ The log stops a new brief from quietly reusing the last palette, type pairing or
 
 Read it before choosing a direction, and avoid matching the last few entries on more than one column unless the brief asks for it. When it doesn't exist, offer once to create it and write it only if the user agrees. Record the sector, never client names or private details.
 
-Propose the list, then stop. Write nothing to the record until the user approves each rule.
