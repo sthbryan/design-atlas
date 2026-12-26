@@ -500,4 +500,4 @@ if (opts.sections) {
 }
 emit({ ...header, total: hits.length, shown: shown.length }, 'sites', shown);
 if (hits.length > shown.length) process.stderr.write(`matches not shown: ${hits.length - shown.length}; narrow the filters or raise --limit.\n`);
-process.exit(hits.length ? 0 : 1);
+process.exitCode = hits.length ? 0 : 1;

@@ -1,6 +1,6 @@
 {
   "filters": {
-    "--licence ship": ["ship", "shippable", "commercial", "commercially", "licence", "license", "licensed", "royalty free", "open source", "open-source"],
+    "--licence ship": ["ship", "shippable", "commercially", "commercial use", "commercial licence", "commercial license", "commercial project", "licence", "licences", "license", "licenses", "licensed", "royalty free", "open source", "open-source"],
     "--pricing free,freemium": ["free", "gratis", "no budget"]
   },
   "style_sources": ["aesthetics-wiki", "cari", "design-isms", "internet-aesthetics", "refero-styles"],
