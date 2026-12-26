@@ -347,6 +347,18 @@ test('a phone-width capture has a touch pointer, a desktop one does not', { time
   assert.deepEqual(JSON.parse(res.stdout).screenshots.map((s) => [s.name, s.facts.headings[0]]), [['desktop', 'fine'], ['mobile', 'coarse']]);
 });
 
+test('a left-aligned heading in a centred column is not a centred hero', { timeout: 60000 }, async (t) => {
+  const { dir, tmp } = workspace(t);
+  const cases = { left: 'text-align: left', center: 'text-align: center', wrap: 'width: max-content; margin: 0 auto' };
+  const results = await Promise.all(Object.entries(cases).map(([name, css]) => {
+    const html = join(dir, `${name}.html`);
+    writeFileSync(html, `<!doctype html><title>Hero</title><style>main { max-width: 900px; margin: 0 auto } h1 { ${css} }</style><main><h1>Bread for the week</h1></main>`);
+    return start([`file://${html}`, '--local', '--both', '--facts', '--wait', '0', '--out', join(dir, name)], tmp).done;
+  }));
+  if (results[0].status === 3) return t.skip('no Chromium-based browser detected');
+  assert.deepEqual(results.map((res) => JSON.parse(res.stdout).screenshots.map((s) => s.facts.hero.centred)), [[false, false], [true, true], [true, true]]);
+});
+
 test('a checkbox counts the label people can press, and a bare one does not pass', { timeout: 60000 }, async (t) => {
   const { dir, tmp } = workspace(t);
   const html = join(dir, 'targets.html');
