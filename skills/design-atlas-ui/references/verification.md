@@ -77,7 +77,7 @@ Targets below the L2 floor. Change 24 to 44 to check the coarse-pointer build de
 [...document.querySelectorAll("a[href],button,input,select,textarea,[role=button],[tabindex]:not([tabindex='-1'])")]
   .filter((el) => el.offsetParent !== null)
   .map((el) => {
-    const r = el.getBoundingClientRect();
+    const r = (el.matches("[type=checkbox],[type=radio]") && el.closest("label") || el).getBoundingClientRect();
     return { el: el.outerHTML.slice(0, 80), w: Math.round(r.width), h: Math.round(r.height) };
   })
   .filter((t) => t.w < 24 || t.h < 24);
