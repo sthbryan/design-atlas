@@ -24,14 +24,14 @@ Jitter is a motion design editor that runs in the browser and needs no install. 
 
 ## When to open it
 
-- A UI needs a short animation — a load-in, a hover loop, a page transition — and you want a Lottie file rather than hand-written keyframes.
+- A UI needs a short animation (a load-in, a hover loop, a page transition) and you want a Lottie file rather than hand-written keyframes.
 - A launch needs a loop for social or a product page, and nobody on the team uses After Effects.
 - You have a set of near-identical animations to produce for different copy or languages, which is where the batch and AI features earn their place.
 
 ## Most useful
 
-- **Effects worth studying**: the feature list names the ones that separate a polished loop from a default transition — a pen tool with path animation and shape morphing, multi-stop gradients animated on fills, strokes and text, animated blur and background blur, blend modes, and audio and video layers.
-- **Template rail**: cards from Jitter and from studios such as Rico Supply and Vendredi Society, named by effect — stretched type repeaters, split reveals, image-stretch transitions, halftone counters. It doubles as a vocabulary of current motion moves.
+- **Effects worth studying**: the feature list names the ones that separate a polished loop from a default transition, such as a pen tool with path animation and shape morphing, multi-stop gradients animated on fills, strokes and text, animated blur and background blur, blend modes, and audio and video layers.
+- **Template rail**: cards from Jitter and from studios such as Rico Supply and Vendredi Society, named by effect (stretched type repeaters, split reveals, image-stretch transitions, halftone counters). It doubles as a vocabulary of current motion moves.
 - **Animated components**: build an element once, reuse it, and update every instance with one edit. The same idea drives batch export of hundreds of files to video, GIF or Lottie.
 - **Production scaling**: Magic Import generates variants with different copy or assets, and auto-resize with auto-translate reframes and translates an animation for other channels and languages.
 - **Editor controls**: interactive previews, a properties panel and a timeline in the familiar shape, plus a starter library of presets described as one click away.

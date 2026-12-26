@@ -20,7 +20,7 @@ related: [minimal-gallery, best-website-gallery, refs-gallery]
 
 ## What it is
 
-A minimalist gallery that has been publishing since 2008, and its own interface is the first argument: a cream page, a small wordmark with a registered mark, and an index line that counts the collection out loud — "The index / 1,253 websites". Entries arrive newest first in a grid of tall screenshots, each cropped to the top of the page rather than to a device frame, so the type and the grid are what you see first. Every entry carries a short written profile that names compositional choices instead of describing the business: a tiny grotesque set enormous and allowed to leave the frame, a single product photograph on a coloured field, a portfolio that hides its navigation until you scroll.
+A minimalist gallery that has been publishing since 2008, and its own interface is the first argument: a cream page, a small wordmark with a registered mark, and an index line that counts the collection out loud: "The index / 1,253 websites". Entries arrive newest first in a grid of tall screenshots, each cropped to the top of the page rather than to a device frame, so the type and the grid are what you see first. Every entry carries a short written profile that names compositional choices instead of describing the business: a tiny grotesque set enormous and allowed to leave the frame, a single product photograph on a coloured field, a portfolio that hides its navigation until you scroll.
 
 ## When to open it
 
@@ -40,7 +40,7 @@ Open it when you need minimalist examples with a reason attached, rather than a 
 ## Watch out for
 
 - The counts disagree: the page index said 1,253 websites at review while `llms.txt` said 900+, so neither is safe to quote as fact.
-- Selection is an editorial position — restrained palettes and generous white space — so the collection is a poor source for dense, maximalist or retail-heavy interfaces.
+- Selection is an editorial position (restrained palettes and generous white space) so the collection is a poor source for dense, maximalist or retail-heavy interfaces.
 - Screenshots are the point and are not yours to reuse; link to the live site instead.
 - The gallery is run by the founder of a hosting and theme company, which is worth knowing when placement looks flattering.
 
@@ -49,7 +49,7 @@ Open it when you need minimalist examples with a reason attached, rather than a 
 - Write one sentence about the composition of each item in an index; it turns a gallery into a reference.
 - Publish category counts next to the category names.
 - Crop to the top of the page, not to a device, when the thing being shown is type and layout.
-- Keep a saved list with a count in the header — it costs almost nothing and it tells people the index is meant to be worked through.
+- Keep a saved list with a count in the header: it costs almost nothing and it tells people the index is meant to be worked through.
 
 ## Related
 

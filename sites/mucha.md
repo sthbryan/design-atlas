@@ -21,7 +21,7 @@ related: [poklonnaya9, chrissie-abbott, fiorucci]
 
 ## What it is
 
-The Mucha Foundation is the archive and museum site for Alphonse Mucha. It shows sinuous organic linework, floral and decorative panels, and a muted Belle Époque palette — Art Nouveau's organic curves and vegetal motifs.
+The Mucha Foundation is the archive and museum site for Alphonse Mucha. It shows sinuous organic linework, floral and decorative panels, and a muted Belle Époque palette: Art Nouveau's organic curves and vegetal motifs.
 
 ## When to open it
 

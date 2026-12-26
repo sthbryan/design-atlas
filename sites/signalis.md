@@ -20,7 +20,7 @@ related: [cyberpunk-2077, metropius, huxley-saga]
 
 ## What it is
 
-SIGNALIS is Rose Engine's survival horror game. Its site is the canonical cassette-futurist artifact: "Eurasian cold-war retro-tech sci-fi" with floppy disks, self-developing photos and old-fashioned operating systems on clunky CRT screens. The site itself is deliberately austere — black page, literary epigraph, bracketed `[[ ]]` text links, no hero imagery — an archive-terminal counterpoint to glossy game marketing.
+SIGNALIS is Rose Engine's survival horror game. Its site is the canonical cassette-futurist artifact: "Eurasian cold-war retro-tech sci-fi" with floppy disks, self-developing photos and old-fashioned operating systems on clunky CRT screens. The site itself is deliberately austere (black page, literary epigraph, bracketed `[[ ]]` text links, no hero imagery), an archive-terminal counterpoint to glossy game marketing.
 
 ## When to open it
 

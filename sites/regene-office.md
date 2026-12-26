@@ -1,5 +1,5 @@
 ---
-title: Regene Office — NOSIGNER
+title: Regene Office (NOSIGNER)
 description: NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.
 url: https://nosigner.com/projects/office/
 type: website
@@ -16,7 +16,7 @@ related: [studio-dumbar, hover-states]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [color](../topics/color.md)
 
-# Regene Office — NOSIGNER
+# Regene Office (NOSIGNER)
 
 ## What it is
 

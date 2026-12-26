@@ -20,7 +20,7 @@ related: [81-web, muuuuu, web-design-clip, pop-is-you-sakae]
 
 ## What it is
 
-An English-language gallery focused on Japanese websites. At review, its home page grouped picks under six visual moods—Elegant, Kawaii, Messy, Modern, Quirky and Trendy—and paired cards with short commentary. The About page identifies the publisher as Netwise and says it works in Japan; the featured sites themselves are the visual examples.
+An English-language gallery focused on Japanese websites. At review, its home page grouped picks under six visual moods (Elegant, Kawaii, Messy, Modern, Quirky and Trendy) and paired cards with short commentary. The About page identifies the publisher as Netwise and says it works in Japan; the featured sites themselves are the visual examples.
 
 ## When to open it
 

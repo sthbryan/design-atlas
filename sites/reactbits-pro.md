@@ -20,7 +20,7 @@ related: [reactbits, magic-ui, uiverse]
 
 ## What it is
 
-React Bits Pro is the paid counterpart to React Bits, and its page does something the free galleries rarely do: it publishes an inventory with counts. 230 animated components split into text (34), backgrounds (98), 3D and shaders (49), cursor effects (21) and UI and cards (28); 300 page blocks split by section type — hero (34), bento (42), stats (18), pricing (15), 404 (8); and 300 app-UI blocks split by product surface, which is the genuinely interesting list: command menu, data table, dashboard (14), analytics (16), kanban, wizard, paywall, empty state, settings form, agent activity, tool calls, agent approval, prompt input.
+React Bits Pro is the paid counterpart to React Bits, and its page does something the free galleries rarely do: it publishes an inventory with counts. 230 animated components split into text (34), backgrounds (98), 3D and shaders (49), cursor effects (21) and UI and cards (28); 300 page blocks split by section type, including hero (34), bento (42), stats (18), pricing (15) and 404 (8); and 300 app-UI blocks split by product surface, which is the genuinely interesting list: command menu, data table, dashboard (14), analytics (16), kanban, wizard, paywall, empty state, settings form, agent activity, tool calls, agent approval, prompt input.
 
 ## When to open it
 

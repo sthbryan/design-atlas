@@ -28,8 +28,8 @@ When a B2B product needs an approachable brand without losing structure, or when
 
 ## Most useful
 
-- [Home](https://www.trycardinal.com/) — inspect the cream grid, annotated hero, sketched metric cards and the product's four numbered steps.
-- [Playbooks](https://www.trycardinal.com/playbooks) — browse the linked sales examples for the site's content-card treatment.
+- [Home](https://www.trycardinal.com/): inspect the cream grid, annotated hero, sketched metric cards and the product's four numbered steps.
+- [Playbooks](https://www.trycardinal.com/playbooks): browse the linked sales examples for the site's content-card treatment.
 - The queued address [trycardinal.ai](https://trycardinal.ai/) redirects to the canonical `.com` homepage at review.
 
 ## Using it with agents

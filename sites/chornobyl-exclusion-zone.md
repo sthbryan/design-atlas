@@ -1,5 +1,5 @@
 ---
-title: Chornobyl Exclusion Zone — Banda
+title: Chornobyl Exclusion Zone (Banda)
 description: Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
 url: https://www.banda.agency/projects/chornobyl
 type: website
@@ -16,7 +16,7 @@ related: [rebrand-gallery, the-brand-identity]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)
 
-# Chornobyl Exclusion Zone — Banda
+# Chornobyl Exclusion Zone (Banda)
 
 ## What it is
 

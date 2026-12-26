@@ -20,7 +20,7 @@ related: [tally, typeform, opnform]
 
 ## What it is
 
-A form builder with a wide product surface and a pricing model that separates two things competitors usually bundle: forms, questions and seats are unlimited on every plan including the free one, and the meter runs on responses — 1,000 a month free, then 2,000, 5,000, unlimited. Over the limit, forms keep collecting and you upgrade or wait for the reset on the first of the month.
+A form builder with a wide product surface and a pricing model that separates two things competitors usually bundle: forms, questions and seats are unlimited on every plan including the free one, and the meter runs on responses (1,000 a month free, then 2,000, 5,000, unlimited). Over the limit, forms keep collecting and you upgrade or wait for the reset on the first of the month.
 
 The feature list is the "form as application" direction: more than fifty field types, multi-page flows, conditional hiding, payments, scheduling, PDF generation, signatures, calculations, and workflows that route submissions into other tools, with a REST API underneath. Authoring is either drag-and-drop or a description the tool turns into a form.
 
@@ -28,13 +28,13 @@ One detail is easy to miss and matters for anyone bookmarking it: the site now p
 
 ## When to open it
 
-Open it when a form is really a small process — booking, payment, application, signature — and a plain field list will not carry it, or when you want to study how far a form builder can go without becoming an app builder. It is also a good comparison point for pricing models in this category.
+Open it when a form is really a small process (booking, payment, application, signature) and a plain field list will not carry it, or when you want to study how far a form builder can go without becoming an app builder. It is also a good comparison point for pricing models in this category.
 
 ## Most useful
 
 - **Unlimited forms, questions and seats on the free tier**, which shifts the limit to the only number that scales with success.
 - **Response overage handled gracefully**: submissions keep arriving, nothing is lost while you decide.
-- **A deep field library**, including the ones that usually force a custom build — payments, scheduling, PDFs, signatures.
+- **A deep field library**, including the ones that usually force a custom build: payments, scheduling, PDFs, signatures.
 - **Conditional logic and multi-page flows** in the builder, so a long form can be made shorter for the person filling it.
 - **Custom CSS on paid plans**, which is the difference between a branded form and a themed one.
 - **`llms.txt` and a documented API**, so an agent can describe the product and an engineer can integrate it.
@@ -55,7 +55,7 @@ Open it when a form is really a small process — booking, payment, application,
 
 - Price on the unit that grows with the customer's success, not on seats.
 - Let the form keep accepting submissions at the limit; a hard stop is a worse failure than a bill.
-- Put the heavy fields — payment, booking, signature — inside the builder so a form does not need a second product.
+- Put the heavy fields (payment, booking, signature) inside the builder so a form does not need a second product.
 - Say plainly, in the pricing table, which branding controls are free.
 
 ## Related

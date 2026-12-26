@@ -1,5 +1,5 @@
 ---
-title: Lexington Motion — Atelier Reels
+title: Lexington Motion (Atelier Reels)
 description: A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
 url: https://lexingtonthemes.com/remotion/atelier-reel-templates
 type: template-library
@@ -16,7 +16,7 @@ related: [motion-primitives, motionwiki]
 ---
 [← Atlas](../site/home.md) · Topics: [motion](../topics/motion.md), [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)
 
-# Lexington Motion — Atelier Reels
+# Lexington Motion (Atelier Reels)
 
 ## What it is
 

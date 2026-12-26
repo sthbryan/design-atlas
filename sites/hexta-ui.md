@@ -23,20 +23,20 @@ related: [shadcn-ui, skrewww, component-gallery]
 
 ## What it is
 
-A component library aimed at one narrow and currently underserved surface: the chat interface of an AI product. The hero states the scope as a list of hard states rather than features — streaming, tool calls, voice, agent states — and the promise is that the blocks already handle them, so the page is about the awkward middle of building an assistant, not about buttons.
+A component library aimed at one narrow and currently underserved surface: the chat interface of an AI product. The hero states the scope as a list of hard states rather than features (streaming, tool calls, voice, agent states) and the promise is that the blocks already handle them, so the page is about the awkward middle of building an assistant, not about buttons.
 
 The structure is shadcn-shaped: components are copied into the project rather than installed from a package, the free library is MIT, and Pro adds finished blocks. There is also a research page that counts what the blocks actually import, which is a better argument for a component library than a screenshot.
 
 ## When to open it
 
-Open it when you are building a chat, copilot or agent panel and need a reference for the states a message can be in — streaming text, a tool call in progress, a failed tool call, a voice session, an agent that is waiting for permission. Also useful when you want to see how a component library documents itself for agents.
+Open it when you are building a chat, copilot or agent panel and need a reference for the states a message can be in: streaming text, a tool call in progress, a failed tool call, a voice session, an agent that is waiting for permission. Also useful when you want to see how a component library documents itself for agents.
 
 ## Most useful
 
 - **The state vocabulary of an assistant UI**, which is the part most component libraries skip: streaming, tool calls, voice and agent states as named, separate components.
 - **Markdown docs beside every component plus an MCP server**, so an agent can fetch props and install commands instead of guessing them.
 - **Copy-in ownership**: no package, no version pin, the code belongs to the project once it lands.
-- **A usage census** across the 55 Pro blocks — the most-used component, the median number of imports per block — published as evidence rather than a claim.
+- **A usage census** across the 55 Pro blocks (the most-used component, the median number of imports per block) published as evidence rather than a claim.
 - **A visible one-time price with a stated date range**, unusual in a market that mostly rents components.
 
 ## Using it with agents

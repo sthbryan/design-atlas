@@ -20,11 +20,11 @@ related: [figma, saas-landing-page, promo-ai-videos]
 
 ## What it is
 
-Chronicle generates business presentations and then lets you edit them on a freeform canvas, which is the distinction it keeps repeating: the alternative it names is a generator that hands you slides you cannot change. The page is built for a conservative buyer — "credible decks at the speed of AI", decades of experience at McKinsey, BCG and Apple — and the visual argument is brand control: fonts, colours and visual rules set once, applied to every slide, with layouts that cannot drift outside them.
+Chronicle generates business presentations and then lets you edit them on a freeform canvas, which is the distinction it keeps repeating: the alternative it names is a generator that hands you slides you cannot change. The page is built for a conservative buyer ("credible decks at the speed of AI", decades of experience at McKinsey, BCG and Apple) and the visual argument is brand control: fonts, colours and visual rules set once, applied to every slide, with layouts that cannot drift outside them.
 
 ## When to open it
 
-Open it when you are designing a slide template system and need a reference for how brand rules survive a generator, or when a client asks for a deck tool that will not look AI-made. The template wall is also useful: it labels decks by job — proposals, positioning, roadmaps, board updates, client pitches.
+Open it when you are designing a slide template system and need a reference for how brand rules survive a generator, or when a client asks for a deck tool that will not look AI-made. The template wall is also useful: it labels decks by job (proposals, positioning, roadmaps, board updates, client pitches).
 
 ## Most useful
 

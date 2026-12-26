@@ -20,7 +20,7 @@ related: [shadcn-ui, magic-ui, boardui]
 
 ## What it is
 
-A component marketplace built for the agent rather than for the developer browsing it. The catalogue is reachable over MCP, so Claude Code, Codex or Cursor can search it in plain words, plan an install and write the files into a project — and the same catalogue is browsable in a browser with `⌘K`, installable from a terminal, and installable through the shadcn CLI because every item is a registry item.
+A component marketplace built for the agent rather than for the developer browsing it. The catalogue is reachable over MCP, so Claude Code, Codex or Cursor can search it in plain words, plan an install and write the files into a project, and the same catalogue is browsable in a browser with `⌘K`, installable from a terminal, and installable through the shadcn CLI because every item is a registry item.
 
 The pitch is taste. Components are submitted by people, scanned and rendered, and reviewed by a human before they appear; every one runs in a sandboxed preview on a separate domain, so the listing shows the real thing rather than a screenshot. Installs land as source in `components/layro/`, which means the result is editable code rather than a runtime dependency.
 
@@ -34,7 +34,7 @@ Open it when an agent is about to reproduce a component from a screenshot, which
 
 - **Install as a plan, not a blob**: the agent receives files, packages and steps before anything is written.
 - **Every component reviewed and running live**, which is a higher bar than a screenshot gallery.
-- **Three entry points to one catalogue** — MCP, CLI, shadcn registry — so the same item works in any workflow.
+- **Three entry points to one catalogue**: MCP, CLI, shadcn registry, so the same item works in any workflow.
 - **Free publishing with a GitHub account**, including from a browser sandbox, which keeps the catalogue from becoming a vendor catalogue.
 - **Per-component licences shown on the page**, instead of one site-wide claim that hides the differences.
 - **Icons in the same search**, so a component and its glyphs arrive together.

@@ -20,7 +20,7 @@ related: [iconify, lucide, icons0]
 
 ## What it is
 
-Ikonik collects open-source icons into one searchable browser: at review its packs page counted 50,218 icons drawn from 44 open-source projects, and it says every pack is free for personal and commercial work. It is built by Modulify and offered alongside that builder, as a Figma plugin and as a Webflow app. Each icon opens with controls for size, stroke width and colour, then copies as SVG or React JSX — a smaller, more direct tool than a full icon framework.
+Ikonik collects open-source icons into one searchable browser: at review its packs page counted 50,218 icons drawn from 44 open-source projects, and it says every pack is free for personal and commercial work. It is built by Modulify and offered alongside that builder, as a Figma plugin and as a Webflow app. Each icon opens with controls for size, stroke width and colour, then copies as SVG or React JSX: a smaller, more direct tool than a full icon framework.
 
 ## When to open it
 
@@ -28,7 +28,7 @@ Open it when you want one specific glyph from a known open set and you would rat
 
 ## Most useful
 
-- **Per-pack browsing**: the packs index lists each source project with its icon count and style split — Iconsvg, for example, is 269 icons, 216 outline and 55 filled at review — so you can stay inside one visual family.
+- **Per-pack browsing**: the packs index lists each source project with its icon count and style split (Iconsvg, for example, is 269 icons, 216 outline and 55 filled at review) so you can stay inside one visual family.
 - **Outline beside filled**: most entries appear in both, which makes mixing weights across a UI less likely.
 - **Inline editing**: size, stroke and colour before copy, so the pasted SVG or JSX already fits.
 - **Copy as SVG or JSX**, which covers both design handoff and a React codebase.

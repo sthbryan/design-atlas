@@ -20,7 +20,7 @@ related: [everlatern, mucha, chrissie-abbott]
 
 ## What it is
 
-The Public Domain Review is an editorial journal of out-of-copyright art and literature — the sepia and engraving half of the Dark Academia aesthetic. Design features: archival plate imagery as the primary visual layer (plus a 10,000+ image Public Domain Image Archive at pdimagearchive.org), essay-led long-form layout, "Collections / Conjectures / Curator's Choice" taxonomies, and a fine-art print shop that extends the cream-and-ink reading surface into commerce.
+The Public Domain Review is an editorial journal of out-of-copyright art and literature: the sepia and engraving half of the Dark Academia aesthetic. Design features: archival plate imagery as the primary visual layer (plus a 10,000+ image Public Domain Image Archive at pdimagearchive.org), essay-led long-form layout, "Collections / Conjectures / Curator's Choice" taxonomies, and a fine-art print shop that extends the cream-and-ink reading surface into commerce.
 
 ## When to open it
 

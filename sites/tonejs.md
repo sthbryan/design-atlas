@@ -25,7 +25,7 @@ Tone.js is a framework on top of the Web Audio API for making sound in the brows
 
 ## When to open it
 
-When a sound has to be generated at runtime rather than shipped as a file — a cue that follows a drag, a tone that changes pitch with progress, a confirmation chime that must be identical across platforms and tiny in bytes. It is also the right tool when you need to shape a downloaded sample: filter it, add a short envelope, render it once and ship the result.
+When a sound has to be generated at runtime rather than shipped as a file: a cue that follows a drag, a tone that changes pitch with progress, a confirmation chime that must be identical across platforms and tiny in bytes. It is also the right tool when you need to shape a downloaded sample: filter it, add a short envelope, render it once and ship the result.
 
 ## Most useful
 
@@ -37,7 +37,7 @@ When a sound has to be generated at runtime rather than shipped as a file — a 
 
 ## Using it with agents
 
-There is no `llms.txt` (a request answers 404) and no MCP server. The docs are a single versioned HTML page with a search index, so an agent can read `https://tonejs.github.io/docs/15.1.22/index.html` in one fetch and work from the class list, then open an example page for the shape of a real patch. Give the agent the cue in sound terms — duration, pitch movement, attack and decay — because "make it feel like a camera shutter" produces worse code than "40 ms noise burst, band-passed at 2 kHz, fast decay".
+There is no `llms.txt` (a request answers 404) and no MCP server. The docs are a single versioned HTML page with a search index, so an agent can read `https://tonejs.github.io/docs/15.1.22/index.html` in one fetch and work from the class list, then open an example page for the shape of a real patch. Give the agent the cue in sound terms (duration, pitch movement, attack and decay) because "make it feel like a camera shutter" produces worse code than "40 ms noise burst, band-passed at 2 kHz, fast decay".
 
 ## Watch out for
 

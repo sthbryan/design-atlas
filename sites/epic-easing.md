@@ -20,7 +20,7 @@ related: [animista, gsap, motion-primitives]
 
 ## What it is
 
-Epic Easing is a single-purpose tool for building easing curves. It groups the work into four numbered steps down the page — recipe, preview, export, share — and keeps everything on one screen. You pick a kind (linear, ease, spring, bounce), a direction, and a style from a list of named curves, or drag the four bezier handles and read the exact numbers. A preview section runs the curve on a chosen property at a chosen duration, and the export panel writes the result in CSS, SCSS, Swift or Objective-C.
+Epic Easing is a single-purpose tool for building easing curves. It groups the work into four numbered steps down the page (recipe, preview, export, share) and keeps everything on one screen. You pick a kind (linear, ease, spring, bounce), a direction, and a style from a list of named curves, or drag the four bezier handles and read the exact numbers. A preview section runs the curve on a chosen property at a chosen duration, and the export panel writes the result in CSS, SCSS, Swift or Objective-C.
 
 ## When to open it
 

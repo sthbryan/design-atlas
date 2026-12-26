@@ -20,7 +20,7 @@ related: [dataviz-project, saas-landing-page, figma]
 
 ## What it is
 
-Visme's home page solves a specific layout problem: one tool that produces eight different kinds of artefact. The answer is a horizontal band of output types — presentations, docs, data visualisations, whiteboards, infographics, social graphics, forms and surveys, videos — each with a one-line job and a "Try it free" link, so the reader picks a lane instead of reading a feature list. The band repeats the same anatomy eight times, which is monotonous but very scannable, and it keeps the page shallow before the case studies.
+Visme's home page solves a specific layout problem: one tool that produces eight different kinds of artefact. The answer is a horizontal band of output types (presentations, docs, data visualisations, whiteboards, infographics, social graphics, forms and surveys, videos), each with a one-line job and a "Try it free" link, so the reader picks a lane instead of reading a feature list. The band repeats the same anatomy eight times, which is monotonous but very scannable, and it keeps the page shallow before the case studies.
 
 ## When to open it
 
@@ -44,7 +44,7 @@ No `llms.txt`, MCP server or API was found at review, and designs are made in th
 - Pricing is not shown on the pages read, and the free tier's limits are unclear.
 - The page claims 35M+ users without defining the period.
 - Case studies sit far below the format band, so the proof arrives after the choice.
-- The design is competent rather than distinctive — a useful structural reference, not a style one.
+- The design is competent rather than distinctive: a useful structural reference, not a style one.
 
 ## Reusable ideas
 

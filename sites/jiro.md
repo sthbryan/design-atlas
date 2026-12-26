@@ -20,7 +20,7 @@ related: [lovable-prompts, onepromptdesign, typeui]
 
 ## What it is
 
-A catalogue of landing pages and sections — 1,454 entries at review — where each one is a working preview and a prompt rather than a file. Pick a design, copy once, paste into Bolt, Lovable, Replit, v0 or Cursor, and the same layout comes back as code. The library is organised the way a landing page is built: headers, features, pricing, testimonials, FAQ, footers, plus complete pages by industry.
+A catalogue of landing pages and sections (1,454 entries at review) where each one is a working preview and a prompt rather than a file. Pick a design, copy once, paste into Bolt, Lovable, Replit, v0 or Cursor, and the same layout comes back as code. The library is organised the way a landing page is built: headers, features, pricing, testimonials, FAQ, footers, plus complete pages by industry.
 
 The claim worth examining is that the output is identical across builders on the strength of the prompt alone. That is plausible only because the prompt carries the component code and the implementation instructions, not just a description of the look; the design is encoded, not described.
 
@@ -36,7 +36,7 @@ Open it when the fastest path to a decent section is a prompt rather than a comp
 - **One prompt that includes code and instructions**, which is why cross-builder consistency has a chance.
 - **Section-level and page-level entries**, covering both a single block and an entire landing page.
 - **An MCP server with a single URL**, so an agent can fetch a section by name without an API key.
-- **Industry categories** — fintech, health, real estate, education — which map to how briefs arrive.
+- **Industry categories**: fintech, health, real estate, education, which map to how briefs arrive.
 - **A free tier beside a one-time Pro**, rather than a subscription.
 
 ## Using it with agents

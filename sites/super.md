@@ -20,11 +20,11 @@ related: [tilda, squarespace, figma]
 
 ## What it is
 
-Super hosts a website whose content lives in a Notion page, and the design problem it solves is the interesting one: Notion gives you a document, not a page layout, so Super layers themes, custom fonts, an icon set, illustrations and components over the document. The home page is unusually literal about this — its top navigation is a flat list of its own internal pages (Landing, Notion Icons, Icons — All, Illustrations, Components, Themes, Templates, Showcase, Case Studies, Changelog), which reads like a site map left in the header and does say how much of the product is a themed catalogue rather than a builder.
+Super hosts a website whose content lives in a Notion page, and the design problem it solves is the interesting one: Notion gives you a document, not a page layout, so Super layers themes, custom fonts, an icon set, illustrations and components over the document. The home page is unusually literal about this: its top navigation is a flat list of its own internal pages (Landing, Notion Icons, Icons, All, Illustrations, Components, Themes, Templates, Showcase, Case Studies, Changelog), which reads like a site map left in the header and does say how much of the product is a themed catalogue rather than a builder.
 
 ## When to open it
 
-Open it when a content-heavy site — docs, changelog, handbook, resource list — has to look designed without a CMS build, and you want to see how far a themed layer can take a plain document. It is also a reference for a three-step explainer that fits above the fold.
+Open it when a content-heavy site (docs, changelog, handbook, resource list) has to look designed without a CMS build, and you want to see how far a themed layer can take a plain document. It is also a reference for a three-step explainer that fits above the fold.
 
 ## Most useful
 

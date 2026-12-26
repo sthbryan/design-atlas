@@ -28,9 +28,9 @@ Open it when you need to see a typeface doing a real job rather than in a neutra
 
 ## Most useful
 
-- **Burning Orange website** — [/uses/79052/burning-orange-website](https://fontsinuse.com/uses/79052/burning-orange-website) identifies Store Norske Litteratur, Store Norske Litteratur Text and a modified TT Ricordi Allegria logo. In the captured homepage, compare the fine serif logo and centered white serif copy against a warm orange product photograph; the type panel keeps the attribution visible beside the image.
-- **Kerama Blue by Redcast Heritage Denim** — [/uses/63206/kerama-blue-by-redcast-heritage-denim](https://fontsinuse.com/uses/63206/kerama-blue-by-redcast-heritage-denim) names Dug and shows the same lettering applied across a package, clothing labels and a tote. Look at how a compact all-caps display mark survives several scales and materials.
-- **Web format** — [/in/2/formats/3/web](https://fontsinuse.com/in/2/formats/3/web) narrows the archive to web examples; pair those with the typeface index to compare one family across unrelated sites.
+- **Burning Orange website**: [/uses/79052/burning-orange-website](https://fontsinuse.com/uses/79052/burning-orange-website) identifies Store Norske Litteratur, Store Norske Litteratur Text and a modified TT Ricordi Allegria logo. In the captured homepage, compare the fine serif logo and centered white serif copy against a warm orange product photograph; the type panel keeps the attribution visible beside the image.
+- **Kerama Blue by Redcast Heritage Denim**: [/uses/63206/kerama-blue-by-redcast-heritage-denim](https://fontsinuse.com/uses/63206/kerama-blue-by-redcast-heritage-denim) names Dug and shows the same lettering applied across a package, clothing labels and a tote. Look at how a compact all-caps display mark survives several scales and materials.
+- **Web format**: [/in/2/formats/3/web](https://fontsinuse.com/in/2/formats/3/web) narrows the archive to web examples; pair those with the typeface index to compare one family across unrelated sites.
 
 ## Using it with agents
 

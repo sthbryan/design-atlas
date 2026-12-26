@@ -31,7 +31,7 @@ The Iconography Encyclopedia is a field guide to the vocabulary of icon design, 
 ## Most useful
 
 - **Construction terms**: anatomy, base and modifier, compound icon, key line, overshoot, optical corrections, pixel snapping, corner smoothing, stroke alignment and stroke width profile. These are the words that make a Figma or Illustrator conversation precise.
-- **Quality terms with distinctions kept**: clarity, legibility, readability and recognizability are defined separately, as are icon family, icon set, icon library and icon system — four terms that teams routinely collapse into one.
+- **Quality terms with distinctions kept**: clarity, legibility, readability and recognizability are defined separately, as are icon family, icon set, icon library and icon system, four terms that teams routinely collapse into one.
 - **Set-level terms**: cohesiveness, completeness, consistency, and the trio of navigability, metadata and naming convention, which are the ones that decide whether a library is usable by anyone but its author.
 - **Judgement terms**: brevity, silhouette, visual weight, personality, and the note that squinting at a glyph is a legitimate test of its shape.
 - **Platform and file vocabulary**: app icon, favicon, product icon, SVG, PNG, GIF, export, versioning, deprecation, plus Figma-specific terms such as instance and vector network.

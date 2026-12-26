@@ -20,11 +20,11 @@ related: [visme, prezi, slidebean]
 
 ## What it is
 
-Genially makes interactive content — presentations, infographics, quizzes, escape rooms, microsites — and its template gallery is worth reading as a piece of information architecture. The page offers two independent axes: an output axis (Halloween, Games, Surveys, Quizzes, Presentations, Microlearning, Branching scenarios, Infographics, Interactive images, eCards, Microsites, Brochures, Reports, Video, Resumes) and an audience axis (eLearning, Teaching Resources, Business, Marketing, Students, HR, Higher Education). Template names are specific rather than generic: "Bricks Quiz", "Countdown Timer", "3D Onboarding Manual", "Scratch and Discover", "Password Challenge: Guess the Word".
+Genially makes interactive content (presentations, infographics, quizzes, escape rooms, microsites) and its template gallery is worth reading as a piece of information architecture. The page offers two independent axes: an output axis (Halloween, Games, Surveys, Quizzes, Presentations, Microlearning, Branching scenarios, Infographics, Interactive images, eCards, Microsites, Brochures, Reports, Video, Resumes) and an audience axis (eLearning, Teaching Resources, Business, Marketing, Students, HR, Higher Education). Template names are specific rather than generic: "Bricks Quiz", "Countdown Timer", "3D Onboarding Manual", "Scratch and Discover", "Password Challenge: Guess the Word".
 
 ## When to open it
 
-Open it when you are designing a template gallery and need a way to let two kinds of visitor — someone who knows the format they want, and someone who knows the audience — find the same item. It is also a source of named interaction formats for quizzes and onboarding.
+Open it when you are designing a template gallery and need a way to let two kinds of visitor (someone who knows the format they want, and someone who knows the audience) find the same item. It is also a source of named interaction formats for quizzes and onboarding.
 
 ## Most useful
 

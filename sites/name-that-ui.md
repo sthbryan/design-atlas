@@ -20,17 +20,17 @@ related: [ui-patterns, laws-of-ux, good-ui]
 
 ## What it is
 
-NameThatUI is a dictionary of interface elements that people can see but cannot name. You describe the thing badly — "the dot you drag to change the volume", "the gray text inside the box that disappears when you type" — and it returns the canonical name, the alternate names, the phrasings people actually use, the API symbol for the relevant platform, and a prompt you can paste into a coding agent. Entries cover macOS and the web, and the site leans on comparison pages that separate three elements people confuse, such as submenu versus cascader versus drill-down.
+NameThatUI is a dictionary of interface elements that people can see but cannot name. You describe the thing badly ("the dot you drag to change the volume", "the gray text inside the box that disappears when you type") and it returns the canonical name, the alternate names, the phrasings people actually use, the API symbol for the relevant platform, and a prompt you can paste into a coding agent. Entries cover macOS and the web, and the site leans on comparison pages that separate three elements people confuse, such as submenu versus cascader versus drill-down.
 
 ## When to open it
 
 - A design review or a bug report stalls because nobody knows what the element is called.
-- You want the exact symbol to hand an agent — `NSPredicateEditor`, `aria-haspopup`, `background-clip: text` — rather than a description it has to interpret.
+- You want the exact symbol to hand an agent (`NSPredicateEditor`, `aria-haspopup`, `background-clip: text`) rather than a description it has to interpret.
 - You need to tell apart three near-identical patterns, and a screenshot of each next to a definition settles it faster than prose.
 
 ## Most useful
 
-- **Entries with a live miniature**: each card renders the element in place — a rule editor, a status dot, a stepper, a timeline — above its name and API symbol. The demo is the definition.
+- **Entries with a live miniature**: each card renders the element in place (a rule editor, a status dot, a stepper, a timeline) above its name and API symbol. The demo is the definition.
 - **Comparison entries**: the site's strongest device. Submenu versus cascader versus drill-down, hover highlight versus hover lift versus cursor spotlight, pie chart versus donut chart, typewriter versus rotating words versus text shimmer. Three examples, one line each.
 - **Folk language**: every entry records how people describe the element, which is what makes the search work and what makes a prompt sound like something a person would write.
 - **Filters**: a small query builder with all/any conditions over name and tag, plus `⌘K` search and a recently added list.

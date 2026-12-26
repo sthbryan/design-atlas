@@ -38,7 +38,7 @@ CTA.gallery is a curated gallery of calls-to-action: buttons, forms, modals and 
 
 ## Using it with agents
 
-No export or MCP; use it descriptively: show the agent the reference CTA (copy, visual hierarchy, micro-interaction) and ask it to adapt the pattern — not the literal copy — to your brand.
+No export or MCP; use it descriptively: show the agent the reference CTA (copy, visual hierarchy, micro-interaction) and ask it to adapt the pattern (not the literal copy) to your brand.
 
 ## Watch out for
 

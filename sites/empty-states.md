@@ -28,13 +28,13 @@ When you are writing an empty state for a list, an inbox, a search result or a f
 
 ## Most useful
 
-- **Captions as a taxonomy**: "No newsletters in Get Response", "No transactions in TransferWise for Android", "Your meeting is safe in Gmail for Android" — each names the object that is missing, which is the sentence your own empty state has to say.
+- **Captions as a taxonomy**: "No newsletters in Get Response", "No transactions in TransferWise for Android", "Your meeting is safe in Gmail for Android"; each names the object that is missing, which is the sentence your own empty state has to say.
 - **Blocked and pending states** sit next to zero-data ones: location services not turned on in Kickstarter, and a missed-call and voicemail feature marked as coming soon.
 - **Platform mix** on one page: iOS, Android, macOS and web, so you can compare how dense the same idea becomes on a phone.
 
 ## Using it with agents
 
-Nothing machine-readable: no `llms.txt`, no MCP, no API, no export. Quotes and screenshots are the only handles, and the page has no links to the products, so an agent cannot reach the real screen. Transcribe two or three captions and the visible copy, then ask for the structure — title, one sentence of cause, one action, optional illustration — rather than showing it the image.
+Nothing machine-readable: no `llms.txt`, no MCP, no API, no export. Quotes and screenshots are the only handles, and the page has no links to the products, so an agent cannot reach the real screen. Transcribe two or three captions and the visible copy, then ask for the structure (title, one sentence of cause, one action, optional illustration) rather than showing it the image.
 
 ## Watch out for
 

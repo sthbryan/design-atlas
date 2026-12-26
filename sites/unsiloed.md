@@ -28,9 +28,9 @@ When a technical AI product needs to show how data moves through a pipeline, or 
 
 ## Most useful
 
-- [Home](https://www.unsiloed.ai/) — inspect the split hero, isometric document layers, magenta and orange annotation lines, and the parsing and extraction examples below.
-- [Pricing](https://www.unsiloed.ai/pricing) — compare the usage-based plan cards and included features.
-- [Documentation](https://docs.unsiloed.ai/) — see the public integration details; the docs describe an API and page-based processing.
+- [Home](https://www.unsiloed.ai/): inspect the split hero, isometric document layers, magenta and orange annotation lines, and the parsing and extraction examples below.
+- [Pricing](https://www.unsiloed.ai/pricing): compare the usage-based plan cards and included features.
+- [Documentation](https://docs.unsiloed.ai/): see the public integration details; the docs describe an API and page-based processing.
 
 ## Using it with agents
 

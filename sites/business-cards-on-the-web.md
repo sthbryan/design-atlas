@@ -1,5 +1,5 @@
 ---
-title: Business Cards on the Web — STstudio
+title: Business Cards on the Web (STstudio)
 description: A poster and web workshop case pairs a black portfolio interface, electric blue linework and an acid-green poster with engraved coin imagery.
 url: https://www.ststudio.co.kr/work/cardsweb
 type: website
@@ -16,7 +16,7 @@ related: [typographic-posters, hover-states]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md), [color](../topics/color.md)
 
-# Business Cards on the Web — STstudio
+# Business Cards on the Web (STstudio)
 
 ## What it is
 

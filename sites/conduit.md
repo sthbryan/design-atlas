@@ -28,9 +28,9 @@ When a service page must show the actual shape of an operations interface, espec
 
 ## Most useful
 
-- [Home](https://www.conduit.ai/) — inspect the centered serif hero, inbox preview, selected task tabs and operator side panel.
-- [Pricing](https://www.conduit.ai/pricing) — compare plan cards, unit-based rates and feature grouping.
-- [MCP overview](https://docs.conduit.ai/mcp/overview) and [API reference](https://docs.conduit.ai/api-reference/introduction) — follow the product's published agent and developer interfaces.
+- [Home](https://www.conduit.ai/): inspect the centered serif hero, inbox preview, selected task tabs and operator side panel.
+- [Pricing](https://www.conduit.ai/pricing): compare plan cards, unit-based rates and feature grouping.
+- [MCP overview](https://docs.conduit.ai/mcp/overview) and [API reference](https://docs.conduit.ai/api-reference/introduction): follow the product's published agent and developer interfaces.
 
 ## Using it with agents
 

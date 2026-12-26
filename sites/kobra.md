@@ -29,7 +29,7 @@ Open Kobra when designing interfaces for AI assistants, agent dashboards, or cha
 ## Most useful
 
 - **Agent-aware components** like plan cards and citation links that anticipate workflows around LLM outputs
-- **`llms.txt` index and markdown API** (`/r/<name>.md`) with exports and package info—agents can read these directly
+- **`llms.txt` index and markdown API** (`/r/<name>.md`) with exports and package info: agents can read these directly
 - **Keyboard shortcuts** baked into components (e.g., ⌘Enter on plan cards)
 - **Responsive controls** that detect pointer type and adapt (native select on touch, custom on desktop)
 - **Live examples** at `/components/<name>` with interactive previews
@@ -40,10 +40,10 @@ Kobra publishes detailed markdown documentation per component, accessible at pre
 
 ## Watch out for
 
-- **Most restrictive licensing** of the sites in this atlas—ideas only, never copy code or component names
+- **Most restrictive licensing** of the sites in this atlas: ideas only, never copy code or component names
 - Free tier is personal use only; commercial projects require a paid license
 - No open-source license or redistribution rights; you cannot fork or reuse code outside the commercial product
-- Dependencies include input-otp, motion, Embla, Vaul, kmenu, and Tabler/Hugeicons—check compatibility with your stack
+- Dependencies include input-otp, motion, Embla, Vaul, kmenu, and Tabler/Hugeicons: check compatibility with your stack
 
 ## Reusable ideas
 

@@ -22,7 +22,7 @@ related: [tally, typeform]
 
 ## What it is
 
-A form builder with an open-source core and a hosted service on top. The pitch is against per-response pricing: unlimited submissions on the free plan, no charge per answer, and a Docker deployment for teams that need the data on their own infrastructure. The licence split is the same shape as most open-core products — everything outside the enterprise directory is AGPL-3.0, the enterprise directory carries its own licence.
+A form builder with an open-source core and a hosted service on top. The pitch is against per-response pricing: unlimited submissions on the free plan, no charge per answer, and a Docker deployment for teams that need the data on their own infrastructure. The licence split is the same shape as most open-core products: everything outside the enterprise directory is AGPL-3.0, the enterprise directory carries its own licence.
 
 For UI work the interesting feature is the layout switch. The same form can be built as a multi-step conversational flow, one question at a time with a large field, or as a classic single-page form; themes control brand colour and fonts, and paid plans remove the badge. Conditional logic, computed fields, answer piping and redirects are all in the builder rather than behind a plugin.
 
@@ -41,7 +41,7 @@ Open it when you need a form that looks designed and the alternative is a defaul
 
 ## Using it with agents
 
-`llms.txt` resolves at review and lists the official resources, the product areas and the documentation and API entry points, which is enough for an agent to describe the product accurately and to point at the right docs page. The site's footer also advertises an MCP server for AI agents, but at review `/mcp` redirected to the homepage with a failed-redirect marker, so the MCP claim is unverified — treat `api` and `llms-txt` as the channels that actually exist.
+`llms.txt` resolves at review and lists the official resources, the product areas and the documentation and API entry points, which is enough for an agent to describe the product accurately and to point at the right docs page. The site's footer also advertises an MCP server for AI agents, but at review `/mcp` redirected to the homepage with a failed-redirect marker, so the MCP claim is unverified: treat `api` and `llms-txt` as the channels that actually exist.
 
 ## Watch out for
 

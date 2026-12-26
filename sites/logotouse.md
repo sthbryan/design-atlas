@@ -41,7 +41,7 @@ No `llms.txt`, API or export was found at review. The catalogue is readable as t
 ## Watch out for
 
 - These are trademarks. A commercial licence from the site covers its own files, not the right to imply endorsement or to use a mark as your brand.
-- Promoted placements sit in the header and between sections — including for Modulify, the same group behind Ikonik — so the page is part advertising.
+- Promoted placements sit in the header and between sections (including for Modulify, the same group behind Ikonik) so the page is part advertising.
 - Pro gates the formats that matter for real work: SVG, Figma and bulk download are paid, the free tier is browsing.
 - Logo sets age badly: rebrands are not always tracked, so check the brand's own press page for anything current.
 - The library shows marks for reference, not the brand guidelines that govern clear space and minimum size.

@@ -26,7 +26,7 @@ A monospace bitmap font five pixels wide, drawn by datagoblin and given away und
 
 The distribution is the unusual part. The same drawing arrives as a TTF for the desktop and the browser, as a bitmap PNG with a JSON atlas for engines that want a texture, and as a PICO-8 custom font for the fantasy console. There is a minimal 10 kB TTF, an extended family with an italic subfamily, and a zip that carries the lot in version 1.1.0 at review. The page is a distribution page rather than a specimen site: screenshots of games using it, a devlog, and an active comment thread where the author answers spacing questions himself.
 
-Its charsets go past English — Spanish, Russian, Portuguese and Greek are listed, and the extended cut is where accents live. The generator for the bitmap version is manual at review, which the author says plainly.
+Its charsets go past English: Spanish, Russian, Portuguese and Greek are listed, and the extended cut is where accents live. The generator for the bitmap version is manual at review, which the author says plainly.
 
 ## When to open it
 
@@ -56,7 +56,7 @@ Nothing machine-readable: no `llms.txt`, no API, and the files live behind itch.
 ## Reusable ideas
 
 - Ship one drawing in every format the runtimes need, and say which to install where.
-- Put the licence in one word — CC0 — instead of a permissions table, when it is true.
+- Put the licence in one word (CC0) instead of a permissions table, when it is true.
 - Publish a minimal file beside the full one for people who care about bytes.
 - Answer usage questions in public; the thread becomes the documentation.
 

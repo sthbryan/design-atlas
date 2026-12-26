@@ -20,12 +20,12 @@ related: [designmd-supply, designmd-store, lovable-prompts, vibeprompts, oneprom
 
 ## What it is
 
-Ansphare is a free gallery of designs where every card carries the thing you need to rebuild it. The site states 1,200+ prompts, 300+ DESIGN.md files and 120+ skills at this review. A card offers a copyable prompt (kinetic type, particle effects, SVG animation, animated charts, phone mockups, logo animation, 3D scenes) or, for the design-system side, a DESIGN.md. The design systems are written for named brands — Apple, BMW, Tesla, Spotify, Stripe, Notion, GitHub, Airbnb, Uber among them — and each lists that brand's tokens and components. There is also a generator: paste any URL and it reads the site's HTML and CSS to produce a DESIGN.md of colours, type, spacing, radii and components. Ansphare, Inc. runs it and shows a release counter (V39) in the header.
+Ansphare is a free gallery of designs where every card carries the thing you need to rebuild it. The site states 1,200+ prompts, 300+ DESIGN.md files and 120+ skills at this review. A card offers a copyable prompt (kinetic type, particle effects, SVG animation, animated charts, phone mockups, logo animation, 3D scenes) or, for the design-system side, a DESIGN.md. The design systems are written for named brands (Apple, BMW, Tesla, Spotify, Stripe, Notion, GitHub, Airbnb, Uber among them) and each lists that brand's tokens and components. There is also a generator: paste any URL and it reads the site's HTML and CSS to produce a DESIGN.md of colours, type, spacing, radii and components. Ansphare, Inc. runs it and shows a release counter (V39) in the header.
 
 ## When to open it
 
 - When you want to see the design and its prompt together, rather than reverse-engineering a screenshot into a description.
-- When you need a DESIGN.md quickly — either one of the brand studies to learn the structure, or a generated file for a site you are matching.
+- When you need a DESIGN.md quickly: either one of the brand studies to learn the structure, or a generated file for a site you are matching.
 - When the thing you are building is motion-first: several of the prompt families are AI-video and UI-animation briefs rather than static page layouts.
 
 ## Most useful
@@ -57,7 +57,7 @@ That writes `hero-section-skill.md`, which bundles the video URL on the CDN, pre
 ## Reusable ideas
 
 - Ship the design, the prompt and the file next to each other so a gallery entry is directly actionable.
-- Generate a DESIGN.md from a URL, then edit it — a fast first draft beats a blank page.
+- Generate a DESIGN.md from a URL, then edit it: a fast first draft beats a blank page.
 - Package the context an agent needs (source video, FFmpeg steps, prompt, install command) into one file instead of a chat message.
 - Keep a visible release counter when the catalogue changes weekly; it tells users the library is alive.
 

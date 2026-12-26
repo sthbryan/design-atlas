@@ -28,10 +28,10 @@ Open [Savate](https://plombtype.com/savate/) for a visual reference on expressiv
 
 ## Most useful
 
-- **Opening composition** — a bright blue field, lemon yellow wordmark and oversized type overlap a cutout boxer sculpture. The fixed navigation and contrasting purchase sticker frame the art without competing with the type.
-- **Live specimens** — replace sample text and adjust size and weight. Separate blocks demonstrate several weights and italics against long-form copy, short phrases, numerals and symbols.
-- **Real uses** — the “Savate in use” section links to six identity projects, including Soul Juice, Arcadian Field and Teoría King Kong. Follow those examples to see the font outside the foundry's own art direction.
-- **Glyph map** — expandable groups cover basic and extended alphabets, figures, punctuation, language marks, ligatures and symbols.
+- **Opening composition**: a bright blue field, lemon yellow wordmark and oversized type overlap a cutout boxer sculpture. The fixed navigation and contrasting purchase sticker frame the art without competing with the type.
+- **Live specimens**: replace sample text and adjust size and weight. Separate blocks demonstrate several weights and italics against long-form copy, short phrases, numerals and symbols.
+- **Real uses**: the “Savate in use” section links to six identity projects, including Soul Juice, Arcadian Field and Teoría King Kong. Follow those examples to see the font outside the foundry's own art direction.
+- **Glyph map**: expandable groups cover basic and extended alphabets, figures, punctuation, language marks, ligatures and symbols.
 - At review, the family had eight upright and eight italic weights, variable and static formats, and broad Latin language support.
 
 ## Using it with agents

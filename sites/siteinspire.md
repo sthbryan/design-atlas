@@ -24,7 +24,7 @@ Siteinspire is a curated gallery of website screenshots with a link to each feat
 
 ## When to open it
 
-Use it when you want to browse by a visible design quality—such as typography, minimalism, grid layout, greyscale or unusual layout—and compare that trait across real projects. For a brutalist direction, it does not expose a dedicated Brutalist style in the available style filters; try Greyscale and Unusual Layout as adjacent filters, then judge each result on its own instead of assuming it is brutalist.
+Use it when you want to browse by a visible design quality (such as typography, minimalism, grid layout, greyscale or unusual layout) and compare that trait across real projects. For a brutalist direction, it does not expose a dedicated Brutalist style in the available style filters; try Greyscale and Unusual Layout as adjacent filters, then judge each result on its own instead of assuming it is brutalist.
 
 ## Most useful
 
@@ -47,7 +47,7 @@ The website supports ordinary browser search and category filters, and its pages
 
 ## Reusable ideas
 
-- Tag references on separate axes—visual style, site type, subject and platform—so a designer can narrow a large archive without relying on broad keyword search alone.
+- Tag references on separate axes (visual style, site type, subject and platform) so a designer can narrow a large archive without relying on broad keyword search alone.
 - Keep each screenshot linked to its live source and display the record's age, credits and related work close to the example.
 - Use category combinations to find candidates, then inspect only a small number of full websites and record the visual decisions that transfer to the new project.
 

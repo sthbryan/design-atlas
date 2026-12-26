@@ -20,7 +20,7 @@ related: [cyberpunk-2077, brutalist-websites, upperquad]
 
 ## What it is
 
-ACRONYM is the techwear benchmark, and deliberately anti-fashion-website. Its homepage is a bare, near-unstyled link list of alphanumeric product codes (J117K-HL, P61-HL, P44-E…) as the entire page; UI reduced to text toggles — "Sort / Close / Img Txt / Search / Panel"; no marketing copy, no lifestyle imagery in the default view; footer replaced by corporate disclosure (ACROŇYMř GMBH, Munich, CEOs, HRB number). It is listed on Brutalist Websites for exactly this reason. The aesthetic is engineering documentation as brand: utilitarian, monochrome, spec-sheet typography.
+ACRONYM is the techwear benchmark, and deliberately anti-fashion-website. Its homepage is a bare, near-unstyled link list of alphanumeric product codes (J117K-HL, P61-HL, P44-E…) as the entire page; UI reduced to text toggles: "Sort / Close / Img Txt / Search / Panel"; no marketing copy, no lifestyle imagery in the default view; footer replaced by corporate disclosure (ACROŇYMř GMBH, Munich, CEOs, HRB number). It is listed on Brutalist Websites for exactly this reason. The aesthetic is engineering documentation as brand: utilitarian, monochrome, spec-sheet typography.
 
 ## When to open it
 

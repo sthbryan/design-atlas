@@ -34,7 +34,7 @@ When a 404 has to be more than a nice illustration and the brief is to make the 
 
 ## Using it with agents
 
-Nothing machine-readable: no `llms.txt`, no MCP, no API, and no outbound links to the pages shown. An agent cannot fetch any example from here. Give it the metaphor in words instead — "the error page should be the product failing in its own terms, e.g. an empty frame for a gallery" — and it can build the page; the gallery is for choosing that idea. Captions are in Russian, so translate the sector name before passing it to an English-speaking model.
+Nothing machine-readable: no `llms.txt`, no MCP, no API, and no outbound links to the pages shown. An agent cannot fetch any example from here. Give it the metaphor in words instead ("the error page should be the product failing in its own terms, e.g. an empty frame for a gallery") and it can build the page; the gallery is for choosing that idea. Captions are in Russian, so translate the sector name before passing it to an English-speaking model.
 
 ## Watch out for
 

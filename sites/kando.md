@@ -20,7 +20,7 @@ related: [menubarx, hiddenbar]
 
 ## What it is
 
-Kando is a pie menu: hold a trigger and a radial menu opens at the cursor, and you pick an item by throwing the pointer in its direction. The page is written as a sequence of short sections, each opening with a claim in bold — fast, precise, efficient, beautiful, flexible, fun, free — and then one paragraph of justification. The most interesting claim is about targeting: the whole screen becomes the click target, so you do not aim at small buttons.
+Kando is a pie menu: hold a trigger and a radial menu opens at the cursor, and you pick an item by throwing the pointer in its direction. The page is written as a sequence of short sections, each opening with a claim in bold (fast, precise, efficient, beautiful, flexible, fun, free) and then one paragraph of justification. The most interesting claim is about targeting: the whole screen becomes the click target, so you do not aim at small buttons.
 
 ## When to open it
 
@@ -28,7 +28,7 @@ Open it when you are designing a radial or gesture-driven selector and need an a
 
 ## Most useful
 
-- **Direction over distance**: selection by angle, with gesture recognition carrying into nested submenus — the reason a radial menu scales deeper than a dropdown.
+- **Direction over distance**: selection by angle, with gesture recognition carrying into nested submenus, the reason a radial menu scales deeper than a dropdown.
 - **Input-agnostic framing**: mouse, stylus, touch or controller, stated before any feature.
 - **Per-application menus**: a different menu depending on the focused window, which is where a power-user tool earns its place.
 - **Theme surface beyond colour**: menu themes, icon sets and sound themes, so the whole feel is replaceable.

@@ -36,7 +36,7 @@ When a downloaded sound is the right answer and a synthesised cue is not: the sp
 
 ## Using it with agents
 
-The API is the channel. Create a token from an account, then query search and sound endpoints; results carry the licence per sound, so an agent can filter before recommending anything. The audio descriptors also let an agent search by brightness or noisiness rather than by keyword. There is no `llms.txt` (a request returns 404), and no MCP server. Because downloads sit behind a login, an unauthenticated agent can read metadata and use preview URLs but cannot fetch the original file — plan for the human to download, or pass a token through the environment rather than the prompt.
+The API is the channel. Create a token from an account, then query search and sound endpoints; results carry the licence per sound, so an agent can filter before recommending anything. The audio descriptors also let an agent search by brightness or noisiness rather than by keyword. There is no `llms.txt` (a request returns 404), and no MCP server. Because downloads sit behind a login, an unauthenticated agent can read metadata and use preview URLs but cannot fetch the original file: plan for the human to download, or pass a token through the environment rather than the prompt.
 
 ## Watch out for
 

@@ -28,9 +28,9 @@ Open it to study a bold agency introduction built from moving imagery and type, 
 
 ## Most useful
 
-- **Home page** — a narrow uppercase navigation runs along the top edge of the video hero, while a large rounded headline and shorter supporting line sit over its center.
-- **Case pages** — a [case layout](https://snask.com/case/5man-rebrand-packaging/) places a centered title and short lead above a nearly full-width image sequence; back, next and read-more links are clearly separated.
-- **Long-page rhythm** — service summaries, work links and studio information alternate across the home page, so it is useful for studying a studio site with several kinds of content.
+- **Home page**: a narrow uppercase navigation runs along the top edge of the video hero, while a large rounded headline and shorter supporting line sit over its center.
+- **Case pages**: a [case layout](https://snask.com/case/5man-rebrand-packaging/) places a centered title and short lead above a nearly full-width image sequence; back, next and read-more links are clearly separated.
+- **Long-page rhythm**: service summaries, work links and studio information alternate across the home page, so it is useful for studying a studio site with several kinds of content.
 
 ## Using it with agents
 

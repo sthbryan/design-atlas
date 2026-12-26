@@ -20,7 +20,7 @@ related: [needle-engine, threejs]
 
 ## What it is
 
-The documentation site for a single custom element that displays an interactive 3D model in a page and can hand it to a phone's augmented reality viewer. The proposition is one line long, the navigation is four items — quick start, getting started, examples, FAQ — and the rest of the page is a live model you can drag.
+The documentation site for a single custom element that displays an interactive 3D model in a page and can hand it to a phone's augmented reality viewer. The proposition is one line long, the navigation is four items (quick start, getting started, examples, FAQ) and the rest of the page is a live model you can drag.
 
 Its design lesson is about narrowing: a three-dimensional technology presented as a two-attribute HTML tag, with the complexity moved into documentation and examples rather than into the hero.
 
@@ -31,7 +31,7 @@ Open it when a page has to show a physical product and a static image is not eno
 ## Most useful
 
 - **A live model in the hero**, so the capability is demonstrated before it is explained.
-- **A four-item structure** — quick start, getting started, examples, FAQ — that assumes a reader who wants to ship today.
+- **A four-item structure** (quick start, getting started, examples, FAQ) that assumes a reader who wants to ship today.
 - **Examples with editable attributes**, which teach the API faster than prose.
 - **Progressive enhancement by default**: without a capable device, the model still renders as an image.
 
@@ -44,7 +44,7 @@ No `llms.txt` or MCP server at review, but the documentation is plain HTML and t
 - Model files dominate performance; a page with three models is a page that loads late.
 - AR support depends on the device and browser, so it is an enhancement, not a feature you can promise.
 - The default controls are functional rather than designed; brand them or accept the browser look.
-- Model authoring is the real cost — the component is the easy part.
+- Model authoring is the real cost: the component is the easy part.
 
 ## Reusable ideas
 

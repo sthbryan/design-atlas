@@ -20,7 +20,7 @@ related: [scorn, cyberpunk-2077, huxley-saga]
 
 ## What it is
 
-CRETE is a self-described "biopunk roguelite": DNA-hunting, 9 core mutations and 99 wild RNA, "shred their armour and skin… expose something vital." The site leans on fleshy mutation stills, framed button graphics (organic and metal plate frames), all-caps display headings and body copy about rewriting your own DNA — a compact, single-page biopunk pitch.
+CRETE is a self-described "biopunk roguelite": DNA-hunting, 9 core mutations and 99 wild RNA, "shred their armour and skin… expose something vital." The site leans on fleshy mutation stills, framed button graphics (organic and metal plate frames), all-caps display headings and body copy about rewriting your own DNA, a compact, single-page biopunk pitch.
 
 ## When to open it
 

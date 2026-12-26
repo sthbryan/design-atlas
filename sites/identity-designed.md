@@ -20,13 +20,13 @@ related: [rebrand-gallery, fonts-in-use, lovely-package]
 
 ## What it is
 
-A curated index of brand identity work — marks, type systems, colour, applications — with the studio named on every entry. The home page leads with a plain statement of scope, "Brand identities from around the world, and the studios behind them", and a count that anchors the collection: 365 projects in the index at review. Navigation is three words wide: index, books, about.
+A curated index of brand identity work (marks, type systems, colour, applications) with the studio named on every entry. The home page leads with a plain statement of scope, "Brand identities from around the world, and the studios behind them", and a count that anchors the collection: 365 projects in the index at review. Navigation is three words wide: index, books, about.
 
 The entries are case studies rather than thumbnails, so the value is in the sequence: a mark, then the type it sits in, then the application on a sign, a bag, a screen. That ordering is what a designer needs to judge whether an identity holds up, and it is the same structure an agent can follow when briefing a system.
 
 ## When to open it
 
-Open it when a project needs a mark and a type system that live together, when you need to see how a colour scheme survives across print and screen, or when you have to argue for restraint in a rebrand. Less useful for interface patterns — this is identity, not UI.
+Open it when a project needs a mark and a type system that live together, when you need to see how a colour scheme survives across print and screen, or when you have to argue for restraint in a rebrand. Less useful for interface patterns: this is identity, not UI.
 
 ## Most useful
 
@@ -42,7 +42,7 @@ No `llms.txt`, API or feed at review. Entries are ordinary pages that an agent c
 ## Watch out for
 
 - Identity work is heavily print-led; screen behaviour, states and responsiveness are mostly out of scope.
-- The count is a snapshot — 365 at review — and the index grows.
+- The count is a snapshot (365 at review) and the index grows.
 - Case-study layouts flatter the work; ask what the mark looks like at 16 pixels before borrowing anything.
 - No licence is stated, so images and marks are references only.
 

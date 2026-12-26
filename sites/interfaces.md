@@ -20,7 +20,7 @@ related: [figma]
 
 ## What it is
 
-A design-engineering magazine by Jakub Krehel, published monthly, built around one argument: the difference between a good interface and a great one is a heap of small decisions. Each issue is its own page rather than a post in a feed, and each pairs an essay with interactive demos, code and measurable comparisons. The public home page is itself the demonstration — a specimen layout with a live gutter and type-size readout, an `oklch()` pair for the background and foreground, a serif face at 32px labelled with its name, and do-not/recommended pairs annotated with the actual pixel values, such as a 20px inset against a 12px one.
+A design-engineering magazine by Jakub Krehel, published monthly, built around one argument: the difference between a good interface and a great one is a heap of small decisions. Each issue is its own page rather than a post in a feed, and each pairs an essay with interactive demos, code and measurable comparisons. The public home page is itself the demonstration: a specimen layout with a live gutter and type-size readout, an `oklch()` pair for the background and foreground, a serif face at 32px labelled with its name, and do-not/recommended pairs annotated with the actual pixel values, such as a 20px inset against a 12px one.
 
 ## When to open it
 
@@ -30,13 +30,13 @@ Open it when a UI is built and feels slightly wrong, and you want a measured ans
 
 - **Side-by-side with numbers**: comparisons carry the values that separate them ("12px" against "20px", "Show values" toggled on), which turns taste into something you can implement.
 - **Demos you can drag**: a border-radius or inset control changes the example while you watch, so the principle is learned by moving a slider.
-- **Source code with the demo**, including the motion transitions — the sign-in issue ships `AnimatePresence` snippets with opacity, scale and blur values.
+- **Source code with the demo**, including the motion transitions: the sign-in issue ships `AnimatePresence` snippets with opacity, scale and blur values.
 - **Typographic specimens**: glyph ranges, figures, the actual face and its weight, set at real display sizes.
 - **Copy as Markdown**, so an issue can be handed to an agent after you have read it.
 
 ## Using it with agents
 
-This is one of the few design publications built with agents in mind. Issues can be copied as Markdown for a model to read afterwards, and the site distributes agent skills — `/make-interfaces-feel-better`, `/better-ui`, `/better-typography`, `/better-colors` — plus a review skill that reports typography, colour, layout, accessibility and copy. A prompt console on the sales page shows the intended loop: ask why a dropdown feels slow, get a rule ("animate transform, not height, and keep it under 200ms") with the skill that enforces it.
+This is one of the few design publications built with agents in mind. Issues can be copied as Markdown for a model to read afterwards, and the site distributes agent skills (`/make-interfaces-feel-better`, `/better-ui`, `/better-typography`, `/better-colors`) plus a review skill that reports typography, colour, layout, accessibility and copy. A prompt console on the sales page shows the intended loop: ask why a dropdown feels slow, get a rule ("animate transform, not height, and keep it under 200ms") with the skill that enforces it.
 
 ## Watch out for
 

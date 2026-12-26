@@ -24,11 +24,11 @@ related: [best-free-fonts, v-fonts, typeface-fyi]
 
 A browser for the open-source Google Fonts collection that filters on what a typeface can actually do rather than on the mood words a specimen page usually offers. Alongside the familiar style and variant filters there are filters for OpenType features, variable axes, weight and width steps, writing system and colour against monochrome. A grid and row toggle changes the preview density without changing the query.
 
-The claim behind it is that every family carries data harvested from the font binary — axes, features, metrics — plus Google's own classification scores, so a request like "a playful variable sans" or "a high-contrast serif that supports Devanagari" can be answered by filtering rather than by remembering.
+The claim behind it is that every family carries data harvested from the font binary (axes, features, metrics) plus Google's own classification scores, so a request like "a playful variable sans" or "a high-contrast serif that supports Devanagari" can be answered by filtering rather than by remembering.
 
 ## When to open it
 
-Open it when you need a font that satisfies a technical requirement first — a variable weight or width axis, a specific OpenType feature, a writing system beyond Latin, a colour font — and only then a look. It is also the quickest way to find what a browser will actually render, since the axes come from the font file.
+Open it when you need a font that satisfies a technical requirement first (a variable weight or width axis, a specific OpenType feature, a writing system beyond Latin, a colour font) and only then a look. It is also the quickest way to find what a browser will actually render, since the axes come from the font file.
 
 ## Most useful
 
@@ -46,13 +46,13 @@ The best machine access of any font source reviewed here: `llms.txt` documents t
 
 - It is Google Fonts only, so foundry catalogues and paid families are out of scope.
 - The tags behind subjective queries are scores from Google's classification, not a curator's judgement; "playful" is a number.
-- The 13 MB full catalog will flood a context window — use the slim one.
+- The 13 MB full catalog will flood a context window: use the slim one.
 - The site's own data and interface state no licence, so the JSON is fine to query and worth checking before you redistribute it.
 
 ## Reusable ideas
 
 - Filter type by technical capability before aesthetics; the constraint is usually the real requirement.
-- Offer two catalogue sizes — one for humans with limits, one for agents — and say which to use when.
+- Offer two catalogue sizes (one for humans with limits, one for agents) and say which to use when.
 - Publish a per-item JSON endpoint beside every human page.
 - Let the same query be expressed as a URL, so a result can be linked rather than described.
 

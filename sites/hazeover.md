@@ -20,7 +20,7 @@ related: [boringnotch, oneswitch]
 
 ## What it is
 
-HazeOver dims everything except the window you are working in, and its page is a good example of explaining an invisible effect. There is no screenshot of a feature list; there is a claim, then a sequence of situations where the effect matters — a large display, several monitors, dark mode at night, too many windows open — each one a paragraph rather than a card. The two controls it exposes are named on the page: how dark the background goes, and how fast the transition is.
+HazeOver dims everything except the window you are working in, and its page is a good example of explaining an invisible effect. There is no screenshot of a feature list; there is a claim, then a sequence of situations where the effect matters (a large display, several monitors, dark mode at night, too many windows open), each one a paragraph rather than a card. The two controls it exposes are named on the page: how dark the background goes, and how fast the transition is.
 
 ## When to open it
 

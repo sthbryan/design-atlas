@@ -20,11 +20,11 @@ related: [squarespace, showit, bricks]
 
 ## What it is
 
-Tilda is a block-based website builder, and the block library is the design argument: over 550 pre-designed blocks at review, grouped by job — fullscreen covers, typography-led text blocks, photo galleries, background video, forms. Pages are assembled by mixing blocks, and a "Zero Block" canvas editor takes over when a block is not enough. Its typography page makes specific claims worth reading for anyone designing a template system: line length, spacing and font sizes are set inside each block, so a page stays readable without the author making type decisions.
+Tilda is a block-based website builder, and the block library is the design argument: over 550 pre-designed blocks at review, grouped by job (fullscreen covers, typography-led text blocks, photo galleries, background video, forms). Pages are assembled by mixing blocks, and a "Zero Block" canvas editor takes over when a block is not enough. Its typography page makes specific claims worth reading for anyone designing a template system: line length, spacing and font sizes are set inside each block, so a page stays readable without the author making type decisions.
 
 ## When to open it
 
-Open it when you need a page fast and want to see how a large block library stays coherent, or when you are designing a section library and need a reference for how blocks should be composed — one job per block, type already set.
+Open it when you need a page fast and want to see how a large block library stays coherent, or when you are designing a section library and need a reference for how blocks should be composed: one job per block, type already set.
 
 ## Most useful
 

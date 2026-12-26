@@ -28,9 +28,9 @@ Open it when a culture, education or editorial experience needs to make a large 
 
 ## Most useful
 
-- **Museum Memory** — [open the experiment page](https://artsandculture.google.com/experiment/museum-memory/UwFgDuAF8A7n0A). Its rendered cover places a very large, two-line title and concise deck in a bordered left column, with a vivid illustration in a rounded image panel on the right. Date, creator, category and save/share actions sit in ruled rows beneath the title.
-- **Homepage curation** — the live home groups work into sections such as “New today!”, “Today's top picks” and “Explore by color”, mixing feature cards, object links and themed collections rather than presenting one undifferentiated grid.
-- **Object storytelling** — artwork pages pair the image with creator and collection context; some experiences add zoomable details, 3D objects or virtual gallery views.
+- **Museum Memory**: [open the experiment page](https://artsandculture.google.com/experiment/museum-memory/UwFgDuAF8A7n0A). Its rendered cover places a very large, two-line title and concise deck in a bordered left column, with a vivid illustration in a rounded image panel on the right. Date, creator, category and save/share actions sit in ruled rows beneath the title.
+- **Homepage curation**: the live home groups work into sections such as “New today!”, “Today's top picks” and “Explore by color”, mixing feature cards, object links and themed collections rather than presenting one undifferentiated grid.
+- **Object storytelling**: artwork pages pair the image with creator and collection context; some experiences add zoomable details, 3D objects or virtual gallery views.
 
 ## Using it with agents
 

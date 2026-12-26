@@ -20,7 +20,7 @@ related: [cyberpunk-2077, huxley-saga]
 
 ## What it is
 
-Atomic Heart is Mundfish's alternate Soviet 1955 game. Its site runs retro-space-program chrome-and-red graphics, badge and emblem iconography, glossy rounded 3D hero renders, and a "join the Atomic Club" mid-century membership pitch — atompunk optimism undercut by body horror. The game won the Steam Awards 2023 "Outstanding Visual Style."
+Atomic Heart is Mundfish's alternate Soviet 1955 game. Its site runs retro-space-program chrome-and-red graphics, badge and emblem iconography, glossy rounded 3D hero renders, and a "join the Atomic Club" mid-century membership pitch: atompunk optimism undercut by body horror. The game won the Steam Awards 2023 "Outstanding Visual Style."
 
 ## When to open it
 

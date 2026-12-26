@@ -34,7 +34,7 @@ Kage indexes screenshots of real product pages and sections, adds a short design
 - Open an individual record such as [Obra](https://kage.design/designs/tryobra-landing-page). Its analysis calls out the near-black field, cream panels, orange accents, oversized filled/outlined headlines, thin rules and compact monospace labels. Follow the outbound link to compare the stored capture with the live page before borrowing a pattern.
 - [QuietHint](https://kage.design/designs/quiethint-r-landing-page) is another useful landing-page record: its page analysis describes a strict editorial grid, oversized headings, orange accents and alternating light sections with dense dark panels. Use its components to study how a single visual system carries through pricing, FAQ and other sections.
 - Browse the [component index](https://kage.design/components) when the question is narrower than a whole page. Kage groups screenshots by function and links each piece back to its source page.
-- Compare the screenshot, analysis and live site. The analysis is a starting point for what to inspect—hierarchy, spacing, type, colour, grid and section rhythm—not a substitute for looking at the actual reference.
+- Compare the screenshot, analysis and live site. The analysis is a starting point for what to inspect (hierarchy, spacing, type, colour, grid and section rhythm) not a substitute for looking at the actual reference.
 
 ## Using it with agents
 

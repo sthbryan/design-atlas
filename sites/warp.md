@@ -20,7 +20,7 @@ related: [spacedrive, yaak]
 
 ## What it is
 
-Warp's home page is designed as if it were the product: monospace everywhere, a nav written as bracketed key hints (`[C] Configuration`, `[S] SDLC`, `[Q] Quality loop`), and sections introduced by figure captions in the same voice — "fig. 1 — the factory". The most striking piece is a `factory.yaml` listing where every field is explained in the right margin, aligned to its line: alias, repositories, secrets, MCP servers, cloud providers, agent defaults. It reads like documentation and works as a sales page.
+Warp's home page is designed as if it were the product: monospace everywhere, a nav written as bracketed key hints (`[C] Configuration`, `[S] SDLC`, `[Q] Quality loop`), and sections introduced by figure captions in the same voice: "fig. 1 — the factory". The most striking piece is a `factory.yaml` listing where every field is explained in the right margin, aligned to its line: alias, repositories, secrets, MCP servers, cloud providers, agent defaults. It reads like documentation and works as a sales page.
 
 ## When to open it
 

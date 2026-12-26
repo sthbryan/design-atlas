@@ -24,12 +24,12 @@ Wonderlist sells a fixed catalogue of website designs drawn in Figma and sold fo
 
 ## When to open it
 
-Open it when you need a conventional marketing-site or portfolio structure quickly — pricing block, feature grid, logo row, testimonial, contact — and want to see the complete page rather than assemble it. It is a starting-point library, not an inspiration feed: every entry is one more variation on the same commercial patterns.
+Open it when you need a conventional marketing-site or portfolio structure quickly (pricing block, feature grid, logo row, testimonial, contact) and want to see the complete page rather than assemble it. It is a starting-point library, not an inspiration feed: every entry is one more variation on the same commercial patterns.
 
 ## Most useful
 
 - **Complete page compositions**: the 1,137 page designs include inner pages, not just homepages, which is where most template libraries are thin.
-- **Vertical coverage**: industry briefs outside tech — dental, beauty, construction, real estate — are unusual in this kind of pack.
+- **Vertical coverage**: industry briefs outside tech (dental, beauty, construction, real estate) are unusual in this kind of pack.
 - **Fixed packages**: Lite (25 designs, 212 pages), Pro (127 designs) and Business (three seats plus monthly additions) make the trade-off explicit.
 - **Included extras**: a font pack ships with each design, and the site states the icons, logos and mockups used in its designs are free to reuse.
 - **Single payment**: the licence is bought once rather than subscribed, which suits a one-off client build.

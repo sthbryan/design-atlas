@@ -20,7 +20,7 @@ related: [hazeover, sleeve]
 
 ## What it is
 
-One Switch collects small macOS toggles — hide desktop icons, dark mode, keep awake, screen saver, AirPods connection — into a single panel, and the page is a list of those switches with a one-line job each. The layout is short: title, subtitle "All your powerful switches in one place", trial button, a Setapp link, then five rows of switch and explanation, then an FAQ that answers licensing rather than design questions.
+One Switch collects small macOS toggles (hide desktop icons, dark mode, keep awake, screen saver, AirPods connection) into a single panel, and the page is a list of those switches with a one-line job each. The layout is short: title, subtitle "All your powerful switches in one place", trial button, a Setapp link, then five rows of switch and explanation, then an FAQ that answers licensing rather than design questions.
 
 ## When to open it
 

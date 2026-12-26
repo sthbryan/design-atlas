@@ -22,7 +22,7 @@ related: [radix, headless-ui, base-ui]
 
 A headless component set that takes the multi-framework problem seriously: one behaviour core, five thin adapters, and the same 79 components available in React, Vue, Svelte, Angular and Solid. The components ship without CSS, so styling is yours, via data attributes, CSS variables or Tailwind.
 
-The documentation makes an unusual claim and backs it with numbers: the same behaviour tests run against every adapter, and each framework page publishes its own count — 17,795 tests on React, 22,900 on Vue, 22,484 on Svelte, 15,117 on Angular, 17,396 on Solid at review, with the framework version beside it. That is the kind of evidence a headless library needs and rarely provides, because the failure mode is always one adapter drifting behind the others.
+The documentation makes an unusual claim and backs it with numbers: the same behaviour tests run against every adapter, and each framework page publishes its own count: 17,795 tests on React, 22,900 on Vue, 22,484 on Svelte, 15,117 on Angular, 17,396 on Solid at review, with the framework version beside it. That is the kind of evidence a headless library needs and rarely provides, because the failure mode is always one adapter drifting behind the others.
 
 The component list is deeper than the usual dialog-and-tabs set: angle slider, cascader, combobox, date range picker, image cropper, OTP field, signature pad, tree select, virtualizer, tour, splitter, toast, data table. Accessibility is handled in the core, and every part is unstyled by design.
 
@@ -34,7 +34,7 @@ Open it when a design system has to work across more than one framework and you 
 
 - **One core, five adapters**, which is the only structure that keeps behaviour identical across frameworks over time.
 - **Published test counts per adapter**, so drift is visible before it bites.
-- **79 components** including the awkward ones — cropper, signature pad, virtualizer, tour.
+- **79 components** including the awkward ones: cropper, signature pad, virtualizer, tour.
 - **No styles to undo**: parts are unstyled, which is the honest form of theming.
 - **Built on Base UI**, so the primitives have a lineage you can inspect.
 - **Framework-specific install commands** rather than one package pretending to fit all.
@@ -46,7 +46,7 @@ No `llms.txt`, no MCP, no registry at review. An agent can read the docs pages a
 ## Watch out for
 
 - It is an early preview: the site says it is not on npm yet, so the install command is aspirational for now.
-- One person, on and off, for a long time — the page says so, and sponsorship is what stands between this and a 1.0.
+- One person, on and off, for a long time: the page says so, and sponsorship is what stands between this and a 1.0.
 - Unstyled components mean your team writes every style, which is a real cost disguised as freedom.
 - Angular and Solid adapters are the ones most likely to lag; check the test counts rather than the changelog.
 - Five frameworks is a maintenance promise, and the test counts are the only honest measure of whether it is kept.

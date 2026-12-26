@@ -21,7 +21,7 @@ related: [colorbox, oklch]
 
 ## What it is
 
-A palette generator built on a different mental model from the usual hue-plus-lightness grid: you place anchor colours, and the library draws a line between them through polar HSL coordinates, then samples along that line. The page describes the function honestly — lightweight, dependency-free, written in TypeScript — and calls the output "esoteric", which is fair: the results are less even than an OKLCH ramp and more characterful.
+A palette generator built on a different mental model from the usual hue-plus-lightness grid: you place anchor colours, and the library draws a line between them through polar HSL coordinates, then samples along that line. The page describes the function honestly (lightweight, dependency-free, written in TypeScript) and calls the output "esoteric", which is fair: the results are less even than an OKLCH ramp and more characterful.
 
 The playground is the explanation. Anchors sit on a polar field, lines connect them, and a strip of sampled colours updates as you move things, so the relationship between the geometry and the palette is visible while you work.
 
@@ -38,7 +38,7 @@ Open it when you want a palette with a point of view for a brand or an illustrat
 
 ## Using it with agents
 
-No `llms.txt` or MCP server at review. The library is small and typed, so an agent can read its source or types directly, and the function signature is the interface — better than a documentation page that can drift.
+No `llms.txt` or MCP server at review. The library is small and typed, so an agent can read its source or types directly, and the function signature is the interface: better than a documentation page that can drift.
 
 ## Watch out for
 
@@ -52,7 +52,7 @@ No `llms.txt` or MCP server at review. The library is small and typed, so an age
 - Let people place anchors and interpolate between them; it is a faster path to a characteristic palette than tweaking swatches.
 - Show the underlying geometry beside the result, so the tool teaches its own model.
 - Keep the generator a pure function, separate from the interface that wraps it.
-- Name your output honestly — "esoteric" sets the right expectation.
+- Name your output honestly: "esoteric" sets the right expectation.
 
 ## Related
 

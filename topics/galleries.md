@@ -182,7 +182,7 @@ Places to search for references: each entry gathers many sites so you can compar
 - [Launch Videos Gallery](../sites/launchvideos-gallery.md): Daily feed of product launch videos posted on X, tagged by category and sorted by recency, with view counts showing which motion style travels.
 - [Layers](../sites/layers.md): Community where designers post product and web work, with profiles, teams and a job board; Plus from $6/month.
 - [Letterform Archive](../sites/letterform-archive.md): Special collections library of handmade letters, calligraphy, lettering and type history, with a free Online Archive and exhibitions.
-- [Lexington Motion — Atelier Reels](../sites/lexington-motion-atelier.md): A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
+- [Lexington Motion (Atelier Reels)](../sites/lexington-motion-atelier.md): A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
 - [loadmo.re](../sites/loadmore.md): Hand-picked archive of experimental mobile websites, tagged by visual style, genre and interaction technique.
 - [Logobook](../sites/logobook.md): Searchable archive of logos, symbols and trademarks organised by letter, shape, object, nature and business.
 - [LogoLounge](../sites/logo-lounge.md): A searchable logo archive and open annual trend reports for researching identity marks, recurring forms and visual directions.

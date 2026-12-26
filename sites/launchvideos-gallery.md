@@ -20,7 +20,7 @@ related: [promo-ai-videos, awwwards, landing-gallery]
 
 ## What it is
 
-A gallery of product launch videos, hand-picked from X and posted daily, each entry credited to the account that made it. At review the feed mixed AI, Consumer and Development launches: Replit, Figma, Runway and Google beside small accounts with a few hundred views. Every card carries the same compact set of numbers — view count, replies, reposts, likes, and how many hours ago it appeared — so the page doubles as a live read on which launch format is getting watched this week.
+A gallery of product launch videos, hand-picked from X and posted daily, each entry credited to the account that made it. At review the feed mixed AI, Consumer and Development launches: Replit, Figma, Runway and Google beside small accounts with a few hundred views. Every card carries the same compact set of numbers (view count, replies, reposts, likes, and how many hours ago it appeared) so the page doubles as a live read on which launch format is getting watched this week.
 
 ## When to open it
 

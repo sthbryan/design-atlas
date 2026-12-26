@@ -20,7 +20,7 @@ related: [freesound, soundcn, uisfx, web-kits-audio]
 
 ## What it is
 
-Mixkit is Envato's free stock library, and its sound effects section is a straightforward download site: no account, no attribution, `.wav` and `.mp3` files straight from the page. Clips are grouped into broad categories — click, bell, alarm, whoosh, transition, game over, laugh, horror, cat, bird — with the duration printed next to each one, so you can audition a dozen candidates in a minute. The same site also serves free stock video, music and editing templates, each under its own licence.
+Mixkit is Envato's free stock library, and its sound effects section is a straightforward download site: no account, no attribution, `.wav` and `.mp3` files straight from the page. Clips are grouped into broad categories (click, bell, alarm, whoosh, transition, game over, laugh, horror, cat, bird) with the duration printed next to each one, so you can audition a dozen candidates in a minute. The same site also serves free stock video, music and editing templates, each under its own licence.
 
 ## When to open it
 
@@ -28,7 +28,7 @@ When you need one short, clean sound for a prototype and cannot take on an attri
 
 ## Most useful
 
-- **The Click category** (`/free-sound-effects/click/`), described on the site as button clicks and interface sounds — the shortest path from "needs a click" to a downloadable file.
+- **The Click category** (`/free-sound-effects/click/`), described on the site as button clicks and interface sounds: the shortest path from "needs a click" to a downloadable file.
 - **Duration on the card**, which filters out the twelve-second ambiences when you need eighty milliseconds.
 - **No sign-up**: the download link is the download link, so an agent-assisted workflow never stalls on a login.
 - **`llms.txt`** at `mixkit.co/llms.txt`, a plain-text index of the library, its categories and the usage rules, written for machine reading.
@@ -40,7 +40,7 @@ When you need one short, clean sound for a prototype and cannot take on an attri
 ## Watch out for
 
 - The collection is aimed at video editors, not interface designers: most clips are a second or two of cinematic whoosh, ambience or animal noise, with a few ambiences running past twenty seconds, and the set of genuinely usable UI sounds is small.
-- The cards do not show a licence per file — the sound effects all share one licence, and the video section does not.
+- The cards do not show a licence per file: the sound effects all share one licence, and the video section does not.
 - Envato uses the site to sell Elements subscriptions, so the header and footer are advertising-heavy.
 - No search-by-feel, no similar-sound browsing, and category names are broad enough that browsing is the only way through.
 

@@ -20,7 +20,7 @@ related: [ogimagecn, savee, godly]
 
 ## What it is
 
-OGimage.gallery collects Open Graph images, the landscape card a link shows when it is shared. Each entry links out to the site it came from, and the collection is filtered by category — animated, app, arts and culture, creative, dynamic, finance, food, health, portfolios, resources, SaaS, stores — with a second index organised by site. The wall is made of the images themselves at their real aspect ratio, so the page reads as a grid of link previews rather than of thumbnails.
+OGimage.gallery collects Open Graph images, the landscape card a link shows when it is shared. Each entry links out to the site it came from, and the collection is filtered by category (animated, app, arts and culture, creative, dynamic, finance, food, health, portfolios, resources, SaaS, stores) with a second index organised by site. The wall is made of the images themselves at their real aspect ratio, so the page reads as a grid of link previews rather than of thumbnails.
 
 ## When to open it
 
@@ -30,7 +30,7 @@ OGimage.gallery collects Open Graph images, the landscape card a link shows when
 
 ## Most useful
 
-- **The card at real proportion**: seeing the previews side by side makes the composition constraints obvious — one line of type, a product shot, a single accent, or a full-bleed illustration with the title kept clear of the corners that platforms crop.
+- **The card at real proportion**: seeing the previews side by side makes the composition constraints obvious: one line of type, a product shot, a single accent, or a full-bleed illustration with the title kept clear of the corners that platforms crop.
 - **Categories that map to presentation problems**: "animated", "dynamic" and "creative" are separated from "app", "SaaS" and "stores", which is a useful split between cards that show the product and cards that show a mood.
 - **By-site index**: a list of around ninety sites at review, from Apple, OpenAI, Vercel and Stripe to smaller studios and tools such as Linear-adjacent products, Shopify and Ramp. It doubles as a shortlist of teams whose sharing looks considered.
 - **Followers to the source**: each card opens the live site, so you can check how the card relates to the page it represents.

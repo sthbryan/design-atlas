@@ -22,11 +22,11 @@ related: [designmd-store, getdesign-md, designmd-supply]
 
 ## What it is
 
-A reference library with an unusually specific free layer. The paid part is familiar: screens of real websites at desktop and phone width, app screens, user flows, redesign timelines, marketing emails, a Figma plugin — roughly 172,670 items at review for $9 a month. The free part is where the design-for-agents argument lives: 2,383 generated DESIGN.md files, each describing one style as a palette with roles, a type scale, spacing, shape and components, plus a WCAG contrast grid, do's and don'ts, and prompts for an agent.
+A reference library with an unusually specific free layer. The paid part is familiar: screens of real websites at desktop and phone width, app screens, user flows, redesign timelines, marketing emails, a Figma plugin; roughly 172,670 items at review for $9 a month. The free part is where the design-for-agents argument lives: 2,383 generated DESIGN.md files, each describing one style as a palette with roles, a type scale, spacing, shape and components, plus a WCAG contrast grid, do's and don'ts, and prompts for an agent.
 
 The format is not invented here. The page names it as the specification that came out of Google's Stitch, published openly and linked from the page, and every file follows it. What Devault adds is volume and portability: each system exports nine ways, from DESIGN.md to a Tailwind v4 `@theme` block, CSS variables, shadcn/ui, W3C design tokens, Figma variables, SwiftUI, Android XML and an image prompt.
 
-The styles are named like art direction rather than like component kits — "Cobalt Lumina", "Synaptic Clinical Matrix", "Orbital Editorial" — and each is tagged with the source screen it was extracted from, so the token file has a picture behind it.
+The styles are named like art direction rather than like component kits ("Cobalt Lumina", "Synaptic Clinical Matrix", "Orbital Editorial") and each is tagged with the source screen it was extracted from, so the token file has a picture behind it.
 
 ## When to open it
 

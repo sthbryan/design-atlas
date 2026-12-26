@@ -20,7 +20,7 @@ related: [nord-design-system, primer, carbon-design-system]
 
 ## What it is
 
-GitLab's design system, published as a documentation site rather than a component gallery. The first thing that stands out is a control in the header: an appearance switch for Light, Dark and Auto, next to a theme selector with Default, Indigo, Blue, Green, Red and Gray. Changing either one repaints the documentation you are reading. That turns the colour documentation into a live claim — you can read the token rules and then see a whole theme applied a click later.
+GitLab's design system, published as a documentation site rather than a component gallery. The first thing that stands out is a control in the header: an appearance switch for Light, Dark and Auto, next to a theme selector with Default, Indigo, Blue, Green, Red and Gray. Changing either one repaints the documentation you are reading. That turns the colour documentation into a live claim: you can read the token rules and then see a whole theme applied a click later.
 
 The navigation follows the way the company thinks: a Brand group (introduction, messaging, brand voice, style and formatting, logo, logomark, branded lockups) sits above the design material, and only then do colour and the rest of the system begin. Brand and interface are in one place, in that order.
 
@@ -32,7 +32,7 @@ Open it when a design system has to support more than one brand or theme and you
 
 - **Theme and colour-mode switching in the docs chrome**, which makes every page a test of the palette.
 - **Brand guidelines as the first group of a design system**, not a separate microsite.
-- **Colour documented by intent** — surface, border, text, feedback — alongside the palette itself.
+- **Colour documented by intent** (surface, border, text, feedback) alongside the palette itself.
 - **A visible split between design decisions and implementation**, with components documented as part of the larger system rather than as a catalogue of widgets.
 
 ## Using it with agents
@@ -42,7 +42,7 @@ No usable agent channel at review. There is no `llms.txt`: that path redirects t
 ## Watch out for
 
 - The site is documentation for a large enterprise product; its density and its long navigation reflect GitLab's surface area, not a general-purpose template.
-- `llms.txt` looks present if you only check for a 200 after following redirects — check the final URL, or an agent will believe a login form is an index.
+- `llms.txt` looks present if you only check for a 200 after following redirects: check the final URL, or an agent will believe a login form is an index.
 - The licence of the documentation and the licence of the component package are not the same thing: `@gitlab/ui` is MIT, the written guidance carries no stated licence at review.
 - Theme switching is a feature of the docs, not necessarily of the product.
 

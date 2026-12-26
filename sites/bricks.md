@@ -20,7 +20,7 @@ related: [made-in-webflow, best-website-templates, tilda]
 
 ## What it is
 
-Bricks is a visual builder that ships as a WordPress theme rather than a plugin, and its selling page is organised around one idea: the design system should survive the editing. The features block is grouped accordingly — reusable classes, variables, palettes and Theme Styles first, then responsive controls with unlimited custom breakpoints and a stated desktop-and-mobile-first approach, then the structural tools (nestable elements, menu builder, query loop, conditions, interactions). There are 149 elements at review, and the hero opens on a video rather than a screenshot.
+Bricks is a visual builder that ships as a WordPress theme rather than a plugin, and its selling page is organised around one idea: the design system should survive the editing. The features block is grouped accordingly: reusable classes, variables, palettes and Theme Styles first, then responsive controls with unlimited custom breakpoints and a stated desktop-and-mobile-first approach, then the structural tools (nestable elements, menu builder, query loop, conditions, interactions). There are 149 elements at review, and the hero opens on a video rather than a screenshot.
 
 ## When to open it
 
@@ -48,7 +48,7 @@ No `llms.txt`, MCP server or API was found at review. There is an experimental "
 
 ## Reusable ideas
 
-- Sell a builder by showing the token layer — classes, variables, palette, theme styles — before the drag-and-drop.
+- Sell a builder by showing the token layer (classes, variables, palette, theme styles) before the drag-and-drop.
 - Put breakpoints on the canvas and let each edit be scoped to one width.
 - Ship starter wireframes with the licence so the first screen is a grid, not a blank canvas.
 - Use a live playground with an account as the trial instead of a downloadable demo.

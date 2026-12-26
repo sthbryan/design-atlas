@@ -46,7 +46,7 @@ No public MCP, API, CLI, `llms.txt` or other agent channel appeared in the revie
 
 - Tag case studies by the design attributes visible in the work, so a search can start from material, colour or type as well as industry.
 - Attribute the studio, client, typefaces and other contributors within the project page.
-- Explain how a system's constraints—such as one palette or a strict type scale—shape the applications that follow.
+- Explain how a system's constraints (such as one palette or a strict type scale) shape the applications that follow.
 
 ## Related
 

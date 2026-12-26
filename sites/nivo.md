@@ -20,7 +20,7 @@ related: [evil-charts, tremor, d3]
 
 ## What it is
 
-nivo is a set of React components that draw charts with D3. Instead of one generic chart component with a `type` prop, it ships a component per chart — bar, line, pie, treemap, sankey, heatmap and around two dozen more — each with its own props and its own page of examples. The homepage is a full-bleed grid of those charts in bright colour on a coral background, which reads as a catalogue of forms rather than a product pitch.
+nivo is a set of React components that draw charts with D3. Instead of one generic chart component with a `type` prop, it ships a component per chart (bar, line, pie, treemap, sankey, heatmap and around two dozen more), each with its own props and its own page of examples. The homepage is a full-bleed grid of those charts in bright colour on a coral background, which reads as a catalogue of forms rather than a product pitch.
 
 ## When to open it
 
@@ -44,7 +44,7 @@ No agent channel was published at review: no `llms.txt`, no MCP server. The per-
 
 - It is a React library, ported from D3's primitives. Teams on Vue, Svelte or plain HTML get nothing from it.
 - Thirty chart types is a lot of surface. Every chart you adopt is another component to theme, test and keep accessible, so pick two or three.
-- The less common forms — chord, parallel coordinates, marimekko — look impressive and are hard to read. Use them only when the data shape demands it.
+- The less common forms (chord, parallel coordinates, marimekko) look impressive and are hard to read. Use them only when the data shape demands it.
 - Accessibility is not automatic: a canvas chart needs a text alternative, and nivo's SVG output needs titles, labels and keyboard access added by hand.
 - The package was at a 0.x version at review and the last push was in July, so pin the version and read the release notes before upgrading.
 - The gallery's aspect ratios are generous. A treemap or a sunburst in a 300px card in a dense dashboard is a different design problem.

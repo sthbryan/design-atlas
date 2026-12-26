@@ -22,7 +22,7 @@ related: [collected, devault, refero-styles]
 
 A gallery that has already done the analysis. Instead of a screenshot and a link, each entry has been read by a model for its colours, fonts, spacing and layout, and the result is published as build notes and a DESIGN.md file an agent can follow. The catalogue itself is conventional: websites, individual sections, launch videos and UI shots, each credited to its creator with a link to their profile, filtered by Latest or Popular, with a "surprise me" control and moodboards for collecting.
 
-The scoping is the interesting part. Most of the entries are sections — a hero, a feature block, an analytics dashboard, a toggle switch — rather than whole sites. That matches how people actually ask for inspiration now: not "show me a site like this" but "show me a hero like this, with the token values that produced it".
+The scoping is the interesting part. Most of the entries are sections (a hero, a feature block, an analytics dashboard, a toggle switch) rather than whole sites. That matches how people actually ask for inspiration now: not "show me a site like this" but "show me a hero like this, with the token values that produced it".
 
 Because DESIGN.md is a plain-text format with a published spec, the bridge from a picture of a design to a build is short: pick the entry, hand the file to an agent, get something in that direction rather than in the model's default direction.
 

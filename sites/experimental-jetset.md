@@ -29,9 +29,9 @@ Open it when you are shaping a searchable design archive, want to study a dense 
 
 ## Most useful
 
-- **Archive** — project titles and dates form a compact multi-column directory, with search, a category selector and two sorting options at the top.
-- **Project records** — a [recent archive entry](https://experimentaljetset.nl/archive/circuits) begins with a brief text block and navigation to adjacent records, then presents its images in an uneven two-column gallery.
-- **Category filter** — categories span print, identity, installation, animation and web work, making the archive easier to browse by medium than by date alone.
+- **Archive**: project titles and dates form a compact multi-column directory, with search, a category selector and two sorting options at the top.
+- **Project records**: a [recent archive entry](https://experimentaljetset.nl/archive/circuits) begins with a brief text block and navigation to adjacent records, then presents its images in an uneven two-column gallery.
+- **Category filter**: categories span print, identity, installation, animation and web work, making the archive easier to browse by medium than by date alone.
 
 ## Using it with agents
 

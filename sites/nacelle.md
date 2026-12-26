@@ -28,9 +28,9 @@ Open the [Nacelle specimen](https://dotcolon.net/fonts/nacelle/) when studying r
 
 ## Most useful
 
-- **Split composition** — a slim left panel holds the name, version, weights, download and licence, while the right side gives most of the viewport to the word “Nacelle” in huge black type.
-- **Family overview** — the page names Thin, UltraLight, Light, Regular, SemiBold, Bold, Heavy, Black and Italic styles.
-- **Clear reuse terms** — the page links SIL Open Font License 1.1 and states in Japanese that web, print and logo use, modification and redistribution are permitted.
+- **Split composition**: a slim left panel holds the name, version, weights, download and licence, while the right side gives most of the viewport to the word “Nacelle” in huge black type.
+- **Family overview**: the page names Thin, UltraLight, Light, Regular, SemiBold, Bold, Heavy, Black and Italic styles.
+- **Clear reuse terms**: the page links SIL Open Font License 1.1 and states in Japanese that web, print and logo use, modification and redistribution are permitted.
 - The accompanying Japanese description positions Nacelle as a more natural revision of Aileron, retaining its goal of readable and distinguishable UI lettering.
 
 ## Using it with agents

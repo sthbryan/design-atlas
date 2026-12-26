@@ -34,7 +34,7 @@ Open it when you need a reference for a high-impact 3D hero or a studio portfoli
 
 ## Using it with agents
 
-There is no published agent interface. Give an agent the homepage and ask it to describe a specific compositional choice—such as how the pale page surface contrasts with the dark scene, or how the headline and canvas share the first screen—and make a new design from that observation.
+There is no published agent interface. Give an agent the homepage and ask it to describe a specific compositional choice (such as how the pale page surface contrasts with the dark scene, or how the headline and canvas share the first screen) and make a new design from that observation.
 
 ## Watch out for
 

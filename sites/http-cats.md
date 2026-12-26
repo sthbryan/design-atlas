@@ -23,7 +23,7 @@ related: [404s, 404-gallery, empty-states]
 
 ## What it is
 
-HTTP Cats is a static site that serves one cat photograph for each HTTP status code. It covers roughly a hundred codes from 100 to 599, including the ones developers actually reach for — 404, 500, 503 — and a long tail of unofficial ones: 418 I'm a teapot, 419 Page Expired, 420 Enhance Your Calm, 444 No Response, 451 Unavailable For Legal Reasons, 495 to 499 from nginx, 599 Network Connect Timeout Error. Since version 3 the site is built with Next.js 16, and the API behaviour is left to an nginx config, so every response is a static file.
+HTTP Cats is a static site that serves one cat photograph for each HTTP status code. It covers roughly a hundred codes from 100 to 599, including the ones developers actually reach for (404, 500, 503) and a long tail of unofficial ones: 418 I'm a teapot, 419 Page Expired, 420 Enhance Your Calm, 444 No Response, 451 Unavailable For Legal Reasons, 495 to 499 from nginx, 599 Network Connect Timeout Error. Since version 3 the site is built with Next.js 16, and the API behaviour is left to an nginx config, so every response is a static file.
 
 ## When to open it
 
@@ -37,7 +37,7 @@ When a small internal project, a status page, a staging site or a documentation 
 
 ## Using it with agents
 
-There is no `llms.txt`: requesting `/llms.txt` answers 404 with a JPEG body, which is a good reminder to have the agent check the content type rather than the status alone. The JSON endpoint is the agent-facing surface — fetch `/404.json` and you get the status name, the MDN explanation and the image URL in one object. Because every path returns an image or a 404 image, do not use the host as a link checker for anything.
+There is no `llms.txt`: requesting `/llms.txt` answers 404 with a JPEG body, which is a good reminder to have the agent check the content type rather than the status alone. The JSON endpoint is the agent-facing surface: fetch `/404.json` and you get the status name, the MDN explanation and the image URL in one object. Because every path returns an image or a 404 image, do not use the host as a link checker for anything.
 
 ## Watch out for
 
@@ -45,7 +45,7 @@ There is no `llms.txt`: requesting `/llms.txt` answers 404 with a JPEG body, whi
 - One image per code, at one aspect ratio, with no dark variant and no SVG version.
 - The JSON `description` field is MDN text served verbatim; shipping it means publishing someone else's prose in your UI.
 - The repository licence covers the code. Nothing states that the photographs may be reused commercially, so do not put them on a paid product without checking.
-- No documented rate limit and no SLA — it is a volunteer site kept alive by donations.
+- No documented rate limit and no SLA: it is a volunteer site kept alive by donations.
 
 ## Reusable ideas
 

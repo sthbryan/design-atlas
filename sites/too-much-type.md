@@ -28,10 +28,10 @@ Open it for expressive display-type behavior, an unconventional specimen interac
 
 ## Most useful
 
-- **Music Box** — [/fonts/music-box/](https://toomuchtype.com/fonts/music-box/) is a variable font with Amplitude and Frequency axes, mapped to an animated kick-and-snare pattern. The live specimen fills a dark checkerboard field with huge white pixel-like glyphs; its bottom control strip changes speed, amplitude, alignment, size, spacing and line height. It demonstrates a type tester as the whole composition, rather than as a small sample card.
-- **Mini Mochi** — [/fonts/mini-mochi/](https://toomuchtype.com/fonts/mini-mochi/) is an original specimen route linked from the catalogue; compare its motion and font controls with Music Box’s beat-driven display.
-- **Fun Font** — [/fonts/fun-font/](https://toomuchtype.com/fonts/fun-font/) is an experimental multicolour specimen that breaks glyphs into components and shifts their colours over time.
-- **Catalogue** — the home page separates original fonts, remixes and experimental specimens. Each route offers a direct specimen and, where available, downloadable font or specimen code.
+- **Music Box**: [/fonts/music-box/](https://toomuchtype.com/fonts/music-box/) is a variable font with Amplitude and Frequency axes, mapped to an animated kick-and-snare pattern. The live specimen fills a dark checkerboard field with huge white pixel-like glyphs; its bottom control strip changes speed, amplitude, alignment, size, spacing and line height. It demonstrates a type tester as the whole composition, rather than as a small sample card.
+- **Mini Mochi**: [/fonts/mini-mochi/](https://toomuchtype.com/fonts/mini-mochi/) is an original specimen route linked from the catalogue; compare its motion and font controls with Music Box’s beat-driven display.
+- **Fun Font**: [/fonts/fun-font/](https://toomuchtype.com/fonts/fun-font/) is an experimental multicolour specimen that breaks glyphs into components and shifts their colours over time.
+- **Catalogue**: the home page separates original fonts, remixes and experimental specimens. Each route offers a direct specimen and, where available, downloadable font or specimen code.
 
 ## Using it with agents
 

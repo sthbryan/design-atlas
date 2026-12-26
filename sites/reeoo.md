@@ -30,7 +30,7 @@ Open Reeoo when you need to find comparable work by product area or visual decis
 
 ## Most useful
 
-- Start with a content type—Website, App, Screenshot, Event, Icon or Tool—to browse at the right level of detail.
+- Start with a content type (Website, App, Screenshot, Event, Icon or Tool) to browse at the right level of detail.
 - Use the Style Combos to enter through a mood such as Modern, Illustration, Playful, Elegant or Soft UI.
 - Open a record such as [Rene](https://reeoo.com/website/rene/) to compare its capture with tags for industry, style, typography, layout, page type and interaction, then follow the original-site link.
 - Browse the app and store-screenshot sets for visual references that a website-only gallery will not cover.
@@ -48,7 +48,7 @@ No MCP, API, CLI or agent-specific channel was visible on the reviewed pages. Th
 ## Reusable ideas
 
 - Organize references across colour, industry, device and content type so people can move from a design question to comparable examples.
-- Give each record several distinct facets—such as typography, layout, page type and interaction—instead of flattening every reference into a single style tag.
+- Give each record several distinct facets (such as typography, layout, page type and interaction) instead of flattening every reference into a single style tag.
 - Keep a prominent link to the live source beside its capture and descriptive metadata, so the archive supports both quick comparison and deeper inspection.
 - Pair a large visual capture with related references that share a product area or style, making it easy to continue a focused search.
 

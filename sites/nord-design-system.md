@@ -20,7 +20,7 @@ related: [pajamas, primer, carbon-design-system]
 
 ## What it is
 
-The design system behind Nordhealth's clinical software, published as documentation and as installable Web Components. The structure is the notable part: a collapsible left rail with three groups — Docs, Design, Core — where Docs separates developer material (Web Components, Webfonts, CDN, Localization, a CSS framework marked Legacy, an ESLint plugin, and a "Working with AI" pair of pages for `llms.txt` and agent skills) from design foundations (Accessibility checklist, Color System, Color Utilities, Principles, Figma Toolkit, Grid, Iconography, Naming, Nordhealth Brand, Typography).
+The design system behind Nordhealth's clinical software, published as documentation and as installable Web Components. The structure is the notable part: a collapsible left rail with three groups (Docs, Design, Core) where Docs separates developer material (Web Components, Webfonts, CDN, Localization, a CSS framework marked Legacy, an ESLint plugin, and a "Working with AI" pair of pages for `llms.txt` and agent skills) from design foundations (Accessibility checklist, Color System, Color Utilities, Principles, Figma Toolkit, Grid, Iconography, Naming, Nordhealth Brand, Typography).
 
 What makes it worth reading is the writing style of the component docs. They are contracts rather than specimens. Pagination states that it owns no page state, renders no controls and emits no events, then lists the primitives to compose and the `paginate()` helper that does the arithmetic. Scroll Area exposes the distance from each edge as CSS custom properties so you can drive an edge-fade mask. Truncate's description includes what happens on overflow: a tooltip with the full text.
 
@@ -30,11 +30,11 @@ Open it when you are writing component docs and want a reference for explaining 
 
 ## Most useful
 
-- **Status badges on every entry** — `New` on recent components, `Legacy` on the CSS framework — so a reader knows what is growing and what is being retired.
+- **Status badges on every entry**: `New` on recent components, `Legacy` on the CSS framework, so a reader knows what is growing and what is being retired.
 - **Composition-first components**: Field and Fieldset are separate from the inputs that go inside them, and Pagination ships the layout primitives and the maths but not the state.
 - **An accessibility checklist as its own foundation page**, loaded from the same navigation as colour and typography.
 - **Agent-facing docs as a first-class section**: a `llms.txt` page, raw Markdown mirrors of every doc, and a skills page that lists the agents the skills install into.
-- **Keyboard hints rendered with the system's own kbd component** in the nav tooltips — the docs use the components they document.
+- **Keyboard hints rendered with the system's own kbd component** in the nav tooltips: the docs use the components they document.
 
 ## Using it with agents
 

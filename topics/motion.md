@@ -70,7 +70,7 @@ Animation libraries and motion patterns for interfaces, from full JS animation e
 - [Cameron's World](../sites/cameronsworld.md): A web-collage of archived GeoCities GIFs and text with a fake Catscape Navigator browser and under-construction homes.
 - [Canvas UI](../sites/canvas-ui.md): 35 GPU effects over live, clickable HTML in WebGL or WebGPU, for six frameworks through a shadcn registry.
 - [Canvas UI Qwen Demo](../sites/canvas-ui-qwen-demo.md): An interactive Canvas UI showcase that previews shader effects over live HTML and keeps its controls and install snippets beside each example.
-- [Chornobyl Exclusion Zone — Banda](../sites/chornobyl-exclusion-zone.md): Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
+- [Chornobyl Exclusion Zone (Banda)](../sites/chornobyl-exclusion-zone.md): Banda's Ukrainian government identity turns the reactor silhouette into a yearly changing mark that gradually disappears by 2064.
 - [Chrome Experiments](../sites/chrome-experiments.md): Google's archive of creative browser experiments, with WebGL, sound and motion collections linked to their live demos.
 - [Chrome Music Lab](../sites/chrome-music-lab.md): Google's hands-on music experiments, useful for studying playful grids, musical controls and sound-led visual interaction.
 - [Circle Loaders](../sites/circle-loaders.md): 24 standalone animated SVG loading spinners.
@@ -175,7 +175,7 @@ Animation libraries and motion patterns for interfaces, from full JS animation e
 - [Lando Norris](../sites/lando-norris.md): An Awwwards Site of the Year and Users' Choice winner with a polished, motorsport-driven design.
 - [Laser Drift](../sites/laser-drift.md): A playable WebGL arcade game with a synthwave identity, neon low-poly worlds and a radio-station framing device.
 - [Launch Videos Gallery](../sites/launchvideos-gallery.md): Daily feed of product launch videos posted on X, tagged by category and sorted by recency, with view counts showing which motion style travels.
-- [Lexington Motion — Atelier Reels](../sites/lexington-motion-atelier.md): A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
+- [Lexington Motion (Atelier Reels)](../sites/lexington-motion-atelier.md): A paid Remotion template collection for fashion reels, with named motion concepts and a live catalogue for comparing visual treatments.
 - [Libraries.dev](../sites/libraries-dev.md): Nine MIT effect libraries and three on-device models for AI interfaces, with agent skill, llms.txt and copy-ready prompts.
 - [Libraries.dev: Thinking orbs](../sites/libraries-dev-orbs.md): MIT React loading orbs with nine AI "thinking" states, copy-prompt buttons and an installable agent skill.
 - [Light Rails](../sites/light-rails.md): Interactive editor for shaping animated light patterns with geometry, colour and timing controls, then exporting the result.

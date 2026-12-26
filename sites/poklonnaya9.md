@@ -20,7 +20,7 @@ related: [mucha, armin-unruh, chrissie-abbott]
 
 ## What it is
 
-Poklonnaya 9 is an Awwwards Site of the Day and FWA winner for an Art Deco façade tower. Design features: gold-on-dark ornamental geometry, symmetric deco linework running through the layout, ceremonial all-caps display typography, stepped and tiered "gold standard" framing of the tower, and an Art Deco theme class baked into the page (`deco`) — industrial luxury rather than ornament-free modernism.
+Poklonnaya 9 is an Awwwards Site of the Day and FWA winner for an Art Deco façade tower. Design features: gold-on-dark ornamental geometry, symmetric deco linework running through the layout, ceremonial all-caps display typography, stepped and tiered "gold standard" framing of the tower, and an Art Deco theme class baked into the page (`deco`); industrial luxury rather than ornament-free modernism.
 
 ## When to open it
 

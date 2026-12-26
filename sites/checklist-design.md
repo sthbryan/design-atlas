@@ -8,7 +8,7 @@ topics: [ux-patterns, page-sections]
 verdict: very-useful
 agent: [skill]
 pricing: free
-licence: "The skill repository Checklist-Design/skills is MIT (about 70 stars at review). The checklists themselves have no terms page — /terms and /about both return 404 while /privacy resolves — so treat the text as read-and-use-in-your-own-words rather than as licensed content. The Figma plugin's price is not stated on the site."
+licence: "The skill repository Checklist-Design/skills is MIT (about 70 stars at review). The checklists themselves have no terms page (/terms and /about both return 404 while /privacy resolves) so treat the text as read-and-use-in-your-own-words rather than as licensed content. The Figma plugin's price is not stated on the site."
 licence_class: mixed
 licences:
   code: open-source-permissive
@@ -26,11 +26,11 @@ Checklist Design is George Hatzis's library of design checklists, one per thing 
 
 ## When to open it
 
-When you are about to ship a screen and want a second pair of eyes on the boring parts — which is where most of the items are. The footer and 404 lists in particular turn a "make it nicer" conversation into a fixed set of decisions, and the form and input-error flows cover the states that demos skip.
+When you are about to ship a screen and want a second pair of eyes on the boring parts, which is where most of the items are. The footer and 404 lists in particular turn a "make it nicer" conversation into a fixed set of decisions, and the form and input-error flows cover the states that demos skip.
 
 ## Most useful
 
-- **Footer** (`/website/footer`): 13 items, including the two that get forgotten — regulatory badges and accepted payment methods.
+- **Footer** (`/website/footer`): 13 items, including the two that get forgotten (regulatory badges and accepted payment methods).
 - **Button** (`/design-system/button`): base style, shape, variants, copy and states, with the note that generic labels are only acceptable when the surrounding context says what will happen.
 - **404** (`/website/404`): logo, title, description, pathways back and room for personality.
 - **Empty state** (`/web-app/empty-state`) and the **submitting a form** and **showing input error** flows, which is where the CTA work actually lands.
@@ -39,7 +39,7 @@ When you are about to ship a screen and want a second pair of eyes on the boring
 
 ## Using it with agents
 
-The site ships a skill at `/skill`, mirrored in the MIT repository `Checklist-Design/skills` and listed on skills.sh, plus a Figma skill and plugin. The skill carries the published checklists, so it reads the catalogue locally and picks the ones that apply to a screenshot or a running local page instead of fetching anything. It has two modes: `audit`, which walks the matching checklist item by item and reports present, partial or missing, and `critique`, which gives an opinion, including what already works. One practical detail: the pages are client-rendered, so a plain fetch returns an almost empty document — an agent needs a browser or the skill, not `curl`.
+The site ships a skill at `/skill`, mirrored in the MIT repository `Checklist-Design/skills` and listed on skills.sh, plus a Figma skill and plugin. The skill carries the published checklists, so it reads the catalogue locally and picks the ones that apply to a screenshot or a running local page instead of fetching anything. It has two modes: `audit`, which walks the matching checklist item by item and reports present, partial or missing, and `critique`, which gives an opinion, including what already works. One practical detail: the pages are client-rendered, so a plain fetch returns an almost empty document; an agent needs a browser or the skill, not `curl`.
 
 ## Watch out for
 
@@ -52,7 +52,7 @@ The site ships a skill at `/skill`, mirrored in the MIT repository `Checklist-De
 ## Reusable ideas
 
 - Publish one checklist per artefact, with a fixed number of items, instead of one giant audit document.
-- Put the checklist in the tool the team already uses — Notion, Jira, Linear — rather than asking them to open your site.
+- Put the checklist in the tool the team already uses (Notion, Jira, Linear) rather than asking them to open your site.
 - Ship the same catalogue as an agent skill so the review happens where the work happens, and keep it in a public repository so the lists can be diffed.
 - Separate "audit" (coverage against a list) from "critique" (judgement), because merging them produces vague feedback.
 
