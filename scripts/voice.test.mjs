@@ -54,7 +54,7 @@ test('--before reports dropped and added facts', () => {
   writeFileSync(before, 'Ledger costs $12 a month and syncs with Stripe. Cancel within 30 days for a refund.');
   writeFileSync(after, 'Ledger costs $15 a month and syncs with Stripe and Xero.');
   const r = scan([after, '--before', before]);
-  assert.ok(r.facts.dropped.includes('$12') && r.facts.dropped.includes('30'));
+  assert.ok(r.facts.dropped.includes('$12') && r.facts.dropped.includes('30 days'));
   assert.ok(r.facts.added.includes('$15') && r.facts.added.includes('Xero'));
   assert.equal(r.facts_ok, false);
   assert.ok(Number.isFinite(r.change));
@@ -132,4 +132,40 @@ test('combine rejects a null score and a two-text packet without its key', () =>
   assert.equal(r.score, 40);
   writeFileSync(join(dir, 'B.txt'), 'b');
   assert.equal(run('jury.mjs', ['combine', dir, scanFile]).status, 2);
+});
+
+test('facts cover units, possessives, headings and lost openers, and ignore Markdown link syntax', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'voice-facts-'));
+  const compare = (before, after) => {
+    writeFileSync(join(dir, 'b.md'), before);
+    writeFileSync(join(dir, 'a.md'), after);
+    return scan([join(dir, 'a.md'), '--before', join(dir, 'b.md')]);
+  };
+  const units = compare('Refunds take 30 days. The trial lasts 2 weeks.', 'Refunds take 30 hours. The trial lasts 2 months.');
+  assert.deepEqual(units.facts.added, ['30 hours', '2 months']);
+  assert.deepEqual(units.facts.dropped, ['30 days', '2 weeks']);
+  assert.equal(compare('A 30-day trial. Tres meses, 3 meses.', 'A trial of 30 days. Son 3 mes.').facts_ok, true);
+  assert.deepEqual(compare('It syncs nightly.', "It reads Xero's export nightly.").facts.added, ['Xero']);
+  assert.ok(compare('It syncs nightly.', '# Now with Xero\n\nIt syncs nightly.').facts.check.includes('Xero'));
+  assert.deepEqual(compare('It syncs. Acme covers the fee.', 'It syncs. We cover the fee.').facts.check_dropped, ['Acme']);
+  assert.equal(compare('Read https://example.com/docs for more.', 'Read [the docs](https://example.com/docs) for more.').facts_ok, true);
+});
+
+test('legal marks, arrows and Windows line endings are not tells', () => {
+  assert.deepEqual(scan(['--text', '© 2026 Ledger. Ledger™ and Stripe® are trademarks. Open the docs ↗']).hits, []);
+  assert.equal(scan(['--text', 'Shipped 🚀']).counts.emoji, 1);
+  const file = join(mkdtempSync(join(tmpdir(), 'voice-crlf-')), 'a.md');
+  writeFileSync(file, '---\r\ntitle: seamless powerful\r\n---\r\nInvoices go out on the first.\r\n');
+  assert.deepEqual(scan([file]).hits, []);
+});
+
+test('a jury packet is never reused, and the purpose is copied as written', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'voice-packet-'));
+  writeFileSync(join(dir, 'a.md'), 'Invoices go out on the first.');
+  const packet = join(dir, 'packet');
+  assert.equal(run('jury.mjs', ['prepare', join(dir, 'a.md'), '--out', packet, '--purpose', 'costs $$$ and "$&"']).status, 0);
+  assert.ok(readFileSync(join(packet, 'JUROR.md'), 'utf8').includes('costs $$$ and "$&"'));
+  assert.equal(run('jury.mjs', ['prepare', join(dir, 'a.md'), '--out', packet]).status, 2);
+  assert.equal(run('jury.mjs', ['combine', join(dir, 'missing'), join(dir, 'a.md')]).status, 2);
+  assert.equal(run('jury.mjs', ['prefs', '--set', 'null']).status, 2);
 });

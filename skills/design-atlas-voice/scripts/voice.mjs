@@ -26,8 +26,10 @@ Options:
   --before FILE     The original text. Adds the original score, the change,
                     and every number, name, date, URL or quote that was
                     dropped or added (facts.added must be empty).
-                    facts.check lists new words that open a sentence: the
-                    capital hides whether each is a name, so read them.
+                    facts.check lists new words that open a sentence or sit
+                    in a heading, and facts.check_dropped the openers that are
+                    gone: the capital hides whether each is a name, so read
+                    them.
   --md              Print a readable table instead of JSON.
   --help            Show this help.
 
@@ -49,7 +51,7 @@ function parseArgs(argv) {
     if (a === '--help' || a === '-h') opts.help = true;
     else if (a === '--text') opts.text = value();
     else if (a === '--kind') opts.kind = value();
-    else if (a === '--lang') opts.lang = value();
+    else if (a === '--lang') opts.lang = value().toLowerCase();
     else if (a === '--before') opts.before = value();
     else if (a === '--md') opts.md = true;
     else if (a.startsWith('--')) die(`unknown option ${a}. Run --help.`);
@@ -61,7 +63,7 @@ function parseArgs(argv) {
 
 function readInput(path) {
   try {
-    return readFileSync(path === '-' ? 0 : path, 'utf8');
+    return readFileSync(path === '-' ? 0 : path, 'utf8').replace(/\r\n/g, '\n');
   } catch (error) {
     die(`cannot read ${path}: ${error.message}`);
   }
@@ -125,7 +127,7 @@ function analyse(raw, { kind, lang }) {
     const c = COUNTED;
     for (const m of line.matchAll(/!+/g)) if (!/!\[/.test(line.slice(m.index, m.index + 2))) add('exclamation', c.exclamation.title, c.exclamation.weight, c.exclamation.fix, i + 1, line.slice(Math.max(0, m.index - 30), m.index + 1));
     if (!/^\s*[-*•]\s+\[[^\]]+\]\([^)]*\)\s*—/.test(line)) for (const m of line.matchAll(/\s?—\s?/g)) add('em-dash', c['em-dash'].title, c['em-dash'].weight, c['em-dash'].fix, i + 1, line.slice(Math.max(0, m.index - 25), m.index + 25));
-    for (const m of line.matchAll(/\p{Extended_Pictographic}/gu)) add('emoji', c.emoji.title, c.emoji.weight, c.emoji.fix, i + 1, m[0]);
+    for (const m of line.matchAll(/(?![©®™\u2190-\u21FF\u2934\u2935\u2B05-\u2B07](?!\uFE0F))\p{Extended_Pictographic}/gu)) add('emoji', c.emoji.title, c.emoji.weight, c.emoji.fix, i + 1, m[0]);
     if (language === 'es') {
       const heading = line.replace(/^\s*#+\s*/, '').trim();
       const ws = heading.split(/\s+/).filter(Boolean);
@@ -186,21 +188,30 @@ function analyse(raw, { kind, lang }) {
   };
 }
 
+const UNIT = '(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?|segundos?|minutos?|horas?|d[ií]as?|semanas?|mes(?:es)?|años?)(?!\\p{L})';
 const FACT_PATTERNS = [
+  new RegExp(`\\d[\\d.,]*[\\s-]?${UNIT}`, 'giu'),
   /(?:[$€£¥]\s?)?\d[\d.,:/]*\s?(?:%|[kKmM]\b|USD|EUR|ms|s\b|h\b|GB|MB)?/g,
-  /https?:\/\/\S+|[\w.+-]+@[\w-]+\.[\w.]+/g,
+  /https?:\/\/[^\s)\]>\"'”»]+|[\w.+-]+@[\w-]+\.[\w.]+/g,
   /"[^"\n]{1,200}"|“[^”\n]{1,200}”|«[^»\n]{1,200}»/g,
 ];
+
+const UNIT_FACT = new RegExp(`^\\d[\\d.,]*[\\s-]?${UNIT}$`, 'iu');
+const properName = (token) => {
+  const w = token.replace(/^[^\p{L}]+|[^\p{L}\p{N}]+$/gu, '').replace(/['’]s$/u, '');
+  return /^\p{Lu}[\p{L}\p{N}]+$/u.test(w) ? w : null;
+};
 
 function facts(text) {
   const found = new Set();
   for (const re of FACT_PATTERNS) for (const m of text.matchAll(re)) found.add(m[0].trim().replace(/[.,:]+$/, ''));
+  for (const f of [...found]) if (UNIT_FACT.test(f)) found.delete(f.match(/^\d[\d.,]*/)[0]);
   for (const line of text.replace(/\*\*|__/g, '').split('\n')) {
     if (/^\s*#/.test(line)) continue;
     const tokens = line.replace(/^\s*([-*•]|\d+\.)\s+/, '').split(/(?<=[.!?:;—])\s+/).flatMap((s) => s.trim().split(/\s+/).slice(1));
     for (const t of tokens) {
-      const w = t.replace(/^[^\p{L}]+|[^\p{L}\p{N}]+$/gu, '');
-      if (/^\p{Lu}[\p{L}\p{N}]+$/u.test(w)) found.add(w);
+      const w = properName(t);
+      if (w) found.add(w);
     }
   }
   return [...found].filter((f) => f && /[\p{L}\p{N}]/u.test(f));
@@ -209,17 +220,22 @@ function facts(text) {
 function compareFacts(before, after) {
   const a = facts(before);
   const b = facts(after);
-  const norm = (s) => s.toLowerCase().replace(/\s+/g, '');
+  const norm = (s) => (UNIT_FACT.test(s) ? s.toLowerCase().replace(/[\s-]+/g, '').replace(/(?:(mes)(?:es)?|s)$/, '$1') : s.toLowerCase().replace(/\s+/g, ''));
+  const bare = (s, known) => UNIT_FACT.test(s) && known.has(s.match(/^\d[\d.,]*/)[0]);
   const inAfter = new Set(b.map(norm));
   const inBefore = new Set(a.map(norm));
   const words = (s) => s.match(/[\p{L}\p{N}]+/gu) ?? [];
   const wordsBefore = new Set(words(before).map(norm));
   const wordsAfter = new Set(words(after).map(norm));
-  const starts = after.split(/(?<=[.!?:;—])\s+|\n/).map((s) => words(s)[0]).filter((w) => w && /^\p{Lu}[\p{L}\p{N}]{2,}$/u.test(w));
+  const openers = (s) => s.split(/(?<=[.!?:;—])\s+|\n/).map((x) => words(x)[0]).filter((w) => w && /^\p{Lu}[\p{L}\p{N}]{2,}$/u.test(w));
+  const headings = after.split('\n').filter((l) => /^\s*#/.test(l)).flatMap((l) => l.split(/\s+/).map(properName)).filter(Boolean);
+  const starts = [...openers(after), ...headings];
+  const known = new Set([...STOP.en, ...STOP.es]);
   return {
-    dropped: a.filter((x) => !inAfter.has(norm(x)) && !wordsAfter.has(norm(x))),
-    added: b.filter((x) => !inBefore.has(norm(x)) && !wordsBefore.has(norm(x))),
+    dropped: a.filter((x) => !inAfter.has(norm(x)) && !wordsAfter.has(norm(x)) && !bare(x, inAfter)),
+    added: b.filter((x) => !inBefore.has(norm(x)) && !wordsBefore.has(norm(x)) && !bare(x, inBefore)),
     check: [...new Set(starts)].filter((w) => !wordsBefore.has(norm(w)) && !b.includes(w)),
+    check_dropped: [...new Set(openers(before))].filter((w) => !wordsAfter.has(norm(w)) && !a.includes(w) && !known.has(norm(w))),
   };
 }
 
@@ -233,7 +249,7 @@ function markdown(r) {
     for (const h of r.hits) out.push(`| ${h.line} | ${h.id} | ${h.match.replace(/\|/g, '\\|')} | ${h.fix} |`);
   } else out.push('No tells found.');
   if (r.facts) {
-    out.push('', `Facts dropped: ${r.facts.dropped.join(', ') || 'none'}`, `Facts added: ${r.facts.added.join(', ') || 'none'}`, `Sentence openers to check for new names: ${r.facts.check.join(', ') || 'none'}`);
+    out.push('', `Facts dropped: ${r.facts.dropped.join(', ') || 'none'}`, `Facts added: ${r.facts.added.join(', ') || 'none'}`, `Sentence openers to check for new names: ${r.facts.check.join(', ') || 'none'}`, `Sentence openers that are gone: ${r.facts.check_dropped.join(', ') || 'none'}`);
   }
   return out.join('\n');
 }
