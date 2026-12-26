@@ -2033,6 +2033,7 @@ async function captureCdp(cdp, mainFrame, desktopUa, view, url, opts, dir, now) 
       deviceScaleFactor: 1,
       mobile: false,
     });
+    await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: Boolean(view.mobile), maxTouchPoints: view.mobile ? 5 : 1 });
     await cdp.send('Emulation.setUserAgentOverride', { userAgent: view.mobile ? MOBILE_UA : desktopUa });
     const features = [];
     if (opts.theme) features.push({ name: 'prefers-color-scheme', value: opts.theme });
