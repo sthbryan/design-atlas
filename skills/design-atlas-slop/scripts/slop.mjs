@@ -148,7 +148,7 @@ const DETECTORS = {
     if (!body || body.share < 0.6) return null;
     const fam = body.family.toLowerCase();
     if (!LISTS.default_fonts.includes(fam) || !LISTS.default_fonts.includes(head)) return null;
-    return `${body.family} sets ${Math.round(body.share * 100)}% of the text and the headings use ${f.heading_fonts?.[0] || body.family}`;
+    return `${body.family} is the first font declared for ${Math.round(body.share * 100)}% of the text, and for the headings it is ${f.heading_fonts?.[0] || body.family}`;
   },
   'gradient-text': (f) => (f.gradient_text?.length ? `${f.gradient_text.length} element(s) with gradient text, e.g. ${f.gradient_text[0].selector}` : null),
   'editorial-default-pairing': (f) => {

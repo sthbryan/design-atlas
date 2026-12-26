@@ -62,7 +62,7 @@ node scripts/jury.mjs combine <packet> <dir>/scan.json
 
 It prints the combined result as JSON. Done when every juror's `verdict-<n>.json` exists, or the report says how many are missing. The final score is 40% mechanical and 60% the jury median. Report:
 
-1. **Score and band**, with the jury spread. Spread over 30 points means the jurors disagree: show both readings instead of averaging the argument away.
+1. **Score and band**, with the jury spread. Spread over 30 points means the jurors disagree: show both readings instead of averaging the argument away. For a product screen, give only the jury median and its spread.
 2. **What reads as generic**, merging the mechanical evidence and the jurors' points that agree. Name the element and what you saw.
 3. **What to keep**, from the jurors' keep lists. Fixing slop must not remove the parts that already show taste.
 4. **Three fixes, most impact first.** Each names the element, the change and the signal or juror point it answers. Prefer changes of decision (a typeface from the subject, a hero that shows the product, one primary action) over surface polish.
