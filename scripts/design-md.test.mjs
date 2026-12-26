@@ -341,3 +341,9 @@ test('the shiftboard eval fixture is a valid DESIGN.md', () => {
   const src = readFileSync(join(ROOT, 'skills/design-atlas-ui/evals/files/shiftboard/DESIGN.md'), 'utf8');
   assert.deepEqual(check(src), []);
 });
+
+test('Windows line endings and trailing spaces do not break a valid file', () => {
+  const src = readFileSync(join(ROOT, 'skills/design-atlas-ui/evals/files/shiftboard/DESIGN.md'), 'utf8');
+  assert.deepEqual(check(src.replace(/\n/g, '\r\n')), []);
+  assert.deepEqual(check(src.replace(/^## Colors$/m, '## Colors  ')), []);
+});
