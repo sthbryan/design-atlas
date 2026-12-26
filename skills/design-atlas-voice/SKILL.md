@@ -39,7 +39,7 @@ Decide from the text and the request. For Check and Full, say which depth you us
 
 ## Scan
 
-Run from this skill folder. The script runs offline and calls no model.
+Run from this skill folder. The script runs offline and calls no model. It reads Markdown, plain text and HTML files; for text inside components, copy it to a file first.
 
 ```sh
 node scripts/voice.mjs draft.md --kind marketing --md

@@ -2,6 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readCopy } from './text.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const CATALOGUE = JSON.parse(readFileSync(join(HERE, '..', 'references', 'patterns.json'), 'utf8'));
@@ -14,7 +15,8 @@ wrote it) to 100 (pure slop), and lists every tell with the line, the match
 and a fix. Runs offline and calls no model.
 
 Input: a file path, "-" for stdin, or --text "...". Markdown is fine; code,
-URLs and quoted text are skipped.
+URLs and quoted text are skipped. From HTML it reads only the visible words,
+alt text, placeholders and aria labels; line numbers then count those lines.
 
 Options:
   --text TEXT       Score this text instead of a file.
@@ -63,7 +65,7 @@ function parseArgs(argv) {
 
 function readInput(path) {
   try {
-    return readFileSync(path === '-' ? 0 : path, 'utf8').replace(/\r\n/g, '\n');
+    return readCopy(path);
   } catch (error) {
     die(`cannot read ${path}: ${error.message}`);
   }

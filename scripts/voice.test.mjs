@@ -169,3 +169,20 @@ test('a jury packet is never reused, and the purpose is copied as written', () =
   assert.equal(run('jury.mjs', ['combine', join(dir, 'missing'), join(dir, 'a.md')]).status, 2);
   assert.equal(run('jury.mjs', ['prefs', '--set', 'null']).status, 2);
 });
+
+test('an HTML file is judged by its visible words, not its code', (t) => {
+  const dir = mkdtempSync(join(tmpdir(), 'voice-html-'));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const page = (body) => `<!doctype html><html><head><title>Repairs</title><style>.a { color: red !important }</style></head><body>${body}<script>if (!ready && a > 1) seamless();</script></body></html>`;
+  writeFileSync(join(dir, 'a.html'), page('<h1>Bring the bike in</h1><p>We fix it by <b>Friday</b>, or you don&rsquo;t pay &pound;35.</p><img src="x.png" alt="Unlock a seamless ride"><ul><li>Open<li>Closed Sunday</ul>'));
+  const r = scan([join(dir, 'a.html'), '--kind', 'marketing']);
+  assert.equal(r.counts.exclamation, undefined);
+  assert.equal(r.stats.words, 22);
+  assert.ok(r.hits.length && r.hits.every((h) => /seamless|unlock/i.test(h.match)), JSON.stringify(r.hits));
+  writeFileSync(join(dir, 'b.html'), page('<h1>Bring the bike in</h1><p>We fix it by <b>Monday</b>, or you don&rsquo;t pay &pound;35.</p>'));
+  const { facts } = scan([join(dir, 'b.html'), '--before', join(dir, 'a.html')]);
+  assert.ok(facts.added.includes('Monday') && !facts.dropped.some((f) => f.includes('35')), JSON.stringify(facts));
+  const packet = join(dir, 'packet');
+  assert.equal(run('jury.mjs', ['prepare', join(dir, 'b.html'), '--out', packet]).status, 0);
+  assert.doesNotMatch(readFileSync(join(packet, 'A.txt'), 'utf8'), /[<>{}]|ready/);
+});
