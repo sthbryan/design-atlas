@@ -1,0 +1,5 @@
+[
+  { "id": "solo", "name": "Solo", "monthly": 0, "yearly": 0, "jobs": 10000, "retentionDays": 1 },
+  { "id": "team", "name": "Team", "monthly": 29, "yearly": 290, "jobs": 500000, "retentionDays": 14 },
+  { "id": "fleet", "name": "Fleet", "monthly": 149, "yearly": 1490, "jobs": 5000000, "retentionDays": 60 }
+]
