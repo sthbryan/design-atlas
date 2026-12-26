@@ -22,7 +22,7 @@ node scripts/shot.mjs <url> --widths 390,1280 --full --facts
 
 Add `--local` for a localhost address. `--facts` reports fonts, colours, corner radii, shadows and transitions as rendered. It doesn't report spacing or component states, so take those from the code. Open the PNGs too.
 
-When nobody can answer or the app won't start, continue from code and any screenshots, say so, and mark the look `Not verified`. Don't start an app without permission because the question went unanswered.
+When nobody can answer or the app won't start, continue from code and any screenshots, say so, and mark the look `Not verified`. With neither code nor screenshots there is no look to match: draw the structure in plain grey, leave colours and type open, and list what you need to finish it. Don't start an app without permission because the question went unanswered.
 
 ## 3. Write down the baseline
 
