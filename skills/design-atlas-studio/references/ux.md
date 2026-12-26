@@ -103,7 +103,7 @@ Every screen with data has more than a happy path. At minimum design regular, lo
 | State | What it shows |
 |---|---|
 | Regular | Current, complete data |
-| Empty | Why there is nothing and how something will appear |
+| Empty | Why there is nothing and how something will appear. Shown only after the request has answered with zero items, never while it is pending |
 | Error | What failed, in plain words, and the recovery action |
 | Stale | Old data with lower emphasis and its age |
 | Disconnected | The live feed is down, since when, with the last values marked |
@@ -117,7 +117,7 @@ Also check: one item, many items, the longest real value, an unbroken word such 
 For repeated rows, assign stable positions to the values people scan and let one flexible area absorb long content. Try three neighbouring repairs with a missing photo, a long part name and no assigned technician. Keep the deadlines aligned and actions reachable. At narrow widths let the descriptive line wrap below the deadline before shrinking the action.
 
 - Choose the chart for the question: line for change over time, bar for comparing categories, stacked bar for composition over time, scatter for relationship, table for exact lookup and mixed values. Pie only for a few parts of a whole.
-- Label what matters directly on the chart when possible; legends are slower. Start bar axes at zero. Do not truncate a line chart axis to manufacture drama.
+- Label what matters directly on the chart when possible; legends are slower. Start bar axes at zero. Do not truncate a line chart axis to manufacture drama. Give a point with no neighbours a visible marker: a line needs two points, so a first day of data or a value between two gaps otherwise draws nothing.
 - One number per card or KPI, with context: comparison period, target or sparkline. A big number with no meaning is decoration.
 - Use `tabular-nums` for changing numbers, prices, timers and numeric table columns. One precision per column; align digits.
 - Tables: left-align text, right-align numbers, keep headers readable, keep column widths stable, let long text wrap or truncate with a way to read it fully, keep rows comfortable for scanning, and put scrollable wide tables in their own container.
