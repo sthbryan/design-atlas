@@ -13,6 +13,8 @@ This skill turns a UI request into a chosen direction, a DESIGN.md that records 
 
 Use the values in DESIGN.md and [references/resolved-conflicts.md](references/resolved-conflicts.md) exactly. The accessibility floor, honest content and working controls always block. Taste never blocks.
 
+If the project has no strict DESIGN.md and nobody asked for one, hand the work, reviews and fixes included, to `design-atlas-studio` when it is installed. Otherwise continue here with the defaults.
+
 ## When sources disagree
 
 The source higher in this list wins:
