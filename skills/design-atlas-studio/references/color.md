@@ -72,7 +72,7 @@ WCAG 2.2 AA is the floor:
 - Dark mode is a redesign of roles, not an inversion filter. Ground becomes a dark tinted neutral, surfaces rise with lightness rather than shadows (shadows barely show on dark), and text drops from pure white to a softer ink.
 - Keep accent and status hues recognisable but lower chroma or adjust lightness on dark so they do not vibrate. Saturated blue or purple fills on black are harsh; use a lighter accent for text and a deeper fill for surfaces.
 - Elevation on dark uses lighter surfaces, subtle borders or both. Do not rely on a shadow to separate a modal from a dark page.
-- Set `color-scheme: light dark` or the active scheme on the root so scrollbars, form controls and native widgets match. Set `<meta name="theme-color">` to the current page background.
+- Set `color-scheme: light dark` or the active scheme on the root so scrollbars, form controls and native widgets match. A light section on a dark page, or the reverse, sets its own `color-scheme`, or its unchecked boxes can look filled. Set `<meta name="theme-color">` to the current page background.
 - Native selects, inputs and date pickers need explicit background and text colours; Windows dark mode defaults can leave white-on-white controls.
 - If a theme toggle exists, label it, persist the choice, respect `prefers-color-scheme` until the user chooses, and avoid a flash of the wrong theme on load.
 - Images, charts, screenshots and logos may need dark variants or a subtle container. Do not invert photographs automatically.
@@ -100,6 +100,7 @@ WCAG 2.2 AA is the floor:
 
 - Categorical palettes: 6 to 8 hues distinct in lightness, not only hue, so they survive grayscale and common colour-vision deficiencies. Order series consistently across every chart.
 - Sequential palettes: one hue with lightness ramps for magnitude. Diverging palettes: two hues meeting at a neutral midpoint for positive and negative around a meaningful zero.
+- Check which end of a sequential scale is the problem. When low is bad (attendance, uptime), light-for-low makes the worst cell the faintest one. Use a few steps that get stronger toward the problem, and mark the cells past the threshold with a second cue such as bold or an icon.
 - Direct labels or annotations beat legends. When a legend is needed, keep it near the chart and match symbol shapes as well as colour.
 - Avoid rainbow palettes for continuous data. Avoid red-green as the only distinction.
 - Dark mode gets its own data ramps; simply lightening the light chart colours usually reduces separation.

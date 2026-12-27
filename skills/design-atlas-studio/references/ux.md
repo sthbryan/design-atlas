@@ -119,8 +119,15 @@ For repeated rows, assign stable positions to the values people scan and let one
 - Choose the chart for the question: line for change over time, bar for comparing categories, stacked bar for composition over time, scatter for relationship, table for exact lookup and mixed values. Pie only for a few parts of a whole.
 - Label what matters directly on the chart when possible; legends are slower. Start bar axes at zero. Do not truncate a line chart axis to manufacture drama. Give a point with no neighbours a visible marker: a line needs two points, so a first day of data or a value between two gaps otherwise draws nothing.
 - One number per card or KPI, with context: comparison period, target or sparkline. A big number with no meaning is decoration.
+- Compare equal spans. Set a month that is half over against the same days of the month before, and draw its bar or line segment as unfinished (dashed or outlined). Otherwise every month opens with a false drop.
+- Give a small base its count, not a percentage: going from 1 to 0 reads "was 1", not a red −100%. Under about 5 is a fair starting threshold.
+- Colour a change by what it means, not by its direction: rising cost, churn or waiting time is bad news. Leave it uncoloured when neither direction is good or bad, such as spend.
+- No value is not zero. Give missing data its own look (a gap in the line, a dash, an outlined cell). Don't say "Nothing needs attention" on an account that has no data yet.
+- Flag a problem on the row, cell or bar where it happens, with its action beside it, instead of describing it in a separate card.
+- When a filter or date range changes, keep the old numbers dimmed until the new ones arrive. Never flash zeros, and ignore a response that arrives after a newer request.
+- A list that updates live keeps its order while someone points at it or has focus in it. Offer "3 new" and let them bring the rows in.
 - Use `tabular-nums` for changing numbers, prices, timers and numeric table columns. One precision per column; align digits.
-- Tables: left-align text, right-align numbers, keep headers readable, keep column widths stable, let long text wrap or truncate with a way to read it fully, keep rows comfortable for scanning, and put scrollable wide tables in their own container.
+- Tables: left-align text, right-align numbers, keep headers readable, keep column widths stable, let long text wrap or truncate with a way to read it fully, keep rows comfortable for scanning, and put scrollable wide tables in their own container, with a sign that there is more: an edge shadow, or a column visibly cut in half.
 - Selection and status in tables use a mix of icon, label and tint, not colour alone. Bulk actions appear near the selected count and name what they affect.
 - Do not animate numbers in real-time dashboards unless the update is genuinely live and slow enough to read. Never let numbers jitter on every poll.
 - Charts need accessible alternatives: a labelled summary, a data table link or screen-reader text that states the takeaway.

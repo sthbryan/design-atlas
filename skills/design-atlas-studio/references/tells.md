@@ -111,6 +111,7 @@ Dashboards, lists, forms and settings: screens people come back to for work.
 | Slogans as section names on a work screen ("Sleep well tonight" over the backup settings) | The name of the thing: "Backups" | judgement | with reason |
 | Greeting headline on a work screen ("Welcome back, Sam 👋") | The work itself: what changed, what needs attention | judgement | with reason |
 | A change with no base ("+12%"), or one screen that mixes "Jan 4, 2027", "01/05/27" and "Friday", or "$1.4k" and "980 USD" | Name the period and comparison; one format for each kind of value, dates and money included | judgement | with reason |
+| A red −100% because one sale became none; a month that has just begun shown as a fall against a full one | The count ("was 1"); the same days of the earlier period, with the current one drawn as unfinished | judgement | with reason |
 | A sparkline or mini chart on every stat card; equal cards each holding the same chart | One chart where a trend matters; plain values elsewhere | judgement | with reason |
 | A chart whose title asks no question ("Revenue", "Usage over time") | A title that states what the chart answers or shows | judgement | polish |
 | A table with the stock Name, Status, Date and Actions columns | Columns named after this data and the decision people make from it | `generic-table-headers` | polish |
@@ -126,5 +127,6 @@ Dashboards, lists, forms and settings: screens people come back to for work.
 | Timestamps, counters, totals and share buttons that no one acts on | Keep the ones that change a decision on this screen; remove the rest | judgement | with reason |
 | The same kind of choice with a different control on each row: a switch, a checkbox, a Yes/No select and an On/Off pair in one settings list | One control for each kind of choice, taken from the existing components | render | with reason |
 | A menu of stock sections (Overview, Analytics, Reports, Integrations), some of them leading to empty pages | Entries named after what people do in this product; no entry until its page has something in it | judgement | with reason |
+| A table that ends at the edge of a phone screen with nothing to show it scrolls | An edge shadow or a half-cut column, or rows reflowed into label and value | render | with reason |
 | Names cut with an ellipsis in a narrow centred column while the space beside it stays empty | Let lists and tables use the width they have; cap the line length of prose only | render | with reason |
 | Content that changes width or starting edge from one tab or page of the same area to the next | One content width and one left edge for the area; a wide table may go full width and a form may be narrower, from the same left edge | render | with reason |

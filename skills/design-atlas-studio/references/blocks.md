@@ -54,6 +54,7 @@ Question: which plan do I pick, and what will I pay?
 - If there is a monthly and yearly toggle, show the yearly saving as an amount or a percentage that matches the two prices exactly. Check the arithmetic.
 - Highlight a recommended plan only when there is a real recommendation, and say who it is for. The highlight comes from content (who it suits), not just a badge and a border.
 - Cards sit in one row from about 1024px. Below that, stack them, with the recommended plan first or with plan tabs. Never let pricing cards scroll sideways without a visible hint.
+- When the price or the date depends on what the visitor enters (pages, nights, size), let them work it out on the page instead of sending them to a contact form. Call it an estimate when it is one, show what it assumes, keep the result in view on a phone while they change the inputs, and carry it into the booking or quote form. Without the real rates, ask for them or label the sample ones.
 - Comparison table: plan names stay visible while scrolling (sticky header), values align on their digits, and "not included" is a word or an accessible icon, not an empty cell.
 
 ## FAQ
@@ -91,5 +92,5 @@ Question: what needs my attention, and what do I do next?
 
 - Write the question the block answers. If two blocks answer the same one, merge them.
 - Capture at 390 and 1280px (`node scripts/shot.mjs <url> --local --widths 390,1280`) and look at each block on its own: does it hold up with the worst-case data from [stress testing](stress-test.md)?
-- Every number on the page agrees with every other: prices with toggles, totals with lines, KPIs with tables, percentages with their base.
+- Every number on the page agrees with every other: prices with toggles, totals with lines, KPIs with tables, percentages with their base. For a dashboard, work out the totals of a small fixed dataset outside the page's code, then compare them with what each card, chart, table and tooltip shows. Parts that share one wrong query agree with each other.
 - Section spacing follows the [spacing scale](layout.md#spacing). Sections differ by content and density, not by a new background on every block.
