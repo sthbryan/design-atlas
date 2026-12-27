@@ -122,7 +122,7 @@ Use this as a binary gate before calling work done. Each row is `Pass`, `Fail`, 
 |---|---|
 | Direction | Five-line direction exists; anti-default check passed; signature element present |
 | Anti-slop | Slop tells absent or explicitly justified by brief; no dead controls; no fake proof |
-| Honesty | Every number, quote, logo, rating and name is real or clearly labelled as placeholder; no dark patterns |
+| Honesty | Every number, quote, logo, rating and name is real or clearly labelled as placeholder; every choice passes the [fair choices](ux.md#fair-choices) check |
 | Hierarchy | Primary action obvious; three levels readable in grayscale; page title and section order make sense |
 | Typography | Role scale and tokens used; body measure and line-height adequate; no clipped text, no light-weight small text |
 | Colour | Roles used consistently; contrast passes in every theme; states not colour-only; no decorative glow or gradient text |

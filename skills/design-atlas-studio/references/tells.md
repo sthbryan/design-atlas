@@ -36,6 +36,9 @@ These two tables are the single list of tells. The other references point here.
 | Three identical icon, heading, text cards; hero metric with three stat cards | A content-shaped layout built from real data | judgement | with reason |
 | Three pricing cards with a "Most popular" badge, copied verbatim | A pricing layout shaped by this product's actual plans | judgement | with reason |
 | Fake logos, "Trusted by 10,000+", "4.9 stars", invented testimonials, names, avatars | Real content with a source, or a labelled placeholder | `unsourced-proof` | never |
+| A way to refuse that shames the person ("No thanks, I prefer to pay more") | "No thanks" | `guilt-decline` | never |
+| Consent to marketing, data sharing or a paid extra ticked in advance | An empty box; a ticked one only for a choice the person already saved | `prechecked-consent` | with reason |
+| A countdown, "2 left" or "14 people are viewing" with no system behind it; accepting as a button beside refusing as a grey link; cancelling harder to find than joining | Real limits only, and both answers equally clear ([fair choices](ux.md#fair-choices)) | judgement | never |
 | Lorem ipsum, "John Doe" and other stock placeholder copy | Real content, or a placeholder that says it is one | `placeholder-copy` | never |
 | The same fact repeated in four or more sections of one page | Say it once where it decides something; cut the echoes | judgement | with reason |
 | Every section opens with the same header: big heading on one side, a short grey paragraph on the other | Let each section's content set its opening; vary scale and placement by importance | render | with reason |
