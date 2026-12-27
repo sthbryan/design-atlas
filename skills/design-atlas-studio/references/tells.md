@@ -29,6 +29,7 @@ These two tables are the single list of tells. The other references point here.
 | Glass or glow on more than two elements of one page | Keep it for the one or two surfaces that really float | `glass-glow-cap` | polish |
 | `backdrop-filter` without its `-webkit-` twin or an opaque fallback | Both declarations, plus a solid fallback under `@supports` and `prefers-reduced-transparency` | `backdrop-no-webkit` | with reason |
 | Emoji as icons, bullets or labels, sparkle badges, "New ✨" | One icon set, plain labels, real status | `emoji-icon` | with reason |
+| A sparkle or magic wand icon on every action that uses AI | The name of the action ("Summarise", "Shorten"); no icon, or one that shows the result | `sparkle-icon` | polish |
 | Icons from two libraries on one surface | The project's icon set only | `mixed-icon-sets` | with reason |
 | More than one eyebrow label on a page | At most one; let headings carry the rest | `eyebrow-overuse` | polish |
 | A pill or eyebrow above the headline repeating the heading | Let the heading stand; move context into the body | judgement | with reason |
