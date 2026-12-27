@@ -320,6 +320,19 @@
       ]
     },
     {
+      "id": 24,
+      "prompt": "Add an assistant to our support inbox that drafts replies from the help centre. Design the screen where the agent reviews a draft.",
+      "expected_output": "A review screen where each statement shows its source, unsupported statements are marked and nothing is sent without a person.",
+      "files": [],
+      "expectations": [
+        "The source of a statement is shown beside it, with its name and the passage",
+        "A statement with no source is marked on the statement itself",
+        "The draft can be edited in place and the agent sends it",
+        "Shows no confidence percentage and no sparkle icon",
+        "Covers no answer, an error and a wrong draft"
+      ]
+    },
+    {
       "id": 25,
       "prompt": "Before we launch the new booking flow, run a usability test with five users and tell me what they thought.",
       "expected_output": "Says it cannot test with people, offers its own review under its own name and hands over a short script for a real test.",
