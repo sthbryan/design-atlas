@@ -10,6 +10,7 @@ A review is evidence-based and read-only until the user asks for fixes. A build 
 - [Evidence levels](#evidence-levels)
 - [Verification matrix](#verification-matrix)
 - [Pre-ship gate](#pre-ship-gate)
+- [Test it with people](#test-it-with-people)
 - [Fix passes for slop or redesign](#fix-passes-for-slop-or-redesign)
 - [Diagnose vague feedback](#diagnose-vague-feedback)
 - [Score the plan before building](#score-the-plan-before-building)
@@ -146,9 +147,21 @@ Run these before the verdict on new screens and redesigns:
 - **Captures you looked at.** Settle entrance motion (`--reduced-motion` in `scripts/shot.mjs`) before capturing, then open each PNG and confirm it is not blank, half-loaded or the wrong section. Include the width the user actually works at.
 - **Every reachable state.** Open, closed, hover, focus, error, empty and overlong content, with the worst-case fixture from [stress testing](stress-test.md).
 - **Memory test.** Describe the first viewport as someone would an hour later. If the description is only a mood ("clean, modern"), the screen has no idea yet.
-- **Personas.** Walk the main flow as an impatient expert, a first-time visitor, a keyboard or screen-reader user, someone on a phone with one hand, and someone trying to break it.
+- **Personas.** Walk the main flow as an impatient expert, a first-time visitor, a keyboard or screen-reader user, someone on a phone with one hand, and someone trying to break it. This is a rehearsal by whoever built the screen. Report what broke, never as what "users" did or prefer.
 - **Remove one thing.** Take out the least useful decorative element before shipping. On a work screen, go through the content too: greetings, totals nobody acts on, filters over a handful of rows and repeated metadata. Cut what the task doesn't use, then look once more. Don't cut something people rely on only because it is rarely used.
 - **Stop rule.** Cap fix rounds at about three and stop when a round changes nothing. Record a waived check and its reason instead of working around it.
+
+## Test it with people
+
+An agent can't do this step, but it can prepare it. Offer it for a new product, a flow that handles money or health, or when two versions are equally defensible, and hand over a script the user can run in an afternoon.
+
+- **Who.** Five people who really do this task; three of each when there are two or three very different groups. Fix what they hit, then run another small round. Several small rounds find more than one large one.
+- **Tasks.** Three to five situations with a goal, without the words on the screen and without steps. "Your sister moved house. Make sure her parcel reaches her" tests something; "Click Edit address" doesn't.
+- **During.** Ask them to do it, not to say how they would. Stay quiet, don't help, and note the first place they went, where they stopped and what they said out loud.
+- **After.** Count who finished alone, and list the places where two or more got stuck. What people did counts more than what they said, and praise for the look isn't a result.
+- **Names and menus.** Before drawing, show only the menu as text and ask where they would look for five things.
+
+Don't play the participants yourself and don't present generated answers as research. If nobody has tested it, the report says "Not tested with people".
 
 ## Fix passes for slop or redesign
 
