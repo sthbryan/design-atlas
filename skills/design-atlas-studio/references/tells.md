@@ -40,7 +40,7 @@ These two tables are the single list of tells. The other references point here.
 | The same fact repeated in four or more sections of one page | Say it once where it decides something; cut the echoes | judgement | with reason |
 | Every section opens with the same header: big heading on one side, a short grey paragraph on the other | Let each section's content set its opening; vary scale and placement by importance | render | with reason |
 | The template run in template order: hero, logo strip or ticker, numbered steps, three cards, three price tiers, testimonials, FAQ, closing banner | Only the sections this visitor needs, in the order they decide; merge or cut the rest | judgement | with reason |
-| A product or place page with no picture of the real product, people or place; diagrams and illustration standing in for it | Real photographs, or a labelled slot for them, where seeing the thing decides the purchase | judgement | with reason |
+| A product or place page with no picture of the real product, people or place; diagrams, gradients or drawn scenery (a sun over hills) in the slot where its photo goes | Real photographs, or a labelled slot for them, where seeing the thing decides the purchase | judgement | with reason |
 | Browser bars, terminal frames or phone bezels drawn in markup | A real screenshot from the product, or nothing | judgement | with reason |
 | Fonts picked by category reflex | Values chosen from the dials and subject world | judgement | with reason |
 | Colour literals or font families that DESIGN.md does not declare | A role token, or add the value to the system on purpose | `off-system-colour`, `off-system-font` | with reason |
@@ -110,11 +110,12 @@ Dashboards, lists, forms and settings: screens people come back to for work.
 | A line of help under every field, or a sentence under a button saying what the button does | Delete what the label already says; keep constraints, formats and consequences | judgement | with reason |
 | Slogans as section names on a work screen ("Sleep well tonight" over the backup settings) | The name of the thing: "Backups" | judgement | with reason |
 | Greeting headline on a work screen ("Welcome back, Sam 👋") | The work itself: what changed, what needs attention | judgement | with reason |
-| A change with no base ("+12%"), mixed number formats on one screen | Name the period and comparison; one number format per kind of value | judgement | with reason |
+| A change with no base ("+12%"), or one screen that mixes "Jan 4, 2027", "01/05/27" and "Friday", or "$1.4k" and "980 USD" | Name the period and comparison; one format for each kind of value, dates and money included | judgement | with reason |
 | A sparkline or mini chart on every stat card; equal cards each holding the same chart | One chart where a trend matters; plain values elsewhere | judgement | with reason |
 | A chart whose title asks no question ("Revenue", "Usage over time") | A title that states what the chart answers or shows | judgement | polish |
 | A table with the stock Name, Status, Date and Actions columns | Columns named after this data and the decision people make from it | `generic-table-headers` | polish |
 | A coloured status badge on every row, most of them saying that all is well | Plain text for the normal state; a badge only on the rows that need attention | judgement | with reason |
+| A different colour on each row's icon tile, tag or subtitle, with nothing that the colours stand for | Neutral rows; colour only where it marks a state or a category people use | judgement | with reason |
 | Rows that lead to one place, where only a small "View" or "Open" link responds | The whole row as the target, with one real link inside it | judgement | with reason |
 | A modal for a task that needs no interruption | Inline editing, a side panel or a new page | judgement | with reason |
 | A dialog opened from inside another dialog | One dialog: pick or create inline, or move to the next step in the same surface | judgement | with reason |
@@ -125,3 +126,4 @@ Dashboards, lists, forms and settings: screens people come back to for work.
 | The same kind of choice with a different control on each row: a switch, a checkbox, a Yes/No select and an On/Off pair in one settings list | One control for each kind of choice, taken from the existing components | render | with reason |
 | A menu of stock sections (Overview, Analytics, Reports, Integrations), some of them leading to empty pages | Entries named after what people do in this product; no entry until its page has something in it | judgement | with reason |
 | Names cut with an ellipsis in a narrow centred column while the space beside it stays empty | Let lists and tables use the width they have; cap the line length of prose only | render | with reason |
+| Content that changes width or starting edge from one tab or page of the same area to the next | One content width and one left edge for the area; a wide table may go full width and a form may be narrower, from the same left edge | render | with reason |
