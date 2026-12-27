@@ -11,6 +11,7 @@ Every block answers one question for the reader. If you can't write that questio
 - [Feature sections and bentos](#feature-sections-and-bentos)
 - [Pricing](#pricing)
 - [FAQ](#faq)
+- [Product lists](#product-lists)
 - [Checkout](#checkout)
 - [App pages](#app-pages)
 - [Checks for every block](#checks-for-every-block)
@@ -66,10 +67,21 @@ Question: what is stopping me?
 - Accordions use `<details>` and `<summary>` or a button with `aria-expanded`. The full question is the trigger. Expanding one answer doesn't close the others.
 - Answers are short, start with yes or no when the question allows it, and link to the detail.
 
+## Product lists
+
+Question: which of these could be the one for me?
+
+- One item per product. Colours and sizes go inside it as swatches or a count, unless people shop by that variation.
+- Show in the list what people would otherwise open five pages to compare: the price, the attribute that rules an item out (size, capacity, compatibility) and a second picture of it in use. When quantities differ, add the price per unit.
+- Order by something you can name, and name it. Offer price, rating, best-selling and newest when the data exists.
+- Filters come from what decides this purchase, not from every column in the database. How they behave is in [navigation and search](ux.md#navigation-and-search).
+- Something out of stock says so in the list, not after the click.
+
 ## Checkout
 
 Question: what am I paying, and is it safe to continue?
 
+- Show shipping, tax and fees, or the way to work them out, from the basket. In Baymard's survey of US shoppers, high extra costs were the reason most often given for leaving, among those who meant to buy.
 - The order summary is visible on every step, including on a phone (collapsed with the total showing, not hidden).
 - The total matches the sum of the lines, discounts, shipping and tax shown. Compute sample totals from the sample lines; never type a total by hand.
 - One column of fields, labels above the inputs, autocomplete attributes on every field, the right keyboard on mobile (`inputmode`, `type="email"`, `autocomplete="cc-number"`).
