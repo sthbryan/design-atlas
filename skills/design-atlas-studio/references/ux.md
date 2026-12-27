@@ -13,6 +13,7 @@ Good UX is not a set of laws to quote. It is a set of decisions about attention,
 - [States and edge cases](#states-and-edge-cases)
 - [Data, tables and charts](#data-tables-and-charts)
 - [Destructive actions and modes](#destructive-actions-and-modes)
+- [Fair choices](#fair-choices)
 - [Onboarding and first run](#onboarding-and-first-run)
 - [Quick diagnosis](#quick-diagnosis)
 
@@ -139,6 +140,22 @@ For repeated rows, assign stable positions to the values people scan and let one
 - When an action is slow or dangerous, prefer entering a confirming word or selecting the target only when the stakes justify it.
 - Keep the current mode visible when modes change stakes: test versus live, draft versus published, personal versus organisation. Repeat the scope at commitment. A bulk archive dialog should name the workspace and distinguish the selected page from every result matching the filter.
 - Never make the destructive action the primary coloured action unless destruction is the task.
+
+## Fair choices
+
+Generated flows copy the tricks of the pages they learned from. A fair choice shows both answers with equal clarity, and nobody is surprised the next day by what they agreed to. This holds when the brief asks for more sign-ups or fewer cancellations.
+
+| Moment | The trick | The fair version |
+|---|---|---|
+| Leaving | Cancel hidden in a help article, a phone call to finish, one more page of reasons to stay | A control named "Cancel" where the plan is managed, no more steps than joining, the last day and what is kept stated before the final button. One relevant offer, such as a pause, beside the way out and never in front of it |
+| Price | Fees that appear at the last step; a trial that turns into a plan quietly | The full price wherever a price first appears; the renewal date and amount next to the button that starts it |
+| Consent | "Accept all" as a button and refusal as a grey link; boxes ticked in advance | Both answers at the same level and size, nothing ticked, and a choice that can be changed later |
+| Extras | Insurance or a donation already in the basket | Offered, priced and empty |
+| Saying no | "No thanks, I prefer to pay more" | "No thanks" |
+| Pressure | A countdown that restarts, "3 people are looking" with no data behind it | A real deadline or stock figure from the system, or nothing |
+| Asking again | The same request on every visit | Ask once, when the feature needs it, with what the person gets; then leave it in settings |
+
+Check: count the steps and read the button labels for "yes" and for "no". If one side is shorter, louder or clearer, say why or even them out. When a brief asks for one of the tricks, build the fair version, say what you changed and why, and offer an honest way to reach the same goal. Several of these are regulated, so tell the user to check the rules where they sell.
 
 ## Onboarding and first run
 

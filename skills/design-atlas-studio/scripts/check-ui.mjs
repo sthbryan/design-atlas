@@ -292,6 +292,12 @@ const RULES = [
     find: matches(/\btrusted by\s+(?:over\s+)?\d[\d,.]*\s*[kKmM]?\+?|\b\d[\d,.]*\s*[kKmM]?\+\s+(?:happy\s+|satisfied\s+)?(?:customers|users|teams|companies|developers|businesses|clients)\b|\b[1-5]\.\d\s*(?:\/\s*5|out of 5|stars?)\b|★{4,}/gi),
   },
   {
+    id: 'guilt-decline', severity: 'blocking', waivable: false, kinds: COPY,
+    what: 'A way to say no that shames the person ("No thanks, I prefer to pay more")',
+    message: 'The way to refuse shames the person for refusing; write "No thanks"',
+    find: matches(/\bno[,.]?\s*(?:thanks|thank you)?[,.:]?\s+I(?:['\u2019]d rather| would rather| prefer| love| like| hate|['\u2019]ll| don['\u2019]t (?:like|care about|want)(?: to)?)(?: to)?\s+(?:pay(?:ing)?\s+(?:the\s+)?(?:full|more|extra)|miss(?:ing)?\s+out|los(?:e|ing)\s+(?:money|sales|customers)|sav(?:e|ing)\s+(?:money|time|[$€£\d])|wast(?:e|ing)|overpay(?:ing)?|full price|discounts?|deals|more (?:sales|customers|traffic)|grow(?:ing)?)\b|\bno,?\s*(?:gracias)?[,.:]?\s+(?:prefiero (?:pagar (?:más|de más|el precio completo)|perder|seguir perdiendo)|no (?:quiero|me (?:gusta|interesa)) (?:ahorrar|mejorar|crecer|vender))/gi),
+  },
+  {
     id: 'placeholder-copy', severity: 'blocking', waivable: false, kinds: COPY,
     what: 'Lorem ipsum or stock placeholder names left in the UI',
     message: 'Placeholder copy left in; use real content or a clearly labelled placeholder',
@@ -400,6 +406,22 @@ const RULES = [
     what: 'Buzzword marketing copy (supercharge, seamless, unlock, revolutionise, next-level)',
     message: 'Buzzword copy says nothing specific; name the task and the object in plain words',
     find: matches(/\b(?:unlock (?:seamless|the (?:power|full potential))|seamless(?:ly)? (?:integrat\w*|experience|workflow|collaboration)|(?<!\b(?:tile|loop|repeat|join)s? )seamlessly|revolutioni[sz]e (?:your|the way)|supercharge (?:your|the)|next-level|game[- ]chang(?:er|ing)|elevate your|effortless(?:ly)? \w+|cutting-edge|best-in-class|unleash (?:your|the)|it'?s not just [^.<>"\n]{1,60}, it'?s)\b/gi),
+  },
+  {
+    id: 'prechecked-consent', severity: 'important', waivable: true, kinds: UI,
+    what: 'A checkbox or switch for marketing, data sharing or a paid extra that starts ticked',
+    message: 'Consent or a paid extra is ticked in advance; start it empty, or give the reason if it shows a choice the person already saved',
+    find: (ctx) => tags(ctx, 'input|Checkbox|Switch').filter(({ index, tag }) => {
+      if (!/\s(?:default)?checked(?=\s*\/?>|\s+[\w:@.-]|\s*=\s*(?:["'](?:checked|true|)["']|\{\s*true\s*\}))/i.test(tag)) return false;
+      if (/^<input/.test(tag) && !/\stype\s*=\s*\{?\s*["']checkbox["']/.test(tag)) return false;
+      if (/\sdisabled(?=[\s/>=])/.test(tag)) return false;
+      const opened = ctx.text.lastIndexOf('<label', index);
+      const from = opened > ctx.text.lastIndexOf('</label', index) ? opened : index;
+      const after = index + tag.length;
+      const next = ctx.text.slice(after, after + 400).search(/<(?:input|Checkbox|Switch|button)\b|<\/(?:li|fieldset|form|tr)>/);
+      const near = ctx.text.slice(from, after + (next < 0 ? 400 : next));
+      return /newsletter|marketing|promotion|special offers|offers and|offers by|offers from|partners|third part(?:y|ies)|share my|personali[sz]ed ads|insurance|protection plan|donat(?:e|ion)|bolet[i\u00ed]n|publicidad|promociones|ofertas|terceros|seguro de|donaci[o\u00f3]n/i.test(near);
+    }).map(({ index }) => ({ index })),
   },
   {
     id: 'disabled-submit', severity: 'important', waivable: true, kinds: UI,
