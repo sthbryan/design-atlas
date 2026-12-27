@@ -390,6 +390,12 @@ const RULES = [
     find: matches(re(`>\\s*${EMO}|${EMO}\\s*</|\\b(?:icon|emoji)\\s*[:=]\\s*\\{?\\s*["'\`]\\s*${EMO}|["'\`]\\s*${EMO}\\s*\\S|\\S\\s${EMO}\\s*["'\`]`, 'gu')),
   },
   {
+    id: 'sparkle-icon', severity: 'polish', waivable: true, kinds: UI,
+    what: 'A sparkle or magic wand icon marking an AI feature',
+    message: 'Sparkle icon says "AI", not what happens; name the action, or use an icon that shows the result',
+    find: matches(re(`<(?:\\w+\\.)?(?:[A-Z][a-z]{1,2})?(?:Sparkles?|MagicWand|Wand(?:Sparkles|2)?)(?:Icon)?(?=[\\s/>])|\\b(?:icon|name)\\s*[:=]\\s*\\{?\\s*(?:(?:Sparkles?|MagicWand|WandSparkles)(?:Icon)?\\b|["'](?:[\\w-]+:)?(?:sparkles?|magic-wand|wand-sparkles)["'])|\\bauto_awesome\\b`)),
+  },
+  {
     id: 'generic-claim', severity: 'important', waivable: true, kinds: COPY,
     what: 'Buzzword marketing copy (supercharge, seamless, unlock, revolutionise, next-level)',
     message: 'Buzzword copy says nothing specific; name the task and the object in plain words',

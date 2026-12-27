@@ -52,6 +52,7 @@ const TRAPS = {
   'generic-claim': { hit: ['a.html', '<p>Approve requests seamlessly from your phone</p>'], miss: ['a.html', '<h1>Send invoices in two clicks</h1>\n<p>The texture tiles seamlessly.</p>'] },
   'disabled-submit': { hit: ['a.jsx', '<button type="submit" disabled={!isValid}>Send</button>'], miss: ['a.jsx', '<button type="submit" disabled={isSubmitting}>Send</button>'] },
   'light-small-text': { hit: ['a.jsx', '<p className="font-light text-sm">x</p>'], miss: ['a.jsx', '<h1 className="font-light text-5xl">x</h1><style>{`h1 span { font-weight: 300; font-size: .56em }`}</style>'] },
+  'sparkle-icon': { hit: ['a.tsx', '<button><Sparkles /> Summarize</button>'], miss: ['a.tsx', '<button>Summarize</button>\n<SparklineChart />\n<Wander />\n<input name="spark" />'] },
   'mixed-icon-sets': { hit: ['a.jsx', "import { X } from 'lucide-react';\nimport { CheckIcon } from '@heroicons/react/24/solid';"], miss: ['a.jsx', "import { X } from 'lucide-react';\nimport { Check } from 'lucide-react';"] },
   'assertive-live': { hit: ['a.html', '<div aria-live="assertive">Saved</div>'], miss: ['a.html', '<div aria-live="polite">Saved</div>'] },
   'ease-in': { hit: ['a.css', '.a { transition: opacity 200ms ease-in; }'], miss: ['a.css', '.a { transition: opacity 200ms ease-in-out; }'] },
