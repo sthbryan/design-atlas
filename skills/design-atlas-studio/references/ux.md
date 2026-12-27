@@ -1,6 +1,6 @@
 # UX Principles
 
-Good UX is not a set of laws to quote. It is a set of decisions about attention, effort, feedback and trust. The named principles below are lenses for diagnosing a flow, not physics. Apply the ones that explain a real problem in the product; never paste all of them into a report.
+Good UX is not a set of laws to quote. It is a set of decisions about attention, effort, feedback and trust. The named principles below are lenses for diagnosing a flow, not physics. Apply the ones that explain a real problem in the product; never paste all of them into a report. How people read, choose, forget and slip, and the laws that are often misquoted, are in [how people use a screen](people.md).
 
 ## Contents
 
