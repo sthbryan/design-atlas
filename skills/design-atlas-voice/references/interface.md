@@ -26,6 +26,7 @@ Leave room for translation: short labels can double in length and long strings g
 - **Empty states give one next step.** "No projects yet. Create one to start." Never show "No results" while data is still loading.
 - **Help appears in context, when needed.** Upfront tutorials are skipped and forgotten; put a short hint next to the step that needs it (Nielsen Norman Group, onboarding tutorials).
 - **Confirmations ask the real question.** "Delete 12 photos?" with "Delete" and "Cancel", not "Are you sure?" with "Yes" and "No".
+- **Saying no is neutral.** "No thanks" or "Not now", never "No thanks, I prefer to pay more". The way out is named as plainly as the way in: "Cancel plan", not "Manage preferences" (Nielsen Norman Group, deceptive patterns).
 - **Loading says what is happening and roughly how long.** "Sending invoice… usually a few seconds."
 - **Don't explain the obvious.** A search field does not need "Type here to search". A labelled button does not need a tooltip, or a sentence below it, repeating the label.
 - **Name sections after what they hold.** On a work screen "Storage" and "Backups" beat "Room to breathe" and "Sleep well tonight": people scan headings to find a thing. Keep the wit for marketing.
