@@ -122,6 +122,8 @@ Dashboards, lists, forms and settings: screens people come back to for work.
 | A different colour on each row's icon tile, tag or subtitle, with nothing that the colours stand for | Neutral rows; colour only where it marks a state or a category people use | judgement | with reason |
 | A record code ("TXN-041") as the first line of every card or row, when nobody searches or quotes it | What people recognise the item by: its name, category or date; keep the code in the detail view, or in the list when support, invoices or orders refer to it | judgement | with reason |
 | Rows that lead to one place, where only a small "View" or "Open" link responds | The whole row as the target, with one real link inside it | judgement | with reason |
+| An empty chat box as the whole of an AI feature, when most people need the same two or three things | A button named after each result; free text as the fallback ([AI features](ai-features.md)) | judgement | with reason |
+| Generated text that looks the same as checked records; a confidence percentage nobody measured; invented stages ("Analysing… Almost there") | A plain label, the source beside each statement, the missing ones marked, and real progress | judgement | never |
 | A modal for a task that needs no interruption | Inline editing, a side panel or a new page | judgement | with reason |
 | A dialog opened from inside another dialog | One dialog: pick or create inline, or move to the next step in the same surface | judgement | with reason |
 | Charts that redraw from zero on every mount; numbers that count up on load; spinners on work under 300ms | Charts that update in place; final numbers at once; no indicator for instant work | render | with reason |
