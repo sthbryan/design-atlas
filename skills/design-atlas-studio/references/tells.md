@@ -116,6 +116,7 @@ Dashboards, lists, forms and settings: screens people come back to for work.
 | A table with the stock Name, Status, Date and Actions columns | Columns named after this data and the decision people make from it | `generic-table-headers` | polish |
 | A coloured status badge on every row, most of them saying that all is well | Plain text for the normal state; a badge only on the rows that need attention | judgement | with reason |
 | A different colour on each row's icon tile, tag or subtitle, with nothing that the colours stand for | Neutral rows; colour only where it marks a state or a category people use | judgement | with reason |
+| A record code ("TXN-041") as the first line of every card or row, when nobody searches or quotes it | What people recognise the item by: its name, category or date; keep the code in the detail view, or in the list when support, invoices or orders refer to it | judgement | with reason |
 | Rows that lead to one place, where only a small "View" or "Open" link responds | The whole row as the target, with one real link inside it | judgement | with reason |
 | A modal for a task that needs no interruption | Inline editing, a side panel or a new page | judgement | with reason |
 | A dialog opened from inside another dialog | One dialog: pick or create inline, or move to the next step in the same surface | judgement | with reason |
