@@ -645,9 +645,12 @@ test('shipping and commercial name a subject, not a licence', () => {
 
 test('a large result arrives whole through a slow pipe', async () => {
   const child = spawn(process.execPath, [join(ROOT, 'skills/design-atlas-research/scripts/query.mjs'), '--limit', '50', '--full', '--sections'], { stdio: ['ignore', 'pipe', 'ignore'] });
-  await new Promise((resolve) => setTimeout(resolve, 500));
   let text = '';
-  for await (const chunk of child.stdout.setEncoding('utf8')) text += chunk;
+  const ended = new Promise((resolve) => child.stdout.once('end', resolve));
+  child.stdout.setEncoding('utf8').on('data', (chunk) => { text += chunk; }).pause();
+  await new Promise((resolve) => setTimeout(resolve, 500));
+  child.stdout.resume();
+  await ended;
   assert.ok(text.length > 100000);
   assert.equal(JSON.parse(text).sites.length, 50);
 });
