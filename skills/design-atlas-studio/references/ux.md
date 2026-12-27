@@ -64,10 +64,12 @@ A practical checklist for a review, adapted from Jakob Nielsen's ten heuristics:
 ## Navigation and search
 
 - The user should always know where they are, where they can go and how to get back. Highlight the current section by more than colour.
+- Name sections with the words people use for the thing, not the team chart or a product name. Avoid labels that could hold anything ("Explore", "Resources", "Solutions") and pairs that overlap ("Recipes" and "Dinners"). Test: for five real tasks, say which entry you would open; if two could be right, rename or merge them.
 - Match the navigation model to the product's depth. Flat tools need few top-level sections; hierarchical data needs breadcrumbs, back links and contextual navigation.
 - Keep global navigation small. Three to seven top-level destinations is a useful range; more needs grouping or search.
 - Search must accept typos and partial queries, show recent or suggested queries on focus, and explain a zero-result state with what was searched and how to broaden it.
 - Filters and tabs belong in the URL when they represent view state, so back, refresh and sharing work. Reset filters visibly.
+- Let people pick several values of one filter. Apply each choice at once when results arrive within about a second; when they are slow, or the filters cover the results as on a phone, wait for a button that says how many there are ("Show 24 results"). Don't scroll or shift the page while someone is still choosing.
 - Show active filters as removable chips with a clear all action, and never silently drop a filter on refresh.
 - On mobile, the primary navigation stays reachable. Do not hide every destination behind a menu when the flow needs frequent switching; use bottom navigation or a tab bar for a few top destinations.
 - Sticky headers must not cover focused anchors or the content a person is reading. Use scroll margins and sensible collapse.
@@ -126,6 +128,7 @@ For repeated rows, assign stable positions to the values people scan and let one
 - No value is not zero. Give missing data its own look (a gap in the line, a dash, an outlined cell). Don't say "Nothing needs attention" on an account that has no data yet.
 - Flag a problem on the row, cell or bar where it happens, with its action beside it, instead of describing it in a separate card.
 - When a filter or date range changes, keep the old numbers dimmed until the new ones arrive. Never flash zeros, and ignore a response that arrives after a newer request.
+- Choose how a long list continues by what people do with it: numbered pages when they come back to a place or compare, a "Load more" button for browsing, endless scrolling only for a feed with no end to reach. Endless scrolling hides the footer. In all three, going back returns to the same item.
 - A list that updates live keeps its order while someone points at it or has focus in it. Offer "3 new" and let them bring the rows in.
 - Use `tabular-nums` for changing numbers, prices, timers and numeric table columns. One precision per column; align digits.
 - Tables: left-align text, right-align numbers, keep headers readable, keep column widths stable, let long text wrap or truncate with a way to read it fully, keep rows comfortable for scanning, and put scrollable wide tables in their own container, with a sign that there is more: an edge shadow, or a column visibly cut in half.
