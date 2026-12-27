@@ -393,7 +393,7 @@ const RULES = [
     id: 'generic-claim', severity: 'important', waivable: true, kinds: COPY,
     what: 'Buzzword marketing copy (supercharge, seamless, unlock, revolutionise, next-level)',
     message: 'Buzzword copy says nothing specific; name the task and the object in plain words',
-    find: matches(/\b(?:unlock (?:seamless|the (?:power|full potential))|seamless(?:ly)? (?:integrat\w*|experience|workflow|collaboration)|revolutioni[sz]e (?:your|the way)|supercharge (?:your|the)|next-level|game[- ]chang(?:er|ing)|elevate your|effortless(?:ly)? \w+|cutting-edge|best-in-class|unleash (?:your|the)|it'?s not just [^.<>"\n]{1,60}, it'?s)\b/gi),
+    find: matches(/\b(?:unlock (?:seamless|the (?:power|full potential))|seamless(?:ly)? (?:integrat\w*|experience|workflow|collaboration)|(?<!\b(?:tile|loop|repeat|join)s? )seamlessly|revolutioni[sz]e (?:your|the way)|supercharge (?:your|the)|next-level|game[- ]chang(?:er|ing)|elevate your|effortless(?:ly)? \w+|cutting-edge|best-in-class|unleash (?:your|the)|it'?s not just [^.<>"\n]{1,60}, it'?s)\b/gi),
   },
   {
     id: 'disabled-submit', severity: 'important', waivable: true, kinds: UI,
