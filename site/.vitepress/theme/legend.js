@@ -53,14 +53,23 @@ export function statusBadge(status) {
   return entry ? `<span class="atlas-badge atlas-badge-${entry.badge}">${icon(entry.icon)}${entry.label}</span>` : '';
 }
 
-export const agentText = (agent) => (agent?.length ? agent.join(', ') : 'none');
+const AGENT_NAMES = { mcp: 'MCP', 'llms-txt': 'llms.txt', cli: 'CLI', api: 'API' };
+export const agentName = (channel) => AGENT_NAMES[channel] ?? words(channel);
+export const agentText = (agent) => (agent?.length ? agent.map(agentName).join(', ') : 'none');
+
+// Spelled out by hand so the server and every browser write the same text.
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+export function dateText(date) {
+  const [year, month, day] = String(date).slice(0, 10).split('-').map(Number);
+  return MONTHS[month - 1] ? `${day} ${MONTHS[month - 1]} ${year}` : String(date);
+}
 
 export function slotsHtml(site) {
   return [
     `<span class="gz-slot gz-verdict"><span class="gz-key">Verdict </span>${escapeHtml(VERDICTS[site.verdict] ?? words(site.verdict))}${statusBadge(site.status)}</span>`,
     `<span class="gz-slot gz-licence">${licenceBadge(site.licence_class)}</span>`,
     `<span class="gz-slot gz-agent"><span class="gz-key">Agent channels </span>${escapeHtml(agentText(site.agent))}</span>`,
-    `<span class="gz-slot gz-reviewed"><span class="gz-key">Reviewed </span><time datetime="${escapeHtml(site.reviewed)}">${escapeHtml(site.reviewed)}</time></span>`,
+    `<span class="gz-slot gz-reviewed"><span class="gz-key">Reviewed </span><time datetime="${escapeHtml(site.reviewed)}">${escapeHtml(dateText(site.reviewed))}</time></span>`,
   ].join('');
 }
 
