@@ -127,7 +127,7 @@ Use this as a binary gate before calling work done. Each row is `Pass`, `Fail`, 
 | Hierarchy | Primary action obvious; three levels readable in grayscale; page title and section order make sense |
 | Typography | Role scale and tokens used; body measure and line-height adequate; no clipped text, no light-weight small text |
 | Colour | Roles used consistently; contrast passes in every theme; states not colour-only; no decorative glow or gradient text |
-| Layout | Spacing consistent; no nested cards unless the brief asks; responsive at target widths; no overflow at 320px or 200% zoom |
+| Layout | Spacing consistent; screens of one product agree side by side; no nested cards unless the brief asks; responsive at target widths; no overflow at 320px or 200% zoom |
 | Shape and surfaces | Radius roles and elevation language consistent; no one-sided stripes unless the direction calls for them; shadows purposeful |
 | States | Required interactive, loading, empty and error states exist and are reachable |
 | Forms | Labels, validation, errors, focus handling and data preservation correct |

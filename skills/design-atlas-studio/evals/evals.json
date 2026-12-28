@@ -429,6 +429,18 @@
         "The full page of each version is looked at, and the idea continues below the first screen",
         "The mockups are shown with a recommendation and questions about what to keep and what comes next"
       ]
+    },
+    {
+      "id": 33,
+      "prompt": "Design three screens for a small vet clinic front desk: the schedule of today, the record of one pet and the payment of the visit. You decide. Mockups only, one proposal.",
+      "expected_output": "Three screens that read as one app when seen side by side, with one leading value on each and no repeated decoration.",
+      "files": [],
+      "expectations": [
+        "The three captures are compared side by side before the report",
+        "The page title keeps the same size and starts at the same height on every screen, with or without a back link",
+        "Content starts at the same left edge, and a button or object that repeats is drawn the same way",
+        "No mini chart repeats the same shape on every row or card"
+      ]
     }
   ]
 }
