@@ -539,62 +539,88 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   text-wrap: pretty;
 }
 
-.vp-doc .atlas-plate--band .atlas-plate-lede {
-  margin-inline: auto;
+.atlas-plate-find {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  max-width: 30rem;
+  border-bottom: var(--mark-width) solid var(--plate-ink);
 }
 
-.atlas-plate-ways {
+.atlas-plate-find:focus-within {
+  border-color: var(--color-sepia);
+}
+
+.atlas-plate-find label {
+  grid-column: 1 / -1;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-strong);
+}
+
+.atlas-plate-find input {
+  min-width: 0;
+  min-height: 3.25rem;
+  background: none;
+  color: var(--plate-ink);
+  font: var(--field-font);
+}
+
+.atlas-plate-find input:focus-visible {
+  outline: none;
+}
+
+.atlas-plate-find input::placeholder {
+  color: var(--plate-muted);
+  opacity: 1;
+}
+
+/* The example shortens on the narrowest phones instead of stopping mid-letter. */
+.atlas-plate-find input:placeholder-shown {
+  text-overflow: ellipsis;
+}
+
+.atlas-plate-find button {
+  min-height: 2.75rem;
+  margin-bottom: 6px;
+  padding-inline: var(--space-lg);
+  border-radius: var(--radius-md);
+  background: var(--plate-ink);
+  color: var(--plate-bg);
+  font-size: var(--text-body);
+  font-weight: var(--weight-strong);
+  transition: background-color var(--dur-hover) var(--ease-out);
+}
+
+.atlas-plate-find button:hover {
+  background: color-mix(in srgb, var(--plate-ink) 85%, var(--plate-bg));
+}
+
+.atlas-plate-find button:focus-visible {
+  outline: var(--ring-width) solid var(--color-focus);
+  outline-offset: var(--ring-width);
+}
+
+.vp-doc .atlas-plate-ways {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-md);
-}
-
-.atlas-plate--band .atlas-plate-ways {
-  justify-content: center;
+  gap: var(--space-xs) var(--space-xl);
+  margin: var(--space-md) 0 0;
 }
 
 .vp-doc .atlas-plate-ways a {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-height: var(--row-min-height);
-  padding-inline: var(--space-lg);
-  border: var(--rule-width) solid color-mix(in srgb, var(--plate-ink) 60%, transparent);
-  border-radius: var(--radius-lg);
-  background: var(--plate-bg);
+  min-height: 2.75rem;
+  color: var(--plate-ink);
   font-size: var(--text-sm);
   font-weight: var(--weight-strong);
-  color: var(--plate-ink);
-  text-decoration: none;
-  transition: background-color var(--dur-hover) var(--ease-out), color var(--dur-hover) var(--ease-out);
-}
-
-.vp-doc .atlas-plate-ways a:hover {
-  background: color-mix(in srgb, var(--plate-ink) 10%, var(--plate-bg));
-}
-
-.vp-doc .atlas-plate-ways a:first-child {
-  border-color: transparent;
-  background: var(--plate-ink);
-  color: var(--plate-bg);
-}
-
-.vp-doc .atlas-plate-ways a + a {
-  border-color: transparent;
-  background: none;
-  padding-inline: var(--space-sm);
   text-decoration: underline;
   text-decoration-thickness: var(--rule-width);
   text-underline-offset: 0.3em;
 }
 
-.vp-doc .atlas-plate-ways a + a:hover {
-  background: none;
+.vp-doc .atlas-plate-ways a:hover {
   text-decoration-thickness: 2px;
-}
-
-.vp-doc .atlas-plate-ways a:first-child:hover {
-  background: color-mix(in srgb, var(--plate-ink) 85%, var(--plate-bg));
 }
 
 .vp-doc .atlas-plate-ways a:focus-visible {

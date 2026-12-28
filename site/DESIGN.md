@@ -341,7 +341,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Code | `code-block`, `code-inline` | "Copy" in `night-muted` at the top right, always visible; a light ground on hover; reads "Copied" after a click |
 | Search palette | VitePress local search as a square sheet with a `border-control` edge and the search field on top; the nav opens it from a word on a 1px rule | Results are ruled rows; selection on `accent-soft`; matches underlined, whole words only |
 | Button | `button`, `border-control` edge | `button-hover`; press scale; 44px on coarse pointers |
-| Home paths | `button-primary` and an outlined link, 48px | `button-primary-hover`; stretch on narrow screens |
+| Home search | The search field with `button-primary` at the end of its rule, with underlined links to every site and to the topics below | Opens the site list with `?q=`; works without JavaScript |
 | Home plate | Full-bleed engraving drawn by `public/plate.js` with Atkinson dithering at device-pixel resolution; copy on the left and the scene on the right, never under the text; edges dissolve through the dither; caption like a wall label | Static under reduced motion; no pointer spotlight on touch |
 | Badge | `badge-ship`, `badge-conditional`, `badge-look-only`, `badge-broken`, glyph plus word | Static |
 | Example session | A window with a title bar on `surface`; your messages as `surface-raised` bubbles; steps as a ruled list in mono. | Tabs per skill: the paper of the selected skill slides behind its name |
