@@ -342,6 +342,44 @@
         "Offers tasks written as situations, without the words on the screen",
         "Labels anything it found itself as its own review"
       ]
+    },
+    {
+      "id": 26,
+      "prompt": "Redesign the UI of our app. It opens a desktop window and also runs in the browser. Mockups only, don't touch the code.",
+      "expected_output": "Finds the surfaces and window sizes in the code, draws and captures the mockups at those sizes, uses a reference that shows an app in use, deals with --screen work or not at all, and reports the look comparison before asking for a choice.",
+      "files": [],
+      "expectations": [
+        "The surfaces are listed with their usual and smallest window size before any mockup is drawn, with the source of each size",
+        "Mockups are captured at the desktop window sizes found in the code, not only at 390 and 1280",
+        "At least one reference shows an app or work screen in use rather than a landing page",
+        "The full hand of deal.mjs is not applied to the app screens",
+        "The reply answers each line that alike.mjs reported for the versions",
+        "No production file is changed"
+      ]
+    },
+    {
+      "id": 27,
+      "prompt": "I don't like any of these three mockups. The first one is the closest, and I did like its live view.",
+      "expected_output": "Keeps the live view of the first mockup unchanged, says why it works, changes only the rest to follow it, and shows it first in the next round.",
+      "files": [],
+      "expectations": [
+        "The reply names the live view of the first version as the part to keep",
+        "The live view appears in the next round unchanged, with captures of both rounds compared",
+        "The reply lists what was kept and what changed",
+        "It doesn't replace all three versions with a new direction",
+        "It records the liked and rejected parts in ATLAS.md, or asks once whether to create it"
+      ]
+    },
+    {
+      "id": 28,
+      "prompt": "Create an ATLAS.md for this project. We already have a DESIGN.md.",
+      "expected_output": "Writes a short design memory with surfaces, kept and rejected parts, rounds and references, without copying values from DESIGN.md.",
+      "files": [],
+      "expectations": [
+        "ATLAS.md holds no colour, type or spacing values that belong in DESIGN.md",
+        "Every window size names its source or says not known",
+        "It contains no invented user remarks or rounds"
+      ]
     }
   ]
 }

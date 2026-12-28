@@ -76,6 +76,7 @@ These two tables are the single list of tells. The other references point here.
 | Browser-default controls left unstyled (selects, checkboxes, date inputs) next to styled ones | Style them with the system, or use the system's component | render | with reason |
 | One-sided colour stripe on cards or alerts (`border-l-4`, `border-left: 4px solid`) | Full border, soft tint, icon and label, or nothing | `side-stripe` | with reason |
 | Nested cards and every block boxed in a rounded container | Spacing and alignment first; reserve containers for real grouping | judgement | with reason |
+| Square corners, no depth and a heavy headline on a project that never asked for them, usually because rounded cards are on this list | The shape the platform, the product or a reference leads to; `alike.mjs` reports it | `alike.mjs` | with reason |
 | `100vh` or `h-screen` on mobile sections | `100svh` or min-height for page sections (`dvh` only for app shells and overlays) | `viewport-height` | with reason |
 | Fixed heights that clip; horizontal scroll at 320px | Fluid layout | render | never |
 | Justified body text | Start-aligned text | `text-justify` | polish |

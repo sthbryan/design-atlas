@@ -62,6 +62,20 @@ When the question is about feel (density, motion, an interaction model), static 
 - Make as many variants as the user asked for. If two converge, replace one instead of keeping a near-duplicate. After a choice, offer one short round of refinements around the winner.
 - Delete the prototype once the winner moves into production, and check nothing imports from it.
 
+## After a rejection
+
+"I don't like any of them" is about the set. There is usually a part the user would keep, and starting over throws it away.
+
+1. **Sort what they said** into liked, disliked and not mentioned. "The first one is the closest" and "the old one was better" are both likes. Quote them.
+2. **Find the smallest thing they liked**: a screen, a state, a part of one. When they liked a version, ask which screen of it, with its captures side by side. That is one question, not a survey. If nobody can answer, take the closest match to their words and label it as your guess.
+3. **Say why it works** in one line about composition, scale, contrast or behaviour. "The number is the only large thing" can lead the other screens; "it is dark" can't.
+4. **Keep it.** Copy that screen into the next round untouched and show it first. Compare its captures from both rounds: they match, except for what the user asked to change.
+5. **Change only the rest.** List kept and changed next to the images.
+6. **When they liked nothing**, write down what every rejected version had in common (ground, shape, type, idea). That is what was turned down. Go back to the brief, bring a different kind of reference and change that shared part, not the paint.
+7. **After two rejected rounds, make less.** Show one screen in two versions and ask for something they do like, from any product or object.
+
+The part they kept is evidence about this product, not a style for the next one. Record it in [ATLAS.md](atlas-md.md) if the project has one.
+
 ## Evaluate before building
 
 Give a realistic task without revealing the answer, such as “A customer arrives at 14:00. Which job needs attention?” Note the first action, wrong turns and recovery. Record only observed behaviour. A designer's walkthrough is a prediction until someone actually tries it. If both options fail, revise the shared assumption before polishing either one.

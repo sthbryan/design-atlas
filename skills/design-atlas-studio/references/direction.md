@@ -88,10 +88,11 @@ Richness is a budget. Spend it where it carries meaning.
 An agent with no context produces a predictable plan for every surface. This check runs before code, for new work and redesigns, and never gets skipped because the brief names a style.
 
 1. Write the default plan for this surface in three lines, or start from the stock version of the named style in the table below.
-2. Compare your plan with it on six axes:
+2. Compare your plan with it on seven axes:
    - page structure and section order
    - typography family, scale and treatment
    - palette and colour roles
+   - shape and depth: corners, borders, shadows
    - signature element
    - imagery and iconography
    - motion and interaction
@@ -114,6 +115,7 @@ Anti-slop advice makes its own stock look. Once a ban list spreads, the replacem
 - cream or bone ground, serif display, one italic or terracotta word in the headline
 - near-black with a single acid green, orange or vermilion accent
 - broadsheet layout with hairline rules, zero radius and mono labels everywhere
+- square corners, no shadow and a heavy headline on every project, because rounded cards are on the list of tells
 - the fashionable replacement fonts of the moment (Fraunces, Instrument Serif, Space Grotesk, Geist) picked because they aren't Inter
 - one flat, mid-light colour across the page, a heavy sans headline at the top left in a tinted near-black, and a flat vector object with a control that explains the offer
 - the product's own tools worn as a costume: a terminal look for a developer product, a lab look for science
@@ -122,18 +124,18 @@ Variety comes from the brief and the references, not from avoiding a list. If tw
 
 ## Working from a dealt hand
 
-`scripts/deal.mjs` draws one option per axis. Treat the hand as a client's constraint: it says where to begin, and the brief says what it means.
+`scripts/deal.mjs` draws one option each for ground, type, opening, composition, treatment and shape; `--screen work` leaves out the opening and the composition. Redeal an axis (two at most) only when the brief, the brand, accessibility or the content you really have rules it out, and write the reason in one line. "It feels odd for this sector" isn't a reason. Treat the hand as a client's constraint: it says where to begin, and the brief says what it means.
 
-1. Read the five options together and find the one idea in the subject that makes them belong to each other. A law firm dealt "words only", "a serif" and "a centred axis" can open on the sentence the client was told.
-2. Choose values from the subject and the references. The hand never names a colour, a font or a size. The first typeface that comes to mind for a kind of lettering is usually a habit: list four that fit, from different makers, set the headline in each and don't take the first one unless it clearly wins.
-3. Make the trade recognisable. Take colour, texture and pictures first from what a customer sees, touches or eats there, and only then from the name, the city or its crafts. An idea that needs a note to be understood is decoration. That includes a chart built from the product's objects: if it needs a legend and a plain bar would say it at once, draw the bar and let the material show in the colours and pictures. A colour the trade really has is not a cliché there: a pottery can be the red of its clay and the white of its slip. What gives a page away is that palette on a law firm, or cream, clay and a serif chosen without looking at a single pot. Check: cover the name and the words, on a work screen too. If a stranger could take it for a bank, start again from the material.
-4. Check the hand against the task. Readability, honest content, the primary action in reach and the brand win over any axis: redeal it, two at most, and note why. On a phone, keep the headline and the main action in the first screen and give the dealt opening the space that is left: crop the image, or let it start below them.
+1. Read the options together and find the one idea in the subject that makes them belong to each other. A law firm dealt "words only", "a serif" and "a centred axis" can open on the sentence the client was told.
+2. Choose values from the subject and the references. The hand never names a colour, a font or a size. For a coloured ground, list three hues from three different things in the subject, look at each behind the real content, and don't take the first unless it clearly wins: in a December 2026 test a game tool, a florist and a summer camp were all dealt a dark ground, and all three came back dark green. The first typeface that comes to mind for a kind of lettering is usually a habit: list four that fit, from different makers, set the headline in each and don't take the first one unless it clearly wins.
+3. Make the trade recognisable on a page that sells or tells. Take colour, texture and pictures first from what a customer sees, touches or eats there, and only then from the name, the city or its crafts. An idea that needs a note to be understood is decoration. That includes a chart built from the product's objects: if it needs a legend and a plain bar would say it at once, draw the bar and let the material show in the colours and pictures. A colour the trade really has is not a cliché there: a pottery can be the red of its clay and the white of its slip. What gives a page away is that palette on a law firm, or cream, clay and a serif chosen without looking at a single pot. Check: cover the name and the words. If a stranger could take it for a bank, start again from the material. A work screen is recognised by its content: let the material give a colour, a proportion or one detail, and [don't dress the screen as the object](#before-picking-colours-and-theme).
+4. Check the hand against the task. Readability, honest content, the primary action in reach and the brand win over any axis. On a phone, keep the headline and the main action in the first screen and give the dealt opening the space that is left: crop the image, or let it start below them.
 5. Don't translate an option back into your usual page. "A dense list" means the list is the first screen, not a list under a hero. Only "an object or diagram" asks for an explanatory drawing ("technical line work" is a way to draw the pictures you already need); the other openings don't need one.
 6. If you have no photograph for a photographic hand, use a labelled image area at its real size and crop, or redeal the treatment. Don't fake a photo with vector shapes.
 
 Not every page needs an interactive explainer as its signature. A sentence, a crop, a table or a form can be the thing people remember.
 
-What the tests showed (December 2026, the same six briefs, one build each, three blind jurors per round, first screens only): average likeness between pairs was 6.2 out of 10 without a hand, 3.8 with it and 3.2 in a third round that also allowed photographs and had a plain white ground in the hand. In the third round three of the six pages, built separately, used the same typeface, and three paired pink with one dark colour. Watch for both.
+What the tests showed (December 2026, before the hand had a shape; the same six briefs, one build each, three blind jurors per round, first screens only): average likeness between pairs was 6.2 out of 10 without a hand, 3.8 with it and 3.2 in a third round that also allowed photographs and had a plain white ground in the hand. In the third round three of the six pages, built separately, used the same typeface, and three paired pink with one dark colour. Watch for both.
 
 ## Surface defaults to beat
 
@@ -176,13 +178,15 @@ Departures are defaults too. Editorial, terminal and Swiss poster are what agent
 
 References teach moves, not skin. Use existing evidence first. Research only unresolved decisions. If offline, record missing examples and work from project content.
 
-1. Look for the specific decision, not the whole page: how the navigation handles depth, how the type scale creates hierarchy, how a table shows selection, how a transition explains where a card went.
-2. Inspect the real site at desktop and phone widths when possible. A gallery card or thumbnail is not current visual evidence. When a local Chromium-based browser is present, this skill's `scripts/shot.mjs` captures desktop and phone widths headlessly into a temp folder; otherwise use the host browser tools. Keep screenshots out of the repository.
-3. Separate what you measured or saw from what the atlas page or your memory says. Label unseen judgments `not visually verified`.
-4. Extract the transferable rule in your own words. Sort each reference into **Keep** (density, composition, material, type rhythm, colour temperature, motion attitude), **Change** (subject, copy, exact layout) and **Do not copy** (brand marks, distinctive copy, claims, proprietary layouts, signature illustrations). Label each note `observed`, `provided` or `inferred`.
-5. For a whole look, study the palette roles, type roles, spacing rhythm, radius and elevation language, component states and motion feel, then rebuild those values for the new product's content. Do not republish another brand's tokens as your own brand.
-6. For an existing brand, read colours and fonts from its own stylesheet or tokens (search the CSS for hex, `rgb(`, `oklch(` and `font-family`). Never reproduce a brand palette from memory.
-7. Licence matters only when code, fonts, icons or images will be copied into the product. Ideas need no permission; assets do. When copying, check the source's licence and attribution requirement first.
+1. Match the surface. A landing page teaches how to sell; it says little about a window people work in all day. For an app, open the app, a screen library or the screenshots in its documentation or store page.
+2. Look for the specific decision, not the whole page: how the navigation handles depth, how the type scale creates hierarchy, how a table shows selection, how a transition explains where a card went.
+3. Inspect the real site at desktop and phone widths when possible. A gallery card or thumbnail is not current visual evidence. When a local Chromium-based browser is present, this skill's `scripts/shot.mjs` captures desktop and phone widths headlessly into a temp folder; otherwise use the host browser tools. Keep screenshots out of the repository.
+4. Separate what you measured or saw from what the atlas page or your memory says. Label unseen judgments `not visually verified`.
+5. Extract the transferable rule in your own words. Sort each reference into **Keep** (density, composition, material, type rhythm, colour temperature, motion attitude), **Change** (subject, copy, exact layout) and **Do not copy** (brand marks, distinctive copy, claims, proprietary layouts, signature illustrations). Label each note `observed`, `provided` or `inferred`.
+6. For a whole look, study the palette roles, type roles, spacing rhythm, radius and elevation language, component states and motion feel, then rebuild those values for the new product's content. Do not republish another brand's tokens as your own brand.
+7. For an existing brand, read colours and fonts from its own stylesheet or tokens (search the CSS for hex, `rgb(`, `oklch(` and `font-family`). Never reproduce a brand palette from memory.
+8. A real object is a reference too. Name what you take from it (a colour, a proportion, the order of its fields) and what stays in the object. If you could describe the screen as "a ticket" or "a notebook", you took the skin.
+9. Licence matters only when code, fonts, icons or images will be copied into the product. Ideas need no permission; assets do. When copying, check the source's licence and attribution requirement first.
 
 ## Offering choices
 
