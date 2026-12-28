@@ -183,6 +183,37 @@ test('--peers marks signals shared by most of the category as convention and hal
   }
 });
 
+test('square and flat is a notice with no points, and goes away when the owner chose it', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'slop-flat-'));
+  const scan = (facts, ...args) => {
+    const file = join(dir, 'page.json');
+    writeFileSync(file, JSON.stringify({ url: 'https://example.test/', screenshots: [{ name: 'desktop', facts: { visible_chars: 0, fonts: [], boxes: 10, radii: { 0: 8, '12-19': 2 }, shadowed_boxes: 0, raised_boxes: 0, ...facts } }] }));
+    return JSON.parse(node('slop.mjs', ['--from', file, ...args]).stdout);
+  };
+  const has = (r) => (r.notices ?? []).some((s) => s.id === 'square-and-flat');
+  assert.ok(has(scan({})));
+  assert.ok(!has(scan({ raised_boxes: 3 })));
+  assert.ok(!has(scan({ radii: { '12-19': 6, 0: 4 } })));
+  assert.ok(!has(scan({ boxes: 4, radii: { 0: 4 } })));
+  assert.equal(scan({}).points, scan({ raised_boxes: 3 }).points);
+  const chosen = scan({}, '--chosen', 'square-and-flat');
+  assert.ok(!has(chosen));
+  assert.ok(chosen.signals.find((s) => s.id === 'square-and-flat').chosen);
+  assert.equal(chosen.chosen.score_if_counted, chosen.score);
+});
+
+test('--chosen lists a look the owner asked for without counting it', () => {
+  const alone = JSON.parse(node('slop.mjs', ['--from', FIXTURE]).stdout);
+  const r = JSON.parse(node('slop.mjs', ['--from', FIXTURE, '--chosen', 'default-font, violet-blue-gradient']).stdout);
+  assert.equal(r.signals.length, alone.signals.length);
+  assert.deepEqual(r.signals.filter((s) => s.chosen).map((s) => s.id).sort(), ['default-font', 'violet-blue-gradient']);
+  assert.equal(r.points, alone.points - 6);
+  assert.equal(r.chosen.score_if_counted, alone.score);
+  assert.ok(r.score < alone.score);
+  assert.match(node('slop.mjs', ['--from', FIXTURE, '--md', '--chosen', 'default-font']).stdout, /chosen, not counted/);
+  assert.equal(node('slop.mjs', ['--from', FIXTURE, '--chosen', 'nope']).status, 2);
+});
+
 test('calibrate reuses saved captures and reports hits and precision per signal', async () => {
   const { mkdtempSync, mkdirSync, copyFileSync, writeFileSync, rmSync } = await import('node:fs');
   const { tmpdir } = await import('node:os');
