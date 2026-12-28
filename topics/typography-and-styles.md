@@ -248,7 +248,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Piaule Catskill](../sites/piaule-catskill.md): Landscape hotel with private cabins in Catskill, New York, whose home page is one full-screen photo and a booking form written as a sentence.
 - [Pimp My Type](../sites/pimp-my-type.md): Typography advice for product and UX designers, with a free type check, font reviews, Font Friday picks and guides on pairing and design systems.
 - [Pinterest](../sites/pinterest.md): The mass-market mood-board network, with visual search and AI-image labels; API v5 needs review, official MCP not yet public.
-- [Pixel Perfect UI](../sites/pixel-perfect.md): A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
+- [Pixel Perfect UI (broken)](../sites/pixel-perfect.md): A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
 - [Playdead](../sites/playdead.md): Game studio site with a spare dark layout, narrow uppercase typography and cinematic LIMBO and INSIDE project pages.
 - [Plnty](../sites/plnty.md): An app site that uses neo-brutalism with bold colour and chunky components for a playful feel.
 - [Plomb Type](../sites/plomb-type.md): Lyon type foundry with expressive specimen pages, live text controls, extensive glyph maps and real identity examples.

@@ -160,7 +160,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [hisonrisa](../sites/hisonrisa.md): Bilingual dental clinic in Mexico City with tilted photo cards, violet accents, a treatment price calculator and WhatsApp booking.
 - [HorizonX](../sites/horizonx.md): Premium UI kits, textures, shaders and mockups for vibe coders, with React and Tailwind code, Figma and MCP.
 - [Hotel Corazón](../sites/hotel-corazon.md): Boutique hotel and rural agroturismo in Mallorca, Spain, whose site runs one red ground and one brown ink behind twelve individually named rooms.
-- [Hoverstate](../sites/hoverstate.md): Curated gallery of real website and landing page designs, filterable by category, industry, style and technology.
+- [Hoverstate (broken)](../sites/hoverstate.md): Curated gallery of real website and landing page designs, filterable by category, industry, style and technology.
 - [Huxley Saga](../sites/huxley-saga.md): A cinematic sci-fi site with scroll-driven title sequences and full-bleed 3D character renders.
 - [HyperUI](../sites/hyperui.md): Free MIT copy-paste Tailwind v4 snippets checked for keyboard, RTL and dark mode, with llms.txt, MCP and six templates.
 - [Ichiban Motorcycle](../sites/ichiban-bike.md): A single-site visual reference for restrained product storytelling with oversized color, a centered object and tightly ordered labels.

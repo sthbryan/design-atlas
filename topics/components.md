@@ -92,7 +92,7 @@ Component libraries, registries and design systems for building UI, from single 
 - [daisyUI](../sites/daisyui.md): MIT Tailwind plugin of semantic component classes and themes; llms.txt doubles as a skill, paid Blueprint MCP.
 - [DesEngs](../sites/desengs.md): Dated feed of about 106 design-engineering links (tools, libraries, essays, jobs) plus site, minimal-site and designer galleries; MIT source.
 - [Design System Checklist](../sites/design-system-checklist.md): 230 items across language, foundations, 29 components and maintenance, with shareable progress links.
-- [Design System Gallery](../sites/design-system-gallery.md): Reference that compares how public design systems build the same component, with navigation at 64 examples.
+- [Design System Gallery (broken)](../sites/design-system-gallery.md): Reference that compares how public design systems build the same component, with navigation at 64 examples.
 - [Design Systems Repo](../sites/design-systems-repo.md): An alphabetized catalog of public design systems, style guides and pattern libraries with direct links to their source sites.
 - [design.dev](../sites/design-dev.md): Free generators for DESIGN.md, AGENTS.md, CLAUDE.md and more, plus component prompts and style packs; strict terms.
 - [design.how](../sites/design-how.md): Free design systems for agents: four installable systems, nine skills, 75 visuals, Markdown docs and MIT source.
@@ -132,7 +132,7 @@ Component libraries, registries and design systems for building UI, from single 
 - [Frameblox](../sites/frameblox.md): Paid Framer UI kit with 1,400+ sections, 130+ pages and a Framer plugin; one-time licence, no refunds, Framer only.
 - [framecn](../sites/framecn.md): Editframe video scenes, captions, transitions and WebGL shader backdrops; Editframe itself is licensed by headcount.
 - [Funshader](../sites/funshader.md): Nine animated WebGL shader components, four landing pages and five heroes installed as source with the shadcn CLI.
-- [GAIA UI](../sites/gaia-ui.md): MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
+- [GAIA UI (broken)](../sites/gaia-ui.md): MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
 - [Gauge UI](../sites/gauge-ui.md): Composable SVG gauge primitives for React, where arcs, zones, ticks and needles assemble from one shared context.
 - [Genially](../sites/genially.md): Interactive content tool whose template gallery is a taxonomy lesson, organised by output type, audience and named game format.
 - [glass-lens-react](../sites/glass-lens-react.md): A React glass-surface demo showing how refractive controls behave over video, images, gradients and interface elements.
@@ -243,7 +243,7 @@ Component libraries, registries and design systems for building UI, from single 
 - [Phosphor](../sites/phosphor.md): MIT icon family of about 1,500 glyphs in six weights, from thin to duotone, with React, Vue, Flutter, Swift and web font packages.
 - [Piixpal](../sites/piixpal.md): 300+ free MIT animated UI components and templates, from pixel characters that live on the page to WebGL hero sections.
 - [Pin UI](../sites/pin-ui.md): Six playful React components rebuilt from Pinterest interface shots, installed by shadcn URL; MIT per the site terms, brand new.
-- [Pixel Perfect UI](../sites/pixel-perfect.md): A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
+- [Pixel Perfect UI (broken)](../sites/pixel-perfect.md): A free React component gallery with live previews, visual controls, source code and shadcn-compatible install commands.
 - [Planes](../sites/useplanes.md): 230+ animated React components for shadcn/ui and Next.js, shipped as React, Tailwind and Motion source.
 - [Preline UI](../sites/preline.md): Tailwind components with headless JS plugins under MIT plus Fair Use terms; agent skills, block prompts, paid hosted MCP.
 - [Prestige UI](../sites/prestige-ui.md): Animated React components and page blocks for Tailwind and Motion, installed as source with the shadcn CLI; 48 free, rest paid.

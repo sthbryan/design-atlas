@@ -51,7 +51,7 @@ How sites document components, design systems and style, for human readers and i
 - [Dembrandt](../sites/dembrandt.md): Open-source CLI and MCP server that extracts design systems from live sites, exports tokens and checks drift in CI.
 - [Design Reviewed](../sites/design-reviewed.md): Independent graphic design archive of 11,000+ artefacts, filterable by format, designer, date and movement, with occasional paid articles.
 - [Design System Checklist](../sites/design-system-checklist.md): 230 items across language, foundations, 29 components and maintenance, with shareable progress links.
-- [Design System Gallery](../sites/design-system-gallery.md): Reference that compares how public design systems build the same component, with navigation at 64 examples.
+- [Design System Gallery (broken)](../sites/design-system-gallery.md): Reference that compares how public design systems build the same component, with navigation at 64 examples.
 - [Design Tokens Community Group](../sites/design-tokens-community-group.md): W3C community group standardising design tokens and publishing the DTCG JSON format, now at its first stable version 2025.10.
 - [DESIGN.md](../sites/designmd.md): Community library of whole design systems as single markdown files, with light/dark previews, an MCP server and a CLI.
 - [Design.md Store (broken)](../sites/designmd-store.md): 51 free brand-inspired DESIGN.md packs plus clear docs on the Google DESIGN.md format; strict reuse terms.
