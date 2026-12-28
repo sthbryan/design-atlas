@@ -44,7 +44,18 @@ const AXES = {
     'technical line work: plans, sections, annotations',
     'flat shapes in few colours',
   ],
+  shape: [
+    'square corners, with colour or depth doing the grouping',
+    'one generous radius on everything people press or open',
+    'fully round controls beside straight-edged content',
+    'one small radius everywhere; shape stays unnoticed',
+    'large soft panels, with tighter corners inside them',
+    'an outline taken from an object in the subject, used once or twice',
+    'no boxes: space and alignment do the grouping',
+  ],
 };
+
+const WORK_AXES = ['ground', 'type', 'treatment', 'shape'];
 
 const HELP = `Usage: node scripts/deal.mjs --seed "<project> <date>" [options]
 
@@ -58,11 +69,14 @@ Options:
   --seed TEXT        project name and date; with no name, the sector and place
   --redeal A,B       draw these axes again (at most two), when the brief, the
                      brand or the content rules the first draw out
+  --screen KIND      page (default) deals every axis; work leaves out opening
+                     and composition, which the task decides on a table, a
+                     queue, a form, settings or any app screen
   --list             print every option of every axis
   --help             show this text
 
 Axes: ${Object.keys(AXES).join(', ')}.
-Output JSON: seed, hand {axis: option}, redealt [axis].
+Output JSON: seed, screen, hand {axis: option}, redealt [axis].
 Exit codes: 0 done, 2 bad arguments.`;
 
 function die(message) {
@@ -81,6 +95,7 @@ function hash(text) {
 const argv = process.argv.slice(2);
 let seed = null;
 let redeal = [];
+let screen = 'page';
 for (let i = 0; i < argv.length; i += 1) {
   const arg = argv[i];
   if (arg === '--help') {
@@ -89,23 +104,27 @@ for (let i = 0; i < argv.length; i += 1) {
   } else if (arg === '--list') {
     process.stdout.write(`${JSON.stringify(AXES, null, 2)}\n`);
     process.exit(0);
-  } else if (arg === '--seed' || arg === '--redeal') {
+  } else if (['--seed', '--redeal', '--screen'].includes(arg)) {
     const value = argv[i + 1];
     if (!value || value.startsWith('--')) die(`${arg} needs a value.`);
     if (arg === '--seed') seed = value.trim();
+    else if (arg === '--screen') screen = value.trim();
     else redeal = [...new Set(value.split(',').map((v) => v.trim()))];
     i += 1;
   } else die(`unknown argument ${arg}. Run --help.`);
 }
 if (!seed) die('--seed is required. Run --help.');
-const unknown = redeal.filter((a) => !AXES[a]);
-if (unknown.length) die(`unknown axis ${unknown.join(', ')}; use ${Object.keys(AXES).join(', ')}.`);
+if (!['page', 'work'].includes(screen)) die(`--screen is page or work, not ${screen}.`);
+const dealt = Object.keys(AXES).filter((axis) => screen === 'page' || WORK_AXES.includes(axis));
+const unknown = redeal.filter((a) => !dealt.includes(a));
+if (unknown.length) die(`unknown axis ${unknown.join(', ')}; use ${dealt.join(', ')}.`);
 if (redeal.length > 2) die('redeal at most two axes; with more, the hand is just your own habits again.');
 
 const PICTURES = [AXES.ground[3], AXES.opening[1], AXES.opening[6]];
 const NO_PICTURES = AXES.treatment[1];
 const hand = {};
-for (const [axis, options] of Object.entries(AXES)) {
+for (const axis of dealt) {
+  const options = AXES[axis];
   const first = hash(`${seed}\u0000${axis}`) % options.length;
   const step = 1 + (hash(`${seed}\u0000${axis}\u0000again`) % (options.length - 1));
   const needsPictures = Object.values(hand).some((option) => PICTURES.includes(option));
@@ -117,4 +136,4 @@ for (const [axis, options] of Object.entries(AXES)) {
   }
   hand[axis] = options[drawn];
 }
-process.stdout.write(`${JSON.stringify({ seed, hand, redealt: redeal }, null, 2)}\n`);
+process.stdout.write(`${JSON.stringify({ seed, screen, hand, redealt: redeal }, null, 2)}\n`);
