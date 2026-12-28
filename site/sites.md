@@ -7,6 +7,8 @@ description: Every reviewed site in the atlas as one filterable list, with its v
 import AtlasSiteIndex from "./.vitepress/theme/components/AtlasSiteIndex.vue"
 </script>
 
-# The shelves
+<AtlasSiteIndex>
 
-<AtlasSiteIndex />
+# Sites
+
+</AtlasSiteIndex>
