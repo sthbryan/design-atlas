@@ -122,12 +122,11 @@ components:
     typography: "{typography.label}"
     height: 64px
   search-field:
-    backgroundColor: "{colors.surface-raised}"
+    backgroundColor: "{colors.bg}"
     textColor: "{colors.text}"
-    typography: "{typography.body}"
-    rounded: "{rounded.md}"
-    height: 40px
-    padding: 0px 12px
+    typography: "{typography.quote}"
+    height: 52px
+    padding: 0px
   button:
     backgroundColor: "{colors.surface-raised}"
     textColor: "{colors.text}"
@@ -253,7 +252,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | accent | #2F2E2C | #ECECEC | 0.301 0.004 85 | Text links, current-page mark in the nav | text on bg 13.22:1 / 15.86:1; text on surface 12.23:1 / 14.73:1; text on surface-raised 13.57:1 / 13.47:1 |
 | accent-strong | #0F0F0E | #FFFFFF | 0.168 0.002 107 | Link hover, search-match text | text on bg 18.69:1 / 18.73:1; text on accent-soft 15.65:1 / 12.27:1 |
 | accent-soft | #E9E8E5 | #353535 | 0.931 0.004 91 | Button hover, selected search result |  |
-| sepia | #8A5A2E | #C99A6A | 0.511 0.087 61 | Home only, as a small mark: the italic title word and topic counts | text on bg 5.71:1 / 7.42:1 |
+| sepia | #8A5A2E | #C99A6A | 0.511 0.087 61 | Small marks on the home (the italic title word, topic counts) and the rule of a field in use | text on bg 5.71:1 / 7.42:1 |
 | focus | #141414 | #F1EFEA | 0.191 0.000 90 | Focus ring only | ui on bg 17.96:1 / 16.30:1; ui on surface 16.60:1 / 15.15:1; ui on surface-raised 18.42:1 / 13.85:1 |
 | success | #2C6A3C | #8FD09E | 0.471 0.098 150 | Ship licence badge | text on bg 6.33:1 / 10.42:1; text on success-soft 5.53:1 / 7.52:1 |
 | success-soft | #E1F1E3 | #1E3324 | 0.942 0.025 149 | Ship badge fill |  |
@@ -307,22 +306,22 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 - There is no sidebar. The nav, the home index, the topic wall and the footer reach every page.
 - Two columns, 5 to 7, for a name and its text, and for the print and the index on the home.
 - Lists: a labelled search field, a live count, a row of filters, the legend and rows. 50 rows show first and more on request.
-- Density: rows at least 48px with 18px padding; controls 32px, 44px on coarse pointers; search field 40px on hubs and 56px on the shelves.
+- Density: rows at least 48px with 18px padding; controls 32px, 44px on coarse pointers; search fields and filters 52 and 60px everywhere.
 
 ## Elevation and depth
 
-- No shadows on the page, the search palette or filter lists. Papers sit flat beside each other; controls use `surface-raised` with a 1px edge.
+- No shadows on the page, the search palette or filter lists. Papers sit flat beside each other; lists that open use `surface-raised` with a 1px edge.
 
 ## Shapes
 
-- Papers, prints, spines and rows are square. `sm` 4px on badges, inline code and keys; `md` 6px on every control (search field, filters, buttons, lists that open from them) and on code blocks; `lg` 10px on the home paths, the example session window and the terminal of the Studio demo.
+- Papers, prints, spines, rows, fields, filters and the search palette are square. `sm` 4px on badges, inline code and keys; `md` 6px on buttons and code blocks; `lg` 10px on the visit link of a review, the example session window and the terminal of the Studio demo.
 
 ## Components
 
 | Component | Tokens | States |
 |---|---|---|
 | Link | `link`, underline offset 0.15em | `link-hover`; focus ring |
-| Filter | `button` shape: 6px, `border-control` edge, muted facet name and value in label weight, chevron | Set: `text` edge and a clear button; opens a list of options with counts on `surface-raised`; arrow keys, Home, End, typing a name, Enter, Escape returns focus; the list opens toward the side with room; value in the URL |
+| Filter | One column of a strip between two `border-control` rules, split by `border` lines: the facet in muted body-sm over its value in Besley, chevron at the end; two columns on phones | Hover on `surface`; set: 2px `text` mark below and a clear button; opens a list of options with counts on `surface-raised`; arrow keys, Home, End, typing a name, Enter, Escape returns focus; the list opens toward the side with room; value in the URL |
 | Reset all | Muted underlined text | Shown only while something is filtered |
 | Nav | `nav`; Topics, Sites, Skills, DESIGN.md, search, theme switch, GitHub | Current: 2px bar under the label. Over the cover or a paper band it is transparent and takes the ink; it gets the page ground on scroll |
 | Print | `AtlasPlate.vue` fills a box that sets `--paper` and `--ink`; credit in 12px beside it, linked to the museum where it isn't inside another link | Drawn when it comes near the window; static |
@@ -335,12 +334,12 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Pair | What to take on the topic's paper beside what to avoid on `night` | Stacks on phones |
 | Shelves | `shelves`: one spine per site; the paper of its first topic, height from its verdict | Pointing lifts a spine and names it; searching or filtering dims the rest and shrinks the shelves. Hidden from assistive technology, which uses the list |
 | Skill band | `print-*` with the phrase you would say in `quote` | Prints alternate sides; stacked on phones |
-| Search field | `search-field`, `border-control` edge, visible label; on the shelves a 2px rule and `quote` type | Edge turns `focus` while typing, `paper-ochre` on the shelves; icon-only clear button with a name; query in `?q=` |
+| Search field | `search-field`: no box, a 2px `text` rule under Besley 500 at 22 to 28px, with a label; the same on the home, the site list, the topics and the search palette | The rule turns `sepia` while typing, `paper-ochre` on the shelves; icon-only clear button with a name; query in `?q=` |
 | Result count | body-sm, `role="status"` | "1,321 sites", "2 sites found" |
 | Gazetteer row | `gazetteer-row`: a bar in the paper of the first topic, name, description, then four slots in a fixed order: verdict, licence class, agent channels and reviewed date | The whole row opens the review; the name underlines on hover and the focus ring goes round the row; rows out of view skip layout with `content-visibility` but stay in the page; stale and broken rows add a badge |
 | Legend | Muted body-sm above each list | Explains the three licence glyphs |
 | Code | `code-block`, `code-inline` | "Copy" in `night-muted` at the top right, always visible; a light ground on hover; reads "Copied" after a click |
-| Search palette | VitePress local search with `border-control` edges, no shadow | Results are ruled rows; selection on `accent-soft`; matches underlined, whole words only |
+| Search palette | VitePress local search as a square sheet with a `border-control` edge and the search field on top; the nav opens it from a word on a 1px rule | Results are ruled rows; selection on `accent-soft`; matches underlined, whole words only |
 | Button | `button`, `border-control` edge | `button-hover`; press scale; 44px on coarse pointers |
 | Home paths | `button-primary` and an outlined link, 48px | `button-primary-hover`; stretch on narrow screens |
 | Home plate | Full-bleed engraving drawn by `public/plate.js` with Atkinson dithering at device-pixel resolution; copy on the left and the scene on the right, never under the text; edges dissolve through the dither; caption like a wall label | Static under reduced motion; no pointer spotlight on touch |
@@ -391,7 +390,7 @@ Test at 320, 390, 768 and 1280px plus 200% zoom, with no horizontal scroll at 32
 - Do: keep the four slots in order on every list, with a legend above.
 - Do: keep the query and filters in the URL and show a live count.
 - Do: derive every count, date and version on a page from the catalog, Git or the plugin manifest.
-- Do: give every new control the 6px `button` shape and `border-control` edge.
+- Do: set a field on a 2px rule and give every button the 6px `button` shape.
 - Do: keep faces and heads inside the frame of a print at every width, and lit rather than in negative on the cover in dark mode.
 - Don't: show screenshots, logos or favicons of reviewed sites, or put site lists in cards.
 - Don't: put text over a print, or use a paper as decoration away from its topic or skill (paper green for the latest sites is the one exception).
