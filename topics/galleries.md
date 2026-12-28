@@ -147,7 +147,7 @@ Places to search for references: each entry gathers many sites so you can compar
 - [Historic New England Wallpaper](../sites/historic-new-england-wallpaper.md): Collection of historic wallpapers at Historic New England, documenting patterns, colours and production from the 18th to 20th centuries.
 - [History of Advertising Trust](../sites/history-of-advertising-trust.md): UK archive of British advertising heritage with commercials, print ads, brand archaeology and research services.
 - [Hover States](../sites/hover-states.md): An archive of about 1,775 experimental sites since 2012, each with a short note on its interaction and credits.
-- [Hoverstate](../sites/hoverstate.md): Curated gallery of real website and landing page designs, filterable by category, industry, style and technology.
+- [Hoverstate (broken)](../sites/hoverstate.md): Curated gallery of real website and landing page designs, filterable by category, industry, style and technology.
 - [Httpster](../sites/httpster.md): A large gallery of website captures with separate filters for visual styles and site types, linking each reference to its live source.
 - [HUDS+GUIS](../sites/huds-and-guis.md): Editorial archive of fictional interfaces from film, TV, games and concepts, with articles, interviews, podcasts and design insights.
 - [Icon Museum](../sites/icon-museum.md): A hand-picked archive of 245 crafted iOS app icons with copyable palettes, designer credits and redesign history.

@@ -11,7 +11,8 @@ pricing: free
 licence: Browsing is free without an account; saving bookmarks and submitting a site need one. Terms keep all rights with the underlying design owners, so treat featured work as look-only.
 licence_class: proprietary-free
 reviewed: 2026-11-28
-status: active
+status: broken
+note: The domain registration has expired and the address shows the registrar's parking page with HTTP 200 (checked 2026-12-28).
 related: [godly, recent-design, siteinspire]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [landing-pages](../topics/landing-pages.md)

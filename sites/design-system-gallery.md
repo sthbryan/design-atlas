@@ -11,7 +11,8 @@ pricing: free
 licence: Not stated (free to browse; it curates examples from other design systems rather than licensing them)
 licence_class: not-stated
 reviewed: 2026-11-29
-status: active
+status: broken
+note: The site answers HTTP 522 (Cloudflare connection timed out) (checked twice, 2026-12-28).
 related: [component-gallery, navbar-gallery, navbar-design]
 ---
 [← Atlas](../site/home.md) · Topics: [navigation](../topics/navigation.md), [components](../topics/components.md), [documentation](../topics/documentation.md)

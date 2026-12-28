@@ -11,7 +11,8 @@ pricing: free
 licence: Free and MIT-licensed in the `theexperiencecompany/gaia-ui` repository. The site listed 39 components at review; the project labels itself beta and says APIs may change before v1.
 licence_class: open-source-permissive
 reviewed: 2026-09-29
-status: active
+status: broken
+note: Vercel reports the deployment as disabled (HTTP 402, DEPLOYMENT_DISABLED), so the site and its registry URLs do not load. The MIT source is still in the GitHub repository `theexperiencecompany/gaia-ui` (checked 2026-12-28).
 related: [shadcn-ui, magic-ui, 21st-dev]
 ---
 [← Atlas](../site/home.md) · Topics: [ai-interfaces](../topics/ai-interfaces.md), [components](../topics/components.md), [agents-and-prompts](../topics/agents-and-prompts.md)

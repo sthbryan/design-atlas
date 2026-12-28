@@ -96,7 +96,7 @@ Sites built to be consumed directly by coding agents, through an MCP server, an 
 - [Fragiola](../sites/fragiola.md): Headless components and libraries for React, Vue, Angular and Svelte: primitives, dockable, data grid, dnd, calendar, gantt, charts, MCP and skills.
 - [Framer](../sites/framer.md): Canvas website builder and host with an in-app agent, skills, MCP server preview, and a bridge that lets Claude Code or Codex edit projects on branches.
 - [Frontify](../sites/frontify.md): Brand management platform for guidelines, assets and templates, with an MCP server and API for brand-aware agents.
-- [GAIA UI](../sites/gaia-ui.md): MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
+- [GAIA UI (broken)](../sites/gaia-ui.md): MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
 - [getdesign.md](../sites/getdesign-md.md): ~73 free MIT brand-analysis DESIGN.md files with previews and a one-command CLI install.
 - [GetIllustrations](../sites/getillustrations.md): Library of 130,000+ vector illustrations and icons in many styles, with free assets, paid licences, MCP and a REST API.
 - [GetLayers](../sites/getlayers.md): Paid library of WebGL scenes, gradients and cinematic templates, each copied as one prompt; MCP needs the top tier.

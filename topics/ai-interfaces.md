@@ -55,7 +55,7 @@ Interfaces for AI products: chat and agent components, patterns for oversight an
 - [Flowstep](../sites/flowstep.md): Agent-ready design canvas that imports live components from code, lets agents propose real screens and ships kept changes as a PR.
 - [Fluid Functionalism](../sites/fluid-functionalism.md): Spring-driven shadcn registry (Radix or Base UI) with proximity hover, AI chat parts and copy prompts.
 - [Fuser](../sites/fuser.md): A polished recipe page explains an image workflow with a connected input, recipe and output diagram.
-- [GAIA UI](../sites/gaia-ui.md): MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
+- [GAIA UI (broken)](../sites/gaia-ui.md): MIT, shadcn-compatible React components for AI assistants, with documented registry installation and a focused agent-app visual language.
 - [Google Antigravity](../sites/antigravity.md): Google's agent platform site with an oversized headline, a product family for app, IDE, CLI and SDK, and use-case pages.
 - [Google Stitch](../sites/stitch.md): Google's AI interface design tool with a canvas, design-to-code output, an MCP server and an Apache-licensed skills repo.
 - [Halaska UI](../sites/halaska-ui.md): MIT React kit for AI products, pairing live sample screens with reusable interaction patterns and components.

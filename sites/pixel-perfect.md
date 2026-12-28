@@ -8,10 +8,11 @@ topics: [components, motion, typography-and-styles]
 verdict: useful
 agent: [registry]
 pricing: free
-licence: The site offers free browsing and component install commands and suggests a $3 donation at review to support maintenance. Its linked GitHub repository had no named licence at review, so code reuse terms are not stated.
-licence_class: not-stated
+licence: The site offers free browsing and component install commands and suggests a $3 donation at review to support maintenance. The linked GitHub repository added an MIT licence in October 2026 (checked 2026-12-28).
+licence_class: open-source-permissive
 reviewed: 2026-09-27
-status: active
+status: broken
+note: The domain has expired, so the gallery and its install commands do not load. The source is still in the GitHub repository `vansh-nagar/Pixel-Perfect` (checked 2026-12-28).
 related: [motion-primitives, aceternity-ui, nexvyn-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md), [typography-and-styles](../topics/typography-and-styles.md)
@@ -32,11 +33,11 @@ The [Blocks gallery](https://www.pixel-perfect.space/blocks) shows multiple comp
 
 ## Using it with agents
 
-The component registry is the published agent-friendly channel: individual cards expose install commands and source. No MCP server, `llms.txt`, CLI or separate HTTP API was found in the reviewed navigation. The linked [GitHub repository](https://github.com/vansh-nagar/Pixel-Perfect) is public, but has no named licence in its root files; treat code as look-only until a licence is provided.
+The component registry is the published agent-friendly channel: individual cards expose install commands and source. No MCP server, `llms.txt`, CLI or separate HTTP API was found in the reviewed navigation. The linked [GitHub repository](https://github.com/vansh-nagar/Pixel-Perfect) is public and has had an MIT licence file since October 2026.
 
 ## Watch out for
 
-The gallery is primarily a showcase, so inspect each component's source, dependencies and responsive behavior before adopting it. A free install command does not grant reuse rights when the repository has no stated licence. The site invites a $3 donation; no paid feature tier was presented at review.
+The gallery is primarily a showcase, so inspect each component's source, dependencies and responsive behavior before adopting it. The MIT licence covers the repository; check the origin of any third-party asset a component uses. The site invites a $3 donation; no paid feature tier was presented at review.
 
 ## Reusable ideas
 

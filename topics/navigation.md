@@ -21,7 +21,7 @@ Navbars, menus and wayfinding patterns: how to structure the thing every page ne
 
 <!-- atlas:sources:start -->
 - [A1](../sites/a1-gallery.md): A curated gallery of live websites, full pages and individual sections, with visual filters and measured design details.
-- [Design System Gallery](../sites/design-system-gallery.md): Reference that compares how public design systems build the same component, with navigation at 64 examples.
+- [Design System Gallery (broken)](../sites/design-system-gallery.md): Reference that compares how public design systems build the same component, with navigation at 64 examples.
 - [Dev Libraries](../sites/devdesignlibrary.md): Index of 1,407 navigation components from 92 open-source UI libraries, each with its licence and install command.
 - [DevDojo](../sites/devdojo.md): Inspiration library of 3,960 real website sections with a public JSON API, plus fonts and design styles.
 - [Droppy Code](../sites/droppy-code.md): A native Mac coding-agent app presented through detailed interface walkthroughs and a Liquid Glass visual system.
