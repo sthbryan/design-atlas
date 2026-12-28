@@ -128,10 +128,15 @@ onBeforeUnmount(() => {
       <h1 v-if="i === 0" :id="`atlas-plate-${plate.name}`" class="atlas-plate-title">The library of <em>design</em></h1>
       <p v-else :id="`atlas-plate-${plate.name}`" class="atlas-plate-title" role="heading" aria-level="1">The library of <em>design</em></p>
       <p class="atlas-plate-lede">Websites, interface patterns, tools and agent skills, each reviewed for what works, where it falls short and what you can reuse.</p>
-      <div class="atlas-plate-ways">
-        <a href="/sites/">Explore sites</a>
-        <a href="/topics/">Browse topics</a>
-      </div>
+      <form class="atlas-plate-find" action="/sites/" method="get" role="search" :aria-labelledby="`atlas-find-${plate.name}-label`">
+        <label :id="`atlas-find-${plate.name}-label`" :for="`atlas-find-${plate.name}`">What do you need?</label>
+        <input :id="`atlas-find-${plate.name}`" type="search" name="q" autocomplete="off" spellcheck="false" placeholder="portfolio, icons, mcp" />
+        <button type="submit">Find sites</button>
+      </form>
+      <p class="atlas-plate-ways">
+        <a href="/sites/">See every site</a>
+        <a href="/topics/">Browse by topic</a>
+      </p>
     </div>
     <p class="atlas-plate-caption">
       {{ plate.caption[0] }}<br>
