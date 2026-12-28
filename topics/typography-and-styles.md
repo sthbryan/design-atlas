@@ -42,7 +42,7 @@ Type treatments, colour and spacing tokens, and whole visual styles for interfac
 - [Armin Unruh](../sites/armin-unruh.md): An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
 - [Art of the Title](../sites/art-of-the-title.md): Archive and editorial site about title sequences, with films, interviews, designer and studio credits and an RSS feed.
 - [ArtCenter Spring 2025 Grad Show](../sites/artcenter-grad-show-spring-2025.md): A clean, searchable graduate portfolio catalogue with department routes, term filters and individual project pages.
-- [Ashutosh Tiwari](../sites/ashutosh-tiwari.md): A long-form developer portfolio framed by a wide illustrated hero, dashed grid rules, project cards and a command palette.
+- [Ashutosh Tiwari (broken)](../sites/ashutosh-tiwari.md): A long-form developer portfolio framed by a wide illustrated hero, dashed grid rules, project cards and a command palette.
 - [Athrix](../sites/athrix.md): Developer portfolio with an editorial serif headline, dotted page grid and pale botanical accents.
 - [Atmos](../sites/atmos.md): OKLCH palette workspace with shade, gamut and contrast tools for building UI color systems.
 - [Axis-Praxis](../sites/axis-praxis.md): Browser playground for variable fonts, with sliders for axes, fit-to-width and layout demos for testing real fonts.

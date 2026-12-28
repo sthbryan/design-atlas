@@ -44,7 +44,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Armin Unruh](../sites/armin-unruh.md): An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
 - [Artboard Studio](../sites/artboard-studio.md): Browser mockup editor with 5,000+ device, apparel, packaging, print and branding scenes, video mockups, a Figma plugin and AI generation.
 - [Ashish Gogula](../sites/ashish-gogula.md): A restrained design engineer portfolio that presents a short profile beside a row of live media and visual widgets.
-- [Ashutosh Tiwari](../sites/ashutosh-tiwari.md): A long-form developer portfolio framed by a wide illustrated hero, dashed grid rules, project cards and a command palette.
+- [Ashutosh Tiwari (broken)](../sites/ashutosh-tiwari.md): A long-form developer portfolio framed by a wide illustrated hero, dashed grid rules, project cards and a command palette.
 - [Astra Nova](../sites/astranova.md): A sci-fi game ecosystem site with portal-entry interaction and layered lore panels over Unreal-style key art.
 - [Athrix](../sites/athrix.md): Developer portfolio with an editorial serif headline, dotted page grid and pale botanical accents.
 - [Atomic Heart](../sites/atomic-heart.md): Mundfish's atompunk game site with retro space-program chrome, red graphics, and badge emblem iconography.
