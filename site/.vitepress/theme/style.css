@@ -2191,6 +2191,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 .skill-tabs {
   display: flex;
   gap: var(--space-xl);
+  padding-top: var(--space-xl);
   margin-bottom: var(--space-xl);
 }
 
