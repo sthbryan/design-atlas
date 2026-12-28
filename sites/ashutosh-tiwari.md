@@ -11,7 +11,8 @@ pricing: free
 licence: The footer says all rights reserved. A linked `llm.txt` is visible, but the browser could not open it at review.
 licence_class: proprietary-free
 reviewed: 2026-09-30
-status: active
+status: broken
+note: The domain registration has expired and the address shows the registrar's parking page with HTTP 200 (checked 2026-12-27).
 related: [animesh-thakur, wall-of-portfolios]
 ---
 [← Atlas](../site/home.md) · Topics: [inspiration](../topics/inspiration.md), [typography-and-styles](../topics/typography-and-styles.md)
