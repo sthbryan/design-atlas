@@ -25,6 +25,9 @@ Options:
                      in the same category; a signal that fires on half of them
                      or more is that category's convention, is marked
                      convention: true and counts half
+  --chosen ID,ID     signals for a look the owner asked for, in their own words;
+                     each one is still listed, marked chosen: true, and adds
+                     no points
   --compare FILE     compare with an earlier slop.mjs JSON of the same page and
                      add a delta: score change, signals fixed, new and remaining
   --help             show this text
@@ -32,7 +35,9 @@ Options:
 Output JSON: url, score (0 to 100, higher is more generic), band, points,
 signals [{id, category, severity, title, evidence, fix}], categories,
 screenshots [{name, file}], summary, and incomplete {viewports, note} when a
-viewport has missing or cut-short facts. With --compare also delta
+viewport has missing or cut-short facts. With --chosen also chosen {signals,
+score_if_counted}. notices [{id, title, evidence, fix}] lists looks that good and
+generic pages share: they add no points, so ask the owner if they chose them. With --compare also delta
 {before, after, change, fixed, added, remaining}.
 
 Exit codes: 0 scored, 2 bad arguments, 3 to 4 capture failed or has no usable facts.`;
@@ -43,13 +48,13 @@ function die(code, message) {
 }
 
 function parseArgs(argv) {
-  const opts = { url: null, local: false, wait: '2500', out: null, md: false, from: null, compare: null, peers: null, help: false };
+  const opts = { url: null, local: false, wait: '2500', out: null, md: false, from: null, compare: null, peers: null, chosen: null, help: false };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--help') opts.help = true;
     else if (arg === '--local') opts.local = true;
     else if (arg === '--md') opts.md = true;
-    else if (arg === '--wait' || arg === '--out' || arg === '--from' || arg === '--compare' || arg === '--peers') {
+    else if (arg === '--wait' || arg === '--out' || arg === '--from' || arg === '--compare' || arg === '--peers' || arg === '--chosen') {
       const value = argv[i + 1];
       if (value === undefined) die(2, `${arg} needs a value.`);
       opts[arg.slice(2)] = value;
@@ -221,6 +226,11 @@ const DETECTORS = {
     return f.boxes >= 8 && round / f.boxes > 0.6 ? `${round} of ${f.boxes} boxes have 12px or more radius` : null;
   },
   'shadow-everywhere': (f) => (f.boxes >= 8 && f.shadowed_boxes / f.boxes > 0.5 ? `${f.shadowed_boxes} of ${f.boxes} boxes have a shadow` : null),
+  'square-and-flat': (f) => {
+    const square = (f.radii?.['0'] || 0) + (f.radii?.['1-5'] || 0);
+    const raised = f.raised_boxes ?? f.shadowed_boxes ?? 0;
+    return f.boxes >= 8 && square / f.boxes >= 0.7 && raised / f.boxes <= 0.05 ? `${square} of ${f.boxes} boxes have square corners and ${raised} have a shadow` : null;
+  },
   'glass-everywhere': (f) => (f.backdrop_blur >= 6 ? `${f.backdrop_blur} elements use backdrop-filter` : null),
   'em-dash-density': (f) => {
     if (!f.visible_chars) return null;
@@ -315,7 +325,9 @@ function band(score) {
   return CATALOGUE.scale.bands.find((b) => score >= b.min && score <= b.max) ?? CATALOGUE.scale.bands.at(-1);
 }
 
-export function scoreShots(shots, peerShots = []) {
+const scoreOf = (points) => Math.round(100 * (1 - Math.exp(-points / 16)));
+
+export function scoreShots(shots, peerShots = [], chosenIds = []) {
   const peerHits = new Map();
   for (const peer of peerShots) for (const sig of scoreShots(peer).signals) peerHits.set(sig.id, (peerHits.get(sig.id) || 0) + 1);
   const convention = new Set(peerShots.length >= 3 ? [...peerHits].filter(([, n]) => n * 2 >= peerShots.length).map(([id]) => id) : []);
@@ -334,13 +346,17 @@ export function scoreShots(shots, peerShots = []) {
     }
   }
   if (found.has('neon-on-dark')) found.delete('dark-acid-accent');
-  const signals = [...found.values()].map((s) => (convention.has(s.id) ? { ...s, convention: true } : s)).sort((a, b) => b.severity - a.severity);
-  const points = signals.reduce((n, s) => n + (s.convention ? s.severity / 2 : s.severity), 0);
-  const score = Math.round(100 * (1 - Math.exp(-points / 16)));
+  const notices = [...found.values()].filter((s) => s.scored === false && !chosenIds.includes(s.id));
+  const signals = [...found.values()].filter((s) => s.scored !== false || chosenIds.includes(s.id)).map((s) => ({ ...s, ...(convention.has(s.id) ? { convention: true } : {}), ...(chosenIds.includes(s.id) ? { chosen: true } : {}) })).sort((a, b) => b.severity - a.severity);
+  const sum = (list) => list.reduce((n, s) => n + (s.convention ? s.severity / 2 : s.severity), 0);
+  const counted = signals.filter((s) => !s.chosen);
+  const points = sum(counted);
+  const total = CATALOGUE.signals.filter((s) => s.scored !== false).length;
+  const score = scoreOf(points);
   const categories = {};
-  for (const s of signals) categories[s.category] = (categories[s.category] || 0) + s.severity;
+  for (const s of counted) categories[s.category] = (categories[s.category] || 0) + s.severity;
   const b = band(score);
-  const own = signals.filter((s) => !s.convention);
+  const own = counted.filter((s) => !s.convention);
   const spread = new Set(own.map((s) => s.category)).size;
   const confidence = own.length >= 6 && spread >= 3 ? 'high' : own.length >= 3 && spread >= 2 ? 'medium' : 'low';
   return {
@@ -353,11 +369,13 @@ export function scoreShots(shots, peerShots = []) {
     points,
     confidence,
     confidence_meaning: confidence === 'low' ? !signals.length ? 'no mechanical tells; the scan cannot see everything, so confirm on screen' : 'few tells of its own, or all in one category: could be chance or a deliberate choice; confirm on screen before calling the page generic' : confidence === 'medium' ? 'a few tells across categories: likely a pattern, still confirm each on screen' : 'many tells across several categories: a clear cluster',
-    signals: signals.map(({ id, category, severity, title, evidence, fix, viewport, convention: conv }) => ({ id, category, severity, title, evidence, fix, viewport, ...(conv ? { convention: true } : {}) })),
+    signals: signals.map(({ id, category, severity, title, evidence, fix, viewport, convention: conv, chosen }) => ({ id, category, severity, title, evidence, fix, viewport, ...(conv ? { convention: true } : {}), ...(chosen ? { chosen: true } : {}) })),
+    ...(chosenIds.length ? { chosen: { signals: chosenIds, score_if_counted: scoreOf(sum(signals.filter((s) => s.scored !== false))) } } : {}),
+    ...(notices.length ? { notices: notices.map(({ id, title, evidence, fix, viewport }) => ({ id, title, evidence, fix, viewport })) } : {}),
     ...(peerShots.length ? { peers: { count: peerShots.length, convention: [...convention] } } : {}),
     categories,
     screenshots: (shots.screenshots ?? []).map((s) => ({ name: s.name, file: s.file, width: s.width })),
-    summary: `${score}/100 (${b.name}) from ${signals.length} of ${CATALOGUE.signals.length} signals. Mechanical layer only: run the jury for judgement.`,
+    summary: `${score}/100 (${b.name}) from ${counted.length} of ${total} signals${signals.length > counted.length ? `, ${signals.length - counted.length} more chosen by the owner` : ''}. Mechanical layer only: run the jury for judgement.`,
   };
 }
 
@@ -366,8 +384,9 @@ function markdown(r) {
   if (!r.signals.length) lines.push('No mechanical signals found. The jury decides the rest.');
   else {
     lines.push('| Severity | Signal | Evidence | Fix |', '|---|---|---|---|');
-    for (const s of r.signals) lines.push(`| ${s.severity}${s.convention ? ' (convention, half)' : ''} | ${s.title} | ${s.evidence.replace(/\|/g, '/')} | ${s.fix} |`);
+    for (const s of r.signals) lines.push(`| ${s.severity}${s.chosen ? ' (chosen, not counted)' : s.convention ? ' (convention, half)' : ''} | ${s.title} | ${s.evidence.replace(/\|/g, '/')} | ${s.fix} |`);
   }
+  for (const n of r.notices ?? []) lines.push('', `Not scored, ask the owner: ${n.title}. ${n.evidence}. ${n.fix}`);
   if (r.delta) lines.push('', `Before ${r.delta.before}, after ${r.delta.after} (${r.delta.change >= 0 ? '+' : ''}${r.delta.change}). Fixed: ${r.delta.fixed.join(', ') || 'none'}. New: ${r.delta.added.join(', ') || 'none'}.`);
   lines.push('', 'Screenshots:', ...r.screenshots.map((s) => `- ${s.name}: ${s.file}`));
   return `${lines.join('\n')}\n`;
@@ -379,6 +398,8 @@ if (process.argv[1] && realpathSync(fileURLToPath(import.meta.url)) === realpath
     process.stdout.write(`${HELP}\n`);
     process.exit(0);
   }
+  const chosen = (opts.chosen ?? '').split(',').map((id) => id.trim()).filter(Boolean);
+  for (const id of chosen) if (!CATALOGUE.signals.some((s) => s.id === id)) die(2, `unknown signal ${id} in --chosen. Use the ids in references/signals.json.`);
   let peers = [];
   if (opts.peers) {
     let files;
@@ -392,7 +413,7 @@ if (process.argv[1] && realpathSync(fileURLToPath(import.meta.url)) === realpath
   if (blocked.length && !shots.screenshots.length) die(4, `this is a block or error page, not the site: ${blocked[0].blocked}. Nothing was scored.`);
   const usable = shots.screenshots.filter((s) => s.facts && !s.facts.error);
   if (!usable.length) die(4, `no viewport has usable facts: ${shots.screenshots?.map((s) => s.facts?.error).filter(Boolean).join('; ') || 'capture with shot.mjs --facts'}.`);
-  const result = scoreShots(shots, peers);
+  const result = scoreShots(shots, peers, chosen);
   const partial = [...blocked, ...shots.screenshots.filter((s) => !s.facts || s.facts.error || s.facts.truncated)].map((s) => s.name);
   if (partial.length) result.incomplete = { viewports: partial, note: 'facts are missing or cut short here, so signals can be missed and the score can read low' };
   if (opts.compare) {

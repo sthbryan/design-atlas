@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21",
+  "version": "2026-12-28",
   "scale": {
     "points_to_score": "score = round(100 * (1 - exp(-points / 16)))",
     "bands": [
@@ -147,6 +147,14 @@
       "severity": 1,
       "title": "Soft shadow on most containers",
       "fix": "Separate with space and alignment first; keep elevation for things that float."
+    },
+    {
+      "id": "square-and-flat",
+      "category": "components",
+      "severity": 1,
+      "scored": false,
+      "title": "Square corners and no depth on almost every container",
+      "fix": "If nobody chose it, give the parts people press or open a shape or some depth that comes from the subject; if the owner chose it, keep it and record it in ATLAS.md."
     },
     {
       "id": "glass-everywhere",

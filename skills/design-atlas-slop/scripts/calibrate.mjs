@@ -108,7 +108,7 @@ for (const [name, group] of groups) {
     try { shots = JSON.parse(readFileSync(j.file, 'utf8')); } catch { return { set: name, url: j.url, failed: true }; }
     if (shots.screenshots?.some((s) => s.blocked) || !shots.screenshots?.some((s) => s.facts && !s.facts.error)) return { set: name, url: j.url, failed: true };
     const r = scoreShots(shots);
-    for (const s of r.signals) {
+    for (const s of [...r.signals, ...(r.notices ?? [])]) {
       const h = hits.get(s.id) || { designed: 0, builder: 0 };
       h[role] += 1;
       hits.set(s.id, h);
