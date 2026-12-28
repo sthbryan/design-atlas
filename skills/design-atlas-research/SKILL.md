@@ -14,7 +14,7 @@ Use this skill to find a few real designs in the atlas, study what makes them wo
 Defaults:
 
 - You may borrow structure, hierarchy, rhythm, type scale, spacing, colour roles and motion timing without asking. Copying prose, code, images or brand marks is different, and licences apply only to that.
-- Name the source of every pattern in the brief, so the user can go back and look.
+- Name the source of every pattern in the brief, so the user can go back and look. Include the capture or the link of each one, because the user may point at a reference before they can describe what they want.
 
 ## Capabilities
 
@@ -56,6 +56,8 @@ Tell the user which location you used. A snapshot is current only up to its `abo
 ### 1. Classify the task
 
 When the design joins a product that already has a look, take that look as fixed. Search only for what the product hasn't solved, such as structure, flow or states, return two or three references without a wildcard or style files, and write the Direction lines from the product's own values. If you can't see the product, ask for a link or a screenshot; when nobody can answer, leave those values out and say they come from the product.
+
+When a visual direction is open, start from the user's own taste. Use what they told the builder skill, the project's `ATLAS.md` when there is one, or, when you were called directly and nobody asked yet, one short message: an example they like, what about it, and what they don't want. An example they give takes the lead slot. Leave out anything `ATLAS.md` lists as rejected.
 
 Map the request to one to three hubs.
 

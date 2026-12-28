@@ -63,7 +63,7 @@ Use the project's styling system. Build with the project's existing component an
 
 ### 2. Choose a direction from references
 
-Skip this step if DESIGN.md already sets the direction and the request fits inside it.
+Skip this step if DESIGN.md already sets the direction and the request fits inside it. When the direction is open and `design-atlas-studio` is installed, that skill talks with the user and draws the mockups; come back here at step 3 with the chosen one. Without it, first ask in one message what the user has in mind, for an example they like, what to avoid and how many versions to compare, unless they already said.
 
 1. Name the surface: marketing, product or reading. [references/direction.md](references/direction.md) gives each one its own density and expression budget.
 2. Reuse a supplied Atlas brief and its observations. For missing research, use the `design-atlas-research` skill if it is installed, or else the fallback in [references/direction.md](references/direction.md). Keep the design decision and the build yourself.
@@ -94,7 +94,7 @@ If the user left the direction to you and has not reviewed it, label the report 
 Before code, answer in writing: would a generic prompt for this surface produce the same plan? Run the check even when the brief names a style, and compare against that style's stock version.
 
 1. Write the default plan in three lines. If the brief names a style (brutalist, glass, Y2K, pixel, luxury and so on), start from that style's stock version in the Named styles table of [references/direction.md](references/direction.md). If it does not, start from the surface fingerprints in the same file.
-2. Compare your plan with the default on six axes: page structure, type, palette, signature element, imagery and motion. An axis the default says nothing about is not a match. Put the comparison in your reply, one line per axis.
+2. Compare your plan with the default on seven axes: page structure, type, palette, shape and depth, signature element, imagery and motion. Square and flat by reflex is a default, just like rounded cards with shadows. An axis the default says nothing about is not a match. Put the comparison in your reply, one line per axis.
 3. If three or more axes match, revise and say what changed. Traits the brief asked for do not count as matches. Every other trait of the stock version does count.
 4. Confirm the plan has at least one element that only this product could have.
 5. Add any revision to DESIGN.md. When the brief asks for a trait this skill would avoid, name it once in the Overview with the reason. Rerun the validator only for the strict format.
