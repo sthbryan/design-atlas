@@ -24,7 +24,9 @@ Measurements: <probe and check-ui JSON, or "none">
 2. Say what you would change first and why.
 3. List findings as What, Why, Fix, sorted into Blocking, Important and Polish.
    Mark each one Measured, Rendered, Source-read or Not verified.
-4. Name anything that would look the same with a competitor's name on it.
+4. Ignore the name and the words. From colour, pictures and texture alone, say what kind of
+   business this is. If you can't tell, or you would guess another one, make it a finding.
+5. Name anything that would look the same with a competitor's name on it.
 Do not score the work. Do not repeat what the measurements already say unless you disagree with them.
 ```
 
