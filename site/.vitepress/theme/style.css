@@ -208,7 +208,9 @@ div[class*="language-"] > .copy.copied::after { content: "Copied"; }
 .five span:last-child { color: var(--muted); font-size: 15.5px; line-height: 1.45; }
 .artist > div > .also { margin-top: 6px; font-size: 15.5px; }
 .also a { display: inline-flex; align-items: center; min-height: 44px; }
-.made { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2vw, 28px); }
+.made { display: grid; grid-template-columns: repeat(6, 1fr); gap: clamp(28px, 3vw, 44px) clamp(16px, 2vw, 28px); }
+.made a { grid-column: span 2; }
+.made a:nth-child(-n + 2) { grid-column: span 3; }
 .made a { text-decoration: none; }
 .made h3 { margin-top: 14px; }
 .made p { color: var(--muted); font-size: 15.5px; line-height: 1.45; }
@@ -401,6 +403,7 @@ td > a { padding-block: 4px; }
   .artist > div { padding-bottom: 0; }
   .artist > picture { padding-top: 0; }
   .made { gap: 28px; }
+  .made a:nth-child(n) { grid-column: auto; }
   .tc, .tc.big { grid-column: auto; grid-template-columns: 1fr 38%; min-height: 200px; }
   .tc:nth-child(even) .print { order: -1; }
   .tc:nth-child(even) { grid-template-columns: 38% 1fr; }

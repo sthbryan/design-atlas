@@ -54,6 +54,8 @@ function point(slug, event) {
 onBeforeUnmount(() => clearTimeout(timer));
 
 const MADE = [
+  ['sephiro', 'https://sephiro.justcallmebryan.com/', 'Sephiro', 'Components for React and Preact, in twelve themes.'],
+  ['arizona', 'https://azlandscapingauthority.com/', 'Arizona’s Landscaping Authority', 'The site of a landscaping crew in Phoenix.'],
   ['smithy', 'https://smithy.justcallmebryan.com/', 'Smithy', 'Runs coding agents in parallel.'],
   ['ftm', 'https://ftm.justcallmebryan.com/', 'FTM', 'Lets your players into your Foundry game.'],
   ['bryan', 'https://justcallmebryan.com/', 'Bryan Villafuerte', 'The portfolio of the person behind the atlas.'],
@@ -116,8 +118,8 @@ const MADE = [
   <section class="sec">
     <div class="top"><h2>Made with them</h2><a href="/skills">See how one is made</a></div>
     <div class="made">
-      <a v-for="[file, href, name, text] in MADE" :key="file" :href="href">
-        <img class="shot" :src="`/shots/${file}-s.webp`" :srcset="`/shots/${file}-s.webp 720w, /shots/${file}.webp 1440w`" sizes="(max-width: 760px) 100vw, 440px" width="1440" height="900" loading="lazy" decoding="async" :alt="`${name}, home page`">
+      <a v-for="([file, href, name, text], i) in MADE" :key="file" :href="href">
+        <img class="shot" :src="`/shots/${file}-s.webp`" :srcset="`/shots/${file}-s.webp 720w, /shots/${file}.webp 1440w`" :sizes="`(max-width: 760px) 100vw, ${i < 2 ? 50 : 33}vw`" width="1440" height="900" loading="lazy" decoding="async" :alt="`${name}, home page`">
         <h3>{{ name }}</h3>
         <p>{{ text }}</p>
       </a>
