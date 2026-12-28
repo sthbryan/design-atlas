@@ -21,6 +21,7 @@ composition, pictures or taste: a clean result doesn't mean a good design.
 
 Reports:
   pairs      versions that share ${ALIKE} or more of the five
+  common     with three or more versions, a value that all of them share
   past       logged designs that share ${ALIKE} or more with a version
   streaks    a value this version has in common with the last ${STREAK} logged designs,
              or a coloured ground that any one of them already used
@@ -35,7 +36,7 @@ Options:
   --signature TEXT     what the design is remembered by, for --record
   --help               show this text
 
-Output JSON: looks, pairs, past, streaks, defaults, log.
+Output JSON: looks, pairs, common, past, streaks, defaults, log.
 Exit codes: 0 nothing to answer, 1 something to answer, 2 bad arguments.`;
 
 function die(message) {
@@ -163,8 +164,11 @@ const shared = (a, b) => AXES.filter((axis) => a[axis] === b[axis]);
 const past = readLog(opts.log);
 const recent = past.slice(-RECENT);
 const last = past.slice(-STREAK);
-const result = { looks, pairs: [], past: [], streaks: [], defaults: [], log: past.length ? opts.log : null };
+const result = { looks, pairs: [], common: [], past: [], streaks: [], defaults: [], log: past.length ? opts.log : null };
 if (!sameLook) {
+  if (looks.length >= 3) {
+    for (const axis of AXES) if (looks.every((look) => look[axis] === looks[0][axis])) result.common.push({ [axis]: looks[0][axis], versions: looks.length });
+  }
   looks.forEach((look, i) => {
     for (const other of looks.slice(i + 1)) {
       const same = shared(look, other);
@@ -183,4 +187,4 @@ if (!sameLook) {
   });
 }
 process.stdout.write(`${JSON.stringify(result, null, 2)}\n`);
-process.exit(['pairs', 'past', 'streaks', 'defaults'].some((key) => result[key].length) ? 1 : 0);
+process.exit(['pairs', 'common', 'past', 'streaks', 'defaults'].some((key) => result[key].length) ? 1 : 0);

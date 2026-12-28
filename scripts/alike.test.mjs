@@ -36,6 +36,17 @@ test('two versions with one look are a pair; different ones are not', (t) => {
   assert.deepEqual(run(save('a', SQUARE), save('c', ROUND)).json.pairs, []);
 });
 
+test('three versions with one value in common are reported, two are not', (t) => {
+  const { save, run } = workspace(t);
+  const raised = { ...ROUND, first_screen: [{ colour: '#ffffff', share: 1 }], largest_text: { size: 40, weight: 300 } };
+  const files = [save('a', SQUARE), save('b', ROUND), save('c', raised)];
+  const three = run(...files);
+  assert.equal(three.status, 1);
+  assert.deepEqual(three.json.common, [{ depth: 'flat', versions: 3 }]);
+  assert.deepEqual(run(...files.slice(0, 2)).json.common, []);
+  assert.deepEqual(run(...files, '--same-look').json.common, []);
+});
+
 test('square and rounded defaults are both reported, and a plain different look passes', (t) => {
   const { save, run } = workspace(t);
   assert.match(run(save('a', SQUARE)).json.defaults[0].look, /^flat poster/);
