@@ -1,6 +1,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isParked } from './parked.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FILE = 'url-health.json';
@@ -9,6 +10,7 @@ const RETRY_DELAY_MS = 1000;
 const DEFAULT_CONCURRENCY = 8;
 const DEFAULT_TIMEOUT_MS = 30000;
 const AGENT = 'design-atlas-url-check/1.0 (+https://github.com/sthbryan/design-atlas)';
+const MAX_HTML = 200000;
 const BLOCKED = new Set([401, 403, 405, 429]);
 
 const HELP = `Usage: node scripts/check-urls.mjs [options]
@@ -22,7 +24,8 @@ serves another host after normalising www and the scheme, "blocked" when the
 server gives no usable answer to an automated request (401, 403, 405, 429, a timeout,
 a reset, a redirect to an access login page on another host, or a TLS verification
 failure the checker cannot tell apart from its own trust store, so the check proves
-nothing), and "dead" when it errors, cannot resolve or answers 400 or above.
+nothing), and "dead" when it errors, cannot resolve, answers 400 or above or shows a parked
+domain (a parking service or a "for sale" page, which usually answers 200).
 Network errors, 408, 429 and 5xx answers get one retry.
 Same-host redirects stay live, since sites move their own pages freely.
 
@@ -88,14 +91,26 @@ const onOtherHost = (from, to) => {
   }
 };
 
+async function readStart(res) {
+  const decoder = new TextDecoder();
+  let text = '';
+  for await (const chunk of res.body ?? []) {
+    text += decoder.decode(chunk, { stream: true });
+    if (text.length > MAX_HTML) break;
+  }
+  return text;
+}
+
 async function attempt(url, timeout) {
   const res = await fetch(url, {
     redirect: 'follow',
     signal: AbortSignal.timeout(timeout),
     headers: { 'user-agent': AGENT, accept: 'text/html,application/xhtml+xml,*/*;q=0.8' },
   });
-  await res.body?.cancel();
-  return { http: res.status, final: res.url || url };
+  const html = res.ok && /html/i.test(res.headers.get('content-type') ?? '');
+  const parked = html && isParked(await readStart(res));
+  if (!html) await res.body?.cancel();
+  return { http: res.status, final: res.url || url, parked };
 }
 
 async function probe(site, opts) {
@@ -107,7 +122,7 @@ async function probe(site, opts) {
         if (onOtherHost(site.url, res.final) && isLoginWall(res.final)) {
           return { http: null, final: site.url, error: 'login wall', blocked: true };
         }
-        return { ...res, error: null };
+        return { ...res, error: res.parked ? 'parked domain' : null };
       }
       last = { http: res.http, final: res.final, error: `HTTP ${res.http}` };
     } catch (error) {
@@ -123,7 +138,7 @@ async function probe(site, opts) {
 function classify(site, result) {
   if (result.http === null) return result.blocked ? 'blocked' : 'dead';
   if (BLOCKED.has(result.http)) return 'blocked';
-  if (result.http >= 400) return 'dead';
+  if (result.http >= 400 || result.parked) return 'dead';
   try {
     return hostOf(result.final) === hostOf(site.url) ? 'live' : 'moved';
   } catch {
