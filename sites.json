@@ -2636,6 +2636,35 @@
       ]
     },
     {
+      "slug": "arizonas-landscaping-authority",
+      "path": "sites/arizonas-landscaping-authority.md",
+      "title": "Arizona's Landscaping Authority",
+      "description": "Phoenix landscaping company site that runs from a crew setting pavers to a finished yard, with its licence number set as a headline.",
+      "url": "https://azlandscapingauthority.com/",
+      "type": "website",
+      "role": "reference",
+      "formats": "landscaping company website · local business · before and after · service and city pages",
+      "topics": [
+        "landing-pages",
+        "inspiration",
+        "page-sections"
+      ],
+      "verdict": "useful",
+      "agent": [
+        "llms-txt"
+      ],
+      "pricing": "free",
+      "licence": "The site is free to browse and the company offers free estimates. The footer claims copyright and states no reuse licence for the design, photographs or text, so treat them as look-only.",
+      "licence_class": "not-stated",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "related": [
+        "union-construction",
+        "aw-law",
+        "piaule-catskill"
+      ]
+    },
+    {
       "slug": "ark-ui",
       "path": "sites/ark-ui.md",
       "title": "Ark UI",

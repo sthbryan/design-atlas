@@ -41,6 +41,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Apex Legends](../sites/apex-legends.md): A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
 - [apmix.ai](../sites/apmix.md): An AI API landing page that pairs a geometric mesh with side-by-side terminal sessions and a usage dashboard.
 - [Are.na](../sites/are-na.md): Independent research-style bookmarking in connected channels, with a v3 REST API, llms.txt, official OAuth MCP server and CLI.
+- [Arizona's Landscaping Authority](../sites/arizonas-landscaping-authority.md): Phoenix landscaping company site that runs from a crew setting pavers to a finished yard, with its licence number set as a headline.
 - [Armin Unruh](../sites/armin-unruh.md): An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
 - [Artboard Studio](../sites/artboard-studio.md): Browser mockup editor with 5,000+ device, apparel, packaging, print and branding scenes, video mockups, a Figma plugin and AI generation.
 - [Ashish Gogula](../sites/ashish-gogula.md): A restrained design engineer portfolio that presents a short profile beside a row of live media and visual widgets.

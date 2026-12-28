@@ -36,6 +36,7 @@ Galleries, section libraries, templates and agent skills for marketing and launc
 - [Anzal Abidi](../sites/anzal-abidi.md): A personal portfolio that frames a professional story with classical paintings, editorial type and a chaptered timeline.
 - [Apex Legends](../sites/apex-legends.md): A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
 - [apmix.ai](../sites/apmix.md): An AI API landing page that pairs a geometric mesh with side-by-side terminal sessions and a usage dashboard.
+- [Arizona's Landscaping Authority](../sites/arizonas-landscaping-authority.md): Phoenix landscaping company site that runs from a crew setting pavers to a finished yard, with its licence number set as a headline.
 - [Armin Unruh](../sites/armin-unruh.md): An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
 - [Astra Nova](../sites/astranova.md): A sci-fi game ecosystem site with portal-entry interaction and layered lore panels over Unreal-style key art.
 - [Athas](../sites/athas.md): Free open-source workspace for coding agents, with a sky-blue product-led site and a picker for agents and sandboxes.
