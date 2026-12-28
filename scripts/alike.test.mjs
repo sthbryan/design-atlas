@@ -47,6 +47,15 @@ test('three versions with one value in common are reported, two are not', (t) =>
   assert.deepEqual(run(...files, '--same-look').json.common, []);
 });
 
+test('an axis the user chose is not compared', (t) => {
+  const { save, run } = workspace(t);
+  const files = [save('a', SQUARE), save('b', ROUND), save('c', { ...ROUND, first_screen: [{ colour: '#ffffff', share: 1 }], largest_text: { size: 40, weight: 300 } })];
+  assert.deepEqual(run(...files, '--chosen', 'depth').json.common, []);
+  assert.equal(run(...files, '--chosen', 'depth').json.looks[0].depth, 'flat');
+  assert.equal(run(save('a', SQUARE), save('d', SQUARE), '--chosen', 'depth,corners').json.pairs.length, 1);
+  assert.equal(run(...files, '--chosen', 'mood').status, 2);
+});
+
 test('square and rounded defaults are both reported, and a plain different look passes', (t) => {
   const { save, run } = workspace(t);
   assert.match(run(save('a', SQUARE)).json.defaults[0].look, /^flat poster/);
