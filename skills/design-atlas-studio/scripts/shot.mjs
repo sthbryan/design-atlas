@@ -612,7 +612,6 @@ function launchBrowser(browser, timeout) {
     const profile = mkdtempSync(join(tmpdir(), 'design-atlas-profile-'));
     const args = [
       browser.mode === 'headless' ? '--headless' : '--headless=new',
-      '--disable-gpu',
       '--hide-scrollbars',
       '--no-first-run',
       '--no-default-browser-check',
@@ -2193,7 +2192,6 @@ function captureCli(browser, view, url, opts, dir, now) {
   const file = uniqueFile(dir, `${host}-${view.name}-${view.width}x${view.height}-${stamp(now)}`);
   const args = [
     browser.mode === 'headless' ? '--headless' : '--headless=new',
-    '--disable-gpu',
     '--hide-scrollbars',
     '--no-first-run',
     '--no-default-browser-check',
