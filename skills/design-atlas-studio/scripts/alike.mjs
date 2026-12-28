@@ -30,6 +30,8 @@ Reports:
 Options:
   --same-look          versions of a product whose look is fixed: skip every
                        comparison and print the looks only
+  --chosen AXIS,AXIS   axes the user decided, such as depth when they asked for a
+                       flat look: not compared between versions or with the log
   --log FILE           log of past directions (default ${LOG})
   --record "SECTOR"    add the look of one file to the log and stop; creates
                        the log, so ask the user the first time
@@ -128,7 +130,7 @@ let sameLook = false;
 for (let i = 0; i < argv.length; i += 1) {
   const arg = argv[i];
   if (arg === '--same-look') sameLook = true;
-  else if (['--log', '--record', '--signature'].includes(arg)) {
+  else if (['--log', '--record', '--signature', '--chosen'].includes(arg)) {
     const value = argv[i + 1];
     if (!value || value.startsWith('--')) die(`${arg} needs a value.`);
     opts[arg.slice(2)] = value.replace(/[|\n]/g, ' ').trim();
@@ -160,28 +162,32 @@ if (opts.record) {
   process.exit(0);
 }
 
-const shared = (a, b) => AXES.filter((axis) => a[axis] === b[axis]);
+const chosen = (opts.chosen ?? '').split(',').map((axis) => axis.trim()).filter(Boolean);
+for (const axis of chosen) if (!AXES.includes(axis)) die(`unknown axis ${axis} in --chosen. Use ${AXES.join(', ')}.`);
+const open = AXES.filter((axis) => !chosen.includes(axis));
+const alike = Math.min(ALIKE, Math.max(3, open.length - 1));
+const shared = (a, b) => open.filter((axis) => a[axis] === b[axis]);
 const past = readLog(opts.log);
 const recent = past.slice(-RECENT);
 const last = past.slice(-STREAK);
 const result = { looks, pairs: [], common: [], past: [], streaks: [], defaults: [], log: past.length ? opts.log : null };
 if (!sameLook) {
   if (looks.length >= 3) {
-    for (const axis of AXES) if (looks.every((look) => look[axis] === looks[0][axis])) result.common.push({ [axis]: looks[0][axis], versions: looks.length });
+    for (const axis of open) if (looks.every((look) => look[axis] === looks[0][axis])) result.common.push({ [axis]: looks[0][axis], versions: looks.length });
   }
   looks.forEach((look, i) => {
     for (const other of looks.slice(i + 1)) {
       const same = shared(look, other);
-      if (same.length >= ALIKE) result.pairs.push({ versions: [look.version, other.version], same });
+      if (same.length >= alike) result.pairs.push({ versions: [look.version, other.version], same });
     }
     for (const entry of recent) {
       const same = shared(look, entry.look);
-      if (same.length >= ALIKE) result.past.push({ version: look.version, design: `${entry.date} ${entry.sector}`, same });
+      if (same.length >= alike) result.past.push({ version: look.version, design: `${entry.date} ${entry.sector}`, same });
     }
-    for (const axis of AXES) {
+    for (const axis of open) {
       if (last.length === STREAK && last.every((entry) => entry.look[axis] === look[axis])) result.streaks.push({ version: look.version, [axis]: look[axis], last: STREAK });
     }
-    const sameGround = NEUTRAL.includes(look.ground) ? null : last.findLast((entry) => entry.look.ground === look.ground);
+    const sameGround = chosen.includes('ground') || NEUTRAL.includes(look.ground) ? null : last.findLast((entry) => entry.look.ground === look.ground);
     if (sameGround && !result.streaks.some((s) => s.version === look.version && s.ground)) result.streaks.push({ version: look.version, ground: look.ground, design: `${sameGround.date} ${sameGround.sector}` });
     for (const [name, matches] of DEFAULTS) if (matches(look)) result.defaults.push({ version: look.version, look: name });
   });
