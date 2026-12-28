@@ -140,7 +140,7 @@ export function atlasLayout(state) {
   });
   const [open, close] = band(paperClass('research'), 'research', '<h1>What the agent remembers</h1>');
   state.tokens = [block(`${open}<p class="d">ATLAS.md is the design memory of a project. DESIGN.md says what the design is; this one says what you already answered.</p><p><CopyFile href="/ATLAS.md" name="ATLAS.md" /></p>${creditHtml('research')}${close}
-<section class="sec"><h2>Ours, line by line</h2><p class="lead">This is the file for the site you’re reading. The quotes are the owner’s own words, in Spanish.</p>${rows.join('')}</section>
+<section class="sec"><h2>Ours, line by line</h2><p class="lead">This is the file for the site you’re reading. The quotes are the owner’s, translated from Spanish.</p>${rows.join('')}</section>
 <section class="sec two sec-next"><div><h2>When it’s written</h2><ul><li>Studio asks once, after you’ve answered the first mockups. Say no and it never creates the file.</li><li>After that it updates the file each time you react to a mockup.</li></ul></div><div><h2>What stays out</h2><ul><li>Colours, sizes and rules. Those belong in <a href="/design">DESIGN.md</a>.</li><li>Names, client details and private links, since the file may be public with your code.</li></ul></div></section>`)];
 }
 

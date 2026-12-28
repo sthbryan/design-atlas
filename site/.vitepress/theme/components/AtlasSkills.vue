@@ -73,7 +73,7 @@ const WIDE = '(max-width: 1400px) 96vw, 1360px';
 rounded: { md: 6px }</pre><span>See ours</span></a>
       <a href="/atlas"><h3>ATLAS.md</h3><p>How it got there: what you liked, what you turned down and why.</p><pre>## Avoid
 - Coloured rail on the side.
-  "se ve horrible"
+  "it looks horrible"
 - Several effects on one page.</pre><span>See ours</span></a>
     </div>
   </section>
