@@ -208,7 +208,18 @@ div[class*="language-"] > .copy.copied::after { content: "Copied"; }
 .five span:last-child { color: var(--muted); font-size: 15.5px; line-height: 1.45; }
 .artist > div > .also { margin-top: 6px; font-size: 15.5px; }
 .also a { display: inline-flex; align-items: center; min-height: 44px; }
-.made { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2vw, 28px); }
+/* The row runs to both edges of the page and starts in line with its title. */
+.sec-row { padding-inline: 0; }
+.sec-row .top { padding-inline: var(--g); }
+.row-nav { display: flex; align-items: center; gap: 4px; }
+.row-nav a { margin-right: 16px; }
+.row-nav button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: var(--radius); background: none; color: inherit; cursor: pointer; transition: opacity 120ms ease; }
+.row-nav button:last-child { margin-right: -10px; }
+.row-nav button:not([aria-disabled="true"]):hover { background: var(--soft); }
+.row-nav button[aria-disabled="true"] { opacity: 0.35; cursor: default; }
+.made { display: flex; gap: clamp(16px, 2vw, 28px); padding: 4px var(--g); overflow-x: auto; overscroll-behavior-x: contain; scroll-padding-inline: var(--g); scroll-snap-type: x mandatory; scrollbar-width: none; }
+.made::-webkit-scrollbar { display: none; }
+.made a { flex: none; width: clamp(280px, 42vw, 600px); scroll-snap-align: start; }
 .made a { text-decoration: none; }
 .made h3 { margin-top: 14px; }
 .made p { color: var(--muted); font-size: 15.5px; line-height: 1.45; }
@@ -391,7 +402,7 @@ td > a { padding-block: 4px; }
   .atlas { --nav: 92px; }
   .home .hd { top: -44px; }
   .spines { --crop-x: 0.3; --crop-w: 0.32; --img: image-set(url("/art/rome-s.avif") type("image/avif"), url("/art/rome-s.webp") type("image/webp")); left: -105%; width: 340%; }
-  .ix, .artist, .two, .sk, .grp, .made, .files, .an, .r, .rows > li, .took a, .trio, .sw, .spec, .tcs { grid-template-columns: 1fr; }
+  .ix, .artist, .two, .sk, .grp, .files, .an, .r, .rows > li, .took a, .trio, .sw, .spec, .tcs { grid-template-columns: 1fr; }
   .ix .print { grid-area: 1 / 1; aspect-ratio: 16 / 10; }
   .ix-text { grid-area: 2 / 1; }
   .cover h1 em { display: block; }
@@ -400,7 +411,8 @@ td > a { padding-block: 4px; }
   .artist { padding-inline: var(--g); }
   .artist > div { padding-bottom: 0; }
   .artist > picture { padding-top: 0; }
-  .made { gap: 28px; }
+  .made a { width: 82vw; }
+  .row-nav button { display: none; }
   .tc, .tc.big { grid-column: auto; grid-template-columns: 1fr 38%; min-height: 200px; }
   .tc:nth-child(even) .print { order: -1; }
   .tc:nth-child(even) { grid-template-columns: 38% 1fr; }

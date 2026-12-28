@@ -1,5 +1,5 @@
 <script setup>
-import { computed, onBeforeUnmount, ref } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import { useRouter } from 'vitepress';
 import { data as books } from '../books.data.js';
 import { data as topics } from '../topics.data.js';
@@ -54,10 +54,32 @@ function point(slug, event) {
 onBeforeUnmount(() => clearTimeout(timer));
 
 const MADE = [
+  ['sephiro', 'https://sephiro.justcallmebryan.com/', 'Sephiro', 'Components for React and Preact, in twelve themes.'],
+  ['arizona', 'https://azlandscapingauthority.com/', 'Arizona’s Landscaping Authority', 'The site of a landscaping crew in Phoenix.'],
   ['smithy', 'https://smithy.justcallmebryan.com/', 'Smithy', 'Runs coding agents in parallel.'],
   ['ftm', 'https://ftm.justcallmebryan.com/', 'FTM', 'Lets your players into your Foundry game.'],
   ['bryan', 'https://justcallmebryan.com/', 'Bryan Villafuerte', 'The portfolio of the person behind the atlas.'],
 ];
+
+const row = ref(null);
+const ends = ref([true, false]);
+let watcher;
+// The first and last cards say when there is nothing left on their side.
+onMounted(() => {
+  const cards = [row.value.firstElementChild, row.value.lastElementChild];
+  watcher = new IntersectionObserver((seen) => {
+    const next = [...ends.value];
+    for (const { target, intersectionRatio } of seen) next[cards.indexOf(target)] = intersectionRatio > 0.98;
+    ends.value = next;
+  }, { root: row.value, threshold: 0.98 });
+  cards.forEach((card) => watcher.observe(card));
+});
+onBeforeUnmount(() => watcher?.disconnect());
+function slide(way) {
+  const [one, two] = row.value.children;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  row.value.scrollBy({ left: way * (two.offsetLeft - one.offsetLeft), behavior: calm ? 'auto' : 'smooth' });
+}
 </script>
 
 <template>
@@ -113,11 +135,17 @@ const MADE = [
     </picture>
   </section>
 
-  <section class="sec">
-    <div class="top"><h2>Made with them</h2><a href="/skills">See how one is made</a></div>
-    <div class="made">
+  <section class="sec sec-row">
+    <div class="top">
+      <h2>Made with them</h2>
+      <div class="row-nav">
+        <a href="/skills">See how one is made</a>
+        <button v-for="(label, i) in ['Previous sites', 'Next sites']" :key="label" type="button" :aria-label="label" :aria-disabled="ends[i]" @click="slide(i ? 1 : -1)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path :d="i ? 'M3 12h18m-7-7 7 7-7 7' : 'M21 12H3m7-7-7 7 7 7'" /></svg></button>
+      </div>
+    </div>
+    <div ref="row" class="made">
       <a v-for="[file, href, name, text] in MADE" :key="file" :href="href">
-        <img class="shot" :src="`/shots/${file}-s.webp`" :srcset="`/shots/${file}-s.webp 720w, /shots/${file}.webp 1440w`" sizes="(max-width: 760px) 100vw, 440px" width="1440" height="900" loading="lazy" decoding="async" :alt="`${name}, home page`">
+        <img class="shot" :src="`/shots/${file}-s.webp`" :srcset="`/shots/${file}-s.webp 720w, /shots/${file}.webp 1440w`" sizes="(max-width: 760px) 82vw, 600px" width="1440" height="900" loading="lazy" decoding="async" :alt="`${name}, home page`">
         <h3>{{ name }}</h3>
         <p>{{ text }}</p>
       </a>

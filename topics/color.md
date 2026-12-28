@@ -80,7 +80,7 @@ Colour tools for interfaces: OKLCH pickers, palette and token generators, contra
 - [Regene Office (NOSIGNER)](../sites/regene-office.md): NOSIGNER presents a Yokohama office built around reused construction materials through dark, full-width photography and a clear project narrative.
 - [SakaniUI](../sites/sakaniui.md): Token-driven React design system with a Liquid Glass surface layer, 130+ components, 42 blocks and Figma parity.
 - [Self Space](../sites/self-space.md): London therapy practice with shopfront photography, blunt headlines, pink and yellow bands, and separate routes to match with a therapist or book.
-- [Sephiro](../sites/sephiro.md): A React and Preact component catalogue that pairs live state examples with six built-in themes and a compact token system.
+- [Sephiro](../sites/sephiro.md): React and Preact component library whose site is the demo, with 12 themes that recolour every page and one Markdown file per component for agents.
 - [shadcn Design DS Manager](../sites/shadcndesign-ds-manager.md): Visual editor for shadcn/ui design systems: tune tokens on a live component canvas and install changes by CLI or MCP.
 - [Shadcn Studio](../sites/shadcn-studio.md): ThemeSelection's shadcn suite: blocks, templates, theme generator, Figma kit and an MCP; strict site licence.
 - [Spotify Design History](../sites/spotify-design-history.md): Spotify’s 20-year retrospective pairs archived app screens and logos with current identity details such as green, dark interfaces and Spotify Mix.

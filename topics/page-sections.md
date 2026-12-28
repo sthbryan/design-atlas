@@ -24,6 +24,7 @@ Footers, calls to action and 404s: small parts of every site that carry navigati
 - [404 Gallery](../sites/404-gallery.md): About ninety 404 screenshots from Russian sites, each joke built around the business; no links to the live pages.
 - [404s](../sites/404s.md): Curated gallery of 404 pages, filterable by style, interaction and industry.
 - [AIDesigner](../sites/aidesigner.md): 368 footer references from live websites, tagged by 17 industries and 5 styles, plus a 707-item CTA collection.
+- [Arizona's Landscaping Authority](../sites/arizonas-landscaping-authority.md): Phoenix landscaping company site that runs from a crew setting pavers to a finished yard, with its licence number set as a headline.
 - [Awwwards](../sites/awwwards.md): Paid-entry web design awards with jury-scored winners, interaction clips and studio credits; llms.txt plus a small awards API.
 - [Best SaaS Web Designs](../sites/best-saas-web-designs.md): Free, no-login catalogue of 553 SaaS sites with per-section crops, detected stack and palette, plus a free read-only MCP server.
 - [Built for Mars](../sites/built-for-mars.md): Annotated 404 examples from real companies: minigames, quizzes and in-jokes, inside a 1,517-example UX library.

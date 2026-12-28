@@ -276,7 +276,7 @@ Component libraries, registries and design systems for building UI, from single 
 - [Screenshot to Code](../sites/screenshot-to-code.md): MIT tool turning screenshots, recordings or text into HTML/Tailwind/React/Vue code; hosted or self-hosted.
 - [Selected Screens](../sites/selected-screens.md): Curated archive of 433 credited projects and 1,529 screenshots, with editorial notes, measured colour data and JSON and CSV export.
 - [sensory-ui](../sites/sensory-ui.md): Sound-enabled versions of 24 shadcn components with 17 semantic roles and nine synthesised packs.
-- [Sephiro](../sites/sephiro.md): A React and Preact component catalogue that pairs live state examples with six built-in themes and a compact token system.
+- [Sephiro](../sites/sephiro.md): React and Preact component library whose site is the demo, with 12 themes that recolour every page and one Markdown file per component for agents.
 - [Sera UI](../sites/sera-ui.md): About 90 MIT animated React and Tailwind components via shadcn registry URLs; now owned by Pimjo, repo quiet since February 2026.
 - [shadcn Design DS Manager](../sites/shadcndesign-ds-manager.md): Visual editor for shadcn/ui design systems: tune tokens on a live component canvas and install changes by CLI or MCP.
 - [Shadcn Labs](../sites/shadcn-labs.md): Index of the independent Shadcn Labs registries: termcn, pdfcn, emailcn, ogimagecn, shadercn and more.

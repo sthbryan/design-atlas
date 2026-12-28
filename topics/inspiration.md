@@ -41,6 +41,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Apex Legends](../sites/apex-legends.md): A battle royale site with a dark, high-contrast base, large character art and a fast, responsive layout.
 - [apmix.ai](../sites/apmix.md): An AI API landing page that pairs a geometric mesh with side-by-side terminal sessions and a usage dashboard.
 - [Are.na](../sites/are-na.md): Independent research-style bookmarking in connected channels, with a v3 REST API, llms.txt, official OAuth MCP server and CLI.
+- [Arizona's Landscaping Authority](../sites/arizonas-landscaping-authority.md): Phoenix landscaping company site that runs from a crew setting pavers to a finished yard, with its licence number set as a headline.
 - [Armin Unruh](../sites/armin-unruh.md): An experimental portfolio with a brutalist layout, kinetic type and scroll-driven effects.
 - [Artboard Studio](../sites/artboard-studio.md): Browser mockup editor with 5,000+ device, apparel, packaging, print and branding scenes, video mockups, a Figma plugin and AI generation.
 - [Ashish Gogula](../sites/ashish-gogula.md): A restrained design engineer portfolio that presents a short profile beside a row of live media and visual widgets.
@@ -271,7 +272,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Sceneries](../sites/sceneries.md): Art-directed AI image library with the prompt, palette and mood behind each visual; free browsing and licensed stock via Plus.
 - [Scorn](../sites/scorn.md): Ebb Software's biomechanical horror site with Giger-esque organic architecture and fleshy growth imagery.
 - [Self Space](../sites/self-space.md): London therapy practice with shopfront photography, blunt headlines, pink and yellow bands, and separate routes to match with a therapist or book.
-- [Sephiro](../sites/sephiro.md): A React and Preact component catalogue that pairs live state examples with six built-in themes and a compact token system.
+- [Sephiro](../sites/sephiro.md): React and Preact component library whose site is the demo, with 12 themes that recolour every page and one Markdown file per component for agents.
 - [Sevalla](../sites/sevalla.md): Cloud hosting landing page that explains apps, databases, storage and static sites through product previews, location data and MCP workflows.
 - [Shaderfrog](../sites/shaderfrog.md): Graph editor that splices GLSL shaders into Three.js, Babylon and PlayCanvas materials, with a community gallery.
 - [Shane Chellam](../sites/shane-chellam.md): An interactive portfolio that turns a career into a four-stop 3D bike journey with a clear one-page recruiter route.
