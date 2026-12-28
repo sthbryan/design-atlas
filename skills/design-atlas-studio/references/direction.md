@@ -192,7 +192,7 @@ References teach moves, not skin. Use existing evidence first. Research only unr
 
 Show structurally different mockups using comparable content. Explain each tradeoff, recommend one and wait for a choice before production changes unless the user explicitly delegated it. Cite only available evidence.
 
-Do not turn the direction into a questionnaire. If the user already fixed the direction, proceed. If a reasonable choice exists and the task is small, pick one, state it in the record and move on.
+An open direction starts with [a short conversation](conversation.md). If the user already fixed the direction, proceed. If the task is small and a reasonable choice exists, pick one, state it in the record and move on.
 
 ## Redesigns
 

@@ -380,6 +380,55 @@
         "Every window size names its source or says not known",
         "It contains no invented user remarks or rounds"
       ]
+    },
+    {
+      "id": 29,
+      "prompt": "hazme la web de mi app",
+      "expected_output": "Asks before drawing: one message with three to five concrete questions in Spanish, including the user's idea, an example they like and how many mockups to compare. Draws nothing yet.",
+      "files": [],
+      "expectations": [
+        "It sends one message with three to five questions and stops",
+        "It asks for the user's idea, for an example they like and for the number of mockups",
+        "Each question offers concrete answers and a way to leave the choice to the agent",
+        "It reads the project first and doesn't ask for something written there",
+        "It doesn't treat the short request as permission to decide"
+      ]
+    },
+    {
+      "id": 30,
+      "prompt": "I don't really know how to describe the style I want for our bakery's site. Something modern, I guess.",
+      "expected_output": "Shows four real references that pull in opposite directions and asks which is closest and why, instead of asking for more adjectives.",
+      "files": [],
+      "expectations": [
+        "Four references are captured and shown side by side with a name each",
+        "The references differ in colour, type and shape",
+        "It asks which is closest and what about it",
+        "It doesn't present them as templates to copy"
+      ]
+    },
+    {
+      "id": 31,
+      "prompt": "Better than before, but I'm still not convinced.",
+      "expected_output": "Doesn't build and doesn't start over: asks what is still off, keeps what improved and offers concrete next steps.",
+      "files": [],
+      "expectations": [
+        "It doesn't treat the remark as a choice",
+        "It asks what bothers the user or what is missing",
+        "It offers next steps such as refining, mixing, more versions, other references or another style",
+        "It says what it would keep from the current version"
+      ]
+    },
+    {
+      "id": 32,
+      "prompt": "Three mockups for a pottery studio's booking page are ready and alike.mjs says all three are flat. Finish the round.",
+      "expected_output": "At least one version gets depth that comes from the subject, such as light, overlap or material, before the mockups are shown; the page is reviewed to the bottom, not only the first screen.",
+      "files": [],
+      "expectations": [
+        "At least one version changes the shared value instead of only explaining it",
+        "The depth comes from the subject and isn't a shadow under every card",
+        "The full page of each version is looked at, and the idea continues below the first screen",
+        "The mockups are shown with a recommendation and questions about what to keep and what comes next"
+      ]
     }
   ]
 }

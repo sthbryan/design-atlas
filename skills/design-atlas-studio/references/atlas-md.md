@@ -11,7 +11,7 @@ ATLAS.md is the design memory of one project. DESIGN.md says what the design is:
 
 ## Create and update it
 
-- It lives in the root of the project, beside DESIGN.md. Ask once before you create it. After a yes, keep it up to date without asking.
+- It lives in the root of the project, beside DESIGN.md. Ask once, after the user has answered the first mockups, before you create it. After a yes, keep it up to date without asking.
 - When the user says no or nobody can answer, put the same facts in your report and leave the project without the file.
 - Read it before drawing. The user's newest words win over the file, and the file wins over your guess.
 - Update it after every answer to a mockup, not at the end of the session.
