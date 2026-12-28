@@ -39,7 +39,7 @@ Name the screen's job and the one decision the user makes on it, then build the 
 - Put status, freshness and the next action where the eye lands first. A failing job list outranks a row of totals.
 - Use layout, not boxes. A card is justified when the card itself is the thing you click, drag or select.
 - Choose table columns from the decision the user makes, with the deciding field early. The row menu holds only actions that exist.
-- Keep header actions in the same slot across comparable views.
+- Keep the title and the header actions in the same slot across comparable views.
 - Control heights sit on the 4px grid: 32, 36, 40 or 44px, one height per density level.
 - Keep a documented z-index scale: base, sticky, dropdown, overlay, modal and toast.
 
