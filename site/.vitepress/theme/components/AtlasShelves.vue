@@ -7,9 +7,9 @@ import { data as topics } from '../topics.data.js';
 import { escapeHtml } from '../legend.js';
 import { PAPERS, PLATES } from '../plates.js';
 
-const props = defineProps({ sites: { type: Array, required: true }, shown: { type: Array, required: true }, finding: Boolean });
+const props = defineProps({ sites: { type: Array, required: true }, shown: { type: Array, required: true } });
 
-const SHELVES = 6;
+const SHELVES = 8;
 const HEIGHT = { 'very-useful': 100, useful: 78, niche: 58 };
 // The dark papers need a lighter cloth to stand out on a black shelf.
 const CLOTH = { black: '#8D8A83', green: '#3F7A62', ox: '#A8483C', navy: '#4A66AD' };
@@ -19,7 +19,6 @@ const jitter = (slug) => [...slug].reduce((sum, char) => (sum * 31 + char.charCo
 const root = ref(null);
 const shelves = ref([]);
 const pointed = ref(null);
-const titles = Object.fromEntries(topics.map((topic) => [topic.slug, topic.title]));
 const bySlug = new Map(props.sites.map((site) => [site.slug, site]));
 
 function dim() {
@@ -43,12 +42,11 @@ watch([() => props.shown, shelves], dim, { flush: 'post' });
 </script>
 
 <template>
-  <div ref="root" :class="['atlas-shelves', { 'is-finding': finding }]" aria-hidden="true" @pointerover="point">
+  <div ref="root" class="atlas-shelves" aria-hidden="true" @pointerover="point" @pointerleave="pointed = null">
     <div v-for="i in SHELVES" :key="i" class="atlas-shelf" v-html="shelves[i - 1] ?? ''"></div>
-    <div v-show="!finding" class="atlas-shelves-open">
-      <p class="atlas-shelves-title">{{ pointed?.title ?? 'Point at a spine' }}</p>
-      <p v-if="pointed">{{ pointed.description }} ({{ titles[pointed.topics[0]] }})</p>
-      <p v-else>Each spine is a site. Tall ones are the most useful, and neighbours share a topic.</p>
-    </div>
+    <p class="atlas-shelves-open">
+      <template v-if="pointed"><strong>{{ pointed.title }}</strong> {{ pointed.description }}</template>
+      <template v-else>Each spine is a site, in the colour of its topic. Taller means more useful.</template>
+    </p>
   </div>
 </template>

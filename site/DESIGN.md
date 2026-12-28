@@ -332,7 +332,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Visit link | Under what the site is: "Open" and its host in the ink of the paper, 48px, `lg` radius, with a sentence beside it when the review is stale or the site is broken | Underlines on hover; a removed site has a sentence and no link |
 | Site facts | A `dl` under a rule inside the review band: whether you can reuse it, verdict, type, price, agent channels, date | Static |
 | Pair | What to take on the topic's paper beside what to avoid on `night` | Stacks on phones |
-| Shelves | `shelves`: one spine per site; the paper of its first topic, height from its verdict | Pointing lifts a spine and names it; searching or filtering dims the rest and shrinks the shelves. Hidden from assistive technology, which uses the list |
+| Shelves | `shelves`: eight short shelves beside the title and search of Sites, one spine per site; the paper of its first topic, height from its verdict | Pointing lifts a spine and names it below; searching or filtering dims the rest. On phones a small strip that can't be tapped. Hidden from assistive technology, which uses the list |
 | Skill band | `print-*` with the phrase you would say in `quote` | Prints alternate sides; stacked on phones |
 | Search field | `search-field`: no box, a 2px `text` rule under Besley 500 at 22 to 28px, with a label; the same on the home, the site list, the topics and the search palette | The rule turns `sepia` while typing, `paper-ochre` on the shelves; icon-only clear button with a name; query in `?q=` |
 | Result count | body-sm, `role="status"` | "1,321 sites", "2 sites found" |

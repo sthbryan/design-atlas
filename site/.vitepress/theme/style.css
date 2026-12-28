@@ -1743,14 +1743,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   color: var(--color-text);
 }
 
-/* The shelves */
-:root .atlas-bleed .vp-doc.vp-doc.vp-doc > div > h1 {
-  margin: calc(-1 * var(--vp-nav-height)) 0 0;
-  padding: 8rem var(--gutter) 0;
-  background: var(--color-night);
-  color: var(--color-night-text);
-}
-
+/* All the sites: search on the left, one spine per site on the right, then the list */
 .vp-doc .atlas-catalog.atlas-catalog > :not(.atlas-finder--shelves) {
   margin-inline: var(--catalog-gutter, 0);
 }
@@ -1762,12 +1755,19 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 
 .atlas-finder--shelves {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 0 var(--space-xl);
-  align-items: end;
-  padding: 28px var(--gutter) 40px;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-rows: 1fr auto auto;
+  column-gap: var(--space-3xl);
+  margin-top: calc(-1 * var(--vp-nav-height));
+  padding: calc(var(--vp-nav-height) + var(--space-2xl)) var(--gutter) var(--space-xl);
   background: var(--color-night);
   color: var(--color-night-text);
+}
+
+.vp-doc.vp-doc .atlas-finder--shelves h1 {
+  color: inherit;
+  align-self: end;
+  margin-bottom: var(--space-xl);
 }
 
 .atlas-finder--shelves .atlas-search {
@@ -1797,14 +1797,13 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 }
 
 .atlas-finder--shelves .atlas-count {
-  min-width: 6.5rem;
   color: inherit;
   font-size: var(--text-body);
-  text-align: right;
 }
 
 .atlas-shelves {
-  grid-column: 1 / -1;
+  grid-column: 2;
+  grid-row: 1 / span 3;
 }
 
 .atlas-shelf {
@@ -1812,9 +1811,12 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   gap: 1px;
   align-items: flex-end;
   box-sizing: border-box;
-  height: 6.875rem;
-  margin-top: 22px;
-  border-bottom: 6px solid var(--color-shelf);
+  height: 2.25rem;
+  border-bottom: 3px solid var(--color-shelf);
+}
+
+.atlas-shelf + .atlas-shelf {
+  margin-top: 6px;
 }
 
 .vp-doc .atlas-shelf a {
@@ -1824,33 +1826,24 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 
 .vp-doc .atlas-shelf a:hover {
   outline: 2px solid #FFFFFF;
-  transform: translateY(-10px);
+  transform: translateY(-4px);
 }
 
 .vp-doc .atlas-shelf a.is-off {
   opacity: 0.13;
 }
 
-.is-finding .atlas-shelf {
-  height: 2.25rem;
-  margin-top: var(--space-sm);
-  border-bottom-width: 3px;
+.vp-doc .atlas-shelves-open {
+  height: 2.9em;
+  margin: var(--space-md) 0 0;
+  overflow: hidden;
+  color: var(--color-night-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
 }
 
-.atlas-shelves-open {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: var(--space-3xl);
-  min-height: 5.75rem;
-  margin-top: 28px;
-}
-
-.vp-doc .atlas-shelves-open p {
-  margin: 0;
-}
-
-.vp-doc .atlas-shelves-title {
-  font: var(--weight-heading) var(--text-h2)/var(--leading-h2) var(--font-heading);
+.atlas-shelves-open strong {
+  color: var(--color-night-text);
 }
 
 /* Skills */
@@ -1968,7 +1961,6 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   .atlas-pair,
   .atlas-split,
   .skill-band,
-  .atlas-shelves-open,
   .vp-doc .atlas-rows > li {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -2092,27 +2084,30 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
     grid-column: 2;
   }
 
-  :root .atlas-bleed .vp-doc.vp-doc.vp-doc > div > h1 {
-    padding-top: 6rem;
-  }
-
   .atlas-finder--shelves {
     grid-template-columns: minmax(0, 1fr);
+    padding-bottom: var(--space-lg);
   }
 
-  .atlas-finder--shelves .atlas-count {
-    text-align: left;
+  /* Too thin to tap, so on a phone the shelves only show what the search leaves. */
+  .atlas-shelves {
+    grid-area: auto;
+    margin-top: var(--space-md);
+    pointer-events: none;
   }
 
   .atlas-shelf {
     gap: 0;
-    height: 4.375rem;
-    margin-top: var(--space-md);
+    height: 0.75rem;
+    border-bottom-width: 2px;
   }
 
-  .atlas-shelves-open {
-    gap: var(--space-sm);
-    min-height: 9.5rem;
+  .atlas-shelf + .atlas-shelf {
+    margin-top: 3px;
+  }
+
+  .vp-doc .atlas-shelves-open {
+    display: none;
   }
 
   .skill-band-art {

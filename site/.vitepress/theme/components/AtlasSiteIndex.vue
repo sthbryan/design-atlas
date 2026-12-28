@@ -5,7 +5,7 @@ import FacetSelect from './FacetSelect.vue';
 import { withBase } from 'vitepress';
 import { data as sites } from '../sites.data.js';
 import { data as topics } from '../topics.data.js';
-import { LICENCE_GROUPS, VERDICTS, describe, icon, legendHtml, licenceGroup, slotsHtml, words } from '../legend.js';
+import { LICENCE_GROUPS, VERDICTS, agentName, describe, legendHtml, licenceGroup, slotsHtml, words } from '../legend.js';
 import { paperClass } from '../papers.js';
 
 const props = defineProps({ topic: { type: String, default: '' } });
@@ -28,7 +28,7 @@ const FACETS = [
   { key: 'verdict', label: 'Verdict', values: (site) => [site.verdict], name: (v) => VERDICTS[v] ?? words(v), order: Object.keys(VERDICTS) },
   { key: 'licence', label: 'Licence', values: (site) => [licenceGroup(site.licence_class).key], name: (v) => LICENCE_GROUPS[v]?.label ?? words(v), order: Object.keys(LICENCE_GROUPS) },
   { key: 'price', label: 'Price', values: (site) => [site.pricing], name: (v) => cap(words(v)) },
-  { key: 'agent', label: 'Agent channel', values: (site) => (site.agent.length ? site.agent : ['none']), name: (v) => (v === 'llms-txt' ? 'llms.txt' : v === 'mcp' || v === 'api' || v === 'cli' ? v.toUpperCase() : cap(words(v))) },
+  { key: 'agent', label: 'Agent channel', values: (site) => (site.agent.length ? site.agent : ['none']), name: (v) => (v === 'llms-txt' ? agentName(v) : cap(agentName(v))) },
 ];
 const picked = ref(Object.fromEntries(FACETS.map((f) => [f.key, ''])));
 const matchesFacets = (site, skip) => FACETS.every((f) => f.key === skip || !picked.value[f.key] || f.values(site).includes(picked.value[f.key]));
@@ -87,7 +87,8 @@ function clearAll() {
 <template>
   <div class="atlas-catalog">
     <div :class="topic ? 'atlas-finder' : 'atlas-finder atlas-finder--shelves'">
-      <label :class="topic ? 'atlas-label' : 'atlas-sr'" for="atlas-filter">{{ topic ? 'Filter these sites' : 'Search the shelves' }}</label>
+      <slot />
+      <label :class="topic ? 'atlas-label' : 'atlas-sr'" for="atlas-filter">{{ topic ? 'Filter these sites' : 'Search the sites' }}</label>
       <div class="atlas-search">
         <input
           id="atlas-filter"
@@ -105,7 +106,7 @@ function clearAll() {
         </button>
       </div>
       <p id="atlas-filter-count" class="atlas-count" role="status">{{ countText }}</p>
-      <AtlasShelves v-if="!topic" :sites="catalog" :shown="shown" :finding="filtering" />
+      <AtlasShelves v-if="!topic" :sites="catalog" :shown="shown" />
     </div>
     <div class="atlas-facets" role="group" aria-label="Narrow the list">
       <FacetSelect v-for="f in facetOptions" :id="`facet-${f.key}`" :key="f.key" v-model="picked[f.key]" :label="f.label" :options="f.options" />
