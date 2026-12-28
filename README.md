@@ -78,7 +78,7 @@ bun run site:build
 bun run site:preview
 ```
 
-The site build writes to `site/.vitepress/dist/`. Its visual identity is in [`site/DESIGN.md`](site/DESIGN.md). A weekly workflow checks every listed `url` and opens a pull request with `url-health.json`; `bun run check:urls` does the same locally.
+The site build writes to `site/.vitepress/dist/`. Its visual identity is in [`site/DESIGN.md`](site/DESIGN.md), and [`ATLAS.md`](ATLAS.md) records how it got there. A weekly workflow checks every listed `url` and opens a pull request with `url-health.json`; `bun run check:urls` does the same locally.
 
 ## Contributing
 
