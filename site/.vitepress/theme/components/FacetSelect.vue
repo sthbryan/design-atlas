@@ -146,63 +146,65 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onOutside));
 <style scoped>
 .facet {
   position: relative;
-  display: inline-flex;
-  align-items: stretch;
-  border: var(--rule-width) solid var(--color-border-control);
-  border-radius: var(--radius-md);
-  background-color: var(--color-surface-raised);
-  transition: background-color var(--dur-hover) ease;
-}
-
-.facet:hover {
-  background-color: var(--color-accent-soft);
-}
-
-.facet.is-set {
-  border-color: var(--color-text);
+  display: flex;
+  min-width: 0;
 }
 
 .facet-trigger {
-  display: inline-flex;
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  gap: var(--space-xs);
-  min-height: calc(var(--control-height) - 2 * var(--rule-width));
-  padding: 0 var(--space-sm) 0 var(--space-md);
-  border-radius: var(--radius-md);
+  min-width: 0;
+  min-height: 3.75rem;
+  padding: var(--space-sm) var(--space-md);
   color: var(--color-text);
-  font-size: var(--text-sm);
-  line-height: var(--leading-label);
-  white-space: nowrap;
+  text-align: left;
   cursor: pointer;
+  transition: background-color var(--dur-hover) ease;
+}
+
+.facet-trigger:hover,
+.facet.is-open .facet-trigger {
+  background-color: var(--color-surface);
 }
 
 .facet.is-set .facet-trigger {
-  padding-right: var(--space-xs);
+  box-shadow: inset 0 calc(-1 * var(--mark-width)) var(--color-text);
 }
 
 .facet-label {
   color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-label);
 }
 
 .facet-value {
-  font-weight: var(--weight-strong);
+  grid-row: 2;
+  overflow: hidden;
+  font: var(--weight-heading) 1.0625rem/1.3 var(--font-heading);
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .facet-chevron {
+  grid-row: 1 / span 2;
+  grid-column: 2;
   width: 1rem;
   height: 1rem;
   color: var(--color-text-muted);
 }
 
 .facet.is-set .facet-chevron {
-  display: none;
+  visibility: hidden;
 }
 
 .facet-clear {
+  position: absolute;
+  inset: 0 0 0 auto;
   display: grid;
   place-items: center;
-  width: 1.75rem;
-  margin-right: 2px;
+  width: 2.75rem;
   color: var(--color-text-muted);
   cursor: pointer;
 }
@@ -219,27 +221,27 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onOutside));
 .facet-trigger:focus-visible,
 .facet-clear:focus-visible {
   outline: var(--ring-width) solid var(--color-focus);
-  outline-offset: var(--ring-offset);
+  outline-offset: calc(-1 * var(--ring-width));
 }
 
 .facet-list {
   position: absolute;
   z-index: 20;
-  top: calc(100% + var(--space-xs));
-  left: calc(-1 * var(--rule-width));
-  min-width: max(100%, 14rem);
-  max-height: 18rem;
+  top: 100%;
+  left: 0;
+  min-width: max(100%, 15rem);
+  max-height: 21rem;
   margin: 0;
   padding: var(--space-xs) 0;
   overflow-y: auto;
   border: var(--rule-width) solid var(--color-border-control);
-  border-radius: var(--radius-md);
+  border-top: var(--mark-width) solid var(--color-text);
   background-color: var(--color-surface-raised);
   list-style: none;
 }
 
 .facet-list.is-end {
-  right: calc(-1 * var(--rule-width));
+  right: 0;
   left: auto;
 }
 
@@ -251,7 +253,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', onOutside));
   display: flex;
   align-items: center;
   gap: var(--space-md);
-  min-height: var(--control-height);
+  min-height: max(2.25rem, var(--control-height));
   margin: 0;
   padding: 0 var(--space-md);
   font-size: var(--text-sm);

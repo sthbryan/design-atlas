@@ -89,7 +89,6 @@ function clearAll() {
     <div :class="topic ? 'atlas-finder' : 'atlas-finder atlas-finder--shelves'">
       <label :class="topic ? 'atlas-label' : 'atlas-sr'" for="atlas-filter">{{ topic ? 'Filter these sites' : 'Search the shelves' }}</label>
       <div class="atlas-search">
-        <span v-if="topic" class="atlas-search-glyph" v-html="icon('magnifying-glass')"></span>
         <input
           id="atlas-filter"
           aria-describedby="atlas-filter-count"
