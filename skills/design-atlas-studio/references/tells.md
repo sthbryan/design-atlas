@@ -117,7 +117,7 @@ Dashboards, lists, forms and settings: screens people come back to for work.
 | Greeting headline on a work screen ("Welcome back, Sam 👋") | The work itself: what changed, what needs attention | judgement | with reason |
 | A change with no base ("+12%"), or one screen that mixes "Jan 4, 2027", "01/05/27" and "Friday", or "$1.4k" and "980 USD" | Name the period and comparison; one format for each kind of value, dates and money included | judgement | with reason |
 | A red −100% because one sale became none; a month that has just begun shown as a fall against a full one | The count ("was 1"); the same days of the earlier period, with the current one drawn as unfinished | judgement | with reason |
-| A sparkline or mini chart on every stat card; equal cards each holding the same chart | One chart where a trend matters; plain values elsewhere | judgement | with reason |
+| A sparkline or mini chart on every stat card or table row, most of them with the same shape | One chart where a trend matters, or only on the rows that differ; plain values elsewhere | judgement | with reason |
 | A chart whose title asks no question ("Revenue", "Usage over time") | A title that states what the chart answers or shows | judgement | polish |
 | A table with the stock Name, Status, Date and Actions columns | Columns named after this data and the decision people make from it | `generic-table-headers` | polish |
 | A coloured status badge on every row, most of them saying that all is well | Plain text for the normal state; a badge only on the rows that need attention | judgement | with reason |
