@@ -1,17 +1,18 @@
 ---
 title: RewampUI
 description: About 75 animated React navbars, backgrounds, toggles and cursors with a copy CLI and per-component prompts; designs are admitted remixes.
-url: https://www.rewampui.com
+url: https://rewampui.com/
 type: component-library
 formats: copy-paste animated component library with its own CLI
 topics: [components, motion, navigation]
 verdict: niche
 agent: [cli, prompts]
 pricing: free
-licence: Free. The `rewampui` CLI package is MIT; the repository (`palakonweb/Rewamp-UI`, about 170 GitHub stars at review) has no LICENSE file, so the component code itself has no stated licence
+licence: Free. The `rewampui` CLI package is MIT; the repository (`palakonweb/Rewamp-UI`, about 210 GitHub stars at review) has no LICENSE file, so the component code itself has no stated licence
 licence_class: not-stated
-reviewed: 2026-09-25
+reviewed: 2026-12-28
 status: active
+note: The `www` address stopped resolving; the site works without it (checked 2026-12-28).
 related: [reactbits, aceternity-ui, magic-ui, skiper-ui]
 ---
 [← Atlas](../site/home.md) · Topics: [components](../topics/components.md), [motion](../topics/motion.md), [navigation](../topics/navigation.md)
@@ -20,7 +21,7 @@ related: [reactbits, aceternity-ui, magic-ui, skiper-ui]
 
 ## What it is
 
-RewampUI is a one-person showcase of heavily animated React components by Palak Sharma (palakonweb on GitHub). The site is a Vite single-page app laid out like a dashboard: you pick a category, watch the live demo and copy the source. At review the registry held about 75 items across ten categories: animated backgrounds, buttons, text animations, toggles, cursors, navbars, search bars, sidebars, cards and "UI for AI" pieces such as orbs. The stack is React 19, Tailwind CSS 4, Framer Motion and three.js for the WebGL effects. The components are plain `.jsx` files rather than TypeScript, and the project is very active, with about 100 commits since March 2026.
+RewampUI is a one-person showcase of heavily animated React components by Palak Sharma (palakonweb on GitHub). The site is a Vite single-page app laid out like a dashboard: you pick a category, watch the live demo and copy the source. At review the registry held about 75 items across ten categories: animated backgrounds, buttons, text animations, toggles, cursors, navbars, search bars, sidebars, cards and "UI for AI" pieces such as orbs. The stack is React 19, Tailwind CSS 4, Framer Motion and three.js for the WebGL effects. The components are plain `.jsx` files rather than TypeScript, and the project is very active, with about 110 commits since March 2026.
 
 ## When to open it
 
@@ -43,6 +44,7 @@ The CLI copies source into your project: `npx rewampui add <name>` (or `--all`),
 - The README and the in-app credits say none of the designs are original: each component is described as a study, remix or homage of other people's work, without per-component sources. Check the origin before shipping anything prominent
 - Without a repository licence, reuse rights for the components are unclear even though the CLI is MIT
 - Plain JavaScript files and WebGL effects mean extra work in strict TypeScript or low-power contexts
+- Direct links such as `/components` return 404 at review; open the home page and use its Browse Components button
 - The site renders only with JavaScript, so there is little a crawler or agent can read from the page itself
 
 ## Reusable ideas
