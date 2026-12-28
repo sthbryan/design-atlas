@@ -902,6 +902,47 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   justify-self: end;
 }
 
+/* The last row of a list opens the next ones. */
+.gz-more {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 4fr) minmax(0, 6fr) minmax(0, 3fr);
+  gap: 0 var(--space-xl);
+  align-items: baseline;
+  width: calc(100% - 2 * var(--catalog-gutter, 0px));
+  padding-block: 28px;
+  border-bottom: var(--mark-width) solid var(--color-text);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--dur-hover) ease;
+}
+
+.gz-more:hover {
+  background-color: var(--color-surface);
+}
+
+.gz-more:focus-visible {
+  outline: var(--ring-width) solid var(--color-focus);
+  outline-offset: calc(-1 * var(--ring-width));
+}
+
+.gz-more-name {
+  grid-column: 2;
+  font: var(--weight-heading) 1.25rem/1.25 var(--font-heading);
+  text-decoration: underline;
+  text-decoration-thickness: var(--rule-width);
+  text-underline-offset: 0.25em;
+}
+
+.gz-more:hover .gz-more-name {
+  text-decoration-thickness: 2px;
+}
+
+.gz-more-count {
+  color: var(--color-text-muted);
+  font-size: var(--text-body);
+  font-variant-numeric: tabular-nums;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .atlas-button {
     transition: background-color var(--dur-hover) ease, transform var(--dur-press) var(--ease-out);
@@ -2069,6 +2110,15 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 
   .atlas-facet-reset {
     grid-column: 1 / -1;
+  }
+
+  .gz-more {
+    grid-template-columns: 10px minmax(0, 1fr);
+    gap: var(--space-xs) 14px;
+  }
+
+  .gz-more-count {
+    grid-column: 2;
   }
 
   .gz-row {

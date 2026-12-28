@@ -337,6 +337,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Search field | `search-field`: no box, a 2px `text` rule under Besley 500 at 22 to 28px, with a label; the same on the home, the site list, the topics and the search palette | The rule turns `sepia` while typing, `paper-ochre` on the shelves; icon-only clear button with a name; query in `?q=` |
 | Result count | body-sm, `role="status"` | "1,321 sites", "2 sites found" |
 | Gazetteer row | `gazetteer-row`: a bar in the paper of the first topic, name, description, then four slots in a fixed order: verdict, licence class, agent channels and reviewed date | The whole row opens the review; the name underlines on hover and the focus ring goes round the row; rows out of view skip layout with `content-visibility` but stay in the page; stale and broken rows add a badge |
+| Next rows | The last row of a list: "Show 50 more" in Besley under the names, "50 of 1,335 on this page" beside it, closed by a 2px `text` rule | The whole row is the button; `surface` on hover; gone when everything shows |
 | Legend | Muted body-sm above each list | Explains the three licence glyphs |
 | Code | `code-block`, `code-inline` | "Copy" in `night-muted` at the top right, always visible; a light ground on hover; reads "Copied" after a click |
 | Search palette | VitePress local search as a square sheet with a `border-control` edge and the search field on top; the nav opens it from a word on a 1px rule | Results are ruled rows; selection on `accent-soft`; matches underlined, whole words only |

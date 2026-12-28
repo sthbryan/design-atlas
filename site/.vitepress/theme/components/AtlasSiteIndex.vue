@@ -134,11 +134,12 @@ function clearAll() {
     </ul>
     <button
       v-if="visible.length < shown.length"
-      class="atlas-button"
+      class="gz-more"
       type="button"
       @click="visibleLimit += pageSize"
     >
-      Show {{ remainingCount }} more results
+      <span class="gz-more-name">Show {{ remainingCount }} more</span>
+      <span class="gz-more-count">{{ visible.length.toLocaleString('en') }} of {{ shown.length.toLocaleString('en') }} on this page</span>
     </button>
     <div v-if="!shown.length" class="atlas-empty">
       <p>No site matches these filters. Remove one, or try fewer words.</p>
