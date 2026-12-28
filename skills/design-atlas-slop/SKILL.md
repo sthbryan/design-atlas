@@ -77,7 +77,7 @@ Every signal can fire on a page someone designed with care. The scan measures ho
 - **Common on good sites too.** Inter or system fonts, a centred hero with two buttons, rounded cards, an arrow on every link and a headline that changes colour halfway all appear on designed sites. The arrow and two-colour headline are recorded for the jury but not scored for that reason.
 - **Deliberate choices.** A colourful brand, an editorial site with section labels, a docs page that follows convention: when the purpose explains a hit, say so and leave it out of the fixes.
 - **What the scan cannot see.** Stock photos chosen with care, real copy that happens to use a listed word, a layout that is standard because users expect it.
-- **What it misses.** A page can score low and still look generic: the tells it has may not be on the list yet. That is what the jury is for.
+- **What it misses.** A page can score low and still look generic: the tells it has may not be on the list yet. The signals look for rounded cards, shadows and glass, so a page that is square and flat by reflex gets no hit. That is what the jury is for.
 
 Confirm each signal on the screenshot before reporting it. If the user disputes one, accept their reason, drop it from the fixes and note it.
 
