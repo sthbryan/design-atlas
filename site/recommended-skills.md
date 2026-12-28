@@ -1,19 +1,22 @@
 ---
-title: Recommended skills
-description: Design skills by other people that we reviewed and would install ourselves, grouped by what they're for.
+title: Recommended skills and sites
+description: Design skills and sites by other people that we use ourselves, grouped by what they're for.
 ---
 
-<script setup>
-import SkillTabs from "./.vitepress/theme/components/SkillTabs.vue"
-</script>
+# Other people's skills and sites
 
-<SkillTabs />
-
-# Recommended skills
-
-Other people made these. We reviewed each one and would install it ourselves. In every row, the first link opens our review and the second opens the source. Most install with the [skills CLI](https://github.com/vercel-labs/skills); for the rest, our review explains the setup. They work in Claude Code, Codex, Cursor and similar agents.
+We'd install every skill here ourselves. The name of each one opens our review. Most install with the [skills CLI](https://github.com/vercel-labs/skills); for the rest, our review explains the setup. They work in Claude Code, Codex, Cursor and similar agents.
 
 Pin a version when you install. A skill that follows its latest release can behave differently next week.
+
+## Sites to keep open
+
+| Site | What it does |
+|---|---|
+| [Anti Web Slop](https://antiwebslop.com/) | Paste your link and it scores how AI-made the site looks, then says what to change first. It also has a hand-picked library of references your agent can search over MCP. Free, in Spanish. |
+| [skills.sh](https://skills.sh/) | Vercel's directory of agent skills, with install counts and links to the source. |
+| [UI Skills](https://www.ui-skills.com/) | A directory of design skills, with a CLI and an MCP server. |
+| [Agent skills in the atlas](../topics/agent-skills.md) | Every skill we've reviewed, including the ones not listed here. |
 
 ## When the result looks generated
 
@@ -58,9 +61,3 @@ Pin a version when you install. A skill that follows its latest release can beha
 ## Don't let two skills argue
 
 Skills disagree on small things, such as how far a button shrinks when you press it. Install two that cover the same area and the agent gets mixed instructions. Pick one skill for motion, one for colour and type, one for reviews, and copy the values you like into your project's own rules. The [agent skills topic](../topics/agent-skills.md) lists the conflicts we've found.
-
-## Where to find more
-
-- [skills.sh](https://skills.sh/): Vercel's directory of agent skills, with install counts and links to the source.
-- [UI Skills](https://www.ui-skills.com/): a directory of design skills, with a CLI and an MCP server.
-- [Agent skills in the atlas](../topics/agent-skills.md): every skill we've reviewed, including the ones not listed here.

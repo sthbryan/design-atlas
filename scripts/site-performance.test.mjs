@@ -2,55 +2,57 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
+import { gzipSync } from 'node:zlib';
 import { createMarkdownRenderer } from 'vitepress';
-import { REPO, atlasMarkdown, loadSites } from '../site/.vitepress/atlas.js';
-import { renderSearch, searchSource } from '../site/.vitepress/search.js';
-import siteData from '../site/.vitepress/theme/sites.data.js';
+import { REPO, atlasMarkdown, loadSites, loadTopics } from '../site/.vitepress/atlas.js';
+import catalogData from '../site/.vitepress/theme/catalog.data.js';
+import shelfData from '../site/.vitepress/theme/shelf.data.js';
+import { shelfOrder, unpackCatalog, unpackHeight } from '../site/.vitepress/theme/shelf.js';
 
 const md = await createMarkdownRenderer(REPO, { config: atlasMarkdown });
+const render = (file) => {
+  const path = join(REPO, file);
+  return md.render(readFileSync(path, 'utf8'), { path });
+};
 
-test('large hubs paginate while small hubs retain their complete source list', () => {
+test('large hubs show a few rows and link to the rest; small hubs list everything', () => {
   const sites = loadSites();
   for (const topic of ['inspiration', 'email']) {
-    const path = join(REPO, 'topics', `${topic}.md`);
-    const html = md.render(readFileSync(path, 'utf8'), { path });
+    const html = render(`topics/${topic}.md`);
     const count = sites.filter((site) => site.topics?.includes(topic)).length;
-    assert.equal(html.includes(`<AtlasSiteIndex topic="${topic}"`), count > 50);
-    if (count <= 50) assert.equal((html.match(/class="gz-row /g) ?? []).length, count);
-    assert.ok(html.includes('Patterns worth reusing'));
+    const rows = (html.match(/class="r"/g) ?? []).length;
+    const start = (html.split('</section>')[0].match(/class="e"/g) ?? []).length;
+    assert.equal(html.includes(`href="/sites/?topic=${topic}"`), count > 50);
+    assert.equal(rows, count > 50 ? 12 : count - start);
+    assert.ok(html.includes('Worth reusing'));
   }
-});
-
-test('search indexes site prose once without repeated navigation and preserves opt-out', () => {
-  const path = join(REPO, 'sites/awwwards.md');
-  const src = readFileSync(path, 'utf8');
-  const html = renderSearch(src, { path, relativePath: 'sites/awwwards.md' }, md);
-  assert.equal((html.match(/<h[1-6]\b/g) ?? []).length, 1);
-  assert.ok(html.includes('Awwwards'));
-  assert.ok(html.includes('Reusable ideas'));
-  assert.ok(!html.includes('id="related"'));
-  assert.equal(renderSearch('---\nsearch: false\n---\n# Hidden', {}, md), '');
-  assert.equal(renderSearch('---\nstatus: removed\n---\n# Gone', {}, md), '');
-  const hub = readFileSync(join(REPO, 'topics/inspiration.md'), 'utf8');
-  assert.ok(!searchSource(hub).includes('atlas:sources'));
-  assert.ok(searchSource(hub).includes('Patterns worth reusing'));
 });
 
 test('a removed review keeps its page layout, so its note is shown', () => {
-  const path = join(REPO, 'sites/skysend.md');
-  const html = md.render(readFileSync(path, 'utf8'), { path });
-  assert.ok(html.includes('atlas-band--title'));
-  assert.ok(html.includes('<AtlasSiteFacts />'));
+  const html = render('sites/skysend.md');
+  assert.ok(html.includes('class="band'));
+  assert.ok(html.includes('class="facts"'));
+  assert.ok(html.includes('The atlas no longer links to'));
 });
 
-test('compact catalog retains every field needed for filtering and topic scope', () => {
-  const source = loadSites();
-  const catalog = siteData.load();
+test('the compact catalogue keeps every field the filters need, in shelf order', () => {
+  const source = shelfOrder(loadSites(), loadTopics());
+  const packed = catalogData.load();
+  const catalog = unpackCatalog(packed);
   assert.equal(catalog.length, source.length);
-  for (let i = 0; i < source.length; i++) {
-    assert.deepEqual(catalog[i].topics, source[i].topics ?? []);
-    assert.equal(catalog[i].type, source[i].type);
-    assert.equal(catalog[i].description, source[i].description);
-    assert.ok(!('haystack' in catalog[i]));
-  }
+  catalog.forEach((site, i) => {
+    assert.deepEqual(site.topics, source[i].topics ?? []);
+    assert.deepEqual(site.agent, source[i].agent ?? []);
+    for (const key of ['slug', 'title', 'type', 'verdict', 'pricing', 'licence_class', 'description']) assert.equal(site[key], source[i][key], `${site.slug}: ${key}`);
+  });
+  // It travels to every visitor of /sites/, so it stays small.
+  assert.ok(gzipSync(JSON.stringify(packed)).length < 100_000);
+});
+
+test('the shelf has one spine per site', () => {
+  const { runs, heights } = shelfData.load();
+  const total = loadSites().length;
+  assert.equal(heights.length, total);
+  assert.equal(runs.reduce((sum, [, count]) => sum + count, 0), total);
+  for (const height of heights) assert.ok(unpackHeight(height.charCodeAt(0)) > 0 && unpackHeight(height.charCodeAt(0)) <= 1);
 });

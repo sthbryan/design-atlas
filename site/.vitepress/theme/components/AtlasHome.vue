@@ -1,130 +1,126 @@
 <script setup>
 import { computed, onBeforeUnmount, ref } from 'vue';
-import { withBase } from 'vitepress';
+import { useRouter } from 'vitepress';
+import { data as books } from '../books.data.js';
 import { data as topics } from '../topics.data.js';
-import { data as latest } from '../latest.data.js';
-import { data as release } from '../release.data.js';
-import { describe } from '../legend.js';
+import { data as shelf } from '../shelf.data.js';
+import { GROUPS } from '../groups.js';
+import { paperClass } from '../papers.js';
 import { SKILLS } from '../skills.js';
-import { PLATES, plateCredit, plateStyle } from '../plates.js';
-import AtlasPlate from './AtlasPlate.vue';
+import { printHtml } from '../plates.js';
+import { loadCatalog } from '../shelf.js';
+import { spinesHtml } from '../spines.js';
+import AtlasPrint from './AtlasPrint.vue';
+import AtlasShelf from './AtlasShelf.vue';
 
-const sorted = [...topics].sort((a, b) => a.title.localeCompare(b.title, 'en'));
-const current = ref('inspiration');
-// Prints stack like sheets: a new one is drawn unseen, fades in whole over the one below, and
-// then the sheets under it are taken away.
-let id = 0;
-const sheets = ref([{ id, slug: current.value, shown: true }]);
+const total = shelf.heights.length.toLocaleString('en');
+const bySlug = Object.fromEntries(topics.map((topic) => [topic.slug, topic]));
+const index = GROUPS.flatMap(([, slugs]) => slugs).map((slug) => bySlug[slug]);
+const QUICK = ['motion', 'icons', 'color', 'landing-pages'].map((slug) => bySlug[slug]);
+const router = useRouter();
+
+const spines = spinesHtml(books);
+const book = ref(null);
+function pointBook(event) {
+  const link = event.pointerType !== 'touch' && event.target.closest('a');
+  book.value = link ? books[[...link.parentNode.children].indexOf(link)] : null;
+}
+async function randomBook() {
+  const sites = await loadCatalog();
+  router.go(`/sites/${sites[Math.floor(Math.random() * sites.length)].slug}`);
+}
+
+const PRINT_SIZES = '(max-width: 760px) 100vw, 610px';
+const wanted = ref('motion');
+const current = ref('motion');
+const topic = computed(() => bySlug[current.value]);
 let timer;
 
-function show(slug) {
-  if (slug === current.value) return;
-  current.value = slug;
-  sheets.value = [...sheets.value.filter((sheet) => sheet.shown), { id: ++id, slug, shown: false }];
+async function show(slug) {
+  clearTimeout(timer);
+  wanted.value = slug;
+  // The print turns like a page once it is ready, so it never uncovers an empty one.
+  const holder = document.createElement('div');
+  holder.innerHTML = printHtml(slug, { eager: true, sizes: PRINT_SIZES });
+  await holder.querySelector('img').decode().catch(() => {});
+  if (wanted.value === slug) current.value = slug;
 }
-
-function settle(sheet) {
-  const at = sheets.value.findIndex(({ id }) => id === sheet.id);
-  if (at > 0) sheets.value = sheets.value.slice(at);
-}
-
-function drawn(sheet) {
-  if (sheet.shown) return;
-  // Let the browser paint the finished print first: a fade that starts in the same frame drops
-  // most of its own frames.
-  requestAnimationFrame(() => requestAnimationFrame(() => {
-    sheet.shown = true;
-    // For reduced motion, where no transition ends.
-    setTimeout(settle, 1000, sheet);
-  }));
-}
-
-const loaded = new Set();
-function preload(slug) {
-  if (loaded.has(slug)) return;
-  loaded.add(slug);
-  new Image().src = `/plates/${slug}.webp`;
-}
-
 function point(slug, event) {
   if (event.pointerType !== 'mouse') return;
-  // This print and its neighbours, so the next one is ready when the pointer gets there.
-  const at = sorted.findIndex((topic) => topic.slug === slug);
-  for (const topic of sorted.slice(Math.max(0, at - 1), at + 3)) preload(topic.slug);
+  // A short wait, so crossing the list doesn't load every print on the way.
   clearTimeout(timer);
-  // A short wait, so crossing the list doesn't draw every plate on the way.
-  timer = setTimeout(show, 90, slug);
+  timer = setTimeout(show, 50, slug);
 }
-
 onBeforeUnmount(() => clearTimeout(timer));
 
-const LEAD = 8;
-const day = computed(() => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(new Date(latest.date)));
+const MADE = [
+  ['smithy', 'https://smithy.justcallmebryan.com/', 'Smithy', 'Runs coding agents in parallel.'],
+  ['ftm', 'https://ftm.justcallmebryan.com/', 'FTM', 'Lets your players into your Foundry game.'],
+  ['bryan', 'https://justcallmebryan.com/', 'Bryan Villafuerte', 'The portfolio of the person behind the atlas.'],
+];
 </script>
 
 <template>
-  <section class="home-topics" aria-labelledby="home-topics">
-    <div class="home-plates">
-      <figure
-        v-for="sheet in sheets"
-        :key="sheet.id"
-        :class="['home-plate', { 'is-in': sheet.shown }]"
-        :style="plateStyle(sheet.slug)"
-        :inert="sheet.slug !== current"
-        @transitionend.self="settle(sheet)"
-      >
-        <div class="home-plate-art"><AtlasPlate :name="sheet.slug" @drawn="drawn(sheet)" /></div>
-        <figcaption>
-          <b>{{ PLATES[sheet.slug].why }}</b>
-          <a class="atlas-credit" :href="PLATES[sheet.slug].href">{{ plateCredit(sheet.slug) }}</a>
-        </figcaption>
-      </figure>
+  <section class="cover">
+    <div class="cover-text">
+      <h1>The library of <em>design</em></h1>
+      <form action="/sites/" method="get" role="search">
+        <p>{{ total }} sites, tools and skills. Each one is reviewed for what works, where it falls short and what you can reuse.</p>
+        <div class="ask"><input name="q" type="search" aria-label="Search the library" placeholder="Search sites and tools" autocomplete="off"><button type="submit">Search</button></div>
+      </form>
+      <p class="quick"><a v-for="entry in QUICK" :key="entry.slug" :href="`/topics/${entry.slug}`">{{ entry.title }}</a></p>
     </div>
-    <div>
-      <h2 id="home-topics">Index of topics</h2>
-      <ul class="home-index" @pointerleave="timer && clearTimeout(timer)">
-        <li
-          v-for="topic in sorted"
-          :key="topic.slug"
-          :class="{ 'is-shown': topic.slug === current }"
-          @pointerenter="point(topic.slug, $event)"
-          @focusin="show(topic.slug)"
-        >
-          <a class="home-index-topic" :href="withBase(`/topics/${topic.slug}`)">{{ topic.title }}</a>{{ ' ' }}
-          <span class="home-index-count">{{ topic.count }}</span>{{ ' ' }}
-          <span class="home-index-sites">
-            <template v-for="(site, i) in topic.start" :key="site.slug"><template v-if="i">, </template><a :href="withBase(`/sites/${site.slug}`)">{{ site.title }}</a></template>
-          </span>
-        </li>
-      </ul>
+    <div class="spines" aria-hidden="true" @pointerover="pointBook" @pointerleave="book = null" v-html="spines" />
+    <div class="legend">
+      <span><template v-if="book">{{ book[1] }} <em>· {{ book[2] }}</em></template><template v-else>Ancient Rome <em>· Panini, 1757</em></template></span>
+      <a href="#topics" aria-label="Go to the topics"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 2v18m-7-7 7 7 7-7" /></svg></a>
+      <button type="button" @click="randomBook">Pick a random book</button>
     </div>
   </section>
 
-  <section class="home-latest paper-green" aria-labelledby="home-latest">
-    <h2 id="home-latest">{{ latest.verb }} on <time :datetime="latest.date">{{ day }}</time></h2>
-    <ul>
-      <li v-for="site in latest.sites.slice(0, LEAD)" :key="site.slug">
-        <a :href="withBase(`/sites/${site.slug}`)">{{ site.title }}</a>
-        <p>{{ describe(site) }}</p>
-      </li>
-    </ul>
-    <p v-if="latest.sites.length > LEAD" class="home-latest-more">
-      The same day: <template v-for="(site, i) in latest.sites.slice(LEAD, LEAD + 24)" :key="site.slug"><template v-if="i">, </template><a :href="withBase(`/sites/${site.slug}`)">{{ site.title }}</a></template><template v-if="latest.sites.length > LEAD + 24"> and {{ latest.sites.length - LEAD - 24 }} more</template>.
-    </p>
+  <section id="topics" class="sec">
+    <div :class="['ix', paperClass(current)]">
+      <div class="ix-text">
+        <h2>What are you working on?</h2>
+        <ul>
+          <li v-for="entry in index" :key="entry.slug"><a :class="{ at: entry.slug === wanted }" :href="`/topics/${entry.slug}`" @pointerenter="point(entry.slug, $event)" @focus="show(entry.slug)">{{ entry.title }}</a></li>
+        </ul>
+        <p class="now" aria-hidden="true">{{ topic.count }} sites. {{ topic.description }}</p>
+        <a class="ix-all" href="/topics/">See all {{ topics.length }} topics</a>
+      </div>
+      <Transition name="turn" :duration="300"><AtlasPrint :key="current" :name="current" :sizes="PRINT_SIZES" /></Transition>
+    </div>
   </section>
 
-  <section class="home-skills" aria-labelledby="home-skills">
+  <section class="paper-black shelf-home">
+    <div class="lead2"><h2>{{ total }} sites, one spine each</h2><p>The colour is the topic. The taller the spine, the more useful we found it. <a href="/sites/">Search and filter them</a></p></div>
+    <AtlasShelf rest="Point at a spine to see what it is." />
+  </section>
+
+  <section class="artist">
     <div>
-      <h2 id="home-skills">Skills for your coding agent</h2>
-      <ul>
-        <li v-for="skill in SKILLS" :key="skill.slug">
-          <a :href="withBase(`/skills#${skill.slug}`)">{{ skill.name }}</a>{{ ' ' }}
-          {{ skill.does }} Ask it: “{{ skill.ask }}”
-        </li>
+      <h2>Then someone draws from it</h2>
+      <p>An artist sits down in front of a statue and copies it. That’s what these five skills do for your agent: look closely, then make something that’s yours.</p>
+      <ul class="five">
+        <li v-for="skill in SKILLS" :key="skill.slug"><a :href="`/skills#${skill.slug}`"><span class="e">{{ skill.name }}</span><span>{{ skill.does }}</span></a></li>
       </ul>
       <slot />
-      <p class="home-version">Version <a :href="release.href">{{ release.version }}</a>, for all five. <a :href="withBase('/skills#install')">Other ways to install</a></p>
+      <p class="also"><a href="/skills/recommended">Skills and sites by other people that we’d use too</a></p>
     </div>
-    <div class="home-skills-art" :style="plateStyle('studio')"><AtlasPlate name="studio" /></div>
+    <picture>
+      <source type="image/avif" srcset="/art/artist-760.avif 760w, /art/artist-1100.avif 1100w" sizes="(max-width: 760px) 64vw, 50vw">
+      <img src="/art/artist-760.webp" width="1100" height="1149" loading="lazy" decoding="async" alt="Engraving of an artist, pen in hand, sitting among book spines">
+    </picture>
+  </section>
+
+  <section class="sec">
+    <div class="top"><h2>Made with them</h2><a href="/skills">See how one is made</a></div>
+    <div class="made">
+      <a v-for="[file, href, name, text] in MADE" :key="file" :href="href">
+        <img class="shot" :src="`/shots/${file}-s.webp`" :srcset="`/shots/${file}-s.webp 720w, /shots/${file}.webp 1440w`" sizes="(max-width: 760px) 100vw, 440px" width="1440" height="900" loading="lazy" decoding="async" :alt="`${name}, home page`">
+        <h3>{{ name }}</h3>
+        <p>{{ text }}</p>
+      </a>
+    </div>
   </section>
 </template>

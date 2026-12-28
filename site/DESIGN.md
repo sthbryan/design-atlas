@@ -1,30 +1,21 @@
 ---
 version: alpha
 name: Design Atlas
-description: Visual identity for the Design Atlas website, a reference wiki of reviewed design sites that designers, developers and coding agents scan, filter and read.
+description: Visual identity for the Design Atlas website, a library of reviewed design sites that designers, developers and coding agents search, compare and read.
 colors:
-  bg: "#FCFCFC"
-  surface: "#F3F3F3"
-  surface-raised: "#FFFFFF"
+  bg: "#FCFCFA"
+  surface: "#F1EFEA"
   border: "#DEDCD7"
-  border-control: "#7A7873"
-  text: "#141414"
-  text-muted: "#55534F"
-  accent: "#2F2E2C"
-  accent-strong: "#0F0F0E"
-  accent-soft: "#E9E8E5"
-  sepia: "#8A5A2E"
-  focus: "#141414"
-  success: "#2C6A3C"
-  success-soft: "#E1F1E3"
-  warning: "#8A4A00"
-  warning-soft: "#F8EACF"
-  danger: "#A93236"
-  danger-soft: "#FBE5E4"
-  night: "#171614"
-  night-text: "#F0EDE7"
-  night-muted: "#A5A199"
-  shelf: "#5B4A37"
+  text: "#1A1815"
+  text-muted: "#5B5750"
+  cover: "#142B23"
+  cover-glow: "#314C3C"
+  cover-ink: "#F8EFD8"
+  cover-gold: "#EBCB91"
+  bone: "#EFEBE2"
+  bone-ink: "#1A1815"
+  dusk: "#F1E4C6"
+  dusk-ink: "#16332D"
   paper-blue: "#B7C9D6"
   ink-blue: "#17283A"
   paper-green: "#1D3B30"
@@ -43,160 +34,125 @@ colors:
   ink-navy: "#D5DEF5"
 typography:
   display:
-    fontFamily: "Besley, Georgia, serif"
-    fontSize: 76px
-    fontWeight: 700
-    lineHeight: 1
-    letterSpacing: -0.025em
-  heading-2:
-    fontFamily: "Besley, Georgia, serif"
-    fontSize: 40px
-    fontWeight: 700
-    lineHeight: 1.1
+    fontFamily: "Bodoni Moda, Georgia, serif"
+    fontSize: 134px
+    fontWeight: 500
+    lineHeight: 0.98
+    letterSpacing: -0.035em
+  heading-1:
+    fontFamily: "Bodoni Moda, Georgia, serif"
+    fontSize: 68px
+    fontWeight: 500
+    lineHeight: 1.02
     letterSpacing: -0.015em
-  heading-3:
-    fontFamily: "Besley, Georgia, serif"
-    fontSize: 20px
-    fontWeight: 700
-    lineHeight: 1.25
+  heading-2:
+    fontFamily: "Bodoni Moda, Georgia, serif"
+    fontSize: 44px
+    fontWeight: 500
+    lineHeight: 1.08
     letterSpacing: -0.015em
   entry:
-    fontFamily: "Besley, Georgia, serif"
-    fontSize: 17px
-    fontWeight: 700
-    lineHeight: 1.4
-    letterSpacing: 0em
-  quote:
-    fontFamily: "Besley, Georgia, serif"
-    fontSize: 36px
+    fontFamily: "Bodoni Moda, Georgia, serif"
+    fontSize: 22px
     fontWeight: 500
     lineHeight: 1.2
-    letterSpacing: -0.01em
+    letterSpacing: -0.005em
+  quote:
+    fontFamily: "Bodoni Moda, Georgia, serif"
+    fontSize: 21px
+    fontWeight: 500
+    lineHeight: 1.35
+    letterSpacing: 0em
   body:
     fontFamily: "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
-    fontSize: 16px
+    fontSize: 17px
     fontWeight: 400
     lineHeight: 1.55
     letterSpacing: 0em
   body-sm:
     fontFamily: "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
-    fontSize: 14px
+    fontSize: 16px
     fontWeight: 400
-    lineHeight: 1.45
+    lineHeight: 1.5
     letterSpacing: 0em
   label:
     fontFamily: "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
     fontSize: 14px
-    fontWeight: 600
-    lineHeight: 1.3
+    fontWeight: 400
+    lineHeight: 1.45
     letterSpacing: 0em
   code:
     fontFamily: "ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
     fontSize: 14px
     fontWeight: 400
-    lineHeight: 1.5
+    lineHeight: 1.6
     letterSpacing: 0em
 rounded:
   sm: 4px
   md: 6px
-  lg: 10px
-  pill: 999px
 spacing:
   xs: 4px
   sm: 8px
-  md: 12px
-  lg: 16px
-  xl: 24px
-  2xl: 32px
-  3xl: 48px
-  4xl: 72px
+  md: 16px
+  lg: 28px
+  xl: 56px
+  2xl: 104px
 components:
   link:
-    textColor: "{colors.accent}"
+    textColor: "{colors.text}"
     typography: "{typography.body}"
-  link-hover:
-    textColor: "{colors.accent-strong}"
   nav:
     backgroundColor: "{colors.bg}"
     textColor: "{colors.text}"
-    typography: "{typography.label}"
+    typography: "{typography.body-sm}"
     height: 64px
-  search-field:
+  nav-cover:
+    backgroundColor: "{colors.cover}"
+    textColor: "{colors.cover-ink}"
+  cover:
+    backgroundColor: "{colors.cover}"
+    textColor: "{colors.cover-ink}"
+    typography: "{typography.display}"
+  field:
     backgroundColor: "{colors.bg}"
     textColor: "{colors.text}"
-    typography: "{typography.quote}"
-    height: 52px
+    typography: "{typography.entry}"
+    height: 48px
     padding: 0px
   button:
-    backgroundColor: "{colors.surface-raised}"
-    textColor: "{colors.text}"
-    typography: "{typography.label}"
-    rounded: "{rounded.md}"
-    height: 32px
-    padding: 0px 12px
-  button-hover:
-    backgroundColor: "{colors.accent-soft}"
-    textColor: "{colors.text}"
-  button-primary:
-    backgroundColor: "{colors.accent}"
-    textColor: "{colors.bg}"
-    typography: "{typography.label}"
-    rounded: "{rounded.lg}"
-    height: 48px
-    padding: 0px 16px
-  button-primary-hover:
-    backgroundColor: "{colors.accent-strong}"
-    textColor: "{colors.bg}"
-  table-header:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text-muted}"
-    typography: "{typography.label}"
-    padding: 8px 12px
-  gazetteer-row:
     backgroundColor: "{colors.bg}"
     textColor: "{colors.text}"
     typography: "{typography.body-sm}"
-    padding: 18px 0px
-  badge-ship:
-    backgroundColor: "{colors.success-soft}"
-    textColor: "{colors.success}"
-    typography: "{typography.label}"
-    rounded: "{rounded.sm}"
-    padding: 2px 8px
-  badge-conditional:
-    backgroundColor: "{colors.warning-soft}"
-    textColor: "{colors.warning}"
-    typography: "{typography.label}"
-    rounded: "{rounded.sm}"
-    padding: 2px 8px
-  badge-look-only:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text-muted}"
-    typography: "{typography.label}"
-    rounded: "{rounded.sm}"
-    padding: 2px 8px
-  badge-broken:
-    backgroundColor: "{colors.danger-soft}"
-    textColor: "{colors.danger}"
-    typography: "{typography.label}"
-    rounded: "{rounded.sm}"
-    padding: 2px 8px
+    rounded: "{rounded.md}"
+    height: 44px
+    padding: 0px 18px
+  button-hover:
+    backgroundColor: "{colors.text}"
+    textColor: "{colors.bg}"
+  row:
+    backgroundColor: "{colors.bg}"
+    textColor: "{colors.text}"
+    typography: "{typography.body-sm}"
+    padding: 15px 0px
   code-block:
-    backgroundColor: "{colors.night}"
-    textColor: "{colors.night-text}"
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.text}"
     typography: "{typography.code}"
     rounded: "{rounded.md}"
-    padding: 12px 16px
+    padding: 18px 20px
   code-inline:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.text}"
     typography: "{typography.code}"
     rounded: "{rounded.sm}"
-    padding: 0px 4px
-  shelves:
-    backgroundColor: "{colors.night}"
-    textColor: "{colors.night-text}"
-    typography: "{typography.quote}"
+    padding: 1px 5px
+  artist:
+    backgroundColor: "{colors.bone}"
+    textColor: "{colors.bone-ink}"
+  footer:
+    backgroundColor: "{colors.dusk}"
+    textColor: "{colors.dusk-ink}"
+    typography: "{typography.body-sm}"
   print-blue:
     backgroundColor: "{colors.paper-blue}"
     textColor: "{colors.ink-blue}"
@@ -225,45 +181,36 @@ components:
 
 # Design Atlas design system
 
-The identity of the Design Atlas website, a VitePress theme in `site/.vitepress/`. Every value here is a CSS variable in `site/.vitepress/theme/style.css`; change both in the same commit.
+The identity of the Design Atlas website, a VitePress theme of its own in `site/.vitepress/`. Every value here is in `site/.vitepress/theme/style.css`; change both in the same commit. How the design got here is in `ATLAS.md`.
 
 ## Overview
 
-- Surface: a reading site with dense lists and large printed pages.
+- Surface: a reading site with long lists and large printed pages.
 - Audience and job: designers, developers and coding agents choosing a reviewed reference, after checking its licence and agent channels, on desktop or phone.
-- Subject world: the library of design. A print room with engravings on coloured papers, and shelves with one spine per site.
-- Signature element: one public-domain engraving per topic and per skill, always on the same paper with the same ink, wherever that topic appears: the home plate, the topic wall, the topic page, its reviews and the bar beside each listed site.
-- Home cover: one of four public-domain engravings, picked once per browser session and dithered in one ink, credited like an exhibit.
-- Will not: screenshot card grids, gradients, a purple accent, colour-only licence signals, pill chips, boxed result cards, numbered eyebrows, strips of counts, an arrow at the end of a link, AI-generated art, a print without its credit.
+- Subject world: the library of design. Engravings on coloured papers, and shelves with one spine per site.
+- Signature element: book spines. A painting cut into spines opens the home, one spine per site makes the shelf, and an artist draws from between them.
+- Prints: one public-domain engraving per topic and per skill, always on the same paper with the same ink.
+- Will not: screenshots of reviewed sites, a coloured rail on the side of a card, gradients behind content, pill chips, numbered eyebrows, an arrow at the end of a link, AI-generated art, chats as proof of a skill, a print without its credit.
 
 ## Colors
 
-The page stays neutral: ink on off-white, or off-white on near-black. Colour comes from the eight papers of the prints, which keep their values in both themes. `site/.vitepress/theme/plates.js` holds the papers and says which one each topic uses. Start with the system preference and offer a theme switch.
+The page stays neutral. Colour comes from the eight papers of the prints, which keep their values in both themes, and from three scenes: the cover, the artist and the footer. `site/.vitepress/theme/plates.js` says which paper each topic uses. Start with the system preference and offer a theme switch.
 
 | Token | Light | Dark | OKLCH (light) | Job | Pairs (measured) |
 |---|---|---|---|---|---|
-| bg | #FCFCFC | #121212 | 0.991 0.000 90 | Page |  |
-| surface | #F3F3F3 | #1A1A1A | 0.964 0.000 90 | Table header, badges, inline code, filter lists |  |
-| surface-raised | #FFFFFF | #222222 | 1.000 0.000 90 | Filters, buttons, search field on hubs |  |
-| border | #DEDCD7 | #33322F | 0.895 0.007 89 | Row rules; decorative, below 3:1 on purpose |  |
-| border-control | #7A7873 | #7E7C76 | 0.573 0.008 89 | Edges of the search field and buttons | ui on bg 4.30:1 / 4.49:1; ui on surface 3.97:1 / 4.17:1; ui on surface-raised 4.41:1 / 3.81:1 |
-| text | #141414 | #F1EFEA | 0.191 0.000 90 | Body, titles, row names | text on bg 17.96:1 / 16.30:1; text on surface 16.60:1 / 15.15:1; text on surface-raised 18.42:1 / 13.85:1; text on accent-soft 15.04:1 / 10.67:1; text on success-soft 15.70:1 / 11.76:1; text on warning-soft 15.49:1 / 12.01:1; text on danger-soft 15.29:1 / 13.12:1 |
-| text-muted | #55534F | #ABA8A1 | 0.443 0.007 85 | Descriptions, metadata, look-only badge | text on bg 7.48:1 / 7.89:1; text on surface 6.92:1 / 7.33:1; text on surface-raised 7.67:1 / 6.70:1 |
-| accent | #2F2E2C | #ECECEC | 0.301 0.004 85 | Text links, current-page mark in the nav | text on bg 13.22:1 / 15.86:1; text on surface 12.23:1 / 14.73:1; text on surface-raised 13.57:1 / 13.47:1 |
-| accent-strong | #0F0F0E | #FFFFFF | 0.168 0.002 107 | Link hover, search-match text | text on bg 18.69:1 / 18.73:1; text on accent-soft 15.65:1 / 12.27:1 |
-| accent-soft | #E9E8E5 | #353535 | 0.931 0.004 91 | Button hover, selected search result |  |
-| sepia | #8A5A2E | #C99A6A | 0.511 0.087 61 | Small marks on the home (the italic title word, topic counts) and the rule of a field in use | text on bg 5.71:1 / 7.42:1 |
-| focus | #141414 | #F1EFEA | 0.191 0.000 90 | Focus ring only | ui on bg 17.96:1 / 16.30:1; ui on surface 16.60:1 / 15.15:1; ui on surface-raised 18.42:1 / 13.85:1 |
-| success | #2C6A3C | #8FD09E | 0.471 0.098 150 | Ship licence badge | text on bg 6.33:1 / 10.42:1; text on success-soft 5.53:1 / 7.52:1 |
-| success-soft | #E1F1E3 | #1E3324 | 0.942 0.025 149 | Ship badge fill |  |
-| warning | #8A4A00 | #E8B26A | 0.477 0.113 59 | Conditional licence, stale status | text on bg 6.69:1 / 9.82:1; text on warning-soft 5.77:1 / 7.24:1 |
-| warning-soft | #F8EACF | #3A2A14 | 0.941 0.039 84 | Conditional and stale badge fill |  |
-| danger | #A93236 | #F09A9E | 0.498 0.155 23 | Broken status | text on bg 6.40:1 / 8.76:1; text on danger-soft 5.45:1 / 7.05:1 |
-| danger-soft | #FBE5E4 | #3B1E20 | 0.939 0.024 21 | Broken badge fill |  |
-| night | #171614 | #25231F | 0.201 0.004 85 | Ground of the shelves, code blocks and the warnings half of a pair |  |
-| night-text | #F0EDE7 | #F0EDE7 | 0.947 0.009 85 | Text on night | text on night 15.48:1 / 13.42:1 |
-| night-muted | #A5A199 | #A5A199 | 0.710 0.012 85 | Placeholder of the shelves search | text on night 7.02:1 / 6.09:1 |
-| shelf | #5B4A37 | #5B4A37 | 0.421 0.038 70 | The boards of the shelves; decorative |  |
+| bg | #FCFCFA | #171614 | 0.991 0.003 106 | Page |  |
+| surface | #F1EFEA | #23211E | 0.952 0.007 89 | Code blocks, inline code, the two file cards |  |
+| border | #DEDCD7 | #3B3934 | 0.895 0.007 89 | Rules between rows; decorative, below 3:1 on purpose |  |
+| text | #1A1815 | #F0EDE7 | 0.210 0.007 78 | Text, links, focus ring, rules under fields, button edges | text on bg 17.25:1 / 15.48:1; text on surface 15.42:1 / 13.74:1; ui on bg 17.25:1 / 15.48:1 |
+| text-muted | #5B5750 | #A9A499 | 0.458 0.012 82 | Descriptions, metadata, placeholders of the filters | text on bg 6.99:1 / 7.28:1; text on surface 6.25:1 / 6.47:1 |
+| cover | #142B23 | #142B23 | 0.267 0.033 169 | Ground of the home cover, and of the nav while it sits on it |  |
+| cover-glow | #314C3C | #314C3C | 0.390 0.043 158 | Light behind the spines, fading into cover |  |
+| cover-ink | #F8EFD8 | #F8EFD8 | 0.953 0.032 89 | Text on the cover | text on cover 13.10:1 / 13.10:1; text on cover-glow 8.22:1 / 8.22:1 |
+| cover-gold | #EBCB91 | #EBCB91 | 0.856 0.083 82 | One word of the title, the mark and the actions under the shelf | text on cover 9.63:1 / 9.63:1; text on cover-glow 6.05:1 / 6.05:1 |
+| bone | #EFEBE2 | #EFEBE2 | 0.941 0.013 87 | Paper the artist is printed on, the same in both themes |  |
+| bone-ink | #1A1815 | #1A1815 | 0.210 0.007 78 | Text on bone | text on bone 14.89:1 / 14.89:1 |
+| dusk | #F1E4C6 | #14231D | 0.921 0.042 87 | Sky of the footer engraving, by day and by night |  |
+| dusk-ink | #16332D | #EFE6D2 | 0.296 0.037 178 | Text on dusk | text on dusk 10.77:1 / 13.14:1 |
 | paper-blue | #B7C9D6 | #B7C9D6 | 0.826 0.027 239 | Paper of a print, the same in both themes |  |
 | ink-blue | #17283A | #17283A | 0.271 0.041 251 | Print, text and focus ring on paper-blue | text on paper-blue 8.81:1 / 8.81:1 |
 | paper-green | #1D3B30 | #1D3B30 | 0.325 0.041 168 | Paper of a print, the same in both themes |  |
@@ -283,128 +230,114 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 
 ## Typography
 
-- Families: Besley (SIL OFL, self-hosted in `public/fonts/`, a Clarendon like the ones in printed atlases) for titles, entries and the skill quotes. The system grotesque stack (`ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif`) for reading, rows and controls. Code uses the system monospace stack. The home cover keeps Georgia for its title.
-- Fallback: `Besley Fallback` is Georgia with Besley's widths and line box, so text doesn't move when the font arrives.
-- Scale: 16px body, 14px for dense rows, 12px for print credits and nothing smaller outside the home cover. Weights 400 and 600 for the system stack, 700 and 500 for Besley. Dates and counts use `tabular-nums`.
+- Families: Bodoni Moda (SIL OFL, self-hosted in `public/fonts/`, fixed at its display cut and weight 500) for titles, names and quotes. The system stack for reading and controls. Gloock (SIL OFL) appears only inside the example shop on `/skills`.
+- Fallback: `Bodoni Fallback` is Georgia with Bodoni's widths and line box, so text doesn't move when the font arrives.
+- Scale: 17px body, 16px in rows and controls, 14px for credits and labels and nothing smaller. Weights 400 and 600 for the system stack, 500 for Bodoni.
 
 | Role | Size | Weight | Line height | Tracking | Use |
 |---|---|---|---|---|---|
-| display | 40 to 76px, `clamp(2.5rem, 5.4vw, 4.75rem)` | 700 | 1 | -0.025em | Page titles; a review title grows to 128px when its longest word fits |
-| heading-2 | 28 to 40px, `clamp(1.75rem, 3vw, 2.5rem)` | 700 | 1.1 | -0.015em | Sections |
-| heading-3 | 20px | 700 | 1.25 | -0.015em | Site names in lists, subsections |
-| entry | 17px | 700 | 1.4 | 0em | Index entries, wall titles |
-| quote | 24 to 36px, `clamp(1.5rem, 2.7vw, 2.25rem)` | 500 | 1.2 | -0.01em | What you would ask a skill; the shelves search |
-| body | 16px | 400 | 1.55 | 0em | Prose, search input |
-| body-sm | 14px | 400 | 1.45 | 0em | Slots, legend, facts, tables, chat sessions |
-| label | 14px | 600 | 1.3 | 0em | Badges, buttons, filters, nav, table headers |
-| code | 14px | 400 | 1.5 | 0em | Code, script names |
+| display | 46 to 134px, `clamp(3.2rem, min(7.4vw, 15.5svh), 8.4rem)` | 500 | 0.98 | -0.035em | The title of the home |
+| heading-1 | 42 to 68px, `clamp(2.6rem, 5vw, 4.25rem)` | 500 | 1.02 | -0.015em | Page titles |
+| heading-2 | 30 to 44px, `clamp(1.9rem, 3.2vw, 2.75rem)` | 500 | 1.08 | -0.015em | Sections |
+| entry | 20 to 28px | 500 | 1.2 | -0.005em | Site names, topic names, fields |
+| quote | 21px italic | 500 | 1.35 | 0em | What you would ask a skill |
+| body | 17px | 400 | 1.55 | 0em | Prose |
+| body-sm | 15 to 16px | 400 | 1.5 | 0em | Rows, nav, buttons, footer |
+| label | 14px | 400 | 1.45 | 0em | Print credits, facts, filter labels |
+| code | 14px | 400 | 1.6 | 0em | Commands and files |
 
 ## Layout and spacing
 
-- Scale: 4 to 72px; gaps between groups at least twice the gaps inside one.
-- Frame: `--frame: 72rem`. The nav, the cover, every band and all text start on `--gutter`, `max(20px, calc(50vw - 36rem))`. Only paper and prints reach the edge of the window. Prose stays under 60ch, about 75 characters.
-- Sidebar: none. The nav, the home index, the topic wall and the footer reach every page.
-- Columns: two, 5 to 7, for a name and its text, and for the print and the index on the home.
-- Lists: a labelled search field, a live count, a strip of filters, the legend and rows. The first site shows in the first screen, on a phone too. A search puts names first, then topics and types, then mentions. 50 rows show first; the last row opens the next 50 and says how many are on the page.
-- Density: rows at least 48px with 18px padding; controls 32px, 44px on coarse pointers; search fields and filters 52 and 60px everywhere.
+- Scale: 4 to 104px; gaps between groups at least twice the gaps inside one.
+- Frame: `--frame: 1360px`. The nav, every section and the footer start and end on `--g`, `max(20px, calc((100% - 1360px) / 2))`. Only paper, prints and the two scenes reach the edge of the window. Prose stays under 62ch.
+- Columns: 4 to 8 for a name and its content, 1 to 1 for a pair, thirds for three equal things.
+- Topics: one sheet per group, two columns, square cells with no gap. A group with an odd count opens with a wide topic, and every second row turns its prints to the other side.
+- Lists: a labelled field, six filters, a live count and rows. 24 rows show first and a button adds 48 more. A long topic shows 12 rows and links to its filtered list.
+- Density: rows at least 48px; controls 44px or more at every width.
 
 ## Elevation and depth
 
-- No shadows on the page, the search palette or filter lists. Papers sit flat beside each other; lists that open use `surface-raised` with a 1px edge.
+- No shadows, blur or gradients. Depth comes from paper against page; screenshots get a 1px edge in `border`. The cover is the one exception: a light behind the shelf and the shade that rounds each spine.
 
 ## Shapes
 
-- Papers, prints, spines, rows, fields, filters and the search palette are square. `sm` 4px on badges, inline code and keys; `md` 6px on buttons and code blocks; `lg` 10px on the visit link of a review, the example session window and the terminal of the Studio demo.
+- Papers, prints, rows and fields are square; the spines of the cover have 4px on top. `sm` 4px on inline code; `md` 6px on buttons, code blocks, the file cards and screenshots of finished work.
 
 ## Components
 
 | Component | Tokens | States |
 |---|---|---|
-| Link | `link`, underline offset 0.15em | `link-hover`; focus ring |
-| Filter | One column of a strip between two `border-control` rules, split by `border` lines: the facet in muted body-sm over its value in Besley, chevron at the end; two columns on phones | Hover on `surface`; set: 2px `text` mark below and a clear button; opens a list of options with counts on `surface-raised`; arrow keys, Home, End, typing a name, Enter, Escape returns focus; the list opens toward the side with room; value in the URL |
-| Reset all | Muted underlined text | Shown only while something is filtered |
-| Nav | `nav`; Topics, Sites, Skills, DESIGN.md, search, theme switch, GitHub | Current: 2px bar under the label. Over the cover or a paper band it is transparent and takes the ink; it gets the page ground on scroll |
-| Print | `AtlasPlate.vue` fills a box that sets `--paper` and `--ink`; credit in 12px beside it, linked to the museum where it isn't inside another link | Drawn when it comes near the window; static |
-| Home index | Besley entries with a `sepia` count and the hub's shortlist run in, two columns, beside a print | Hover or focus an entry and the print, its paper and its caption change; on touch it stays |
-| Latest sites | Paper green; the pages added on the newest day | Says "Reviewed on" when the build has no Git history to date them |
-| Topic wall | `print-*`, title and count above each print, sizes per row add up to twelve columns | Hover or focus shows the description in inverted colours |
-| Band | `print-*`, full width, title and text on the left, the print on the right; reviews have no print | Static |
-| Visit link | Under what the site is: "Open" and its host in the ink of the paper, 48px, `lg` radius, with a sentence beside it when the review is stale or the site is broken | Underlines on hover; a removed site has a sentence and no link |
-| Site facts | A `dl` under a rule inside the review band: whether you can reuse it, verdict, type, price, agent channels, date | Static |
-| Pair | What to take on the topic's paper beside what to avoid on `night` | Stacks on phones |
-| Shelves | `shelves`: eight short shelves beside the title and search of Sites, one spine per site; the paper of its first topic, height from its verdict | Pointing lifts a spine and names it below; searching or filtering dims the rest. On phones a small strip that can't be tapped. Hidden from assistive technology, which uses the list |
-| Skill band | `print-*` with the phrase you would say in `quote` | Prints alternate sides; stacked on phones |
-| Search field | `search-field`: no box, a 2px `text` rule under Besley 500 at 22 to 28px, with a label; the same on the home, the site list, the topics and the search palette | The rule turns `sepia` while typing, `paper-ochre` on the shelves; icon-only clear button with a name; query in `?q=` |
-| Result count | body-sm, `role="status"` | "1,321 sites", "2 sites found" |
-| Gazetteer row | `gazetteer-row`: a bar in the paper of the first topic, name, description, then four slots in a fixed order: verdict, licence class, agent channels and reviewed date | The whole row opens the review; the name underlines on hover and the focus ring goes round the row; rows out of view skip layout with `content-visibility` but stay in the page; stale and broken rows add a badge |
-| Next rows | The last row of a list: "Show 50 more" in Besley under the names, "50 of 1,335 on this page" beside it, closed by a 2px `text` rule | The whole row is the button; `surface` on hover; gone when everything shows |
-| Legend | Muted body-sm above each list | Explains the three licence glyphs |
-| Code | `code-block`, `code-inline` | "Copy" in `night-muted` at the top right, always visible; a light ground on hover; reads "Copied" after a click |
-| Search palette | VitePress local search as a square sheet with a `border-control` edge and the search field on top; the nav opens it from a word on a 1px rule | Results are ruled rows; selection on `accent-soft`; matches underlined, whole words only |
-| Button | `button`, `border-control` edge | `button-hover`; press scale; 44px on coarse pointers |
-| Home search | The search field with `button-primary` at the end of its rule, with underlined links to every site and to the topics below | Opens the site list with `?q=`; works without JavaScript |
-| Home plate | Full-bleed engraving drawn by `public/plate.js` with Atkinson dithering at device-pixel resolution; copy on the left and the scene on the right, never under the text; edges dissolve through the dither; caption like a wall label | Static under reduced motion; no pointer spotlight on touch |
-| Design page | This file on the website: a band with its print, the papers, both themes of every colour, each type style set in itself, the spacing scale and the corners, all read from the front matter and `style.css` | Long tables fold; Do's and Don'ts are a Pair |
-| Badge | `badge-ship`, `badge-conditional`, `badge-look-only`, `badge-broken`, glyph plus word | Static |
-| Example session | A window with a title bar on `surface`; your messages as `surface-raised` bubbles; steps as a ruled list in mono. | Tabs per skill: the paper of the selected skill slides behind its name |
-| Studio demo | A terminal modelled on Lena, in its own dark colours in both themes, above the Studio session; tabs grouped by project, the one waiting first | Plays 18s in a loop while on screen, with Pause; Before and After; tabs and the answer button work; stops at the question under reduced motion |
-| Skill steps | A ruled table of one job; the skill that leads each step sits on its own paper, helpers in `text-muted` | Skill names link to their band; stacks under 768px |
-| Recommended skills | Ruled rows: name in Besley, what it does, install command | Stacks under 768px |
-| Not found page | Title, one sentence and links to the sites, the topics and the home | Static |
-| Skill tabs | "Ours" and "By other people" above the title of both skill pages; a 2px mark under the current one | Hover, current; the mark slides between the two pages |
+| Link | `link`, underline offset 0.2em, 1px thick | Names in rows get their underline on hover; focus ring |
+| Nav | `nav`; the open book and the name, Topics, Sites, Skills, Recommended, DESIGN.md and the theme switch | On the home it is hidden until the first scroll or keyboard focus, then takes `nav-cover` over the cover. Over a paper band it is transparent with the ink of the paper, and gets the page ground on scroll. Current page underlined. On phones the name scrolls away and the links stay |
+| Cover | `cover`; title, one sentence, search and four topics above 52 spines cut from one painting, with a strip under the shelf | Each spine opens a very useful review. Under the pointer it rises 22px with its neighbours and the strip names it; otherwise the strip credits the painting. "Pick a random book" opens any review. Hidden from assistive technology, which has the search and the lists |
+| Home index | `print-*`; every topic in three columns beside a print | Pointing at or focusing a topic changes print, paper and sentence, and the new print turns over the last one; the first print is Motion |
+| Shelf | `print-black`; one spine per site on a canvas, colour from its first topic, height from its verdict; dark papers get a lighter cloth | Pointing lifts a spine and names it below, a click opens it; filtering dims the rest. Hidden from assistive technology, which uses the list |
+| Artist | `artist`; the five skills as ruled rows beside the engraving | Rows link to their section in Skills |
+| Finished work | Three screenshots at the same size, each with a name and one line | Name underlined on hover |
+| Topic cell | `print-*`; name, sentence and count beside the print | The print grows 3% on hover |
+| Band | `print-*`, full width, text on the left and print on the right; on phones the print sits below | Static |
+| Site facts | A `dl` inside the review band: verdict, reuse, price, agents, date, topics | Static |
+| Pair | Two ruled lists side by side, without a fill | More than five lines fold under "N more" |
+| Row | `row`: name, description, then verdict and reuse; a stale or broken page says so in words | The whole row opens the review |
+| Field | `field`: no box, one 1.5px rule, always with a label for assistive technology | The rule doubles on focus; the query goes to `?q=` and works without JavaScript from the home |
+| Filter | Native `select` on a rule, with counts | Values in the URL; Clear appears only while something is filtered |
+| Button | `button` | `button-hover` |
+| Code | `code-block`, `code-inline` | "Copy" is always visible and reads "Copied" after a click |
+| Comparison | Two screenshots under one handle on `/skills` | Drag, tap or arrow keys; it is a range input |
+| Recommended | Name, source, what it does and the command | Stacks on phones |
+| Footer | `footer`; a sentence, three lists of links and the credits in the sky of an engraving | A day print in the light theme, a night print in the dark one |
+| Design and memory pages | This file and `ATLAS.md` shown on the website, read from the files themselves | "Copy" and "Open the file"; long tables fold |
 
-- Icons: Phosphor Regular, 16px, inline sprite.
-- Out of scope: sortable columns, a sticky table header, tooltips.
+- Icons: Phosphor Regular, 20px, inline, for the theme switch; the open book and the arrow of the cover are drawn for this site.
+- Out of scope: sortable columns, tooltips, a menu button.
 
 ## Motion
 
 | Token | Value | Used for |
 |---|---|---|
-| `--ease-out` | cubic-bezier(0.23, 1, 0.32, 1) | Button press |
-| `--dur-press` | 120ms | Button press, lifting a spine |
-| `--scale-press` | 0.97 | Button press |
-| `--dur-hover` | 150ms | Link, nav and control colour, wall description; page crossfade |
-| `--dur-plate` | 320ms | The home print fading in whole over the last one, once it is drawn and painted |
-| Slide | 260 to 420ms, `--ease-out` | The ground behind a selected tab or toggle; a terminal tab changing place in the Studio demo |
-| `--dur-row-out` | 100ms | Search result highlight fade-out; it appears at 0ms |
+| `--ease-out` | cubic-bezier(0.23, 1, 0.32, 1) | Everything that moves |
+| `--dur-hover` | 120ms | Colour of buttons and of the home index; page crossfade |
+| `--dur-move` | 200ms | Lifting a spine, growing a print, the nav arriving |
+| `--dur-rise` | 450ms | The cover's spines rising, 5ms apart, once per visit to the home |
 
-- Filtering, search results and lists that open are instant. The plate resolves over 1.1s. Under reduced motion only colour changes remain.
+- Filtering is instant for the list; the shelf settles in 260ms and a print of the home index turns in 300ms. On scroll the nav arrives and the artist gets drawn as the section comes in; nothing loops. Under reduced motion nothing moves.
 
 ## Accessibility
 
 - Contrast: WCAG 2.2 AA in both themes; the repository check recomputes every declared pair.
-- Targets: 24px floor; controls per Layout.
-- Focus ring: 2px solid `focus`, 2px offset; `Highlight` under forced colours. Text fields change their edge instead of drawing a ring.
-- Structure: skip link, one `h1`, site sections as `h2` in fixed order; badges pair a glyph with a word; filter lists use `listbox` and `option` roles.
+- Targets: 44px high for controls and lists of links; links inside a sentence are the exception.
+- Focus ring: 2px in the current text colour, 3px offset; `Highlight` under forced colours. Fields change their rule instead.
+- Structure: skip link, one `h1`, native controls, and a word for every state.
 - Exceptions: none.
 
 ## Responsive behaviour
 
 | Breakpoint | What changes |
 |---|---|
-| Under 960px | Cover copy sits at the top, art fills the lower half |
-| Under 768px | Nav links move behind the menu button; bands, pairs and name columns stack, with the print above a skill and below a topic title; the wall takes two columns, large prints the full width (between 768px and 1100px, and under 360px, the count sits below the title); list rows stack; spines lose their gaps |
+| Under 1100px | The home index takes two columns, the filters three |
+| Under 1000px | The spines get wider and the painting is cropped to its middle; tables in the text become blocks |
+| Under 760px | Everything stacks; a topic cell keeps its print beside the text and alternates sides; the nav takes two rows and keeps the second one |
 
-Test at 320, 390, 768 and 1280px plus 200% zoom, with no horizontal scroll at 320px.
+Test at 320, 390, 768, 1280 and 1920px plus 200% zoom, with no horizontal scroll.
 
 ## Do's and Don'ts
 
-- Do: keep the four slots in order on every list, with a legend above.
-- Do: keep the query and filters in the URL and show a live count.
-- Do: derive every count, date and version on a page from the catalog, Git or the plugin manifest.
-- Do: set a field on a 2px rule and give every button the 6px `button` shape.
-- Do: keep faces and heads inside the frame of a print at every width, and lit rather than in negative on the cover in dark mode.
-- Don't: show screenshots, logos or favicons of reviewed sites, or put site lists in cards.
-- Don't: put text over a print, or use a paper as decoration away from its topic or skill (paper green for the latest sites is the one exception).
-- Don't: add shadows, gradients, blur or pill shapes, or animate lists.
-- Don't: use weights other than 400, 500, 600 and 700, or em dashes in UI copy.
-- Don't: add a colour without a Colors row and its contrast pairs.
+- Do: start and end everything on the same frame.
+- Do: keep the query and the filters in the URL and show a live count.
+- Do: derive every count and date on a page from the catalogue.
+- Do: keep faces and heads inside the frame of a print at every width.
+- Do: ship each image in the size it is shown, in two inks already mixed.
+- Don't: show screenshots, logos or favicons of reviewed sites.
+- Don't: put text over a print, or use a paper as decoration away from its topic or skill (black for the shelf is the one exception).
+- Don't: load a script, a font or a list on a page that doesn't use it.
+- Don't: add weights, em dashes in UI copy, or a colour without a Colors row and its contrast pairs.
 
 ## Overrides
 
 | Row | Project value | Reason |
 |---|---|---|
-| C1 | Ink for the focus ring | The ring outlines the entire focused control |
+| C1 | Text colour for the focus ring | The ring outlines the entire focused control |
+| Motion | `--dur-hover` 120ms | The owner asked for quicker feedback |
 | C5 | Theme switch | Keep the reader's chosen contrast across visits |
 
 ## References
@@ -418,21 +351,21 @@ Test at 320, 390, 768 and 1280px plus 200% zoom, with no horizontal scroll at 32
 ## Agent guide
 
 - New colour: front matter, both themes in `style.css`, a Colors row with OKLCH and pairs, then `bun run check`.
-- New component: a Components row; a suffixed front-matter entry only when it has its own tokens.
-- New topic or skill: add its print, paper and credit to `plates.js` and both crops to `public/plates/`, place it in `AtlasTopicWall.vue`, or list the skill in `skills.js`. `scripts/plates.test.mjs` checks it.
-- Hub and review layouts: `site/.vitepress/page-layout.js` arranges the Markdown at build time; never edit the pages for looks.
-- New cover plate: list it in `config.js`, `AtlasHero.vue` and the plate rules in `style.css`, with its credit.
-- Example requests: "Add a New this month badge." "Review the site index at 320px and 1280px in both themes."
-- Known gaps: the social image shows the previous identity; no chart palette, print styles or right-to-left test.
+- New component: a Components row; a front-matter entry only when it has its own tokens.
+- New topic or skill: add its print, paper and credit to `plates.js`, two crops in two sizes to `public/plates/`, and place the topic in `groups.js` or the skill in `skills.js`. `scripts/plates.test.mjs` checks it.
+- Hub, review, recommended, DESIGN.md and ATLAS.md layouts: `site/.vitepress/page-layout.js` arranges the Markdown at build time; never edit the pages for looks.
+- Example requests: "Add a New this month mark." "Review the site list at 320px and 1280px in both themes."
+- Known gaps: no chart palette, print styles or right-to-left test.
 
 ## Provenance
 
-- Date: 2026-12-27.
-- Cover art: The Met Open Access (CC0). Goltzius, Apollo Belvedere; Raimondi, Apollo on Parnassus after Raphael; della Bella, Head of Minerva; Piranesi, The Pantheon.
-- Topic and skill prints: Cleveland Museum of Art Open Access (CC0); each is credited in `plates.js`.
+- Date: 2026-12-28.
+- Cover: Giovanni Paolo Panini, Ancient Rome, 1757, The Met Open Access (CC0), cropped.
+- Artist: a detail of Hendrick Goltzius, Apollo Belvedere, 1590–94, The Met Open Access (CC0), cut into spines.
+- Footer: Wenceslaus Hollar, Windsor Castle, 1644, Cleveland Museum of Art Open Access (CC0), recoloured in two inks.
+- Topic and skill prints, and the tulips of the example shop: Cleveland Museum of Art Open Access (CC0); each print is credited in `plates.js`.
 - Read: `site/.vitepress/`, `style.css` and the atlas pages above.
 - Measured: contrast ratios and OKLCH values, computed by the check.
 - Inferred: none; layout values are read from `style.css`.
 - Unverified: system font metrics on Windows and Android.
-- Changed on 2026-12-27: search on the home, the list first on Sites, a way out at the top of each review, one field style, a filter strip and this page showing its own values.
-- Changed on 2026-12-21: prints and papers for every topic and skill, Besley for titles, one 72rem frame without a sidebar, neutral greys instead of blue ones, and new layouts for every page.
+- Changed on 2026-12-28: a new identity around book spines and Bodoni Moda, a wider frame, an engraved footer for each theme, and a theme that no longer loads VitePress's default one.

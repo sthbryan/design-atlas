@@ -3,7 +3,9 @@ title: Design Atlas
 description: Websites, tools and agent skills for interface design, reviewed and sorted by topic.
 ---
 
-<AtlasHero />
+<script setup>
+import AtlasHome from "./.vitepress/theme/components/AtlasHome.vue"
+</script>
 
 <AtlasHome>
 
