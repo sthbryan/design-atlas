@@ -1,48 +1,39 @@
-// The five skills, in the order the site lists them. `plate` names their engraving in plates.js.
+// The five skills, in the order the site lists them. `plate` names their engraving in plates.js; `ask` is
+// what the example on /skills says to each one.
 export const SKILLS = [
   {
     plate: 'studio',
     name: 'Studio',
     slug: 'design-atlas-studio',
     does: 'Sketches options, builds the one you choose and tests it on phone and desktop.',
-    ask: 'Our checkout feels generic. Show me five ways it could look.',
-    when: 'You don’t know yet what the screen should look like, or what you have looks like every other app.',
-    gives: 'A mockup of each idea and the one it would pick. It builds nothing until you choose.',
+    ask: 'Our bulb shop looks like a software company. Show me three ways out.',
   },
   {
     plate: 'research',
     name: 'Research',
     slug: 'design-atlas-research',
     does: 'Looks up real sites in this atlas and says what to copy from each.',
-    ask: 'Find pricing pages that make annual plans easy to compare.',
-    when: 'You want to see how other people solved the same problem before you start.',
-    gives: 'Real sites from the atlas and one visual direction drawn from them.',
+    ask: 'Find pages that sell one simple thing really well.',
   },
   {
     plate: 'ui',
     name: 'UI',
     slug: 'design-atlas-ui',
     does: 'Builds inside the design rules your project already has.',
-    ask: 'Add a dark theme without leaving DESIGN.md.',
-    when: 'Your project keeps the strict fifteen-section Atlas DESIGN.md, or wants one.',
-    gives: 'A validated DESIGN.md and screens built to its rules.',
+    ask: 'Build it, and only use what’s in DESIGN.md.',
   },
   {
     plate: 'slop',
     name: 'Slop',
     slug: 'design-atlas-slop',
     does: 'Scores how generic a page looks, from 0 to 100, and says what to change first.',
-    ask: 'How generic does our landing page look?',
-    when: 'You suspect your site looks like every other template, or like an AI made it.',
-    gives: 'A score and the first changes to make. It includes a blind jury when one is available; otherwise it comes from the automated scan alone.',
+    ask: 'How generic is it now?',
   },
   {
     plate: 'voice',
     name: 'Voice',
     slug: 'design-atlas-voice',
     does: 'Rewrites the words and keeps every fact.',
-    ask: 'Rewrite our launch email so it doesn’t sound like AI.',
-    when: 'Your copy sounds like an ad, a template or a chatbot, or you need the words for a button or an error.',
-    gives: 'Copy in plain words, and a score when you want one.',
+    ask: 'Rewrite the headline. Don’t add anything that isn’t true.',
   },
 ];

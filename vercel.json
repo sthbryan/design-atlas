@@ -1,6 +1,6 @@
 {
   "cleanUrls": true,
-  "buildCommand": "(git fetch --quiet --unshallow https://github.com/sthbryan/design-atlas.git main || true) && bun run site:build",
+  "buildCommand": "bun run site:build",
   "outputDirectory": "site/.vitepress/dist",
   "redirects": [
     {
@@ -17,6 +17,16 @@
       "source": "/topics/error-pages",
       "destination": "/topics/page-sections",
       "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/(fonts|plates|art|shots)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=31536000" }]
     }
   ]
 }

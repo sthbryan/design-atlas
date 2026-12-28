@@ -381,6 +381,7 @@ outputs.set('llms.txt', [
   `- [AGENTS.md](${RAW}/AGENTS.md): how agents should read and edit the repository`,
   `- [Contributing](${RAW}/CONTRIBUTING.md): frontmatter fields, allowed values and how sites are reviewed`,
   `- [Website DESIGN.md](${RAW}/site/DESIGN.md): the identity of this site, in the format the UI skill reads`,
+  `- [Website ATLAS.md](${RAW}/ATLAS.md): what the owner of this site chose, liked and turned down while it was designed`,
   '',
 ].join('\n'));
 

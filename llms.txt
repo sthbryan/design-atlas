@@ -51,3 +51,4 @@ To find sites, filter the index instead of reading pages: `llms-full.txt` has on
 - [AGENTS.md](https://raw.githubusercontent.com/sthbryan/design-atlas/main/AGENTS.md): how agents should read and edit the repository
 - [Contributing](https://raw.githubusercontent.com/sthbryan/design-atlas/main/CONTRIBUTING.md): frontmatter fields, allowed values and how sites are reviewed
 - [Website DESIGN.md](https://raw.githubusercontent.com/sthbryan/design-atlas/main/site/DESIGN.md): the identity of this site, in the format the UI skill reads
+- [Website ATLAS.md](https://raw.githubusercontent.com/sthbryan/design-atlas/main/ATLAS.md): what the owner of this site chose, liked and turned down while it was designed

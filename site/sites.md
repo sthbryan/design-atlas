@@ -4,11 +4,11 @@ description: Every reviewed site in the atlas as one filterable list, with its v
 ---
 
 <script setup>
-import AtlasSiteIndex from "./.vitepress/theme/components/AtlasSiteIndex.vue"
+import AtlasSites from "./.vitepress/theme/components/AtlasSites.vue"
 </script>
 
-<AtlasSiteIndex>
+<AtlasSites>
 
 # Sites
 
-</AtlasSiteIndex>
+</AtlasSites>
