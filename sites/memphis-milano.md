@@ -1,17 +1,18 @@
 ---
 title: Memphis Milano
 description: Official site of the Memphis Milano design movement and brand, with products, authors, history and exhibitions rooted in 1980s postmodernism.
-url: https://www.memphis-milano.com/
+url: https://memphis.it/en/
 type: gallery
 formats: product catalogue · designers · history · exhibitions
 topics: [galleries, typography-and-styles]
 verdict: useful
 agent: []
 pricing: free
-licence: Free to browse at review; product images and designs are owned by Memphis or their authors, and the site is an online shop.
+licence: Free to browse at review; product images and designs are owned by Memphis or their authors, and pieces are sold through a separate shop.
 licence_class: proprietary-paid
-reviewed: 2026-12-21
+reviewed: 2026-12-28
 status: active
+note: The site moved from memphis-milano.com, which now redirects to the Italian version of memphis.it (checked 2026-12-28).
 related: [design-isms, design-reviewed, bauhaus-archiv, el-futuro-que-fue]
 ---
 [← Atlas](../site/home.md) · Topics: [galleries](../topics/galleries.md), [typography-and-styles](../topics/typography-and-styles.md)
@@ -28,12 +29,12 @@ When you want references for postmodern, 1980s or Memphis-style visual direction
 
 ## Most useful
 
-- **Product catalogue**: furniture, objects and accessories at review.
-- **Authors**: designers behind Memphis pieces with biographies.
+- **Product catalogue**: about 215 pieces at review, from furniture and lights to carpets, textiles and glass, with filters by category, author and year.
+- **Authors**: a page for each of 21 designers at review.
 - **History**: the movement and its origins.
 - **Exhibitions**: current and past shows, including NOMAD Abu Dhabi at review.
 - **Patterns and colours**: bold graphics and laminates as visual reference.
-- **Brand shop**: buy original pieces and editions.
+- **Shop links**: product pages can lead to the Italian Radical Design shop, which sells pieces and shows prices.
 
 ## Using it with agents
 
@@ -41,10 +42,10 @@ No API or MCP was verified at review. It is a visual and product reference. Extr
 
 ## Watch out for
 
-- Product images and designs are protected; the site is a shop, not a free asset bank.
+- Product images and designs are protected; the site is a brand catalogue, not a free asset bank.
 - Memphis clashes with modern sobriety; apply it in small doses for real products.
 - The style's busy patterns can hurt readability and accessibility.
-- The site's current focus is commerce and exhibitions, not a full historical archive.
+- The site's current focus is its catalogue and exhibitions, not a full historical archive.
 
 ## Reusable ideas
 
