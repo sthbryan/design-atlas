@@ -271,7 +271,7 @@ Individual sites worth opening in a browser: each page notes what the site does 
 - [Sceneries](../sites/sceneries.md): Art-directed AI image library with the prompt, palette and mood behind each visual; free browsing and licensed stock via Plus.
 - [Scorn](../sites/scorn.md): Ebb Software's biomechanical horror site with Giger-esque organic architecture and fleshy growth imagery.
 - [Self Space](../sites/self-space.md): London therapy practice with shopfront photography, blunt headlines, pink and yellow bands, and separate routes to match with a therapist or book.
-- [Sephiro](../sites/sephiro.md): A React and Preact component catalogue that pairs live state examples with six built-in themes and a compact token system.
+- [Sephiro](../sites/sephiro.md): React and Preact component library whose site is the demo, with 12 themes that recolour every page and one Markdown file per component for agents.
 - [Sevalla](../sites/sevalla.md): Cloud hosting landing page that explains apps, databases, storage and static sites through product previews, location data and MCP workflows.
 - [Shaderfrog](../sites/shaderfrog.md): Graph editor that splices GLSL shaders into Three.js, Babylon and PlayCanvas materials, with a community gallery.
 - [Shane Chellam](../sites/shane-chellam.md): An interactive portfolio that turns a career into a four-stop 3D bike journey with a clear one-page recruiter route.

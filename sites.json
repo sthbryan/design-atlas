@@ -29370,22 +29370,25 @@
       "slug": "sephiro",
       "path": "sites/sephiro.md",
       "title": "Sephiro",
-      "description": "A React and Preact component catalogue that pairs live state examples with six built-in themes and a compact token system.",
+      "description": "React and Preact component library whose site is the demo, with 12 themes that recolour every page and one Markdown file per component for agents.",
       "url": "https://sephiro.justcallmebryan.com",
       "type": "component-library",
       "role": "reference",
-      "formats": "React and Preact component library · theme presets · source examples",
+      "formats": "React and Preact component library · live playgrounds · 12 themes · llms.txt",
       "topics": [
         "components",
-        "inspiration",
-        "color"
+        "ai-interfaces",
+        "color",
+        "inspiration"
       ],
       "verdict": "useful",
-      "agent": [],
+      "agent": [
+        "llms-txt"
+      ],
       "pricing": "free",
-      "licence": "The toolkit is source-available under PolyForm Perimeter 1.0.0; the code and catalogue can be viewed without payment.",
+      "licence": "The code is source-available under PolyForm Perimeter 1.0.0, which allows use except in a product that competes with it. The catalogue is free to browse.",
       "licence_class": "source-available",
-      "reviewed": "2026-09-26",
+      "reviewed": "2026-12-28",
       "status": "active",
       "related": [
         "base-ui",
