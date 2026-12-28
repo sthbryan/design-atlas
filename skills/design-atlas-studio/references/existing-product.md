@@ -42,10 +42,11 @@ The product decides the look: colour, type, spacing, shape, components, navigati
 
 Translate each idea into the product's own parts before drawing it. If another site separates articles with large photos and this product separates everything with rules and dates, keep the idea (one lead article, then the rest) and draw it with rules and dates.
 
-Don't deal a starting point. If the user asks for a fresh look, this is a redesign: use the baseline as the list of what to preserve or change, not as a limit.
+Don't deal a starting point. If the user asks for a fresh look, this is a redesign: use the baseline as the list of what to preserve or change, not as a limit, and deal with `--screen work` for its app screens. Ask which current screen they would keep before you change all of them.
 
 ## 5. Draw inside the product
 
+- Draw every window the product opens, at its real sizes, with the title bar or browser frame it really has. A minimum window size in the code is a width to capture.
 - Start each mockup from a copy of the closest real screen, with the real navigation and the project's own tokens and components. In a component project, a temporary preview route is often the quickest way; remove it afterwards.
 - Versions differ in structure, content order or interaction. They all share the product's look, so similar styling is correct here.
 - List every new part under the mockup, with the existing part you tried first and why it wasn't enough. No new part is a good result.

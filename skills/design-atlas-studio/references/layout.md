@@ -64,7 +64,7 @@ Rules:
 ## Shape, borders and elevation
 
 - Define three or four radius roles: small for controls and chips (4 to 8px), medium for inputs and compact cards (8 to 12px), large for feature cards and panels (12 to 16px), and pill only for chips, status badges, avatars or small segmented controls. One radius on everything is a default, not a system.
-- Pills on every button and card soften the interface into a toy. Square or nearly square corners suit dense tools and editorial layouts. Match the shape language to the direction and keep it consistent across nested layers.
+- Shape is a choice like colour, in both directions. Pills on every button and card can read as a toy; square corners on everything can read as a document nobody finished. Neither is the safe option. Take the shape from the product, the platform or the references, write it in the direction, and keep it consistent across nested layers.
 - Borders: 1px hairlines use a border token; inputs need a distinct 3:1 border or surface. Avoid one-sided accent stripes unless the direction calls for them; a full border, tint or icon label usually does the job better.
 - Concentric corners: a rounded element inside a rounded container uses inner radius = outer radius − the padding between them. A 24px card with 10px padding holds a 14px child. When the result is zero or less, use a square or 2 to 4px corner. Concentric beats staying on the radius scale.
 - Icons: one set, at most two sizes per screen (for example 20px inline, 24px in controls). A common default is outline at rest and filled for the active state. Draw a small icon inside a shape instead of scaling it up.
