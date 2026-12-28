@@ -16,12 +16,13 @@ The brief is the deliverable: what the user builds from. Keep it under about 50 
 Atlas: <local clone at PATH | bundled snapshot, latest review DATE>
 
 ## Task
-<goal, surface, audience and stack, in one to three lines>
+<goal, audience and stack, in one to three lines>
+Runs on: <each surface with its window size, or "not known">
 
 ## References
 | Reference | Slot | What to borrow | Why it fits | Source |
 |---|---|---|---|---|
-| <title> | <lead, on topic, adjacent or wildcard> | <the specific move: palette roles, type pairing, spacing, motion> | <one line tying it to this project> | `sites/<slug>.md` (<role>) + the URL you opened; `styles/<slug>.md` if used |
+| <title> | <lead, on topic, same surface, real thing, adjacent or wildcard> | <the specific move: palette roles, type pairing, spacing, motion> | <one line tying it to this project> | `sites/<slug>.md` (<role>) + the URL you opened; `styles/<slug>.md` if used |
 
 Wildcard seed: <project and date passed to --seed, or "none: convention requested">. Drop the Slot column and this line for library, icon or font picks.
 

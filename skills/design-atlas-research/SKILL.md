@@ -139,8 +139,11 @@ For a visual direction, the same query always returns the same sites, and the sa
 | Slot | How to find it | What it gives |
 |---|---|---|
 | 2 on topic | `--search` for the sector. A hub is not a sector: a draw from `landing-pages` returns any landing page | What the audience already expects; the conventions worth keeping |
+| 1 real thing, when the subject has things people handle | A photo of the object, form, sign or tool from the user, a museum or archive, or an open image library. Label it `outside the atlas` | A colour, a proportion, an order of fields; never the whole object as a costume |
 | 1 or 2 adjacent | A sector that shares the user's job but not the product: a bike shop for a car dealer, a bank statement for a billing tool | Moves the sector hasn't worn out yet |
 | 1 wildcard | `query.mjs --topic inspiration --type website --not-topic <brief hubs, minus inspiration> --status active --min-verdict useful --seed "<project> <date>"` | One idea from outside the field, such as a rhythm, a material, a way to frame an image |
+
+**Match the surface.** When the design is an app, a panel or a work screen, at least one on-topic source shows that kind of surface in use: `--role finder --search "app screens"` lists screen libraries, and an app's documentation or store page has screenshots. A product's landing page doesn't count, because it shows how the app is sold. The brief says which row it is. Tell the finder the platform too (desktop, phone, web).
 
 In the wildcard command, `--not-topic` takes the hubs your brief belongs to, such as `landing-pages,ux-patterns`; never list `inspiration` there, because the draw comes from it. Use the project name and today's date as the seed (the sector and place when it has no name yet), write the seed in the brief, and keep what it draws. Don't keep redrawing until you like the result: a wildcard is useful because you didn't pick it. If the draw can't open or is broken, draw again with the seed plus `-2` and say so. Shrink the mix when the brief is regulated or the user asked for convention, and say why.
 
