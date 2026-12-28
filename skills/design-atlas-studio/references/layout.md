@@ -73,6 +73,18 @@ Rules:
 - Stacking and z-index: define a small scale (base, sticky, dropdown, overlay, toast, tooltip). Do not scatter 9999. Overlays live near the root; stacking contexts from transforms can break fixed menus, so test inside cards, tables and dialogs.
 - Sticky headers and footers must not cover focused elements or anchor targets. Add scroll padding or margins that match the sticky height, and make sticky areas compact.
 
+### Depth without cards
+
+Flat is a choice too, and it repeats easily: one version may be flat, not all of them. A shadow under every card is only the other habit. Look for depth the subject already has:
+
+- a photo or a render with real light and a near and a far plane
+- things that overlap: a sheet over a photo, a ticket half out of its envelope, a list that slides under a bar
+- a material with thickness, such as paper, glass, cloth or a key that goes down when pressed
+- one raised object, the one people act on, over a quiet ground
+- tonal steps, where nearer surfaces are lighter or darker
+
+`alike.mjs` only counts shadows, so it calls a page with a deep photo or overlapping layers flat. When a version has depth of that kind, say which and move on; don't add shadows to satisfy the script.
+
 ## Responsive behaviour
 
 - Start at 320px width. Nothing should require horizontal page scrolling at 320px (except deliberate data tables or canvases inside their own scroll container). Test 320, 360, 390, 768, 1024, 1280 and your widest layout.
