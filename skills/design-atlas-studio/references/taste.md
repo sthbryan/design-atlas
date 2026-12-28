@@ -42,4 +42,4 @@ date | sector and surface | ground | accent | type | corners | depth | signature
 
 `scripts/alike.mjs` reads it on every comparison and writes the line with `--record`, from the measured page instead of from memory. It reports a version that shares four of the five values with a recent design, a value that repeats three designs in a row, and a coloured ground that any of the last three already used. A repeat is fine when the brief leads there: say so.
 
-When the log doesn't exist, ask once whether to create it, with the first question of the job. Record the sector, never client names or private details.
+When the log doesn't exist, ask once whether to create it, after the user has answered the first mockups. Record the sector, never client names or private details.
