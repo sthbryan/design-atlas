@@ -38,7 +38,17 @@ test('a hand never asks for pictures and forbids them', () => {
   }
 });
 
+test('a work screen gets no opening or composition, and the other axes match the full hand', () => {
+  const page = deal('--seed', 'clinic 2026-12-27').hand;
+  const { screen, hand } = deal('--seed', 'clinic 2026-12-27', '--screen', 'work');
+  assert.equal(screen, 'work');
+  assert.deepEqual(Object.keys(hand), ['ground', 'type', 'treatment', 'shape']);
+  for (const axis of ['ground', 'type', 'shape']) assert.equal(hand[axis], page[axis]);
+  assert.equal(run('--seed', 'x', '--screen', 'work', '--redeal', 'opening').status, 2);
+});
+
 test('bad arguments exit 2', () => {
+  assert.equal(run('--seed', 'x', '--screen', 'poster').status, 2);
   assert.equal(run().status, 2);
   assert.equal(run('--seed', 'x', '--redeal', 'mood').status, 2);
   assert.equal(run('--seed', 'x', '--redeal', 'ground,type,opening').status, 2);
