@@ -1628,7 +1628,32 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   padding-block: 10px;
 }
 
-/* Site facts, set on the review's paper */
+/* The way out to the site, then the facts, set on the review's paper */
+.vp-doc .atlas-band-text .atlas-visit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm) var(--space-lg);
+  font-size: var(--text-body);
+}
+
+.vp-doc .atlas-visit a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--row-min-height);
+  padding-inline: var(--space-lg);
+  border-radius: var(--radius-lg);
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: var(--weight-strong);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.vp-doc .atlas-visit a:hover {
+  text-decoration: underline;
+}
+
 .atlas-facts {
   margin-top: auto;
   padding-top: var(--space-xl);
@@ -1645,7 +1670,7 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   border-top: var(--rule-width) solid currentColor;
 }
 
-.atlas-facts div:has(.atlas-facts-text) {
+.atlas-facts .atlas-facts-wide {
   grid-column: span 2;
 }
 

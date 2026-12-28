@@ -2,7 +2,7 @@
 // time. The files in topics/ and sites/ stay as they are.
 import { paperClass } from './theme/papers.js';
 import { plateCredit } from './theme/plates.js';
-import { escapeHtml, rowHtml } from './theme/legend.js';
+import { describe, escapeHtml, rowHtml } from './theme/legend.js';
 
 const RENAMED = { 'Patterns worth reusing': 'Worth reusing', 'Reusable ideas': 'Take this', Related: 'Next to it on the shelf' };
 
@@ -108,12 +108,12 @@ export function pageLayout(state, { dir, slug, topics, sites, removed }) {
     .map((child) => (child.type === 'link_open' ? child.attrGet('href') : '').match(/([a-z0-9-]+)\.md$/)?.[1])
     .map((name) => sites.find((entry) => entry.slug === name)).filter(Boolean);
   const pairs = pair(paper, take('Reusable ideas'), take('Watch out for'));
-  open[0]?.attrJoin('class', 'atlas-sr');
   state.tokens = [
     block(`<header class="atlas-band atlas-band--title ${paper}"><div class="atlas-band-text ${size}" style="--longest:${longestWord(site.title)}"><p class="atlas-crumbs">${crumbs}</p>`),
-    ...title, ...lede, ...open,
+    ...title, block(`<p v-pre>${escapeHtml(describe(site)).replace(/`/g, '')}</p>`), ...lede,
     block('<AtlasSiteFacts /></div></header>'),
     block('<div class="atlas-review">'),
+    block('<section class="atlas-split">'), ...open, block('</section>'),
     block('<section class="atlas-split">'), ...take('What it is'), block('</section>'),
     block(`<section class="${rows ? 'atlas-named' : 'atlas-split'}">`), ...useful, block('</section>'),
     ...[...sections.values()].flatMap((section) => [block('<section class="atlas-split">'), ...section, block('</section>')]),
