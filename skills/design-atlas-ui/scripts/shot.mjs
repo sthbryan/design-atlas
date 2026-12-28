@@ -88,8 +88,10 @@ Options:
                        other elements, and text contrast
   --facts              record design facts from the rendered page and add a facts
                        object to each screenshot: fonts by share of text, the page
-                       background, text and background colours (all as sRGB hex,
-                       alpha blended with what is behind), gradients, gradient text, corner radii,
+                       background, what fills the first screen, text and
+                       background colours (all as sRGB hex,
+                       alpha blended with what is behind), gradients, gradient text, corner radii
+                       of all boxes and of controls, the largest text,
                        shadows, blur, elements with transition: all, endless
                        animations, the hero (h1, alignment, calls
                        to action, pill above), rows of equal icon cards, emoji
@@ -1239,6 +1241,7 @@ function pageFacts(cssPath, pageTools) {
   const emojiIcons = [];
   let visibleChars = 0;
   let emDashes = 0;
+  let largest = null;
   const seen = new Set();
   if (document.body) {
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -1255,6 +1258,8 @@ function pageFacts(cssPath, pageTools) {
       visibleChars += text.length;
       emDashes += (text.match(/\u2014/g) || []).length;
       bump(fontChars, firstFamily(s.fontFamily), text.length);
+      const size = parseFloat(s.fontSize);
+      if (text.length > 1 && (!largest || size > largest.size)) largest = { size, weight: Number(s.fontWeight), font: firstFamily(s.fontFamily) };
       const ink = parse(s.webkitTextFillColor || s.color);
       if (ink && ink[3] > 0) bump(textColours, hex(composite(el, ink)), text.length);
       if (/^h[1-3]$/.test(el.localName) || el.closest('h1,h2,h3')) bump(headingFonts, firstFamily(s.fontFamily), text.length);
@@ -1279,8 +1284,11 @@ function pageFacts(cssPath, pageTools) {
   const gradients = [];
   const gradientText = [];
   const radii = new Map();
+  const controlRadii = new Map();
   let boxes = 0;
   let shadows = 0;
+  let raised = 0;
+  const blurred = (value) => value.split(/,(?![^(]*\))/).some((part) => !/inset/.test(part) && parseFloat(part.replace(/[a-z-]+\([^)]*\)/g, '').trim().split(/\s+/)[2]) > 0);
   let blur = 0;
   let transitionAll = 0;
   let infinite = 0;
@@ -1305,11 +1313,24 @@ function pageFacts(cssPath, pageTools) {
       const rad = parseFloat(s.borderTopLeftRadius) || 0;
       const bucket = rad >= Math.min(r.width, r.height) / 2 - 1 ? 'pill' : rad >= 20 ? '20+' : rad >= 12 ? '12-19' : rad >= 6 ? '6-11' : rad > 0 ? '1-5' : '0';
       bump(radii, bucket);
+      if (el.matches('button, input, select, textarea, summary, a, [role="button"]') && r.height <= 80 && r.width < viewW * 0.9) bump(controlRadii, bucket);
       if (s.boxShadow !== 'none') shadows += 1;
+      if (s.boxShadow !== 'none' && blurred(s.boxShadow)) raised += 1;
     }
     if (s.backdropFilter && s.backdropFilter !== 'none') blur += 1;
     if (/(^|,\s*)all\b/.test(s.transitionProperty) && parseFloat(s.transitionDuration) > 0) transitionAll += 1;
     if (s.animationIterationCount === 'infinite' && s.animationName !== 'none') infinite += 1;
+  }
+
+  const firstScreen = new Map();
+  let points = 0;
+  for (let y = 0.5; y < 10; y += 1) {
+    for (let x = 0.5; x < 16; x += 1) {
+      const el = document.elementFromPoint((viewW * x) / 16, (viewH * y) / 10);
+      if (!el) continue;
+      points += 1;
+      bump(firstScreen, /^(img|video|canvas|picture)$/.test(el.localName) ? 'image' : hex(composite(el, [0, 0, 0, 0])));
+    }
   }
 
   const ctaLike = (el) => {
@@ -1470,12 +1491,16 @@ function pageFacts(cssPath, pageTools) {
     fonts: ranked(fontChars).map(([family, chars]) => ({ family, share: visibleChars ? Math.round((chars / visibleChars) * 100) / 100 : 0 })),
     heading_fonts: ranked(headingFonts, 4).map(([family]) => family),
     text_colours: ranked(textColours, 8).map(([colour]) => colour),
+    first_screen: ranked(firstScreen, 6).map(([colour, n]) => ({ colour, share: Math.round((n / points) * 100) / 100 })),
     background_colours: ranked(bgColours, 10).map(([colour, area]) => ({ colour, area })),
     gradients,
     gradient_text: gradientText,
     radii: Object.fromEntries(radii),
+    control_radii: Object.fromEntries(controlRadii),
+    largest_text: largest,
     boxes,
     shadowed_boxes: shadows,
+    raised_boxes: raised,
     backdrop_blur: blur,
     transition_all: transitionAll,
     infinite_animations: infinite,
