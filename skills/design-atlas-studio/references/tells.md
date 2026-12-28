@@ -89,7 +89,7 @@ These two tables are the single list of tells. The other references point here.
 | Meta strings joined by middle dots, a capitalised word then a dash then a fragment as a label, an arrow on every link, typed symbols (↵, ¶, →) standing in for icons | Plain labels; an arrow only where it signals moving on, drawn from the icon set | judgement | polish |
 | 01 / 02 / 03 numbering on content that is not a sequence | Numbers only for real steps or ranks | judgement | polish |
 | One word of a headline singled out (italic, colour, underline, highlight) by reflex | A headline that reads well without the trick | judgement | with reason |
-| Cream ground with a clay or terracotta accent; near-black #0B0B0B or #111 as a house style | A palette derived from the product's own material | judgement | with reason |
+| Cream ground with a clay or terracotta accent; near-black #0B0B0B or #111 as a house style | A palette derived from the product's own material. When the material itself is clay, leather or paper, its colours are right: sample the real shades instead of avoiding them | judgement | with reason |
 | The same soft `rgba(0,0,0,.1)` shadow on every card; a 1px border under a wide soft shadow ("ghost card") | Elevation only where something floats; one border or one shadow, not both | judgement | polish |
 | Hard zero-blur offset shadows outside a deliberate neobrutalist direction | Shadows that match the light the rest of the page implies | judgement | with reason |
 | Headings at weight 800 to 900 by default; several near-identical greys for text | Two or three text weights and two text colours with distinct roles | judgement | polish |
