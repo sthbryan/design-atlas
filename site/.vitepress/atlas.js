@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
 import { describe, legendHtml, slotsHtml } from './theme/legend.js';
 import { paperClass } from './theme/papers.js';
-import { pageLayout } from './page-layout.js';
+import { designLayout, pageLayout } from './page-layout.js';
 
 export const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 export const GITHUB = 'https://github.com/sthbryan/design-atlas';
@@ -19,6 +19,7 @@ export const ROUTES = {
   'site/sites.md': 'sites/index.md',
   'site/topics.md': 'topics/index.md',
 };
+const DESIGN = join(REPO, 'site/DESIGN.md');
 const DIRECTORY_ROUTES = { sites: 'sites/index.md', topics: 'topics/index.md' };
 const PAGE_DIRS = ['sites', 'topics'];
 const KEEP = new Set(['README.md', 'CONTRIBUTING.md', 'site', ...PAGE_DIRS]);
@@ -121,6 +122,11 @@ function gazetteer(state, sites) {
 // Search renders the same Markdown, but only needs its words.
 function layout(state, sites, topics, removed) {
   const source = state.env.realPath ?? state.env.path ?? '';
+  if (source === DESIGN && !state.env.plain) {
+    const css = readFileSync(join(REPO, 'site/.vitepress/theme/style.css'), 'utf8').match(/:root\.dark \{([\s\S]*?)\}/)[1];
+    designLayout(state, frontmatter(DESIGN), Object.fromEntries([...css.matchAll(/--color-([a-z-]+): (#[0-9A-F]{6})/g)].map((match) => match.slice(1))));
+    return;
+  }
   const dir = PAGE_DIRS.find((name) => dirname(source) === join(REPO, name));
   if (dir && !state.env.plain) pageLayout(state, { dir, slug: source.split('/').pop().replace(/\.md$/, ''), topics, sites, removed });
 }

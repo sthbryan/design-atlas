@@ -2446,3 +2446,230 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   }
 }
 
+/* DESIGN.md, shown with the values it describes */
+.design-contents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-xl);
+  padding-block: var(--space-xl);
+  border-bottom: var(--rule-width) solid var(--color-border);
+}
+
+.vp-doc .design-contents a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  font-size: var(--text-sm);
+}
+
+.design-section {
+  padding-top: var(--space-4xl);
+}
+
+.vp-doc .design-section > h2 {
+  margin: 0 0 var(--space-xl);
+}
+
+.vp-doc .atlas-pair h3 {
+  margin: 0 0 var(--space-md);
+  color: inherit;
+}
+
+.vp-doc .design-section > ul:not(.atlas-rows) {
+  max-width: var(--measure);
+  padding: 0;
+  list-style: none;
+}
+
+.vp-doc .design-section td:last-child {
+  font-variant-numeric: tabular-nums;
+}
+
+.vp-doc .design-section > p {
+  max-width: var(--measure);
+}
+
+.vp-doc .design-section .atlas-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vp-doc .design-section .atlas-rows > li {
+  margin: 0;
+}
+
+.design-papers {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  margin-block: var(--space-xl) var(--space-3xl);
+}
+
+.design-papers > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  height: 13rem;
+  padding: var(--space-md);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+}
+
+.design-papers strong {
+  font: var(--weight-heading) 1.25rem/1.4 var(--font-heading);
+}
+
+.design-themes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: var(--space-xl) var(--space-lg);
+  margin-bottom: var(--space-2xl);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.design-themes i {
+  display: block;
+  height: 4rem;
+  margin-bottom: var(--space-sm);
+  border: var(--rule-width) solid var(--color-border-control);
+  background: linear-gradient(90deg, var(--light) 50%, var(--dark) 50%);
+}
+
+.design-themes strong {
+  display: block;
+}
+
+.design-themes span {
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.design-type > div {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  gap: var(--space-xs) var(--space-3xl);
+  align-items: baseline;
+  padding-block: var(--space-lg);
+  border-top: var(--rule-width) solid var(--color-border);
+}
+
+.design-type small {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.design-type strong {
+  display: block;
+  color: var(--color-text);
+}
+
+.design-type span {
+  overflow-wrap: anywhere;
+}
+
+.design-space,
+.design-corners {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xl);
+  align-items: end;
+  margin-bottom: var(--space-2xl);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.design-space i {
+  display: block;
+  width: var(--size);
+  height: var(--size);
+  margin-bottom: var(--space-sm);
+  background: var(--color-text);
+}
+
+.design-corners i {
+  display: block;
+  width: 7rem;
+  height: 4.5rem;
+  margin-bottom: var(--space-sm);
+  border: var(--mark-width) solid var(--color-text);
+  border-radius: var(--size);
+}
+
+.design-section details {
+  margin-block: var(--space-xl);
+  border-block: var(--rule-width) solid var(--color-border);
+}
+
+.design-section summary {
+  padding-block: var(--space-lg);
+  font-weight: var(--weight-strong);
+  cursor: pointer;
+}
+
+.design-section summary:hover {
+  text-decoration: underline;
+}
+
+.vp-doc .design-section :is(table, tr, th, td) {
+  border-inline: 0;
+  background: none;
+}
+
+.vp-doc .design-section :is(th, td) {
+  padding: var(--space-md) var(--space-xl) var(--space-md) 0;
+  vertical-align: top;
+}
+
+.vp-doc .design-section td:first-child {
+  min-width: 8rem;
+  font-weight: var(--weight-strong);
+}
+
+.design-section + .atlas-pair {
+  margin-top: var(--space-4xl);
+}
+
+/* Tables stack on a phone: the first cell names the row, the rest follow as lines. */
+@media (max-width: 767px) {
+  .vp-doc .design-section :is(table, tbody, tr, td) {
+    display: block;
+  }
+
+  .vp-doc .design-section thead {
+    display: none;
+  }
+
+  .vp-doc .design-section tr {
+    padding-block: var(--space-md);
+  }
+
+  .vp-doc .design-section td {
+    padding: 2px 0;
+    border: 0;
+  }
+
+  .vp-doc .design-section td a {
+    overflow-wrap: anywhere;
+  }
+
+  .vp-doc .design-section td:empty {
+    display: none;
+  }
+
+  .design-papers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .design-papers > div {
+    height: 7rem;
+  }
+
+  .design-type > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

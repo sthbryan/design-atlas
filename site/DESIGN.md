@@ -284,7 +284,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 ## Typography
 
 - Families: Besley (SIL OFL, self-hosted in `public/fonts/`, a Clarendon like the ones in printed atlases) for titles, entries and the skill quotes. The system grotesque stack (`ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif`) for reading, rows and controls. Code uses the system monospace stack. The home cover keeps Georgia for its title.
-- `Besley Fallback` is Georgia with Besley's widths and line box, so text doesn't move when the font arrives.
+- Fallback: `Besley Fallback` is Georgia with Besley's widths and line box, so text doesn't move when the font arrives.
 - Scale: 16px body, 14px for dense rows, 12px for print credits and nothing smaller outside the home cover. Weights 400 and 600 for the system stack, 700 and 500 for Besley. Dates and counts use `tabular-nums`.
 
 | Role | Size | Weight | Line height | Tracking | Use |
@@ -303,8 +303,8 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 
 - Scale: 4 to 72px; gaps between groups at least twice the gaps inside one.
 - Frame: `--frame: 72rem`. The nav, the cover, every band and all text start on `--gutter`, `max(20px, calc(50vw - 36rem))`. Only paper and prints reach the edge of the window. Prose stays under 60ch, about 75 characters.
-- There is no sidebar. The nav, the home index, the topic wall and the footer reach every page.
-- Two columns, 5 to 7, for a name and its text, and for the print and the index on the home.
+- Sidebar: none. The nav, the home index, the topic wall and the footer reach every page.
+- Columns: two, 5 to 7, for a name and its text, and for the print and the index on the home.
 - Lists: a labelled search field, a live count, a strip of filters, the legend and rows. The first site shows in the first screen, on a phone too. A search puts names first, then topics and types, then mentions. 50 rows show first; the last row opens the next 50 and says how many are on the page.
 - Density: rows at least 48px with 18px padding; controls 32px, 44px on coarse pointers; search fields and filters 52 and 60px everywhere.
 
@@ -344,6 +344,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Button | `button`, `border-control` edge | `button-hover`; press scale; 44px on coarse pointers |
 | Home search | The search field with `button-primary` at the end of its rule, with underlined links to every site and to the topics below | Opens the site list with `?q=`; works without JavaScript |
 | Home plate | Full-bleed engraving drawn by `public/plate.js` with Atkinson dithering at device-pixel resolution; copy on the left and the scene on the right, never under the text; edges dissolve through the dither; caption like a wall label | Static under reduced motion; no pointer spotlight on touch |
+| Design page | This file on the website: a band with its print, the papers, both themes of every colour, each type style set in itself, the spacing scale and the corners, all read from the front matter and `style.css` | Long tables fold; Do's and Don'ts are a Pair |
 | Badge | `badge-ship`, `badge-conditional`, `badge-look-only`, `badge-broken`, glyph plus word | Static |
 | Example session | A window with a title bar on `surface`; your messages as `surface-raised` bubbles; steps as a ruled list in mono. | Tabs per skill: the paper of the selected skill slides behind its name |
 | Studio demo | A terminal modelled on Lena, in its own dark colours in both themes, above the Studio session; tabs grouped by project, the one waiting first | Plays 18s in a loop while on screen, with Pause; Before and After; tabs and the answer button work; stops at the question under reduced motion |
@@ -426,11 +427,12 @@ Test at 320, 390, 768 and 1280px plus 200% zoom, with no horizontal scroll at 32
 
 ## Provenance
 
-- Date: 2026-12-21.
+- Date: 2026-12-27.
 - Cover art: The Met Open Access (CC0). Goltzius, Apollo Belvedere; Raimondi, Apollo on Parnassus after Raphael; della Bella, Head of Minerva; Piranesi, The Pantheon.
 - Topic and skill prints: Cleveland Museum of Art Open Access (CC0); each is credited in `plates.js`.
 - Read: `site/.vitepress/`, `style.css` and the atlas pages above.
 - Measured: contrast ratios and OKLCH values, computed by the check.
 - Inferred: none; layout values are read from `style.css`.
 - Unverified: system font metrics on Windows and Android.
+- Changed on 2026-12-27: search on the home, the list first on Sites, a way out at the top of each review, one field style, a filter strip and this page showing its own values.
 - Changed on 2026-12-21: prints and papers for every topic and skill, Besley for titles, one 72rem frame without a sidebar, neutral greys instead of blue ones, and new layouts for every page.
