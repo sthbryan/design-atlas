@@ -1089,6 +1089,10 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   padding-right: max(0px, calc(100vw - 2 * var(--gutter) - var(--measure)));
 }
 
+.vp-doc p {
+  text-wrap: pretty;
+}
+
 .vp-doc h1 {
   margin: 0;
   font-size: var(--text-display);
