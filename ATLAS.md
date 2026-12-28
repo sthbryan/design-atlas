@@ -1,6 +1,6 @@
 # ATLAS.md
 
-Design memory of the Design Atlas website. Values are in [site/DESIGN.md](site/DESIGN.md). Quotes are the owner's, translated from Spanish.
+Design memory of the Design Atlas website. Values are in [site/DESIGN.md](site/DESIGN.md). Quotes are the owner's.
 
 ## Where it runs
 
