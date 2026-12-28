@@ -33,7 +33,19 @@ const FACETS = [
 const picked = ref(Object.fromEntries(FACETS.map((f) => [f.key, ''])));
 const matchesFacets = (site, skip) => FACETS.every((f) => f.key === skip || !picked.value[f.key] || f.values(site).includes(picked.value[f.key]));
 const matchesTerms = (site) => terms.value.every((term) => site.haystack.includes(term));
-const shown = computed(() => scoped.value.filter((site) => matchesTerms(site) && matchesFacets(site)));
+// A search lists names first, then topics and types, then mentions; the more useful site wins a tie.
+const VERDICT_ORDER = Object.keys(VERDICTS);
+const rank = (site) => {
+  const name = site.title.toLowerCase();
+  const kind = [site.type, ...site.topics].join(' ');
+  const distance = terms.value.reduce((sum, term) => sum + (name.startsWith(term) ? 0 : name.includes(term) ? 1 : kind.includes(term) ? 2 : 3), 0);
+  return distance * 10 + VERDICT_ORDER.indexOf(site.verdict);
+};
+const shown = computed(() => {
+  const found = scoped.value.filter((site) => matchesTerms(site) && matchesFacets(site));
+  if (!terms.value.length) return found;
+  return found.map((site) => [rank(site), site]).sort((a, b) => a[0] - b[0]).map(([, site]) => site);
+});
 const facetOptions = computed(() => FACETS.filter((f) => !(f.all && props.topic)).map((f) => {
   const counts = new Map();
   for (const site of scoped.value) if (matchesTerms(site) && matchesFacets(site, f.key)) for (const v of f.values(site)) counts.set(v, (counts.get(v) || 0) + 1);
