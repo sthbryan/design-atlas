@@ -2385,6 +2385,22 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   display: none;
 }
 
+/* One short command wraps on a phone, so all of it can be read before copying. */
+@media (max-width: 767px) {
+  .home-skills > * {
+    min-width: 0;
+  }
+
+  .vp-doc.vp-doc .home-skills [class*='language-'] {
+    margin-inline: 0;
+  }
+
+  .vp-doc.vp-doc .language-sh code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+
 /* A margin, not padding: long commands scroll beside the button, never under it. */
 .vp-doc.vp-doc [class*='language-'] > pre {
   margin-right: 5.25rem;
