@@ -343,7 +343,7 @@ The page stays neutral: ink on off-white, or off-white on near-black. Colour com
 | Search palette | VitePress local search with `border-control` edges, no shadow | Results are ruled rows; selection on `accent-soft`; matches underlined, whole words only |
 | Button | `button`, `border-control` edge | `button-hover`; press scale; 44px on coarse pointers |
 | Home paths | `button-primary` and an outlined link, 48px | `button-primary-hover`; stretch on narrow screens |
-| Home plate | Full-bleed engraving drawn by `public/plate.js` with Atkinson dithering at device-pixel resolution; `side` or `band` layout; edges dissolve through the dither; caption like a wall label | Static under reduced motion; no pointer spotlight on touch |
+| Home plate | Full-bleed engraving drawn by `public/plate.js` with Atkinson dithering at device-pixel resolution; copy on the left and the scene on the right, never under the text; edges dissolve through the dither; caption like a wall label | Static under reduced motion; no pointer spotlight on touch |
 | Badge | `badge-ship`, `badge-conditional`, `badge-look-only`, `badge-broken`, glyph plus word | Static |
 | Example session | A window with a title bar on `surface`; your messages as `surface-raised` bubbles; steps as a ruled list in mono. | Tabs per skill: the paper of the selected skill slides behind its name |
 | Studio demo | A terminal modelled on Lena, in its own dark colours in both themes, above the Studio session; tabs grouped by project, the one waiting first | Plays 18s in a loop while on screen, with Pause; Before and After; tabs and the answer button work; stops at the question under reduced motion |
@@ -392,7 +392,7 @@ Test at 320, 390, 768 and 1280px plus 200% zoom, with no horizontal scroll at 32
 - Do: keep the query and filters in the URL and show a live count.
 - Do: derive every count, date and version on a page from the catalog, Git or the plugin manifest.
 - Do: give every new control the 6px `button` shape and `border-control` edge.
-- Do: keep faces and heads inside the frame of a print at every width.
+- Do: keep faces and heads inside the frame of a print at every width, and lit rather than in negative on the cover in dark mode.
 - Don't: show screenshots, logos or favicons of reviewed sites, or put site lists in cards.
 - Don't: put text over a print, or use a paper as decoration away from its topic or skill (paper green for the latest sites is the one exception).
 - Don't: add shadows, gradients, blur or pill shapes, or animate lists.

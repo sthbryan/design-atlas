@@ -448,7 +448,8 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   --plate-ink: var(--color-text);
   --plate-muted: var(--color-text-muted);
   --plate-caption: var(--color-text-muted);
-  --plate-art: var(--color-text);
+  /* The scene is drawn in grey, a step back from the title. */
+  --plate-art: color-mix(in srgb, var(--color-text) 58%, var(--color-bg));
   position: relative;
   isolation: isolate;
   display: grid;
@@ -463,27 +464,17 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   color: var(--plate-ink);
 }
 
-/* Figures beside the title are drawn in grey, a step back from it. */
-.atlas-plate--side {
-  --plate-art: color-mix(in srgb, var(--color-text) 58%, var(--color-bg));
-}
-
-.dark .atlas-plate--side {
+.dark .atlas-plate {
   --plate-art: color-mix(in srgb, var(--color-text) 78%, var(--color-bg));
 }
 
-/* Scenes behind the title are printed in a soft grey, a step under full ink. */
-.atlas-plate--band {
-  --plate-art: color-mix(in srgb, var(--color-text) 52%, var(--color-bg));
-}
-
-.dark .atlas-plate--band {
-  --plate-art: color-mix(in srgb, var(--color-text) 56%, var(--color-bg));
-}
-
+/* The scene starts below the navigation so no head ever runs under the links. */
 .atlas-plate canvas {
   position: absolute;
   z-index: -1;
+  inset: var(--vp-nav-height) 0 0 auto;
+  width: min(52%, 120svh);
+  height: calc(100% - var(--vp-nav-height));
   color: var(--plate-art);
   image-rendering: pixelated;
   opacity: 0;
@@ -493,35 +484,9 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   opacity: 1;
 }
 
-/* The figure starts below the navigation so its head never runs under the links. */
-.atlas-plate--side canvas {
-  inset: var(--vp-nav-height) 0 0 auto;
-  width: min(58%, 120svh);
-  height: calc(100% - var(--vp-nav-height));
-}
-
-.atlas-plate--band {
-  --caption-room: 4.5rem;
-}
-
-/* The print stops above its caption, which sits on clear ground like a wall label. */
-.atlas-plate--band canvas {
-  inset: auto 0 var(--caption-room);
-  width: 100%;
-  height: calc(66% - var(--caption-room));
-}
-
 .atlas-plate-copy {
   align-self: center;
   max-width: min(60rem, 64%);
-}
-
-.atlas-plate--band .atlas-plate-copy {
-  align-self: start;
-  justify-self: center;
-  width: 100%;
-  max-width: 50rem;
-  text-align: center;
 }
 
 .vp-doc .atlas-plate-welcome {
@@ -533,22 +498,12 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   color: var(--plate-muted);
 }
 
-.vp-doc .atlas-plate--band .atlas-plate-welcome {
-  margin: 0 auto var(--space-xl);
-  font-family: var(--font-code);
-  font-size: 0.6875rem;
-  font-style: normal;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--plate-ink);
-}
-
 .atlas-home .vp-doc .atlas-plate-title {
   max-width: none;
   margin: 0;
   font-optical-sizing: auto;
   font-family: var(--font-editorial);
-  font-size: clamp(2.75rem, min(7.2vw, 12svh), 7.75rem);
+  font-size: clamp(2.75rem, min(5.6vw, 12svh), 5rem);
   font-weight: var(--weight-regular);
   line-height: 0.92;
   letter-spacing: 0.01em;
@@ -560,23 +515,6 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 .atlas-plate-title em {
   font-style: italic;
   color: var(--color-sepia);
-}
-
-.atlas-home .vp-doc .atlas-plate--band .atlas-plate-title {
-  font-family: var(--font-body);
-  font-size: clamp(2.75rem, min(6.6vw, 11svh), 7rem);
-  font-weight: var(--weight-strong);
-  line-height: 0.95;
-  letter-spacing: -0.05em;
-}
-
-.atlas-plate--band .atlas-plate-title em {
-  display: block;
-  font-family: var(--font-editorial);
-  font-size: 1.04em;
-  font-weight: var(--weight-regular);
-  letter-spacing: -0.02em;
-  text-transform: none;
 }
 
 .vp-doc .atlas-plate-lede {
@@ -664,13 +602,6 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
   color: var(--plate-caption);
 }
 
-.vp-doc .atlas-plate--band .atlas-plate-caption {
-  justify-self: center;
-  padding: 0;
-  background: none;
-  text-align: center;
-}
-
 .vp-doc .atlas-plate-caption a {
   color: inherit;
   text-decoration: none;
@@ -688,47 +619,25 @@ html[data-plate="pantheon"] .atlas-plate--pantheon {
 }
 
 @media (max-width: 59.999rem) {
+  /* On narrow screens the figure joins the flow below the buttons, so it can never run under them. */
   .atlas-plate {
+    grid-template-rows: auto minmax(16rem, 1fr) auto;
+    gap: var(--space-lg);
     padding-top: calc(var(--vp-nav-height) + var(--space-2xl));
   }
 
   .atlas-plate-copy {
+    grid-row: 1;
     align-self: start;
     max-width: none;
   }
 
-  .atlas-plate--side,
-  .atlas-plate--band {
-    --caption-room: 5.5rem;
-  }
-
-  /* On narrow screens the figure joins the flow below the buttons, so it can never run under them. */
-  .atlas-plate--side {
-    grid-template-rows: auto minmax(16rem, 1fr) auto;
-    gap: var(--space-lg);
-  }
-
-  .atlas-plate--side canvas {
+  .atlas-plate canvas {
     position: relative;
     inset: auto;
+    grid-row: 2;
     width: 100%;
     height: 100%;
-  }
-
-  .atlas-plate--side .atlas-plate-copy {
-    grid-row: 1;
-  }
-
-  .atlas-plate--side canvas {
-    grid-row: 2;
-  }
-
-  .atlas-plate--band canvas {
-    height: calc(54% - var(--caption-room) / 2);
-  }
-
-  .atlas-plate-ways a {
-    flex: 1 0 auto;
   }
 }
 

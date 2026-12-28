@@ -7,11 +7,9 @@ import { onBeforeUnmount, onMounted, ref } from 'vue';
 // session before first paint and /plate.js (public/) draws it before hydration. After
 // client-side navigation the module is already loaded, so mount again here. To add a plate,
 // list it here, in the head script in config.js and in the visibility rules in style.css.
-// layout: side (copy left, art right) or band (centred copy, art across the lower half).
 const plates = [
   {
     name: 'belvedere',
-    layout: 'side',
     art: {
       src: '/apollo-goltzius.webp',
       focus: '0.3 0.3',
@@ -27,38 +25,35 @@ const plates = [
   },
   {
     name: 'parnassus',
-    layout: 'band',
     art: {
       src: '/apollo-parnassus.webp',
       crop: '0.15 0.03 0.7 0.97',
-      focus: '0.5 0.45',
+      focus: '0.5 0.5',
       gamma: '1.1',
       contrast: '2.2',
       'tone-light': 'lines',
-      'tone-dark': 'lines',
-      fade: '0.58 0.16 0 0',
+      'tone-dark': 'lit',
+      fade: '0.12 0.2 0.16 0.2',
     },
     caption: ['Plate II · Apollo on Parnassus', 'Marcantonio Raimondi after Raphael · c. 1517 · The Met, CC0'],
     source: 'https://www.metmuseum.org/art/collection/search/345269',
   },
   {
     name: 'minerva',
-    layout: 'side',
     art: {
       src: '/minerva-della-bella.webp',
       focus: '0.5 0.35',
       gamma: '1.3',
       contrast: '2.4',
       'tone-light': 'lines',
-      'tone-dark': 'lines',
-      fade: '0 0.28 0.12 0',
+      'tone-dark': 'lit',
+      fade: '0.1 0.24 0.12 0.2',
     },
     caption: ['Plate III · Head of Minerva', 'Stefano della Bella · 1650 · The Met, CC0'],
     source: 'https://www.metmuseum.org/art/collection/search/376866',
   },
   {
     name: 'pantheon',
-    layout: 'side',
     art: {
       src: '/pantheon-piranesi.webp',
       focus: '0.4 0.5',
@@ -118,7 +113,7 @@ onBeforeUnmount(() => {
   <section
     v-for="(plate, i) in plates"
     :key="plate.name"
-    :class="['atlas-plate', `atlas-plate--${plate.layout}`, `atlas-plate--${plate.name}`]"
+    :class="['atlas-plate', `atlas-plate--${plate.name}`]"
     :data-plate-name="plate.name"
     :aria-labelledby="`atlas-plate-${plate.name}`"
   >
