@@ -217,7 +217,7 @@ div[class*="language-"] > .copy.copied::after { content: "Copied"; }
 .row-nav button:last-child { margin-right: -10px; }
 .row-nav button:not([aria-disabled="true"]):hover { background: var(--soft); }
 .row-nav button[aria-disabled="true"] { opacity: 0.35; cursor: default; }
-.made { display: flex; gap: clamp(16px, 2vw, 28px); padding: 4px var(--g); overflow-x: auto; overscroll-behavior-x: contain; scroll-padding-inline: var(--g); scroll-snap-type: x mandatory; scrollbar-width: none; }
+.made { display: flex; gap: clamp(16px, 2vw, 28px); padding: 4px var(--g); overflow: auto hidden; overscroll-behavior-x: contain; scroll-padding-inline: var(--g); scroll-snap-type: x mandatory; scrollbar-width: none; }
 .made::-webkit-scrollbar { display: none; }
 .made a { flex: none; width: clamp(280px, 42vw, 600px); scroll-snap-align: start; }
 .made a { text-decoration: none; }
